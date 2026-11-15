@@ -6,6 +6,11 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
 import mfp  # noqa: E402
+import tim  # noqa: E402
+
+
+def test_tim_selftest():
+    tim._selftest()
 
 
 def test_mfp_variable_entries():

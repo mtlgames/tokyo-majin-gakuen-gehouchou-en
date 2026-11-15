@@ -13,3 +13,6 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | emulator.md | PCSX-Redux boot hang (GetlocL) and its QA shim | verified |
+| formats.md | MFP / FPK / RPK / MTP / TIM containers | MFP, FPK verified; RPK, MTP guessed |
+| text.md | scenario script format, commands, other text sites | layout verified; command arg widths open |
+| graphics.md | graphics-text survey (static TIM sweep) | in progress |
