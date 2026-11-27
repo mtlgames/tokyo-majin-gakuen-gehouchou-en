@@ -2,9 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-11-28). Last build: 2026-11-28,
-  unedited repack, sha1 = originals (disc1 df3648f9..., disc2 13d234ed..., disc3 6fd39a1a...), smoke ok.
+- **Phase:** 5. Engine spike done, marker build in progress (scenes done; data/MSCD/EXE next). Last build:
+  2026-11-28 `python -X utf8 build.py --marker` (scene markers only), s21 warp renders `<S/21/0/1> The quick..`.
 - **Done:**
+  - Phase 5 so far (`docs/re/font.md`): **font = digraph glyphs** (two Spleen 8x16 letters per 16x16 cell, codes
+    from unused kanji, `tools/font.py`), proven in-game. `tools/insert.py` (called by build.py; patched files go to
+    `work/patch/`, build layout points mkpsxiso at them, tree stays pristine) rebuilds SC_S/SC_I/SC_Y scenes
+    (script + glyph subset) and the scene index copies in `ADVSYS.MFP` (without them a grown scene loads the
+    wrong sectors). `--marker [PREFIX..]` (bisect by id prefix), `--qa ID=TEXT`. `mfp.build/rebuild` round-trips
+    every flag-1/5 MFP. `tools/debug/shot.py NAME` = warp + page shots into `work/qa/m5/NAME`. Tests:
+    `tests/test_insert.py`.
   - Step 0 and phase 1 (recon, graphics survey): see `docs/re/`.
   - Phase 4 (`docs/re/extract.md`): `tools/extract.py` -> `script/scenes/<bank>/<scene>.json` (277 scenes,
     83,123 pages split at `c`, 52,702 unique; commands as `{cmd}`) and `script/data/<file>.json` (47 files,
@@ -36,11 +43,21 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (stress save) with items, many party members and money, then shop / item-detail entries.
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
-- **Next (phase 5):** engine spike + marker build: font/VWF decision (16x16 2bpp FPK glyphs, per-scene glyph
-  subsets in scene entry 2 to regenerate), insert `[id]` markers (scene pages + data fields in place, MSCD within
-  padded slot, EXE within `max`), boot, find the non-text strings (mark `noise`) and the Japanese that stays
-  (single-char strings, code-built text), measure every text group's box (`docs/boxes.tsv`, `boxes.py` exit 0).
-  Read first: `docs/re/extract.md` §Known gaps, `docs/re/text.md` §Free space (scene buffer sizes unknown).
+- **Next (phase 5, in order):**
+  1. Markers for `script/data/` in insert.py: `field` in place (digraphs, 1 byte/letter, pad with the field's
+     own `　`/NUL like the original, write only string bytes), `mscd` within `len` slot, `exe` within `max`. Each
+     table family has its own glyph pack to regenerate (`DAT/FONT/ALL_ITEM.FPK`, `DATY/FONT/*.FPK`; text.md);
+     find which font the EXE/overlay menus draw from (FONT1/FONT2 full fonts? or scene subset: the ADV overlay
+     strings like the emotion menu use the scene subset, kept as "extras" now). Check FONT1/2 lookup is by
+     search, not by index formula, before putting digraph codes in them.
+  2. Boot the full marker build; tour hub/menus/battles (regen entries via `shot.py`); mark non-text `noise`.
+  3. Text groups + `docs/boxes.tsv` + `boxes.py` exit 0. Dialogue: 18 glyphs/line in JP = 36 letters, 19 cells
+     visible, wait cursor ~cell 18 (font.md). Outliers to measure as their own groups: ~30 lines of 19-26 glyphs
+     (e.g. SC_S/13/0/69, 123/50/77, 111/0/0), ~40 pages of 444-496 chars with no `{r}` (episode summary scroll?
+     e.g. SC_S/303/26/0: self-wrapping box), SC_S/332/498/0 (3,108 chars: staff roll), SC_S/11/159/27 (150).
+  4. Glyph torture line (`--qa` a page with all of `font.CHARSET`), player-name inserts (`pm`/`pn`) and the
+     name-entry font (`NAME.MFP` entry 5) for English names: odd-length names leave a half-cell gap.
+  5. Measure real buffers (scene script/subset/whole-scene caps in insert.py are the largest originals).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the PCSX-Redux window not tested by hand (headless
   scripted input works). Default taken: single-kanji skill-effect bursts and mantras (EFCEAT) stay as decorative
