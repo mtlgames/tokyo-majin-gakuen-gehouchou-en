@@ -29,6 +29,11 @@ FAMILY = {
     "quote": ("DATY/FIVE_BG/WIN",),
 }
 
+# string offset >= lo -> screen (highest lo first); the tty/debug strings between are kind noise in script/data
+EXE_SPLIT = {
+    "slps_033": ((0xD3A28, "label"), (0xC5528, "numeral"), (0x2B7C, "shop"), (0xA9C, "battle"), (0, "kanji")),
+}
+
 
 def family(i):
     path = i.split("@")[0]
@@ -67,6 +72,9 @@ def rows():
         fam = family(e["id"])
         if e["kind"] == "field":  # a width shared by 20+ fields is one box (a column); rarer widths share .misc
             group = f"{fam}.{e['max']}" if width[fam, e["max"]] >= 20 else f"{fam}.misc"
+        elif fam in EXE_SPLIT:  # one EXE serves several screens: one group per screen's address range
+            off = int(e["id"].split("@")[1], 16)
+            group = f"{fam}.{next(name for lo, name in EXE_SPLIT[fam] if off >= lo)}"
         else:
             group = f"{fam}.{e['kind']}"
         out.append((e["id"], group, e["jp"].rstrip("　"), e["en"]))  # `　` padding is not drawn text

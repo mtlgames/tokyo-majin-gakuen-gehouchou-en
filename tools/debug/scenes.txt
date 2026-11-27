@@ -36,6 +36,11 @@ ending_333 adv 0 333 until=7 after=300
 # SLG battles: battle id = save u16 0x135E (RAM *(0x800E3AB0)+0x125E), DAT/MAP/BATTLE.MFP entry; 502 ids (0-501).
 # An ep1-end card set to episode 5 loads straight into the battle (mode 0); route waits out the title card.
 b000 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w900
+# battle screens (b000, the ep-5 tutorial battle): command menu after the help box, then one submenu each
+b000_waza save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,down,circle,w300
+b000_tri save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,triangle,w300
+b000_start save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,start,w300
+b000_square save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,square,w300
 b001 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=1 route=w900
 b002 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=2 route=w900
 b003 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=3 route=w900

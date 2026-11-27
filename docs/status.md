@@ -2,9 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate framework in, 56 of 60 groups
-  still unmeasured. Last build: 2026-11-28 `python -X utf8 build.py --marker --fill --qa SC_I/1610/0/0=<caption
-  ruler>` (caption ruler in i1610; rebuild without --qa for plain markers).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 8 of 64 groups measured
+  (`boxes.py` 57 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (plain markers).
+- **Session 2026-11-28 c (shots `work/qa/m5c/`):**
+  - `slps_033.exe` split in `tools/groups.py` (`EXE_SPLIT`): `.battle` (measured), `.shop`, `.label`, `.numeral`,
+    `.kanji`; 5 tty/debug strings (@176C @1808 @27A0 @35D0 @36C4) and OV_OP's 3 peripheral printfs now kind
+    `noise` in `script/data`. Measured: `slps_033.battle` (help box), `ov_slg.exe` (move prompt), `ov_op.exe`
+    (title menu, line_max 8). Both battle boxes auto-size and centre.
+  - Narrow fields cut marker tags (`#571` on a 4-letter command plaque): `tools/tag.py ^571` lists the groups of
+    every tag with that prefix. Battle command plaques fit 4 letters (2 kanji); `方陣技` (6) not seen yet.
+  - **Extractor blind spot:** the battle command `技` plaque stays Japanese in the marker build (single-kanji,
+    unpadded string: the known gate miss). Sweep the EXE/overlays for 1-char strings (`.word` table entries
+    next to D3A28.. labels) before phase 6. Battle title card (`甲州街道`/`勝利条件`) also stays JP: graphics, check
+    it is in `docs/re/graphics.md`. Hub menu (予定入力..次の話へ) also JP in the marker build: same check.
+  - b000 timing: land f3500-4100 (varies), title card ~+1800, first-battle help box ~+2600 and it ignored the
+    route's circle at +2700 (`b000_waza/_tri/_start/_square` in scenes.txt all ended on the help box): try mash
+    circle from +2600 until the command plaques show, then the submenu key; or `until=`-style wait on a RAM flag.
+  - Talk-mode tabs (ov_talk.exe, `work/qa/m5b/ne_top.png`) show only 3 glyphs (`⊆59`): fix the `#` glyph in
+    the table pack and find how many cells a tab draws before measuring.
 - **Measuring notes (session 2026-11-28 b, shots in `work/qa/m5b/`):**
   - `tools/tag.py 42048 ..` maps a `#NNNNN` seen in a shot to id/group/JP; `tools/tag.py --group G` lists a
     group's tags. Data strings are written in place, so a data group's budget is capped by each string's bytes:
@@ -74,7 +89,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  1. Measure the 56 UNMEASURED groups in `docs/boxes.tsv` (build `--marker --fill`, warp with
+  1. Measure the 56 UNMEASURED groups (see session c notes above for battle timing) in `docs/boxes.tsv` (build `--marker --fill`, warp with
      `tools/debug/shot.py NAME --land 5600` for save-kind entries: they land ~f4100 and draw ~f5000; copy the
      proof shot to `docs/boxes/`, set wrap/line_max/shot/note). Reachable now: caption (any scene with `{fi}`),
      scroll (episode summary, SC_S/303/26/0), battle.mscd / rei_enem.mscd / efcslg.mscd (b000.. battles, first

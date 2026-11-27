@@ -39,7 +39,7 @@
    "path": "",
    "off": 176,
    "max": 30,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "800ECC78",
    "refs": [
     "DATY/OV/OV_OP.BIN+2608"
@@ -52,7 +52,7 @@
    "path": "",
    "off": 208,
    "max": 55,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "800ECC98",
    "refs": [
     "DATY/OV/OV_OP.BIN+2614"
@@ -65,7 +65,7 @@
    "path": "",
    "off": 264,
    "max": 55,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "800ECCD0",
    "refs": [
     "DATS/OV/OV_ADV.BIN.w+16D94",

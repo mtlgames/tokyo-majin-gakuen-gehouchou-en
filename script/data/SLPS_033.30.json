@@ -868,7 +868,7 @@
    "path": "",
    "off": 5996,
    "max": 64,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "80010F6C",
    "refs": [
     "SLPS_033.30+23754"
@@ -881,7 +881,7 @@
    "path": "",
    "off": 6152,
    "max": 40,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "80011008",
    "refs": [
     "SLPS_033.30+24A54",
@@ -895,7 +895,7 @@
    "path": "",
    "off": 10144,
    "max": 12,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "80011FA0",
    "refs": [
     "SLPS_033.30+5DDE8"
@@ -1314,7 +1314,7 @@
    "path": "",
    "off": 13776,
    "max": 17,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "80012DD0",
    "refs": [
     "SLPS_033.30+95FAC"
@@ -1496,7 +1496,7 @@
    "path": "",
    "off": 14020,
    "max": 24,
-   "kind": "exe",
+   "kind": "noise",
    "addr": "80012EC4",
    "refs": [
     "SLPS_033.30+98994"

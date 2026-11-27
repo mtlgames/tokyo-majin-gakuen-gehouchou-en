@@ -31,8 +31,8 @@ ov_adv.exe	none	26		UNMEASURED: JP max 26 cells
 ov_disc.exe	none	24		UNMEASURED: JP max 24 cells
 ov_dtl.exe	none	24		UNMEASURED: JP max 24 cells
 ov_mem.exe	none	54		UNMEASURED: JP max 54 cells
-ov_op.exe	none	58		UNMEASURED: JP max 58 cells
-ov_slg.exe	none	26		UNMEASURED: JP max 26 cells
+ov_op.exe	none	8	docs/boxes/title_menu.png	title menu (#19854 / #19855, full 8-letter fills, cold boot f3300): free text left and right of the logo with room to spare; the 3 peripheral tty strings are noise
+ov_slg.exe	none	26	docs/boxes/battle_move.png	battle prompt box (b000 move prompt #54522/#54521, full fills): auto-sized and centred on the string, so each string's own byte width is its budget
 ov_talk.exe	none	8		UNMEASURED: JP max 8 cells
 plan_dat.24	none	24		UNMEASURED: JP max 24 cells
 plan_dat.misc	none	44		UNMEASURED: JP max 44 cells
@@ -57,5 +57,9 @@ skill.44	none	44		UNMEASURED: JP max 44 cells
 skill.6	none	6		UNMEASURED: JP max 6 cells
 skill.8	none	8		UNMEASURED: JP max 8 cells
 skill.misc	none	106		UNMEASURED: JP max 106 cells
-slps_033.exe	none	67		UNMEASURED: JP max 67 cells
+slps_033.battle	none	34	docs/boxes/battle_help.png	battle help/confirm box (b000 first-battle help #56981-#56984, full fills): auto-sized and centred, lines drawn one per string; budget = each string's bytes
+slps_033.kanji	none	50		UNMEASURED: JP max 50 cells (one kanji pool, 命生健大勇..: likely the random shikigami-name parts; check where it draws)
+slps_033.label	none	6		UNMEASURED: JP max 6 cells. Battle command plaques (docs/boxes/battle_cmd.png, b000 f5600) draw 4 letters edge to edge = 2 kanji: 3-kanji labels (方陣技) and shop/party labels still to see
+slps_033.numeral	none	20		UNMEASURED: JP max 20 cells (壱..拾 numeral glyph table: counts/dates; maybe digits-only, check)
+slps_033.shop	none	36		UNMEASURED: JP max 36 cells (shop, compose, 霊場 dungeon, fukubukuro: needs the OV_DTL debug-tool gap)
 stat_scr.mscd	none	46		UNMEASURED: JP max 46 cells
