@@ -1,33 +1,66 @@
 # Graphics text survey
 
-Method: static sweep of every TIM in the data files (`tools/gfx_sweep.py`, sheets + `index.tsv` in
-`work/gfx/sweep/`), then the marker-build tour in phase 5 for anything drawn otherwise. `tools/tim.py` finds TIMs
-by a strict header check (~5,560 candidates on disc 1; data files are the same on all discs).
+Method: static sweep of every TIM in the data files (`tools/gfx_sweep.py` -> `work/gfx/sweep/` 95 sheets and
+`work/gfx/bulk/` for BGPIC/CHR/EFCEAT/SK_PIC), each sheet reviewed read-only by `codex exec`
+(`tools/gfx_review.py`; raw verdicts `work/gfx/review*/`, legible hits `work/gfx/review_hits.tsv`). The marker-build
+tour (phase 5/8) adds anything drawn another way. TIM # = index in the file's sweep (`work/gfx/sweep/index.tsv`).
+All data files are the same on all three discs: one edit, written to every disc.
 
-## Found so far
+Plan legend: **redraw** = English art (D5); **text** = drawn at runtime from a font, handled as text;
+**keep** = not translated (reason given).
 
-| Screen / use | File | TIM # (sweep index) | Content | Plan |
+## Rows
+
+| Screen / use | File | TIM # | Content | Plan |
 |---|---|---|---|---|
-| ADV emotion input (感情入力) | `DATS/ADV/ADVSYS.MFP` | 7-14 (24×24 4bpp orbs) | kanji 愛 悩 喜 友 同 悲 冷 怒 on orbs | redraw (English word or letter per orb; space is 24×24) |
-| ADV button hints | `DATS/ADV/ADVSYS.MFP` | 17, 19 | L1 R1 L2 R2 labels (Latin already) | keep |
-| Boot logo | `DATS/SYSTEM/LOGO.MFP` | 2 | 崑崙 魔人プロジェクト studio logo | company logo: keep unless an English version exists (D5) |
-| Boot logos | `DATS/SYSTEM/LOGO.MFP` | 0, 1 | Asmik Ace, SHOUT! DESIGN WORKS (English) | keep |
-| Title menu | title screen | ? | 始めから / 続きから drawn in the title art | find source (not in LOGO.MFP; look in OV_OP / OPENING.MFP / DISC.MFP) |
-| Title | title screen | ? | 東京魔人學園外法帖 vertical red logo | no official English logo known: keep (D5) |
+| ADV emotion input (感情入力) | `DATS/ADV/ADVSYS.MFP` | 6-13 (24×24 4bpp orbs) | 愛 悩 喜 友 同 悲 冷 怒 | redraw (short English word or letter per orb) |
+| ADV button hints | `DATS/ADV/ADVSYS.MFP` | 17, 19 | L1 R1 L2 R2 (Latin) | keep |
+| Battle intro cards | `DATS/SLG/CARD.MFP` | 0-229 (110×180 8bpp, vertical) | pairs: `勝利条件 全ての敵を斃せ` + location (`龍泉寺地下`…), one pair per battle | redraw (largest job: ~115 location cards + victory-condition variants; typeset from `BATTLE.MFP` strings) |
+| Episode cards (save/load, episode start) | `DATS/MEM/GRP.MFP` | 0-65 (100×208 8bpp) | `第N話` + title with furigana (`妖變`, `白蛇抄`, `付喪`, `刺客`, `夜祭`, `蛍`…) over character art | redraw (episode number + English title over the art) |
+| Save/load cards | `DATS/MEM/SAVELOAD.MFP` | 67, 68 | `無題` (untitled), `不可` (unavailable) | redraw |
+| Disc swap screens | `DATS/SYSTEM/DISC.MFP` | 1, 2 (320×240) | `陰之章を入れて下さい【DISC 2へ】`, `邪之章を入れて下さい【DISC 3へ】` | redraw |
+| Opening (prologue) calligraphy | `DATY/FIVE_BG/OPENING.MFP` | 0-8 (96×192) | 太極 妖變 宿星 外法 鬼道 龍脈 式神 菩薩 眼 | redraw (keyword cards) |
+| Battle turn banners | `DAT/TIM/MIKATA.TIM`, `TEKI.TIM`, `SYOUBU.TIM` | 0 | 味方行動, 敵行動, 勝負 (brush calligraphy) | redraw |
+| Battle legend | `DAT/TIM/SIM_PACK.TIM` | 0 | small labels (`禁`, `マス`…) | redraw (zoom check in tour) |
+| Demo banner | `DAT/TIM/GAMESHOW.TIM` | 0 | `2001年 夏 発売予定 乞うご期待!!` | keep (unused trade-show leftover; check it never shows) |
+| Party / form screens | `DATY/FIVE_BG/DETAILS.MFP` 6, 12, 15; `HENSEI.MFP` 7-9 | | `寄り道設定 編成読込 戦場確認 あらすじ 分岐選択`, `出陣`, `出陣・移動・待機`, `剣戟之間` | redraw |
+| Character name plates | `DATY/FIVE_BG/NAME.MFP` 0-1, `CHNAME7.MFP` 1 | | `蓬莱寺 京梧`, `美里 藍` with readings | redraw (Kyogo Horaiji, Ai Misato) |
+| Battle background emblem | `DATY/FIVE_BG/BACK_BG.MFP` | 1 | 魂 | redraw or keep as emblem (decide in tour) |
+| Shop / extra-area titles | `DATY/SHOP/Y_BG.MFP` 38-41, 53; `HOLYLAND.MFP` 0-3 | | `剣戟之間`, `龍泉寺地下`, `鬼岩窟`, `崑崙山`, `闘将!! 拉麺洞` | redraw |
+| Newspapers (瓦版) | `DATY/SHOP/NEWS_D.MFP` 184, `NEWS.MFP` 8, `ITEM_SP.MFP` 0-21 (240×256 4bpp, rotated) | | full articles, mastheads | redraw (big job; read them full-size in phase 8 first) |
+| Shikigami / compose screen | `DATY/COMP/SIKI.MFP` 4, 15, 20; `EXPERI.MFP` 0 | | `木 火 土 金 水 無`, `霊符`, `呪 念 符 札`, occult diagram | redraw elements labels; diagram keep (decorative) |
+| Charm item icons | `DATY/ITEM/ITEM.MFP` | 150-153 | `御守` | keep (tiny icon lettering, read as decoration) |
+| Talk-map location signs | `DATS/TALK/KEEP.MFP` | 1-16 | `吉原 病院 道場 茶屋 見世物小屋 耶蘇教会 桔梗…` | redraw (they label map destinations) |
+| Route maps | `DATS/ADV/BGSCR.MFP` | 39, 40 | Koshu-kaido station names (小仏峠 上鳥沢 … 大月 …) | redraw (map labels) |
+| School gate sign | `DATS/ADV/BGSCR.MFP` | 50-52 | 真神 學舎 | redraw if legible at 1× (tour) |
+| Scenery signs | `DATS/ADV/BGCRS.MFP` 81-86, 108-109, 120-164 | | `御休處`, `おだんご 名物`, illegible shop signs | keep (scenery, mostly illegible at game resolution) |
+| Studio logo | `DATS/SYSTEM/LOGO.MFP` | 2 | 崑崙 魔人プロジェクト | keep (company logo, D5) |
+| Title logo | title screen (source to find in tour) | | 東京魔人學園外法帖 | keep (no official English logo, D5) |
+| Font sheets (not graphics text) | `DATS/SYSTEM/EXTFONT.MFP` 0-39, `EXTRUBY.MFP` 1-2 | | kana / kanji / unit glyph sheets | text: a TIM font, part of the phase 5 font work |
 
-## Still to sweep (TIM count)
+Title menu `始めから`/`続きから` is font text in `DATY/OV/OV_OP.BIN`, not graphics (`text.md`).
 
-Rendered and not yet reviewed: `DAT/TIM/*` (6 single TIMs: GAMESHOW, LOADGAGE, MIKATA 味方, SIM_PACK, SYOUBU
-勝負, TEKI 敵 - names suggest battle banners), `DATS/SYSTEM/SYSFONT.TIM`, `DATS/SYSTEM/DISC.MFP` (3).
+## Not covered by the static sweep (check in the marker tour)
 
-Not rendered yet, UI-likely first: `DATS/MEM/SAVELOAD.MFP` (74), `DATS/MEM/GRP.MFP` (66), `DATS/SLG/CARD.MFP`
-(258), `LEAF.MFP` (5), `DATS/TALK/BG.MFP` (6), `KEEP.MFP` (20), `DATS/SYSTEM/EXTFONT.MFP` (40), `EXTRUBY.MFP` (3),
-`DATY/FIVE_BG/*` (BACK_BG 20, BTL_END 44, CHNAME7 2, CH_PIC 3, CH_PIC7 2, CURBTN 1, DETAILS 25, HAIKEI 9, HENSEI 12,
-HEN_DAT 10, HOSI 24, NAME 2, OPENING 11), `DATY/COMP/SIKI.MFP` (35), `EXPERI.MFP` (2), `DATY/SHOP/*` (ITEM_SP 23,
-NEWS 8, **NEWS_D 269 - newspapers, likely heavy text art**, Y_BG 80, SHOP*, YORI_*, HOLYLAND 4, ...),
-`DAT/ITEM/*`, `DATY/ITEM/ITEM.MFP` (155), `W01-W27.MFP` (~600, item icons?), `DAT/MAP/MAP.MFP` (11),
-`DATS/ADV/NAME.MFP` (1), `DATS/ADV/BGSCR.MFP` (53), `BGCRS.MFP` (168), `DATY/ANIMA/HEN_ANIM.MFP`, overlays.
-Low-text-likelihood bulk (sample only): `DATS/ADV/BGPIC.MFP` (910 backgrounds), `CHR.MFP` (776 portraits),
-`DATS/EFFECT/EFCEAT.MFP` (884), `DAT/ANIMA/C_ANIM.MFP` (420), `DATY/COMP/SK_PIC.MFP` (376).
-No TIMs found (other image format, or none): `DAT/MAP/BATTLE.MFP`, `REI_ENEM.MFP`, `DATS/EFFECT/EFCSLG.MFP`,
-`EFCADV.MFP` - check what they hold. FMV `GEHOU_*.STR` may carry text (opening): check in phase 8.
+- Files with images in another format (no TIM found): `DAT/MAP/MAP.MFP`, `DAT/ANIMA/C_ANIM.MFP`, `OBJ_ANIM.MFP`,
+  `DATY/ANIMA/HEN_ANIM.MFP`, `DATS/EFFECT/EFCSIKI.MFP`, `DATY/SHOP/BARTER.MFP`, `SHOP.MFP`.
+- FMV `GEHOU_*.STR` (opening/ending): check for burned-in text in phase 8.
+- Portraits `DATS/ADV/CHR.MFP` were sampled (3 of 20 sheets), the rest assumed text-free: confirm in the tour.
+
+## Bulk files (`work/gfx/bulk/`, verdicts `work/gfx/review_bulk/`, legible list `work/gfx/bulk_small.txt`)
+
+| Screen / use | File | TIM # | Content | Plan |
+|---|---|---|---|---|
+| Episode title cards (full screen) | `DATS/EFFECT/EFCEAT.MFP` | 172, 176, 387-461 | `第N話 <title> <reading>` for every episode of both routes, `外伝壱話/弐話`, `最終話 眞神` | redraw (one per episode: number + English title) |
+| Battle command menu | `EFCEAT.MFP` | 464, 465 | `味方のターンを終了しますか？ はい いいえ`, `移動 技 道具 装備 待機 次へ 終了` | redraw (high priority: every battle) |
+| Help / status labels | `EFCEAT.MFP` | 397-401 | `水属性…`, `レベル 式神弱点 経験値 攻撃力 防御力`, `技番号 五行属性 技型 技レベル 効果名`, `状態不能 支援回復 種別`, `方向キー ○ボタン ×ボタン □ボタン` | redraw |
+| Haiku phrases (句詠み minigame) | `EFCEAT.MFP` | 337-372 | 5/7-syllable fragments (`月はやし`, `春の夢`, `他生の縁`…) | redraw (needs a translation pass that keeps the fragments combinable) |
+| Title logo, end message | `EFCEAT.MFP` | 463, 521 | `東京魔人學園外法帖`; `長い時間 外法帖を 遊んで頂き ありがとう…` | logo keep (D5); message redraw |
+| Misc. effect text | `EFCEAT.MFP` | 183-186, 373-374, 377, 402, 404, 470, 547, 551 | `目醒めよ―`, `大盗`, `第弐戦`, `【杏】おやすみなさい…`, `闇が誘う…` | redraw |
+| Skill-effect calligraphy | `EFCEAT.MFP` | 3, 44-51, 82-108, 175, 202, 218, 234, 237, 334 | 臨兵闘者皆陣列在前, single-kanji bursts (鋼 刃 斬…), 仁義礼智, 色即是空, `絶妙剣 一閃` | redraw the phrases that read as captions (`絶妙剣 一閃`, `勇気 友情 愛`); keep single-kanji bursts and mantras as decorative (decide in the tour, log in decisions.md) |
+| Story time cards | `DATS/ADV/BGPIC.MFP` | 237-245, 375, 376, 518, 703, 750, 769, 790, 802, 838, 859-861 | `慶応二年（一八六六年）春`, `半年後`, `翌日`, `三月後`, `三日後`, dated report cards (`六月五日、暁七ツ刻…`), ending narration (`《大政奉還》と呼ばれる…`) | redraw |
+| Narration screens | `BGPIC.MFP` | 40-53 | `風水―― 中国古来より伝わる地相占術。…` (prologue text over art) | redraw |
+| `To be continued`, prompts | `BGPIC.MFP` 279, 617; `CHR.MFP` 0, 353 | | `つづく`, `目醒めよ―`, `第壱話 縁`, `完` | redraw |
+| Background route map | `BGPIC.MFP` | 636 | `小仏・駒木野・高尾山・横山・日野・府中…` | redraw (map labels) |
+| Background signs | `BGPIC.MFP` | 8, 158-159, 178, 194, 253, 255, 283-291, 320, 405, 418, 433-434, 556, 628, 779, 812, 856 | `花火師`, `泉岳寺`, `寺田屋`, `酒問屋 伏見屋`, `誠` banner, `真神學舎`… | keep (scenery; legible landmark names get a caption only if the script doesn't name them) |
+| Skill cutscene card | `DATY/COMP/SK_PIC.MFP` | 552 | `【嵐王】あの男が、希望を連れて来たか` | redraw |

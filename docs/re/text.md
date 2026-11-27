@@ -103,7 +103,9 @@ OV_TALK at another base (~0x800EE000, to confirm). Strings sit at the start of e
 | `DATS/OV/OV_MEM.BIN` | save file label `東京魔人学園外法帖　ファイル０　第０１話　レベル：００` (memory-card title), `古い データ 異常` |
 | `DATS/OV/OV_DISC.BIN` | disc-swap messages |
 
-Pointers: `lui`+`addiu` pairs and `.word` tables (`tools/mips.py refs|words`). Strings are packed back to back:
+Pointers (verified on samples): EXE menu strings through `.word` tables (`はい　　いいえ` 0x8001029C ← word at
+0x800E3268; tutorial menu `戦術指南`… ← words at 0x800D4BD0-D8); overlay strings through `lui`+`addiu` (OV_OP
+`始めから` 0x800ECC00 and `続きから` 0x800ECC0C built 5×; `tools/mips.py refs|words`). Strings are packed back to back:
 English longer than the JP bytes needs relocation to free RAM (see Free space).
 
 ## Free space
