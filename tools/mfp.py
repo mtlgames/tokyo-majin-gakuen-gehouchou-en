@@ -13,12 +13,18 @@ def parse(data):
     flag = data[1]
     count = struct.unpack_from("<H", data, 2)[0]
     low = flag & 0x0F
-    a = ALIGN.get(low, 4)
+    a = 0x800 if flag & 0x80 else ALIGN.get(low, 4)  # 0x80 = sector-aligned entries (0x81 seen: BATTLE, HEN_DAT)
     if low == 4:  # fixed-size entries: u32 size, then u16 ids
         size = struct.unpack_from("<I", data, 4)[0]
         ids = struct.unpack_from(f"<{count}H", data, 8)
         pos = 8 + 2 * count
         sizes = [(i, size) for i in ids]
+    elif low in (2, 3):  # u32 slot stride, then (2) u32 used size per entry or (3) nothing: every slot full
+        stride = struct.unpack_from("<I", data, 4)[0]
+        used = struct.unpack_from(f"<{count}I", data, 8) if low == 2 else [stride] * count
+        start = 8 + (4 * count if low == 2 else 0)
+        start = (start + a - 1) & -a
+        return flag, [(None, start + k * stride, used[k]) for k in range(count)]
     elif low == 5:  # u32 size, u32 id
         sizes = [struct.unpack_from("<II", data, 4 + i * 8) for i in range(count)]
         sizes = [(ident, size) for size, ident in sizes]

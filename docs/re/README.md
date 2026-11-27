@@ -13,6 +13,10 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | File | Covers | State |
 |---|---|---|
 | emulator.md | PCSX-Redux boot hang (GetlocL) and its QA shim | verified |
-| formats.md | MFP / FPK / RPK / MTP / TIM containers | MFP, FPK verified; RPK, MTP guessed |
-| text.md | scenario script format, commands, other text sites | layout verified; command arg widths open |
-| graphics.md | graphics-text survey (static TIM sweep) | in progress |
+| formats.md | MFP (all flags) / FPK / RPK / MTP / MSCD / TIM containers | MFP, FPK verified; MTP stride verified; RPK, MSCD guessed |
+| text.md | encoding, script grammar, every text site, pointer formats, overlays, free space | script grammar verified by test; tables by reading; MSCD jumps open |
+| graphics.md | graphics-text survey (static TIM sweep, codex-reviewed) | see file |
+| debug.md | leftover debug menus (scene select etc.) for phase 2 | guess |
+
+Tools: `scene.py` (scripts), `textscan.py` (SJIS census, font-filtered), `fields.py` (string fields per record),
+`peek.py` (show bytes as text), `mips.py` (lui/lo16 refs, overlay base), `gfx_sweep.py` + `gfx_review.py` (graphics).
