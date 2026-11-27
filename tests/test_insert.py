@@ -43,10 +43,13 @@ def test_insert_identity_and_marker(tmp_path):
     import insert
     page = json.load(open(ROOT / "script/scenes/SC_S/21.json", encoding="utf-8"))["entries"][2]
     # a Japanese page given as "English" re-encodes to the original bytes, glyph subset included
-    assert insert.main([str(tmp_path / "id"), f"--qa={page['id']}={page['jp']}"])
-    assert (tmp_path / "id/DATS/ADV/SC_S.MFP").read_bytes() == (TREE / "DATS/ADV/SC_S.MFP").read_bytes()
-    assert (tmp_path / "id/DATS/ADV/ADVSYS.MFP").read_bytes() == (TREE / "DATS/ADV/ADVSYS.MFP").read_bytes()
+    # (insert writes only files that differ from the tree)
+    assert insert.main([str(tmp_path / "id"), f"--qa={page['id']}={page['jp']}"]) == []
     m = insert.marker(page)
     assert m.startswith("{r}<S/21/0/2> The quick") and "{l}" not in m
-    # the full marker build stays inside the (guessed) buffers: insert asserts them
-    assert len(insert.main([str(tmp_path / "m"), "--marker"])) == 4
+    # data markers keep every byte position: ASCII / record bytes, 【】, 　 padding stay, SJIS runs become letters
+    e = {"jp": "(ほのお)　【場所】"}
+    assert insert.data_marker(e, "#00001") == "[28]#00001[29]　【The 】"
+    # the full marker build stays inside the (guessed) buffers and the data fields: insert asserts them
+    written = insert.main([str(tmp_path / "m"), "--marker"])
+    assert {"DATS/ADV/SC_S.MFP", "DATS/ADV/ADVSYS.MFP", "SLPS_033.30", "DAT/FONT/ALL_ITEM.FPK"} <= set(written)

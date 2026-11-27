@@ -30,6 +30,25 @@ sectors (white blocks, then a hang). insert.py rewrites them. Other sector-align
 **Limits (guesses: the largest originals; real buffers unmeasured):** script block 0x2CBB4 (SC_S 71), glyph subset
 1,447 glyphs (SC_S 333), whole scene 0x45CA6. insert.py asserts them. Measure before the translation grows past.
 
+## Data strings and glyph packs (verified in-game 2026-11-28, `work/qa/m5/{hub3,sched,b000,save_menu,config}`)
+
+`script/data/` strings are written **in place**: every SJIS run becomes letters at its byte width, ASCII bytes
+(often a record byte the extractor grew over: `"美弥` = index 0x22 + name), `【】Ψσ`, `　` padding and raw bytes stay
+where they are, padding to `max` with `　` if the Japanese was `　`-padded, else NUL. All byte-identical copies
+(`files`) get it. Marker tags are `#NNNNN` (5 digits: few digraphs), id map `work/marker_ids.tsv`; a marker tag
+on screen also tells which copy of a table the screen reads (the equip weapon name comes from
+`DATY/SHOP/ACCESARY.MFP`, not `DAT/ITEM/WEAPON.MTP`).
+
+Fonts the screens draw from (marker build shows English in each):
+- **FONT1.FPK / FONT2.FPK** = JIS level 1 / level 2 full fonts (3569 + 3387 glyphs, every pool code is in one):
+  the memory-card load/save screens and other menus draw from them by code. insert.py overwrites each digraph
+  code's kanji in place (size unchanged; no Japanese text uses pool codes).
+- **Table packs** (`DAT/FONT/*.FPK`, `DATY/FONT/*.FPK`, 20 files): a pack that holds every glyph a changed string
+  drew gets the new digraphs **added** (sorted; packs grew by up to 140 glyphs with no visible problem: title
+  menu, schedule screen, battle). Never drop kanji from them: the player's name (runtime, from the save) draws
+  from the same packs and went blank when an earlier build dropped them.
+- EXE strings (title menu `OV_OP`, schedule command tiles `休息`.., battle help) render through these too.
+
 ## Dialogue box (measured, `work/qa/m5/s21/f004500.png` zoom)
 
 Text starts at x=16; 19 cells are visible to the screen edge (x=320); the page-wait cursor sits near cell 18 on

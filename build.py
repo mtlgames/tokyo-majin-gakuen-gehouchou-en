@@ -89,7 +89,8 @@ def main():
             patched = {rel: out_dir / rel for rel in insert.main(argv)}
         # the unpacked tree stays pristine: patched files live in work/patch and the build layout points at them
         out = ROOT / (f"work/identity/disc{n}.bin" if args.identity else f"build/tmgg_en_disc{n}.bin")
-        repack(d, out, layout(d, patched))
+        exe = f"SLPS_033.3{n - 1}"  # same EXE bytes on every disc, named per disc
+        repack(d, out, layout(d, {exe if rel == "SLPS_033.30" else rel: p for rel, p in patched.items()}))
         if args.identity:
             got = sha1(out)
             ok = got == want

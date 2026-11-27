@@ -64,6 +64,27 @@ def marker(e):
     return "".join(out) + ("{_}" + tail if tail is not None else "")
 
 
+DATA_RUN = re.compile(r"【|】|[Ψσ　]|\[[0-9A-Fa-f]{2}\]|[\x20-\x7e]|[^\x20-\x7e【】Ψσ　\[]+")
+
+
+def data_marker(e, tag):
+    """Japanese data string -> marker in place: every SJIS run becomes letters at its byte width, the first run
+    starting with `tag`; 【】Ψσ, `　`, raw bytes and ASCII (often a record byte the scan grew over) stay as bytes."""
+    out, first = [], True
+    for m in DATA_RUN.finditer(e["jp"]):
+        s = m[0]
+        if len(s) == 1 and " " <= s <= "~":
+            out.append(f"[{ord(s):02X}]")
+        elif s[0] in "【】Ψσ　[":
+            out.append(s)
+        else:
+            width = len(TBL.encode(s))
+            fill = (tag + " " if first else "") + FILLER * (width // len(FILLER) + 1)
+            out.append(fill[:width])
+            first = False
+    return "".join(out)
+
+
 class Encoder:
     """Text -> bytes. Japanese pages go through jp.tbl; English pages through the digraph map."""
 
@@ -164,19 +185,39 @@ def main(argv=None):
     full.update(font.fpk_parse(open(os.path.join(TREE, "DATS/ADV/FONT2.FPK"), "rb").read()))
     banks = {b: {d["scene"]: d for d in load_docs(f"scenes/{b}/*.json")} for b in scene.BANKS}
 
+    def marked(i):
+        return args.marker is not None and (not args.marker or i.startswith(tuple(args.marker)))
+
     pages = {}  # id -> (text, english)
     for docs in banks.values():
         for d in docs.values():
             for e in d["entries"]:
                 en = qa.get(e["id"]) or e["en"]
-                mark = args.marker is not None and (not args.marker or e["id"].startswith(tuple(args.marker)))
-                pages[e["id"]] = (en, True) if en else ((marker(e), True) if mark else (e["jp"], False))
+                pages[e["id"]] = (en, True) if en else ((marker(e), True) if marked(e["id"]) else (e["jp"], False))
+    data_docs = load_docs("data/*.json")
+    strings, tags = [], []  # (doc, entry, English text) for every data string that changes
+    for d in data_docs:
+        for e in d["entries"]:
+            if e["kind"] == "noise":
+                continue
+            tag = f"#{len(tags):05d}"
+            tags.append(f"{tag}\t{e['id']}\n")
+            en = qa.get(e["id"]) or e["en"]
+            if en or marked(e["id"]):
+                strings.append((d, e, en or data_marker(e, tag)))
     enc = Encoder(jp_used())
-    enc.plan(t for t, english in pages.values() if english)
+    enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings])
+
+    blobs = {}  # disc path -> bytearray, loaded from the pristine tree on first use
+
+    def blob(rel):
+        if rel not in blobs:
+            blobs[rel] = bytearray(open(os.path.join(TREE, rel), "rb").read())
+        return blobs[rel]
 
     written = []
     # ADVSYS.MFP entries 5-7 are copies of the SC_S / SC_Y / SC_I headers: the game seeks scenes through them
-    advsys = bytearray(open(os.path.join(TREE, "DATS/ADV/ADVSYS.MFP"), "rb").read())
+    advsys = blob("DATS/ADV/ADVSYS.MFP")
     for bank, docs in banks.items():
         path = os.path.join(TREE, "DATS", "ADV", bank + ".MFP")
         data = open(path, "rb").read()
@@ -198,33 +239,77 @@ def main(argv=None):
             glyphs = {c: old[c] for c in keep}
             for c in drawn:
                 glyphs[c] = enc.glyph.get(c) or old.get(c) or full[c]
-            blob = []
+            seg_bytes = []
             for i in range(d["segments"]):
                 b = b"".join(segs[i])
                 pad = d["pads"].get(str(i))
-                blob.append(b + b"\0" * ((-len(b)) % 4 if pad is None else pad))
-            script = script_encode(blob, d.get("table"))
+                seg_bytes.append(b + b"\0" * ((-len(b)) % 4 if pad is None else pad))
+            script = script_encode(seg_bytes, d.get("table"))
             assert len(glyphs) <= SUBSET_MAX, f"{bank} {sid}: {len(glyphs)} glyphs > {SUBSET_MAX}"
             assert len(script) <= SCRIPT_MAX, f"{bank} {sid}: script {len(script):#x} > {SCRIPT_MAX:#x}"
             new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs)})
             assert len(new[k]) <= SCENE_MAX, f"{bank} {sid}: scene {len(new[k]):#x} > {SCENE_MAX:#x}"
         if new:
-            rel = f"DATS/ADV/{bank}.MFP"
-            dst = os.path.join(args.out, rel)
-            os.makedirs(os.path.dirname(dst), exist_ok=True)
             out = mfp.rebuild(data, new)
-            open(dst, "wb").write(out)
-            written.append(rel)
+            blobs[f"DATS/ADV/{bank}.MFP"] = bytearray(out)
             hlen = 4 + 8 * len(entries)
             at = advsys.find(data[:hlen])
             assert at > 0 and advsys.find(data[:hlen], at + 1) < 0, f"{bank} header copy in ADVSYS.MFP"
             advsys[at:at + hlen] = out[:hlen]
-    if written:
-        rel = "DATS/ADV/ADVSYS.MFP"
-        open(os.path.join(args.out, rel), "wb").write(advsys)
-        written.append(rel)
-    print(f"{len(enc.map)} digraphs; wrote {', '.join(written) or 'nothing'}")
+
+    drawn_by = []  # (codes the Japanese drew, codes the new text draws) per changed data string
+    for d, e, text in strings:
+        jp = TBL.encode(e["jp"])
+        new_drawn = set()
+        b = enc.run(text, True, new_drawn)
+        assert len(b) <= e["max"], f"{e['id']}: {len(b)} bytes > max {e['max']}"
+        pad = b"\x81\x40" if jp.endswith(b"\x81\x40") else b"\0\0"
+        b += pad * ((e["max"] - len(b)) // 2) + b"\0" * ((e["max"] - len(b)) % 2)
+        for rel in d["files"]:  # byte-identical copies
+            f = blob(rel)
+            assert f[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
+            f[e["off"]:e["off"] + e["max"]] = b
+        drawn_by.append(({c for c in map(code_of, RAW.sub("", e["jp"])) if c} - {0x8140}, new_drawn))
+    # full fonts (JIS level 1 / 2: every pool code is in one): menus such as the memory-card screen draw from
+    # them by code, so each digraph overwrites its kanji in place (no Japanese text uses those codes)
+    for rel in ("DATS/ADV/FONT1.FPK", "DATS/ADV/FONT2.FPK"):
+        f = blob(rel)
+        n = int.from_bytes(f[:4], "little")
+        index = {int.from_bytes(f[4 + 2 * i:6 + 2 * i], "little"): 4 + 2 * n + 64 * i for i in range(n)}
+        for c, g in enc.glyph.items():
+            if c != 0x8140 and c in index:
+                f[index[c]:index[c] + 64] = g
+    if strings:
+        fpks(blob, enc, drawn_by)
+        open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
+
+    for rel, b in sorted(blobs.items()):
+        if b != open(os.path.join(TREE, rel), "rb").read():
+            dst = os.path.join(args.out, rel)
+            os.makedirs(os.path.dirname(dst), exist_ok=True)
+            open(dst, "wb").write(b)
+            written.append(rel)
+    print(f"{len(enc.map)} digraphs; {len(strings)} data strings; wrote {len(written)} files: {', '.join(written)}")
     return written
+
+
+def fpks(blob, enc, drawn_by):
+    """Table glyph packs (every standalone FPK but the full fonts): a pack that holds every glyph a changed string
+    drew gets the glyphs its new text draws, added (nothing dropped: runtime text such as the player's name draws
+    kanji from the same packs). docs/re/font.md."""
+    for rel in sorted(glob.glob("**/*.FPK", root_dir=TREE, recursive=True)):
+        rel = rel.replace(os.sep, "/")
+        if rel.startswith("DATS/DEBUG/") or rel.endswith(("FONT1.FPK", "FONT2.FPK")):
+            continue
+        old = font.fpk_parse(bytes(blob(rel)))
+        add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
+        if not add:
+            continue
+        glyphs = dict(old)
+        for c in add:
+            glyphs[c] = old.get(c) or enc.glyph[c]
+        blob(rel)[:] = font.fpk_build(glyphs)
+        print(f"  {rel}: {len(old)} -> {len(glyphs)} glyphs")
 
 
 if __name__ == "__main__":
