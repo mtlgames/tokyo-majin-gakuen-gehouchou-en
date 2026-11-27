@@ -1,0 +1,8 @@
+# Debug warp scene list (tools/debug/warp.lua). One line per entry: name kind args...
+#   adv BANK ID   ADV scene via New Game: bank 0 SC_S, 1 SC_Y, 2 SC_I; ID = the SC_* entry id (SC_S: episode*10+part)
+# Verified with a shot: ep01_1 (cold New Game), ep01_3, ep02_1, ep02_3. To do: list every SC_S/Y/I id (work/sclist.txt),
+# hub menu / town / battle / shop / save / config / ending entries (kinds still to add: docs/status.md).
+ep01_1 adv 0 11
+ep01_3 adv 0 13
+ep02_1 adv 0 21
+ep02_3 adv 0 23

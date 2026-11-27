@@ -6,7 +6,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Build:    `python -X utf8 build.py` -> `build/tmgg_en_disc{1,2,3}.cue/.bin` (checks the dump against `rom.sha1` first)
 - Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs it; `git config core.hooksPath tools/hooks` once per clone)
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/redux_getlocl.lua --smoke`
-- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/warp --script tools/lua/redux_getlocl.lua --script tools/debug/warp.lua --var "SCENE='<name>'" --frames 900 --sheet` (scenes: `tools/debug/scenes.txt`; never ask the user to play to a scene)
+- Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/warp --script tools/lua/redux_getlocl.lua --script tools/debug/warp.lua --var "SCENE='<name>'" --var "SCENES=[[<abs repo>/tools/debug/scenes.txt]]" --frames 4500 --sheet` (scenes: `tools/debug/scenes.txt`; ADV text advances with R1 (`--mash-key r1`); saves: `tools/debug/save.py`; notes `docs/re/debug.md`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py` (xdelta per .bin + verify; never publish without the user)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 

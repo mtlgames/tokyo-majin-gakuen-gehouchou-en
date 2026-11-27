@@ -2,24 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 2. Debug tool next (phase 1 recon done 2026-11-28). Last build: none.
+- **Phase:** 2. Debug tool in progress (ADV warp + save checksum done 2026-11-28). Last build: none.
 - **Done:**
-  - Step 0: rom.sha1 (3 .bin), pre-commit -> `tools/check.py`, guard hook, AGENTS.md, original disc 1 boots to the
-    title menu with `tools/routes/boot.txt` + `tools/lua/redux_getlocl.lua`. Discs unpacked to `work/disc{1,2,3}/tree`.
-  - Recon (`docs/re/`): SJIS everywhere; script grammar complete (all 14,827 segments tokenize, `tests/test_recon.py`);
-    every text site listed with its format (`text.md`): scripts (u16 offset tables), fixed-width table fields, MSCD
-    bytecode strings, EXE `.word` tables, overlay `lui/addiu` (overlay base 0x800ECBC8). All MFP flags decoded.
-    Files are loaded by path, so they can grow. Debug-menu fonts exist but their code is stripped (`debug.md`).
-  - Graphics survey (`docs/re/graphics.md`): every TIM in every file swept and codex-reviewed (`tools/gfx_review.py`);
-    rows for battle cards (CARD.MFP ~230), episode cards (GRP.MFP, EFCEAT 387-461), battle command menu and help
-    labels as images (EFCEAT 397-465), newspapers (NEWS_D 184), time/narration cards (BGPIC), opening keywords,
-    disc-swap screens, shop/area titles. Non-TIM image files and FMV listed for the tour.
-- **Next (phase 2):** debug tool. Debug-menu code is stripped (`docs/re/debug.md`), so build a Lua warp: find the
-  RAM scene id the ADV overlay (OV_ADV, base 0x800ECBC8) uses to pick an `SC_*.MFP` entry (watch the read of the
-  outer MFP table), set it from `tools/debug/warp.lua`, list scenes in `tools/debug/scenes.txt` (one per episode and
-  route, plus battle maps, shop, save screen, ending/credits), shot per entry; then `save.py` for memory-card edits.
+  - Step 0 and phase 1 (recon, graphics survey): see `docs/re/`.
+  - Phase 2 so far (`docs/re/debug.md`): game state `G` (0x801FEBA8), mode word and mode table, scene fields, file
+    read API (`tools/lua/trace_loads.lua`, `tools/lba.py`). `tools/debug/warp.lua` reaches any ADV scene by bank +
+    id from a cold boot (verified 11, 13, 21, 23 with shots). Memory card: `tools/debug/mcd.py` (blank card, list),
+    `tools/debug/save.py` (show / set episode / set u16 field, fixes the XOR+SUM checksum; `tests/test_debug.py`).
+    Game-written saves `work/saves/ep01_end.mcd`, `ep02_end.mcd` (gitignored; regenerate: warp to 13 / 23, mash R1
+    to the save prompt at mode 7, mash circle with `--sav work/saves/blank.mcd`).
+  - Input facts: R1 advances ADV text (circle does not); New Game = left+circle at the title; Continue = right,
+    circle, then circle on slot 1 and the file -> hub menu (予定入力/寄り道/記録/設定/次の話へ).
+- **Next (phase 2):**
+  1. Map the save fields that pick hub vs battle after load (edited ep5 save went into an SLG battle, mode 0):
+     diff more game-written saves (ep3+, one taken mid-episode); find the battle id (trace `BATTLE.MFP` /
+     `DAT/OV/OV_SLG.BIN` reads with `trace_loads.lua` in mode 0) so a `battle` warp kind can pick any map.
+  2. Add warp kinds: `save` (boot `--sav` an edited card, Continue, then a menu route) for hub, 予定入力, 寄り道 /
+     town (mode 4) and its shops, 記録 (save/load), 設定 (config), status/equipment screens; `mode` (New Game
+     redirect, `tools/lua/set_mode.lua`) for opening (25) and battle; ending/credits (scenes 324, 333 + mode after).
+  3. Fill `tools/debug/scenes.txt` with every SC_S/SC_Y/SC_I id (`work/sclist.txt` from `tools/scene.py`), check
+     SC_Y/SC_I ids load (bank 1/2 untested), then a one-command "regen all" that warps each entry in parallel,
+     asserts the scene RAM field, saves `work/states/<name>.sstate` and one shot each (the done-when proof).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the PCSX-Redux window not tested by hand (headless
   scripted input works). Default taken: single-kanji skill-effect bursts and mantras (EFCEAT) stay as decorative
   calligraphy, caption-like phrases get redrawn; background scenery signs stay. Owner can overrule.
 - **Scale note:** SC_S ~1.4M SJIS chars (99 scenes); SC_I/SC_Y ~65k each; many repeated segments (dedupe by TM).
+- **Graphics note:** the episode summary scroll (mode 9, after each episode) and the OP movie credits are text
+  shown as images: check they are in `docs/re/graphics.md`.
