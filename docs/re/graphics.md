@@ -64,3 +64,6 @@ Title menu `始めから`/`続きから` is font text in `DATY/OV/OV_OP.BIN`, no
 | Background route map | `BGPIC.MFP` | 636 | `小仏・駒木野・高尾山・横山・日野・府中…` | redraw (map labels) |
 | Background signs | `BGPIC.MFP` | 8, 158-159, 178, 194, 253, 255, 283-291, 320, 405, 418, 433-434, 556, 628, 779, 812, 856 | `花火師`, `泉岳寺`, `寺田屋`, `酒問屋 伏見屋`, `誠` banner, `真神學舎`… | keep (scenery; legible landmark names get a caption only if the script doesn't name them) |
 | Skill cutscene card | `DATY/COMP/SK_PIC.MFP` | 552 | `【嵐王】あの男が、希望を連れて来たか` | redraw |
+| Schedule / equip button help (found 2026-11-28, source TODO: not SJIS in EXE/overlays) | ? (vramfind from `docs/boxes/equip_list.png`) | ? | `○装備 □詳細 ×戻る`, `○実行 □詳細 △装備 ×戻る R1交換` (`work/qa/regen/sched_r1/warp.png`) | redraw |
+| New-item badges in the equip list (found 2026-11-28, source TODO) | ? | ? | `新`, `物` beside item names (`docs/boxes/equip_list.png`) | redraw |
+| Battle turn-order numerals (found 2026-11-28, source TODO) | ? | ? | `壱 弐 参 … 拾壱 拾弐` column on the right of the map (`docs/boxes/battle_unit.png`) | redraw or keep |

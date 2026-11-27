@@ -56,6 +56,10 @@ list in parallel (12 at a time: ADV ~1 s of wall time per entry; all 800 entries
   G+0x106 == 2. Poking 1 / 1-9 at a hub mode change gave hub or black screens: the sub-screens need their own
   arguments, so **shops are not reachable yet** (next: trace a town event that opens 如月骨董品店, or the `3A8D`
   writers in OV_ADV / OV_TALK, to learn the shop id field).
+- **Items** (2026-11-28): save 0x1BE0 = record count, records of 4 bytes from 0x140F (`save_layout.txt`); the hub
+  copies them into per-owner lists at `*(0x800E3D08)` +0x95A.. (counts +0x1AF4 shared, +0x1AF6 owned). `eq_test`
+  (card edit, 4 items) opens the equip list with items, square = item detail. `tools/ramgrep.py RAM.bin REGEX`
+  greps a RAM dump's disassembly (overlays included) for a field's readers/writers.
 - **Battles**: battle id = `B+0x125E` (save `0x135E`), `B = *(u32 *)0x800E3AB0 = 0x801FCDDC`; OV_SLG `0x800ED604`
   loads `DAT/MAP/BATTLE.MFP` entry id (502 entries, all load; 500 = ラーメン洞 joke map) and a MAP.MFP map. An
   ep1-end card with episode words 5..14 loads into the battle (mode 0); 2 / 4 go to the hub, 3 to the town.

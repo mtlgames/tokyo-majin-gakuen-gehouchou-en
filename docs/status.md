@@ -2,8 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 8 of 64 groups measured
-  (`boxes.py` 57 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (plain markers).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 15 of 64 groups measured
+  (`boxes.py` 50 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (sha1 disc1 b7c92dd0).
+- **Session 2026-11-28 d (shots `work/qa/m5d/`, play sessions `work/play/{eqt,eqo,sk,bt}`):**
+  - **Items reachable:** save 0x1BE0 = item record count, 4-byte records from 0x140F (owner, item, 2 more bytes;
+    `save_layout.txt`, `docs/re/debug.md` §Items). Entry `eq_test` (4 items) -> equip list, square = item detail.
+    A full stress card (every item id, many owners) is now a card edit: write records 0..N with byte 1 = item id.
+  - Measured: item.28 (22: detail lines stop at the stat icons), item.30 / skill.44 (tiny furigana: English blank,
+    decision D9), skill.22, skill.32, slps_033.shop, slps_033.label (equip tabs = 2x2 letters), battle.mscd.
+    **Rule used:** MSCD and EXE strings are written in place, so English is never wider than its own JP: one
+    in-game shot of the group's box proves it. Fields (`<family>.<max>`) can grow past their JP: need full fills.
+  - Fixed: table packs kept a kanji (坤) at a digraph code (`insert.py fpks`, test in `tests/test_insert.py`).
+  - item.28 still fails: 15 JP strings of 24-28 cells belong to other screens (shikigami readings, EQUIP.MFP@AC..
+    shop prompts): split them out in `tools/groups.py` (per-id override) and measure there.
+  - New graphics rows (`docs/re/graphics.md`, source TODO): schedule/equip button help, 新/物 badges, battle
+    turn-order numerals. `name_entry` warp now FAILs in regen (lands in talk mode, known): fix its route.
+  - Tools: `tools/ramgrep.py` (grep a RAM dump's disassembly), play.py from regen states works for menus:
+    `play.py work/play/X --rom build/tmgg_en_disc1.cue --sav CARD --state work/states/NAME.sstate --script
+    tools/lua/redux_getlocl.lua`.
 - **Session 2026-11-28 c (shots `work/qa/m5c/`):**
   - `slps_033.exe` split in `tools/groups.py` (`EXE_SPLIT`): `.battle` (measured), `.shop`, `.label`, `.numeral`,
     `.kanji`; 5 tty/debug strings (@176C @1808 @27A0 @35D0 @36C4) and OV_OP's 3 peripheral printfs now kind
@@ -89,7 +105,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  1. Measure the 56 UNMEASURED groups (see session c notes above for battle timing) in `docs/boxes.tsv` (build `--marker --fill`, warp with
+  0. Remaining UNMEASURED, by screen: battle (play.py from `b000`: circle x3 dismisses the help box; status /
+     shikigami / formation screens = stat_scr, siki_scr, houjin, battle.6, rei_enem, efcslg cut-ins); ADV
+     (efcadv intro cards, advsys name plates, scroll, scene_list); name entry (name.*, ov_adv.exe); talk tabs
+     (ov_talk.exe); ov_mem / ov_disc; equip tabs R2 + accessories (item.15/16, item.4/6); OV_DTL gap (shop, haiku =
+     skill.10/14, notes = plan_dat/quote, compose = comp.*, item.25/26, shop.misc, news_num, ov_dtl.exe);
+     glyph tables slps_033.kanji / numeral (decide: lookup tables, not lines).
+  1. Measure the UNMEASURED groups (see session c notes above for battle timing) in `docs/boxes.tsv` (build `--marker --fill`, warp with
      `tools/debug/shot.py NAME --land 5600` for save-kind entries: they land ~f4100 and draw ~f5000; copy the
      proof shot to `docs/boxes/`, set wrap/line_max/shot/note). Reachable now: caption (any scene with `{fi}`),
      scroll (episode summary, SC_S/303/26/0), battle.mscd / rei_enem.mscd / efcslg.mscd (b000.. battles, first

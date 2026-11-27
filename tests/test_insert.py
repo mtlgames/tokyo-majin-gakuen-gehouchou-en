@@ -51,5 +51,9 @@ def test_insert_identity_and_marker(tmp_path):
     e = {"jp": "(ほのお)　【場所】"}
     assert insert.data_marker(e, "#00001") == "[28]#00001[29]　【The 】"
     # the full marker build stays inside the (guessed) buffers and the data fields: insert asserts them
-    written = insert.main([str(tmp_path / "m"), "--marker"])
+    written = insert.main([str(tmp_path / "m"), "--marker", "--fill"])  # --fill: every field at full width
     assert {"DATS/ADV/SC_S.MFP", "DATS/ADV/ADVSYS.MFP", "SLPS_033.30", "DAT/FONT/ALL_ITEM.FPK"} <= set(written)
+    # a pack that already had a kanji at a digraph code draws the digraph (坤 0x8DA3 in SK_FONT showed as kanji)
+    old = font.fpk_parse((TREE / "DATY/FONT/SK_FONT.FPK").read_bytes())
+    new = font.fpk_parse((tmp_path / "m/DATY/FONT/SK_FONT.FPK").read_bytes())
+    assert any(new[c] != old[c] for c in old), "digraph codes kept the pack's kanji glyphs"

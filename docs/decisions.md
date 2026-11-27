@@ -13,4 +13,5 @@ decision replaces one, mark the old one "replaced by D<n>" instead of deleting i
 | D5 | 2026-11-15 | Graphics text left in Japanese | none (default), list | Translate all graphics text (titles, menus, banners, cards); keep the Japanese logo only if no official English version exists. |
 | D6 | 2026-11-15 | Specs and plans | need approval, pre-approved | Pre-approved: keep going through checkpoints, report at the end. |
 | D7 | 2026-11-15 | Existing saves / memory cards | use user's, none | None provided; build the debug tool as usual. |
+| D9 | 2026-11-28 | Furigana reading fields (item.30, skill.44: tiny bar above a name) | blank, romanized name | Default taken (pre-approved run): blank (all `　`): tiny digraphs are unreadable and the English name needs no reading. Full-size "(reading)" lines under names (battle/status MSCD) are the translator's call per screen. |
 | D8 | 2026-11-15 | Publishing | agent publishes, owner publishes | Never `gh release create`, never change repo visibility; run ends at a built and verified release zip. Push to main is allowed. |

@@ -2,7 +2,7 @@
 advsys.4	none	4		UNMEASURED: JP max 4 cells
 advsys.misc	none	18		UNMEASURED: JP max 18 cells
 battle.6	none	6		UNMEASURED: JP max 6 cells
-battle.mscd	none	40		UNMEASURED: JP max 40 cells
+battle.mscd	none	40	docs/boxes/battle_unit.png	MSCD, in place: each English string <= its own JP bytes = the JP's pixel width. Seen: terrain name bottom-right (#42045 地べた, full width), unit panel name top-right (4 letters drawn). Names + "(reading)" lines of enemy/skill panels not seen yet
 caption	none	24	docs/boxes/caption.png	VERTICAL at the top-right, one digraph cell (2 letters) per 16 px row: ruler (--qa SC_I/1610/0/0, i1610 f3900) shows 12 full rows above the dialogue wait cursor, row 13 under it, row 14 cut at the screen bottom; 24 letters, = JP max (12 kanji). English reads "Na/ch/i" vertically: consider horizontal captions (engine) before phase 6
 comp.14	none	14		UNMEASURED: JP max 14 cells
 comp.20	none	20		UNMEASURED: JP max 20 cells
@@ -13,13 +13,13 @@ dialogue	stored	36	docs/boxes/dialogue.png	ADV window: 19 cells to the screen ed
 efcadv.mscd	none	36		UNMEASURED: JP max 36 cells
 efcslg.mscd	none	68		UNMEASURED: JP max 68 cells
 houjin.mscd	none	40		UNMEASURED: JP max 40 cells
-item.14	none	14	docs/boxes/sched_fill.png	schedule screen equipped weapon (#20392, full 14-letter fill): last 2 letters touch the key-help icon, as 7-glyph JP names do
+item.14	none	14	docs/boxes/sched_fill.png	schedule screen equipped weapon (#28389 = DATY/SHOP/WEAPON.MFP 春日甲, full 14-letter fill; the Spleen 0 reads as 8 unzoomed, an earlier note said #20392); equip list rows (docs/boxes/equip_list.png #28412) also 14: last 2 letters touch the key-help icon, as 7-glyph JP names do
 item.15	none	15		UNMEASURED: JP max 15 cells
 item.16	none	14		UNMEASURED: JP max 14 cells
 item.25	none	13		UNMEASURED: JP max 13 cells
 item.26	none	24		UNMEASURED: JP max 24 cells
-item.28	none	28		UNMEASURED: JP max 28 cells
-item.30	none	30		UNMEASURED: JP max 30 cells
+item.28	none	22	docs/boxes/item_detail.png	item detail (equip list, square; eq_test card): description lines start x=86, the stat icons at x=262 = 22 letters (fill #28414..16 runs under the icons from letter 23); JP lines stop at 11 kanji. 15 JP strings run 24-28 (shikigami readings OMIT_SK, shop prompts EQUIP.MFP@AC.., E_ALL@55B2 reading): other screens, split them out of item.28 in tools/groups.py and measure there
+item.30	none	30	docs/boxes/item_detail.png	the item's reading "(…)": tiny furigana above the name in the item detail (fill = a white bar). English: leave blank (all 　), decision in docs/decisions.md
 item.4	none	4		UNMEASURED: JP max 4 cells
 item.6	none	6		UNMEASURED: JP max 6 cells
 item.misc	none	32		UNMEASURED: JP max 32 cells
@@ -48,18 +48,18 @@ siki_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 skill.10	none	10		UNMEASURED: JP max 10 cells
 skill.14	none	14		UNMEASURED: JP max 14 cells
 skill.18	none	18		UNMEASURED: JP max 18 cells
-skill.22	none	22		UNMEASURED: JP max 22 cells
+skill.22	none	22	docs/boxes/skill_list.png	skill list (schedule square, sched_square_open): full 22-letter fill #14884 ends before the stat icons
 skill.28	none	28		UNMEASURED: JP max 28 cells
-skill.32	none	32		UNMEASURED: JP max 32 cells
+skill.32	none	32	docs/boxes/skill_detail.png	skill detail (skill list, square): 3 description lines #14886..88, full 32-letter fills inside the frame (shot predates the pack fix: last cell drew 坤, see docs/re/font.md)
 skill.36	none	36		UNMEASURED: JP max 36 cells
 skill.4	none	4		UNMEASURED: JP max 4 cells
-skill.44	none	44		UNMEASURED: JP max 44 cells
+skill.44	none	44	docs/boxes/skill_detail.png	skill readings (#14885 しょうだ): tiny furigana bar above the name in skill list and detail. English: leave blank, as item.30
 skill.6	none	6		UNMEASURED: JP max 6 cells
 skill.8	none	8		UNMEASURED: JP max 8 cells
 skill.misc	none	106		UNMEASURED: JP max 106 cells
 slps_033.battle	none	34	docs/boxes/battle_help.png	battle help/confirm box (b000 first-battle help #56981-#56984, full fills): auto-sized and centred, lines drawn one per string; budget = each string's bytes
 slps_033.kanji	none	50		UNMEASURED: JP max 50 cells (one kanji pool, 命生健大勇..: likely the random shikigami-name parts; check where it draws)
-slps_033.label	none	6		UNMEASURED: JP max 6 cells. Battle command plaques (docs/boxes/battle_cmd.png, b000 f5600) draw 4 letters edge to edge = 2 kanji: 3-kanji labels (方陣技) and shop/party labels still to see
+slps_033.label	none	6	docs/boxes/battle_cmd.png	EXE, in place (<= each JP's own width). Battle command plaques draw 4 letters edge to edge = 2 kanji; equip tabs (docs/boxes/equip_list.png, 武器 装壱 装弐 大神) draw 2 cells stacked = 2 rows of 2 letters: English 4 letters split 2+2 (e.g. "Arms"). 3-kanji labels (方陣技) and shop/party labels still to see
 slps_033.numeral	none	20		UNMEASURED: JP max 20 cells (壱..拾 numeral glyph table: counts/dates; maybe digits-only, check)
-slps_033.shop	none	36		UNMEASURED: JP max 36 cells (shop, compose, 霊場 dungeon, fukubukuro: needs the OV_DTL debug-tool gap)
+slps_033.shop	none	36	docs/boxes/equip_list.png	EXE, in place (<= each JP's own width). Equip header bar (#57091 装備できるものがありません, full 26-letter fill) centred in the red bar with room to spare. Shop, compose, 霊場, fukubukuro lines need the OV_DTL debug-tool gap to see
 stat_scr.mscd	none	46		UNMEASURED: JP max 46 cells

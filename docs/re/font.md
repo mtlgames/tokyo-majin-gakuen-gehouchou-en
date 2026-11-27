@@ -37,7 +37,9 @@ sectors (white blocks, then a hang). insert.py rewrites them. Other sector-align
 where they are, padding to `max` with `　` if the Japanese was `　`-padded, else NUL. All byte-identical copies
 (`files`) get it. Marker tags are `#NNNNN` (5 digits: few digraphs), id map `work/marker_ids.tsv`; a marker tag
 on screen also tells which copy of a table the screen reads (the equip weapon name comes from
-`DATY/SHOP/ACCESARY.MFP`, not `DAT/ITEM/WEAPON.MTP`).
+`DATY/SHOP/WEAPON.MFP`, not `DAT/ITEM/WEAPON.MTP`; zoom x3 before reading a tag: the Spleen `0` looks like `8`).
+A digraph code can be a kanji some pack already holds (the pool skips kana-less fields: 坤 0x8DA3 in SK_FONT):
+insert.py gives that pack the digraph glyph (before the fix the skill detail's last cell drew 坤).
 
 Fonts the screens draw from (marker build shows English in each):
 - **FONT1.FPK / FONT2.FPK** = JIS level 1 / level 2 full fonts (3569 + 3387 glyphs, every pool code is in one):

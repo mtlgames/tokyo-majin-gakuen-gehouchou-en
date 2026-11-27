@@ -309,8 +309,8 @@ def fpks(blob, enc, drawn_by):
         if not add:
             continue
         glyphs = dict(old)
-        for c in add:
-            glyphs[c] = old.get(c) or enc.glyph[c]
+        for c in add:  # a digraph code wins over the pack's kanji there (pool skips kana-less fields: 坤 in SK_FONT)
+            glyphs[c] = enc.glyph[c] if c in enc.glyph else old[c]
         blob(rel)[:] = font.fpk_build(glyphs)
         print(f"  {rel}: {len(old)} -> {len(glyphs)} glyphs")
 
