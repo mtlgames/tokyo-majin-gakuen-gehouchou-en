@@ -2,9 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 3. Identity build next (phase 2 debug tool done 2026-11-28, gaps below). Last build: none.
+- **Phase:** 4. Extract next (phase 3 identity build done 2026-11-28). Last build: 2026-11-28, unedited repack,
+  sha1 = originals (disc1 df3648f9..., disc2 13d234ed..., disc3 6fd39a1a...), smoke ok.
 - **Done:**
   - Step 0 and phase 1 (recon, graphics survey): see `docs/re/`.
+  - Phase 3: `build.py` unpacks each disc once (dumpsxiso -> `work/disc<N>/tree` + `layout.xml`) and repacks
+    with mkpsxiso 2.30 into `build/`. `build.py --identity` repacks unedited into `work/identity/`, checks SHA-1
+    against `rom.sha1`, deletes the images; `tests/test_identity.py` runs it (~8 s, skips without rom/): all 3
+    discs byte-identical. build.py packs the pristine tree directly: once files get edited it needs a staging
+    copy (don't write edits into `work/disc<N>/tree`).
   - Phase 2 (`docs/re/debug.md`, `tools/debug/`): `warp.lua` kinds adv / mode / save with route=, until=,
     setmode=, card=, disc= options; `scenes.txt` has 799 entries: hub menu and its screens (予定入力 tabs,
     equipment, save, load, config, next episode, locked 寄り道), town (mode 4), OP movie, name entry, ep-1 end
@@ -23,8 +29,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (stress save) with items, many party members and money, then shop / item-detail entries.
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
-- **Next (phase 3):** identity build: unpack (dumpsxiso trees exist in `work/disc{1,2,3}`) and repack each disc
-  with mkpsxiso with no edits; test that each rebuilt .bin is byte-identical to the original.
+- **Next (phase 4):** extract the script (SC_S / SC_Y / SC_I MFP segments, menus, items: grammar and text-site
+  census in `docs/re/`) to `script/` JSON with `tools/tbl.py`; roundtrip test: re-encoding every string gives the
+  original bytes, and text ranges are fully covered.
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the PCSX-Redux window not tested by hand (headless
   scripted input works). Default taken: single-kanji skill-effect bursts and mantras (EFCEAT) stay as decorative
