@@ -33,6 +33,13 @@ FAMILY = {
 EXE_SPLIT = {
     "slps_033": ((0xD3A28, "label"), (0xC5528, "numeral"), (0x2B7C, "shop"), (0xA9C, "battle"), (0, "kanji")),
 }
+# character-picker pages, not lines (decision D10: they stay Japanese): name entry kana/kanji/英数 grid rows
+PICKER = {"DATS/ADV/NAME.MFP": (0x34, 0x43BB)}
+
+
+def picker(i):
+    lo, hi = PICKER.get(i.split("@")[0], (1, 0))
+    return lo <= int(i.split("@")[1].split("#")[0], 16) <= hi
 
 
 def family(i):
@@ -66,7 +73,7 @@ def rows():
         for e in d["entries"]:
             for k, (group, jp) in enumerate(scene_rows(e)):
                 out.append((e["id"] + (f"#{k}" if k else ""), group, jp, e["en"]))
-    data = [e for d in load_docs("data/*.json") for e in d["entries"] if e["kind"] != "noise"]
+    data = [e for d in load_docs("data/*.json") for e in d["entries"] if e["kind"] != "noise" and not picker(e["id"])]
     width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
     for e in data:
         fam = family(e["id"])

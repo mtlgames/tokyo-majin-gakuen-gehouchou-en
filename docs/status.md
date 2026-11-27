@@ -2,8 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 15 of 64 groups measured
-  (`boxes.py` 50 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (sha1 disc1 b7c92dd0).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 17 of 63 groups measured
+  (`boxes.py` 47 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (sha1 disc1 b7c92dd0).
+- **Session 2026-11-28 e (shots `work/qa/m5e/`, play sessions `work/play/{b1,ne}`):**
+  - **Name entry reached:** warp `s11` + mash R1 every 30 to f17000 = name screen; state
+    `work/states/name_screen.sstate` (gitignored; regenerate with that emu.py run, `--state-out`). play.py from it:
+    circle = grid; start,left,circle = confirm; R1 x~60 -> nickname, then {op} birthplace (circle = province list),
+    then birthday/四大 tabs. Measured ov_adv.exe (`docs/boxes/name_entry.png`) and name.4 (provinces,
+    `name_province.png`: 7 letters per column, but field max 4 bytes in 8-byte slots: widen in extract).
+  - D10: picker grid rows (`NAME.MFP@34-@43BB`) stay JP, out of the gate (`tools/groups.py` PICKER).
+  - **Open bug (font):** on the name-entry screens the digraph for `#0` draws as 絢 and some marker letters as
+    button icons: this screen's font/glyph pack lacks digraphs (and the codes collide with its icon glyphs). Same
+    `#0` -> 絢 in ADV when the player name (marker) is inserted. Fix in insert.py packs before phase 7.
+  - Battle (b1 from fresh `b000` regen state): help box x3 circle, then move prompt, facing prompt, command plaques
+    (技 + 3x `#571`), 技 list = battle.mscd skill name box (fits). Triangle/square/start on the map did nothing:
+    the unit status / shikigami / formation screens (stat_scr, siki_scr, houjin MSCD) are not in battle via those
+    keys; look for them in the hub (予定入力 square/R1 screens) or the plaques' other entries.
+  - `sched_tab2/3/4`, `sched_r1` regen entries all show the plain schedule screen at f5600 on this build (tab
+    presses not taken): fix their routes (longer wait before r2) before using them for measuring.
+  - name.misc now holds only 道天地王 (@48A0); the 四大 value on the birthday screen draws 道 in JP even in the
+    marker build, so it comes from somewhere else (OV_ADV?): find it.
+  - slps_033.kanji (@85C, 25 stat kanji, read at 0x80015D6C in a stat-compare loop: a generated 2-kanji name) and
+    slps_033.numeral (@C5528, no code refs): lookup tables, not lines; both were markered and neither changed any
+    screen seen so far (unit panel 大 and the turn-order column 壱..拾弐 are other sources/graphics). Needs code work
+    (word table) if they show anywhere: find the reader with a watch.lua read probe.
 - **Session 2026-11-28 d (shots `work/qa/m5d/`, play sessions `work/play/{eqt,eqo,sk,bt}`):**
   - **Items reachable:** save 0x1BE0 = item record count, 4-byte records from 0x140F (owner, item, 2 more bytes;
     `save_layout.txt`, `docs/re/debug.md` §Items). Entry `eq_test` (4 items) -> equip list, square = item detail.
