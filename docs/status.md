@@ -2,8 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate framework in, 57 of 60 groups
-  still unmeasured. Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (smoke ok).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate framework in, 56 of 60 groups
+  still unmeasured. Last build: 2026-11-28 `python -X utf8 build.py --marker --fill --qa SC_I/1610/0/0=<caption
+  ruler>` (caption ruler in i1610; rebuild without --qa for plain markers).
+- **Measuring notes (session 2026-11-28 b, shots in `work/qa/m5b/`):**
+  - `tools/tag.py 42048 ..` maps a `#NNNNN` seen in a shot to id/group/JP; `tools/tag.py --group G` lists a
+    group's tags. Data strings are written in place, so a data group's budget is capped by each string's bytes:
+    measuring = the `--fill` marker of its longest string draws inside its box (the EXE/MSCD boxes seen so far
+    auto-size and centre).
+  - caption measured (vertical, see boxes.tsv). Battle b000 title/help box (f6200) = **slps_033.exe** @F64-@FAC
+    (centred, auto-sized), not battle.mscd; `#42048` bottom-right is battle.mscd @A42 (terrain name + AP).
+  - `slps_033.exe` (244 strings, JP max 67) mixes screens: split it in `tools/groups.py` by address range before
+    measuring: @85C-@1548 battle (menus, help, confirm, skill-trigger lines, config labels), @176C/@1808/@27A0
+    debug/font tables (noise), @2B7C-@3954 shop/compose/dungeon (霊場)/fukubukuro, @C5528 numerals, @D3A28-@D411C
+    short labels (menus, party names, shop commands). Same for ov_slg (写せ身 prompts), ov_dtl (shop/haiku),
+    ov_adv (name entry labels + 感情入力 bar), ov_op (title menu @38/@44; @B0-@108 tty peripheral warnings =
+    noise), ov_mem (save menu), ov_disc (disc swap prompt), ov_talk (talk-mode character tabs).
+  - Talk mode (`name_entry` warp lands in it at f29790, not the name screen; shot f30200): L1/R1 tab bar of
+    4-cell names truncating their tags, red tab row, auto-sized bubble at the bottom. The `#` glyph draws as `⊆`
+    in those tabs (table glyph pack maps `#` wrongly): check before measuring.
+  - `scroll` = episode-end credits (SC_S/x3/NN/0 pages): from a warp, s23 reached only segment 10 of 55 in
+    4200 frames mashing R1 every 60. Needs a warp `seg=` option (start a scene at a segment) or a faster mash.
 - **Done:**
   - Phase 5 data markers (`docs/re/font.md` §Data strings): insert.py writes every `script/data/` string in place
     (ASCII/record bytes, 【】, `　` kept; byte copies all written), tags `#NNNNN` -> `work/marker_ids.tsv`;
@@ -55,7 +74,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  1. Measure the 57 UNMEASURED groups in `docs/boxes.tsv` (build `--marker --fill`, warp with
+  1. Measure the 56 UNMEASURED groups in `docs/boxes.tsv` (build `--marker --fill`, warp with
      `tools/debug/shot.py NAME --land 5600` for save-kind entries: they land ~f4100 and draw ~f5000; copy the
      proof shot to `docs/boxes/`, set wrap/line_max/shot/note). Reachable now: caption (any scene with `{fi}`),
      scroll (episode summary, SC_S/303/26/0), battle.mscd / rei_enem.mscd / efcslg.mscd (b000.. battles, first
