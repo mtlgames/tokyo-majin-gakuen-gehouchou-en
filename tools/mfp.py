@@ -40,6 +40,37 @@ def parse(data):
     return flag, out
 
 
+def build(flag, blobs, ids=None, tail=b""):
+    """Inverse of parse for the packed layouts (low nibble 1 and 5): entries zero-padded to the alignment.
+    `tail` = bytes after the last entry (original files may end padded)."""
+    low = flag & 0x0F
+    a = 0x800 if flag & 0x80 else ALIGN.get(low, 4)
+    n = len(blobs)
+    if low == 5:
+        head = struct.pack("<BBH", 0x4D, flag, n) + b"".join(struct.pack("<II", len(b), i) for b, i in zip(blobs, ids))
+    elif low == 1:
+        head = struct.pack("<BBH", 0x4D, flag, n) + b"".join(struct.pack("<I", len(b)) for b in blobs)
+    else:
+        raise ValueError(f"build: flag {flag:#x} not supported")
+    out = bytearray(head)
+    if a == 0x800:
+        out += b"/" * ((-len(out)) % a)  # sector-aligned files pad the header with '/', entries with NUL
+    for b in blobs:
+        out += b"\0" * ((-len(out)) % a) + b
+    return bytes(out) + tail
+
+
+def rebuild(data, replace):
+    """data with entries replaced ({index: bytes}); keeps the original tail padding."""
+    flag, entries = parse(data)
+    blobs = [replace.get(k, data[o:o + s]) for k, (_, o, s) in enumerate(entries)]
+    out = build(flag, blobs, [i for i, _, _ in entries])
+    if flag & 0x80:  # sector-aligned files end NUL-padded to a whole sector
+        return out + b"\0" * ((-len(out)) % 0x800)
+    end = entries[-1][1] + entries[-1][2]
+    return out + data[end:]
+
+
 if __name__ == "__main__":
     data = open(sys.argv[1], "rb").read()
     flag, entries = parse(data)

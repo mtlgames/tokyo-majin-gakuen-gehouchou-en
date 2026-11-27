@@ -5,5 +5,4 @@ per file; a font with no known licence doesn't go into a release.
 
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
-| <fonts/vwf_8px.png> | <drawn for this project> | <MIT, same as repo> | yes | <dialogue VWF> | <-> |
-| <fonts/Title.ttf> | <url, v1.2> | <OFL 1.1> | <yes, as rendered glyphs> | <typeset.py title cards> | <-> |
+| fonts/spleen-8x16.bdf | https://github.com/fcambus/spleen 2.1.0 | BSD-2-Clause (`fonts/spleen-LICENSE`) | yes, as rendered glyphs; licence text goes in the release README | all English text (digraph cells, `tools/font.py`) | column 7 cleared on `T` and `*`; `…` and `—` drawn |
