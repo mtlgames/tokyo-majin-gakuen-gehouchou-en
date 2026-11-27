@@ -1,0 +1,86 @@
+"""Text groups for the width gate: every string with the box it lands in (`boxes.py`, references/pipeline.md).
+
+    python -X utf8 tools/groups.py [OUT.tsv]      writes work/text.tsv: id, group, jp, en (lines joined by \\n)
+
+Scenes: `dialogue` (the ADV window, stored {r} breaks), `caption` ({fi}..{fo} location captions), `scene_list`
+(the [00]-separated lists after {_}), and the long pages that break by themselves (`scroll`: no {r} in 100+ chars).
+Data: fields `<family>.<max>` (one record layout = one family; copies share it), MSCD `<file>.mscd`, EXE/overlay
+strings `<file>.exe`.
+"""
+import json
+import os
+import re
+import sys
+from collections import Counter
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+from insert import load_docs, RAW  # noqa: E402
+
+REPO = os.path.join(HERE, "..")
+RUBY = re.compile(r"\{\(\}.*?\{\)\}")
+CAPTION = re.compile(r"\{fi\}(.*?)\{fo[^}]*\}")
+CMD = re.compile(r"\{(?!r\})[^{}]*\}")
+# record layouts shared by several files (docs/re/text.md families)
+FAMILY = {
+    "item": ("DAT/ITEM/", "DATY/SHOP/E_ALL", "DATY/SHOP/WEAPON", "DATY/SHOP/ACCESARY", "DATY/SHOP/EQUIP.",
+             "DATY/FIVE_BG/HEN_DAT", "DATY/SHOP/COMPOSE", "DATY/SHOP/SHOP_OT", "DATY/SHOP/SIKI", "DATY/COMP/OMIT_SK"),
+    "skill": ("DATY/FONT/", "DATY/FIVE_BG/SKILL", "DATY/SHOP/EQUIP2", "DATY/SHOP/Y_HEN"),
+    "quote": ("DATY/FIVE_BG/WIN",),
+}
+
+
+def family(i):
+    path = i.split("@")[0]
+    for name, prefixes in FAMILY.items():
+        if path.startswith(prefixes):
+            return name
+    return os.path.splitext(path.split("/")[-1])[0].lower()
+
+
+def scene_rows(e):
+    """One page -> [(group, jp lines)]."""
+    head, _, tail = e["jp"].partition("{_}")
+    head = RUBY.sub("", head)
+    rows = [("caption", c) for c in CAPTION.findall(head)]
+    text = CMD.sub("", CAPTION.sub("", head))
+    if text.strip("{r}"):
+        plain = text.replace("{r}", "")
+        group = "scroll" if len(plain) >= 100 and "{r}" not in text else "dialogue"
+        rows.append((group, "\\n".join(x for x in text.split("{r}") if x)))
+    if tail:
+        items = [x for x in RAW.sub("\n", CMD.sub("", tail)).split("\n") if x.strip("　")]
+        if items:
+            rows.append(("scene_list", "\\n".join(items)))
+    return rows
+
+
+def rows():
+    out = []
+    for d in load_docs("scenes/*/*.json"):
+        for e in d["entries"]:
+            for k, (group, jp) in enumerate(scene_rows(e)):
+                out.append((e["id"] + (f"#{k}" if k else ""), group, jp, e["en"]))
+    data = [e for d in load_docs("data/*.json") for e in d["entries"] if e["kind"] != "noise"]
+    width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
+    for e in data:
+        fam = family(e["id"])
+        if e["kind"] == "field":  # a width shared by 20+ fields is one box (a column); rarer widths share .misc
+            group = f"{fam}.{e['max']}" if width[fam, e["max"]] >= 20 else f"{fam}.misc"
+        else:
+            group = f"{fam}.{e['kind']}"
+        out.append((e["id"], group, e["jp"].rstrip("　"), e["en"]))  # `　` padding is not drawn text
+    return out
+
+
+def main():
+    path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, "work", "text.tsv")
+    with open(path, "w", encoding="utf-8", newline="\n") as f:
+        for r in rows():
+            assert not any("\t" in c or "\n" in c for c in r), r[0]
+            f.write("\t".join(r) + "\n")
+    print(path)
+
+
+if __name__ == "__main__":
+    main()

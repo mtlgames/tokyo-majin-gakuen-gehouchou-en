@@ -77,6 +77,7 @@ def main():
     ap.add_argument("--marker", nargs="*", metavar="PREFIX",
                     help="untranslated text becomes <id> markers (phase 5); PREFIXes limit it to those ids")
     ap.add_argument("--qa", action="append", default=[], help="ID=TEXT: override one page's English")
+    ap.add_argument("--fill", action="store_true", help="with --marker: data markers fill whole fields (width gate)")
     args = ap.parse_args()
     check_rom.check()
     bad = 0
@@ -85,7 +86,7 @@ def main():
         d = unpack(n, bin_path)
         if n == 1 and not args.identity:  # data files are identical on all discs: insert once, from disc 1's tree
             out_dir = ROOT / "work/patch"
-            argv = [str(out_dir)] + [f"--qa={q}" for q in args.qa] + (["--marker", *args.marker] if args.marker is not None else [])
+            argv = [str(out_dir)] + [f"--qa={q}" for q in args.qa] + (["--marker", *args.marker] if args.marker is not None else []) + (["--fill"] if args.fill else [])
             patched = {rel: out_dir / rel for rel in insert.main(argv)}
         # the unpacked tree stays pristine: patched files live in work/patch and the build layout points at them
         out = ROOT / (f"work/identity/disc{n}.bin" if args.identity else f"build/tmgg_en_disc{n}.bin")

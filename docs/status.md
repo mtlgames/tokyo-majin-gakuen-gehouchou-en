@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Engine spike done, marker build in progress (scenes done; data/MSCD/EXE next). Last build:
-  2026-11-28 `python -X utf8 build.py --marker` (scene markers only), s21 warp renders `<S/21/0/1> The quick..`.
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate framework in, 57 of 60 groups
+  still unmeasured. Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (smoke ok).
 - **Done:**
+  - Phase 5 data markers (`docs/re/font.md` §Data strings): insert.py writes every `script/data/` string in place
+    (ASCII/record bytes, 【】, `　` kept; byte copies all written), tags `#NNNNN` -> `work/marker_ids.tsv`;
+    `--fill` also fills the `　` padding (box measuring). Digraphs overwrite their kanji in FONT1/FONT2 (load/save
+    menus draw from them) and are added to every table pack (`*/FONT/*.FPK`) that holds a changed string's glyphs
+    (never drop glyphs: runtime player name). build.py maps the patched EXE to SLPS_033.3{0,1,2} per disc.
+    Seen in-game with English markers: title menu, load/save screens, config, schedule (command tiles = EXE,
+    equipped weapon = `DATY/SHOP/ACCESARY.MFP`), battle help box, name entry; town signs are graphics.
+  - Width gate: `tools/groups.py` -> `work/text.tsv` (id, group, jp, en; 60 groups: scene dialogue/caption/
+    scroll/scene_list, field `<family>.<width>` (20+ fields) or `.misc`, `<file>.mscd`, `<file>.exe`).
+    `docs/boxes.tsv` + shots in `docs/boxes/`: measured dialogue (36, stored), item.14 (14), saveload.misc (36).
+    `boxes.py work/text.tsv docs/boxes.tsv` exits 1 on the 57 unmeasured rows (marked UNMEASURED).
   - Phase 5 so far (`docs/re/font.md`): **font = digraph glyphs** (two Spleen 8x16 letters per 16x16 cell, codes
     from unused kanji, `tools/font.py`), proven in-game. `tools/insert.py` (called by build.py; patched files go to
     `work/patch/`, build layout points mkpsxiso at them, tree stays pristine) rebuilds SC_S/SC_I/SC_Y scenes
@@ -44,17 +55,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  1. Markers for `script/data/` in insert.py: `field` in place (digraphs, 1 byte/letter, pad with the field's
-     own `　`/NUL like the original, write only string bytes), `mscd` within `len` slot, `exe` within `max`. Each
-     table family has its own glyph pack to regenerate (`DAT/FONT/ALL_ITEM.FPK`, `DATY/FONT/*.FPK`; text.md);
-     find which font the EXE/overlay menus draw from (FONT1/FONT2 full fonts? or scene subset: the ADV overlay
-     strings like the emotion menu use the scene subset, kept as "extras" now). Check FONT1/2 lookup is by
-     search, not by index formula, before putting digraph codes in them.
-  2. Boot the full marker build; tour hub/menus/battles (regen entries via `shot.py`); mark non-text `noise`.
-  3. Text groups + `docs/boxes.tsv` + `boxes.py` exit 0. Dialogue: 18 glyphs/line in JP = 36 letters, 19 cells
-     visible, wait cursor ~cell 18 (font.md). Outliers to measure as their own groups: ~30 lines of 19-26 glyphs
-     (e.g. SC_S/13/0/69, 123/50/77, 111/0/0), ~40 pages of 444-496 chars with no `{r}` (episode summary scroll?
-     e.g. SC_S/303/26/0: self-wrapping box), SC_S/332/498/0 (3,108 chars: staff roll), SC_S/11/159/27 (150).
+  1. Measure the 57 UNMEASURED groups in `docs/boxes.tsv` (build `--marker --fill`, warp with
+     `tools/debug/shot.py NAME --land 5600` for save-kind entries: they land ~f4100 and draw ~f5000; copy the
+     proof shot to `docs/boxes/`, set wrap/line_max/shot/note). Reachable now: caption (any scene with `{fi}`),
+     scroll (episode summary, SC_S/303/26/0), battle.mscd / rei_enem.mscd / efcslg.mscd (b000.. battles, first
+     battle tutorial), efcadv.mscd (chapter title cards: scene starts), ov_op/ov_mem/ov_adv/slps_033 exe (title,
+     load, name entry, schedule, config, battle). Groups mixing boxes (`*.exe`, `.misc`) may need splitting in
+     `tools/groups.py` (e.g. `ov_op.exe` holds the 8-byte title menu and 55-byte tty warnings that are never
+     drawn: mark tty/debug strings `noise`). Needs the debug-tool gap first: shops, item/skill detail, compose,
+     haiku (OV_DTL) for item.*, skill.*, comp.*, quote.*, plan_dat.*, news_num, shop.misc.
+  2. Mark non-text `noise` found in the tour (strings that never show; tty printf strings ending `[0A]`).
+  3. Data English convention for phase 6: a field's jp may start with an ASCII record byte the scan grew over
+     (`"美弥`): its `en` must keep it as `[22]` (data_marker does this for markers). Make the batch check enforce it.
   4. Glyph torture line (`--qa` a page with all of `font.CHARSET`), player-name inserts (`pm`/`pn`) and the
      name-entry font (`NAME.MFP` entry 5) for English names: odd-length names leave a half-cell gap.
   5. Measure real buffers (scene script/subset/whole-scene caps in insert.py are the largest originals).

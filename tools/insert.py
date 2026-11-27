@@ -67,11 +67,13 @@ def marker(e):
 DATA_RUN = re.compile(r"【|】|[Ψσ　]|\[[0-9A-Fa-f]{2}\]|[\x20-\x7e]|[^\x20-\x7e【】Ψσ　\[]+")
 
 
-def data_marker(e, tag):
+def data_marker(e, tag, fill=False):
     """Japanese data string -> marker in place: every SJIS run becomes letters at its byte width, the first run
-    starting with `tag`; 【】Ψσ, `　`, raw bytes and ASCII (often a record byte the scan grew over) stay as bytes."""
+    starting with `tag`; 【】Ψσ, `　`, raw bytes and ASCII (often a record byte the scan grew over) stay as bytes.
+    fill: `　` padding becomes letters too, so a shot shows whether the whole field fits its box (width gate)."""
     out, first = [], True
-    for m in DATA_RUN.finditer(e["jp"]):
+    jp = re.sub("　+", lambda m: "ﾛ" * (2 * len(m[0])), e["jp"]) if fill else e["jp"]  # 1-byte stand-ins
+    for m in DATA_RUN.finditer(jp):
         s = m[0]
         if len(s) == 1 and " " <= s <= "~":
             out.append(f"[{ord(s):02X}]")
@@ -178,6 +180,7 @@ def main(argv=None):
     ap.add_argument("--marker", nargs="*", metavar="PREFIX",
                     help="untranslated pages become <id> filler (only ids starting with a PREFIX, if given: bisecting)")
     ap.add_argument("--qa", action="append", default=[], help="ID=TEXT: override one page's English")
+    ap.add_argument("--fill", action="store_true", help="data markers fill the whole field (box measuring)")
     args = ap.parse_args(argv)
     qa = dict(x.split("=", 1) for x in args.qa)
 
@@ -204,7 +207,7 @@ def main(argv=None):
             tags.append(f"{tag}\t{e['id']}\n")
             en = qa.get(e["id"]) or e["en"]
             if en or marked(e["id"]):
-                strings.append((d, e, en or data_marker(e, tag)))
+                strings.append((d, e, en or data_marker(e, tag, args.fill)))
     enc = Encoder(jp_used())
     enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings])
 
