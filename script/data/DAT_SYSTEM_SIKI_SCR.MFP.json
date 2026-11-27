@@ -1,0 +1,10147 @@
+{
+ "files": [
+  "DAT/SYSTEM/SIKI_SCR.MFP"
+ ],
+ "entries": [
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@82E",
+   "path": "0",
+   "off": 2094,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "式神羅写　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@84E",
+   "path": "0",
+   "off": 2126,
+   "max": 46,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しきがみらしゃ　　　　　　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@102E",
+   "path": "1",
+   "off": 4142,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "黄龍",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@103A",
+   "path": "1",
+   "off": 4154,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こうりゅう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@134E",
+   "path": "1",
+   "off": 4942,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "龍脈の奔流：超広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1376",
+   "path": "1",
+   "off": 4982,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(りゅうみゃくのほんりゅう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@182E",
+   "path": "2",
+   "off": 6190,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "伊邪那岐命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1842",
+   "path": "2",
+   "off": 6210,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いざなきのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B5E",
+   "path": "2",
+   "off": 7006,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "黄泉降り：超広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B86",
+   "path": "2",
+   "off": 7046,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(よもつくだり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@202E",
+   "path": "3",
+   "off": 8238,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "月読命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@203E",
+   "path": "3",
+   "off": 8254,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(つくよみのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@235A",
+   "path": "3",
+   "off": 9050,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "月影の輪舞：超広範囲ランダム変化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2386",
+   "path": "3",
+   "off": 9094,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つきかげのりんぶ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@282E",
+   "path": "4",
+   "off": 10286,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "火之迦具土神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2842",
+   "path": "4",
+   "off": 10306,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひのかぐつちのかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B5E",
+   "path": "4",
+   "off": 11102,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "燃える血潮：超広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B86",
+   "path": "4",
+   "off": 11142,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(もえるちしお)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@302E",
+   "path": "5",
+   "off": 12334,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大国主神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@303E",
+   "path": "5",
+   "off": 12350,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おおくにぬしのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@335E",
+   "path": "5",
+   "off": 13150,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "禁厭の法：超広範囲に昏倒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3382",
+   "path": "5",
+   "off": 13186,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(まじないのほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@382E",
+   "path": "6",
+   "off": 14382,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "火照命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@383E",
+   "path": "6",
+   "off": 14398,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほでりのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B56",
+   "path": "6",
+   "off": 15190,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金の釣針：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B7A",
+   "path": "6",
+   "off": 15226,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きんのつりばり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@402E",
+   "path": "7",
+   "off": 16430,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "火遠理命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@403E",
+   "path": "7",
+   "off": 16446,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほおりのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4356",
+   "path": "7",
+   "off": 17238,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "潮満玉潮乾玉：広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@437E",
+   "path": "7",
+   "off": 17278,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しおみつたましおひるたま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@482E",
+   "path": "8",
+   "off": 18478,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大日如来",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@483E",
+   "path": "8",
+   "off": 18494,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいにちにょらい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B5A",
+   "path": "8",
+   "off": 19290,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大曼荼羅：超広範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B7E",
+   "path": "8",
+   "off": 19326,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいまんだら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@502E",
+   "path": "9",
+   "off": 20526,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "薬師如来",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@503E",
+   "path": "9",
+   "off": 20542,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やくしにょらい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5356",
+   "path": "9",
+   "off": 21334,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "瑠璃の光：超広範囲に生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@537E",
+   "path": "9",
+   "off": 21374,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(るりのひかり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@582E",
+   "path": "10",
+   "off": 22574,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "観世音菩薩",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5842",
+   "path": "10",
+   "off": 22594,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かんぜおんぼさつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B5E",
+   "path": "10",
+   "off": 23390,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "無限の慈悲：広範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B82",
+   "path": "10",
+   "off": 23426,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(むげんのじひ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@602E",
+   "path": "11",
+   "off": 24622,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "孔雀明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@603E",
+   "path": "11",
+   "off": 24638,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くじゃくみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@635A",
+   "path": "11",
+   "off": 25434,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "七色の光芒：中範囲に吹飛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@637E",
+   "path": "11",
+   "off": 25470,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なないろのこうぼう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@682E",
+   "path": "12",
+   "off": 26670,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "日光菩薩",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@683E",
+   "path": "12",
+   "off": 26686,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(にっこうぼさつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B56",
+   "path": "12",
+   "off": 27478,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "灼熱の太陽：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B7E",
+   "path": "12",
+   "off": 27518,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しゃくねつのたいよう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@702E",
+   "path": "13",
+   "off": 28718,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "月光菩薩",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@703E",
+   "path": "13",
+   "off": 28734,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(げっこうぼさつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7356",
+   "path": "13",
+   "off": 29526,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "青白い月：超広範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@737E",
+   "path": "13",
+   "off": 29566,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あおじろいつき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@782E",
+   "path": "14",
+   "off": 30766,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "不動明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@783E",
+   "path": "14",
+   "off": 30782,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふどうみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B5A",
+   "path": "14",
+   "off": 31578,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "霊縛法：超広範囲に崩し攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B7E",
+   "path": "14",
+   "off": 31614,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(れいばくほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@802E",
+   "path": "15",
+   "off": 32814,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "愛染明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@803E",
+   "path": "15",
+   "off": 32830,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あいぜんみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@835A",
+   "path": "15",
+   "off": 33626,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "愛の嵐：広範囲に横直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8382",
+   "path": "15",
+   "off": 33666,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あいのあらし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@882E",
+   "path": "16",
+   "off": 34862,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大威徳夜叉明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8846",
+   "path": "16",
+   "off": 34886,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいいとくやしゃみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8B6A",
+   "path": "16",
+   "off": 35690,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "龍殺し：超広範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8B8E",
+   "path": "16",
+   "off": 35726,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(りゅうごろし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@902E",
+   "path": "17",
+   "off": 36910,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "降三世夜叉明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@9046",
+   "path": "17",
+   "off": 36934,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ごうざんぜやしゃみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@936A",
+   "path": "17",
+   "off": 37738,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "怒りの影踏み：超広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@9396",
+   "path": "17",
+   "off": 37782,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いかりのかげふみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@982E",
+   "path": "18",
+   "off": 38958,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金剛夜叉明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@9842",
+   "path": "18",
+   "off": 38978,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こんごうやしゃみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@9B66",
+   "path": "18",
+   "off": 39782,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "不浄食らい：超広範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@9B92",
+   "path": "18",
+   "off": 39826,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふじょうくらい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A02E",
+   "path": "19",
+   "off": 41006,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "軍荼利夜叉明王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A046",
+   "path": "19",
+   "off": 41030,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ぐんだりやしゃみょうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A36A",
+   "path": "19",
+   "off": 41834,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "夜叉旋風：超広範囲に吹飛攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A396",
+   "path": "19",
+   "off": 41878,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やしゃせんぷう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A82E",
+   "path": "20",
+   "off": 43054,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "六合",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@A83A",
+   "path": "20",
+   "off": 43066,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(りくごう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@AB4E",
+   "path": "20",
+   "off": 43854,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "緊急警報：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@AB72",
+   "path": "20",
+   "off": 43890,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きんきゅうけいほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B02E",
+   "path": "21",
+   "off": 45102,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "貴人",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B03A",
+   "path": "21",
+   "off": 45114,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B34A",
+   "path": "21",
+   "off": 45898,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "ゆらゆら揺籠：広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B372",
+   "path": "21",
+   "off": 45938,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ゆらゆらゆりかご)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B82E",
+   "path": "22",
+   "off": 47150,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大裳",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@B83A",
+   "path": "22",
+   "off": 47162,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たいもう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@BB4E",
+   "path": "22",
+   "off": 47950,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "闇夜の大道芸：広範囲に石化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@BB76",
+   "path": "22",
+   "off": 47990,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やみよのだいどうげい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C02E",
+   "path": "23",
+   "off": 49198,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "騰蛇",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C03A",
+   "path": "23",
+   "off": 49210,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(とうだ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C34A",
+   "path": "23",
+   "off": 49994,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "電磁防御：超広範囲に孔雀の支援効果",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C376",
+   "path": "23",
+   "off": 50038,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(でんじぼうぎょ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C82E",
+   "path": "24",
+   "off": 51246,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天后",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@C83A",
+   "path": "24",
+   "off": 51258,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てんこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@CB4E",
+   "path": "24",
+   "off": 52046,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "勾魔の舞：超広範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@CB72",
+   "path": "24",
+   "off": 52082,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こうまのまい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D02E",
+   "path": "25",
+   "off": 53294,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大陰",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D03A",
+   "path": "25",
+   "off": 53306,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいおん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D34E",
+   "path": "25",
+   "off": 54094,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "甘い抱擁：広範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D372",
+   "path": "25",
+   "off": 54130,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あまいほうよう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D82E",
+   "path": "26",
+   "off": 55342,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "勾陳",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@D83A",
+   "path": "26",
+   "off": 55354,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こうちん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@DB4E",
+   "path": "26",
+   "off": 56142,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "三つの願い：超広範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@DB76",
+   "path": "26",
+   "off": 56182,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みっつのねがい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E02E",
+   "path": "27",
+   "off": 57390,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天空",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E03A",
+   "path": "27",
+   "off": 57402,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てんくう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E34E",
+   "path": "27",
+   "off": 58190,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "天空砲：超広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E372",
+   "path": "27",
+   "off": 58226,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(てんくうほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E82E",
+   "path": "28",
+   "off": 59438,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大歳神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@E83E",
+   "path": "28",
+   "off": 59454,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいさいじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@EB56",
+   "path": "28",
+   "off": 60246,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "仲良しの唄：超広範囲に金剛で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@EB7E",
+   "path": "28",
+   "off": 60286,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なかよしのうた)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F02E",
+   "path": "29",
+   "off": 61486,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "歳破神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F03E",
+   "path": "29",
+   "off": 61502,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さいはしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F352",
+   "path": "29",
+   "off": 62290,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "全門解放：広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F376",
+   "path": "29",
+   "off": 62326,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぜんもんかいほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F82E",
+   "path": "30",
+   "off": 63534,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "豹尾神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@F83E",
+   "path": "30",
+   "off": 63550,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひょうびしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@FB56",
+   "path": "30",
+   "off": 64342,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "闇に光る目：広範囲火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@FB7A",
+   "path": "30",
+   "off": 64378,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やみにひかるめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1002E",
+   "path": "31",
+   "off": 65582,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "黄幡神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1003E",
+   "path": "31",
+   "off": 65598,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おうばんしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@10356",
+   "path": "31",
+   "off": 66390,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大凶星：広範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@10376",
+   "path": "31",
+   "off": 66422,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいきょうせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1082E",
+   "path": "32",
+   "off": 67630,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "歳刑神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1083E",
+   "path": "32",
+   "off": 67646,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さいぎょうしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@10B56",
+   "path": "32",
+   "off": 68438,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "強制確保：広範囲に麻痺攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@10B7A",
+   "path": "32",
+   "off": 68474,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きょうせいかくほ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1102E",
+   "path": "33",
+   "off": 69678,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大陰神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1103E",
+   "path": "33",
+   "off": 69694,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいおんじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@11356",
+   "path": "33",
+   "off": 70486,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "嫉妬の接吻：広範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1137A",
+   "path": "33",
+   "off": 70522,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しっとのくちづけ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1182E",
+   "path": "34",
+   "off": 71726,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大将軍",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1183E",
+   "path": "34",
+   "off": 71742,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいしょうぐん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@11B56",
+   "path": "34",
+   "off": 72534,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "儚い命：広範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@11B76",
+   "path": "34",
+   "off": 72566,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はかないいのち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1202E",
+   "path": "35",
+   "off": 73774,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "歳殺神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1203E",
+   "path": "35",
+   "off": 73790,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さいせつしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@12356",
+   "path": "35",
+   "off": 74582,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "滅びの刻：広範囲に吹飛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1237A",
+   "path": "35",
+   "off": 74618,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほろびのとき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1282E",
+   "path": "36",
+   "off": 75822,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大黒天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1283E",
+   "path": "36",
+   "off": 75838,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいこくてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@12B56",
+   "path": "36",
+   "off": 76630,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "打ち出の小槌：中範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@12B7E",
+   "path": "36",
+   "off": 76670,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(うちでのこづち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1302E",
+   "path": "37",
+   "off": 77870,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "布袋",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1303A",
+   "path": "37",
+   "off": 77882,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほてい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1334A",
+   "path": "37",
+   "off": 78666,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "福々しい肉圧：超広範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@13372",
+   "path": "37",
+   "off": 78706,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふくぶくしいにくあつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1382E",
+   "path": "38",
+   "off": 79918,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "寿老人",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1383E",
+   "path": "38",
+   "off": 79934,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(じゅろうじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@13B56",
+   "path": "38",
+   "off": 80726,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "星の瞬き：小範囲火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@13B7A",
+   "path": "38",
+   "off": 80762,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほしのまたたき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1402E",
+   "path": "39",
+   "off": 81966,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "福禄寿",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1403E",
+   "path": "39",
+   "off": 81982,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふくろくじゅ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@14356",
+   "path": "39",
+   "off": 82774,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "南方の加護：中範囲に生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1437E",
+   "path": "39",
+   "off": 82814,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なんぽうのかご)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1482E",
+   "path": "40",
+   "off": 84014,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "摩多羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1483E",
+   "path": "40",
+   "off": 84030,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(またら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@14B4E",
+   "path": "40",
+   "off": 84814,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "のんびり昼寝：小範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@14B7A",
+   "path": "40",
+   "off": 84858,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(のんびりひるね)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1502E",
+   "path": "41",
+   "off": 86062,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "華陀",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1503A",
+   "path": "41",
+   "off": 86074,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かだ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1534A",
+   "path": "41",
+   "off": 86858,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "霊的治療：広範囲の生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1536E",
+   "path": "41",
+   "off": 86894,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(れいてきちりょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1582E",
+   "path": "42",
+   "off": 88110,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雲斎",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1583A",
+   "path": "42",
+   "off": 88122,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(うんさい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@15B4E",
+   "path": "42",
+   "off": 88910,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "螺旋の雲：広範囲に武器弾き攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@15B76",
+   "path": "42",
+   "off": 88950,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(らせんのくも)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1602E",
+   "path": "43",
+   "off": 90158,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "左慈",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1603A",
+   "path": "43",
+   "off": 90170,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1634A",
+   "path": "43",
+   "off": 90954,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金丹術：超広範囲の味方を蘇生",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1636E",
+   "path": "43",
+   "off": 90990,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きんたんじゅつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1682E",
+   "path": "44",
+   "off": 92206,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "弁財天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1683E",
+   "path": "44",
+   "off": 92222,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(べんざいてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@16B56",
+   "path": "44",
+   "off": 93014,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "悩殺大爆弾：超広範囲に魅了攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@16B7E",
+   "path": "44",
+   "off": 93054,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(のうさつだいばくだん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1702E",
+   "path": "45",
+   "off": 94254,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天宇受売命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@17042",
+   "path": "45",
+   "off": 94274,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あめのうずめのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@17362",
+   "path": "45",
+   "off": 95074,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "豊穣の神楽：超広範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1738A",
+   "path": "45",
+   "off": 95114,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほうじょうのかぐら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1782E",
+   "path": "46",
+   "off": 96302,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天照大御神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@17842",
+   "path": "46",
+   "off": 96322,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あまてらすおおみかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@17B62",
+   "path": "46",
+   "off": 97122,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "高天原の風：超広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@17B8A",
+   "path": "46",
+   "off": 97162,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たかまがはらのかぜ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1802E",
+   "path": "47",
+   "off": 98350,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "伊邪那美命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@18042",
+   "path": "47",
+   "off": 98370,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いざなみのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1835E",
+   "path": "47",
+   "off": 99166,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "嘆きの涙：超広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@18386",
+   "path": "47",
+   "off": 99206,
+   "max": 15,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "なげきのなみだ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1882E",
+   "path": "48",
+   "off": 100398,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "歳徳神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1883E",
+   "path": "48",
+   "off": 100414,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(としとくじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@18B56",
+   "path": "48",
+   "off": 101206,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "万の福徳：超広範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@18B7A",
+   "path": "48",
+   "off": 101242,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(よろずのふくとく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1902E",
+   "path": "49",
+   "off": 102446,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "九天玄女",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1903E",
+   "path": "49",
+   "off": 102462,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きゅうてんげんじょ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1935A",
+   "path": "49",
+   "off": 103258,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "英傑の凱歌：広範囲に麻痺攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1937E",
+   "path": "49",
+   "off": 103294,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(えいけつのがいか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1982E",
+   "path": "50",
+   "off": 104494,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "西王母",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1983E",
+   "path": "50",
+   "off": 104510,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せいおうぼ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@19B52",
+   "path": "50",
+   "off": 105298,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "蟠桃会：超広範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@19B76",
+   "path": "50",
+   "off": 105334,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ばんとうえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A02E",
+   "path": "51",
+   "off": 106542,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "羅刹女",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A03E",
+   "path": "51",
+   "off": 106558,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(らせつにょ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A352",
+   "path": "51",
+   "off": 107346,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "巨大竜巻：広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A376",
+   "path": "51",
+   "off": 107382,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きょだいたつまき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A82E",
+   "path": "52",
+   "off": 108590,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大百足",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1A83E",
+   "path": "52",
+   "off": 108606,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おおむかで)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1AB52",
+   "path": "52",
+   "off": 109394,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "百烈噛み付き：中範囲に毒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1AB76",
+   "path": "52",
+   "off": 109430,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひゃくれつかみつき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B02E",
+   "path": "53",
+   "off": 110638,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "夜刀神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B03E",
+   "path": "53",
+   "off": 110654,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やとのかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B352",
+   "path": "53",
+   "off": 111442,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "災厄の闇：中範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B376",
+   "path": "53",
+   "off": 111478,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さいやくのやみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B82E",
+   "path": "54",
+   "off": 112686,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "玄武",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1B83A",
+   "path": "54",
+   "off": 112698,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(げんぶ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1BB4A",
+   "path": "54",
+   "off": 113482,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "水氣の波動：超広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1BB72",
+   "path": "54",
+   "off": 113522,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(すいきのはどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C02E",
+   "path": "55",
+   "off": 114734,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "帝釈天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C03E",
+   "path": "55",
+   "off": 114750,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たいしゃくてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C356",
+   "path": "55",
+   "off": 115542,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "帝王の賭場：超広範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C37E",
+   "path": "55",
+   "off": 115582,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ていおうのとば)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C82E",
+   "path": "56",
+   "off": 116782,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "青龍",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1C83A",
+   "path": "56",
+   "off": 116794,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せいりゅう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1CB4E",
+   "path": "56",
+   "off": 117582,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "木氣の波動：超広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1CB76",
+   "path": "56",
+   "off": 117622,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(もっきのはどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1D02E",
+   "path": "57",
+   "off": 118830,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "ソロモン",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1D34A",
+   "path": "57",
+   "off": 119626,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "愚者たちの影：超広範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1D372",
+   "path": "57",
+   "off": 119666,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぐしゃたちのかげ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1D82E",
+   "path": "58",
+   "off": 120878,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "八俣之大蛇",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1D842",
+   "path": "58",
+   "off": 120898,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やまたのおろち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1DB5A",
+   "path": "58",
+   "off": 121690,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "酒臭い息：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1DB7E",
+   "path": "58",
+   "off": 121726,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さけくさいいき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E02E",
+   "path": "59",
+   "off": 122926,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "相柳氏",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E03E",
+   "path": "59",
+   "off": 122942,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(そうりゅうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E356",
+   "path": "59",
+   "off": 123734,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "毒の沼：超広範囲に毒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E376",
+   "path": "59",
+   "off": 123766,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(どくのぬま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E82E",
+   "path": "60",
+   "off": 124974,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "摩Е羅迦",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1E83E",
+   "path": "60",
+   "off": 124990,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(まごらか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1EB52",
+   "path": "60",
+   "off": 125778,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "魅惑の瞳：広範囲ランダム変化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1EB7A",
+   "path": "60",
+   "off": 125818,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みわくのひとみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F02E",
+   "path": "61",
+   "off": 127022,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "清姫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F03A",
+   "path": "61",
+   "off": 127034,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きよひめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F34E",
+   "path": "61",
+   "off": 127822,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "心中の鐘：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F372",
+   "path": "61",
+   "off": 127858,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しんじゅうのかね)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F82E",
+   "path": "62",
+   "off": 129070,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "顕聖二郎真君",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1F842",
+   "path": "62",
+   "off": 129090,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(けんせいじろうしんくん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1FB62",
+   "path": "62",
+   "off": 129890,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "一刀両断：広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@1FB86",
+   "path": "62",
+   "off": 129926,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いっとうりょうだん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2002E",
+   "path": "63",
+   "off": 131118,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2003A",
+   "path": "63",
+   "off": 131130,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こんじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2034E",
+   "path": "63",
+   "off": 131918,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "戦慄の祟り：広範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@20372",
+   "path": "63",
+   "off": 131954,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(せんりつのたたり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2082E",
+   "path": "64",
+   "off": 133166,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "毘沙門天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2083E",
+   "path": "64",
+   "off": 133182,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びしゃもんてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@20B56",
+   "path": "64",
+   "off": 133974,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "勝鬨の咆哮：広範囲に金剛で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@20B7E",
+   "path": "64",
+   "off": 134014,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かちどきのほうこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2102E",
+   "path": "65",
+   "off": 135214,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蔵王権現",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2103E",
+   "path": "65",
+   "off": 135230,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ざおうごんげん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@21356",
+   "path": "65",
+   "off": 136022,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "山駆け：超広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2137A",
+   "path": "65",
+   "off": 136058,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やまがけ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2182E",
+   "path": "66",
+   "off": 137262,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "関聖帝君",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2183E",
+   "path": "66",
+   "off": 137278,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かんせいていくん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@21B5A",
+   "path": "66",
+   "off": 138074,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "一騎討ち：超広範囲木攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@21B82",
+   "path": "66",
+   "off": 138114,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いっきうち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2202E",
+   "path": "67",
+   "off": 139310,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "太乙救苦天尊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22042",
+   "path": "67",
+   "off": 139330,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たいおつきゅうくてんそん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22366",
+   "path": "67",
+   "off": 140134,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "獅子のたてがみ：広範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22392",
+   "path": "67",
+   "off": 140178,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ししのたてがみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2282E",
+   "path": "68",
+   "off": 141358,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "建御雷之男神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22842",
+   "path": "68",
+   "off": 141378,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たけみかづちのおかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22B62",
+   "path": "68",
+   "off": 142178,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "猛き雷光：超広範囲に麻痺攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@22B86",
+   "path": "68",
+   "off": 142214,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たけきらいこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2302E",
+   "path": "69",
+   "off": 143406,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "須佐之男命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@23042",
+   "path": "69",
+   "off": 143426,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(すさのおのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2335E",
+   "path": "69",
+   "off": 144222,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "龍破斬：超広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@23382",
+   "path": "69",
+   "off": 144258,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(りゅうはざん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2382E",
+   "path": "70",
+   "off": 145454,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天手力男之神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@23842",
+   "path": "70",
+   "off": 145474,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あめのたぢからおのかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@23B62",
+   "path": "70",
+   "off": 146274,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "練氣法：超広範囲に羅刹で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@23B86",
+   "path": "70",
+   "off": 146310,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(れんきほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2402E",
+   "path": "71",
+   "off": 147502,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "勧請師",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2403E",
+   "path": "71",
+   "off": 147518,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かんじょうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@24356",
+   "path": "71",
+   "off": 148310,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "符咒解放：超広範囲に石化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2437A",
+   "path": "71",
+   "off": 148346,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふじゅかいほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2482E",
+   "path": "72",
+   "off": 149550,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金霊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2483A",
+   "path": "72",
+   "off": 149562,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かなだま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@24B4E",
+   "path": "72",
+   "off": 150350,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金色の光：小範囲に魅了攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@24B72",
+   "path": "72",
+   "off": 150386,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こんじきのひかり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2502E",
+   "path": "73",
+   "off": 151598,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天火",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2503A",
+   "path": "73",
+   "off": 151610,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てんか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2534A",
+   "path": "73",
+   "off": 152394,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "悪鬼の炎：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2536E",
+   "path": "73",
+   "off": 152430,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あっきのほのお)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2582E",
+   "path": "74",
+   "off": 153646,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "舞首",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2583A",
+   "path": "74",
+   "off": 153658,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(まいくび)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@25B4E",
+   "path": "74",
+   "off": 154446,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "喧しい罵声：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@25B76",
+   "path": "74",
+   "off": 154486,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やかましいばせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2602E",
+   "path": "75",
+   "off": 155694,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "血塊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2603A",
+   "path": "75",
+   "off": 155706,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(けっかい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2634E",
+   "path": "75",
+   "off": 156494,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "悲痛な泣き声：中範囲に暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@26376",
+   "path": "75",
+   "off": 156534,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひつうななきごえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2682E",
+   "path": "76",
+   "off": 157742,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "黄帝",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2683A",
+   "path": "76",
+   "off": 157754,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こうてい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@26B4E",
+   "path": "76",
+   "off": 158542,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "封禅の儀：超広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@26B76",
+   "path": "76",
+   "off": 158582,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほうぜんのぎ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2702E",
+   "path": "77",
+   "off": 159790,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "玄天上帝",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2703E",
+   "path": "77",
+   "off": 159806,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(げんてんじょうてい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2735A",
+   "path": "77",
+   "off": 160602,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "照魔光：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2737E",
+   "path": "77",
+   "off": 160638,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しょうまこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2782E",
+   "path": "78",
+   "off": 161838,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "北斗星君",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2783E",
+   "path": "78",
+   "off": 161854,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほくとせいくん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@27B56",
+   "path": "78",
+   "off": 162646,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "北斗の雫：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@27B7A",
+   "path": "78",
+   "off": 162682,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほくとのしずく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2802E",
+   "path": "79",
+   "off": 163886,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "南斗星君",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2803E",
+   "path": "79",
+   "off": 163902,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(なんとせいくん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@28356",
+   "path": "79",
+   "off": 164694,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "南斗の雫：広範囲に生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2837A",
+   "path": "79",
+   "off": 164730,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なんとのしずく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2882E",
+   "path": "80",
+   "off": 165934,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泰山府君",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2883E",
+   "path": "80",
+   "off": 165950,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たいざんふくん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@28B56",
+   "path": "80",
+   "off": 166742,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "山鳴り：中範囲に崩し攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@28B76",
+   "path": "80",
+   "off": 166774,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やまなり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2902E",
+   "path": "81",
+   "off": 167982,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "閻魔",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2903A",
+   "path": "81",
+   "off": 167994,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(えんま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2934A",
+   "path": "81",
+   "off": 168778,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "炎の裁き：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2936E",
+   "path": "81",
+   "off": 168814,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほのおのさばき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2982E",
+   "path": "82",
+   "off": 170030,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蚩尤",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2983A",
+   "path": "82",
+   "off": 170042,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しゆう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@29B4A",
+   "path": "82",
+   "off": 170826,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大氷河：超広範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@29B6E",
+   "path": "82",
+   "off": 170862,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいひょうが)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A02E",
+   "path": "83",
+   "off": 172078,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "牛魔王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A03E",
+   "path": "83",
+   "off": 172094,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ぎゅうまおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A356",
+   "path": "83",
+   "off": 172886,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "魔王タックル：超広範囲に吹飛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A37E",
+   "path": "83",
+   "off": 172926,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(まおうたっくる)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A82E",
+   "path": "84",
+   "off": 174126,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "晴明",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2A83A",
+   "path": "84",
+   "off": 174138,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せいめい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2AB4E",
+   "path": "84",
+   "off": 174926,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "陰陽の理：超広範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2AB72",
+   "path": "84",
+   "off": 174962,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いんようのことわり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B02E",
+   "path": "85",
+   "off": 176174,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道満",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B03A",
+   "path": "85",
+   "off": 176186,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(どうまん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B34E",
+   "path": "85",
+   "off": 176974,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "九字印：広範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B36E",
+   "path": "85",
+   "off": 177006,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(くじいん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B82E",
+   "path": "86",
+   "off": 178222,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "樹木子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2B83E",
+   "path": "86",
+   "off": 178238,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(じゅぼっこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2BB52",
+   "path": "86",
+   "off": 179026,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "寄生：中範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2BB72",
+   "path": "86",
+   "off": 179058,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C02E",
+   "path": "87",
+   "off": 180270,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "芭蕉精",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C03E",
+   "path": "87",
+   "off": 180286,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ばしょうせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C356",
+   "path": "87",
+   "off": 181078,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "張り巡る蔓：小範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C37A",
+   "path": "87",
+   "off": 181114,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はりめぐるつる)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C82E",
+   "path": "88",
+   "off": 182318,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "大常小常",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2C83E",
+   "path": "88",
+   "off": 182334,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おおつねこつね)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2CB56",
+   "path": "88",
+   "off": 183126,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "痛快丸齧り：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2CB7E",
+   "path": "88",
+   "off": 183166,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つうかいまるかじり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D02E",
+   "path": "89",
+   "off": 184366,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "ニ色人",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D03E",
+   "path": "89",
+   "off": 184382,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ニイルピト)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D352",
+   "path": "89",
+   "off": 185170,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "子守唄：中範囲の味方を蘇生",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D376",
+   "path": "89",
+   "off": 185206,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(クムイウタ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D82E",
+   "path": "90",
+   "off": 186414,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "石燕",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2D83A",
+   "path": "90",
+   "off": 186426,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せきえん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2DB4E",
+   "path": "90",
+   "off": 187214,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "殴り描き：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2DB72",
+   "path": "90",
+   "off": 187250,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なぐりがき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E02E",
+   "path": "91",
+   "off": 188462,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蝉丸",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E03A",
+   "path": "91",
+   "off": 188474,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せみまる)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E34E",
+   "path": "91",
+   "off": 189262,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "幽玄の響き：広範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E372",
+   "path": "91",
+   "off": 189298,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ゆうげんのひびき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E82E",
+   "path": "92",
+   "off": 190510,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "頼光",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2E83A",
+   "path": "92",
+   "off": 190522,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(らいこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2EB4E",
+   "path": "92",
+   "off": 191310,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "破邪の剣：超広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2EB76",
+   "path": "92",
+   "off": 191350,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はじゃのけん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F02E",
+   "path": "93",
+   "off": 192558,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "知盛",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F03A",
+   "path": "93",
+   "off": 192570,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(とももり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F34E",
+   "path": "93",
+   "off": 193358,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "水底の無数の手：超広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F37A",
+   "path": "93",
+   "off": 193402,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みずぞこのむすうのて)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F82E",
+   "path": "94",
+   "off": 194606,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "朱雀",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2F83A",
+   "path": "94",
+   "off": 194618,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(すざく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2FB4A",
+   "path": "94",
+   "off": 195402,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "火氣の波動：超広範囲に火攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@2FB6E",
+   "path": "94",
+   "off": 195438,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かきのはどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3002E",
+   "path": "95",
+   "off": 196654,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "菊理姫神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3003E",
+   "path": "95",
+   "off": 196670,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くくりひめのかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3035A",
+   "path": "95",
+   "off": 197466,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "なでなで：超広範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@30386",
+   "path": "95",
+   "off": 197510,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なでなで)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3082E",
+   "path": "96",
+   "off": 198702,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "八咫鴉",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3083E",
+   "path": "96",
+   "off": 198718,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やたがらす)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@30B52",
+   "path": "96",
+   "off": 199506,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "勝利への道：中範囲に縦直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@30B7E",
+   "path": "96",
+   "off": 199550,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しょうりへのみち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3102E",
+   "path": "97",
+   "off": 200750,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金烏",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3103A",
+   "path": "97",
+   "off": 200762,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きんう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3134A",
+   "path": "97",
+   "off": 201546,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "太極印：中範囲に横直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@31372",
+   "path": "97",
+   "off": 201586,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たいきょくいん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3182E",
+   "path": "98",
+   "off": 202798,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鳳凰",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3183A",
+   "path": "98",
+   "off": 202810,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@31B4E",
+   "path": "98",
+   "off": 203598,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金色の羽根：広範囲の味方を蘇生",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@31B76",
+   "path": "98",
+   "off": 203638,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こんじきのはね)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3202E",
+   "path": "99",
+   "off": 204846,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "犬鳳凰",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3203E",
+   "path": "99",
+   "off": 204862,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いぬほうおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@32356",
+   "path": "99",
+   "off": 205654,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "漆黒の炎：小範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3237A",
+   "path": "99",
+   "off": 205690,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しっこくのほのお)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3283A",
+   "path": "100",
+   "off": 206906,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(らん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@32B4A",
+   "path": "100",
+   "off": 207690,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "幸せ宅配便：中範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@32B72",
+   "path": "100",
+   "off": 207730,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しあわせたくはいびん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3302E",
+   "path": "101",
+   "off": 208942,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "重明鳥",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3303E",
+   "path": "101",
+   "off": 208958,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ちょうめいちょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3335A",
+   "path": "101",
+   "off": 209754,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "流し目：小範囲に昏倒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3337A",
+   "path": "101",
+   "off": 209786,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ながしめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3382E",
+   "path": "102",
+   "off": 210990,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "白虎",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3383A",
+   "path": "102",
+   "off": 211002,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びゃっこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@33B4E",
+   "path": "102",
+   "off": 211790,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金氣の波動：超広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@33B76",
+   "path": "102",
+   "off": 211830,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ごんきのはどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3402E",
+   "path": "103",
+   "off": 213038,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "ポリタン",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3434A",
+   "path": "103",
+   "off": 213834,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "完全攻略：超広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@34372",
+   "path": "103",
+   "off": 213874,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かんぜんこうりゃく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3482E",
+   "path": "104",
+   "off": 215086,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "玉兎",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3483A",
+   "path": "104",
+   "off": 215098,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ぎょくと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@34B4E",
+   "path": "104",
+   "off": 215886,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "餅つき：中範囲の生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@34B72",
+   "path": "104",
+   "off": 215922,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(もちつき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3502E",
+   "path": "105",
+   "off": 217134,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "因幡之白兎",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@35042",
+   "path": "105",
+   "off": 217154,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いなばのしろうさぎ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3535E",
+   "path": "105",
+   "off": 217950,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "三段跳び：小範囲の横直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3538A",
+   "path": "105",
+   "off": 217994,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さんだんとび)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3582E",
+   "path": "106",
+   "off": 219182,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "萱鼠",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3583A",
+   "path": "106",
+   "off": 219194,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かやねずみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@35B4E",
+   "path": "106",
+   "off": 219982,
+   "max": 38,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "どんぐりコロコロ：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@35B7E",
+   "path": "106",
+   "off": 220030,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(どんぐりころころ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3602E",
+   "path": "107",
+   "off": 221230,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鉄鼠",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3603A",
+   "path": "107",
+   "off": 221242,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てっそ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3634A",
+   "path": "107",
+   "off": 222026,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "散らかし放題：小範囲に盗み技",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3636E",
+   "path": "107",
+   "off": 222062,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ちらかしほうだい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3683A",
+   "path": "108",
+   "off": 223290,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くだん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@36B4A",
+   "path": "108",
+   "off": 224074,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "定められた予言：小範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@36B72",
+   "path": "108",
+   "off": 224114,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さだめられたよげん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3702E",
+   "path": "109",
+   "off": 225326,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "饕餮",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3703A",
+   "path": "109",
+   "off": 225338,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(とうてつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3734E",
+   "path": "109",
+   "off": 226126,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "陵辱の牙：広範囲に盗み技",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3736E",
+   "path": "109",
+   "off": 226158,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(りょうじょくのきば)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3782E",
+   "path": "110",
+   "off": 227374,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "麒麟",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3783A",
+   "path": "110",
+   "off": 227386,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きりん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@37B4A",
+   "path": "110",
+   "off": 228170,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "刀狩り：超広範囲に武器弾き攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@37B72",
+   "path": "110",
+   "off": 228210,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かたながり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3802E",
+   "path": "111",
+   "off": 229422,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "白澤",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3803A",
+   "path": "111",
+   "off": 229434,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はくたく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3834E",
+   "path": "111",
+   "off": 230222,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "薬膳料理：中範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@38376",
+   "path": "111",
+   "off": 230262,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やくぜんりょうり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3882E",
+   "path": "112",
+   "off": 231470,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "飯縄",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3883A",
+   "path": "112",
+   "off": 231482,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いづな)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@38B4A",
+   "path": "112",
+   "off": 232266,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大天縛：小範囲に崩し攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@38B6A",
+   "path": "112",
+   "off": 232298,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいてんばく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3902E",
+   "path": "113",
+   "off": 233518,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "外道狗",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3903E",
+   "path": "113",
+   "off": 233534,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(げどういぬ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@39352",
+   "path": "113",
+   "off": 234322,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "外道ショック：小範囲に麻痺攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3937A",
+   "path": "113",
+   "off": 234362,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(げどうしょっく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3982E",
+   "path": "114",
+   "off": 235566,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蟇王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3983A",
+   "path": "114",
+   "off": 235578,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひきおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@39B4E",
+   "path": "114",
+   "off": 236366,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "蛙酒：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@39B72",
+   "path": "114",
+   "off": 236402,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かえるざけ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A02E",
+   "path": "115",
+   "off": 237614,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "半裂",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A03A",
+   "path": "115",
+   "off": 237626,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はんざき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A34E",
+   "path": "115",
+   "off": 238414,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "分裂再生：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A376",
+   "path": "115",
+   "off": 238454,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぶんれつさいせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A82E",
+   "path": "116",
+   "off": 239662,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雷獣",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3A83A",
+   "path": "116",
+   "off": 239674,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(らいじゅう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3AB4E",
+   "path": "116",
+   "off": 240462,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "雷雲：中範囲に麻痺攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3AB6E",
+   "path": "116",
+   "off": 240494,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かみなりぐも)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B03A",
+   "path": "117",
+   "off": 241722,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ぬえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B34A",
+   "path": "117",
+   "off": 242506,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "嵐の雄叫び：中範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B36E",
+   "path": "117",
+   "off": 242542,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あらしのおたけび)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B82E",
+   "path": "118",
+   "off": 243758,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "帝江",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3B83A",
+   "path": "118",
+   "off": 243770,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ていこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3BB4E",
+   "path": "118",
+   "off": 244558,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "混沌の踊り：超広範囲にランダム変化",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3BB7A",
+   "path": "118",
+   "off": 244602,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こんとんのおどり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C02E",
+   "path": "119",
+   "off": 245806,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "一目連大神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C042",
+   "path": "119",
+   "off": 245826,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いちもくれんだいじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C362",
+   "path": "119",
+   "off": 246626,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "台風の目：広範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C386",
+   "path": "119",
+   "off": 246662,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たいふうのめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C82E",
+   "path": "120",
+   "off": 247854,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "病虫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3C83A",
+   "path": "120",
+   "off": 247866,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びょうちゅう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3CB52",
+   "path": "120",
+   "off": 248658,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "緑色の体液：小範囲に毒攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3CB7A",
+   "path": "120",
+   "off": 248698,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みどりいろのたいえき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D02E",
+   "path": "121",
+   "off": 249902,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蟲鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D03A",
+   "path": "121",
+   "off": 249914,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ちゅうき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D34E",
+   "path": "121",
+   "off": 250702,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "黒光りする蟲の群：小範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D37A",
+   "path": "121",
+   "off": 250746,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(くろびかりするむしのむれ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D82E",
+   "path": "122",
+   "off": 251950,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "烏天狗",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3D83E",
+   "path": "122",
+   "off": 251966,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(からすてんぐ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3DB56",
+   "path": "122",
+   "off": 252758,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "高速旋回：中範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3DB7A",
+   "path": "122",
+   "off": 252794,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こうそくせんかい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E02E",
+   "path": "123",
+   "off": 253998,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "山本五郎左衛門",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E046",
+   "path": "123",
+   "off": 254022,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さんもとごろうざえもん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E366",
+   "path": "123",
+   "off": 254822,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "疾風斬り：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E38A",
+   "path": "123",
+   "off": 254858,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はやてぎり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E82E",
+   "path": "124",
+   "off": 256046,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鞍馬山魔王尊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3E842",
+   "path": "124",
+   "off": 256066,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くらまやままおうそん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3EB62",
+   "path": "124",
+   "off": 256866,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "降伏真言：広範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3EB86",
+   "path": "124",
+   "off": 256902,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ごうぶくしんごん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F02E",
+   "path": "125",
+   "off": 258094,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鞍馬山僧正坊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F042",
+   "path": "125",
+   "off": 258114,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くらまやまそうじょうぼう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F366",
+   "path": "125",
+   "off": 258918,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "飛切の法：広範囲に木攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F38E",
+   "path": "125",
+   "off": 258958,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(とびきりのほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F82E",
+   "path": "126",
+   "off": 260142,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "八房",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3F83A",
+   "path": "126",
+   "off": 260154,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やつふさ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3FB4E",
+   "path": "126",
+   "off": 260942,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "砕けぬ想い：広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@3FB76",
+   "path": "126",
+   "off": 260982,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(くだけぬおもい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4002E",
+   "path": "127",
+   "off": 262190,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "狗神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4003A",
+   "path": "127",
+   "off": 262202,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いぬがみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4034E",
+   "path": "127",
+   "off": 262990,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "厭魅：小範囲にランダム変化",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@40372",
+   "path": "127",
+   "off": 263026,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(えんみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4082E",
+   "path": "128",
+   "off": 264238,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "前鬼・後鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@40842",
+   "path": "128",
+   "off": 264258,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ぜんき・ごき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@40B5A",
+   "path": "128",
+   "off": 265050,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "護法陣：中範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@40B7E",
+   "path": "128",
+   "off": 265086,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ごほうじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4102E",
+   "path": "129",
+   "off": 266286,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金角・銀角",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@41042",
+   "path": "129",
+   "off": 266306,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きんかく・ぎんかく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4135E",
+   "path": "129",
+   "off": 267102,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "羊脂玉の浄瓶：中範囲に盗み技",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@41382",
+   "path": "129",
+   "off": 267138,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ようしぎょくのじょうびん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4182E",
+   "path": "130",
+   "off": 268334,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "茨木童子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4183E",
+   "path": "130",
+   "off": 268350,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いばらきどうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@41B56",
+   "path": "130",
+   "off": 269142,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "羅生門の霧：中範囲に盗み技",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@41B7A",
+   "path": "130",
+   "off": 269178,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(らしょうもんのきり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4202E",
+   "path": "131",
+   "off": 270382,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "夜行",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4203A",
+   "path": "131",
+   "off": 270394,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やぎょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4234E",
+   "path": "131",
+   "off": 271182,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "百鬼夜行：中範囲に羅刹で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@42372",
+   "path": "131",
+   "off": 271218,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひゃっきやぎょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4282E",
+   "path": "132",
+   "off": 272430,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "物忌鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4283E",
+   "path": "132",
+   "off": 272446,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ものいき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@42B52",
+   "path": "132",
+   "off": 273234,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "名越の祓：小範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@42B76",
+   "path": "132",
+   "off": 273270,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なごしのはらえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4302E",
+   "path": "133",
+   "off": 274478,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "方相氏",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4303E",
+   "path": "133",
+   "off": 274494,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほうそうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@43352",
+   "path": "133",
+   "off": 275282,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "追儺之儀：中範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@43376",
+   "path": "133",
+   "off": 275318,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ついなのぎ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4382E",
+   "path": "134",
+   "off": 276526,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "酒呑童子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4383E",
+   "path": "134",
+   "off": 276542,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しゅてんどうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@43B56",
+   "path": "134",
+   "off": 277334,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大江山の酒宴：超広範囲に盗み技",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@43B7E",
+   "path": "134",
+   "off": 277374,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おおえやまのしゅえん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4402E",
+   "path": "135",
+   "off": 278574,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "温羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4403A",
+   "path": "135",
+   "off": 278586,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(うら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4434A",
+   "path": "135",
+   "off": 279370,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "鳴釜：中範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4436A",
+   "path": "135",
+   "off": 279402,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なりがま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4482E",
+   "path": "136",
+   "off": 280622,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "朱童",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4483A",
+   "path": "136",
+   "off": 280634,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(すどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@44B4A",
+   "path": "136",
+   "off": 281418,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "陽氣玉：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@44B6E",
+   "path": "136",
+   "off": 281454,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ようきだま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4502E",
+   "path": "137",
+   "off": 282670,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "河伯",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4503A",
+   "path": "137",
+   "off": 282682,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かはく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4534A",
+   "path": "137",
+   "off": 283466,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "黄河の水：小範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4536E",
+   "path": "137",
+   "off": 283502,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こうがのみず)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4582E",
+   "path": "138",
+   "off": 284718,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "臥行者",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4583E",
+   "path": "138",
+   "off": 284734,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふせりぎょうじゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@45B5A",
+   "path": "138",
+   "off": 285530,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "俵飛ばし：小範囲に武器弾き攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@45B82",
+   "path": "138",
+   "off": 285570,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たわらとばし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4602E",
+   "path": "139",
+   "off": 286766,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "浄定行者",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4603E",
+   "path": "139",
+   "off": 286782,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(じょうじょうぎょうじゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4635E",
+   "path": "139",
+   "off": 287582,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "越知山越え：小範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@46382",
+   "path": "139",
+   "off": 287618,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おちさんごえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4682E",
+   "path": "140",
+   "off": 288814,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "彗光",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4683A",
+   "path": "140",
+   "off": 288826,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(えこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@46B4A",
+   "path": "140",
+   "off": 289610,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "柴燈護摩：中範囲に羅刹で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@46B6E",
+   "path": "140",
+   "off": 289646,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さいとうごま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4702E",
+   "path": "141",
+   "off": 290862,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "彗喜",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4703A",
+   "path": "141",
+   "off": 290874,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(えき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4734A",
+   "path": "141",
+   "off": 291658,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "南蛮燻し：中範囲に暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4736E",
+   "path": "141",
+   "off": 291694,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(なんばんいぶし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4782E",
+   "path": "142",
+   "off": 292910,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "制Ё咤迦",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4783E",
+   "path": "142",
+   "off": 292926,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せいたか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@47B52",
+   "path": "142",
+   "off": 293714,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "奥駆け：中範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@47B76",
+   "path": "142",
+   "off": 293750,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おくがけ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4802E",
+   "path": "143",
+   "off": 294958,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "持徳",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4803A",
+   "path": "143",
+   "off": 294970,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しとく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4834A",
+   "path": "143",
+   "off": 295754,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "天狗相撲：中範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4836E",
+   "path": "143",
+   "off": 295790,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(てんぐすもう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4882E",
+   "path": "144",
+   "off": 297006,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "阿耨達",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4883E",
+   "path": "144",
+   "off": 297022,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あのくた)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@48B52",
+   "path": "144",
+   "off": 297810,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "芸能・乱拍子：広範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@48B7A",
+   "path": "144",
+   "off": 297850,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(げいのう・らんびょうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4902E",
+   "path": "145",
+   "off": 299054,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "烏倶婆伽",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4903E",
+   "path": "145",
+   "off": 299070,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(うぐばか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@49352",
+   "path": "145",
+   "off": 299858,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "火生三昧：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@49376",
+   "path": "145",
+   "off": 299894,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かしょうざんまい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4982E",
+   "path": "146",
+   "off": 301102,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "清浄比丘",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4983E",
+   "path": "146",
+   "off": 301118,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しょうじょうびくに)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@49B5A",
+   "path": "146",
+   "off": 301914,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "芸能・露祓い：中範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@49B86",
+   "path": "146",
+   "off": 301958,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(げいのう・つゆはらい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A02E",
+   "path": "147",
+   "off": 303150,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "矜羯羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A03E",
+   "path": "147",
+   "off": 303166,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こんがら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A352",
+   "path": "147",
+   "off": 303954,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "法弓作法：中範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A376",
+   "path": "147",
+   "off": 303990,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほうきゅうさほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A82E",
+   "path": "148",
+   "off": 305198,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "八瀬童子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4A83E",
+   "path": "148",
+   "off": 305214,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やせどうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4AB52",
+   "path": "148",
+   "off": 306002,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "牛の糞：小範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4AB76",
+   "path": "148",
+   "off": 306038,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(うしのふん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B02E",
+   "path": "149",
+   "off": 307246,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沙羅沙羅童子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B042",
+   "path": "149",
+   "off": 307266,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さらさらどうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B35A",
+   "path": "149",
+   "off": 308058,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "梵字百筆：広範囲に崩し攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B382",
+   "path": "149",
+   "off": 308098,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぼんじひゃっぴつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B82E",
+   "path": "150",
+   "off": 309294,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "見鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4B83A",
+   "path": "150",
+   "off": 309306,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(けんき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4BB4A",
+   "path": "150",
+   "off": 310090,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "鬼除け：小範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4BB72",
+   "path": "150",
+   "off": 310130,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おによけ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C02E",
+   "path": "151",
+   "off": 311342,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "座敷童子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C03E",
+   "path": "151",
+   "off": 311358,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ざしきわらし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C356",
+   "path": "151",
+   "off": 312150,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "無邪気な笑顔：小範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C382",
+   "path": "151",
+   "off": 312194,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(むじゃきなえがお)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C82E",
+   "path": "152",
+   "off": 313390,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "河童",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4C83A",
+   "path": "152",
+   "off": 313402,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かっぱ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4CB4A",
+   "path": "152",
+   "off": 314186,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "尻子玉抜き：小範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4CB72",
+   "path": "152",
+   "off": 314226,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しりこだまぬき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D02E",
+   "path": "153",
+   "off": 315438,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "水虎",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D03A",
+   "path": "153",
+   "off": 315450,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(すいこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D34A",
+   "path": "153",
+   "off": 316234,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "水鉄砲：小範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D36E",
+   "path": "153",
+   "off": 316270,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みずでっぽう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D82E",
+   "path": "154",
+   "off": 317486,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "護法剣",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4D83E",
+   "path": "154",
+   "off": 317502,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ごほうけん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4DB52",
+   "path": "154",
+   "off": 318290,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "刃渡り：小範囲金攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4DB76",
+   "path": "154",
+   "off": 318326,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はわたり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E02E",
+   "path": "155",
+   "off": 319534,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "紅孩児",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E03E",
+   "path": "155",
+   "off": 319550,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こうがいじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E352",
+   "path": "155",
+   "off": 320338,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "炎の槍：超広範囲縦直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E37A",
+   "path": "155",
+   "off": 320378,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほのおのやり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E82E",
+   "path": "156",
+   "off": 321582,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "白猿",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4E83A",
+   "path": "156",
+   "off": 321594,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はくえん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4EB4E",
+   "path": "156",
+   "off": 322382,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "お触りタイム：小範囲に盗み技で攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4EB7A",
+   "path": "156",
+   "off": 322426,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おさわりタイム)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F02E",
+   "path": "157",
+   "off": 323630,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "狒狒",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F03A",
+   "path": "157",
+   "off": 323642,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひひ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F34A",
+   "path": "157",
+   "off": 324426,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金切り声：小範囲火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F36E",
+   "path": "157",
+   "off": 324462,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かなぎりごえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F82E",
+   "path": "158",
+   "off": 325678,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "緊那羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4F83E",
+   "path": "158",
+   "off": 325694,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きんなら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4FB52",
+   "path": "158",
+   "off": 326482,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "天上の歌舞：中範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@4FB7A",
+   "path": "158",
+   "off": 326522,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(てんじょうのかぶ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5002E",
+   "path": "159",
+   "off": 327726,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "夜叉",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5003A",
+   "path": "159",
+   "off": 327738,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やしゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5034A",
+   "path": "159",
+   "off": 328522,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "鋭い眼光：小範囲に石化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5036E",
+   "path": "159",
+   "off": 328558,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(するどいがんこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5082E",
+   "path": "160",
+   "off": 329774,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "火車",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5083A",
+   "path": "160",
+   "off": 329786,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かしゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@50B4A",
+   "path": "160",
+   "off": 330570,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "黄昏の微睡み：中範囲横直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@50B76",
+   "path": "160",
+   "off": 330614,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たそがれのまどろみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5102E",
+   "path": "161",
+   "off": 331822,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "日照神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5103E",
+   "path": "161",
+   "off": 331838,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひでりがみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@51352",
+   "path": "161",
+   "off": 332626,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大旱魃：中範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@51376",
+   "path": "161",
+   "off": 332662,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいかんばつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5182E",
+   "path": "162",
+   "off": 333870,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "餓鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5183A",
+   "path": "162",
+   "off": 333882,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(がき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@51B4A",
+   "path": "162",
+   "off": 334666,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "腹ペコ大王：小範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@51B6E",
+   "path": "162",
+   "off": 334702,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はらぺこだいおう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5202E",
+   "path": "163",
+   "off": 335918,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "僵屍",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5203A",
+   "path": "163",
+   "off": 335930,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きょうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5234E",
+   "path": "163",
+   "off": 336718,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "僵屍ジャンプ：小範囲に吸収攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5237A",
+   "path": "163",
+   "off": 336762,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きょうしじゃんぷ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5283A",
+   "path": "164",
+   "off": 337978,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しゃちほこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@52B4E",
+   "path": "164",
+   "off": 338766,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "すごい捕鯨：中範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@52B72",
+   "path": "164",
+   "off": 338802,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(すごいほげい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5302E",
+   "path": "165",
+   "off": 340014,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "化け鯨",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5303E",
+   "path": "165",
+   "off": 340030,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ばけくじら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@53352",
+   "path": "165",
+   "off": 340818,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "北の荒波：中範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@53376",
+   "path": "165",
+   "off": 340854,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きたのあらなみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5382E",
+   "path": "166",
+   "off": 342062,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土蜘蛛",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5383E",
+   "path": "166",
+   "off": 342078,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(つちぐも)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@53B52",
+   "path": "166",
+   "off": 342866,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "ねばねばした糸：小範囲に崩し攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@53B7A",
+   "path": "166",
+   "off": 342906,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ねばねばしたいと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5402E",
+   "path": "167",
+   "off": 344110,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "絡新婦",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5403E",
+   "path": "167",
+   "off": 344126,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(じょろうぐも)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@54356",
+   "path": "167",
+   "off": 344918,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "子蜘蛛大行進：小範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5437E",
+   "path": "167",
+   "off": 344958,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こぐもだいこうしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5482E",
+   "path": "168",
+   "off": 346158,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "黄泉醜女",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5483E",
+   "path": "168",
+   "off": 346174,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(よもつしこめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@54B56",
+   "path": "168",
+   "off": 346966,
+   "max": 38,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "追いすがる鉤爪：小範囲に吸収攻撃で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@54B86",
+   "path": "168",
+   "off": 347014,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おいすがるかぎづめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5502E",
+   "path": "169",
+   "off": 348206,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "八百比丘尼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@55042",
+   "path": "169",
+   "off": 348226,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やおびくに)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@55356",
+   "path": "169",
+   "off": 349014,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "不死読経：広範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5537E",
+   "path": "169",
+   "off": 349054,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふしどきょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5582E",
+   "path": "170",
+   "off": 350254,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "黄泉軍",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5583E",
+   "path": "170",
+   "off": 350270,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(よもついくさ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@55B56",
+   "path": "170",
+   "off": 351062,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "合戦大好き：小範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@55B7E",
+   "path": "170",
+   "off": 351102,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かっせんだいすき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5602E",
+   "path": "171",
+   "off": 352302,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "千人斬り",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5603E",
+   "path": "171",
+   "off": 352318,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せんにんぎり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@56356",
+   "path": "171",
+   "off": 353110,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "辻斬り：小範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5637A",
+   "path": "171",
+   "off": 353146,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つじぎり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5682E",
+   "path": "172",
+   "off": 354350,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "ガシャ髑髏",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@56842",
+   "path": "172",
+   "off": 354370,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(がしゃどくろ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@56B5A",
+   "path": "172",
+   "off": 355162,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "巨大なる胸骨：小範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@56B82",
+   "path": "172",
+   "off": 355202,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きょだいなるあばら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5702E",
+   "path": "173",
+   "off": 356398,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "隠形鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5703E",
+   "path": "173",
+   "off": 356414,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おんぎょうき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@57356",
+   "path": "173",
+   "off": 357206,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "隠れたる脅威：中範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5737E",
+   "path": "173",
+   "off": 357246,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かくれたるきょうい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5782E",
+   "path": "174",
+   "off": 358446,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "荒波吐神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5783E",
+   "path": "174",
+   "off": 358462,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あらはばきしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@57B56",
+   "path": "174",
+   "off": 359254,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "縄文光線：中範囲にランダム変化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@57B82",
+   "path": "174",
+   "off": 359298,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(じょうもんびーむ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5802E",
+   "path": "175",
+   "off": 360494,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5803A",
+   "path": "175",
+   "off": 360506,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(きんき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5834A",
+   "path": "175",
+   "off": 361290,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "金色の振動：中範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@58372",
+   "path": "175",
+   "off": 361330,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こんじきのしんどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5882E",
+   "path": "176",
+   "off": 362542,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鎌鼬",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5883A",
+   "path": "176",
+   "off": 362554,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かまいたち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@58B4E",
+   "path": "176",
+   "off": 363342,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "魔風：小範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@58B6E",
+   "path": "176",
+   "off": 363374,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(まふう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5902E",
+   "path": "177",
+   "off": 364590,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "風鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5903A",
+   "path": "177",
+   "off": 364602,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふうき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5934A",
+   "path": "177",
+   "off": 365386,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "逆巻く嵐：中範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5936E",
+   "path": "177",
+   "off": 365422,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さかまくあらし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5982E",
+   "path": "178",
+   "off": 366638,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪女",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5983A",
+   "path": "178",
+   "off": 366650,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ゆきおんな)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@59B4E",
+   "path": "178",
+   "off": 367438,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "冷たい唇：中範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@59B72",
+   "path": "178",
+   "off": 367474,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つめたいくちびる)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A02E",
+   "path": "179",
+   "off": 368686,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "水鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A03A",
+   "path": "179",
+   "off": 368698,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(すいき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A34A",
+   "path": "179",
+   "off": 369482,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "大洪水：中範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A36E",
+   "path": "179",
+   "off": 369518,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(だいこうずい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A82E",
+   "path": "180",
+   "off": 370734,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "狐狗狸",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5A83E",
+   "path": "180",
+   "off": 370750,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こっくり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5AB52",
+   "path": "180",
+   "off": 371538,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "獣憑き：小範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5AB72",
+   "path": "180",
+   "off": 371570,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(けものつき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B02E",
+   "path": "181",
+   "off": 372782,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "六兵衛狸",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B03E",
+   "path": "181",
+   "off": 372798,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ろくべえたぬき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B356",
+   "path": "181",
+   "off": 373590,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "おいしい生活：小範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B37E",
+   "path": "181",
+   "off": 373630,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おいしいせいかつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B82E",
+   "path": "182",
+   "off": 374830,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "中壇元帥",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5B83E",
+   "path": "182",
+   "off": 374846,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ちゅうだんげんすい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5BB5A",
+   "path": "182",
+   "off": 375642,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "風火車：広範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5BB7E",
+   "path": "182",
+   "off": 375678,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふうかしゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C02E",
+   "path": "183",
+   "off": 376878,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "第六天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C03E",
+   "path": "183",
+   "off": 376894,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(だいろくてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C356",
+   "path": "183",
+   "off": 377686,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "魔の欲望：広範囲に吸収攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C37A",
+   "path": "183",
+   "off": 377722,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(まのよくぼう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C82E",
+   "path": "184",
+   "off": 378926,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "摩利支天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5C83E",
+   "path": "184",
+   "off": 378942,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(まりしてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5CB52",
+   "path": "184",
+   "off": 379730,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "神鞭法：超広範囲に横直線火攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5CB7A",
+   "path": "184",
+   "off": 379770,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(じんぺんほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D02E",
+   "path": "185",
+   "off": 380974,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "阿修羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D03E",
+   "path": "185",
+   "off": 380990,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あしゅら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D352",
+   "path": "185",
+   "off": 381778,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "剣の舞：小範囲火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D372",
+   "path": "185",
+   "off": 381810,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つるぎのまい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D82E",
+   "path": "186",
+   "off": 383022,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "歓喜天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5D83E",
+   "path": "186",
+   "off": 383038,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かんぎてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5DB52",
+   "path": "186",
+   "off": 383826,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "和合の油：広範囲に魅了攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5DB76",
+   "path": "186",
+   "off": 383862,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(わごうのあぶら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5E03A",
+   "path": "187",
+   "off": 385082,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ばく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5E34A",
+   "path": "187",
+   "off": 385866,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "夢喰い：小範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5E36A",
+   "path": "187",
+   "off": 385898,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ゆめくい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5E82E",
+   "path": "188",
+   "off": 387118,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "綾女",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5E83A",
+   "path": "188",
+   "off": 387130,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あやめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5EB4A",
+   "path": "188",
+   "off": 387914,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "朝露の牛車：小範囲に羅刹で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5EB72",
+   "path": "188",
+   "off": 387954,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あさつゆのぎっしゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F02E",
+   "path": "189",
+   "off": 389166,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "葉常",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F03A",
+   "path": "189",
+   "off": 389178,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はつね)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F34A",
+   "path": "189",
+   "off": 389962,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "素足の護衛：小範囲に金剛で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F372",
+   "path": "189",
+   "off": 390002,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(すあしのごえい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F82E",
+   "path": "190",
+   "off": 391214,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蜜虫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5F83A",
+   "path": "190",
+   "off": 391226,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(みつむし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5FB4E",
+   "path": "190",
+   "off": 392014,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "藤色模様：小範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@5FB72",
+   "path": "190",
+   "off": 392050,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふじいろもよう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6002E",
+   "path": "191",
+   "off": 393262,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "山吹",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6003A",
+   "path": "191",
+   "off": 393274,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(やまぶき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6034E",
+   "path": "191",
+   "off": 394062,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "山吹の香り：小範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@60376",
+   "path": "191",
+   "off": 394102,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やまぶきのかおり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6082E",
+   "path": "192",
+   "off": 395310,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "文虫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6083A",
+   "path": "192",
+   "off": 395322,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふみむし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@60B4E",
+   "path": "192",
+   "off": 396110,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "吸い付く舌：中範囲に生命力回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@60B76",
+   "path": "192",
+   "off": 396150,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(すいつくした)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6102E",
+   "path": "193",
+   "off": 397358,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "青虫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6103A",
+   "path": "193",
+   "off": 397370,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あおむし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6134E",
+   "path": "193",
+   "off": 398158,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "竜胆酒：中範囲に金剛で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@61372",
+   "path": "193",
+   "off": 398194,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(りんどうしゅ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6182E",
+   "path": "194",
+   "off": 399406,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "玉藻前",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6183E",
+   "path": "194",
+   "off": 399422,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たまものまえ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@61B56",
+   "path": "194",
+   "off": 400214,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "柔らかい膝枕：中範囲に石化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@61B7E",
+   "path": "194",
+   "off": 400254,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やわらかいひざまくら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6202E",
+   "path": "195",
+   "off": 401454,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "葛葉",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6203A",
+   "path": "195",
+   "off": 401466,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くずのは)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6234E",
+   "path": "195",
+   "off": 402254,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "信田の子守唄：超広範囲に祝福で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6237A",
+   "path": "195",
+   "off": 402298,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しのだのこもりうた)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6282E",
+   "path": "196",
+   "off": 403502,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "般若",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6283A",
+   "path": "196",
+   "off": 403514,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はんにゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@62B4E",
+   "path": "196",
+   "off": 404302,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "怨み節：小範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@62B6E",
+   "path": "196",
+   "off": 404334,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(うらみぶし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6302E",
+   "path": "197",
+   "off": 405550,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "紅葉",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6303A",
+   "path": "197",
+   "off": 405562,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(もみじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6334A",
+   "path": "197",
+   "off": 406346,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "炎の雨：広範囲に縦直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@63372",
+   "path": "197",
+   "off": 406386,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほのおのあめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6382E",
+   "path": "198",
+   "off": 407598,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "輪入道",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6383E",
+   "path": "198",
+   "off": 407614,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(わにゅうどう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@63B56",
+   "path": "198",
+   "off": 408406,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "魂の放射：小範囲に縦直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@63B82",
+   "path": "198",
+   "off": 408450,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たましいのほうしゃ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6402E",
+   "path": "199",
+   "off": 409646,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "朧車",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6403A",
+   "path": "199",
+   "off": 409658,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おぼろぐるま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@64352",
+   "path": "199",
+   "off": 410450,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "車輪大回転：小範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6437A",
+   "path": "199",
+   "off": 410490,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しゃりんだいかいてん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6482E",
+   "path": "200",
+   "off": 411694,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "恵比寿",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6483E",
+   "path": "200",
+   "off": 411710,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(えびす)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@64B4E",
+   "path": "200",
+   "off": 412494,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "一本釣り：超広範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@64B76",
+   "path": "200",
+   "off": 412534,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いっぽんづり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6502E",
+   "path": "201",
+   "off": 413742,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "太公望",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6503E",
+   "path": "201",
+   "off": 413758,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(たいこうぼう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@65356",
+   "path": "201",
+   "off": 414550,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "百の兵法：広範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6537A",
+   "path": "201",
+   "off": 414586,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひゃくのへいほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6582E",
+   "path": "202",
+   "off": 415790,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "櫛名田比売命",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@65842",
+   "path": "202",
+   "off": 415810,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くしなだひめのみこと)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@65B62",
+   "path": "202",
+   "off": 416610,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "豊穣の唄：超広範囲の味方を蘇生",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@65B8A",
+   "path": "202",
+   "off": 416650,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ほうじょうのうた)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6602E",
+   "path": "203",
+   "off": 417838,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "乙姫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6603A",
+   "path": "203",
+   "off": 417850,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(おとひめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6634E",
+   "path": "203",
+   "off": 418638,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "玉手箱：中範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@66372",
+   "path": "203",
+   "off": 418674,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たまてばこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6683A",
+   "path": "204",
+   "off": 419898,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@66B4A",
+   "path": "204",
+   "off": 420682,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "蜃気楼の兵：広範囲の暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@66B6E",
+   "path": "204",
+   "off": 420718,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しんきろうのへい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6702E",
+   "path": "205",
+   "off": 421934,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "生霊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6703A",
+   "path": "205",
+   "off": 421946,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(イチジャマ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6734E",
+   "path": "205",
+   "off": 422734,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "焼ける線香：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@67376",
+   "path": "205",
+   "off": 422774,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やけるせんこう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6782E",
+   "path": "206",
+   "off": 423982,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "飛頭蛮",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6783E",
+   "path": "206",
+   "off": 423998,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ひとうばん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@67B52",
+   "path": "206",
+   "off": 424786,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "首集会：小範囲に火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@67B76",
+   "path": "206",
+   "off": 424822,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(くびしゅうかい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6802E",
+   "path": "207",
+   "off": 426030,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "以津真天",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6803E",
+   "path": "207",
+   "off": 426046,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いつまで)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@68352",
+   "path": "207",
+   "off": 426834,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "苦悶の呻き：小範囲に横直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6837E",
+   "path": "207",
+   "off": 426878,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(くもんのうめき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6882E",
+   "path": "208",
+   "off": 428078,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天狐",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6883A",
+   "path": "208",
+   "off": 428090,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てんこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@68B4A",
+   "path": "208",
+   "off": 428874,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "六字明王法：中範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@68B6E",
+   "path": "208",
+   "off": 428910,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ろくじみょうおうほう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6902E",
+   "path": "209",
+   "off": 430126,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "地狐",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6903A",
+   "path": "209",
+   "off": 430138,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ちこ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6934A",
+   "path": "209",
+   "off": 430922,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "狐の嫁入り：小範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6936E",
+   "path": "209",
+   "off": 430958,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(きつねのよめいり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6982E",
+   "path": "210",
+   "off": 432174,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土公神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6983E",
+   "path": "210",
+   "off": 432190,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(どこうしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@69B52",
+   "path": "210",
+   "off": 432978,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "土地守：中範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@69B76",
+   "path": "210",
+   "off": 433014,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(とちもり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A02E",
+   "path": "211",
+   "off": 434222,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "牛頭天王",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A03E",
+   "path": "211",
+   "off": 434238,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ごずてんのう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A356",
+   "path": "211",
+   "off": 435030,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "死の伝染病：中範囲に毒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A37A",
+   "path": "211",
+   "off": 435066,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しのでんせんびょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A82E",
+   "path": "212",
+   "off": 436270,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "式王子",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6A83E",
+   "path": "212",
+   "off": 436286,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しきおうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6AB52",
+   "path": "212",
+   "off": 437074,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "紙の刀：中範囲に木属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6AB76",
+   "path": "212",
+   "off": 437110,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(かみのかたな)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B02E",
+   "path": "213",
+   "off": 438318,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "白鷺",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B03A",
+   "path": "213",
+   "off": 438330,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しらさぎ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B34E",
+   "path": "213",
+   "off": 439118,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "式追ひ：小範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B36E",
+   "path": "213",
+   "off": 439150,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しきおい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B82E",
+   "path": "214",
+   "off": 440366,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "伏姫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6B83A",
+   "path": "214",
+   "off": 440378,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふせひめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6BB4E",
+   "path": "214",
+   "off": 441166,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "八つの霊珠：超広範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6BB76",
+   "path": "214",
+   "off": 441206,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やっつのれいじゅ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C02E",
+   "path": "215",
+   "off": 442414,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沙門",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C03A",
+   "path": "215",
+   "off": 442426,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しゃもん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C34E",
+   "path": "215",
+   "off": 443214,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "ふわふわ毛玉：小範囲に金剛で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C376",
+   "path": "215",
+   "off": 443254,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふわふわけだま)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C82E",
+   "path": "216",
+   "off": 444462,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "宮毘羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6C83E",
+   "path": "216",
+   "off": 444478,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(くびら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6CB4E",
+   "path": "216",
+   "off": 445262,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "血流の波紋：中範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6CB76",
+   "path": "216",
+   "off": 445302,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(けつりゅうのはもん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D02E",
+   "path": "217",
+   "off": 446510,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "因達羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D03E",
+   "path": "217",
+   "off": 446526,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(いんだら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D352",
+   "path": "217",
+   "off": 447314,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "芸術の炎：中範囲に縦直線火属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D37E",
+   "path": "217",
+   "off": 447358,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(げいじゅつのほのお)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D82E",
+   "path": "218",
+   "off": 448558,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "伐析羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6D83E",
+   "path": "218",
+   "off": 448574,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ばさら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6DB4E",
+   "path": "218",
+   "off": 449358,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "戦場の恵み：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6DB76",
+   "path": "218",
+   "off": 449398,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(せんじょうのめぐみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E02E",
+   "path": "219",
+   "off": 450606,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "波夷羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E03E",
+   "path": "219",
+   "off": 450622,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はいら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E34E",
+   "path": "219",
+   "off": 451406,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "薬師の大槌：中範囲に吹飛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E372",
+   "path": "219",
+   "off": 451442,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(やくしのおおづち)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E82E",
+   "path": "220",
+   "off": 452654,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "迷企羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6E83E",
+   "path": "220",
+   "off": 452670,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(めきら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6EB4E",
+   "path": "220",
+   "off": 453454,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "平等なる裁き：中範囲に羅刹で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6EB76",
+   "path": "220",
+   "off": 453494,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(びょうどうなるさばき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F02E",
+   "path": "221",
+   "off": 454702,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "摩虎羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F03E",
+   "path": "221",
+   "off": 454718,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(まごら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F34E",
+   "path": "221",
+   "off": 455502,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "圧倒する力：超広範囲に暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F376",
+   "path": "221",
+   "off": 455542,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(あっとうするちから)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F82E",
+   "path": "222",
+   "off": 456750,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "安底羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6F83E",
+   "path": "222",
+   "off": 456766,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あんてら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6FB52",
+   "path": "222",
+   "off": 457554,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "変化する肉体：広範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@6FB7A",
+   "path": "222",
+   "off": 457594,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(へんかするにくたい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7002E",
+   "path": "223",
+   "off": 458798,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "真達羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7003E",
+   "path": "223",
+   "off": 458814,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しんだら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@70352",
+   "path": "223",
+   "off": 459602,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "おねだり上手：中範囲に盗み技で反撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7037E",
+   "path": "223",
+   "off": 459646,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(おねだりじょうず)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7082E",
+   "path": "224",
+   "off": 460846,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "安仁羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7083E",
+   "path": "224",
+   "off": 460862,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あにら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@70B4E",
+   "path": "224",
+   "off": 461646,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "停戦交渉：中範囲に武器弾き攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@70B76",
+   "path": "224",
+   "off": 461686,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ていせんこうしょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7102E",
+   "path": "225",
+   "off": 462894,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "招杜羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7103E",
+   "path": "225",
+   "off": 462910,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しょうとら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@71352",
+   "path": "225",
+   "off": 463698,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "闘いの挽歌：中範囲に昏倒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@71376",
+   "path": "225",
+   "off": 463734,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(たたかいのばんか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7182E",
+   "path": "226",
+   "off": 464942,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "珊底羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7183E",
+   "path": "226",
+   "off": 464958,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さんてら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@71B52",
+   "path": "226",
+   "off": 465746,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "月夜の求婚：広範囲に魅了攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@71B76",
+   "path": "226",
+   "off": 465782,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つきよのきゅうこん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7202E",
+   "path": "227",
+   "off": 466990,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "毘羯羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7203E",
+   "path": "227",
+   "off": 467006,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びがら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7234E",
+   "path": "227",
+   "off": 467790,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "不屈の闘志：中範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7237A",
+   "path": "227",
+   "off": 467834,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふくつのとうし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7282E",
+   "path": "228",
+   "off": 469038,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "人魚",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7283A",
+   "path": "228",
+   "off": 469050,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(にんぎょ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@72B4E",
+   "path": "228",
+   "off": 469838,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "活造り：中範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@72B72",
+   "path": "228",
+   "off": 469874,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(いけづくり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7302E",
+   "path": "229",
+   "off": 471086,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鯰神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7303A",
+   "path": "229",
+   "off": 471098,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(なまずがみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7334E",
+   "path": "229",
+   "off": 471886,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "微震：小範囲に崩し攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7336E",
+   "path": "229",
+   "off": 471918,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(びしん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7382E",
+   "path": "230",
+   "off": 473134,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "胡蝶",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7383A",
+   "path": "230",
+   "off": 473146,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こちょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@73B4E",
+   "path": "230",
+   "off": 473934,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "夢幻の鱗粉：中範囲に魅了攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@73B72",
+   "path": "230",
+   "off": 473970,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(むげんのりんぷん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7402E",
+   "path": "231",
+   "off": 475182,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "入内雀",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7403E",
+   "path": "231",
+   "off": 475198,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(にゅうないすずめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7435A",
+   "path": "231",
+   "off": 475994,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "雀の大群：小範囲に暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7437E",
+   "path": "231",
+   "off": 476030,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(すずめのたいぐん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7482E",
+   "path": "232",
+   "off": 477230,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "常元虫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7483E",
+   "path": "232",
+   "off": 477246,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(つねもとむし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@74B56",
+   "path": "232",
+   "off": 478038,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "罪人の縄：小範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@74B7A",
+   "path": "232",
+   "off": 478074,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(とがびとのなわ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7502E",
+   "path": "233",
+   "off": 479278,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "三尸",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7503A",
+   "path": "233",
+   "off": 479290,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(さんし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7534A",
+   "path": "233",
+   "off": 480074,
+   "max": 38,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "天帝への密告：小範囲にランダム変化攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7537A",
+   "path": "233",
+   "off": 480122,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(てんていへのみっこく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7582E",
+   "path": "234",
+   "off": 481326,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "門神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7583A",
+   "path": "234",
+   "off": 481338,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(もんじん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@75B4E",
+   "path": "234",
+   "off": 482126,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "通行止め：小範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@75B72",
+   "path": "234",
+   "off": 482162,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(つうこうどめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7602E",
+   "path": "235",
+   "off": 483374,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "金剛力士",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7603E",
+   "path": "235",
+   "off": 483390,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(こんごうりきし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@76356",
+   "path": "235",
+   "off": 484182,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "四股踏み：小範囲に三種支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7637A",
+   "path": "235",
+   "off": 484218,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しこふみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7682E",
+   "path": "236",
+   "off": 485422,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天津甕星神",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@76842",
+   "path": "236",
+   "off": 485442,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あまつみかぼしのかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@76B62",
+   "path": "236",
+   "off": 486242,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "侵蝕する氷河：広範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@76B8A",
+   "path": "236",
+   "off": 486282,
+   "max": 24,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(しんしょくするひょうが)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7702E",
+   "path": "237",
+   "off": 487470,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天邪鬼",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7703E",
+   "path": "237",
+   "off": 487486,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あまのじゃく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@77356",
+   "path": "237",
+   "off": 488278,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "ひねくれた願い：広範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7737E",
+   "path": "237",
+   "off": 488318,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひねくれたねがい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7782E",
+   "path": "238",
+   "off": 489518,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "油壷",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7783A",
+   "path": "238",
+   "off": 489530,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(あぶらつぼ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@77B4E",
+   "path": "238",
+   "off": 490318,
+   "max": 36,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "ぎらぎらした料理：小範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@77B7A",
+   "path": "238",
+   "off": 490362,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぎらぎらしたりょうり)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7802E",
+   "path": "239",
+   "off": 491566,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "甕長",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7803A",
+   "path": "239",
+   "off": 491578,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(かめおさ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7834E",
+   "path": "239",
+   "off": 492366,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "呑み比べ：小範囲の生命力を回復",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@78376",
+   "path": "239",
+   "off": 492406,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(のみくらべ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7882E",
+   "path": "240",
+   "off": 493614,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "琴古主",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7883E",
+   "path": "240",
+   "off": 493630,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ことふるぬし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@78B56",
+   "path": "240",
+   "off": 494422,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "外れた音色：小範囲に混乱攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@78B7A",
+   "path": "240",
+   "off": 494458,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(はずれたねいろ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7902E",
+   "path": "241",
+   "off": 495662,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "琵琶牧々",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7903E",
+   "path": "241",
+   "off": 495678,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びわぼくぼく)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@79356",
+   "path": "241",
+   "off": 496470,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "絡み付く弦：小範囲に盗み技で攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7937E",
+   "path": "241",
+   "off": 496510,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(からみつくげん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7982E",
+   "path": "242",
+   "off": 497710,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "骨唐傘",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7983E",
+   "path": "242",
+   "off": 497726,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ほねからかさ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@79B56",
+   "path": "242",
+   "off": 498518,
+   "max": 34,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "がさがさした紙：小範囲に孔雀で支援",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@79B82",
+   "path": "242",
+   "off": 498562,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(がさがさしたかみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A02E",
+   "path": "243",
+   "off": 499758,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "霊鬼面",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A03E",
+   "path": "243",
+   "off": 499774,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(れいきめん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A352",
+   "path": "243",
+   "off": 500562,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "人肌の面：小範囲に暗闇攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A376",
+   "path": "243",
+   "off": 500598,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ひとはだのめん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A82E",
+   "path": "244",
+   "off": 501806,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雲外鏡",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7A83E",
+   "path": "244",
+   "off": 501822,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(うんがいきょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7AB56",
+   "path": "244",
+   "off": 502614,
+   "max": 32,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "恋する鏡：小範囲の状態変化を治療",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7AB7E",
+   "path": "244",
+   "off": 502654,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(こいするかがみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B02E",
+   "path": "245",
+   "off": 503854,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "文車妖妃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B03E",
+   "path": "245",
+   "off": 503870,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(ふぐるまようひ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B356",
+   "path": "245",
+   "off": 504662,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "不幸の文：小範囲に睡眠攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B37A",
+   "path": "245",
+   "off": 504698,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ふこうのふみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B82E",
+   "path": "246",
+   "off": 505902,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鋼丸",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7B83A",
+   "path": "246",
+   "off": 505914,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(はがねまる)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7BB4E",
+   "path": "246",
+   "off": 506702,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "斬鉄剣：中範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7BB72",
+   "path": "246",
+   "off": 506738,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ざんてつけん)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C02E",
+   "path": "247",
+   "off": 507950,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "画霊",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C03A",
+   "path": "247",
+   "off": 507962,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(がりょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C34E",
+   "path": "247",
+   "off": 508750,
+   "max": 30,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "絶叫する名画：小範囲に昏倒攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C376",
+   "path": "247",
+   "off": 508790,
+   "max": 22,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ぜっきょうするめいが)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C82E",
+   "path": "248",
+   "off": 509998,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "毘蛇羅",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7C83E",
+   "path": "248",
+   "off": 510014,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(びだら)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7CB4E",
+   "path": "248",
+   "off": 510798,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "滴る鮮血：小範囲の味方を蘇生",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7CB72",
+   "path": "248",
+   "off": 510834,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(したたるせんけつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D02E",
+   "path": "249",
+   "off": 512046,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "羅刹",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D03A",
+   "path": "249",
+   "off": 512058,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(らせつ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D34A",
+   "path": "249",
+   "off": 512842,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "皆殺し：広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D36E",
+   "path": "249",
+   "off": 512878,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(みなごろし)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D82E",
+   "path": "250",
+   "off": 514094,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "斉天大聖",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7D83E",
+   "path": "250",
+   "off": 514110,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(せいてんたいせい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7DB5A",
+   "path": "250",
+   "off": 514906,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "如意棒：広範囲に金属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7DB7E",
+   "path": "250",
+   "off": 514942,
+   "max": 12,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(にょいぼう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E02E",
+   "path": "251",
+   "off": 516142,
+   "max": 4,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鍾馗",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E03A",
+   "path": "251",
+   "off": 516154,
+   "max": 10,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しょうき)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E34E",
+   "path": "251",
+   "off": 516942,
+   "max": 26,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "五月封じ：小範囲に凍結攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E372",
+   "path": "251",
+   "off": 516978,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(さつきふうじ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E82E",
+   "path": "252",
+   "off": 518190,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "天蓬元帥",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7E83E",
+   "path": "252",
+   "off": 518206,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(てんほうげんすい)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7EB5A",
+   "path": "252",
+   "off": 519002,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "肉弾落下：広範囲に土属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7EB7E",
+   "path": "252",
+   "off": 519038,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(にくだんらっか)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F02E",
+   "path": "253",
+   "off": 520238,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "捲簾大将",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F03E",
+   "path": "253",
+   "off": 520254,
+   "max": 20,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(けんれんたいしょう)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F35A",
+   "path": "253",
+   "off": 521050,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "髑髏の河：広範囲に水属性攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F37E",
+   "path": "253",
+   "off": 521086,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(どくろのかわ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F82E",
+   "path": "254",
+   "off": 522286,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "七人将門",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7F83E",
+   "path": "254",
+   "off": 522302,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しちにんまさかど)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7FB5A",
+   "path": "254",
+   "off": 523098,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "昔日の怨み：中範囲に呪詛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@7FB7E",
+   "path": "254",
+   "off": 523134,
+   "max": 18,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(せきじつのうらみ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8002E",
+   "path": "255",
+   "off": 524334,
+   "max": 6,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "七本鮫",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8003E",
+   "path": "255",
+   "off": 524350,
+   "max": 14,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "(しちほんざめ)",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@80356",
+   "path": "255",
+   "off": 525142,
+   "max": 28,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "七つの背鰭：小範囲に吹飛攻撃",
+   "en": ""
+  },
+  {
+   "id": "DAT/SYSTEM/SIKI_SCR.MFP@8037A",
+   "path": "255",
+   "off": 525178,
+   "max": 16,
+   "kind": "mscd",
+   "slot": 5,
+   "jp": "(ななつのせびれ)",
+   "en": ""
+  }
+ ]
+}

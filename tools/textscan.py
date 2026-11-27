@@ -20,14 +20,21 @@ KANA_KANJI = re.compile(r"[ぁ-ヿ一-鿿]")
 
 def children(data):
     """Entries of an MFP ('M') or MTP ('T') container, else None."""
+    ents = entries(data)
+    return ents and [data[o:o + s] for o, s in ents]
+
+
+def entries(data):
+    """[(offset, size)] of an MFP ('M') or MTP ('T') container's entries, else None."""
     if len(data) < 8 or data[0] not in (0x4D, 0x54) or data[1] & 0x70:
         return None
     try:
-        if data[0] == 0x54:  # MTP: 'T', 0, u16 count, u32 size x count, records packed (docs/re/formats.md)
+        if data[0] == 0x54:  # MTP: 'T', 0, u16 count, u32 size x count, records 4-aligned (docs/re/formats.md)
             n = struct.unpack_from("<H", data, 2)[0]
             sizes = struct.unpack_from(f"<{n}I", data, 4)
             pos, ents = 4 + 4 * n, []
             for s in sizes:
+                pos = (pos + 3) & -4
                 ents.append((None, pos, s))
                 pos += s
         else:
@@ -36,7 +43,7 @@ def children(data):
         return None
     if not ents or ents[-1][1] + ents[-1][2] > len(data) or ents[-1][1] + ents[-1][2] < len(data) - 0x800:
         return None
-    return [data[o:o + s] for _, o, s in ents]
+    return [(o, s) for _, o, s in ents]
 
 
 def is_tim(d):
@@ -46,8 +53,8 @@ def is_tim(d):
 def is_fpk(d):
     if len(d) < 6:
         return False
-    n = struct.unpack_from("<I", d, 0)[0]
-    return 0 < n < 8000 and len(d) == 4 + 2 * n + 64 * n
+    n = struct.unpack_from("<I", d, 0)[0]  # glyphs 64 bytes (16x16), 16 in NAME.MFP entry 5's kana set
+    return 0 < n < 8000 and any(len(d) == 4 + 2 * n + g * n for g in (16, 32, 64))
 
 
 def font_chars():
@@ -83,12 +90,19 @@ def runs(d, minc):
 
 
 def walk(data, path, depth=0):
-    kids = children(data) if depth < 4 else None
+    for p, _, d in walk_at(data, path, 0, depth):
+        yield p, d
+
+
+def walk_at(data, path, base=0, depth=0):
+    """Yield (path, offset in the outermost file, bytes) for every non-TIM, non-font leaf.
+    MTP record lists stay whole: their size tables don't give the record stride (docs/re/formats.md)."""
+    kids = entries(data) if depth < 4 and data[:1] != b"T" else None
     if kids:
-        for i, k in enumerate(kids):
-            yield from walk(k, f"{path}/{i}", depth + 1)
+        for i, (o, s) in enumerate(kids):
+            yield from walk_at(data[o:o + s], f"{path}/{i}", base + o, depth + 1)
     elif not is_tim(data) and not is_fpk(data):
-        yield path, data
+        yield path, base, data
 
 
 def main():

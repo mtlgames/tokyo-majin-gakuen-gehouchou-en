@@ -1,0 +1,579 @@
+{
+ "files": [
+  "DATY/OV/OV_DTL.BIN"
+ ],
+ "entries": [
+  {
+   "id": "DATY/OV/OV_DTL.BIN@164",
+   "path": "",
+   "off": 356,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECD2C",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5584",
+    "DATY/OV/OV_DTL.BIN+FA18"
+   ],
+   "jp": "四番",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@16C",
+   "path": "",
+   "off": 364,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECD34",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+557C",
+    "DATY/OV/OV_DTL.BIN+FADC"
+   ],
+   "jp": "参番",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@174",
+   "path": "",
+   "off": 372,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECD3C",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5574",
+    "DATY/OV/OV_DTL.BIN+FBAC"
+   ],
+   "jp": "弐番",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@17C",
+   "path": "",
+   "off": 380,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECD44",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+556C",
+    "DATY/OV/OV_DTL.BIN+FC7C"
+   ],
+   "jp": "壱番",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@204",
+   "path": "",
+   "off": 516,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ECDCC",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+158F8"
+   ],
+   "jp": "句詠み",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@20C",
+   "path": "",
+   "off": 524,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ECDD4",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+15924"
+   ],
+   "jp": "全句詠み",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@32C",
+   "path": "",
+   "off": 812,
+   "max": 22,
+   "kind": "exe",
+   "addr": "800ECEF4",
+   "refs": [
+    "DATS/OV/OV_TALK.BIN+D3C",
+    "DATY/OV/OV_DTL.BIN+186AC"
+   ],
+   "jp": "２話が終了すると・・・",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@344",
+   "path": "",
+   "off": 836,
+   "max": 24,
+   "kind": "exe",
+   "addr": "800ECF0C",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+18674",
+    "DATY/OV/OV_DTL.BIN+18698"
+   ],
+   "jp": "１５話が終了すると・・・",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3E4",
+   "path": "",
+   "off": 996,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECFAC",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+1C5B0",
+    "DATY/OV/OV_DTL.BIN+1C7BC",
+    "DATY/OV/OV_DTL.BIN+1CC24"
+   ],
+   "jp": "所持",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3F0",
+   "path": "",
+   "off": 1008,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECFB8",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+1C9C8"
+   ],
+   "jp": "購入",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3F8",
+   "path": "",
+   "off": 1016,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECFC0",
+   "refs": [
+    "DATY/OV/OV_DTL.BIN+1CA60"
+   ],
+   "jp": "取消",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@400",
+   "path": "",
+   "off": 1024,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ECFC8",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN+AE4C",
+    "DATS/OV/OV_DISC.BIN+8A4",
+    "DATY/OV/OV_DTL.BIN+1CAD0"
+   ],
+   "jp": "下取購入",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@40C",
+   "path": "",
+   "off": 1036,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECFD4",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN+AEA0",
+    "DATS/OV/OV_ADV.BIN.w+16EB0",
+    "DATY/OV/OV_DTL.BIN+1CCE4"
+   ],
+   "jp": "売却",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@414",
+   "path": "",
+   "off": 1044,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECFDC",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN.w+1E028",
+    "DATS/OV/OV_ADV.BIN.w+16EA8",
+    "DATY/OV/OV_DTL.BIN+1CCF0"
+   ],
+   "jp": "決定",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@41C",
+   "path": "",
+   "off": 1052,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ECFE4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16EA4",
+    "DATY/OV/OV_DTL.BIN+1CD18"
+   ],
+   "jp": "取り消し",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@428",
+   "path": "",
+   "off": 1064,
+   "max": 18,
+   "kind": "exe",
+   "addr": "800ECFF0",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16E9C",
+    "DATY/OV/OV_DTL.BIN+1CE7C"
+   ],
+   "jp": "あと　　個持てます",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@43C",
+   "path": "",
+   "off": 1084,
+   "max": 10,
+   "kind": "exe",
+   "addr": "800ED004",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16E88",
+    "DATY/OV/OV_DTL.BIN+1CF1C"
+   ],
+   "jp": "　　　　個",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@448",
+   "path": "",
+   "off": 1096,
+   "max": 14,
+   "kind": "exe",
+   "addr": "800ED010",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16E7C",
+    "DATY/OV/OV_DTL.BIN+1CF48"
+   ],
+   "jp": "　持っています",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@1117",
+   "path": "",
+   "off": 4375,
+   "max": 6,
+   "kind": "noise",
+   "term": "18",
+   "jp": "痩育4@",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@13FB",
+   "path": "",
+   "off": 5115,
+   "max": 6,
+   "kind": "noise",
+   "term": "18",
+   "jp": "痩育4@",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3394",
+   "path": "",
+   "off": 13204,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ы",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@33EE",
+   "path": "",
+   "off": 13294,
+   "max": 6,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "J%精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3414",
+   "path": "",
+   "off": 13332,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3438",
+   "path": "",
+   "off": 13368,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@35B4",
+   "path": "",
+   "off": 13748,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ы",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@360E",
+   "path": "",
+   "off": 13838,
+   "max": 6,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "J%精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3634",
+   "path": "",
+   "off": 13876,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3658",
+   "path": "",
+   "off": 13912,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3832",
+   "path": "",
+   "off": 14386,
+   "max": 6,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "J%精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3858",
+   "path": "",
+   "off": 14424,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@387C",
+   "path": "",
+   "off": 14460,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@39F4",
+   "path": "",
+   "off": 14836,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ы",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3A4E",
+   "path": "",
+   "off": 14926,
+   "max": 6,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "J%精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3A74",
+   "path": "",
+   "off": 14964,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@3A98",
+   "path": "",
+   "off": 15000,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "精ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4162",
+   "path": "",
+   "off": 16738,
+   "max": 4,
+   "kind": "noise",
+   "term": "C3",
+   "jp": "匠蛤",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@42F6",
+   "path": "",
+   "off": 17142,
+   "max": 6,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "丐蛤ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@431C",
+   "path": "",
+   "off": 17180,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "蛤ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@434F",
+   "path": "",
+   "off": 17231,
+   "max": 5,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "<蛤ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4374",
+   "path": "",
+   "off": 17268,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "蛤ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4398",
+   "path": "",
+   "off": 17304,
+   "max": 4,
+   "kind": "noise",
+   "term": "A0",
+   "jp": "蛤ロ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4D8F",
+   "path": "",
+   "off": 19855,
+   "max": 5,
+   "kind": "noise",
+   "term": "05",
+   "jp": "<減レ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4D9C",
+   "path": "",
+   "off": 19868,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800F1964",
+   "jp": "減ｌ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4DA8",
+   "path": "",
+   "off": 19880,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800F1970",
+   "jp": "減レ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4DC8",
+   "path": "",
+   "off": 19912,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800F1990",
+   "jp": "減ｌ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4DD8",
+   "path": "",
+   "off": 19928,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800F19A0",
+   "jp": "減ｌ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@4DE4",
+   "path": "",
+   "off": 19940,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800F19AC",
+   "jp": "減ｌ",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@53EE",
+   "path": "",
+   "off": 21486,
+   "max": 5,
+   "kind": "noise",
+   "term": "8C",
+   "jp": "あ減c",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@C239",
+   "path": "",
+   "off": 49721,
+   "max": 5,
+   "kind": "noise",
+   "term": "03",
+   "jp": "<竚吶",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_DTL.BIN@C282",
+   "path": "",
+   "off": 49794,
+   "max": 4,
+   "kind": "noise",
+   "term": "03",
+   "jp": "あ吶",
+   "en": ""
+  }
+ ]
+}

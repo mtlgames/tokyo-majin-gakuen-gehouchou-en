@@ -1,0 +1,1996 @@
+{
+ "files": [
+  "DATY/SHOP/EQUIP2.MFP"
+ ],
+ "entries": [
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@10C",
+   "path": "0",
+   "off": 268,
+   "max": 6,
+   "kind": "field",
+   "jp": "緋勇　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@113",
+   "path": "0",
+   "off": 275,
+   "max": 4,
+   "kind": "field",
+   "jp": "龍斗",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@118",
+   "path": "0",
+   "off": 280,
+   "max": 28,
+   "kind": "field",
+   "jp": "　ひゆう　　　たつと　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@135",
+   "path": "0",
+   "off": 309,
+   "max": 6,
+   "kind": "field",
+   "jp": "龍斗　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@148",
+   "path": "0",
+   "off": 328,
+   "max": 6,
+   "kind": "field",
+   "jp": "蓬莱寺",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@14F",
+   "path": "0",
+   "off": 335,
+   "max": 4,
+   "kind": "field",
+   "jp": "京梧",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@154",
+   "path": "0",
+   "off": 340,
+   "max": 28,
+   "kind": "field",
+   "jp": "　ほうらいじ　　きょうご　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@171",
+   "path": "0",
+   "off": 369,
+   "max": 6,
+   "kind": "field",
+   "jp": "京梧　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@184",
+   "path": "0",
+   "off": 388,
+   "max": 6,
+   "kind": "field",
+   "jp": "美里　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@18B",
+   "path": "0",
+   "off": 395,
+   "max": 4,
+   "kind": "field",
+   "jp": "藍　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@190",
+   "path": "0",
+   "off": 400,
+   "max": 28,
+   "kind": "field",
+   "jp": "　みさと　　　あおい　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1AD",
+   "path": "0",
+   "off": 429,
+   "max": 6,
+   "kind": "field",
+   "jp": "美里　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1C0",
+   "path": "0",
+   "off": 448,
+   "max": 6,
+   "kind": "field",
+   "jp": "醍醐　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1C7",
+   "path": "0",
+   "off": 455,
+   "max": 4,
+   "kind": "field",
+   "jp": "雄慶",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1CC",
+   "path": "0",
+   "off": 460,
+   "max": 28,
+   "kind": "field",
+   "jp": "　だいご　　ゆうけい　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1E9",
+   "path": "0",
+   "off": 489,
+   "max": 6,
+   "kind": "field",
+   "jp": "雄慶　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1FC",
+   "path": "0",
+   "off": 508,
+   "max": 6,
+   "kind": "field",
+   "jp": "桜井　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@203",
+   "path": "0",
+   "off": 515,
+   "max": 4,
+   "kind": "field",
+   "jp": "小鈴",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@208",
+   "path": "0",
+   "off": 520,
+   "max": 28,
+   "kind": "field",
+   "jp": "　さくらい　　こすず　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@225",
+   "path": "0",
+   "off": 549,
+   "max": 6,
+   "kind": "field",
+   "jp": "小鈴　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@238",
+   "path": "0",
+   "off": 568,
+   "max": 6,
+   "kind": "field",
+   "jp": "涼浬　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@244",
+   "path": "0",
+   "off": 580,
+   "max": 28,
+   "kind": "field",
+   "jp": "　すずり　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@261",
+   "path": "0",
+   "off": 609,
+   "max": 6,
+   "kind": "field",
+   "jp": "涼浬　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@274",
+   "path": "0",
+   "off": 628,
+   "max": 6,
+   "kind": "field",
+   "jp": "紅影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@280",
+   "path": "0",
+   "off": 640,
+   "max": 28,
+   "kind": "field",
+   "jp": "あかかげ　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@29D",
+   "path": "0",
+   "off": 669,
+   "max": 6,
+   "kind": "field",
+   "jp": "紅影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@2B0",
+   "path": "0",
+   "off": 688,
+   "max": 6,
+   "kind": "field",
+   "jp": "黒影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@2BC",
+   "path": "0",
+   "off": 700,
+   "max": 28,
+   "kind": "field",
+   "jp": "くろかげ　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@2D9",
+   "path": "0",
+   "off": 729,
+   "max": 6,
+   "kind": "field",
+   "jp": "黒影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@2EC",
+   "path": "0",
+   "off": 748,
+   "max": 6,
+   "kind": "field",
+   "jp": "桃影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@2F8",
+   "path": "0",
+   "off": 760,
+   "max": 28,
+   "kind": "field",
+   "jp": "ももかげ　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@315",
+   "path": "0",
+   "off": 789,
+   "max": 6,
+   "kind": "field",
+   "jp": "桃影　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@328",
+   "path": "0",
+   "off": 808,
+   "max": 6,
+   "kind": "field",
+   "jp": "真那　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@334",
+   "path": "0",
+   "off": 820,
+   "max": 28,
+   "kind": "field",
+   "jp": "　まな　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@351",
+   "path": "0",
+   "off": 849,
+   "max": 6,
+   "kind": "field",
+   "jp": "真那　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@364",
+   "path": "0",
+   "off": 868,
+   "max": 6,
+   "kind": "field",
+   "jp": "霞　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@36B",
+   "path": "0",
+   "off": 875,
+   "max": 4,
+   "kind": "field",
+   "jp": "梅月",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@370",
+   "path": "0",
+   "off": 880,
+   "max": 28,
+   "kind": "field",
+   "jp": "かすみ　　　ばいげつ　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@38D",
+   "path": "0",
+   "off": 909,
+   "max": 6,
+   "kind": "field",
+   "jp": "梅月　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3A0",
+   "path": "0",
+   "off": 928,
+   "max": 6,
+   "kind": "field",
+   "jp": "ほのか",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3C9",
+   "path": "0",
+   "off": 969,
+   "max": 6,
+   "kind": "field",
+   "jp": "ほのか",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3DC",
+   "path": "0",
+   "off": 988,
+   "max": 6,
+   "kind": "field",
+   "jp": "織部　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3E3",
+   "path": "0",
+   "off": 995,
+   "max": 4,
+   "kind": "field",
+   "jp": "葛乃",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3E8",
+   "path": "0",
+   "off": 1000,
+   "max": 28,
+   "kind": "field",
+   "jp": "　おりべ　　　かつの　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@405",
+   "path": "0",
+   "off": 1029,
+   "max": 6,
+   "kind": "field",
+   "jp": "葛乃　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@418",
+   "path": "0",
+   "off": 1048,
+   "max": 6,
+   "kind": "field",
+   "jp": "支奴　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@41F",
+   "path": "0",
+   "off": 1055,
+   "max": 4,
+   "kind": "field",
+   "jp": "洒門",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@424",
+   "path": "0",
+   "off": 1060,
+   "max": 28,
+   "kind": "field",
+   "jp": "　しど　　　　しゃもん　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@441",
+   "path": "0",
+   "off": 1089,
+   "max": 6,
+   "kind": "field",
+   "jp": "支奴　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@454",
+   "path": "0",
+   "off": 1108,
+   "max": 6,
+   "kind": "field",
+   "jp": "桧神　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@45B",
+   "path": "0",
+   "off": 1115,
+   "max": 4,
+   "kind": "field",
+   "jp": "美冬",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@460",
+   "path": "0",
+   "off": 1120,
+   "max": 28,
+   "kind": "field",
+   "jp": "ひのかみ　　　みふゆ　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@47D",
+   "path": "0",
+   "off": 1149,
+   "max": 6,
+   "kind": "field",
+   "jp": "美冬　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@490",
+   "path": "0",
+   "off": 1168,
+   "max": 6,
+   "kind": "field",
+   "jp": "劉　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@49C",
+   "path": "0",
+   "off": 1180,
+   "max": 28,
+   "kind": "field",
+   "jp": "りゅう　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@4B9",
+   "path": "0",
+   "off": 1209,
+   "max": 6,
+   "kind": "field",
+   "jp": "劉　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@4E4",
+   "path": "0",
+   "off": 1252,
+   "max": 6,
+   "kind": "field",
+   "jp": "九角　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@4EB",
+   "path": "0",
+   "off": 1259,
+   "max": 4,
+   "kind": "field",
+   "jp": "天戒",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@4F0",
+   "path": "0",
+   "off": 1264,
+   "max": 28,
+   "kind": "field",
+   "jp": "　こづぬ　　　てんかい　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@50D",
+   "path": "0",
+   "off": 1293,
+   "max": 6,
+   "kind": "field",
+   "jp": "九角　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@520",
+   "path": "0",
+   "off": 1312,
+   "max": 6,
+   "kind": "field",
+   "jp": "桔梗　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@52C",
+   "path": "0",
+   "off": 1324,
+   "max": 28,
+   "kind": "field",
+   "jp": "ききょう　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@549",
+   "path": "0",
+   "off": 1353,
+   "max": 6,
+   "kind": "field",
+   "jp": "桔梗　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@55C",
+   "path": "0",
+   "off": 1372,
+   "max": 6,
+   "kind": "field",
+   "jp": "九桐　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@563",
+   "path": "0",
+   "off": 1379,
+   "max": 4,
+   "kind": "field",
+   "jp": "尚雲",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@568",
+   "path": "0",
+   "off": 1384,
+   "max": 28,
+   "kind": "field",
+   "jp": "　くどう　　しょううん　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@585",
+   "path": "0",
+   "off": 1413,
+   "max": 6,
+   "kind": "field",
+   "jp": "九桐　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@598",
+   "path": "0",
+   "off": 1432,
+   "max": 6,
+   "kind": "field",
+   "jp": "風祭　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@59F",
+   "path": "0",
+   "off": 1439,
+   "max": 4,
+   "kind": "field",
+   "jp": "澳継",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@5A4",
+   "path": "0",
+   "off": 1444,
+   "max": 28,
+   "kind": "field",
+   "jp": "かざまつり　おきつぐ　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@5C1",
+   "path": "0",
+   "off": 1473,
+   "max": 6,
+   "kind": "field",
+   "jp": "風祭　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@5D4",
+   "path": "0",
+   "off": 1492,
+   "max": 6,
+   "kind": "field",
+   "jp": "御神槌",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@5E0",
+   "path": "0",
+   "off": 1504,
+   "max": 28,
+   "kind": "field",
+   "jp": "　みかづち　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@5FD",
+   "path": "0",
+   "off": 1533,
+   "max": 6,
+   "kind": "field",
+   "jp": "御神槌",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@610",
+   "path": "0",
+   "off": 1552,
+   "max": 6,
+   "kind": "field",
+   "jp": "弥勒　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@617",
+   "path": "0",
+   "off": 1559,
+   "max": 4,
+   "kind": "field",
+   "jp": "万斎",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@61C",
+   "path": "0",
+   "off": 1564,
+   "max": 28,
+   "kind": "field",
+   "jp": "　みろく　　　ばんさい　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@639",
+   "path": "0",
+   "off": 1593,
+   "max": 6,
+   "kind": "field",
+   "jp": "弥勒　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@64C",
+   "path": "0",
+   "off": 1612,
+   "max": 6,
+   "kind": "field",
+   "jp": "奈涸　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@658",
+   "path": "0",
+   "off": 1624,
+   "max": 28,
+   "kind": "field",
+   "jp": "　ながれ　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@675",
+   "path": "0",
+   "off": 1653,
+   "max": 6,
+   "kind": "field",
+   "jp": "奈涸　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@688",
+   "path": "0",
+   "off": 1672,
+   "max": 6,
+   "kind": "field",
+   "jp": "壬生　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@68F",
+   "path": "0",
+   "off": 1679,
+   "max": 4,
+   "kind": "field",
+   "jp": "霜葉",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@694",
+   "path": "0",
+   "off": 1684,
+   "max": 28,
+   "kind": "field",
+   "jp": "　みぶ　　　　そうは　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@6B1",
+   "path": "0",
+   "off": 1713,
+   "max": 6,
+   "kind": "field",
+   "jp": "壬生　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@6C4",
+   "path": "0",
+   "off": 1732,
+   "max": 6,
+   "kind": "field",
+   "jp": "們天丸",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@6D0",
+   "path": "0",
+   "off": 1744,
+   "max": 28,
+   "kind": "field",
+   "jp": "もんてんまる　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@6ED",
+   "path": "0",
+   "off": 1773,
+   "max": 6,
+   "kind": "field",
+   "jp": "們天丸",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@700",
+   "path": "0",
+   "off": 1792,
+   "max": 6,
+   "kind": "field",
+   "jp": "雹　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@70C",
+   "path": "0",
+   "off": 1804,
+   "max": 28,
+   "kind": "field",
+   "jp": "ひょう　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@729",
+   "path": "0",
+   "off": 1833,
+   "max": 6,
+   "kind": "field",
+   "jp": "雹　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@73C",
+   "path": "0",
+   "off": 1852,
+   "max": 6,
+   "kind": "field",
+   "jp": "泰山　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@748",
+   "path": "0",
+   "off": 1864,
+   "max": 28,
+   "kind": "field",
+   "jp": "たいざん　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@765",
+   "path": "0",
+   "off": 1893,
+   "max": 6,
+   "kind": "field",
+   "jp": "泰山　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@778",
+   "path": "0",
+   "off": 1912,
+   "max": 6,
+   "kind": "field",
+   "jp": "火邑　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@784",
+   "path": "0",
+   "off": 1924,
+   "max": 28,
+   "kind": "field",
+   "jp": "　ほむら　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@7A1",
+   "path": "0",
+   "off": 1953,
+   "max": 6,
+   "kind": "field",
+   "jp": "火邑　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@7B4",
+   "path": "0",
+   "off": 1972,
+   "max": 6,
+   "kind": "field",
+   "jp": "クリス",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@7DD",
+   "path": "0",
+   "off": 2013,
+   "max": 6,
+   "kind": "field",
+   "jp": "クリス",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@7F0",
+   "path": "0",
+   "off": 2032,
+   "max": 6,
+   "kind": "field",
+   "jp": "比良坂",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@7FC",
+   "path": "0",
+   "off": 2044,
+   "max": 28,
+   "kind": "field",
+   "jp": "　ひらさか　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@819",
+   "path": "0",
+   "off": 2073,
+   "max": 6,
+   "kind": "field",
+   "jp": "比良坂",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@82C",
+   "path": "0",
+   "off": 2092,
+   "max": 6,
+   "kind": "field",
+   "jp": "嵐王　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@838",
+   "path": "0",
+   "off": 2104,
+   "max": 28,
+   "kind": "field",
+   "jp": "　らんおう　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@855",
+   "path": "0",
+   "off": 2133,
+   "max": 6,
+   "kind": "field",
+   "jp": "嵐王　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@868",
+   "path": "0",
+   "off": 2152,
+   "max": 4,
+   "kind": "field",
+   "jp": "装備",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@86D",
+   "path": "0",
+   "off": 2157,
+   "max": 4,
+   "kind": "field",
+   "jp": "道具",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@92C",
+   "path": "1",
+   "off": 2348,
+   "max": 22,
+   "kind": "field",
+   "jp": "黄龍菩薩陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@943",
+   "path": "1",
+   "off": 2371,
+   "max": 44,
+   "kind": "field",
+   "jp": "こうりゅうぼさつじん　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@984",
+   "path": "1",
+   "off": 2436,
+   "max": 22,
+   "kind": "field",
+   "jp": "サハスラーラ　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@9DC",
+   "path": "1",
+   "off": 2524,
+   "max": 22,
+   "kind": "field",
+   "jp": "楼桜友花方陣　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@9F3",
+   "path": "1",
+   "off": 2547,
+   "max": 44,
+   "kind": "field",
+   "jp": "ろうおうゆうかほうじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@A34",
+   "path": "1",
+   "off": 2612,
+   "max": 22,
+   "kind": "field",
+   "jp": "妖魔折伏方陣　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@A4B",
+   "path": "1",
+   "off": 2635,
+   "max": 44,
+   "kind": "field",
+   "jp": "ようましゃくぶくほうじん　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@A8C",
+   "path": "1",
+   "off": 2700,
+   "max": 22,
+   "kind": "field",
+   "jp": "忍法・天地爆流陣　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@AA3",
+   "path": "1",
+   "off": 2723,
+   "max": 44,
+   "kind": "field",
+   "jp": "にんぽうてんちばくりゅうじん　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@AE4",
+   "path": "1",
+   "off": 2788,
+   "max": 22,
+   "kind": "field",
+   "jp": "忍法・天地爆流陣　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@AFB",
+   "path": "1",
+   "off": 2811,
+   "max": 44,
+   "kind": "field",
+   "jp": "にんぽうてんちばくりゅうじん　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@B3C",
+   "path": "1",
+   "off": 2876,
+   "max": 22,
+   "kind": "field",
+   "jp": "銀河爆誕陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@B53",
+   "path": "1",
+   "off": 2899,
+   "max": 44,
+   "kind": "field",
+   "jp": "ぎんがばくたんじん　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@B94",
+   "path": "1",
+   "off": 2964,
+   "max": 22,
+   "kind": "field",
+   "jp": "究極銀河彗星陣　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@BAB",
+   "path": "1",
+   "off": 2987,
+   "max": 44,
+   "kind": "field",
+   "jp": "きゅうきょくぎんがすいせいじん　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@BEC",
+   "path": "1",
+   "off": 3052,
+   "max": 22,
+   "kind": "field",
+   "jp": "聖歌・乙女の祈り　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@C03",
+   "path": "1",
+   "off": 3075,
+   "max": 44,
+   "kind": "field",
+   "jp": "せいか・おとめのいのり　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@C44",
+   "path": "1",
+   "off": 3140,
+   "max": 22,
+   "kind": "field",
+   "jp": "吟詠・蛍の舞　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@C5B",
+   "path": "1",
+   "off": 3163,
+   "max": 44,
+   "kind": "field",
+   "jp": "ぎんえい・ほたるのまい　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@C9C",
+   "path": "1",
+   "off": 3228,
+   "max": 22,
+   "kind": "field",
+   "jp": "双龍螺旋脚　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@CB3",
+   "path": "1",
+   "off": 3251,
+   "max": 44,
+   "kind": "field",
+   "jp": "そうりゅうらせんきゃく　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@CF4",
+   "path": "1",
+   "off": 3316,
+   "max": 22,
+   "kind": "field",
+   "jp": "神龍天昇脚　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@D0B",
+   "path": "1",
+   "off": 3339,
+   "max": 44,
+   "kind": "field",
+   "jp": "しんりゅうてんしょうきゃく　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@D4C",
+   "path": "1",
+   "off": 3404,
+   "max": 22,
+   "kind": "field",
+   "jp": "アグニ・チャクラ　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@DA4",
+   "path": "1",
+   "off": 3492,
+   "max": 22,
+   "kind": "field",
+   "jp": "黄泉冥府陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@DBB",
+   "path": "1",
+   "off": 3515,
+   "max": 44,
+   "kind": "field",
+   "jp": "よもつめいふじん　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@DFC",
+   "path": "1",
+   "off": 3580,
+   "max": 22,
+   "kind": "field",
+   "jp": "神Т・御津波降陣　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@E13",
+   "path": "1",
+   "off": 3603,
+   "max": 44,
+   "kind": "field",
+   "jp": "じんぎ・みづはこうじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@E54",
+   "path": "1",
+   "off": 3668,
+   "max": 22,
+   "kind": "field",
+   "jp": "神Т・御津波降陣　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@E6B",
+   "path": "1",
+   "off": 3691,
+   "max": 44,
+   "kind": "field",
+   "jp": "じんぎ・みづはこうじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@EAC",
+   "path": "1",
+   "off": 3756,
+   "max": 22,
+   "kind": "field",
+   "jp": "鬼道五行陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@EC3",
+   "path": "1",
+   "off": 3779,
+   "max": 44,
+   "kind": "field",
+   "jp": "きどうごぎょうじん　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@F04",
+   "path": "1",
+   "off": 3844,
+   "max": 22,
+   "kind": "field",
+   "jp": "鬼道外法陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@F1B",
+   "path": "1",
+   "off": 3867,
+   "max": 44,
+   "kind": "field",
+   "jp": "きどうげほうじん　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@F5C",
+   "path": "1",
+   "off": 3932,
+   "max": 22,
+   "kind": "field",
+   "jp": "鬼道妖狐変　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@F73",
+   "path": "1",
+   "off": 3955,
+   "max": 44,
+   "kind": "field",
+   "jp": "きどうようこへん　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@FB4",
+   "path": "1",
+   "off": 4020,
+   "max": 22,
+   "kind": "field",
+   "jp": "黄泉降魔陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@FCB",
+   "path": "1",
+   "off": 4043,
+   "max": 44,
+   "kind": "field",
+   "jp": "よもつこうまじん　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@100C",
+   "path": "1",
+   "off": 4108,
+   "max": 22,
+   "kind": "field",
+   "jp": "逸興・梅花雪ノ絵模様　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1023",
+   "path": "1",
+   "off": 4131,
+   "max": 44,
+   "kind": "field",
+   "jp": "いっきょう・ばいかゆきのえもよう　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1074",
+   "path": "1",
+   "off": 4212,
+   "max": 22,
+   "kind": "field",
+   "jp": "玄武黒帝水龍陣　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@108B",
+   "path": "1",
+   "off": 4235,
+   "max": 44,
+   "kind": "field",
+   "jp": "げんぶこくていすいりゅうじん　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@10CC",
+   "path": "1",
+   "off": 4300,
+   "max": 22,
+   "kind": "field",
+   "jp": "演舞・春雷の舞　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@10E3",
+   "path": "1",
+   "off": 4323,
+   "max": 44,
+   "kind": "field",
+   "jp": "えんぶ・しゅんらいのまい　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1124",
+   "path": "1",
+   "off": 4388,
+   "max": 22,
+   "kind": "field",
+   "jp": "黙示・第七の封印　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@113B",
+   "path": "1",
+   "off": 4411,
+   "max": 44,
+   "kind": "field",
+   "jp": "もくし・だいななのふういん　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@117C",
+   "path": "1",
+   "off": 4476,
+   "max": 22,
+   "kind": "field",
+   "jp": "二天鬼王殺　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1193",
+   "path": "1",
+   "off": 4499,
+   "max": 44,
+   "kind": "field",
+   "jp": "にてんきおうさつ　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@11D4",
+   "path": "1",
+   "off": 4564,
+   "max": 22,
+   "kind": "field",
+   "jp": "爆来・津呼観陣　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@11EB",
+   "path": "1",
+   "off": 4587,
+   "max": 44,
+   "kind": "field",
+   "jp": "ばくらい・つっこみじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@122C",
+   "path": "1",
+   "off": 4652,
+   "max": 22,
+   "kind": "field",
+   "jp": "舞詠・夢幻泡妖　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1243",
+   "path": "1",
+   "off": 4675,
+   "max": 44,
+   "kind": "field",
+   "jp": "まいうた・むげんほうよう　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1284",
+   "path": "1",
+   "off": 4740,
+   "max": 22,
+   "kind": "field",
+   "jp": "記紀・火焔大蛇　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@129B",
+   "path": "1",
+   "off": 4763,
+   "max": 44,
+   "kind": "field",
+   "jp": "きき・かえんおろち　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@12DC",
+   "path": "1",
+   "off": 4828,
+   "max": 22,
+   "kind": "field",
+   "jp": "豊穣・山王大祭　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@12F3",
+   "path": "1",
+   "off": 4851,
+   "max": 44,
+   "kind": "field",
+   "jp": "ほうじょう・さんのうだいまつり　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1334",
+   "path": "1",
+   "off": 4916,
+   "max": 22,
+   "kind": "field",
+   "jp": "ドラゴンプラチナス　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@138C",
+   "path": "1",
+   "off": 5004,
+   "max": 22,
+   "kind": "field",
+   "jp": "封神風吼方陣　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@13A3",
+   "path": "1",
+   "off": 5027,
+   "max": 44,
+   "kind": "field",
+   "jp": "ほうしんふうこうほうじん　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@13E4",
+   "path": "1",
+   "off": 5092,
+   "max": 22,
+   "kind": "field",
+   "jp": "金剛仁王陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@13FB",
+   "path": "1",
+   "off": 5115,
+   "max": 44,
+   "kind": "field",
+   "jp": "こんごうにおうじん　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@143C",
+   "path": "1",
+   "off": 5180,
+   "max": 22,
+   "kind": "field",
+   "jp": "符戟・四仙封陣　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1453",
+   "path": "1",
+   "off": 5203,
+   "max": 44,
+   "kind": "field",
+   "jp": "ふげき・しせんふうじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1494",
+   "path": "1",
+   "off": 5268,
+   "max": 22,
+   "kind": "field",
+   "jp": "桃源極楽陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@14AB",
+   "path": "1",
+   "off": 5291,
+   "max": 44,
+   "kind": "field",
+   "jp": "とうげんごくらくじん　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@14E8",
+   "path": "1",
+   "off": 5352,
+   "max": 26,
+   "kind": "field",
+   "jp": "!!!!桃源極楽陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1503",
+   "path": "1",
+   "off": 5379,
+   "max": 44,
+   "kind": "field",
+   "jp": "とうげんごくらくじん　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1540",
+   "path": "1",
+   "off": 5440,
+   "max": 26,
+   "kind": "field",
+   "jp": "!!!!四神方陣　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@155B",
+   "path": "1",
+   "off": 5467,
+   "max": 44,
+   "kind": "field",
+   "jp": "しじんほうじん　　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@159C",
+   "path": "1",
+   "off": 5532,
+   "max": 22,
+   "kind": "field",
+   "jp": "四神方陣　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@15B3",
+   "path": "1",
+   "off": 5555,
+   "max": 44,
+   "kind": "field",
+   "jp": "しじんほうじん　　　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@15F4",
+   "path": "1",
+   "off": 5620,
+   "max": 22,
+   "kind": "field",
+   "jp": "里見八方陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@160B",
+   "path": "1",
+   "off": 5643,
+   "max": 44,
+   "kind": "field",
+   "jp": "さとみはちほうじん　　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@164C",
+   "path": "1",
+   "off": 5708,
+   "max": 22,
+   "kind": "field",
+   "jp": "萬刻迫嵐界　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1663",
+   "path": "1",
+   "off": 5731,
+   "max": 44,
+   "kind": "field",
+   "jp": "ばんこくはくらんかい　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@16A4",
+   "path": "1",
+   "off": 5796,
+   "max": 22,
+   "kind": "field",
+   "jp": "阿修羅活殺陣　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@16BB",
+   "path": "1",
+   "off": 5819,
+   "max": 44,
+   "kind": "field",
+   "jp": "あしゅらかっさつじん　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@16FC",
+   "path": "1",
+   "off": 5884,
+   "max": 22,
+   "kind": "field",
+   "jp": "阿修羅滅殺陣　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1713",
+   "path": "1",
+   "off": 5907,
+   "max": 44,
+   "kind": "field",
+   "jp": "あしゅらめっさつじん　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1754",
+   "path": "1",
+   "off": 5972,
+   "max": 22,
+   "kind": "field",
+   "jp": "陰陽・阿修羅太極陣　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@176B",
+   "path": "1",
+   "off": 5995,
+   "max": 44,
+   "kind": "field",
+   "jp": "いんよう・あしゅらたいきょくじん　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@17AC",
+   "path": "1",
+   "off": 6060,
+   "max": 22,
+   "kind": "field",
+   "jp": "フレイム・スナイパー　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1804",
+   "path": "1",
+   "off": 6148,
+   "max": 22,
+   "kind": "field",
+   "jp": "クリムゾン・バレット　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1874",
+   "path": "1",
+   "off": 6260,
+   "max": 22,
+   "kind": "field",
+   "jp": "京洛群狼陣　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@188B",
+   "path": "1",
+   "off": 6283,
+   "max": 44,
+   "kind": "field",
+   "jp": "きょうらくぐんろうじん　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1A68",
+   "path": "29",
+   "off": 6760,
+   "max": 28,
+   "kind": "field",
+   "jp": "この装備品を売っても　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1A85",
+   "path": "29",
+   "off": 6789,
+   "max": 28,
+   "kind": "field",
+   "jp": "　よろしいですか？　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1AA2",
+   "path": "29",
+   "off": 6818,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　はい　　いいえ　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1ADC",
+   "path": "29",
+   "off": 6876,
+   "max": 28,
+   "kind": "field",
+   "jp": "未鑑定品　　計　　点　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1AF9",
+   "path": "29",
+   "off": 6905,
+   "max": 28,
+   "kind": "field",
+   "jp": "鑑定料として「　　文」　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1B16",
+   "path": "29",
+   "off": 6934,
+   "max": 28,
+   "kind": "field",
+   "jp": "頂きますが、よろしいですか？",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1B33",
+   "path": "29",
+   "off": 6963,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　　　　　はい　　いいえ　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1B50",
+   "path": "29",
+   "off": 6992,
+   "max": 28,
+   "kind": "field",
+   "jp": "　鑑定するものがありません　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1BC4",
+   "path": "29",
+   "off": 7108,
+   "max": 28,
+   "kind": "field",
+   "jp": "　！！　警告　！！　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1BE1",
+   "path": "29",
+   "off": 7137,
+   "max": 28,
+   "kind": "field",
+   "jp": "個数を指定して下さい　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1C38",
+   "path": "29",
+   "off": 7224,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　交換しても　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1C55",
+   "path": "29",
+   "off": 7253,
+   "max": 28,
+   "kind": "field",
+   "jp": "　よろしいですか？　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1C72",
+   "path": "29",
+   "off": 7282,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　はい　　いいえ　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1CAC",
+   "path": "29",
+   "off": 7340,
+   "max": 28,
+   "kind": "field",
+   "jp": "この道具を売っても　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1CC9",
+   "path": "29",
+   "off": 7369,
+   "max": 28,
+   "kind": "field",
+   "jp": "　よろしいですか？　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1CE6",
+   "path": "29",
+   "off": 7398,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　はい　　いいえ　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1D3D",
+   "path": "29",
+   "off": 7485,
+   "max": 28,
+   "kind": "field",
+   "jp": "　お金が足りません　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1D94",
+   "path": "29",
+   "off": 7572,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　装備するには　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1DB1",
+   "path": "29",
+   "off": 7601,
+   "max": 28,
+   "kind": "field",
+   "jp": "　あと　　人必要です　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1E08",
+   "path": "29",
+   "off": 7688,
+   "max": 28,
+   "kind": "field",
+   "jp": "　交換に必要な　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1E25",
+   "path": "29",
+   "off": 7717,
+   "max": 28,
+   "kind": "field",
+   "jp": "品物が足りません！！　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1E9C",
+   "path": "29",
+   "off": 7836,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　これ以上　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1EB9",
+   "path": "29",
+   "off": 7865,
+   "max": 28,
+   "kind": "field",
+   "jp": "装備品は持てません　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1F30",
+   "path": "29",
+   "off": 7984,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　　この商品を　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1F4D",
+   "path": "29",
+   "off": 8013,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　購入しますか？　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1F6A",
+   "path": "29",
+   "off": 8042,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　はい　　いいえ　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1FC4",
+   "path": "29",
+   "off": 8132,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　　この商品を　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1FE1",
+   "path": "29",
+   "off": 8161,
+   "max": 28,
+   "kind": "field",
+   "jp": "　下取購入しますか？　　　　",
+   "en": ""
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@1FFE",
+   "path": "29",
+   "off": 8190,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　はい　　いいえ　　　　　",
+   "en": ""
+  }
+ ]
+}

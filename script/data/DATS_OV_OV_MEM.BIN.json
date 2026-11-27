@@ -1,0 +1,125 @@
+{
+ "files": [
+  "DATS/OV/OV_MEM.BIN"
+ ],
+ "entries": [
+  {
+   "id": "DATS/OV/OV_MEM.BIN@58",
+   "path": "",
+   "off": 88,
+   "max": 54,
+   "kind": "exe",
+   "addr": "800ECC20",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5568"
+   ],
+   "jp": "東京魔人学園外法帖　ファイル０　第０１話　レベル：００",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@A2",
+   "path": "",
+   "off": 162,
+   "max": 4,
+   "kind": "noise",
+   "term": "9D",
+   "jp": "舫鑾",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@130",
+   "path": "",
+   "off": 304,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECCF8",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN+2418",
+    "DATS/OV/OV_ADV.BIN.w+16DAC",
+    "DATS/OV/OV_MEM.BIN+868"
+   ],
+   "jp": "古い",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@138",
+   "path": "",
+   "off": 312,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ECD00",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN+880",
+    "DATS/OV/OV_TALK.BIN.w+1D88"
+   ],
+   "jp": "データ",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@140",
+   "path": "",
+   "off": 320,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECD08",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN+2458",
+    "DATS/OV/OV_MEM.BIN+914",
+    "DATS/OV/OV_MEM.BIN+95C",
+    "DATS/OV/OV_TALK.BIN.w+1D84"
+   ],
+   "jp": "異常",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@24D9",
+   "path": "",
+   "off": 9433,
+   "max": 5,
+   "kind": "noise",
+   "term": "03",
+   "jp": ";芬殖",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@2611",
+   "path": "",
+   "off": 9745,
+   "max": 5,
+   "kind": "noise",
+   "term": "03",
+   "jp": ";芬殖",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@26B9",
+   "path": "",
+   "off": 9913,
+   "max": 5,
+   "kind": "noise",
+   "term": "03",
+   "jp": ";芬殖",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@2721",
+   "path": "",
+   "off": 10017,
+   "max": 5,
+   "kind": "noise",
+   "term": "03",
+   "jp": ";芬殖",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@42EE",
+   "path": "",
+   "off": 17134,
+   "max": 4,
+   "kind": "noise",
+   "term": "03",
+   "jp": "筮況",
+   "en": ""
+  }
+ ]
+}

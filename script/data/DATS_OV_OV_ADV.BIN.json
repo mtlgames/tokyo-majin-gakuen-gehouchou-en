@@ -1,0 +1,454 @@
+{
+ "files": [
+  "DATS/OV/OV_ADV.BIN"
+ ],
+ "entries": [
+  {
+   "id": "DATS/OV/OV_ADV.BIN@4",
+   "path": "",
+   "off": 4,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECBCC",
+   "refs": [
+    "DAT/OV/OV_SLG.BIN+8B8",
+    "DATS/OV/OV_ADV.BIN+B70",
+    "DATS/OV/OV_DISC.BIN+1C8",
+    "DATS/OV/OV_LOGO.BIN.w+4E0",
+    "DATS/OV/OV_MEM.BIN.w+5558",
+    "DATS/OV/OV_MOV.BIN.w+BB8",
+    "DATS/OV/OV_TALK.BIN+F70",
+    "DATS/OV/OV_TALK.BIN+1000"
+   ],
+   "jp": "緋勇",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@C",
+   "path": "",
+   "off": 12,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ECBD4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+B8C"
+   ],
+   "jp": "ひゆう",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@14",
+   "path": "",
+   "off": 20,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ECBDC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+BB0"
+   ],
+   "jp": "龍斗",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@1C",
+   "path": "",
+   "off": 28,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ECBE4",
+   "refs": [
+    "SLPS_033.30.w+20D8",
+    "DATS/OV/OV_ADV.BIN+BD4",
+    "DATS/OV/OV_LOGO.BIN+E0",
+    "DATS/OV/OV_MEM.BIN.w+555C"
+   ],
+   "jp": "たつと",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@24",
+   "path": "",
+   "off": 36,
+   "max": 10,
+   "kind": "exe",
+   "addr": "800ECBEC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+C04",
+    "DATY/OV/OV_DTL.BIN.w+1EA90",
+    "DATY/OV/OV_DTL.BIN.w+1EA94"
+   ],
+   "jp": "ひーちゃん",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@72C",
+   "path": "",
+   "off": 1836,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED2F4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+EDD8"
+   ],
+   "jp": "漢字",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@734",
+   "path": "",
+   "off": 1844,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ED2FC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+EE60"
+   ],
+   "jp": "ひらがな",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@740",
+   "path": "",
+   "off": 1856,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ED308",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+EF14"
+   ],
+   "jp": "カタカナ",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@74C",
+   "path": "",
+   "off": 1868,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ED314",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+EF9C"
+   ],
+   "jp": "英数記号",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@758",
+   "path": "",
+   "off": 1880,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED320",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F024"
+   ],
+   "jp": "終了",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@760",
+   "path": "",
+   "off": 1888,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED328",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F0AC",
+    "DATS/OV/OV_ADV.BIN+13664"
+   ],
+   "jp": "出身地",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@768",
+   "path": "",
+   "off": 1896,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED330",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F134"
+   ],
+   "jp": "誕生月",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@770",
+   "path": "",
+   "off": 1904,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED338",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F1BC"
+   ],
+   "jp": "誕生日",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@778",
+   "path": "",
+   "off": 1912,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED340",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F244"
+   ],
+   "jp": "四大",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@7CC",
+   "path": "",
+   "off": 1996,
+   "max": 22,
+   "kind": "exe",
+   "addr": "800ED394",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F95C",
+    "DATS/OV/OV_TALK.BIN.w+2F4"
+   ],
+   "jp": "削除　取消　決定　終了",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@7E4",
+   "path": "",
+   "off": 2020,
+   "max": 16,
+   "kind": "exe",
+   "addr": "800ED3AC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+F9E0",
+    "DATS/OV/OV_TALK.BIN.w+314"
+   ],
+   "jp": "取消　決定　終了",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@820",
+   "path": "",
+   "off": 2080,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED3E8",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+FC14",
+    "DATS/OV/OV_ADV.BIN+11214"
+   ],
+   "jp": "苗字",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@828",
+   "path": "",
+   "off": 2088,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED3F0",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+FC40",
+    "DATS/OV/OV_ADV.BIN+11240"
+   ],
+   "jp": "名前",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@83C",
+   "path": "",
+   "off": 2108,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED404",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+10570"
+   ],
+   "jp": "緋勇　",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@844",
+   "path": "",
+   "off": 2116,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED40C",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+1059C"
+   ],
+   "jp": "龍斗　",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@84C",
+   "path": "",
+   "off": 2124,
+   "max": 18,
+   "kind": "exe",
+   "addr": "800ED414",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+105C8",
+    "DATS/OV/OV_ADV.BIN+11BA8",
+    "DATS/OV/OV_ADV.BIN+12A74",
+    "DATS/OV/OV_ADV.BIN+13BD0",
+    "DATS/OV/OV_ADV.BIN+14AAC"
+   ],
+   "jp": "これでいいですか？",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@870",
+   "path": "",
+   "off": 2160,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED438",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+11B48"
+   ],
+   "jp": "ひゆう",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@878",
+   "path": "",
+   "off": 2168,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED440",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+11B7C"
+   ],
+   "jp": "たつと",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@880",
+   "path": "",
+   "off": 2176,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED448",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+121E0"
+   ],
+   "jp": "あだ名",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@888",
+   "path": "",
+   "off": 2184,
+   "max": 10,
+   "kind": "exe",
+   "addr": "800ED450",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+12A3C"
+   ],
+   "jp": "ひーちゃん",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8B8",
+   "path": "",
+   "off": 2232,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ED480",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+143B4"
+   ],
+   "jp": "日生まれ",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8C4",
+   "path": "",
+   "off": 2244,
+   "max": 26,
+   "kind": "exe",
+   "addr": "800ED48C",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+14AD4"
+   ],
+   "jp": "誕生日の日付が存在しません",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AA4",
+   "path": "",
+   "off": 2724,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED66C",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+15628"
+   ],
+   "jp": "坂本",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B04",
+   "path": "",
+   "off": 2820,
+   "max": 6,
+   "kind": "exe",
+   "addr": "800ED6CC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F18"
+   ],
+   "jp": "無入力",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B10",
+   "path": "",
+   "off": 2832,
+   "max": 10,
+   "kind": "exe",
+   "addr": "800ED6D8",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+16120"
+   ],
+   "jp": "★感情入力",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B1C",
+   "path": "",
+   "off": 2844,
+   "max": 10,
+   "kind": "exe",
+   "addr": "800ED6E4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+16270"
+   ],
+   "jp": "★質問入力",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B34",
+   "path": "",
+   "off": 2868,
+   "max": 4,
+   "kind": "exe",
+   "addr": "800ED6FC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+1644C"
+   ],
+   "jp": "自動",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@DE96",
+   "path": "",
+   "off": 56982,
+   "max": 4,
+   "kind": "noise",
+   "addr": "800FAA5E",
+   "jp": "うば",
+   "en": ""
+  }
+ ]
+}

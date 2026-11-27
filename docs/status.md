@@ -2,10 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 4. Extract next (phase 3 identity build done 2026-11-28). Last build: 2026-11-28, unedited repack,
-  sha1 = originals (disc1 df3648f9..., disc2 13d234ed..., disc3 6fd39a1a...), smoke ok.
+- **Phase:** 5. Engine spike and marker build next (phase 4 extract done 2026-11-28). Last build: 2026-11-28,
+  unedited repack, sha1 = originals (disc1 df3648f9..., disc2 13d234ed..., disc3 6fd39a1a...), smoke ok.
 - **Done:**
   - Step 0 and phase 1 (recon, graphics survey): see `docs/re/`.
+  - Phase 4 (`docs/re/extract.md`): `tools/extract.py` -> `script/scenes/<bank>/<scene>.json` (277 scenes,
+    83,123 pages split at `c`, 52,702 unique; commands as `{cmd}`) and `script/data/<file>.json` (47 files,
+    copies grouped: 36,710 table fields, 20,125 MSCD strings, 376 EXE/overlay strings with addr + code refs, 335
+    marked noise). Codec `tbl/jp.tbl` (`tools/mktbl.py`) through `tools/tbl.py`. `tests/test_extract.py`: every
+    scene block rebuilds byte-exact, every string re-encodes to its bytes, every text run on the disc is inside an
+    extracted string or a `script/nontext.tsv` file (sound/anim/map/fonts, re-checked for text). Gate misses:
+    single-char unpadded strings, code-built text, NUL-terminated noise still typed `field`.
   - Phase 3: `build.py` unpacks each disc once (dumpsxiso -> `work/disc<N>/tree` + `layout.xml`) and repacks
     with mkpsxiso 2.30 into `build/`. `build.py --identity` repacks unedited into `work/identity/`, checks SHA-1
     against `rom.sha1`, deletes the images; `tests/test_identity.py` runs it (~8 s, skips without rom/): all 3
@@ -29,9 +36,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (stress save) with items, many party members and money, then shop / item-detail entries.
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
-- **Next (phase 4):** extract the script (SC_S / SC_Y / SC_I MFP segments, menus, items: grammar and text-site
-  census in `docs/re/`) to `script/` JSON with `tools/tbl.py`; roundtrip test: re-encoding every string gives the
-  original bytes, and text ranges are fully covered.
+- **Next (phase 5):** engine spike + marker build: font/VWF decision (16x16 2bpp FPK glyphs, per-scene glyph
+  subsets in scene entry 2 to regenerate), insert `[id]` markers (scene pages + data fields in place, MSCD within
+  padded slot, EXE within `max`), boot, find the non-text strings (mark `noise`) and the Japanese that stays
+  (single-char strings, code-built text), measure every text group's box (`docs/boxes.tsv`, `boxes.py` exit 0).
+  Read first: `docs/re/extract.md` §Known gaps, `docs/re/text.md` §Free space (scene buffer sizes unknown).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the PCSX-Redux window not tested by hand (headless
   scripted input works). Default taken: single-kanji skill-effect bursts and mantras (EFCEAT) stay as decorative

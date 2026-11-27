@@ -16,6 +16,7 @@ Addresses are for the dump in `rom.sha1` unless a note says otherwise.
 | formats.md | MFP (all flags) / FPK / RPK / MTP / MSCD / TIM containers | MFP, FPK verified; MTP stride verified; RPK, MSCD guessed |
 | text.md | encoding, script grammar, every text site, pointer formats, overlays, free space | script grammar verified by test; tables by reading; MSCD jumps open |
 | graphics.md | graphics-text survey (static TIM sweep, codex-reviewed) | see file |
+| extract.md | `script/` JSON format, string kinds, noise rules, coverage gate, known gaps | verified by test |
 | debug.md | leftover debug menus (scene select etc.) for phase 2 | guess |
 
 Tools: `scene.py` (scripts), `textscan.py` (SJIS census, font-filtered), `fields.py` (string fields per record),

@@ -1,0 +1,78 @@
+{
+ "files": [
+  "DATY/OV/OV_OP.BIN"
+ ],
+ "entries": [
+  {
+   "id": "DATY/OV/OV_OP.BIN@38",
+   "path": "",
+   "off": 56,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ECC00",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16D8C",
+    "DATY/OV/OV_OP.BIN+1198",
+    "DATY/OV/OV_OP.BIN+11EC"
+   ],
+   "jp": "始めから",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_OP.BIN@44",
+   "path": "",
+   "off": 68,
+   "max": 8,
+   "kind": "exe",
+   "addr": "800ECC0C",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5564",
+    "DATY/OV/OV_OP.BIN+11C4",
+    "DATY/OV/OV_OP.BIN+1218",
+    "DATY/OV/OV_OP.BIN+1248"
+   ],
+   "jp": "続きから",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_OP.BIN@B0",
+   "path": "",
+   "off": 176,
+   "max": 30,
+   "kind": "exe",
+   "addr": "800ECC78",
+   "refs": [
+    "DATY/OV/OV_OP.BIN+2608"
+   ],
+   "jp": "マウスSCPH-1030がささってます[0A]",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_OP.BIN@D0",
+   "path": "",
+   "off": 208,
+   "max": 55,
+   "kind": "exe",
+   "addr": "800ECC98",
+   "refs": [
+    "DATY/OV/OV_OP.BIN+2614"
+   ],
+   "jp": "ガンコントローラ SLPH-00014 (コナミ(株))がささってます[0A]",
+   "en": ""
+  },
+  {
+   "id": "DATY/OV/OV_OP.BIN@108",
+   "path": "",
+   "off": 264,
+   "max": 55,
+   "kind": "exe",
+   "addr": "800ECCD0",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16D94",
+    "DATY/OV/OV_OP.BIN+261C"
+   ],
+   "jp": "ガンコントローラ SLPH-00034 ((株)ナムコ)がささってます[0A]",
+   "en": ""
+  }
+ ]
+}

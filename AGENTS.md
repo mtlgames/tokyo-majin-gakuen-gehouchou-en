@@ -8,6 +8,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/redux_getlocl.lua --smoke`
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/warp --script tools/lua/redux_getlocl.lua --script tools/debug/warp.lua --var "SCENE='<name>'" --var "SCENES=[[<abs repo>/tools/debug/scenes.txt]]" --frames 4500 --sheet` (scenes: `tools/debug/scenes.txt`; all or a glob, with RAM check + state + proof shot: `python -X utf8 tools/debug/regen.py [glob..]`; `save` entries need `--sav` (regen passes it); ADV text advances with R1 (`--mash-key r1`); saves: `tools/debug/save.py`; notes `docs/re/debug.md`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py` (xdelta per .bin + verify; never publish without the user)
+- Extract:  `python -X utf8 tools/extract.py` (writes missing `script/` JSON only; `--force` drops English; notes `docs/re/extract.md`)
 - Clean:    `python -X utf8 tools/clean.py` (published projects: lists rebuildable/downloadable files; `--yes` deletes)
 
 ## Paths

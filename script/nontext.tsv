@@ -1,0 +1,32 @@
+# Files whose Shift-JIS-looking runs are not text (tools/extract.py skips them, tests/test_extract.py waives them).
+# Evidence: 0 runs of 4+ chars with 2+ hiragana ending in NUL/command (census 2026-11-28); samples are random kanji.
+# path	reason
+DUMMY	padding file, random bytes
+license_data.dat	PS1 licence screen data (TMD/graphics)
+DAT/MAP/MAP.MFP	battle map geometry/tiles; best run "ごｂｂご"
+DAT/ANIMA/C_ANIM.MFP	character animation data
+DAT/ANIMA/OBJ_ANIM.MFP	object animation data
+DATY/ANIMA/HEN_ANIM.MFP	animation data
+DATS/EFFECT/EFCEAT.MFP	skill-effect sprites (calligraphy is graphics, docs/re/graphics.md)
+DATS/OV/OV_MOV.BIN	movie overlay code, one 2-char noise run
+DAT/FONT/ALL_RUBY.RPK	ruby glyph pack (the SJIS code list is the glyph index, not text)
+DATY/FONT/CHARA.RPK	ruby glyph pack
+DATY/FONT/OUTFIT.RPK	ruby glyph pack
+DATY/BGMSD/ADV_VH.MFP	sound bank
+DATY/BGMSD/BGM.MFP	sound bank
+DATY/BGMSD/BGM_VB.MFP	sound bank
+DATY/BGMSD/BGM_VH.MFP	sound bank
+DATY/BGMSD/SE_VB.MFP	sound bank
+DATY/BGMSD/TAIKO.MFP	sound bank
+DATY/SE/ADV/SYS_SE.MFP	sound bank
+DATY/SE/ADVBS/SE_VB.MFP	sound bank
+DATY/SE/ADVBS/VB202.MFP	sound bank
+DATY/SE/ADVBS/VB203.MFP	sound bank
+DATY/SE/ADVBS/VB212.MFP	sound bank
+DATY/SE/ADVBS/VB213.MFP	sound bank
+DATY/SE/ADVBS/VB222.MFP	sound bank
+DATY/SE/ADVSN/ADV202.MFP	sound bank
+DATY/SE/ADVSN/ADV213.MFP	sound bank
+DATY/SE/ADVSN/ADV_VH.MFP	sound bank
+DATY/SE/BT/SK_VB.MFP	sound bank
+DATY/SE/BT/SK_VH.MFP	sound bank

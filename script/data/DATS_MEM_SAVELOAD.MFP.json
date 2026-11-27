@@ -1,0 +1,295 @@
+{
+ "files": [
+  "DATS/MEM/SAVELOAD.MFP"
+ ],
+ "entries": [
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@1B8",
+   "path": "0",
+   "off": 440,
+   "max": 22,
+   "kind": "field",
+   "jp": "メモリーカード差込口を",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@1D0",
+   "path": "0",
+   "off": 464,
+   "max": 30,
+   "kind": "field",
+   "jp": "　　　　　　　　選んでください",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@1F0",
+   "path": "0",
+   "off": 496,
+   "max": 24,
+   "kind": "field",
+   "jp": "メモリーカード認識中です",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@20C",
+   "path": "0",
+   "off": 524,
+   "max": 34,
+   "kind": "field",
+   "jp": "メモリーカードを抜かないでください",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@230",
+   "path": "0",
+   "off": 560,
+   "max": 22,
+   "kind": "field",
+   "jp": "メモリーカード差込口１",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@248",
+   "path": "0",
+   "off": 584,
+   "max": 22,
+   "kind": "field",
+   "jp": "メモリーカード差込口２",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@260",
+   "path": "0",
+   "off": 608,
+   "max": 32,
+   "kind": "field",
+   "jp": "メモリーカードが差さっていません",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@284",
+   "path": "0",
+   "off": 644,
+   "max": 20,
+   "kind": "field",
+   "jp": "データが破損している",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@29C",
+   "path": "0",
+   "off": 668,
+   "max": 30,
+   "kind": "field",
+   "jp": "　　　　　　恐れがあります！！",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@2BC",
+   "path": "0",
+   "off": 700,
+   "max": 6,
+   "kind": "field",
+   "jp": "れべる",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@2C4",
+   "path": "0",
+   "off": 708,
+   "max": 14,
+   "kind": "field",
+   "jp": "データ読み込み",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@2D4",
+   "path": "0",
+   "off": 724,
+   "max": 14,
+   "kind": "field",
+   "jp": "読み込み中です",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@2E4",
+   "path": "0",
+   "off": 740,
+   "max": 22,
+   "kind": "field",
+   "jp": "読み込みに失敗しました",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@2FC",
+   "path": "0",
+   "off": 764,
+   "max": 22,
+   "kind": "field",
+   "jp": "データが破損しています",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@314",
+   "path": "0",
+   "off": 788,
+   "max": 30,
+   "kind": "field",
+   "jp": "データ読み込みが中断されました",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@334",
+   "path": "0",
+   "off": 820,
+   "max": 30,
+   "kind": "field",
+   "jp": "外法帖のデータが見つかりません",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@354",
+   "path": "0",
+   "off": 852,
+   "max": 18,
+   "kind": "field",
+   "jp": "データがありません",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@368",
+   "path": "0",
+   "off": 872,
+   "max": 14,
+   "kind": "field",
+   "jp": "データ書き込み",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@378",
+   "path": "0",
+   "off": 888,
+   "max": 14,
+   "kind": "field",
+   "jp": "書き込み中です",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@388",
+   "path": "0",
+   "off": 904,
+   "max": 22,
+   "kind": "field",
+   "jp": "書き込みに失敗しました",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@3A0",
+   "path": "0",
+   "off": 928,
+   "max": 30,
+   "kind": "field",
+   "jp": "データ書き込みが中断されました",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@3C0",
+   "path": "0",
+   "off": 960,
+   "max": 26,
+   "kind": "field",
+   "jp": "上書きしてよろしいですか？",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@3DC",
+   "path": "0",
+   "off": 988,
+   "max": 16,
+   "kind": "field",
+   "jp": "は　い　　いいえ",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@3F0",
+   "path": "0",
+   "off": 1008,
+   "max": 32,
+   "kind": "field",
+   "jp": "メモリーカードに空きがありません",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@414",
+   "path": "0",
+   "off": 1044,
+   "max": 36,
+   "kind": "field",
+   "jp": "メモリーカードが初期化されていません",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@43C",
+   "path": "0",
+   "off": 1084,
+   "max": 16,
+   "kind": "field",
+   "jp": "初期化しますか？",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@450",
+   "path": "0",
+   "off": 1104,
+   "max": 16,
+   "kind": "field",
+   "jp": "は　い　　いいえ",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@464",
+   "path": "0",
+   "off": 1124,
+   "max": 12,
+   "kind": "field",
+   "jp": "初期化中です",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@474",
+   "path": "0",
+   "off": 1140,
+   "max": 20,
+   "kind": "field",
+   "jp": "初期化に失敗しました",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@48C",
+   "path": "0",
+   "off": 1164,
+   "max": 34,
+   "kind": "field",
+   "jp": "引き続き、外法帖をプレイできます。",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@4B0",
+   "path": "0",
+   "off": 1200,
+   "max": 30,
+   "kind": "field",
+   "jp": "陽と陰、どちらから始めますか？",
+   "en": ""
+  },
+  {
+   "id": "DATS/MEM/SAVELOAD.MFP@4D0",
+   "path": "0",
+   "off": 1232,
+   "max": 16,
+   "kind": "field",
+   "jp": "陽から　　陰から",
+   "en": ""
+  }
+ ]
+}

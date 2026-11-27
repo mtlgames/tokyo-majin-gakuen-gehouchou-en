@@ -1,0 +1,48 @@
+{
+ "files": [
+  "DATS/OV/OV_DISC.BIN"
+ ],
+ "entries": [
+  {
+   "id": "DATS/OV/OV_DISC.BIN@8",
+   "path": "",
+   "off": 8,
+   "max": 20,
+   "kind": "exe",
+   "addr": "800ECBD0",
+   "refs": [
+    "DATS/OV/OV_DISC.BIN.w+D70",
+    "DATS/OV/OV_MOV.BIN.w+B9C"
+   ],
+   "jp": "しばらくお待ち下さい",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_DISC.BIN@20",
+   "path": "",
+   "off": 32,
+   "max": 18,
+   "kind": "exe",
+   "addr": "800ECBE8",
+   "refs": [
+    "DATS/OV/OV_DISC.BIN.w+D74",
+    "DATY/OV/OV_OP.BIN.w+268C"
+   ],
+   "jp": "ディスクが違います",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_DISC.BIN@34",
+   "path": "",
+   "off": 52,
+   "max": 24,
+   "kind": "exe",
+   "addr": "800ECBFC",
+   "refs": [
+    "DATS/OV/OV_DISC.BIN.w+D78"
+   ],
+   "jp": "ディスクが入っていません",
+   "en": ""
+  }
+ ]
+}

@@ -1,0 +1,5947 @@
+{
+ "files": [
+  "DAT/ITEM/ITEM_U.MTP"
+ ],
+ "entries": [
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@25D",
+   "path": "",
+   "off": 605,
+   "max": 14,
+   "kind": "field",
+   "jp": "牛黄丹　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@26C",
+   "path": "",
+   "off": 620,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ぎゅうおうたん　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@28B",
+   "path": "",
+   "off": 651,
+   "max": 28,
+   "kind": "field",
+   "jp": "牛の胆石を摺り、数種の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2A8",
+   "path": "",
+   "off": 680,
+   "max": 28,
+   "kind": "field",
+   "jp": "薬草を混ぜた薬。生命力　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C5",
+   "path": "",
+   "off": 709,
+   "max": 28,
+   "kind": "field",
+   "jp": "を少し回復させる。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@305",
+   "path": "",
+   "off": 773,
+   "max": 14,
+   "kind": "field",
+   "jp": "握り飯　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@314",
+   "path": "",
+   "off": 788,
+   "max": 30,
+   "kind": "field",
+   "jp": "(にぎりめし　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@333",
+   "path": "",
+   "off": 819,
+   "max": 28,
+   "kind": "field",
+   "jp": "塩で味付けし、竹の皮に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@350",
+   "path": "",
+   "off": 848,
+   "max": 28,
+   "kind": "field",
+   "jp": "包んだ携帯食の定番。生　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@36D",
+   "path": "",
+   "off": 877,
+   "max": 28,
+   "kind": "field",
+   "jp": "命力が少し回復する。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3AD",
+   "path": "",
+   "off": 941,
+   "max": 14,
+   "kind": "field",
+   "jp": "団子　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3BC",
+   "path": "",
+   "off": 956,
+   "max": 30,
+   "kind": "field",
+   "jp": "(だんご　　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3DB",
+   "path": "",
+   "off": 987,
+   "max": 28,
+   "kind": "field",
+   "jp": "しっとりとした柔らかさ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3F8",
+   "path": "",
+   "off": 1016,
+   "max": 28,
+   "kind": "field",
+   "jp": "と素直な味付けの団子。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@415",
+   "path": "",
+   "off": 1045,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力が少し回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@455",
+   "path": "",
+   "off": 1109,
+   "max": 14,
+   "kind": "field",
+   "jp": "煎餅　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@464",
+   "path": "",
+   "off": 1124,
+   "max": 30,
+   "kind": "field",
+   "jp": "(せんべい　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@483",
+   "path": "",
+   "off": 1155,
+   "max": 28,
+   "kind": "field",
+   "jp": "とろ火でじっくり焼いた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4A0",
+   "path": "",
+   "off": 1184,
+   "max": 28,
+   "kind": "field",
+   "jp": "堅焼き醤油煎餅。生命力　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4BD",
+   "path": "",
+   "off": 1213,
+   "max": 28,
+   "kind": "field",
+   "jp": "が少し回復する。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4FD",
+   "path": "",
+   "off": 1277,
+   "max": 14,
+   "kind": "field",
+   "jp": "握り鮨　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@50C",
+   "path": "",
+   "off": 1292,
+   "max": 30,
+   "kind": "field",
+   "jp": "(にぎりずし　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@52B",
+   "path": "",
+   "off": 1323,
+   "max": 28,
+   "kind": "field",
+   "jp": "庶民向けに作られた鮨。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@548",
+   "path": "",
+   "off": 1352,
+   "max": 28,
+   "kind": "field",
+   "jp": "安価だがネタが新鮮で美　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@565",
+   "path": "",
+   "off": 1381,
+   "max": 28,
+   "kind": "field",
+   "jp": "味。生命力が少し回復。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5A5",
+   "path": "",
+   "off": 1445,
+   "max": 14,
+   "kind": "field",
+   "jp": "干し芋　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5B4",
+   "path": "",
+   "off": 1460,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ほしいも　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5D3",
+   "path": "",
+   "off": 1491,
+   "max": 28,
+   "kind": "field",
+   "jp": "薩摩芋を薄く切って乾燥　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5F0",
+   "path": "",
+   "off": 1520,
+   "max": 28,
+   "kind": "field",
+   "jp": "させたもの。生命力が少　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@60D",
+   "path": "",
+   "off": 1549,
+   "max": 28,
+   "kind": "field",
+   "jp": "し回復する。　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@64D",
+   "path": "",
+   "off": 1613,
+   "max": 14,
+   "kind": "field",
+   "jp": "糠漬け　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@65C",
+   "path": "",
+   "off": 1628,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ぬかづけ　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@67B",
+   "path": "",
+   "off": 1659,
+   "max": 28,
+   "kind": "field",
+   "jp": "新鮮な野菜を五十年もの　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@698",
+   "path": "",
+   "off": 1688,
+   "max": 28,
+   "kind": "field",
+   "jp": "のぬかでつけた浅漬け。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6B5",
+   "path": "",
+   "off": 1717,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力が少し回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6F5",
+   "path": "",
+   "off": 1781,
+   "max": 14,
+   "kind": "field",
+   "jp": "茶饅頭　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@704",
+   "path": "",
+   "off": 1796,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ちゃまんじゅう　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@723",
+   "path": "",
+   "off": 1827,
+   "max": 28,
+   "kind": "field",
+   "jp": "あんこがたっぷり詰まっ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@740",
+   "path": "",
+   "off": 1856,
+   "max": 28,
+   "kind": "field",
+   "jp": "た和饅頭。犬神の好物。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@75D",
+   "path": "",
+   "off": 1885,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力の最大値が上昇。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@801",
+   "path": "",
+   "off": 2049,
+   "max": 14,
+   "kind": "field",
+   "jp": "煮干し　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@82F",
+   "path": "",
+   "off": 2095,
+   "max": 28,
+   "kind": "field",
+   "jp": "小魚を茹でてから乾燥さ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@84C",
+   "path": "",
+   "off": 2124,
+   "max": 28,
+   "kind": "field",
+   "jp": "せたもの。栄養価が高い　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@869",
+   "path": "",
+   "off": 2153,
+   "max": 28,
+   "kind": "field",
+   "jp": "。生命力が少し回復。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@8A9",
+   "path": "",
+   "off": 2217,
+   "max": 14,
+   "kind": "field",
+   "jp": "薩摩揚げ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@8B8",
+   "path": "",
+   "off": 2232,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　さつまあげ　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@8D7",
+   "path": "",
+   "off": 2263,
+   "max": 28,
+   "kind": "field",
+   "jp": "魚のすり身を油で揚げた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@8F4",
+   "path": "",
+   "off": 2292,
+   "max": 28,
+   "kind": "field",
+   "jp": "もの。あつあつを頂くの　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@911",
+   "path": "",
+   "off": 2321,
+   "max": 28,
+   "kind": "field",
+   "jp": "が最高。　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@951",
+   "path": "",
+   "off": 2385,
+   "max": 14,
+   "kind": "field",
+   "jp": "佃煮　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@960",
+   "path": "",
+   "off": 2400,
+   "max": 30,
+   "kind": "field",
+   "jp": "(つくだに　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@97F",
+   "path": "",
+   "off": 2431,
+   "max": 28,
+   "kind": "field",
+   "jp": "新鮮な小魚や貝などを濃　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@99C",
+   "path": "",
+   "off": 2460,
+   "max": 28,
+   "kind": "field",
+   "jp": "い醤油で煮つけた佃煮。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@9B9",
+   "path": "",
+   "off": 2489,
+   "max": 28,
+   "kind": "field",
+   "jp": "ご飯のお供、お土産に。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@9F9",
+   "path": "",
+   "off": 2553,
+   "max": 14,
+   "kind": "field",
+   "jp": "地息丹　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@A08",
+   "path": "",
+   "off": 2568,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ちそくたん　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@A27",
+   "path": "",
+   "off": 2599,
+   "max": 28,
+   "kind": "field",
+   "jp": "煉丹術によって創られた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@A44",
+   "path": "",
+   "off": 2628,
+   "max": 28,
+   "kind": "field",
+   "jp": "仙丹の一種。生命力を大　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@A61",
+   "path": "",
+   "off": 2657,
+   "max": 28,
+   "kind": "field",
+   "jp": "きく回復させる。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@AA1",
+   "path": "",
+   "off": 2721,
+   "max": 14,
+   "kind": "field",
+   "jp": "鯵の干物　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@AB0",
+   "path": "",
+   "off": 2736,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　あじのひもの　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@ACF",
+   "path": "",
+   "off": 2767,
+   "max": 28,
+   "kind": "field",
+   "jp": "鯵の干物。ご飯、味噌汁　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@AEC",
+   "path": "",
+   "off": 2796,
+   "max": 28,
+   "kind": "field",
+   "jp": "と共に朝食に欠かせない　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@B09",
+   "path": "",
+   "off": 2825,
+   "max": 28,
+   "kind": "field",
+   "jp": "。生命力を大きく回復。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@B49",
+   "path": "",
+   "off": 2889,
+   "max": 14,
+   "kind": "field",
+   "jp": "宇迦之餅　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@B58",
+   "path": "",
+   "off": 2904,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　うがのもち　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@B77",
+   "path": "",
+   "off": 2935,
+   "max": 28,
+   "kind": "field",
+   "jp": "稲荷神社に奉られる宇迦　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@B94",
+   "path": "",
+   "off": 2964,
+   "max": 28,
+   "kind": "field",
+   "jp": "之御霊神に供える餅。生　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@BB1",
+   "path": "",
+   "off": 2993,
+   "max": 28,
+   "kind": "field",
+   "jp": "命力が大きく回復。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@BF1",
+   "path": "",
+   "off": 3057,
+   "max": 14,
+   "kind": "field",
+   "jp": "生八つ橋　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@C00",
+   "path": "",
+   "off": 3072,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　なまやつはし　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@C1F",
+   "path": "",
+   "off": 3103,
+   "max": 28,
+   "kind": "field",
+   "jp": "京都の伝統的な和菓子。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@C3C",
+   "path": "",
+   "off": 3132,
+   "max": 28,
+   "kind": "field",
+   "jp": "上品な甘みが人気の秘密　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@C59",
+   "path": "",
+   "off": 3161,
+   "max": 28,
+   "kind": "field",
+   "jp": "。生命力が大きく回復。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@C99",
+   "path": "",
+   "off": 3225,
+   "max": 14,
+   "kind": "field",
+   "jp": "太清神丹　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@CA8",
+   "path": "",
+   "off": 3240,
+   "max": 30,
+   "kind": "field",
+   "jp": "(たいせいしんたん　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@CC7",
+   "path": "",
+   "off": 3271,
+   "max": 28,
+   "kind": "field",
+   "jp": "陰長生が創った仙丹で、　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@CE4",
+   "path": "",
+   "off": 3300,
+   "max": 28,
+   "kind": "field",
+   "jp": "昇天できるといわれる。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@D01",
+   "path": "",
+   "off": 3329,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力が全て回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@D41",
+   "path": "",
+   "off": 3393,
+   "max": 14,
+   "kind": "field",
+   "jp": "手づくり弁当　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@D6F",
+   "path": "",
+   "off": 3439,
+   "max": 28,
+   "kind": "field",
+   "jp": "美里藍の作った愛情のこ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@D8C",
+   "path": "",
+   "off": 3468,
+   "max": 28,
+   "kind": "field",
+   "jp": "もった手づくりの弁当。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@DA9",
+   "path": "",
+   "off": 3497,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力の最大値が上昇。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@DE9",
+   "path": "",
+   "off": 3561,
+   "max": 14,
+   "kind": "field",
+   "jp": "妖精の鱗粉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@DF8",
+   "path": "",
+   "off": 3576,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ようせいのりんぷん　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@E17",
+   "path": "",
+   "off": 3607,
+   "max": 28,
+   "kind": "field",
+   "jp": "ウェールズの森に住む小　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@E34",
+   "path": "",
+   "off": 3636,
+   "max": 28,
+   "kind": "field",
+   "jp": "妖精の羽から取れる煌く　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@E51",
+   "path": "",
+   "off": 3665,
+   "max": 28,
+   "kind": "field",
+   "jp": "鱗粉。生命力を全回復。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@E91",
+   "path": "",
+   "off": 3729,
+   "max": 14,
+   "kind": "field",
+   "jp": "干し柿　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@EBF",
+   "path": "",
+   "off": 3775,
+   "max": 28,
+   "kind": "field",
+   "jp": "渋柿を寒空に干し、甘さ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@EDC",
+   "path": "",
+   "off": 3804,
+   "max": 28,
+   "kind": "field",
+   "jp": "を引き出したもの。行動　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@EF9",
+   "path": "",
+   "off": 3833,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が少し回復する。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@F39",
+   "path": "",
+   "off": 3897,
+   "max": 14,
+   "kind": "field",
+   "jp": "雷おこし　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@F67",
+   "path": "",
+   "off": 3943,
+   "max": 28,
+   "kind": "field",
+   "jp": "餅米に落花生や豆を加え　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@F84",
+   "path": "",
+   "off": 3972,
+   "max": 28,
+   "kind": "field",
+   "jp": "水飴で固めたお菓子。行　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@FA1",
+   "path": "",
+   "off": 4001,
+   "max": 28,
+   "kind": "field",
+   "jp": "動力が少し回復する。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1001",
+   "path": "",
+   "off": 4097,
+   "max": 14,
+   "kind": "field",
+   "jp": "小豆餅　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1010",
+   "path": "",
+   "off": 4112,
+   "max": 30,
+   "kind": "field",
+   "jp": "(あずきもち　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@102F",
+   "path": "",
+   "off": 4143,
+   "max": 28,
+   "kind": "field",
+   "jp": "つきたての小豆餅。三方　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@104C",
+   "path": "",
+   "off": 4172,
+   "max": 28,
+   "kind": "field",
+   "jp": "ヶ原で敗走した徳川軍が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1069",
+   "path": "",
+   "off": 4201,
+   "max": 28,
+   "kind": "field",
+   "jp": "食べた。行動力が回復。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@10A9",
+   "path": "",
+   "off": 4265,
+   "max": 14,
+   "kind": "field",
+   "jp": "花梨糖　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@10B8",
+   "path": "",
+   "off": 4280,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かりんとう　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@10D7",
+   "path": "",
+   "off": 4311,
+   "max": 28,
+   "kind": "field",
+   "jp": "深川名物の花梨糖。黒糖　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@10F4",
+   "path": "",
+   "off": 4340,
+   "max": 28,
+   "kind": "field",
+   "jp": "は健康にもよく、美味。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1111",
+   "path": "",
+   "off": 4369,
+   "max": 28,
+   "kind": "field",
+   "jp": "行動力が少し回復。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1151",
+   "path": "",
+   "off": 4433,
+   "max": 14,
+   "kind": "field",
+   "jp": "笹団子　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1160",
+   "path": "",
+   "off": 4448,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ささだんご　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@117F",
+   "path": "",
+   "off": 4479,
+   "max": 28,
+   "kind": "field",
+   "jp": "笹で包んだ草団子。甘さ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@119C",
+   "path": "",
+   "off": 4508,
+   "max": 28,
+   "kind": "field",
+   "jp": "控えめの餡が美味。行動　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@11B9",
+   "path": "",
+   "off": 4537,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が少し回復。　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@11F9",
+   "path": "",
+   "off": 4601,
+   "max": 14,
+   "kind": "field",
+   "jp": "甘酒　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1208",
+   "path": "",
+   "off": 4616,
+   "max": 30,
+   "kind": "field",
+   "jp": "(あまざけ　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1227",
+   "path": "",
+   "off": 4647,
+   "max": 28,
+   "kind": "field",
+   "jp": "もち米を麹で醸して造っ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1244",
+   "path": "",
+   "off": 4676,
+   "max": 28,
+   "kind": "field",
+   "jp": "た香りのいい夏の冷酒。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1261",
+   "path": "",
+   "off": 4705,
+   "max": 28,
+   "kind": "field",
+   "jp": "行動力が少し回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@12A1",
+   "path": "",
+   "off": 4769,
+   "max": 14,
+   "kind": "field",
+   "jp": "大福　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@12B0",
+   "path": "",
+   "off": 4784,
+   "max": 30,
+   "kind": "field",
+   "jp": "(だいふく　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@12CF",
+   "path": "",
+   "off": 4815,
+   "max": 28,
+   "kind": "field",
+   "jp": "上品な甘さの餡と柔らか　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@12EC",
+   "path": "",
+   "off": 4844,
+   "max": 28,
+   "kind": "field",
+   "jp": "さにこだわりぬいた逸品　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1309",
+   "path": "",
+   "off": 4873,
+   "max": 28,
+   "kind": "field",
+   "jp": "。行動力が少し回復。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1349",
+   "path": "",
+   "off": 4937,
+   "max": 14,
+   "kind": "field",
+   "jp": "散らし鮨　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1358",
+   "path": "",
+   "off": 4952,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ちらしずし　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1377",
+   "path": "",
+   "off": 4983,
+   "max": 28,
+   "kind": "field",
+   "jp": "酢飯に海老や錦糸卵など　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1394",
+   "path": "",
+   "off": 5012,
+   "max": 28,
+   "kind": "field",
+   "jp": "を散らした鮨。行動力が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@13B1",
+   "path": "",
+   "off": 5041,
+   "max": 28,
+   "kind": "field",
+   "jp": "大きく回復する。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@13F1",
+   "path": "",
+   "off": 5105,
+   "max": 14,
+   "kind": "field",
+   "jp": "屠蘇　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1400",
+   "path": "",
+   "off": 5120,
+   "max": 30,
+   "kind": "field",
+   "jp": "(とそ　　　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@141F",
+   "path": "",
+   "off": 5151,
+   "max": 28,
+   "kind": "field",
+   "jp": "中国の道士葛洪の肘後法　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@143C",
+   "path": "",
+   "off": 5180,
+   "max": 28,
+   "kind": "field",
+   "jp": "に記された仙薬。行動力　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1459",
+   "path": "",
+   "off": 5209,
+   "max": 28,
+   "kind": "field",
+   "jp": "が大きく回復する。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1499",
+   "path": "",
+   "off": 5273,
+   "max": 14,
+   "kind": "field",
+   "jp": "カステーラ　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@14C7",
+   "path": "",
+   "off": 5319,
+   "max": 28,
+   "kind": "field",
+   "jp": "和蘭陀人が長崎に伝えた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@14E4",
+   "path": "",
+   "off": 5348,
+   "max": 28,
+   "kind": "field",
+   "jp": "甘露な洋菓子。行動力が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1501",
+   "path": "",
+   "off": 5377,
+   "max": 28,
+   "kind": "field",
+   "jp": "大きく回復する。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1541",
+   "path": "",
+   "off": 5441,
+   "max": 14,
+   "kind": "field",
+   "jp": "月草　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1550",
+   "path": "",
+   "off": 5456,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ソーマ　　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@156F",
+   "path": "",
+   "off": 5487,
+   "max": 28,
+   "kind": "field",
+   "jp": "須弥山の頂上の洞窟で咲　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@158C",
+   "path": "",
+   "off": 5516,
+   "max": 28,
+   "kind": "field",
+   "jp": "く甘露を持つ幻の花。行　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@15A9",
+   "path": "",
+   "off": 5545,
+   "max": 28,
+   "kind": "field",
+   "jp": "動力が大きく回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@15E9",
+   "path": "",
+   "off": 5609,
+   "max": 14,
+   "kind": "field",
+   "jp": "麝香丸　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@15F8",
+   "path": "",
+   "off": 5624,
+   "max": 30,
+   "kind": "field",
+   "jp": "(じゃこうがん　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1617",
+   "path": "",
+   "off": 5655,
+   "max": 28,
+   "kind": "field",
+   "jp": "麝香鹿から採った香料で　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1634",
+   "path": "",
+   "off": 5684,
+   "max": 28,
+   "kind": "field",
+   "jp": "つくられた丸薬。毒気を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1651",
+   "path": "",
+   "off": 5713,
+   "max": 28,
+   "kind": "field",
+   "jp": "抜く効果がある。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1691",
+   "path": "",
+   "off": 5777,
+   "max": 14,
+   "kind": "field",
+   "jp": "天石笛　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@16A0",
+   "path": "",
+   "off": 5792,
+   "max": 30,
+   "kind": "field",
+   "jp": "(あまのいしぶえ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@16BF",
+   "path": "",
+   "off": 5823,
+   "max": 28,
+   "kind": "field",
+   "jp": "建御雷之男神が進軍する　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@16DC",
+   "path": "",
+   "off": 5852,
+   "max": 28,
+   "kind": "field",
+   "jp": "際に吹き鳴らした石笛。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@16F9",
+   "path": "",
+   "off": 5881,
+   "max": 28,
+   "kind": "field",
+   "jp": "複数の毒を治す。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1739",
+   "path": "",
+   "off": 5945,
+   "max": 14,
+   "kind": "field",
+   "jp": "犀角丸　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1748",
+   "path": "",
+   "off": 5960,
+   "max": 30,
+   "kind": "field",
+   "jp": "(さいかくがん　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1767",
+   "path": "",
+   "off": 5991,
+   "max": 28,
+   "kind": "field",
+   "jp": "犀の角の先端を擦って粉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1784",
+   "path": "",
+   "off": 6020,
+   "max": 28,
+   "kind": "field",
+   "jp": "末状にしたもの。麻痺を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@17A1",
+   "path": "",
+   "off": 6049,
+   "max": 28,
+   "kind": "field",
+   "jp": "治す。　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1800",
+   "path": "",
+   "off": 6144,
+   "max": 15,
+   "kind": "field",
+   "jp": " 大黒天符　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1810",
+   "path": "",
+   "off": 6160,
+   "max": 30,
+   "kind": "field",
+   "jp": "(だいこくてんふ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@182F",
+   "path": "",
+   "off": 6191,
+   "max": 28,
+   "kind": "field",
+   "jp": "大黒天が勝道上人の日光　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@184C",
+   "path": "",
+   "off": 6220,
+   "max": 28,
+   "kind": "field",
+   "jp": "登山を助けるために与え　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1869",
+   "path": "",
+   "off": 6249,
+   "max": 28,
+   "kind": "field",
+   "jp": "た符。複数の麻痺を治す　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@18A8",
+   "path": "",
+   "off": 6312,
+   "max": 15,
+   "kind": "field",
+   "jp": "!吉祥果　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@18B8",
+   "path": "",
+   "off": 6328,
+   "max": 30,
+   "kind": "field",
+   "jp": "(きっしょうか　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@18D7",
+   "path": "",
+   "off": 6359,
+   "max": 28,
+   "kind": "field",
+   "jp": "出産、子育ての神鬼子母　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@18F4",
+   "path": "",
+   "off": 6388,
+   "max": 28,
+   "kind": "field",
+   "jp": "神が右手に持つザクロ。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1911",
+   "path": "",
+   "off": 6417,
+   "max": 28,
+   "kind": "field",
+   "jp": "魅了の効果を消す。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1950",
+   "path": "",
+   "off": 6480,
+   "max": 15,
+   "kind": "field",
+   "jp": "\"太極図　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1960",
+   "path": "",
+   "off": 6496,
+   "max": 30,
+   "kind": "field",
+   "jp": "(たいきょくず　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@197F",
+   "path": "",
+   "off": 6527,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義に記された天地　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@199C",
+   "path": "",
+   "off": 6556,
+   "max": 28,
+   "kind": "field",
+   "jp": "森羅万象の理を表す宝貝　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@19B9",
+   "path": "",
+   "off": 6585,
+   "max": 28,
+   "kind": "field",
+   "jp": "。魅了の効果を消す。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@19F8",
+   "path": "",
+   "off": 6648,
+   "max": 15,
+   "kind": "field",
+   "jp": "#八咫鴉の羽　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1A08",
+   "path": "",
+   "off": 6664,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　やたがらすのはね　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1A27",
+   "path": "",
+   "off": 6695,
+   "max": 28,
+   "kind": "field",
+   "jp": "賀茂建角身命が神武天皇　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1A44",
+   "path": "",
+   "off": 6724,
+   "max": 28,
+   "kind": "field",
+   "jp": "を導いた時に化身した鴉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1A61",
+   "path": "",
+   "off": 6753,
+   "max": 28,
+   "kind": "field",
+   "jp": "の羽。暗闇を消す。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1AA0",
+   "path": "",
+   "off": 6816,
+   "max": 15,
+   "kind": "field",
+   "jp": "$植楮の実　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1AB0",
+   "path": "",
+   "off": 6832,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しょくちょのみ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1ACF",
+   "path": "",
+   "off": 6863,
+   "max": 28,
+   "kind": "field",
+   "jp": "山海経にある霊草の実。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1AEC",
+   "path": "",
+   "off": 6892,
+   "max": 28,
+   "kind": "field",
+   "jp": "複数の仲間の暗闇を消す　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1B48",
+   "path": "",
+   "off": 6984,
+   "max": 15,
+   "kind": "field",
+   "jp": "%大麻　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1B58",
+   "path": "",
+   "off": 7000,
+   "max": 30,
+   "kind": "field",
+   "jp": "(おおぬさ　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1B77",
+   "path": "",
+   "off": 7031,
+   "max": 28,
+   "kind": "field",
+   "jp": "心身についた罪・汚れを　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1B94",
+   "path": "",
+   "off": 7060,
+   "max": 28,
+   "kind": "field",
+   "jp": "取り除く祓の儀に使う神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1BB1",
+   "path": "",
+   "off": 7089,
+   "max": 28,
+   "kind": "field",
+   "jp": "具。呪詛の効果を消す。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1BF0",
+   "path": "",
+   "off": 7152,
+   "max": 15,
+   "kind": "field",
+   "jp": "&里見の笛　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1C00",
+   "path": "",
+   "off": 7168,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　さとみのふえ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1C1F",
+   "path": "",
+   "off": 7199,
+   "max": 28,
+   "kind": "field",
+   "jp": "地底の亡者を鎮めるため　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1C3C",
+   "path": "",
+   "off": 7228,
+   "max": 28,
+   "kind": "field",
+   "jp": "里見の姫が吹いた霊笛。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1C59",
+   "path": "",
+   "off": 7257,
+   "max": 28,
+   "kind": "field",
+   "jp": "複数の味方の呪詛を消す　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1C98",
+   "path": "",
+   "off": 7320,
+   "max": 15,
+   "kind": "field",
+   "jp": "'灌頂の水　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1CA8",
+   "path": "",
+   "off": 7336,
+   "max": 30,
+   "kind": "field",
+   "jp": "(アビシェーカのみず　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1CC7",
+   "path": "",
+   "off": 7367,
+   "max": 28,
+   "kind": "field",
+   "jp": "インド国王が即位の時に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1CE4",
+   "path": "",
+   "off": 7396,
+   "max": 28,
+   "kind": "field",
+   "jp": "使う四大海の水。石化を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1D01",
+   "path": "",
+   "off": 7425,
+   "max": 28,
+   "kind": "field",
+   "jp": "治す。　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1D40",
+   "path": "",
+   "off": 7488,
+   "max": 15,
+   "kind": "field",
+   "jp": "(金液　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1D50",
+   "path": "",
+   "off": 7504,
+   "max": 30,
+   "kind": "field",
+   "jp": "(きんえき　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1D6F",
+   "path": "",
+   "off": 7535,
+   "max": 28,
+   "kind": "field",
+   "jp": "錬丹術により鉱物類と金　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1D8C",
+   "path": "",
+   "off": 7564,
+   "max": 28,
+   "kind": "field",
+   "jp": "を儀式を交え調合した液　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1DA9",
+   "path": "",
+   "off": 7593,
+   "max": 28,
+   "kind": "field",
+   "jp": "体。複数の石化を消す。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1DE8",
+   "path": "",
+   "off": 7656,
+   "max": 15,
+   "kind": "field",
+   "jp": ")奇鷂の肉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1DF8",
+   "path": "",
+   "off": 7672,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　きよのにく　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1E17",
+   "path": "",
+   "off": 7703,
+   "max": 28,
+   "kind": "field",
+   "jp": "山海経の三つ首六つ尾の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1E34",
+   "path": "",
+   "off": 7732,
+   "max": 28,
+   "kind": "field",
+   "jp": "鳥の肉。睡眠の効果を消　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1E51",
+   "path": "",
+   "off": 7761,
+   "max": 28,
+   "kind": "field",
+   "jp": "す。　　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1E90",
+   "path": "",
+   "off": 7824,
+   "max": 15,
+   "kind": "field",
+   "jp": "*陀羅尼助丸　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1EA0",
+   "path": "",
+   "off": 7840,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　だらにすけがん　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1EBF",
+   "path": "",
+   "off": 7871,
+   "max": 28,
+   "kind": "field",
+   "jp": "僧が陀羅尼呪を唱える際　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1EDC",
+   "path": "",
+   "off": 7900,
+   "max": 28,
+   "kind": "field",
+   "jp": "に服用するという丸薬。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1EF9",
+   "path": "",
+   "off": 7929,
+   "max": 28,
+   "kind": "field",
+   "jp": "睡眠の効果を消す。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1F38",
+   "path": "",
+   "off": 7992,
+   "max": 15,
+   "kind": "field",
+   "jp": "+磬木　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1F48",
+   "path": "",
+   "off": 8008,
+   "max": 30,
+   "kind": "field",
+   "jp": "(けいもく　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1F67",
+   "path": "",
+   "off": 8039,
+   "max": 28,
+   "kind": "field",
+   "jp": "密法で、読経などの時に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1F84",
+   "path": "",
+   "off": 8068,
+   "max": 28,
+   "kind": "field",
+   "jp": "叩いて音を出す法具。複　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@1FA1",
+   "path": "",
+   "off": 8097,
+   "max": 28,
+   "kind": "field",
+   "jp": "数の睡眠を癒す。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2000",
+   "path": "",
+   "off": 8192,
+   "max": 15,
+   "kind": "field",
+   "jp": ",文搖魚の肉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2010",
+   "path": "",
+   "off": 8208,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ぶんようぎょのにく　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@202F",
+   "path": "",
+   "off": 8239,
+   "max": 28,
+   "kind": "field",
+   "jp": "山海経にある有翼魚の肉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@204C",
+   "path": "",
+   "off": 8268,
+   "max": 28,
+   "kind": "field",
+   "jp": "で、清浄な心を呼び戻し　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2069",
+   "path": "",
+   "off": 8297,
+   "max": 28,
+   "kind": "field",
+   "jp": "混乱の効果を消す。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@20A8",
+   "path": "",
+   "off": 8360,
+   "max": 15,
+   "kind": "field",
+   "jp": "-葉二　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@20B8",
+   "path": "",
+   "off": 8376,
+   "max": 30,
+   "kind": "field",
+   "jp": "(はふたつ　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@20D7",
+   "path": "",
+   "off": 8407,
+   "max": 28,
+   "kind": "field",
+   "jp": "雅楽家、源博雅が朱雀門　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@20F4",
+   "path": "",
+   "off": 8436,
+   "max": 28,
+   "kind": "field",
+   "jp": "の鬼から授かったという　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2111",
+   "path": "",
+   "off": 8465,
+   "max": 28,
+   "kind": "field",
+   "jp": "笛。複数の混乱を消す。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2150",
+   "path": "",
+   "off": 8528,
+   "max": 15,
+   "kind": "field",
+   "jp": ".少彦の酒　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2160",
+   "path": "",
+   "off": 8544,
+   "max": 30,
+   "kind": "field",
+   "jp": "(すくなひこのさけ　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@217F",
+   "path": "",
+   "off": 8575,
+   "max": 28,
+   "kind": "field",
+   "jp": "薬効と酒の神、少彦名命　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@219C",
+   "path": "",
+   "off": 8604,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿った酒。状態　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@21B9",
+   "path": "",
+   "off": 8633,
+   "max": 28,
+   "kind": "field",
+   "jp": "不能を全て回復。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@21F8",
+   "path": "",
+   "off": 8696,
+   "max": 15,
+   "kind": "field",
+   "jp": "/アルカヘスト　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2227",
+   "path": "",
+   "off": 8743,
+   "max": 28,
+   "kind": "field",
+   "jp": "万物融化物であり、多く　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2244",
+   "path": "",
+   "off": 8772,
+   "max": 28,
+   "kind": "field",
+   "jp": "の錬金術師がその製作を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2261",
+   "path": "",
+   "off": 8801,
+   "max": 28,
+   "kind": "field",
+   "jp": "試みた万能薬でもある。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@22A0",
+   "path": "",
+   "off": 8864,
+   "max": 15,
+   "kind": "field",
+   "jp": "0法螺　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@22B0",
+   "path": "",
+   "off": 8880,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ほうら　　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@22CF",
+   "path": "",
+   "off": 8911,
+   "max": 28,
+   "kind": "field",
+   "jp": "密法において如来の説法　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@22EC",
+   "path": "",
+   "off": 8940,
+   "max": 28,
+   "kind": "field",
+   "jp": "の声を象徴する法具。複　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2309",
+   "path": "",
+   "off": 8969,
+   "max": 28,
+   "kind": "field",
+   "jp": "数の状態不能を回復する　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2348",
+   "path": "",
+   "off": 9032,
+   "max": 15,
+   "kind": "field",
+   "jp": "1般若湯　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2358",
+   "path": "",
+   "off": 9048,
+   "max": 30,
+   "kind": "field",
+   "jp": "(はんにゃとう　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2377",
+   "path": "",
+   "off": 9079,
+   "max": 28,
+   "kind": "field",
+   "jp": "富士の霊山を流れる滝の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2394",
+   "path": "",
+   "off": 9108,
+   "max": 28,
+   "kind": "field",
+   "jp": "水からつくられた清酒。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@23B1",
+   "path": "",
+   "off": 9137,
+   "max": 28,
+   "kind": "field",
+   "jp": "羅刹の効果がある。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@23F0",
+   "path": "",
+   "off": 9200,
+   "max": 15,
+   "kind": "field",
+   "jp": "2竜涎香　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2400",
+   "path": "",
+   "off": 9216,
+   "max": 30,
+   "kind": "field",
+   "jp": "(りゅうぜんこう　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@241F",
+   "path": "",
+   "off": 9247,
+   "max": 28,
+   "kind": "field",
+   "jp": "抹香鯨の胆嚢から見つか　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@243C",
+   "path": "",
+   "off": 9276,
+   "max": 28,
+   "kind": "field",
+   "jp": "る結晶から作る香。複数　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2459",
+   "path": "",
+   "off": 9305,
+   "max": 28,
+   "kind": "field",
+   "jp": "に羅刹の効果を与える。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2498",
+   "path": "",
+   "off": 9368,
+   "max": 15,
+   "kind": "field",
+   "jp": "3神便鬼毒酒　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@24A8",
+   "path": "",
+   "off": 9384,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しんべんきどくしゅ　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@24C7",
+   "path": "",
+   "off": 9415,
+   "max": 28,
+   "kind": "field",
+   "jp": "御伽草子の酒天童子にあ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@24E4",
+   "path": "",
+   "off": 9444,
+   "max": 28,
+   "kind": "field",
+   "jp": "る、大江山の鬼に使われ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2501",
+   "path": "",
+   "off": 9473,
+   "max": 28,
+   "kind": "field",
+   "jp": "た神酒。金剛の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2540",
+   "path": "",
+   "off": 9536,
+   "max": 15,
+   "kind": "field",
+   "jp": "4扶桑の実　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2550",
+   "path": "",
+   "off": 9552,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ふそうのみ　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@256F",
+   "path": "",
+   "off": 9583,
+   "max": 28,
+   "kind": "field",
+   "jp": "二つの幹が陰陽を表す桑　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@258C",
+   "path": "",
+   "off": 9612,
+   "max": 28,
+   "kind": "field",
+   "jp": "が九千年に一度つける実　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@25A9",
+   "path": "",
+   "off": 9641,
+   "max": 28,
+   "kind": "field",
+   "jp": "。複数に金剛の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@25E8",
+   "path": "",
+   "off": 9704,
+   "max": 15,
+   "kind": "field",
+   "jp": "5人魚の膏油　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@25F8",
+   "path": "",
+   "off": 9720,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　にんぎょのこうゆ　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2617",
+   "path": "",
+   "off": 9751,
+   "max": 28,
+   "kind": "field",
+   "jp": "人魚の下半身から採れる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2634",
+   "path": "",
+   "off": 9780,
+   "max": 28,
+   "kind": "field",
+   "jp": "美しい七色に光る油。孔　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2651",
+   "path": "",
+   "off": 9809,
+   "max": 28,
+   "kind": "field",
+   "jp": "雀の効果がある。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2690",
+   "path": "",
+   "off": 9872,
+   "max": 15,
+   "kind": "field",
+   "jp": "6アングィヌム　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@26BF",
+   "path": "",
+   "off": 9919,
+   "max": 28,
+   "kind": "field",
+   "jp": "ドルイドたちの間に伝わ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@26DC",
+   "path": "",
+   "off": 9948,
+   "max": 28,
+   "kind": "field",
+   "jp": "る魔法の卵。複数の仲間　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@26F9",
+   "path": "",
+   "off": 9977,
+   "max": 28,
+   "kind": "field",
+   "jp": "に孔雀の効果を与える。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2738",
+   "path": "",
+   "off": 10040,
+   "max": 15,
+   "kind": "field",
+   "jp": "7蟠桃　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2748",
+   "path": "",
+   "off": 10056,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ばんとう　　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2767",
+   "path": "",
+   "off": 10087,
+   "max": 28,
+   "kind": "field",
+   "jp": "天界にある西王母の蟠桃　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2784",
+   "path": "",
+   "off": 10116,
+   "max": 28,
+   "kind": "field",
+   "jp": "園で採れる桃。祝福の効　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@27A1",
+   "path": "",
+   "off": 10145,
+   "max": 28,
+   "kind": "field",
+   "jp": "果がある。　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2800",
+   "path": "",
+   "off": 10240,
+   "max": 15,
+   "kind": "field",
+   "jp": "8望脈　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2810",
+   "path": "",
+   "off": 10256,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ぼうみゃく　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@282F",
+   "path": "",
+   "off": 10287,
+   "max": 28,
+   "kind": "field",
+   "jp": "本につく紙魚が神仙の文　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@284C",
+   "path": "",
+   "off": 10316,
+   "max": 28,
+   "kind": "field",
+   "jp": "字を三度食って変化した　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2869",
+   "path": "",
+   "off": 10345,
+   "max": 28,
+   "kind": "field",
+   "jp": "もの。複数に祝福の効果　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@28A8",
+   "path": "",
+   "off": 10408,
+   "max": 15,
+   "kind": "field",
+   "jp": "9賢者の石　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@28B8",
+   "path": "",
+   "off": 10424,
+   "max": 30,
+   "kind": "field",
+   "jp": "(けんじゃのいし　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@28D7",
+   "path": "",
+   "off": 10455,
+   "max": 28,
+   "kind": "field",
+   "jp": "錬金術の法、アルス・マ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@28F4",
+   "path": "",
+   "off": 10484,
+   "max": 28,
+   "kind": "field",
+   "jp": "グナによって生成された　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2911",
+   "path": "",
+   "off": 10513,
+   "max": 28,
+   "kind": "field",
+   "jp": "石。複数に祝福の効果。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2950",
+   "path": "",
+   "off": 10576,
+   "max": 15,
+   "kind": "field",
+   "jp": ":点穴針　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2960",
+   "path": "",
+   "off": 10592,
+   "max": 30,
+   "kind": "field",
+   "jp": "(てんけつしん　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@297F",
+   "path": "",
+   "off": 10623,
+   "max": 28,
+   "kind": "field",
+   "jp": "人体のツボを刺激する針　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@299C",
+   "path": "",
+   "off": 10652,
+   "max": 28,
+   "kind": "field",
+   "jp": "。昏倒状態を回復する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@29F8",
+   "path": "",
+   "off": 10744,
+   "max": 15,
+   "kind": "field",
+   "jp": ";殺生石　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2A08",
+   "path": "",
+   "off": 10760,
+   "max": 30,
+   "kind": "field",
+   "jp": "(せっしょうせき　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2A27",
+   "path": "",
+   "off": 10791,
+   "max": 28,
+   "kind": "field",
+   "jp": "近衛天皇の寵妃に化けた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2A44",
+   "path": "",
+   "off": 10820,
+   "max": 28,
+   "kind": "field",
+   "jp": "九尾の狐のなれの果て。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2A61",
+   "path": "",
+   "off": 10849,
+   "max": 28,
+   "kind": "field",
+   "jp": "毒の効果。　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2AA0",
+   "path": "",
+   "off": 10912,
+   "max": 15,
+   "kind": "field",
+   "jp": "<三尸瓶　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2AB0",
+   "path": "",
+   "off": 10928,
+   "max": 30,
+   "kind": "field",
+   "jp": "(さんしびん　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2ACF",
+   "path": "",
+   "off": 10959,
+   "max": 28,
+   "kind": "field",
+   "jp": "道教において、死期を早　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2AEC",
+   "path": "",
+   "off": 10988,
+   "max": 28,
+   "kind": "field",
+   "jp": "める三尸を封じた瓶。毒　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2B09",
+   "path": "",
+   "off": 11017,
+   "max": 28,
+   "kind": "field",
+   "jp": "の効果。　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2B48",
+   "path": "",
+   "off": 11080,
+   "max": 15,
+   "kind": "field",
+   "jp": "=蜈蜂袋　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2B58",
+   "path": "",
+   "off": 11096,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ごほうたい　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2B77",
+   "path": "",
+   "off": 11127,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義にある蜈蜂（む　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2B94",
+   "path": "",
+   "off": 11156,
+   "max": 28,
+   "kind": "field",
+   "jp": "かでばち）を収めた宝貝　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2BB1",
+   "path": "",
+   "off": 11185,
+   "max": 28,
+   "kind": "field",
+   "jp": "。複数に毒の効果。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2BF0",
+   "path": "",
+   "off": 11248,
+   "max": 15,
+   "kind": "field",
+   "jp": ">麻沸散　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C00",
+   "path": "",
+   "off": 11264,
+   "max": 30,
+   "kind": "field",
+   "jp": "(まふつさん　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C1F",
+   "path": "",
+   "off": 11295,
+   "max": 28,
+   "kind": "field",
+   "jp": "養生術の始祖、華陀（か　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C3C",
+   "path": "",
+   "off": 11324,
+   "max": 28,
+   "kind": "field",
+   "jp": "だ）の作った麻酔薬。相　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C59",
+   "path": "",
+   "off": 11353,
+   "max": 28,
+   "kind": "field",
+   "jp": "手に麻痺を与える。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2C98",
+   "path": "",
+   "off": 11416,
+   "max": 15,
+   "kind": "field",
+   "jp": "?白容裔　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2CA8",
+   "path": "",
+   "off": 11432,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しろうねり　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2CC7",
+   "path": "",
+   "off": 11463,
+   "max": 28,
+   "kind": "field",
+   "jp": "放置した古雑巾が変化し　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2CE4",
+   "path": "",
+   "off": 11492,
+   "max": 28,
+   "kind": "field",
+   "jp": "た妖怪の切れ端。強烈な　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2D01",
+   "path": "",
+   "off": 11521,
+   "max": 28,
+   "kind": "field",
+   "jp": "悪臭が身体を麻痺させる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2D40",
+   "path": "",
+   "off": 11584,
+   "max": 15,
+   "kind": "field",
+   "jp": "@幌金縄　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2D50",
+   "path": "",
+   "off": 11600,
+   "max": 30,
+   "kind": "field",
+   "jp": "(こうきんじょう　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2D6F",
+   "path": "",
+   "off": 11631,
+   "max": 28,
+   "kind": "field",
+   "jp": "金角銀角の持つ呪文を唱　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2D8C",
+   "path": "",
+   "off": 11660,
+   "max": 28,
+   "kind": "field",
+   "jp": "えると何でも縛ってしま　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2DA9",
+   "path": "",
+   "off": 11689,
+   "max": 28,
+   "kind": "field",
+   "jp": "う縄。複数に麻痺の効果　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2DE8",
+   "path": "",
+   "off": 11752,
+   "max": 15,
+   "kind": "field",
+   "jp": "A白面猿猴　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2DF8",
+   "path": "",
+   "off": 11768,
+   "max": 30,
+   "kind": "field",
+   "jp": "(はくめんえんこう　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2E17",
+   "path": "",
+   "off": 11799,
+   "max": 28,
+   "kind": "field",
+   "jp": "歌舞する小猿で、紂王に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2E34",
+   "path": "",
+   "off": 11828,
+   "max": 28,
+   "kind": "field",
+   "jp": "献上された鎖国異宝のひ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2E51",
+   "path": "",
+   "off": 11857,
+   "max": 28,
+   "kind": "field",
+   "jp": "とつ。相手を魅了する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2E90",
+   "path": "",
+   "off": 11920,
+   "max": 15,
+   "kind": "field",
+   "jp": "B二角獣の角　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2EA0",
+   "path": "",
+   "off": 11936,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　バイコーンのつの　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2EBF",
+   "path": "",
+   "off": 11967,
+   "max": 28,
+   "kind": "field",
+   "jp": "聖獣である一角獣の対局　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2EDC",
+   "path": "",
+   "off": 11996,
+   "max": 28,
+   "kind": "field",
+   "jp": "に位置する淫獣、二角獣　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2EF9",
+   "path": "",
+   "off": 12025,
+   "max": 28,
+   "kind": "field",
+   "jp": "の角。相手を魅了する。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2F38",
+   "path": "",
+   "off": 12088,
+   "max": 15,
+   "kind": "field",
+   "jp": "C枯野の琴　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2F48",
+   "path": "",
+   "off": 12104,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　からののこと　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2F67",
+   "path": "",
+   "off": 12135,
+   "max": 28,
+   "kind": "field",
+   "jp": "古事記に記された木船か　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2F84",
+   "path": "",
+   "off": 12164,
+   "max": 28,
+   "kind": "field",
+   "jp": "らつくられた琴。複数の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@2FA1",
+   "path": "",
+   "off": 12193,
+   "max": 28,
+   "kind": "field",
+   "jp": "相手を魅了する。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3000",
+   "path": "",
+   "off": 12288,
+   "max": 15,
+   "kind": "field",
+   "jp": "D七宝金蓮　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3010",
+   "path": "",
+   "off": 12304,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しちほうきんれん　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@302F",
+   "path": "",
+   "off": 12335,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義にある相手を棍　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@304C",
+   "path": "",
+   "off": 12364,
+   "max": 28,
+   "kind": "field",
+   "jp": "棒のように動けなくする　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3069",
+   "path": "",
+   "off": 12393,
+   "max": 28,
+   "kind": "field",
+   "jp": "宝貝。石化の効果。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@30A8",
+   "path": "",
+   "off": 12456,
+   "max": 15,
+   "kind": "field",
+   "jp": "Eゴルゴネイオン",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@30D7",
+   "path": "",
+   "off": 12503,
+   "max": 28,
+   "kind": "field",
+   "jp": "ゴルゴンの邪視の力を宿　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@30F4",
+   "path": "",
+   "off": 12532,
+   "max": 28,
+   "kind": "field",
+   "jp": "すという魔石。相手を石　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3111",
+   "path": "",
+   "off": 12561,
+   "max": 28,
+   "kind": "field",
+   "jp": "化させる。　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3150",
+   "path": "",
+   "off": 12624,
+   "max": 15,
+   "kind": "field",
+   "jp": "F真備の双六　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3160",
+   "path": "",
+   "off": 12640,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　まきびのすごろく　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@317F",
+   "path": "",
+   "off": 12671,
+   "max": 28,
+   "kind": "field",
+   "jp": "鬼に転じた阿倍中麻呂が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@319C",
+   "path": "",
+   "off": 12700,
+   "max": 28,
+   "kind": "field",
+   "jp": "吉備真備に与えた日月を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@31B9",
+   "path": "",
+   "off": 12729,
+   "max": 28,
+   "kind": "field",
+   "jp": "封じる双六。複数を石化　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@31F8",
+   "path": "",
+   "off": 12792,
+   "max": 15,
+   "kind": "field",
+   "jp": "G玉手箱　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3208",
+   "path": "",
+   "off": 12808,
+   "max": 30,
+   "kind": "field",
+   "jp": "(たまてばこ　　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3227",
+   "path": "",
+   "off": 12839,
+   "max": 28,
+   "kind": "field",
+   "jp": "浦島太郎が竜宮城から持　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3244",
+   "path": "",
+   "off": 12868,
+   "max": 28,
+   "kind": "field",
+   "jp": "ち帰った玉匣（ぎょくこ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3261",
+   "path": "",
+   "off": 12897,
+   "max": 28,
+   "kind": "field",
+   "jp": "う）。呪詛の効果。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@32A0",
+   "path": "",
+   "off": 12960,
+   "max": 15,
+   "kind": "field",
+   "jp": "H外法頭　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@32B0",
+   "path": "",
+   "off": 12976,
+   "max": 30,
+   "kind": "field",
+   "jp": "(げほうがしら　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@32CF",
+   "path": "",
+   "off": 13007,
+   "max": 28,
+   "kind": "field",
+   "jp": "厭魅（えんみ）という呪　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@32EC",
+   "path": "",
+   "off": 13036,
+   "max": 28,
+   "kind": "field",
+   "jp": "術に使われた髑髏。広範　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3309",
+   "path": "",
+   "off": 13065,
+   "max": 28,
+   "kind": "field",
+   "jp": "囲に呪詛効果。　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3348",
+   "path": "",
+   "off": 13128,
+   "max": 15,
+   "kind": "field",
+   "jp": "I血文字大乗経文",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3358",
+   "path": "",
+   "off": 13144,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ちもじだいじょうきょうもん　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3377",
+   "path": "",
+   "off": 13175,
+   "max": 28,
+   "kind": "field",
+   "jp": "強力な怨霊と化した崇徳　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3394",
+   "path": "",
+   "off": 13204,
+   "max": 28,
+   "kind": "field",
+   "jp": "上皇の恨みが宿る血文字　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@33B1",
+   "path": "",
+   "off": 13233,
+   "max": 28,
+   "kind": "field",
+   "jp": "の経文。複数に呪詛効果　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@33F0",
+   "path": "",
+   "off": 13296,
+   "max": 15,
+   "kind": "field",
+   "jp": "J栄光の手　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@341F",
+   "path": "",
+   "off": 13343,
+   "max": 28,
+   "kind": "field",
+   "jp": "死体の手を切り取り、乾　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@343C",
+   "path": "",
+   "off": 13372,
+   "max": 28,
+   "kind": "field",
+   "jp": "燥させて塩漬けにしたも　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3459",
+   "path": "",
+   "off": 13401,
+   "max": 28,
+   "kind": "field",
+   "jp": "の。相手を眠らせる。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3498",
+   "path": "",
+   "off": 13464,
+   "max": 15,
+   "kind": "field",
+   "jp": "K青磁の枕　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@34A8",
+   "path": "",
+   "off": 13480,
+   "max": 30,
+   "kind": "field",
+   "jp": "(せいじのまくら　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@34C7",
+   "path": "",
+   "off": 13511,
+   "max": 28,
+   "kind": "field",
+   "jp": "仙人・鐘離権の持つ枕で　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@34E4",
+   "path": "",
+   "off": 13540,
+   "max": 28,
+   "kind": "field",
+   "jp": "寝る者の望む人生の夢を　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3501",
+   "path": "",
+   "off": 13569,
+   "max": 28,
+   "kind": "field",
+   "jp": "見せる。睡眠の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3540",
+   "path": "",
+   "off": 13632,
+   "max": 15,
+   "kind": "field",
+   "jp": "L蝉丸の琵琶　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3550",
+   "path": "",
+   "off": 13648,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　せみまるのびわ　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@356F",
+   "path": "",
+   "off": 13679,
+   "max": 28,
+   "kind": "field",
+   "jp": "逢坂山（おうさかやま）　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@358C",
+   "path": "",
+   "off": 13708,
+   "max": 28,
+   "kind": "field",
+   "jp": "の琵琶の名手、蝉丸の琵　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@35A9",
+   "path": "",
+   "off": 13737,
+   "max": 28,
+   "kind": "field",
+   "jp": "琶。複数に睡眠の効果。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@35E8",
+   "path": "",
+   "off": 13800,
+   "max": 15,
+   "kind": "field",
+   "jp": "M太陽針　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@35F8",
+   "path": "",
+   "off": 13816,
+   "max": 30,
+   "kind": "field",
+   "jp": "(たいようしん　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3617",
+   "path": "",
+   "off": 13847,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義にある紅い瓢箪　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3634",
+   "path": "",
+   "off": 13876,
+   "max": 28,
+   "kind": "field",
+   "jp": "（ひょうたん）に入った　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3651",
+   "path": "",
+   "off": 13905,
+   "max": 28,
+   "kind": "field",
+   "jp": "針型の宝貝。暗闇の効果　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3690",
+   "path": "",
+   "off": 13968,
+   "max": 15,
+   "kind": "field",
+   "jp": "Nオシラ様　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@36BF",
+   "path": "",
+   "off": 14015,
+   "max": 28,
+   "kind": "field",
+   "jp": "東北地方に古くから伝わ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@36DC",
+   "path": "",
+   "off": 14044,
+   "max": 28,
+   "kind": "field",
+   "jp": "る家の神。複数の相手に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@36F9",
+   "path": "",
+   "off": 14073,
+   "max": 28,
+   "kind": "field",
+   "jp": "暗闇の効果。　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3738",
+   "path": "",
+   "off": 14136,
+   "max": 15,
+   "kind": "field",
+   "jp": "O定海珠　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3748",
+   "path": "",
+   "off": 14152,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ていかいじゅ　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3767",
+   "path": "",
+   "off": 14183,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義にある五色の光　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3784",
+   "path": "",
+   "off": 14212,
+   "max": 28,
+   "kind": "field",
+   "jp": "を放つ珠型の宝貝。複数　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@37A1",
+   "path": "",
+   "off": 14241,
+   "max": 28,
+   "kind": "field",
+   "jp": "の相手に暗闇の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3800",
+   "path": "",
+   "off": 14336,
+   "max": 15,
+   "kind": "field",
+   "jp": "Pカイムの羽　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@382F",
+   "path": "",
+   "off": 14383,
+   "max": 28,
+   "kind": "field",
+   "jp": "鶫（つぐみ）の姿をした　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@384C",
+   "path": "",
+   "off": 14412,
+   "max": 28,
+   "kind": "field",
+   "jp": "地獄の雄弁家、悪魔カイ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3869",
+   "path": "",
+   "off": 14441,
+   "max": 28,
+   "kind": "field",
+   "jp": "ムの羽。混乱の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@38A8",
+   "path": "",
+   "off": 14504,
+   "max": 15,
+   "kind": "field",
+   "jp": "Q混元傘　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@38B8",
+   "path": "",
+   "off": 14520,
+   "max": 30,
+   "kind": "field",
+   "jp": "(こんげんさん　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@38D7",
+   "path": "",
+   "off": 14551,
+   "max": 28,
+   "kind": "field",
+   "jp": "封神演義に記された魔礼　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@38F4",
+   "path": "",
+   "off": 14580,
+   "max": 28,
+   "kind": "field",
+   "jp": "紅の宝貝。複数の相手に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3911",
+   "path": "",
+   "off": 14609,
+   "max": 28,
+   "kind": "field",
+   "jp": "混乱の効果を与える。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3950",
+   "path": "",
+   "off": 14672,
+   "max": 15,
+   "kind": "field",
+   "jp": "Rアガティオン　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@397F",
+   "path": "",
+   "off": 14719,
+   "max": 28,
+   "kind": "field",
+   "jp": "見えない使い魔たちが隠　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@399C",
+   "path": "",
+   "off": 14748,
+   "max": 28,
+   "kind": "field",
+   "jp": "れている瓶。複数の相手　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@39B9",
+   "path": "",
+   "off": 14777,
+   "max": 28,
+   "kind": "field",
+   "jp": "に混乱の効果を与える。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@39F8",
+   "path": "",
+   "off": 14840,
+   "max": 15,
+   "kind": "field",
+   "jp": "S相柳氏の血　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3A08",
+   "path": "",
+   "off": 14856,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　そうりゅうしのち　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3A27",
+   "path": "",
+   "off": 14887,
+   "max": 28,
+   "kind": "field",
+   "jp": "崑崙の北に居た九面の毒　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3A44",
+   "path": "",
+   "off": 14916,
+   "max": 28,
+   "kind": "field",
+   "jp": "大蛇、相柳氏の猛毒の血　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3A61",
+   "path": "",
+   "off": 14945,
+   "max": 28,
+   "kind": "field",
+   "jp": "液。毒と麻痺を与える。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3AA0",
+   "path": "",
+   "off": 15008,
+   "max": 15,
+   "kind": "field",
+   "jp": "T牡丹灯篭　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3AB0",
+   "path": "",
+   "off": 15024,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ぼたんどうろう　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3ACF",
+   "path": "",
+   "off": 15055,
+   "max": 28,
+   "kind": "field",
+   "jp": "怪談牡丹灯篭のお露とお　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3AEC",
+   "path": "",
+   "off": 15084,
+   "max": 28,
+   "kind": "field",
+   "jp": "米が持っていた灯篭。相　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3B09",
+   "path": "",
+   "off": 15113,
+   "max": 28,
+   "kind": "field",
+   "jp": "手に魅了と毒を与える。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3B48",
+   "path": "",
+   "off": 15176,
+   "max": 15,
+   "kind": "field",
+   "jp": "U万人敵　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3B58",
+   "path": "",
+   "off": 15192,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ばんにんてき　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3B77",
+   "path": "",
+   "off": 15223,
+   "max": 28,
+   "kind": "field",
+   "jp": "明時代の中国で使われた　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3B94",
+   "path": "",
+   "off": 15252,
+   "max": 28,
+   "kind": "field",
+   "jp": "箱状の毒煙兵器。広範囲　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3BB1",
+   "path": "",
+   "off": 15281,
+   "max": 28,
+   "kind": "field",
+   "jp": "に暗闇と毒を与える。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3BF0",
+   "path": "",
+   "off": 15344,
+   "max": 15,
+   "kind": "field",
+   "jp": "V聚仙旗　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3C00",
+   "path": "",
+   "off": 15360,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しゅうせんき　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3C1F",
+   "path": "",
+   "off": 15391,
+   "max": 28,
+   "kind": "field",
+   "jp": "広げると仙人達を集める　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3C3C",
+   "path": "",
+   "off": 15420,
+   "max": 28,
+   "kind": "field",
+   "jp": "ことができる旗。技レベ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3C59",
+   "path": "",
+   "off": 15449,
+   "max": 28,
+   "kind": "field",
+   "jp": "ルを上昇させる。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3C98",
+   "path": "",
+   "off": 15512,
+   "max": 15,
+   "kind": "field",
+   "jp": "W血仙殺　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3CA8",
+   "path": "",
+   "off": 15528,
+   "max": 30,
+   "kind": "field",
+   "jp": "(けっせんさつ　　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3CC7",
+   "path": "",
+   "off": 15559,
+   "max": 28,
+   "kind": "field",
+   "jp": "西蔵国（チベット）のラ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3CE4",
+   "path": "",
+   "off": 15588,
+   "max": 28,
+   "kind": "field",
+   "jp": "マ僧によって伝えられる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3D01",
+   "path": "",
+   "off": 15617,
+   "max": 28,
+   "kind": "field",
+   "jp": "毒。祝福の効果を消す。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3D40",
+   "path": "",
+   "off": 15680,
+   "max": 15,
+   "kind": "field",
+   "jp": "X摂魂葫蘆　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3D50",
+   "path": "",
+   "off": 15696,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　せっこんころ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3D6F",
+   "path": "",
+   "off": 15727,
+   "max": 28,
+   "kind": "field",
+   "jp": "名を呼び、答えた者の魂　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3D8C",
+   "path": "",
+   "off": 15756,
+   "max": 28,
+   "kind": "field",
+   "jp": "を吸い込む、妖力を宿し　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3DA9",
+   "path": "",
+   "off": 15785,
+   "max": 28,
+   "kind": "field",
+   "jp": "た葫蘆。昏倒の効果。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3DE8",
+   "path": "",
+   "off": 15848,
+   "max": 15,
+   "kind": "field",
+   "jp": "Y恵比須の霊水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3DF8",
+   "path": "",
+   "off": 15864,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　えびすのれいすい　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3E17",
+   "path": "",
+   "off": 15895,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける商業神、恵　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3E34",
+   "path": "",
+   "off": 15924,
+   "max": 28,
+   "kind": "field",
+   "jp": "比須の霊力が宿る霊水。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3E51",
+   "path": "",
+   "off": 15953,
+   "max": 28,
+   "kind": "field",
+   "jp": "レベルが１上昇する。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3E90",
+   "path": "",
+   "off": 16016,
+   "max": 15,
+   "kind": "field",
+   "jp": "Z弁財天の霊水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3EA0",
+   "path": "",
+   "off": 16032,
+   "max": 30,
+   "kind": "field",
+   "jp": "(べんざいてんのれいすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3EBF",
+   "path": "",
+   "off": 16063,
+   "max": 28,
+   "kind": "field",
+   "jp": "伎楽・蓄財の女神、弁財　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3EDC",
+   "path": "",
+   "off": 16092,
+   "max": 28,
+   "kind": "field",
+   "jp": "天の霊力が宿る霊水。行　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3EF9",
+   "path": "",
+   "off": 16121,
+   "max": 28,
+   "kind": "field",
+   "jp": "動力の最大値が上がる。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3F39",
+   "path": "",
+   "off": 16185,
+   "max": 14,
+   "kind": "field",
+   "jp": "毘沙門天の霊水",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3F48",
+   "path": "",
+   "off": 16200,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　びしゃもんてんのれいすい　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3F67",
+   "path": "",
+   "off": 16231,
+   "max": 28,
+   "kind": "field",
+   "jp": "護国護法の神、毘沙門天　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3F84",
+   "path": "",
+   "off": 16260,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿った霊水。筋　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@3FA1",
+   "path": "",
+   "off": 16289,
+   "max": 28,
+   "kind": "field",
+   "jp": "力の最大値が上がる。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4000",
+   "path": "",
+   "off": 16384,
+   "max": 15,
+   "kind": "field",
+   "jp": "\\大黒天の霊水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4010",
+   "path": "",
+   "off": 16400,
+   "max": 30,
+   "kind": "field",
+   "jp": "(だいこくてんのれいすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@402F",
+   "path": "",
+   "off": 16431,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける神、大黒天　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@404C",
+   "path": "",
+   "off": 16460,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿る霊水。耐久　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4069",
+   "path": "",
+   "off": 16489,
+   "max": 28,
+   "kind": "field",
+   "jp": "力の最大値が上がる。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@40A9",
+   "path": "",
+   "off": 16553,
+   "max": 14,
+   "kind": "field",
+   "jp": "福禄寿の霊水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@40B8",
+   "path": "",
+   "off": 16568,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ふくろくじゅのれいすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@40D7",
+   "path": "",
+   "off": 16599,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける南極星の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@40F4",
+   "path": "",
+   "off": 16628,
+   "max": 28,
+   "kind": "field",
+   "jp": "福禄寿の力が宿る霊水。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4111",
+   "path": "",
+   "off": 16657,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力の最大値が上がる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4150",
+   "path": "",
+   "off": 16720,
+   "max": 15,
+   "kind": "field",
+   "jp": "^寿老人の霊水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4160",
+   "path": "",
+   "off": 16736,
+   "max": 30,
+   "kind": "field",
+   "jp": "(じゅろうじんのれいすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@417F",
+   "path": "",
+   "off": 16767,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける南極星の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@419C",
+   "path": "",
+   "off": 16796,
+   "max": 28,
+   "kind": "field",
+   "jp": "寿老人の力が宿る霊水。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@41B9",
+   "path": "",
+   "off": 16825,
+   "max": 28,
+   "kind": "field",
+   "jp": "精神力の最大値が上がる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@41F8",
+   "path": "",
+   "off": 16888,
+   "max": 15,
+   "kind": "field",
+   "jp": "_布袋の霊水　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4208",
+   "path": "",
+   "off": 16904,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ほていのれいすい　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4227",
+   "path": "",
+   "off": 16935,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳円満の神、布袋の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4244",
+   "path": "",
+   "off": 16964,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が宿る霊水。ランダム　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4261",
+   "path": "",
+   "off": 16993,
+   "max": 28,
+   "kind": "field",
+   "jp": "でどれかの値が上がる。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@42A0",
+   "path": "",
+   "off": 17056,
+   "max": 15,
+   "kind": "field",
+   "jp": "`恵比須の神水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@42B0",
+   "path": "",
+   "off": 17072,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　えびすのしんすい　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@42CF",
+   "path": "",
+   "off": 17103,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける商業神、恵　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@42EC",
+   "path": "",
+   "off": 17132,
+   "max": 28,
+   "kind": "field",
+   "jp": "比須の力が宿った神水。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4309",
+   "path": "",
+   "off": 17161,
+   "max": 28,
+   "kind": "field",
+   "jp": "レベルが２上昇する。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4348",
+   "path": "",
+   "off": 17224,
+   "max": 15,
+   "kind": "field",
+   "jp": "a弁財天の神水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4358",
+   "path": "",
+   "off": 17240,
+   "max": 30,
+   "kind": "field",
+   "jp": "(べんざいてんのしんすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4377",
+   "path": "",
+   "off": 17271,
+   "max": 28,
+   "kind": "field",
+   "jp": "伎楽・蓄財の女神、弁財　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4394",
+   "path": "",
+   "off": 17300,
+   "max": 28,
+   "kind": "field",
+   "jp": "天の霊力が宿る霊水。行　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@43B1",
+   "path": "",
+   "off": 17329,
+   "max": 28,
+   "kind": "field",
+   "jp": "動力の最大値が上がる。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@43F0",
+   "path": "",
+   "off": 17392,
+   "max": 15,
+   "kind": "field",
+   "jp": "b毘沙門天の神水",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4400",
+   "path": "",
+   "off": 17408,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　びしゃもんてんのしんすい　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@441F",
+   "path": "",
+   "off": 17439,
+   "max": 28,
+   "kind": "field",
+   "jp": "護国護法の神、毘沙門天　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@443C",
+   "path": "",
+   "off": 17468,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿った神水。筋　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4459",
+   "path": "",
+   "off": 17497,
+   "max": 28,
+   "kind": "field",
+   "jp": "力の最大値が上がる。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4498",
+   "path": "",
+   "off": 17560,
+   "max": 15,
+   "kind": "field",
+   "jp": "c大黒天の神水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@44A8",
+   "path": "",
+   "off": 17576,
+   "max": 30,
+   "kind": "field",
+   "jp": "(だいこくてんのしんすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@44C7",
+   "path": "",
+   "off": 17607,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける神、大黒天　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@44E4",
+   "path": "",
+   "off": 17636,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿る神水。耐久　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4501",
+   "path": "",
+   "off": 17665,
+   "max": 28,
+   "kind": "field",
+   "jp": "力の最大値が上がる。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4540",
+   "path": "",
+   "off": 17728,
+   "max": 15,
+   "kind": "field",
+   "jp": "d福禄寿の神水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4550",
+   "path": "",
+   "off": 17744,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ふくろくじゅのしんすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@456F",
+   "path": "",
+   "off": 17775,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける南極星の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@458C",
+   "path": "",
+   "off": 17804,
+   "max": 28,
+   "kind": "field",
+   "jp": "福禄寿の霊力が宿る神水　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@45A9",
+   "path": "",
+   "off": 17833,
+   "max": 28,
+   "kind": "field",
+   "jp": "生命力の最大値が上がる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@45E8",
+   "path": "",
+   "off": 17896,
+   "max": 15,
+   "kind": "field",
+   "jp": "e寿老人の神水　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@45F8",
+   "path": "",
+   "off": 17912,
+   "max": 30,
+   "kind": "field",
+   "jp": "(じゅろうじんのしんすい　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4617",
+   "path": "",
+   "off": 17943,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳を授ける南極星の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4634",
+   "path": "",
+   "off": 17972,
+   "max": 28,
+   "kind": "field",
+   "jp": "寿老人の力が宿る神水。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4651",
+   "path": "",
+   "off": 18001,
+   "max": 28,
+   "kind": "field",
+   "jp": "精神力の最大値が上がる　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4690",
+   "path": "",
+   "off": 18064,
+   "max": 15,
+   "kind": "field",
+   "jp": "f布袋の神水　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@46A0",
+   "path": "",
+   "off": 18080,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　ほていのしんすい　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@46BF",
+   "path": "",
+   "off": 18111,
+   "max": 28,
+   "kind": "field",
+   "jp": "福徳円満の神、布袋の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@46DC",
+   "path": "",
+   "off": 18140,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が宿る神水。ランダム　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@46F9",
+   "path": "",
+   "off": 18169,
+   "max": 28,
+   "kind": "field",
+   "jp": "でどれかの値が上がる。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4738",
+   "path": "",
+   "off": 18232,
+   "max": 15,
+   "kind": "field",
+   "jp": "g火神之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4748",
+   "path": "",
+   "off": 18248,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ひのかみのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4767",
+   "path": "",
+   "off": 18279,
+   "max": 28,
+   "kind": "field",
+   "jp": "火をおこす火神の霊力が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4784",
+   "path": "",
+   "off": 18308,
+   "max": 28,
+   "kind": "field",
+   "jp": "宿った霊玉。火属性ダメ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@47A1",
+   "path": "",
+   "off": 18337,
+   "max": 28,
+   "kind": "field",
+   "jp": "ージを与える。　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4800",
+   "path": "",
+   "off": 18432,
+   "max": 15,
+   "kind": "field",
+   "jp": "h火之迦具土之玉",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4810",
+   "path": "",
+   "off": 18448,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　ひのかぐつちのたま　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@482F",
+   "path": "",
+   "off": 18479,
+   "max": 28,
+   "kind": "field",
+   "jp": "古事記に記された火の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@484C",
+   "path": "",
+   "off": 18508,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿った霊玉。複　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4869",
+   "path": "",
+   "off": 18537,
+   "max": 28,
+   "kind": "field",
+   "jp": "数に火属性ダメージ。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@48A8",
+   "path": "",
+   "off": 18600,
+   "max": 15,
+   "kind": "field",
+   "jp": "i水神之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@48B8",
+   "path": "",
+   "off": 18616,
+   "max": 30,
+   "kind": "field",
+   "jp": "(すいじんのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@48D7",
+   "path": "",
+   "off": 18647,
+   "max": 28,
+   "kind": "field",
+   "jp": "水や雨をあやつる水神の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@48F4",
+   "path": "",
+   "off": 18676,
+   "max": 28,
+   "kind": "field",
+   "jp": "霊力が宿った霊玉。水属　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4911",
+   "path": "",
+   "off": 18705,
+   "max": 28,
+   "kind": "field",
+   "jp": "性ダメージを与える。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4950",
+   "path": "",
+   "off": 18768,
+   "max": 15,
+   "kind": "field",
+   "jp": "j闇淤加美之玉　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4960",
+   "path": "",
+   "off": 18784,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　くらおかみのたま　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@497F",
+   "path": "",
+   "off": 18815,
+   "max": 28,
+   "kind": "field",
+   "jp": "古事記に記された龍蛇の　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@499C",
+   "path": "",
+   "off": 18844,
+   "max": 28,
+   "kind": "field",
+   "jp": "水神の霊力が宿る霊玉。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@49B9",
+   "path": "",
+   "off": 18873,
+   "max": 28,
+   "kind": "field",
+   "jp": "複数に水属性ダメージ。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@49F8",
+   "path": "",
+   "off": 18936,
+   "max": 15,
+   "kind": "field",
+   "jp": "k雷神之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4A08",
+   "path": "",
+   "off": 18952,
+   "max": 30,
+   "kind": "field",
+   "jp": "(らいじんのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4A27",
+   "path": "",
+   "off": 18983,
+   "max": 28,
+   "kind": "field",
+   "jp": "雷をおこす雷神の霊力が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4A44",
+   "path": "",
+   "off": 19012,
+   "max": 28,
+   "kind": "field",
+   "jp": "宿った霊玉。金属性ダメ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4A61",
+   "path": "",
+   "off": 19041,
+   "max": 28,
+   "kind": "field",
+   "jp": "ージを与える。　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4AA0",
+   "path": "",
+   "off": 19104,
+   "max": 15,
+   "kind": "field",
+   "jp": "l建御雷之玉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4AB0",
+   "path": "",
+   "off": 19120,
+   "max": 30,
+   "kind": "field",
+   "jp": "(たけみかづちのたま　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4ACF",
+   "path": "",
+   "off": 19151,
+   "max": 28,
+   "kind": "field",
+   "jp": "神話で国譲りを成功させ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4AEC",
+   "path": "",
+   "off": 19180,
+   "max": 28,
+   "kind": "field",
+   "jp": "た雷神の力が宿る霊玉。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4B09",
+   "path": "",
+   "off": 19209,
+   "max": 28,
+   "kind": "field",
+   "jp": "複数に金属性ダメージ。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4B48",
+   "path": "",
+   "off": 19272,
+   "max": 15,
+   "kind": "field",
+   "jp": "m星神之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4B58",
+   "path": "",
+   "off": 19288,
+   "max": 30,
+   "kind": "field",
+   "jp": "(ほしがみのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4B77",
+   "path": "",
+   "off": 19319,
+   "max": 28,
+   "kind": "field",
+   "jp": "冷気を司る星神の霊力が　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4B94",
+   "path": "",
+   "off": 19348,
+   "max": 28,
+   "kind": "field",
+   "jp": "宿る霊玉。相手を凍結さ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4BB1",
+   "path": "",
+   "off": 19377,
+   "max": 28,
+   "kind": "field",
+   "jp": "せる。　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4BF0",
+   "path": "",
+   "off": 19440,
+   "max": 15,
+   "kind": "field",
+   "jp": "n天津甕星之玉　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4C00",
+   "path": "",
+   "off": 19456,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　あまつみかぼしのたま　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4C1F",
+   "path": "",
+   "off": 19487,
+   "max": 28,
+   "kind": "field",
+   "jp": "紀記神話に記された太陽　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4C3C",
+   "path": "",
+   "off": 19516,
+   "max": 28,
+   "kind": "field",
+   "jp": "をも凍てつかせた神の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4C59",
+   "path": "",
+   "off": 19545,
+   "max": 28,
+   "kind": "field",
+   "jp": "玉。複数の相手を凍結。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4C98",
+   "path": "",
+   "off": 19608,
+   "max": 15,
+   "kind": "field",
+   "jp": "o黄泉神之玉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4CA8",
+   "path": "",
+   "off": 19624,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　よもつかみのたま　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4CC7",
+   "path": "",
+   "off": 19655,
+   "max": 28,
+   "kind": "field",
+   "jp": "死者の集う黄泉の国の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4CE4",
+   "path": "",
+   "off": 19684,
+   "max": 28,
+   "kind": "field",
+   "jp": "気が宿った霊玉。水属性　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4D01",
+   "path": "",
+   "off": 19713,
+   "max": 28,
+   "kind": "field",
+   "jp": "ダメージを与える。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4D40",
+   "path": "",
+   "off": 19776,
+   "max": 15,
+   "kind": "field",
+   "jp": "p月読之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4D50",
+   "path": "",
+   "off": 19792,
+   "max": 30,
+   "kind": "field",
+   "jp": "(つくよみのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4D6F",
+   "path": "",
+   "off": 19823,
+   "max": 28,
+   "kind": "field",
+   "jp": "月と暦を司る夜の神の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4D8C",
+   "path": "",
+   "off": 19852,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が宿った霊玉。複数に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4DA9",
+   "path": "",
+   "off": 19881,
+   "max": 28,
+   "kind": "field",
+   "jp": "水属性ダメージ。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4DE8",
+   "path": "",
+   "off": 19944,
+   "max": 15,
+   "kind": "field",
+   "jp": "q天津神之玉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4DF8",
+   "path": "",
+   "off": 19960,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　あまつかみのたま　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4E17",
+   "path": "",
+   "off": 19991,
+   "max": 28,
+   "kind": "field",
+   "jp": "光に包まれた高天原の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4E34",
+   "path": "",
+   "off": 20020,
+   "max": 28,
+   "kind": "field",
+   "jp": "気が宿る霊玉。土属性ダ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4E51",
+   "path": "",
+   "off": 20049,
+   "max": 28,
+   "kind": "field",
+   "jp": "メージを与える。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4E90",
+   "path": "",
+   "off": 20112,
+   "max": 15,
+   "kind": "field",
+   "jp": "r天照之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4EA0",
+   "path": "",
+   "off": 20128,
+   "max": 30,
+   "kind": "field",
+   "jp": "(あまてらすのたま　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4EBF",
+   "path": "",
+   "off": 20159,
+   "max": 28,
+   "kind": "field",
+   "jp": "太陽の霊威を司る陽の神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4EDC",
+   "path": "",
+   "off": 20188,
+   "max": 28,
+   "kind": "field",
+   "jp": "の霊力が宿った霊玉。複　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4EF9",
+   "path": "",
+   "off": 20217,
+   "max": 28,
+   "kind": "field",
+   "jp": "数に土属性ダメージ。　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4F38",
+   "path": "",
+   "off": 20280,
+   "max": 15,
+   "kind": "field",
+   "jp": "s三柱神之玉　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4F48",
+   "path": "",
+   "off": 20296,
+   "max": 30,
+   "kind": "field",
+   "jp": "(さんちゅうしんのたま　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4F67",
+   "path": "",
+   "off": 20327,
+   "max": 28,
+   "kind": "field",
+   "jp": "天地開闢に際して混沌よ　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4F84",
+   "path": "",
+   "off": 20356,
+   "max": 28,
+   "kind": "field",
+   "jp": "り生まれた三神の霊玉。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@4FA1",
+   "path": "",
+   "off": 20385,
+   "max": 28,
+   "kind": "field",
+   "jp": "土属性ダメージ。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5000",
+   "path": "",
+   "off": 20480,
+   "max": 15,
+   "kind": "field",
+   "jp": "t神産巣日之玉　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5010",
+   "path": "",
+   "off": 20496,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　かみむすびのたま　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@502F",
+   "path": "",
+   "off": 20527,
+   "max": 28,
+   "kind": "field",
+   "jp": "産霊（むすび）の力を司　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@504C",
+   "path": "",
+   "off": 20556,
+   "max": 28,
+   "kind": "field",
+   "jp": "る神魂神の霊玉。複数に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5069",
+   "path": "",
+   "off": 20585,
+   "max": 28,
+   "kind": "field",
+   "jp": "土属性ダメージ。　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@50A8",
+   "path": "",
+   "off": 20648,
+   "max": 15,
+   "kind": "field",
+   "jp": "u荒神之玉　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@50B8",
+   "path": "",
+   "off": 20664,
+   "max": 30,
+   "kind": "field",
+   "jp": "(あらがみのたま　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@50D7",
+   "path": "",
+   "off": 20695,
+   "max": 28,
+   "kind": "field",
+   "jp": "猛々しく荒ぶる男神の霊　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@50F4",
+   "path": "",
+   "off": 20724,
+   "max": 28,
+   "kind": "field",
+   "jp": "力が宿った霊玉。相手に　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5111",
+   "path": "",
+   "off": 20753,
+   "max": 28,
+   "kind": "field",
+   "jp": "ダメージを与える。　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5150",
+   "path": "",
+   "off": 20816,
+   "max": 15,
+   "kind": "field",
+   "jp": "v須佐之男之玉　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5160",
+   "path": "",
+   "off": 20832,
+   "max": 30,
+   "kind": "field",
+   "jp": "(　　すさのおのたま　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@517F",
+   "path": "",
+   "off": 20863,
+   "max": 28,
+   "kind": "field",
+   "jp": "八俣大蛇を退治し、武勇　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@519C",
+   "path": "",
+   "off": 20892,
+   "max": 28,
+   "kind": "field",
+   "jp": "余って天を追放された神　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@51B9",
+   "path": "",
+   "off": 20921,
+   "max": 28,
+   "kind": "field",
+   "jp": "の玉。複数にダメージ。　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@51F8",
+   "path": "",
+   "off": 20984,
+   "max": 15,
+   "kind": "field",
+   "jp": "w１１９ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@52A0",
+   "path": "",
+   "off": 21152,
+   "max": 15,
+   "kind": "field",
+   "jp": "x１２０ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5348",
+   "path": "",
+   "off": 21320,
+   "max": 15,
+   "kind": "field",
+   "jp": "y１２１ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@53F0",
+   "path": "",
+   "off": 21488,
+   "max": 15,
+   "kind": "field",
+   "jp": "z１２２ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5499",
+   "path": "",
+   "off": 21657,
+   "max": 14,
+   "kind": "field",
+   "jp": "１２３ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5540",
+   "path": "",
+   "off": 21824,
+   "max": 15,
+   "kind": "field",
+   "jp": "|１２４ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@55E9",
+   "path": "",
+   "off": 21993,
+   "max": 14,
+   "kind": "field",
+   "jp": "１２５ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5690",
+   "path": "",
+   "off": 22160,
+   "max": 15,
+   "kind": "field",
+   "jp": "~１２６ダミー　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5739",
+   "path": "",
+   "off": 22329,
+   "max": 14,
+   "kind": "field",
+   "jp": "式神羅写　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5748",
+   "path": "",
+   "off": 22344,
+   "max": 30,
+   "kind": "field",
+   "jp": "(しきがみらしゃ　　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5767",
+   "path": "",
+   "off": 22375,
+   "max": 28,
+   "kind": "field",
+   "jp": "記憶した映像を投影する　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5784",
+   "path": "",
+   "off": 22404,
+   "max": 28,
+   "kind": "field",
+   "jp": "不思議な紙。式神の素と　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@57A1",
+   "path": "",
+   "off": 22433,
+   "max": 28,
+   "kind": "field",
+   "jp": "なる。　　　　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5801",
+   "path": "",
+   "off": 22529,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版壱号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5810",
+   "path": "",
+   "off": 22544,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんいちごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@582F",
+   "path": "",
+   "off": 22575,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版壱号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@58A9",
+   "path": "",
+   "off": 22697,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版弐号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@58B8",
+   "path": "",
+   "off": 22712,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんにごう　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@58D7",
+   "path": "",
+   "off": 22743,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版弐号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5951",
+   "path": "",
+   "off": 22865,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版参号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5960",
+   "path": "",
+   "off": 22880,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんさんごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@597F",
+   "path": "",
+   "off": 22911,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版参号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@59F9",
+   "path": "",
+   "off": 23033,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版四号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5A08",
+   "path": "",
+   "off": 23048,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんよんごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5A27",
+   "path": "",
+   "off": 23079,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版四号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5AA1",
+   "path": "",
+   "off": 23201,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版伍号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5AB0",
+   "path": "",
+   "off": 23216,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんごごう　　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5ACF",
+   "path": "",
+   "off": 23247,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版伍号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5B49",
+   "path": "",
+   "off": 23369,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版六号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5B58",
+   "path": "",
+   "off": 23384,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんろくごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5B77",
+   "path": "",
+   "off": 23415,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版六号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5BF1",
+   "path": "",
+   "off": 23537,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版七号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5C00",
+   "path": "",
+   "off": 23552,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんななごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5C1F",
+   "path": "",
+   "off": 23583,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版七号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5C99",
+   "path": "",
+   "off": 23705,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版八号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5CA8",
+   "path": "",
+   "off": 23720,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんはちごう　　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5CC7",
+   "path": "",
+   "off": 23751,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版八号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5D41",
+   "path": "",
+   "off": 23873,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版九号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5D50",
+   "path": "",
+   "off": 23888,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんきゅうごう　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5D6F",
+   "path": "",
+   "off": 23919,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版九号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5DE9",
+   "path": "",
+   "off": 24041,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾号　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5DF8",
+   "path": "",
+   "off": 24056,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうごう　　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5E17",
+   "path": "",
+   "off": 24087,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾号】　　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5E91",
+   "path": "",
+   "off": 24209,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾壱号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5EA0",
+   "path": "",
+   "off": 24224,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅういちごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5EBF",
+   "path": "",
+   "off": 24255,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾壱号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5F39",
+   "path": "",
+   "off": 24377,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾弐号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5F48",
+   "path": "",
+   "off": 24392,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうにごう　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@5F67",
+   "path": "",
+   "off": 24423,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾弐号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6001",
+   "path": "",
+   "off": 24577,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾参号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6010",
+   "path": "",
+   "off": 24592,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうさんごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@602F",
+   "path": "",
+   "off": 24623,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾参号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@60A9",
+   "path": "",
+   "off": 24745,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾四号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@60B8",
+   "path": "",
+   "off": 24760,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうよんごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@60D7",
+   "path": "",
+   "off": 24791,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾四号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6151",
+   "path": "",
+   "off": 24913,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾伍号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6160",
+   "path": "",
+   "off": 24928,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうごごう　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@617F",
+   "path": "",
+   "off": 24959,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾伍号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@61F9",
+   "path": "",
+   "off": 25081,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾六号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6208",
+   "path": "",
+   "off": 25096,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうろくごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6227",
+   "path": "",
+   "off": 25127,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾六号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@62A1",
+   "path": "",
+   "off": 25249,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾七号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@62B0",
+   "path": "",
+   "off": 25264,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうななごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@62CF",
+   "path": "",
+   "off": 25295,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾七号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6349",
+   "path": "",
+   "off": 25417,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾八号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6358",
+   "path": "",
+   "off": 25432,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうはちごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6377",
+   "path": "",
+   "off": 25463,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾八号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@63F1",
+   "path": "",
+   "off": 25585,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版拾九号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6400",
+   "path": "",
+   "off": 25600,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんじゅうきゅうごう　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@641F",
+   "path": "",
+   "off": 25631,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版拾九号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6499",
+   "path": "",
+   "off": 25753,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版弐拾号　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@64A8",
+   "path": "",
+   "off": 25768,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんにじゅうごう　　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@64C7",
+   "path": "",
+   "off": 25799,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版弐拾号】　　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6541",
+   "path": "",
+   "off": 25921,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版弐拾壱号　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6550",
+   "path": "",
+   "off": 25936,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんにじゅういちごう　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@656F",
+   "path": "",
+   "off": 25967,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版弐拾壱号】　　　　　　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@65E9",
+   "path": "",
+   "off": 26089,
+   "max": 14,
+   "kind": "field",
+   "jp": "瓦版弐拾弐号　",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@65F8",
+   "path": "",
+   "off": 26104,
+   "max": 30,
+   "kind": "field",
+   "jp": "(かわらばんにじゅうにごう　　)",
+   "en": ""
+  },
+  {
+   "id": "DAT/ITEM/ITEM_U.MTP@6617",
+   "path": "",
+   "off": 26135,
+   "max": 28,
+   "kind": "field",
+   "jp": "【瓦版弐拾弐号】　　　　　　",
+   "en": ""
+  }
+ ]
+}

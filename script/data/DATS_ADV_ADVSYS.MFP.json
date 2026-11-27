@@ -1,0 +1,754 @@
+{
+ "files": [
+  "DATS/ADV/ADVSYS.MFP"
+ ],
+ "entries": [
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1D4",
+   "path": "0",
+   "off": 468,
+   "max": 4,
+   "kind": "field",
+   "jp": "京梧",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1DC",
+   "path": "0",
+   "off": 476,
+   "max": 4,
+   "kind": "field",
+   "jp": "美里",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1E4",
+   "path": "0",
+   "off": 484,
+   "max": 4,
+   "kind": "field",
+   "jp": "雄慶",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1EC",
+   "path": "0",
+   "off": 492,
+   "max": 4,
+   "kind": "field",
+   "jp": "小鈴",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1F4",
+   "path": "0",
+   "off": 500,
+   "max": 4,
+   "kind": "field",
+   "jp": "涼浬",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@1FC",
+   "path": "0",
+   "off": 508,
+   "max": 4,
+   "kind": "field",
+   "jp": "武流",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@204",
+   "path": "0",
+   "off": 516,
+   "max": 6,
+   "kind": "field",
+   "jp": "十郎太",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@20C",
+   "path": "0",
+   "off": 524,
+   "max": 4,
+   "kind": "field",
+   "jp": "花音",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@214",
+   "path": "0",
+   "off": 532,
+   "max": 4,
+   "kind": "field",
+   "jp": "真那",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@21C",
+   "path": "0",
+   "off": 540,
+   "max": 4,
+   "kind": "field",
+   "jp": "梅月",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@224",
+   "path": "0",
+   "off": 548,
+   "max": 6,
+   "kind": "field",
+   "jp": "ほのか",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@22C",
+   "path": "0",
+   "off": 556,
+   "max": 4,
+   "kind": "field",
+   "jp": "葛乃",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@234",
+   "path": "0",
+   "off": 564,
+   "max": 4,
+   "kind": "field",
+   "jp": "支奴",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@23C",
+   "path": "0",
+   "off": 572,
+   "max": 4,
+   "kind": "field",
+   "jp": "美冬",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@244",
+   "path": "0",
+   "off": 580,
+   "max": 6,
+   "kind": "field",
+   "jp": "ピセル",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@250",
+   "path": "0",
+   "off": 592,
+   "max": 4,
+   "kind": "field",
+   "jp": "九角",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@258",
+   "path": "0",
+   "off": 600,
+   "max": 4,
+   "kind": "field",
+   "jp": "桔梗",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@260",
+   "path": "0",
+   "off": 608,
+   "max": 4,
+   "kind": "field",
+   "jp": "九桐",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@268",
+   "path": "0",
+   "off": 616,
+   "max": 4,
+   "kind": "field",
+   "jp": "風祭",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@270",
+   "path": "0",
+   "off": 624,
+   "max": 6,
+   "kind": "field",
+   "jp": "御神槌",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@278",
+   "path": "0",
+   "off": 632,
+   "max": 4,
+   "kind": "field",
+   "jp": "弥勒",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@280",
+   "path": "0",
+   "off": 640,
+   "max": 4,
+   "kind": "field",
+   "jp": "奈涸",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@288",
+   "path": "0",
+   "off": 648,
+   "max": 4,
+   "kind": "field",
+   "jp": "壬生",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@290",
+   "path": "0",
+   "off": 656,
+   "max": 6,
+   "kind": "field",
+   "jp": "們天丸",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@29C",
+   "path": "0",
+   "off": 668,
+   "max": 4,
+   "kind": "field",
+   "jp": "泰山",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2A4",
+   "path": "0",
+   "off": 676,
+   "max": 4,
+   "kind": "field",
+   "jp": "火邑",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2AC",
+   "path": "0",
+   "off": 684,
+   "max": 6,
+   "kind": "field",
+   "jp": "クリス",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2B4",
+   "path": "0",
+   "off": 692,
+   "max": 6,
+   "kind": "field",
+   "jp": "比良坂",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2BC",
+   "path": "0",
+   "off": 700,
+   "max": 4,
+   "kind": "field",
+   "jp": "嵐王",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2C4",
+   "path": "0",
+   "off": 708,
+   "max": 4,
+   "kind": "field",
+   "jp": "杏花",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2CC",
+   "path": "0",
+   "off": 716,
+   "max": 4,
+   "kind": "field",
+   "jp": "犬神",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2D4",
+   "path": "0",
+   "off": 724,
+   "max": 6,
+   "kind": "field",
+   "jp": "時諏佐",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2DB",
+   "path": "0",
+   "off": 731,
+   "max": 5,
+   "kind": "field",
+   "jp": "\"美弥",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2E4",
+   "path": "0",
+   "off": 740,
+   "max": 4,
+   "kind": "field",
+   "jp": "真由",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2EC",
+   "path": "0",
+   "off": 748,
+   "max": 4,
+   "kind": "field",
+   "jp": "宗崇",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2F4",
+   "path": "0",
+   "off": 756,
+   "max": 6,
+   "kind": "field",
+   "jp": "十兵衛",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@2FB",
+   "path": "0",
+   "off": 763,
+   "max": 5,
+   "kind": "field",
+   "jp": "&武蔵",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@307",
+   "path": "0",
+   "off": 775,
+   "max": 5,
+   "kind": "field",
+   "jp": "(蜉蝣",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@310",
+   "path": "0",
+   "off": 784,
+   "max": 4,
+   "kind": "field",
+   "jp": "与助",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@318",
+   "path": "0",
+   "off": 792,
+   "max": 4,
+   "kind": "field",
+   "jp": "お葉",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@320",
+   "path": "0",
+   "off": 800,
+   "max": 6,
+   "kind": "field",
+   "jp": "京士浪",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@327",
+   "path": "0",
+   "off": 807,
+   "max": 5,
+   "kind": "field",
+   "jp": ",晴明",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@333",
+   "path": "0",
+   "off": 819,
+   "max": 5,
+   "kind": "field",
+   "jp": ".金剛",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@33C",
+   "path": "0",
+   "off": 828,
+   "max": 4,
+   "kind": "field",
+   "jp": "円空",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@344",
+   "path": "0",
+   "off": 836,
+   "max": 4,
+   "kind": "field",
+   "jp": "御厨",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@34C",
+   "path": "0",
+   "off": 844,
+   "max": 4,
+   "kind": "field",
+   "jp": "お凛",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@354",
+   "path": "0",
+   "off": 852,
+   "max": 4,
+   "kind": "field",
+   "jp": "少女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@35C",
+   "path": "0",
+   "off": 860,
+   "max": 8,
+   "kind": "field",
+   "jp": "若い剣士",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@368",
+   "path": "0",
+   "off": 872,
+   "max": 8,
+   "kind": "field",
+   "jp": "茶屋の娘",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@374",
+   "path": "0",
+   "off": 884,
+   "max": 8,
+   "kind": "field",
+   "jp": "若い僧侶",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@380",
+   "path": "0",
+   "off": 896,
+   "max": 12,
+   "kind": "field",
+   "jp": "白い着物の女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@390",
+   "path": "0",
+   "off": 912,
+   "max": 18,
+   "kind": "field",
+   "jp": "不精髭を生やした男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3A3",
+   "path": "0",
+   "off": 931,
+   "max": 9,
+   "kind": "field",
+   "jp": "!妖艶な女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3B0",
+   "path": "0",
+   "off": 944,
+   "max": 14,
+   "kind": "field",
+   "jp": "切れ長の目の女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3BF",
+   "path": "0",
+   "off": 959,
+   "max": 15,
+   "kind": "field",
+   "jp": " 怪しげな若い男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3D0",
+   "path": "0",
+   "off": 976,
+   "max": 10,
+   "kind": "field",
+   "jp": "三味線の女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3DC",
+   "path": "0",
+   "off": 988,
+   "max": 10,
+   "kind": "field",
+   "jp": "細身の少女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3E8",
+   "path": "0",
+   "off": 1000,
+   "max": 8,
+   "kind": "field",
+   "jp": "黒髪の男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@3F4",
+   "path": "0",
+   "off": 1012,
+   "max": 14,
+   "kind": "field",
+   "jp": "骨董品屋の老人",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@404",
+   "path": "0",
+   "off": 1028,
+   "max": 4,
+   "kind": "field",
+   "jp": "紅影",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@40C",
+   "path": "0",
+   "off": 1036,
+   "max": 4,
+   "kind": "field",
+   "jp": "黒影",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@414",
+   "path": "0",
+   "off": 1044,
+   "max": 10,
+   "kind": "field",
+   "jp": "小柄な少年",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@420",
+   "path": "0",
+   "off": 1056,
+   "max": 10,
+   "kind": "field",
+   "jp": "大柄な僧侶",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@42C",
+   "path": "0",
+   "off": 1068,
+   "max": 16,
+   "kind": "field",
+   "jp": "紅蓮の髪をもつ男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@440",
+   "path": "0",
+   "off": 1088,
+   "max": 12,
+   "kind": "field",
+   "jp": "道着姿の少年",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@450",
+   "path": "0",
+   "off": 1104,
+   "max": 4,
+   "kind": "field",
+   "jp": "桧神",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@458",
+   "path": "0",
+   "off": 1112,
+   "max": 8,
+   "kind": "field",
+   "jp": "隻腕の男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@464",
+   "path": "0",
+   "off": 1124,
+   "max": 12,
+   "kind": "field",
+   "jp": "面打ち師の男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@474",
+   "path": "0",
+   "off": 1140,
+   "max": 16,
+   "kind": "field",
+   "jp": "亜麻色の髪の少女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@488",
+   "path": "0",
+   "off": 1160,
+   "max": 6,
+   "kind": "field",
+   "jp": "風々斎",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@48F",
+   "path": "0",
+   "off": 1167,
+   "max": 17,
+   "kind": "field",
+   "jp": ".目つきの妖しい男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4A4",
+   "path": "0",
+   "off": 1188,
+   "max": 18,
+   "kind": "field",
+   "jp": "軍艦奉行・勝麟太郎",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4B7",
+   "path": "0",
+   "off": 1207,
+   "max": 9,
+   "kind": "field",
+   "jp": ".大柄な女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4C4",
+   "path": "0",
+   "off": 1220,
+   "max": 14,
+   "kind": "field",
+   "jp": "十手をさした男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4D3",
+   "path": "0",
+   "off": 1235,
+   "max": 11,
+   "kind": "field",
+   "jp": "1金髪の少女",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4E0",
+   "path": "0",
+   "off": 1248,
+   "max": 8,
+   "kind": "field",
+   "jp": "隻眼の男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4EC",
+   "path": "0",
+   "off": 1260,
+   "max": 10,
+   "kind": "field",
+   "jp": "にやけた男",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@4F7",
+   "path": "0",
+   "off": 1271,
+   "max": 11,
+   "kind": "field",
+   "jp": ".柳生　宗崇",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@503",
+   "path": "0",
+   "off": 1283,
+   "max": 5,
+   "kind": "field",
+   "jp": "%老人",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@50C",
+   "path": "0",
+   "off": 1292,
+   "max": 12,
+   "kind": "field",
+   "jp": "柳生　十兵衛",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@51C",
+   "path": "0",
+   "off": 1308,
+   "max": 12,
+   "kind": "field",
+   "jp": "神夷　京士浪",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@52C",
+   "path": "0",
+   "off": 1324,
+   "max": 10,
+   "kind": "field",
+   "jp": "安倍　晴明",
+   "en": ""
+  },
+  {
+   "id": "DATS/ADV/ADVSYS.MFP@537",
+   "path": "0",
+   "off": 1335,
+   "max": 13,
+   "kind": "field",
+   "jp": "-紅蓮の髪の男",
+   "en": ""
+  }
+ ]
+}
