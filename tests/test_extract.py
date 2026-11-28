@@ -77,6 +77,8 @@ def test_data_strings_roundtrip_and_cover():
             for off, run in textscan.runs(leaf, 2):
                 a = base + off
                 k = bisect.bisect_right(starts, a) - 1
+                if k + 1 < len(starts) and starts[k + 1] - a <= 2 and doc["files"][0].startswith(extract.ITEM_FILES):
+                    k += 1  # the run starts on an item record's b1/b2 bytes before its name (extract.name14)
                 assert k >= 0 and a + len(run.encode("cp932")) <= spans[k][1], f"{path}@{a:X} {run} not extracted"
 
 

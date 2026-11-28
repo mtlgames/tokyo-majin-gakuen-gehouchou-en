@@ -217,11 +217,30 @@ def leaves(rel):
     return list(textscan.walk_at(open(os.path.join(textscan.ROOT, rel), "rb").read(), rel))
 
 
+ITEM_FILES = ("DAT/ITEM/", "DATY/SHOP/E_ALL", "DATY/SHOP/WEAPON", "DATY/SHOP/ACCESARY", "DATY/SHOP/EQUIP.",
+              "DATY/FIVE_BG/HEN_DAT", "DATY/SHOP/COMPOSE", "DATY/SHOP/SHOP_OT", "DATY/SHOP/SIKI", "DATY/COMP/OMIT_SK")
+
+
+def name14(d, s, e, kind, rel):
+    """Item records are `owner b1 b2 name[14] NUL`: the scan glues b1/b2 onto the name when they read as text
+    (15/16-byte fields) or drops a name's leading kanji outside the main fonts (桃園符 -> 符). Snap to the 14."""
+    if kind != "field" or not rel.startswith(ITEM_FILES) or e >= len(d) or d[e] or e - s == 14 or e - s > 16:
+        return s
+    try:
+        t = bytes(d[e - 14:e]).decode("cp932")
+    except UnicodeDecodeError:
+        return s
+    if len(t) == 7 and (e - s > 14 or t.endswith(TBL.decode(d, s, e - s)[0])):
+        return e - 14
+    return s
+
+
 def data_json(rels):
     """id = file@offset in the file (hex); path = container entry path (MFP/MTP indexes) holding it."""
     entries = []
     for path, base, d in leaves(rels[0]):
         for s, e, kind, extra in sites(d, rels[0]):
+            s = name14(d, s, e, kind, rels[0])
             if kind == "exe" and addr(rels[0], base + s) is not None:
                 a = addr(rels[0], base + s)
                 extra["addr"] = f"{a:08X}"

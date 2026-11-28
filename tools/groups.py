@@ -16,6 +16,7 @@ from collections import Counter
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 from insert import load_docs, RAW  # noqa: E402
+from extract import ITEM_FILES  # noqa: E402
 
 REPO = os.path.join(HERE, "..")
 RUBY = re.compile(r"\{\(\}.*?\{\)\}")
@@ -23,8 +24,7 @@ CAPTION = re.compile(r"\{fi\}(.*?)\{fo[^}]*\}")
 CMD = re.compile(r"\{(?!r\})[^{}]*\}")
 # record layouts shared by several files (docs/re/text.md families)
 FAMILY = {
-    "item": ("DAT/ITEM/", "DATY/SHOP/E_ALL", "DATY/SHOP/WEAPON", "DATY/SHOP/ACCESARY", "DATY/SHOP/EQUIP.",
-             "DATY/FIVE_BG/HEN_DAT", "DATY/SHOP/COMPOSE", "DATY/SHOP/SHOP_OT", "DATY/SHOP/SIKI", "DATY/COMP/OMIT_SK"),
+    "item": ITEM_FILES,
     "skill": ("DATY/FONT/", "DATY/FIVE_BG/SKILL", "DATY/SHOP/EQUIP2", "DATY/SHOP/Y_HEN"),
     "quote": ("DATY/FIVE_BG/WIN",),
 }
