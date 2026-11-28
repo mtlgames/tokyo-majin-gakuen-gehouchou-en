@@ -10,5 +10,5 @@ for n, line in enumerate(rows[a - 1:b], a):
     rid, spk, form, _limit, jp = line.split("\t")
     spk = re.sub(r"\{\(\}.*?\{\)\}|\{l\}", "", spk).split("・")[-1][:8]
     # drop furigana (after a kanji or a {pr}/name code) and 《・》 dots; keep emphasis 《大蛇の呪い》 after kana/punctuation
-    jp = re.sub(r"《・》|(?<=[一-鿿々}])《[^》]*》", "", jp)
+    jp = re.sub(r"《・》|(?<=[一-鿿々}])《[ぁ-ゖァ-ヺー・　]*》", "", jp)  # kana only: 先頃《大蛇屋敷》 is emphasis
     print(n, rid.split("/", 2)[-1], spk or form, "|", jp)  # stays under the 4 KB trim

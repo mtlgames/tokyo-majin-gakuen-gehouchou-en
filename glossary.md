@@ -79,7 +79,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | お凛 | Orin | | | |
 | 柳生 / 宗祟 / 宗崇 | Yagyu / Munetaka | | Munetaka Yagyu (the game spells 宗祟 and 宗崇) | |
 | 十兵衛 | Jubei | | Jubei Yagyu | |
-| 百鬼 | Nakiri | | | |
+| 百鬼 | Nakiri | | Yodo Nakiri (妖堂), shogunate's hired torturer "Sensei" (SC_S/162); manic stretched speech, "the great me" (俺サマ), "Ihhihihi!" | |
 | 松平 / 容保 | Matsudaira / Katamori | | Katamori Matsudaira | |
 | 崑崙 | Konron | | | |
 | 与助 | Yosuke | | | |
@@ -136,7 +136,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 練兵館 | Renpeikan | | dojo, Sanbancho | |
 | 臥龍館 | Garyukan | | dojo, Yotsuya-mitsuke (Hinokami) | |
 | 甲州街道 | Koshu Road | | | |
-| 小石川療養所 | Koishikawa Clinic | | caption "Koishikawa Clinic—Night"; 老先生 there = "the old doctor" | |
+| 小石川療養所 | Koishikawa Clinic | | caption "Koishikawa Clinic—Night"; 老先生 there = "the old doctor"; 代理の先生 = stand-in doctor | |
+| 大蛇屋敷 | Serpent Mansion | | ruined bannerman's house by Sokeiji (宋慶寺), SC_S/162; Mikazuchi raises its snake's curse as a plague | |
 | 宗慶寺 | Sokeiji Temple | | with the Gokurakusui (極楽水) spring | |
 | 瓦版 | broadsheet | | | |
 | 織部神社 | Oribe Shrine | | Katsuno's shrine, toward Umeda Village (梅田村); 爺様 there = "Grandpa" | |
@@ -692,4 +693,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 浪人風の男・壱 | Ronin-Like Man 1 |
 | 浪人風の男・弐 | Ronin-Like Man 2 |
 | 浪人風の男・参 | Ronin-Like Man 3 |
+| 侍・壱 | Samurai 1 |
+| 侍・弐 | Samurai 2 |
+| 侍・参 | Samurai 3 |
+| 怪しい笑い声 | Eerie Laughter |
+| 蛇柄目玉男 | Snakeskin Eyeball Man |
 
