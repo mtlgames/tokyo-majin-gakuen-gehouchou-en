@@ -2,12 +2,13 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session av: b269-b290 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211-213, 221-223, 231-233, 241-243, 251-253, 261-263, 271-272, 281-282, 291 done; 53.6k / 109.9k units).
+- **Phase:** 6. Translate in progress (session av: b269-b350 merged; all of SC_S done; 63.4k / 109.9k units).
   Progress: `python -X utf8 tools/batches.py progress`.
-- **Next (session av+):** b291-b299 split (SC_S/292, 301-303; translator subagents in parallel, controller merges);
-  then `split --only SC_S/311/`, 312, 313, 321-324, 331-333, then SC_Y, SC_I, data groups.
+- **Next (session av+):** b351-b370 (SC_Y) and b371-b389 (SC_I) split; translator subagents work them in parallel
+  (5 batches each, never merge), controller adds Speakers/terms rows to glossary, checks, merges, commits. Then the
+  data groups (battle.mscd, efcadv, item.28, ...: `progress` lists them). Translator UNSUREs worth a story-pass look:
+  SC_S/332/390 Mayu/Mana tag, SC_S/333/488 Ran'o speaking as Shido, SC_S/312/105/3 narr row as Suzuri.
+  Ryu's Cantonese ruby: Cantonese romanization (glossary 劉 row).
   Session av story: SC_S/291: Yodo Nakiri (Munetaka's Jugon master) traps the party in his realm; forbidden curse
   (禁呪, "Forbid!"), Kozunu's sword ki, Yukei's Fudo Binding (mantra romanized). Speakers added: Kosuzu's Voice,
   Nakiri's Voice, Eerie Voice (怪しい声). `has_term` ignores 勇み.
