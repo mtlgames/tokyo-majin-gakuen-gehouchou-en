@@ -310,4 +310,22 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 儚げな遊女 | Frail Courtesan |
 | {l}文遣{(}ふみつか{)}いの若い男 | Young Letter Carrier |
 | 文遣いの若い男 | Young Letter Carrier |
+| 威勢のいい男の声 | Brash Man's Voice |
+| 飛脚の少年 | Courier Boy |
+| そばかすの少女 | Freckled Girl |
+| {l}香具師{(}や　　し{)}・壱 | Peddler 1 |
+| 香具師・弐 | Peddler 2 |
+| 香具師・参 | Peddler 3 |
+| 香具師 | Peddler |
+| 面打ち師の男 | Mask Carver |
+| 三味線の女 | Woman with a Shamisen |
+| 三味線屋の男 | Shamisen Seller |
+| 親父 | Old Man |
+| 海苔屋の親父 | Nori Seller |
+| 男たちの声 | Men's Voices |
+| 男たち | Men |
+| 高い男の声 | High-Pitched Man's Voice |
+| 色白の男 | Pale Man |
+| 甲高い男の声 | Shrill Man's Voice |
+| 目つきの妖しい男 | Shifty-Eyed Man |
 

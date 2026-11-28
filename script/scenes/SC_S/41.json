@@ -1038,7 +1038,8 @@
   {
    "id": "SC_S/41/15/59",
    "jp": "【京梧】{r}お前も来るだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're comin' too, right?{w}{c}",
+   "tl": "You're comin' too, right?"
   },
   {
    "id": "SC_S/41/15/60",
@@ -1053,42 +1054,50 @@
   {
    "id": "SC_S/41/17/0",
    "jp": "{xa30005}{ef15x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}そう来なくちゃなッ。{w}{c}",
-   "en": ""
+   "en": "{xa30005}{ef15x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}That's what I like to hear.{w}{c}",
+   "tl": "That's what I like to hear."
   },
   {
    "id": "SC_S/41/17/1",
    "jp": "【雄慶】{r}どうでもいいが、{l}夕七{(}ゆうなな{)}ツには{r}帰って来いよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I don't much care, but be back by{r}four in the afternoon.{w}{c}",
+   "tl": "I don't much care, but be back by four in the afternoon."
   },
   {
    "id": "SC_S/41/17/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}何でだよ？{r}餓鬼じゃあるまいし。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Why? I ain't some kid.{w}{c}",
+   "tl": "Why? I ain't some kid."
   },
   {
    "id": "SC_S/41/17/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}{l}黄昏{(}たそがれ{)}の闇に乗じて、{r}また鬼が現れんとも限らん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}There's no telling when oni will{r}appear again under cover of dusk.{w}{c}",
+   "tl": "There's no telling when oni will appear again under cover of dusk."
   },
   {
    "id": "SC_S/41/17/4",
    "jp": "【雄慶】{r}市中の見廻りをして{r}おいた方がいいだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We'd best patrol the town.{w}{c}",
+   "tl": "We'd best patrol the town."
   },
   {
    "id": "SC_S/41/17/5",
    "jp": "【京梧】{r}面倒臭ェなァ。{r}お前に任せるよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What a pain. I'll leave it to you.{w}{c}",
+   "tl": "What a pain. I'll leave it to you."
   },
   {
    "id": "SC_S/41/17/6",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}そうしたいなら、{r}自分で先生に話すんだな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}If that's what you want, tell Sensei{r}yourself.{w}{c}",
+   "tl": "If that's what you want, tell Sensei yourself."
   },
   {
    "id": "SC_S/41/17/7",
    "jp": "【雄慶】{r}何なら、{l}襖{(}ふすま{)}の修理の話も{r}してみたらどうだ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}While you're at it, why not bring up{r}fixing the sliding doors too?{w}{c}",
+   "tl": "While you're at it, why not bring up fixing the sliding doors too?"
   },
   {
    "id": "SC_S/41/17/8",
@@ -1099,12 +1108,14 @@
   {
    "id": "SC_S/41/17/9",
    "jp": "【雄慶】{r}ちゃんと、戻って来いよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Make sure you come back.{w}{c}",
+   "tl": "Make sure you come back."
   },
   {
    "id": "SC_S/41/17/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}ちッ、わかったよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Tch, fine, I get it...{w}{c}",
+   "tl": "Tch, fine, I get it..."
   },
   {
    "id": "SC_S/41/17/11",
@@ -1120,47 +1131,56 @@
   {
    "id": "SC_S/41/18/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}何だよ。{r}吉原はもういいってのか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}What? You're done with the{r}Yoshiwara?{w}{c}",
+   "tl": "What? You're done with the Yoshiwara?"
   },
   {
    "id": "SC_S/41/18/1",
    "jp": "【京梧】{r}仕方ねェ、{r}俺ひとりで行くとすっか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Can't be helped. Guess I'll go on my{r}own.{w}{c}",
+   "tl": "Can't be helped. Guess I'll go on my own."
   },
   {
    "id": "SC_S/41/18/2",
    "jp": "【雄慶】{r}どうでもいいが、{l}夕七{(}ゆうなな{)}ツには{r}帰って来いよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I don't much care, but be back by{r}four in the afternoon.{w}{c}",
+   "tl": "I don't much care, but be back by four in the afternoon."
   },
   {
    "id": "SC_S/41/18/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}何でだよ？{r}餓鬼じゃあるまいし。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Why? I ain't some kid.{w}{c}",
+   "tl": "Why? I ain't some kid."
   },
   {
    "id": "SC_S/41/18/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}{l}黄昏{(}たそがれ{)}の闇に乗じて、{r}また鬼が現れんとも限らん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}There's no telling when oni will{r}appear again under cover of dusk.{w}{c}",
+   "tl": "There's no telling when oni will appear again under cover of dusk."
   },
   {
    "id": "SC_S/41/18/5",
    "jp": "【雄慶】{r}市中の見廻りをして{r}おいた方がいいだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We'd best patrol the town.{w}{c}",
+   "tl": "We'd best patrol the town."
   },
   {
    "id": "SC_S/41/18/6",
    "jp": "【京梧】{r}面倒臭ェなァ。{r}お前に任せるよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What a pain. I'll leave it to you.{w}{c}",
+   "tl": "What a pain. I'll leave it to you."
   },
   {
    "id": "SC_S/41/18/7",
    "jp": "【雄慶】{r}そうしたいなら、{r}自分で先生に話すんだな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}If that's what you want, tell Sensei{r}yourself.{w}{c}",
+   "tl": "If that's what you want, tell Sensei yourself."
   },
   {
    "id": "SC_S/41/18/8",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}何なら、{l}襖{(}ふすま{)}の修理の話も{r}してみたらどうだ？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}While you're at it, why not bring up{r}fixing the sliding doors too?{w}{c}",
+   "tl": "While you're at it, why not bring up fixing the sliding doors too?"
   },
   {
    "id": "SC_S/41/18/9",
@@ -1171,12 +1191,14 @@
   {
    "id": "SC_S/41/18/10",
    "jp": "【雄慶】{r}ちゃんと、戻って来いよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Make sure you come back.{w}{c}",
+   "tl": "Make sure you come back."
   },
   {
    "id": "SC_S/41/18/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}ちッ、わかったよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Tch, fine, I get it...{w}{c}",
+   "tl": "Tch, fine, I get it..."
   },
   {
    "id": "SC_S/41/18/12",
@@ -1192,27 +1214,33 @@
   {
    "id": "SC_S/41/19/0",
    "jp": "{sbr0}{se02}{sbr1}{se04}{sbr2}{se22}{sbr3}{se203}{sbi3}{bk3}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg0001}{w30}{fi}内藤新宿{focw60}【京梧】{r}さて―――っと、出てきたはいいが、{r}手ぶらってのも何だよな。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se02}{sbr1}{se04}{sbr2}{se22}{sbr3}{se203}{sbi3}{bk3}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg0001}{w30}{fi}Naito-Shinjuku{focw60}【Kyogo】{r}Well now, I made it out, but showin'{r}up empty-handed ain't right.{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Well now, I made it out, but showin' up empty-handed ain't right."
   },
   {
    "id": "SC_S/41/19/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ここはひとつお葉ちゃんに手土産でも{r}買っていってやろうぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Let's pick up a little gift for{r}Oyo-chan.{w}{c}",
+   "tl": "Let's pick up a little gift for Oyo-chan."
   },
   {
    "id": "SC_S/41/19/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}実をいうと、{l}先刻{(}さっき{)}から、{r}ずっと考えてるんだがな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Truth is, I've been thinkin' about{r}it this whole time.{w}{c}",
+   "tl": "Truth is, I've been thinkin' about it this whole time."
   },
   {
    "id": "SC_S/41/19/3",
    "jp": "【京梧】{r}何を買って行こうか、{r}なかなか、思い浮かばねェんだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But I just can't come up with what{r}to buy her...{w}{c}",
+   "tl": "But I just can't come up with what to buy her..."
   },
   {
    "id": "SC_S/41/19/4",
    "jp": "{sbo3}{bk3}{xa30102}【威勢のいい男の声】{r}どいた、どいたァァッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{xa30102}【Brash Man's Voice】{r}Outta the way, outta the waaay!!{w}{c}",
+   "tl": "Outta the way, outta the waaay!!"
   },
   {
    "id": "SC_S/41/19/5",
@@ -1223,57 +1251,68 @@
   {
    "id": "SC_S/41/19/6",
    "jp": "{sbi0}{bk2}{ef01x+000y+000w+000h+000s3co1}【京梧】{r}う、うおォッ！？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{ef01x+000y+000w+000h+000s3co1}【Kyogo】{r}Wh-Whoa?!{w}{c}",
+   "tl": "Wh-Whoa?!"
   },
   {
    "id": "SC_S/41/19/7",
    "jp": "【京梧】{r}いッ、痛てて・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ow, ow, ow...{w}{c}",
+   "tl": "Ow, ow, ow..."
   },
   {
    "id": "SC_S/41/19/8",
    "jp": "【京梧】{r}くッ・・・。{r}何なんだ一体・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ngh... What the hell was that...{w}{c}",
+   "tl": "Ngh... What the hell was that..."
   },
   {
    "id": "SC_S/41/19/9",
    "jp": "{mi3}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch00700}{xa30101}【飛脚の少年】{r}こいつは、ソーリィ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch00700}{xa30101}【Courier Boy】{r}Whoops, sorry!{w}{c}",
+   "tl": "Whoops, sorry!"
   },
   {
    "id": "SC_S/41/19/10",
    "jp": "【飛脚の少年】{r}街道からそのまま駆け降りちまったんで{r}上手く減速できなくてなッ。{w}{c}",
-   "en": ""
+   "en": "【Courier Boy】{r}I came barrelin' straight down off{r}the highway and couldn't slow down!{w}{c}",
+   "tl": "I came barrelin' straight down off the highway and couldn't slow down!"
   },
   {
    "id": "SC_S/41/19/11",
    "jp": "【京梧】{r}そりい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sawree?{w}{c}",
+   "tl": "Sawree?"
   },
   {
    "id": "SC_S/41/19/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00702}【飛脚の少年】{r}ソーリィってのは、{l}異国{(}いこく{)}の言葉で、{r}『悪かった』て意味さッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00702}【Courier Boy】{r}\"Sorry\" is a word from overseas.{r}Means \"my bad\"!{w}{c}",
+   "tl": "\"Sorry\" is a word from overseas. Means \"my bad\"!"
   },
   {
    "id": "SC_S/41/19/13",
    "jp": "【京梧】{r}異国の言葉？{r}何で、飛脚が異国の言葉を―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A foreign word? Why would a courier{r}know foreign words—{w}{c}",
+   "tl": "A foreign word? Why would a courier know foreign words—"
   },
   {
    "id": "SC_S/41/19/14",
    "jp": "【飛脚の少年】{r}ふッ、そんな事も{r}知らねェのかい。{w}{c}",
-   "en": ""
+   "en": "【Courier Boy】{r}Heh, you don't even know that much?{w}{c}",
+   "tl": "Heh, you don't even know that much?"
   },
   {
    "id": "SC_S/41/19/15",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00701}【飛脚の少年】{r}俺こそが、大江戸を駆ける{r}黒き{l}稲妻{(}いなずま{)}―――{l}十郎太{(}じゅうろうた{)}さッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00701}【Courier Boy】{r}I'm the black lightning that races{r}across great Edo— Jurota!!{w}{c}",
+   "tl": "I'm the black lightning that races across great Edo— Jurota!!"
   },
   {
    "id": "SC_S/41/19/16",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00702}【十郎太】{r}よろしくなッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00702}【Jurota】{r}Nice to meetcha!{w}{c}",
+   "tl": "Nice to meetcha!"
   },
   {
    "id": "SC_S/41/19/17",
@@ -1283,12 +1322,14 @@
   {
    "id": "SC_S/41/20/0",
    "jp": "【十郎太】{r}はッ、初対面から{r}驚かせてくれるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Ha, you sure know how to surprise a{r}guy the first time you meet him.{w}{c}",
+   "tl": "Ha, you sure know how to surprise a guy the first time you meet him."
   },
   {
    "id": "SC_S/41/20/1",
    "jp": "【十郎太】{r}まァ、フレンドリにしてくれんなら、{r}こっちも嬉しいけどな。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Well, if you wanna be \"friendly,\"{r}that's fine by me too.{w}{c}",
+   "tl": "Well, if you wanna be \"friendly,\" that's fine by me too."
   },
   {
    "id": "SC_S/41/20/2",
@@ -1298,12 +1339,14 @@
   {
    "id": "SC_S/41/21/0",
    "jp": "【十郎太】{r}俺の仇名、{r}気に入ってくれたようだな。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Looks like you like my nickname.{w}{c}",
+   "tl": "Looks like you like my nickname."
   },
   {
    "id": "SC_S/41/21/1",
    "jp": "【十郎太】{r}ついでに飛脚の用事も{r}あれば頼むぜェ。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}And if you got any courier jobs,{r}send 'em my way!{w}{c}",
+   "tl": "And if you got any courier jobs, send 'em my way!"
   },
   {
    "id": "SC_S/41/21/2",
@@ -1313,12 +1356,14 @@
   {
    "id": "SC_S/41/22/0",
    "jp": "【十郎太】{r}俺の仇名、{r}気に入ってくれたようだな。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Looks like you like my nickname.{w}{c}",
+   "tl": "Looks like you like my nickname."
   },
   {
    "id": "SC_S/41/22/1",
    "jp": "【十郎太】{r}ついでに飛脚の用事も{r}あれば頼むぜェ。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}And if you got any courier jobs,{r}send 'em my way!{w}{c}",
+   "tl": "And if you got any courier jobs, send 'em my way!"
   },
   {
    "id": "SC_S/41/22/2",
@@ -1328,12 +1373,14 @@
   {
    "id": "SC_S/41/23/0",
    "jp": "【十郎太】{r}俺の仇名、{r}気に入ってくれたようだな。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Looks like you like my nickname.{w}{c}",
+   "tl": "Looks like you like my nickname."
   },
   {
    "id": "SC_S/41/23/1",
    "jp": "【十郎太】{r}ついでに飛脚の用事も{r}あれば頼むぜェ。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}And if you got any courier jobs,{r}send 'em my way!{w}{c}",
+   "tl": "And if you got any courier jobs, send 'em my way!"
   },
   {
    "id": "SC_S/41/23/2",
@@ -1343,7 +1390,8 @@
   {
    "id": "SC_S/41/24/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00705}【十郎太】{r}俺の仇名があまりにも粋だからって、{r}癇癪起こす事はねェだろッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00705}【Jurota】{r}Just 'cause my nickname's so slick,{r}no need to throw a fit, is there?!{w}{c}",
+   "tl": "Just 'cause my nickname's so slick, no need to throw a fit, is there?!"
   },
   {
    "id": "SC_S/41/24/1",
@@ -1353,12 +1401,14 @@
   {
    "id": "SC_S/41/25/0",
    "jp": "【十郎太】{r}まァ、そういうなって。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Now, now, don't say that.{w}{c}",
+   "tl": "Now, now, don't say that."
   },
   {
    "id": "SC_S/41/25/1",
    "jp": "【十郎太】{r}飛脚に顔見知りを{r}持っとくと便利だぜ？{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}It's handy knowin' a courier, ain't{r}it?{w}{c}",
+   "tl": "It's handy knowin' a courier, ain't it?"
   },
   {
    "id": "SC_S/41/25/2",
@@ -1368,12 +1418,14 @@
   {
    "id": "SC_S/41/26/0",
    "jp": "【十郎太】{r}まァ、そういうなって。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Now, now, don't say that.{w}{c}",
+   "tl": "Now, now, don't say that."
   },
   {
    "id": "SC_S/41/26/1",
    "jp": "【十郎太】{r}飛脚に顔見知りを{r}持っとくと便利だぜ？{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}It's handy knowin' a courier, ain't{r}it?{w}{c}",
+   "tl": "It's handy knowin' a courier, ain't it?"
   },
   {
    "id": "SC_S/41/26/2",
@@ -1383,12 +1435,14 @@
   {
    "id": "SC_S/41/27/0",
    "jp": "【十郎太】{r}まァ、そういうなって。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Now, now, don't say that.{w}{c}",
+   "tl": "Now, now, don't say that."
   },
   {
    "id": "SC_S/41/27/1",
    "jp": "【十郎太】{r}飛脚に顔見知りを{r}持っとくと便利だぜ？{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}It's handy knowin' a courier, ain't{r}it?{w}{c}",
+   "tl": "It's handy knowin' a courier, ain't it?"
   },
   {
    "id": "SC_S/41/27/2",
@@ -1398,7 +1452,8 @@
   {
    "id": "SC_S/41/28/0",
    "jp": "【十郎太】{r}まァ、まァ。飛脚に顔見知りを{r}持っとくと便利だぜ？{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}Now, now. It's handy knowin' a{r}courier, ain't it?{w}{c}",
+   "tl": "Now, now. It's handy knowin' a courier, ain't it?"
   },
   {
    "id": "SC_S/41/28/1",
@@ -1408,57 +1463,68 @@
   {
    "id": "SC_S/41/29/0",
    "jp": "【京梧】{r}黒き稲妻ねェ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Black lightning, huh...{w}{c}",
+   "tl": "Black lightning, huh..."
   },
   {
    "id": "SC_S/41/29/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00705}【十郎太】{r}おォっと、いけねェッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00705}【Jurota】{r}Whoa, crap!!{w}{c}",
+   "tl": "Whoa, crap!!"
   },
   {
    "id": "SC_S/41/29/2",
    "jp": "【十郎太】{r}これから、{l}目黒{(}めぐろ{)}まで、{r}走らなきゃならねェんだッ。{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}I gotta run all the way to Meguro{r}now!{w}{c}",
+   "tl": "I gotta run all the way to Meguro now!"
   },
   {
    "id": "SC_S/41/29/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00700}【十郎太】{r}んじゃ、{r}縁があったらまた会おうぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00700}【Jurota】{r}Well then, if fate allows, we'll{r}meet again!{w}{c}",
+   "tl": "Well then, if fate allows, we'll meet again!"
   },
   {
    "id": "SC_S/41/29/4",
    "jp": "{xa30104}【十郎太】{r}あばよッ―――！！{w}{c}",
-   "en": ""
+   "en": "{xa30104}【Jurota】{r}See ya—!!{w}{c}",
+   "tl": "See ya—!!"
   },
   {
    "id": "SC_S/41/29/5",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{sbo3}{bk3}{sbi0}{bk1}{w60}{sbo0}{bk1}{w30}【京梧】{r}やれやれ、{l}忙{(}せわ{)}しねェなァ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{sbo3}{bk3}{sbi0}{bk1}{w60}{sbo0}{bk1}{w30}【Kyogo】{r}Jeez, what a busy guy.{w}{c}",
+   "tl": "Jeez, what a busy guy."
   },
   {
    "id": "SC_S/41/29/6",
    "jp": "【京梧】{r}飛脚ってのは、{r}皆、あァなのかね・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Are all couriers like that, I{r}wonder...{w}{c}",
+   "tl": "Are all couriers like that, I wonder..."
   },
   {
    "id": "SC_S/41/29/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}おっと、そうだ。{r}話の続きだがな―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Oh, right. Back to what we were{r}talkin' about—{w}{c}",
+   "tl": "Oh, right. Back to what we were talkin' about—"
   },
   {
    "id": "SC_S/41/29/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}何をやりゃ、お葉ちゃんが{r}元気を出してくれるか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}What could I do to cheer Oyo-chan{r}up?{w}{c}",
+   "tl": "What could I do to cheer Oyo-chan up?"
   },
   {
    "id": "SC_S/41/29/9",
    "jp": "【京梧】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_S/41/29/10",
    "jp": "【少女の声】{r}あ―――ッ。{w}{c}",
-   "en": ""
+   "en": "【Girl's Voice】{r}Ah—!{w}{c}",
+   "tl": "Ah—!"
   },
   {
    "id": "SC_S/41/29/11",
@@ -1469,87 +1535,104 @@
   {
    "id": "SC_S/41/29/12",
    "jp": "{sbo3}{bk3}{mi3}{mu7}{ef01x+000y+000w+000h+000s3ci3}{ch00805}【そばかすの少女】{r}{pr08}に{r}京梧さでねェか！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{mi3}{mu7}{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Freckled Girl】{r}Why, if it ain't {pr08} and{r}Kyogo-san!!{w}{c}",
+   "tl": "Why, if it ain't {pr08} and Kyogo-san!!"
   },
   {
    "id": "SC_S/41/29/13",
    "jp": "【京梧】{r}あれ、{l}姉{(}ねェ{)}ちゃんは、{r}確か、甲州街道の茶屋で遭った―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, you're the girl from that{r}teahouse on the Koshu Road—{w}{c}",
+   "tl": "Hey, you're the girl from that teahouse on the Koshu Road—"
   },
   {
    "id": "SC_S/41/29/14",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【そばかすの少女】{r}{l}花音{(}かのん{)}だよ。店のお客さんには、{r}お{l}花{(}はな{)}って呼ばれてただども。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Freckled Girl】{r}I'm Kanon. The customers at the shop{r}used to call me Ohana, though.{w}{c}",
+   "tl": "I'm Kanon. The customers at the shop used to call me Ohana, though."
   },
   {
    "id": "SC_S/41/29/15",
    "jp": "【京梧】{r}そうそう、お花ちゃんッ！！{r}どうしたんだい？こんな処で。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right, right, Ohana-chan!! What're{r}you doin' in a place like this?{w}{c}",
+   "tl": "Right, right, Ohana-chan!! What're you doin' in a place like this?"
   },
   {
    "id": "SC_S/41/29/16",
    "jp": "【花音】{r}峠の茶屋を{l}畳{(}たた{)}んで、今度、{r}この内藤新宿に店出す事になっただ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}We closed the pass teahouse, and now{r}we're openin' a shop here in{w}{c}【Kanon】{r}Naito-Shinjuku.{w}{c}",
+   "tl": "We closed the pass teahouse, and now we're openin' a shop here in Naito-Shinjuku."
   },
   {
    "id": "SC_S/41/29/17",
    "jp": "【花音】{r}それで、買い出しだよ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}So I'm out buyin' supplies.{w}{c}",
+   "tl": "So I'm out buyin' supplies."
   },
   {
    "id": "SC_S/41/29/18",
    "jp": "【京梧】{r}へェ～、そうかい。{r}そいつは、いい話じゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh, is that so? Well, that's good{r}news.{w}{c}",
+   "tl": "Heh, is that so? Well, that's good news."
   },
   {
    "id": "SC_S/41/29/19",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}えへへ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}Hee hee.{w}{c}",
+   "tl": "Hee hee."
   },
   {
    "id": "SC_S/41/29/20",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}{pr08}と京梧さは、{r}何してただか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}What're {pr08} and Kyogo-san{r}up to?{w}{c}",
+   "tl": "What're {pr08} and Kyogo-san up to?"
   },
   {
    "id": "SC_S/41/29/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あッ、あァ、{r}ちょいと{l}野暮用{(}やぼよう{)}でな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Ah, uh, just some little errand.{w}{c}",
+   "tl": "Ah, uh, just some little errand."
   },
   {
    "id": "SC_S/41/29/22",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}そうだ。{r}お花ちゃんに聞いてみるかな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}I know. Maybe I'll ask Ohana-chan.{w}{c}",
+   "tl": "I know. Maybe I'll ask Ohana-chan."
   },
   {
    "id": "SC_S/41/29/23",
    "jp": "【花音】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/41/29/24",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}実はな、お花ちゃん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}See, Ohana-chan, it's like this.{w}{c}",
+   "tl": "See, Ohana-chan, it's like this."
   },
   {
    "id": "SC_S/41/29/25",
    "jp": "【京梧】{r}女が喜ぶ手土産っていったら、{r}どんなものが思い付く？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What kinda gift do ya think would{r}make a woman happy?{w}{c}",
+   "tl": "What kinda gift do ya think would make a woman happy?"
   },
   {
    "id": "SC_S/41/29/26",
    "jp": "【京梧】{r}お花ちゃんの欲しいものとか{r}客の話とかでよ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Somethin' you'd want yourself,{r}Ohana-chan, or somethin' you heard{w}{c}【Kyogo】{r}from customers—{w}{c}",
+   "tl": "Somethin' you'd want yourself, Ohana-chan, or somethin' you heard from customers—"
   },
   {
    "id": "SC_S/41/29/27",
    "jp": "【京梧】{r}何かねェかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Got any ideas?{w}{c}",
+   "tl": "Got any ideas?"
   },
   {
    "id": "SC_S/41/29/28",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_S/41/29/29",
@@ -1559,7 +1642,8 @@
   {
    "id": "SC_S/41/30/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}{xa30120}{w20}【花音】{r}その{l}お{(}・{)}{l}葉{(}・{)}{l}さ{(}・{)}{l}ん{(}・{)}って女の人さ、{r}京梧さのいい人なのけ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}{xa30120}{w20}【Kanon】{r}This Oyo-san lady... is she{r}Kyogo-san's sweetheart?{w}{c}",
+   "tl": "This Oyo-san lady... is she Kyogo-san's sweetheart?"
   },
   {
    "id": "SC_S/41/30/1",
@@ -1569,12 +1653,14 @@
   {
    "id": "SC_S/41/31/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}えッ、{pr08}の{r}好きな人だっただか！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Huh? She's the one {pr08}{r}likes?!{w}{c}",
+   "tl": "Huh? She's the one {pr08} likes?!"
   },
   {
    "id": "SC_S/41/31/1",
    "jp": "【花音】{r}{pr08}ったら、{r}積極的だだなあ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}My, {pr08}, ain't you the bold{r}one...{w}{c}",
+   "tl": "My, {pr08}, ain't you the bold one..."
   },
   {
    "id": "SC_S/41/31/2",
@@ -1584,12 +1670,14 @@
   {
    "id": "SC_S/41/32/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}そっがあ、お友達なのけ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Oh, so she's a friend?{w}{c}",
+   "tl": "Oh, so she's a friend?"
   },
   {
    "id": "SC_S/41/32/1",
    "jp": "【花音】{r}そしたら、あんまり{r}難しく考えねェ方がえェな。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Then ya oughtn't think too hard on{r}it.{w}{c}",
+   "tl": "Then ya oughtn't think too hard on it."
   },
   {
    "id": "SC_S/41/32/2",
@@ -1599,12 +1687,14 @@
   {
    "id": "SC_S/41/33/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}そ、そうなのけ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}R-Really, is she?!{w}{c}",
+   "tl": "R-Really, is she?!"
   },
   {
    "id": "SC_S/41/33/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}{l}恥ずかしい{(}おしょすごとお{)}ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}How embarrassin'!!{w}{c}",
+   "tl": "How embarrassin'!!"
   },
   {
    "id": "SC_S/41/33/2",
@@ -1614,12 +1704,14 @@
   {
    "id": "SC_S/41/34/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}そ、そんにきっぱりと・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Y-You don't have to say it so{r}flat...{w}{c}",
+   "tl": "Y-You don't have to say it so flat..."
   },
   {
    "id": "SC_S/41/34/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}{l}恥ずかしい{(}おしょすごとお{)}ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}How embarrassin'!!{w}{c}",
+   "tl": "How embarrassin'!!"
   },
   {
    "id": "SC_S/41/34/2",
@@ -1629,12 +1721,14 @@
   {
    "id": "SC_S/41/35/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}ち、違っただか！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}I-I got it wrong?!{w}{c}",
+   "tl": "I-I got it wrong?!"
   },
   {
    "id": "SC_S/41/35/1",
    "jp": "【花音】{r}あわわ、怒らないでくんろお。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Eep, please don't be mad.{w}{c}",
+   "tl": "Eep, please don't be mad."
   },
   {
    "id": "SC_S/41/35/2",
@@ -1644,7 +1738,8 @@
   {
    "id": "SC_S/41/36/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}えッ―――！？{r}お、おら、まずい事訊いただか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Huh—?! D-Did I go and ask somethin'{r}I shouldn't have?{w}{c}",
+   "tl": "Huh—?! D-Did I go and ask somethin' I shouldn't have?"
   },
   {
    "id": "SC_S/41/36/1",
@@ -1654,12 +1749,14 @@
   {
    "id": "SC_S/41/37/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}そっがあ、お友達なのけ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Oh, so she's a friend?{w}{c}",
+   "tl": "Oh, so she's a friend?"
   },
   {
    "id": "SC_S/41/37/1",
    "jp": "【花音】{r}そしたら、{r}おらも気軽に考えればいいだな。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Then I'll just think on it easy too.{w}{c}",
+   "tl": "Then I'll just think on it easy too."
   },
   {
    "id": "SC_S/41/37/2",
@@ -1669,7 +1766,8 @@
   {
    "id": "SC_S/41/38/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}ありゃりゃ、微妙～なとこなのけ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Oh my, it's kinda complicated, is{r}it?{w}{c}",
+   "tl": "Oh my, it's kinda complicated, is it?"
   },
   {
    "id": "SC_S/41/38/1",
@@ -1679,7 +1777,8 @@
   {
    "id": "SC_S/41/39/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00801}【花音】{r}う～ん、と・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00801}【Kanon】{r}Hmmm, let's see...{w}{c}",
+   "tl": "Hmmm, let's see..."
   },
   {
    "id": "SC_S/41/39/1",
@@ -1689,22 +1788,26 @@
   {
    "id": "SC_S/41/40/0",
    "jp": "【京梧】{r}あれ、お花ちゃん？{r}お葉ちゃんの事教えたっけ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh, Ohana-chan? Did I tell you{r}about Oyo-chan?{w}{c}",
+   "tl": "Huh, Ohana-chan? Did I tell you about Oyo-chan?"
   },
   {
    "id": "SC_S/41/40/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}あッ、そんなら、そこに立ってる{r}柳の木が教えてくれただよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Oh, that? The willow tree standin'{r}right there told me.{w}{c}",
+   "tl": "Oh, that? The willow tree standin' right there told me."
   },
   {
    "id": "SC_S/41/40/2",
    "jp": "【京梧】{r}柳の木？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The willow tree?{w}{c}",
+   "tl": "The willow tree?"
   },
   {
    "id": "SC_S/41/40/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}あわわ、えッ、えェと、{r}さッ、さっき話し声が聞こえただッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Eep, uh, um— I-I heard you two{r}talkin' a bit ago!{w}{c}",
+   "tl": "Eep, uh, um— I-I heard you two talkin' a bit ago!"
   },
   {
    "id": "SC_S/41/40/4",
@@ -1715,42 +1818,50 @@
   {
    "id": "SC_S/41/40/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}そッ、そっただ事よりも、{r}お土産買える店の事だども―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}N-Never mind that. About a shop{r}where you can buy a gift—{w}{c}",
+   "tl": "N-Never mind that. About a shop where you can buy a gift—"
   },
   {
    "id": "SC_S/41/40/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}そッ、そうだッ。{r}{l}浅草寺{(}せんそうじ{)}の{l}奥山{(}おくやま{)}なんて、どうけ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Oh, I know! How about Okuyama at{r}Sensoji Temple?{w}{c}",
+   "tl": "Oh, I know! How about Okuyama at Sensoji Temple?"
   },
   {
    "id": "SC_S/41/40/7",
    "jp": "【京梧】{r}浅草寺？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sensoji Temple?{w}{c}",
+   "tl": "Sensoji Temple?"
   },
   {
    "id": "SC_S/41/40/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4157}【花音】{r}吉原に行く途中にある、{r}大きいお寺だァよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4157}【Kanon】{r}It's a big temple on the way to the{r}Yoshiwara.{w}{c}",
+   "tl": "It's a big temple on the way to the Yoshiwara."
   },
   {
    "id": "SC_S/41/40/9",
    "jp": "【花音】{r}店に来るお客さんが、奥山には{r}いつも、たっぐさんの店が出てて、{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Customers at the shop say there's{r}always a whole heap of stalls in{w}{c}【Kanon】{r}Okuyama,{w}{c}",
+   "tl": "Customers at the shop say there's always a whole heap of stalls in Okuyama,"
   },
   {
    "id": "SC_S/41/40/10",
    "jp": "【花音】{r}お祭みでえなんだっていってただ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}and it's just like a festival, they{r}say.{w}{c}",
+   "tl": "and it's just like a festival, they say."
   },
   {
    "id": "SC_S/41/40/11",
    "jp": "【京梧】{r}へェ。{r}なるほどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh. I see.{w}{c}",
+   "tl": "Huh. I see."
   },
   {
    "id": "SC_S/41/40/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr3}{se003}{ef10x+000y+000w+000h+000s3bi5}{bg0001}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}どうするよ、{pr01}？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr3}{se003}{ef10x+000y+000w+000h+000s3bi5}{bg0001}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}What do you say, {pr01}?{w}{c}",
+   "tl": "What do you say, {pr01}?"
   },
   {
    "id": "SC_S/41/40/13",
@@ -1760,7 +1871,8 @@
   {
    "id": "SC_S/41/41/0",
    "jp": "【京梧】{r}他に当てがある訳でもねェし、{r}行ってみるか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ain't like we got any other leads.{r}Let's give it a look.{w}{c}",
+   "tl": "Ain't like we got any other leads. Let's give it a look."
   },
   {
    "id": "SC_S/41/41/1",
@@ -1770,7 +1882,8 @@
   {
    "id": "SC_S/41/42/0",
    "jp": "【京梧】{r}おう、決まりだなッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right, it's settled!{w}{c}",
+   "tl": "All right, it's settled!"
   },
   {
    "id": "SC_S/41/42/1",
@@ -1780,12 +1893,14 @@
   {
    "id": "SC_S/41/43/0",
    "jp": "【京梧】{r}おうッ、土産もそうだが、{r}俺も奥山ってトコに興味があってよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah! The gift's one thing, but I'm{r}curious about this Okuyama place{w}{c}【Kyogo】{r}myself.{w}{c}",
+   "tl": "Yeah! The gift's one thing, but I'm curious about this Okuyama place myself."
   },
   {
    "id": "SC_S/41/43/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}行ってみようぜ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Let's go!!{w}{c}",
+   "tl": "Let's go!!"
   },
   {
    "id": "SC_S/41/43/2",
@@ -1795,7 +1910,8 @@
   {
    "id": "SC_S/41/44/0",
    "jp": "【京梧】{r}おう、決まりだなッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right, it's settled!{w}{c}",
+   "tl": "All right, it's settled!"
   },
   {
    "id": "SC_S/41/44/1",
@@ -1805,12 +1921,14 @@
   {
    "id": "SC_S/41/45/0",
    "jp": "【京梧】{r}お前も奥山ってトコに{r}興味があるのかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You curious about this Okuyama place{r}too?{w}{c}",
+   "tl": "You curious about this Okuyama place too?"
   },
   {
    "id": "SC_S/41/45/1",
    "jp": "{xa30005}{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}へへへ、実は俺もなんだよ。{w}{c}",
-   "en": ""
+   "en": "{xa30005}{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Heh heh, truth is, so am I.{w}{c}",
+   "tl": "Heh heh, truth is, so am I."
   },
   {
    "id": "SC_S/41/45/2",
@@ -1820,12 +1938,14 @@
   {
    "id": "SC_S/41/46/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}んな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Don't make that face.{w}{c}",
+   "tl": "Don't make that face."
   },
   {
    "id": "SC_S/41/46/1",
    "jp": "【京梧】{r}ちゃっと行って、ちゃっと{r}帰ってくりゃいいじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We just pop over and pop back.{r}What's the harm?{w}{c}",
+   "tl": "We just pop over and pop back. What's the harm?"
   },
   {
    "id": "SC_S/41/46/2",
@@ -1835,12 +1955,14 @@
   {
    "id": "SC_S/41/47/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}どうしたよ。奥山ってトコに、{r}悲しい想い出でもあんのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}What's wrong? Got some sad memories{r}of this Okuyama place?{w}{c}",
+   "tl": "What's wrong? Got some sad memories of this Okuyama place?"
   },
   {
    "id": "SC_S/41/47/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ま、今回は俺を助けると思って{r}付き合ってくれよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Well, think of it as helpin' me out{r}this once and tag along.{w}{c}",
+   "tl": "Well, think of it as helpin' me out this once and tag along."
   },
   {
    "id": "SC_S/41/47/2",
@@ -1850,12 +1972,14 @@
   {
    "id": "SC_S/41/48/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}そうだな、遅くなるとまた{r}百合ちゃんがうるせェからな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}True, if we're late, Yuri-chan'll{r}nag us again.{w}{c}",
+   "tl": "True, if we're late, Yuri-chan'll nag us again."
   },
   {
    "id": "SC_S/41/48/1",
    "jp": "【京梧】{r}だけど、他に当てがある訳でもねェし。{r}奥山ってとこに行ってみようぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But it ain't like we got any other{r}leads. Let's try this Okuyama place.{w}{c}",
+   "tl": "But it ain't like we got any other leads. Let's try this Okuyama place."
   },
   {
    "id": "SC_S/41/48/2",
@@ -1865,7 +1989,8 @@
   {
    "id": "SC_S/41/49/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}な～に、悩む事ァねェよッ。{r}奥山で駄目なら、そん時よッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Aw, nothin' to fret over! If{r}Okuyama's a bust, we'll deal with it{w}{c}【Kyogo】{r}then!{w}{c}",
+   "tl": "Aw, nothin' to fret over! If Okuyama's a bust, we'll deal with it then!"
   },
   {
    "id": "SC_S/41/49/1",
@@ -1875,12 +2000,14 @@
   {
    "id": "SC_S/41/50/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}んな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Don't make that face.{w}{c}",
+   "tl": "Don't make that face."
   },
   {
    "id": "SC_S/41/50/1",
    "jp": "【京梧】{r}ちゃっと行って、ちゃっと{r}帰ってくりゃいいじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We just pop over and pop back.{r}What's the harm?{w}{c}",
+   "tl": "We just pop over and pop back. What's the harm?"
   },
   {
    "id": "SC_S/41/50/2",
@@ -1890,127 +2017,153 @@
   {
    "id": "SC_S/41/51/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}お土産、見つかるとええなあ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}I hope ya find a nice gift.{w}{c}",
+   "tl": "I hope ya find a nice gift."
   },
   {
    "id": "SC_S/41/51/1",
    "jp": "【京梧】{r}あァ、ありがとよ、{r}お花ちゃん。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, thanks, Ohana-chan.{w}{c}",
+   "tl": "Yeah, thanks, Ohana-chan."
   },
   {
    "id": "SC_S/41/51/2",
    "jp": "【花音】{r}んだば、おら、店に戻んねェと。{r}まだな～。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Well, I gotta get back to the shop.{r}See ya later!{w}{c}",
+   "tl": "Well, I gotta get back to the shop. See ya later!"
   },
   {
    "id": "SC_S/41/51/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}【京梧】{r}気ィつけてな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}【Kyogo】{r}Take care.{w}{c}",
+   "tl": "Take care."
   },
   {
    "id": "SC_S/41/51/4",
    "jp": "{w60}{sbo0}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}それじゃ、俺たちも{r}奥山に行ってみようぜ。{w}{c}",
-   "en": ""
+   "en": "{w60}{sbo0}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}All right, let's head to Okuyama{r}too.{w}{c}",
+   "tl": "All right, let's head to Okuyama too."
   },
   {
    "id": "SC_S/41/51/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}{mo3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w60}{sbr0}{se003}{sbr3}{se202}{w60}{fx}{sbi3}{bk3}{mi3}{mu36}{ef01x+000y+000w+000h+000s3bi3}{bg0040}{w30}{fi}浅草寺―――奥山{focw30}【京梧】{r}へェ、ここが浅草寺の奥山かい。{r}なかなか活気があるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}{mo3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w60}{sbr0}{se003}{sbr3}{se202}{w60}{fx}{sbi3}{bk3}{mi3}{mu36}{ef01x+000y+000w+000h+000s3bi3}{bg0040}{w30}{fi}Sensoji Temple—Okuyama{focw30}【Kyogo】{r}Heh, so this is Okuyama at Sensoji.{r}Pretty lively place, ain't it?{w}{c}",
+   "tl_cap": "Sensoji Temple—Okuyama",
+   "tl": "Heh, so this is Okuyama at Sensoji. Pretty lively place, ain't it?"
   },
   {
    "id": "SC_S/41/51/6",
    "jp": "{xa30732}【{l}香具師{(}や　　し{)}・壱】{r}{l}兄{(}にィ{)}さんら、兄さんら、{r}こっちに{l}美味{(}お　い{)}しい{l}漬{(}つ{)}け物があるよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30732}【Peddler 1】{r}You fellas, you fellas! We got tasty{r}pickles over here!{w}{c}",
+   "tl": "You fellas, you fellas! We got tasty pickles over here!"
   },
   {
    "id": "SC_S/41/51/7",
    "jp": "【香具師・弐】{r}こちとら奥山名物の{l}玩具{(}おもちゃ{)}、{r}《とんだりはねたり》だッ。{w}{c}",
-   "en": ""
+   "en": "【Peddler 2】{r}Here's Okuyama's famous toy, the{r}Hop-and-Skip!{w}{c}",
+   "tl": "Here's Okuyama's famous toy, the Hop-and-Skip!"
   },
   {
    "id": "SC_S/41/51/8",
    "jp": "【香具師・弐】{r}子供らへの土産にどうかね。{w}{c}",
-   "en": ""
+   "en": "【Peddler 2】{r}How 'bout one as a present for the{r}kids?{w}{c}",
+   "tl": "How 'bout one as a present for the kids?"
   },
   {
    "id": "SC_S/41/51/9",
    "jp": "【香具師・参】{r}はいはいッ、{r}そこの兄さん方！！{w}{c}",
-   "en": ""
+   "en": "【Peddler 3】{r}Step right up, you gents there!!{w}{c}",
+   "tl": "Step right up, you gents there!!"
   },
   {
    "id": "SC_S/41/51/10",
    "jp": "【香具師・参】{r}こちら薬の{l}五目堂{(}いつつめどう{)}の丸薬を{r}一服盛りゃあ―――{w}{c}",
-   "en": ""
+   "en": "【Peddler 3】{r}Just one dose of these Gomokudo{r}pills here and—{w}{c}",
+   "tl": "Just one dose of these Gomokudo pills here and—"
   },
   {
    "id": "SC_S/41/51/11",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}うへェ～、こいつは参った。{r}何でもありやがらァ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Whoa, this beats all. They got{r}everything.{w}{c}",
+   "tl": "Whoa, this beats all. They got everything."
   },
   {
    "id": "SC_S/41/51/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}確かに、ここならきっと何か{r}見つかるに違いねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}No doubt about it, we'll find{r}somethin' here.{w}{c}",
+   "tl": "No doubt about it, we'll find somethin' here."
   },
   {
    "id": "SC_S/41/51/13",
    "jp": "【京梧】{r}どれどれ―――{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's see now—{w}{c}",
+   "tl": "Let's see now—"
   },
   {
    "id": "SC_S/41/51/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【香具師】{r}へい、らっしゃいッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Peddler】{r}Hey, welcome!!{w}{c}",
+   "tl": "Hey, welcome!!"
   },
   {
    "id": "SC_S/41/51/15",
    "jp": "【京梧】{r}おい、親父。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, old man.{w}{c}",
+   "tl": "Hey, old man."
   },
   {
    "id": "SC_S/41/51/16",
    "jp": "【京梧】{r}ちょいと、吉原に{r}いい女がいるんだけどよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}There's this fine woman over in the{r}Yoshiwara, see.{w}{c}",
+   "tl": "There's this fine woman over in the Yoshiwara, see."
   },
   {
    "id": "SC_S/41/51/17",
    "jp": "【京梧】{r}何か、これっていう土産{r}ってなァねェかな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Got any gift that'd really hit the{r}mark?{w}{c}",
+   "tl": "Got any gift that'd really hit the mark?"
   },
   {
    "id": "SC_S/41/51/18",
    "jp": "【香具師】{r}吉原？こりゃ、旦那、{r}結構、入れ込んでるねェ。{w}{c}",
-   "en": ""
+   "en": "【Peddler】{r}The Yoshiwara? Well, mister, sounds{r}like you're pretty smitten.{w}{c}",
+   "tl": "The Yoshiwara? Well, mister, sounds like you're pretty smitten."
   },
   {
    "id": "SC_S/41/51/19",
    "jp": "【京梧】{r}へへへッ、まァな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh heh, somethin' like that.{w}{c}",
+   "tl": "Heh heh, somethin' like that."
   },
   {
    "id": "SC_S/41/51/20",
    "jp": "【香具師】{r}そうさね―――、{w}{c}",
-   "en": ""
+   "en": "【Peddler】{r}Let's see now—{w}{c}",
+   "tl": "Let's see now—"
   },
   {
    "id": "SC_S/41/51/21",
    "jp": "【香具師】{r}{l}簪{(}かんざし{)}か、三味線か、{r}でなきゃ{l}浅草海苔{(}あさくさのり{)}でも買ってきなよ。{w}{c}",
-   "en": ""
+   "en": "【Peddler】{r}A hairpin, a shamisen, or else go{r}buy some Asakusa nori.{w}{c}",
+   "tl": "A hairpin, a shamisen, or else go buy some Asakusa nori."
   },
   {
    "id": "SC_S/41/51/22",
    "jp": "【香具師】{r}これ以上、お上品なモンは、{r}奥山にはねェよ。{w}{c}",
-   "en": ""
+   "en": "【Peddler】{r}You won't find anything classier{r}than that in Okuyama.{w}{c}",
+   "tl": "You won't find anything classier than that in Okuyama."
   },
   {
    "id": "SC_S/41/51/23",
    "jp": "【京梧】{r}簪に、三味線に、{r}浅草海苔―――か。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A hairpin, a shamisen, Asakusa{r}nori—huh.{w}{c}",
+   "tl": "A hairpin, a shamisen, Asakusa nori—huh."
   },
   {
    "id": "SC_S/41/51/24",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{pr01}、お前なら、{r}どれがいいと思う？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}{pr01}, which do you think's{r}best?{w}{c}",
+   "tl": "{pr01}, which do you think's best?"
   },
   {
    "id": "SC_S/41/51/25",
@@ -2025,27 +2178,33 @@
   {
    "id": "SC_S/41/53/0",
    "jp": "【京梧】{r}遊女は着飾るのが{r}商売みてェなモンだからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Dressin' up is pretty much a{r}courtesan's trade.{w}{c}",
+   "tl": "Dressin' up is pretty much a courtesan's trade."
   },
   {
    "id": "SC_S/41/53/1",
    "jp": "【京梧】{r}妥当っていや、妥当だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I'd say it's a fair pick, all right.{w}{c}",
+   "tl": "I'd say it's a fair pick, all right."
   },
   {
    "id": "SC_S/41/53/2",
    "jp": "【京梧】{r}よし、簪屋を探してみようぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right, let's go find a hairpin{r}shop!{w}{c}",
+   "tl": "All right, let's go find a hairpin shop!"
   },
   {
    "id": "SC_S/41/53/3",
    "jp": "【京梧】{r}親父、ありがとよッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Thanks, old man!{w}{c}",
+   "tl": "Thanks, old man!"
   },
   {
    "id": "SC_S/41/53/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se01}{sbr1}{se03}{sbr3}{se203}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}浅草寺奥山―――裏手{focw30}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}さて、簪屋、{r}簪屋は―――っと。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se01}{sbr1}{se03}{sbr3}{se203}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}Okuyama—Back Lanes{focw30}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Now then, a hairpin shop, a hairpin{r}shop—{w}{c}",
+   "tl_cap": "Okuyama—Back Lanes",
+   "tl": "Now then, a hairpin shop, a hairpin shop—"
   },
   {
    "id": "SC_S/41/53/5",
@@ -2056,82 +2215,98 @@
   {
    "id": "SC_S/41/53/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6051}【京梧】{r}あの男―――、職人みてェだな。{r}面を打ってんのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6051}【Kyogo】{r}That guy— looks like a craftsman. Is{r}he carvin' masks?{w}{c}",
+   "tl": "That guy— looks like a craftsman. Is he carvin' masks?"
   },
   {
    "id": "SC_S/41/53/7",
    "jp": "【京梧】{r}簪とかもねェかな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wonder if he's got hairpins too.{w}{c}",
+   "tl": "Wonder if he's got hairpins too."
   },
   {
    "id": "SC_S/41/53/8",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}見てみようぜ、{pr01}ッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Let's have a look, {pr01}!{w}{c}",
+   "tl": "Let's have a look, {pr01}!"
   },
   {
    "id": "SC_S/41/53/9",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6051}{mi3}{mu33}【京梧】{r}ちょいと、邪魔するぜ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6051}{mi3}{mu33}【Kyogo】{r}Mind if I butt in?{w}{c}",
+   "tl": "Mind if I butt in?"
   },
   {
    "id": "SC_S/41/53/10",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/53/11",
    "jp": "【京梧】{r}んッ？こいつはいい。{r}簪も売ってるじゃねェか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hm? Now this is nice. He's sellin'{r}hairpins too, ain't he?{w}{c}",
+   "tl": "Hm? Now this is nice. He's sellin' hairpins too, ain't he?"
   },
   {
    "id": "SC_S/41/53/12",
    "jp": "【京梧】{r}なかなか{l}細工{(}さいく{)}が{r}凝ってるな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Pretty fancy craftsmanship.{w}{c}",
+   "tl": "Pretty fancy craftsmanship."
   },
   {
    "id": "SC_S/41/53/13",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/53/14",
    "jp": "【京梧】{r}こりゃ、何の形だ？{r}随分と変わった形をしてやがんな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's this shape s'posed to be?{r}Sure is an odd one.{w}{c}",
+   "tl": "What's this shape s'posed to be? Sure is an odd one."
   },
   {
    "id": "SC_S/41/53/15",
    "jp": "【面打ち師の男】{r}それは、{l}天狗{(}てんぐ{)}だ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}That is a tengu.{w}{c}",
+   "tl": "That is a tengu."
   },
   {
    "id": "SC_S/41/53/16",
    "jp": "【京梧】{r}天狗？天狗って、{r}あの鼻の長い天狗か？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A tengu? You mean the tengu with the{r}long nose?{w}{c}",
+   "tl": "A tengu? You mean the tengu with the long nose?"
   },
   {
    "id": "SC_S/41/53/17",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/53/18",
    "jp": "【京梧】{r}こっちは、何だ？{r}犬か何かみてェだが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}And what's this one? Looks like a{r}dog or somethin'...{w}{c}",
+   "tl": "And what's this one? Looks like a dog or somethin'..."
   },
   {
    "id": "SC_S/41/53/19",
    "jp": "【面打ち師の男】{r}それは、{l}鵺{(}ぬえ{)}だ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}That is a nue.{w}{c}",
+   "tl": "That is a nue."
   },
   {
    "id": "SC_S/41/53/20",
    "jp": "【京梧】{r}ぬえ？{r}何だ、ぬえって？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A nue? What the heck's a nue?{w}{c}",
+   "tl": "A nue? What the heck's a nue?"
   },
   {
    "id": "SC_S/41/53/21",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/53/22",
@@ -2142,7 +2317,8 @@
   {
    "id": "SC_S/41/53/23",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02200}{xa30339}【面打ち師の男】{r}・・・ふん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02200}{xa30339}【Mask Carver】{r}...Hmph.{w}{c}",
+   "tl": "...Hmph."
   },
   {
    "id": "SC_S/41/53/24",
@@ -2153,12 +2329,14 @@
   {
    "id": "SC_S/41/53/25",
    "jp": "【面打ち師の男】{r}仕事の邪魔だ。{r}どいてくれ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}You're in the way of my work. Move.{w}{c}",
+   "tl": "You're in the way of my work. Move."
   },
   {
    "id": "SC_S/41/53/26",
    "jp": "【京梧】{r}なッ、何だとッ！？{r}てッ、てめェ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-What'd you say?! Wh-Why, you—{w}{c}",
+   "tl": "Wh-What'd you say?! Wh-Why, you—"
   },
   {
    "id": "SC_S/41/53/27",
@@ -2168,22 +2346,26 @@
   {
    "id": "SC_S/41/54/0",
    "jp": "【京梧】{r}だけど、この野郎がッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But this bastard—!{w}{c}",
+   "tl": "But this bastard—!"
   },
   {
    "id": "SC_S/41/54/1",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/54/2",
    "jp": "【面打ち師の男】{r}簪が欲しければ好きな物を選べ。{r}だが、俺の作品は人を選ぶ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}If you want a hairpin, pick what you{r}like. But my work chooses its owner.{w}{c}",
+   "tl": "If you want a hairpin, pick what you like. But my work chooses its owner."
   },
   {
    "id": "SC_S/41/54/3",
    "jp": "【面打ち師の男】{r}その善し悪しが判らぬ様な輩に{r}売るつもりはない。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}I have no intention of selling to{r}the sort who cannot tell good from{w}{c}【Mask Carver】{r}bad.{w}{c}",
+   "tl": "I have no intention of selling to the sort who cannot tell good from bad."
   },
   {
    "id": "SC_S/41/54/4",
@@ -2199,17 +2381,20 @@
   {
    "id": "SC_S/41/55/0",
    "jp": "【京梧】{r}随分と、偉そうな{r}態度じゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Pretty high and mighty, ain't ya?{w}{c}",
+   "tl": "Pretty high and mighty, ain't ya?"
   },
   {
    "id": "SC_S/41/55/1",
    "jp": "【面打ち師の男】{r}俺の作品は、人を選ぶ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}My work chooses its owner.{w}{c}",
+   "tl": "My work chooses its owner."
   },
   {
    "id": "SC_S/41/55/2",
    "jp": "【面打ち師の男】{r}その善し悪しが判らぬ様な輩に{r}売るつもりはない。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}I have no intention of selling to{r}the sort who cannot tell good from{w}{c}【Mask Carver】{r}bad.{w}{c}",
+   "tl": "I have no intention of selling to the sort who cannot tell good from bad."
   },
   {
    "id": "SC_S/41/55/3",
@@ -2225,17 +2410,20 @@
   {
    "id": "SC_S/41/56/0",
    "jp": "【面打ち師の男】{r}例えば・・・、{r}そこの君―――、{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}For instance... you there—{w}{c}",
+   "tl": "For instance... you there—"
   },
   {
    "id": "SC_S/41/56/1",
    "jp": "【面打ち師の男】{r}君には、ここに並んでいる物、{r}そのひとつひとつに、{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}Can you believe that each and every{r}one of the pieces laid out here,{w}{c}",
+   "tl": "Can you believe that each and every one of the pieces laid out here,"
   },
   {
    "id": "SC_S/41/56/2",
    "jp": "【面打ち師の男】{r}{l}魂{(}こころ{)}が宿っていると、{r}信じる事ができるか？{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}holds a soul within it?{w}{c}",
+   "tl": "holds a soul within it?"
   },
   {
    "id": "SC_S/41/56/3",
@@ -2245,7 +2433,8 @@
   {
    "id": "SC_S/41/57/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【面打ち師の男】{r}ふッ・・・おかしな奴だな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【Mask Carver】{r}Heh... A strange one, you are.{w}{c}",
+   "tl": "Heh... A strange one, you are."
   },
   {
    "id": "SC_S/41/57/1",
@@ -2255,7 +2444,8 @@
   {
    "id": "SC_S/41/58/0",
    "jp": "【弥勒】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/58/1",
@@ -2265,7 +2455,8 @@
   {
    "id": "SC_S/41/59/0",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/59/1",
@@ -2275,7 +2466,8 @@
   {
    "id": "SC_S/41/60/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【面打ち師の男】{r}ふッ・・・おかしな奴だな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【Mask Carver】{r}Heh... A strange one, you are.{w}{c}",
+   "tl": "Heh... A strange one, you are."
   },
   {
    "id": "SC_S/41/60/1",
@@ -2285,7 +2477,8 @@
   {
    "id": "SC_S/41/61/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【面打ち師の男】{r}ふッ、正直な奴だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【Mask Carver】{r}Heh, an honest one.{w}{c}",
+   "tl": "Heh, an honest one."
   },
   {
    "id": "SC_S/41/61/1",
@@ -2295,7 +2488,8 @@
   {
    "id": "SC_S/41/62/0",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/62/1",
@@ -2305,7 +2499,8 @@
   {
    "id": "SC_S/41/63/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【面打ち師の男】{r}ふッ、正直な奴だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【Mask Carver】{r}Heh, an honest one.{w}{c}",
+   "tl": "Heh, an honest one."
   },
   {
    "id": "SC_S/41/63/1",
@@ -2315,7 +2510,8 @@
   {
    "id": "SC_S/41/64/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【面打ち師の男】{r}ふッ、正直な奴だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02202}【Mask Carver】{r}Heh, an honest one.{w}{c}",
+   "tl": "Heh, an honest one."
   },
   {
    "id": "SC_S/41/64/1",
@@ -2325,7 +2521,8 @@
   {
    "id": "SC_S/41/65/0",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/65/1",
@@ -2335,67 +2532,80 @@
   {
    "id": "SC_S/41/66/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}何だか知らねェけど、{r}俺たちにゃ簪が必要なんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}I dunno what this is about, but we{r}need a hairpin.{w}{c}",
+   "tl": "I dunno what this is about, but we need a hairpin."
   },
   {
    "id": "SC_S/41/66/1",
    "jp": "【京梧】{r}ここに店を広げてるって事は、{r}見たって別に構わねェって事だろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you've got your wares spread out{r}here, lookin' can't hurt, right?{w}{c}",
+   "tl": "If you've got your wares spread out here, lookin' can't hurt, right?"
   },
   {
    "id": "SC_S/41/66/2",
    "jp": "【面打ち師の男】{r}・・・勝手にしろ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}...Suit yourself.{w}{c}",
+   "tl": "...Suit yourself."
   },
   {
    "id": "SC_S/41/66/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}なら、そうさせてもらうぜ。{r}どれどれ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Then I will. Let's see...{w}{c}",
+   "tl": "Then I will. Let's see..."
   },
   {
    "id": "SC_S/41/66/4",
    "jp": "【京梧】{r}おッ、この{l}瓢箪{(}ひょうたん{)}の{l}細工{(}さいく{)}が乗ってるの、{r}なかなか{l}洒落{(}しゃれ{)}てるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, this one with the gourd work on{r}it's pretty stylish.{w}{c}",
+   "tl": "Oh, this one with the gourd work on it's pretty stylish."
   },
   {
    "id": "SC_S/41/66/5",
    "jp": "【面打ち師の男】{r}それは{l}鼈甲{(}べっこう{)}細工だ。{r}一両いただくぞ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}That is tortoiseshell work. One ryo.{w}{c}",
+   "tl": "That is tortoiseshell work. One ryo."
   },
   {
    "id": "SC_S/41/66/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}いッ、一両ォォッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}O-One ryo?!{w}{c}",
+   "tl": "O-One ryo?!"
   },
   {
    "id": "SC_S/41/66/7",
    "jp": "【面打ち師の男】{r}そうだ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}That is right.{w}{c}",
+   "tl": "That is right."
   },
   {
    "id": "SC_S/41/66/8",
    "jp": "【京梧】{r}うッ・・・まッ、待てよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ugh... W-Wait a sec.{w}{c}",
+   "tl": "Ugh... W-Wait a sec."
   },
   {
    "id": "SC_S/41/66/9",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}よく見ると、この銀の{l}二又簪{(}ふたまたかんざし{)}、{r}渋くていいじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Lookin' closer, this two-pronged{r}silver hairpin's nice and classy.{w}{c}",
+   "tl": "Lookin' closer, this two-pronged silver hairpin's nice and classy."
   },
   {
    "id": "SC_S/41/66/10",
    "jp": "【京梧】{r}こいつは？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What about this?{w}{c}",
+   "tl": "What about this?"
   },
   {
    "id": "SC_S/41/66/11",
    "jp": "【面打ち師の男】{r}それは少々由緒のあるもので{r}売るつもりはないが、{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}That one has something of a history.{r}I have no intention of selling it,{w}{c}【Mask Carver】{r}but{w}{c}",
+   "tl": "That one has something of a history. I have no intention of selling it, but"
   },
   {
    "id": "SC_S/41/66/12",
    "jp": "【面打ち師の男】{r}参考までに値をつければ―――、{r}二両といったところか。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}if I were to name a price, for{r}reference— two ryo or so.{w}{c}",
+   "tl": "if I were to name a price, for reference— two ryo or so."
   },
   {
    "id": "SC_S/41/66/13",
@@ -2406,52 +2616,62 @@
   {
    "id": "SC_S/41/66/14",
    "jp": "【京梧】{r}かッ、簪ってェのは、{r}値が張るモンなんだなッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}H-Hairpins sure cost a bundle, huh.{w}{c}",
+   "tl": "H-Hairpins sure cost a bundle, huh."
   },
   {
    "id": "SC_S/41/66/15",
    "jp": "【面打ち師の男】{r}君が高いものばかり選ぶからだ。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}Only because you keep choosing the{r}expensive ones.{w}{c}",
+   "tl": "Only because you keep choosing the expensive ones."
   },
   {
    "id": "SC_S/41/66/16",
    "jp": "【面打ち師の男】{r}安いものが欲しいなら、{r}こっちのなら三十文で構わない。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}If you want something cheap, this{r}one here I will let go for thirty{w}{c}【Mask Carver】{r}mon.{w}{c}",
+   "tl": "If you want something cheap, this one here I will let go for thirty mon."
   },
   {
    "id": "SC_S/41/66/17",
    "jp": "【京梧】{r}三十文・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Thirty mon...{w}{c}",
+   "tl": "Thirty mon..."
   },
   {
    "id": "SC_S/41/66/18",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}いやッ、駄目だッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Nope, no good.{w}{c}",
+   "tl": "Nope, no good."
   },
   {
    "id": "SC_S/41/66/19",
    "jp": "【京梧】{r}そんな餓鬼っぽいのは、{r}お葉ちゃんには似合わねェッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Somethin' that childish don't suit{r}Oyo-chan!{w}{c}",
+   "tl": "Somethin' that childish don't suit Oyo-chan!"
   },
   {
    "id": "SC_S/41/66/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr1}{se50}{ef01x+000y+000w+000h+000s3ci3}{ch02203}【面打ち師の男】{r}ならば、他を当たるんだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr1}{se50}{ef01x+000y+000w+000h+000s3ci3}{ch02203}【Mask Carver】{r}Then try elsewhere.{w}{c}",
+   "tl": "Then try elsewhere."
   },
   {
    "id": "SC_S/41/66/21",
    "jp": "【面打ち師の男】{r}元来ここにある簪は、破損したり、{r}持ち主のいなくなったものを引き受けて{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}The hairpins here are ones that{r}broke or lost their owners. I took{w}{c}【Mask Carver】{r}them in{w}{c}",
+   "tl": "The hairpins here are ones that broke or lost their owners. I took them in"
   },
   {
    "id": "SC_S/41/66/22",
    "jp": "【面打ち師の男】{r}面を彫る片手間に俺が手をつけたに{r}過ぎない。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}and worked on them in the spare{r}moments between carving masks.{w}{c}【Mask Carver】{r}Nothing more.{w}{c}",
+   "tl": "and worked on them in the spare moments between carving masks. Nothing more."
   },
   {
    "id": "SC_S/41/66/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se111}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}ちッ、簪は、{r}簪屋を当たれって事か―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se111}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Tch, so for hairpins I oughta try a{r}hairpin shop—{w}{c}",
+   "tl": "Tch, so for hairpins I oughta try a hairpin shop—"
   },
   {
    "id": "SC_S/41/66/24",
@@ -2462,12 +2682,14 @@
   {
    "id": "SC_S/41/66/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}こいつは、三味線の音？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Is that a shamisen I hear?{w}{c}",
+   "tl": "Is that a shamisen I hear?"
   },
   {
    "id": "SC_S/41/66/26",
    "jp": "【面打ち師の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mask Carver】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/66/27",
@@ -2482,147 +2704,176 @@
   {
    "id": "SC_S/41/68/0",
    "jp": "【京梧】{r}あの女が三味線を弾いてんのか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So that woman's the one playin' the{r}shamisen.{w}{c}",
+   "tl": "So that woman's the one playin' the shamisen."
   },
   {
    "id": "SC_S/41/68/1",
    "jp": "【京梧】{r}お葉ちゃんとはまた違った、{r}いい音色じゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Different from Oyo-chan's, but a{r}fine sound all the same.{w}{c}",
+   "tl": "Different from Oyo-chan's, but a fine sound all the same."
   },
   {
    "id": "SC_S/41/68/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr0}{se003}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そうだ。あの女なら、いい土産を{r}知ってるかもしれねェな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr0}{se003}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I know. That woman might know a good{r}gift.{w}{c}",
+   "tl": "I know. That woman might know a good gift."
   },
   {
    "id": "SC_S/41/68/3",
    "jp": "【京梧】{r}三味線も持ってる事だしよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She's got a shamisen herself, after{r}all.{w}{c}",
+   "tl": "She's got a shamisen herself, after all."
   },
   {
    "id": "SC_S/41/68/4",
    "jp": "【京梧】{r}聞いてみようぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's ask her!{w}{c}",
+   "tl": "Let's ask her!"
   },
   {
    "id": "SC_S/41/68/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbo3}{bk3}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6047}{w20}【京梧】{r}ちょいと邪魔するぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbo3}{bk3}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6047}{w20}【Kyogo】{r}Mind if I butt in a sec?{w}{c}",
+   "tl": "Mind if I butt in a sec?"
   },
   {
    "id": "SC_S/41/68/6",
    "jp": "【三味線の女】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/41/68/7",
    "jp": "【京梧】{r}よく{l}奥山{(}こ　こ{)}には来んのかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You come to Okuyama often?{w}{c}",
+   "tl": "You come to Okuyama often?"
   },
   {
    "id": "SC_S/41/68/8",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【三味線の女】{r}ああ、そうだねえ。{r}あたしに何か用かい？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Woman with a Shamisen】{r}Ah, I suppose I do. Something you{r}want with me?{w}{c}",
+   "tl": "Ah, I suppose I do. Something you want with me?"
   },
   {
    "id": "SC_S/41/68/9",
    "jp": "【京梧】{r}いや、用って程でも{r}ねェんだけどよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Nah, nothin' big enough to call it{r}that.{w}{c}",
+   "tl": "Nah, nothin' big enough to call it that."
   },
   {
    "id": "SC_S/41/68/10",
    "jp": "【京梧】{r}三味線弾きの女が喜びそうな{r}土産を知ってるかと思ってな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Just figured you might know a gift a{r}shamisen girl would like.{w}{c}",
+   "tl": "Just figured you might know a gift a shamisen girl would like."
   },
   {
    "id": "SC_S/41/68/11",
    "jp": "【三味線の女】{r}三味線弾き？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}A shamisen girl?{w}{c}",
+   "tl": "A shamisen girl?"
   },
   {
    "id": "SC_S/41/68/12",
    "jp": "【京梧】{r}あッ、あァ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ah, uh, yeah.{w}{c}",
+   "tl": "Ah, uh, yeah."
   },
   {
    "id": "SC_S/41/68/13",
    "jp": "【三味線の女】{r}・・・そうさねえ、女の好みって{r}いっても千差万別だからね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}...Let me see. A woman's tastes come{r}in a thousand kinds, you know.{w}{c}",
+   "tl": "...Let me see. A woman's tastes come in a thousand kinds, you know."
   },
   {
    "id": "SC_S/41/68/14",
    "jp": "【京梧】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_S/41/68/15",
    "jp": "【京梧】{r}まいったなァ。お葉ちゃんの{r}好み聞いておきゃ良かったぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Damn. Shoulda asked Oyo-chan what{r}she likes.{w}{c}",
+   "tl": "Damn. Shoulda asked Oyo-chan what she likes."
   },
   {
    "id": "SC_S/41/68/16",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【三味線の女】{r}お葉・・・？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【Woman with a Shamisen】{r}Oyo...?{w}{c}",
+   "tl": "Oyo...?"
   },
   {
    "id": "SC_S/41/68/17",
    "jp": "【京梧】{r}何だい、ねェちゃん、{r}お葉ちゃん、知ってんのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's this, lady, you know{r}Oyo-chan?{w}{c}",
+   "tl": "What's this, lady, you know Oyo-chan?"
   },
   {
    "id": "SC_S/41/68/18",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【三味線の女】{r}あッ・・・いいや。この三味線の名が、{r}お葉っていうんでね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Woman with a Shamisen】{r}Ah... no. It's just that this{r}shamisen's name is Oyo.{w}{c}",
+   "tl": "Ah... no. It's just that this shamisen's name is Oyo."
   },
   {
    "id": "SC_S/41/68/19",
    "jp": "【京梧】{r}へェ。{r}そいつは、奇遇だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh. Now that's a coincidence.{w}{c}",
+   "tl": "Huh. Now that's a coincidence."
   },
   {
    "id": "SC_S/41/68/20",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【三味線の女】{r}だいぶ、古い三味線だけどね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Woman with a Shamisen】{r}It's a pretty old shamisen, though.{w}{c}",
+   "tl": "It's a pretty old shamisen, though."
   },
   {
    "id": "SC_S/41/68/21",
    "jp": "【三味線の女】{r}こうして、たまに触ってあげりゃ、{r}結構いい声を出すもんなんだよ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}But if you give it a little touch{r}now and then, it sings quite nicely.{w}{c}",
+   "tl": "But if you give it a little touch now and then, it sings quite nicely."
   },
   {
    "id": "SC_S/41/68/22",
    "jp": "【京梧】{r}へェ～、なるほどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh, I see.{w}{c}",
+   "tl": "Huh, I see."
   },
   {
    "id": "SC_S/41/68/23",
    "jp": "【三味線の女】{r}あたしの見たところ、{r}そっちのお葉は、吉原かい？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}From what I can tell, that Oyo of{r}yours is in the Yoshiwara?{w}{c}",
+   "tl": "From what I can tell, that Oyo of yours is in the Yoshiwara?"
   },
   {
    "id": "SC_S/41/68/24",
    "jp": "【京梧】{r}当たりだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Got it in one.{w}{c}",
+   "tl": "Got it in one."
   },
   {
    "id": "SC_S/41/68/25",
    "jp": "【三味線の女】{r}ふふふッ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Heh heh.{w}{c}",
+   "tl": "Heh heh."
   },
   {
    "id": "SC_S/41/68/26",
    "jp": "【三味線の女】{r}女のあたしにはよく分からないんだが、{r}吉原ってのは、そんなにいいもんかい？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Being a woman, I wouldn't really{r}know... is the Yoshiwara such a fine{w}{c}【Woman with a Shamisen】{r}place?{w}{c}",
+   "tl": "Being a woman, I wouldn't really know... is the Yoshiwara such a fine place?"
   },
   {
    "id": "SC_S/41/68/27",
    "jp": "【京梧】{r}おう、そりゃもう、何もかも{r}きらびやかで、華やかでよ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, you bet. Everything's so{r}dazzlin' and glamorous—{w}{c}",
+   "tl": "Oh, you bet. Everything's so dazzlin' and glamorous—"
   },
   {
    "id": "SC_S/41/68/28",
    "jp": "【三味線の女】{r}まるで、この世の別世界・・・かい？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Like a whole other world, right here{r}in this one... is that it?{w}{c}",
+   "tl": "Like a whole other world, right here in this one... is that it?"
   },
   {
    "id": "SC_S/41/68/29",
@@ -2633,12 +2884,14 @@
   {
    "id": "SC_S/41/68/30",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01803}【三味線の女】{r}この世の辛い事も、苦しい事も、{r}汚いものも―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01803}【Woman with a Shamisen】{r}All the pain of this world, all the{r}suffering, all the filth—{w}{c}",
+   "tl": "All the pain of this world, all the suffering, all the filth—"
   },
   {
    "id": "SC_S/41/68/31",
    "jp": "【三味線の女】{r}あらゆる{l}柵{(}しがらみ{)}を{r}全て忘れられる・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}every tie that binds, you can forget{r}it all...{w}{c}",
+   "tl": "every tie that binds, you can forget it all..."
   },
   {
    "id": "SC_S/41/68/32",
@@ -2649,7 +2902,8 @@
   {
    "id": "SC_S/41/68/33",
    "jp": "【三味線の女】{r}でも、あんたたちは{r}考えた事はあるかい？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}But have you fellas ever thought{r}about it?{w}{c}",
+   "tl": "But have you fellas ever thought about it?"
   },
   {
    "id": "SC_S/41/68/34",
@@ -2659,7 +2913,8 @@
   {
    "id": "SC_S/41/69/0",
    "jp": "【三味線の女】{r}どうして、そんな別世界が、この世に{r}あり続ける事ができるか・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}How a whole other world like that{r}can go on existing in this one...{w}{c}",
+   "tl": "How a whole other world like that can go on existing in this one..."
   },
   {
    "id": "SC_S/41/69/1",
@@ -2669,12 +2924,14 @@
   {
    "id": "SC_S/41/70/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/70/1",
    "jp": "【三味線の女】{r}あんたは、何も知らないんだね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}You don't know a thing, do you.{w}{c}",
+   "tl": "You don't know a thing, do you."
   },
   {
    "id": "SC_S/41/70/2",
@@ -2684,17 +2941,20 @@
   {
    "id": "SC_S/41/71/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/71/1",
    "jp": "【三味線の女】{r}あんたの知るそれが果たして本当の{r}吉原の姿かどうか―――{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Whether what you know is truly what{r}the Yoshiwara is—{w}{c}",
+   "tl": "Whether what you know is truly what the Yoshiwara is—"
   },
   {
    "id": "SC_S/41/71/2",
    "jp": "【三味線の女】{r}あたしには、分からないけれどね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}that, I couldn't tell you.{w}{c}",
+   "tl": "that, I couldn't tell you."
   },
   {
    "id": "SC_S/41/71/3",
@@ -2704,12 +2964,14 @@
   {
    "id": "SC_S/41/72/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/72/1",
    "jp": "【三味線の女】{r}知ってるってなら、いいさ。{r}なにもいう事はないよ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}If you say you know, then fine. I've{r}nothing more to say.{w}{c}",
+   "tl": "If you say you know, then fine. I've nothing more to say."
   },
   {
    "id": "SC_S/41/72/2",
@@ -2719,17 +2981,20 @@
   {
    "id": "SC_S/41/73/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/73/1",
    "jp": "【三味線の女】{r}あんたはなにも知らない。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}You don't know a thing.{w}{c}",
+   "tl": "You don't know a thing."
   },
   {
    "id": "SC_S/41/73/2",
    "jp": "【三味線の女】{r}もっとも、あんたのような男が、{r}知る必要はないのかもしれないね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Then again, maybe a man like you has{r}no need to know.{w}{c}",
+   "tl": "Then again, maybe a man like you has no need to know."
   },
   {
    "id": "SC_S/41/73/3",
@@ -2739,12 +3004,14 @@
   {
    "id": "SC_S/41/74/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/74/1",
    "jp": "【三味線の女】{r}その怒りの内訳を、{r}あとで連れに教えてあげるといいさ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}You ought to explain to your friend{r}later what all that anger's about.{w}{c}",
+   "tl": "You ought to explain to your friend later what all that anger's about."
   },
   {
    "id": "SC_S/41/74/2",
@@ -2754,12 +3021,14 @@
   {
    "id": "SC_S/41/75/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/75/1",
    "jp": "【三味線の女】{r}あんたのような男も、{r}たまにはいるんだって事だね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}So there are men like you once in a{r}while, too.{w}{c}",
+   "tl": "So there are men like you once in a while, too."
   },
   {
    "id": "SC_S/41/75/2",
@@ -2769,12 +3038,14 @@
   {
    "id": "SC_S/41/76/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/76/1",
    "jp": "【三味線の女】{r}別世界の事には聞く耳もたない―――{r}都合のいい話だね。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Deaf to anything about the other{r}world— how very convenient.{w}{c}",
+   "tl": "Deaf to anything about the other world— how very convenient."
   },
   {
    "id": "SC_S/41/76/2",
@@ -2784,12 +3055,14 @@
   {
    "id": "SC_S/41/77/0",
    "jp": "【三味線の女】{r}分からない・・・？{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}You don't understand...?{w}{c}",
+   "tl": "You don't understand...?"
   },
   {
    "id": "SC_S/41/77/1",
    "jp": "【三味線の女】{r}だったら、それこそあんたのとこの{r}《お葉》にでも訊いてみるといいよ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}Then why not ask that \"Oyo\" of{r}yours?{w}{c}",
+   "tl": "Then why not ask that \"Oyo\" of yours?"
   },
   {
    "id": "SC_S/41/77/2",
@@ -2799,12 +3072,14 @@
   {
    "id": "SC_S/41/78/0",
    "jp": "【三味線の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/78/1",
    "jp": "【三味線の女】{r}吉原はあくまで別の世界、か・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}The Yoshiwara is just another world,{r}is it...{w}{c}",
+   "tl": "The Yoshiwara is just another world, is it..."
   },
   {
    "id": "SC_S/41/78/2",
@@ -2820,12 +3095,14 @@
   {
    "id": "SC_S/41/79/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【三味線の女】{r}何か探してたんだろ？{r}すまないね、邪魔しちまって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Woman with a Shamisen】{r}You were looking for something,{r}weren't you? Sorry for getting in{w}{c}【Woman with a Shamisen】{r}the way.{w}{c}",
+   "tl": "You were looking for something, weren't you? Sorry for getting in the way."
   },
   {
    "id": "SC_S/41/79/2",
    "jp": "【三味線の女】{r}あたしもそろそろ行くよ。{w}{c}",
-   "en": ""
+   "en": "【Woman with a Shamisen】{r}I'll be going now too.{w}{c}",
+   "tl": "I'll be going now too."
   },
   {
    "id": "SC_S/41/79/3",
@@ -2836,12 +3113,14 @@
   {
    "id": "SC_S/41/79/4",
    "jp": "【京梧】{r}行っちまった。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She's gone.{w}{c}",
+   "tl": "She's gone."
   },
   {
    "id": "SC_S/41/79/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}他の店を廻ってみるか。{r}行こうぜ、{pr01}。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Let's try the other shops. C'mon,{r}{pr01}.{w}{c}",
+   "tl": "Let's try the other shops. C'mon, {pr01}."
   },
   {
    "id": "SC_S/41/79/6",
@@ -2851,82 +3130,98 @@
   {
    "id": "SC_S/41/80/0",
    "jp": "【京梧】{r}見ろよ、{pr01}。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Look, {pr01}.{w}{c}",
+   "tl": "Look, {pr01}."
   },
   {
    "id": "SC_S/41/80/1",
    "jp": "【京梧】{r}あの女―――、蕎麦屋で遭った{r}女じゃねェか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That woman— ain't she the one we met{r}at the soba shop?{w}{c}",
+   "tl": "That woman— ain't she the one we met at the soba shop?"
   },
   {
    "id": "SC_S/41/80/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi3}{bk3}{sbr0}{se003}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}名前は桔梗とかいってたか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi3}{bk3}{sbr0}{se003}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Said her name was Kikyo or{r}somethin'.{w}{c}",
+   "tl": "Said her name was Kikyo or somethin'."
   },
   {
    "id": "SC_S/41/80/3",
    "jp": "【京梧】{r}確か蕎麦屋でも大事そうに{r}三味線を抱えてたな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She was huggin' a shamisen like a{r}treasure at the soba shop too.{w}{c}",
+   "tl": "She was huggin' a shamisen like a treasure at the soba shop too."
   },
   {
    "id": "SC_S/41/80/4",
    "jp": "【京梧】{r}お葉ちゃんとは、また違った{r}いい音色じゃねェか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Different from Oyo-chan's, but a{r}fine sound all the same...{w}{c}",
+   "tl": "Different from Oyo-chan's, but a fine sound all the same..."
   },
   {
    "id": "SC_S/41/80/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ちょいと、{r}行ってみようぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Let's go have a word!{w}{c}",
+   "tl": "Let's go have a word!"
   },
   {
    "id": "SC_S/41/80/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbo3}{bk3}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6047}{w20}【京梧】{r}ちょいと邪魔するぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbo3}{bk3}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6047}{w20}【Kyogo】{r}Mind if I butt in a sec?{w}{c}",
+   "tl": "Mind if I butt in a sec?"
   },
   {
    "id": "SC_S/41/80/7",
    "jp": "{xa30272}【桔梗】{r}おや？あんたたちは{l}何時{(}い　つ{)}ぞやの。{w}{c}",
-   "en": ""
+   "en": "{xa30272}【Kikyo】{r}Oh? If it isn't you two from the{r}other day.{w}{c}",
+   "tl": "Oh? If it isn't you two from the other day."
   },
   {
    "id": "SC_S/41/80/8",
    "jp": "【京梧】{r}へへへッ、また遭ったな。{r}桔梗―――だったよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh heh, we meet again. Kikyo—{r}right?{w}{c}",
+   "tl": "Heh heh, we meet again. Kikyo— right?"
   },
   {
    "id": "SC_S/41/80/9",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【桔梗】{r}ふふふ。{r}覚えておいてくれたのかい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Heh heh. So you remembered me.{w}{c}",
+   "tl": "Heh heh. So you remembered me."
   },
   {
    "id": "SC_S/41/80/10",
    "jp": "【桔梗】{r}随分と、妙な場所で遭うもんだねえ。{r}浅草寺にお参りにでも来たのかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}What an odd place to run into each{r}other. Come to pray at Sensoji?{w}{c}",
+   "tl": "What an odd place to run into each other. Come to pray at Sensoji?"
   },
   {
    "id": "SC_S/41/80/11",
    "jp": "【京梧】{r}いや、ちょいと{l}女{(}コレ{)}への{r}手土産を探しにな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Nah, just lookin' for a little gift{r}for a woman.{w}{c}",
+   "tl": "Nah, just lookin' for a little gift for a woman."
   },
   {
    "id": "SC_S/41/80/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あはは。そりゃ失礼したねえ。{r}まあ、いい男が二人で参拝もないやね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Ha ha. Well, pardon me. Two fine{r}fellas wouldn't come just to pray,{w}{c}【Kikyo】{r}would they?{w}{c}",
+   "tl": "Ha ha. Well, pardon me. Two fine fellas wouldn't come just to pray, would they?"
   },
   {
    "id": "SC_S/41/80/13",
    "jp": "【京梧】{r}女っていっても、{r}吉原の女なんだけどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Though by woman, I mean a woman in{r}the Yoshiwara.{w}{c}",
+   "tl": "Though by woman, I mean a woman in the Yoshiwara."
   },
   {
    "id": "SC_S/41/80/14",
    "jp": "【桔梗】{r}へえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}My, my.{w}{c}",
+   "tl": "My, my."
   },
   {
    "id": "SC_S/41/80/15",
    "jp": "【桔梗】{r}まあ、熱を上げ過ぎて、尻の毛まで{r}抜かれない様に気をつけるこったね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well, mind you don't get so smitten{r}she plucks you clean, down to the{w}{c}【Kikyo】{r}last hair.{w}{c}",
+   "tl": "Well, mind you don't get so smitten she plucks you clean, down to the last hair."
   },
   {
    "id": "SC_S/41/80/16",
@@ -2937,62 +3232,74 @@
   {
    "id": "SC_S/41/80/17",
    "jp": "【京梧】{r}そういや、ちょいと{r}聞きてェんだけどよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Say, there's somethin' I wanna ask{r}you.{w}{c}",
+   "tl": "Say, there's somethin' I wanna ask you."
   },
   {
    "id": "SC_S/41/80/18",
    "jp": "【京梧】{r}何か、吉原の女が喜びそうな{r}土産を知ってるかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Know any gift a Yoshiwara girl might{r}like?{w}{c}",
+   "tl": "Know any gift a Yoshiwara girl might like?"
   },
   {
    "id": "SC_S/41/80/19",
    "jp": "【桔梗】{r}・・・そうさねえ、女の好みって{r}いっても千差万別だからね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}...Let me see. A woman's tastes come{r}in a thousand kinds, you know.{w}{c}",
+   "tl": "...Let me see. A woman's tastes come in a thousand kinds, you know."
   },
   {
    "id": "SC_S/41/80/20",
    "jp": "【京梧】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_S/41/80/21",
    "jp": "【京梧】{r}まいったなァ。お葉ちゃんの{r}好み聞いておきゃ良かったぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Damn. Shoulda asked Oyo-chan what{r}she likes.{w}{c}",
+   "tl": "Damn. Shoulda asked Oyo-chan what she likes."
   },
   {
    "id": "SC_S/41/80/22",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}お葉・・・？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Oyo...?{w}{c}",
+   "tl": "Oyo...?"
   },
   {
    "id": "SC_S/41/80/23",
    "jp": "【京梧】{r}何だよ、{r}お葉ちゃん、知ってんのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's this, you know Oyo-chan?{w}{c}",
+   "tl": "What's this, you know Oyo-chan?"
   },
   {
    "id": "SC_S/41/80/24",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}あッ・・・いいや。この三味線の名が、{r}お葉っていうんでね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Ah... no. It's just that this{r}shamisen's name is Oyo.{w}{c}",
+   "tl": "Ah... no. It's just that this shamisen's name is Oyo."
   },
   {
    "id": "SC_S/41/80/25",
    "jp": "【京梧】{r}へェ。そいつは、{r}またまた奇遇だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh. Now that's another coincidence.{w}{c}",
+   "tl": "Huh. Now that's another coincidence."
   },
   {
    "id": "SC_S/41/80/26",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}だいぶ、古い三味線だけどね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}It's a pretty old shamisen, though.{w}{c}",
+   "tl": "It's a pretty old shamisen, though."
   },
   {
    "id": "SC_S/41/80/27",
    "jp": "【桔梗】{r}こうして、たまに触ってあげりゃ、{r}結構いい声を出すもんなんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But if you give it a little touch{r}now and then, it sings quite nicely.{w}{c}",
+   "tl": "But if you give it a little touch now and then, it sings quite nicely."
   },
   {
    "id": "SC_S/41/80/28",
    "jp": "【京梧】{r}へェ～、なるほどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh, I see.{w}{c}",
+   "tl": "Huh, I see."
   },
   {
    "id": "SC_S/41/80/29",
@@ -3003,17 +3310,20 @@
   {
    "id": "SC_S/41/80/30",
    "jp": "【桔梗】{r}女のあたしにはよく分からないんだが、{r}吉原ってのは、そんなにいいもんかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Being a woman, I wouldn't really{r}know... is the Yoshiwara such a fine{w}{c}【Kikyo】{r}place?{w}{c}",
+   "tl": "Being a woman, I wouldn't really know... is the Yoshiwara such a fine place?"
   },
   {
    "id": "SC_S/41/80/31",
    "jp": "【京梧】{r}おう、そりゃもう、何もかも{r}きらびやかで、華やかでよ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, you bet. Everything's so{r}dazzlin' and glamorous—{w}{c}",
+   "tl": "Oh, you bet. Everything's so dazzlin' and glamorous—"
   },
   {
    "id": "SC_S/41/80/32",
    "jp": "【桔梗】{r}まるで、この世の別世界・・・かい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Like a whole other world, right here{r}in this one... is that it?{w}{c}",
+   "tl": "Like a whole other world, right here in this one... is that it?"
   },
   {
    "id": "SC_S/41/80/33",
@@ -3024,12 +3334,14 @@
   {
    "id": "SC_S/41/80/34",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01803}【桔梗】{r}この世の辛い事も、苦しい事も、{r}汚いものも―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}All the pain of this world, all the{r}suffering, all the filth—{w}{c}",
+   "tl": "All the pain of this world, all the suffering, all the filth—"
   },
   {
    "id": "SC_S/41/80/35",
    "jp": "【桔梗】{r}あらゆる{l}柵{(}しがらみ{)}を{r}全て忘れられる・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}every tie that binds, you can forget{r}it all...{w}{c}",
+   "tl": "every tie that binds, you can forget it all..."
   },
   {
    "id": "SC_S/41/80/36",
@@ -3040,7 +3352,8 @@
   {
    "id": "SC_S/41/80/37",
    "jp": "【桔梗】{r}でも、あんたたちは{r}考えた事はあるかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But have you fellas ever thought{r}about it?{w}{c}",
+   "tl": "But have you fellas ever thought about it?"
   },
   {
    "id": "SC_S/41/80/38",
@@ -3050,7 +3363,8 @@
   {
    "id": "SC_S/41/81/0",
    "jp": "【桔梗】{r}どうして、そんな別世界が、この世に{r}あり続ける事ができるか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}How a whole other world like that{r}can go on existing in this one...{w}{c}",
+   "tl": "How a whole other world like that can go on existing in this one..."
   },
   {
    "id": "SC_S/41/81/1",
@@ -3066,7 +3380,8 @@
   {
    "id": "SC_S/41/82/1",
    "jp": "【桔梗】{r}あんたは、何も知らないんだね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You don't know a thing, do you.{w}{c}",
+   "tl": "You don't know a thing, do you."
   },
   {
    "id": "SC_S/41/82/2",
@@ -3082,12 +3397,14 @@
   {
    "id": "SC_S/41/83/1",
    "jp": "【桔梗】{r}あんたの知るそれが果たして本当の{r}吉原の姿かどうか―――{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Whether what you know is truly what{r}the Yoshiwara is—{w}{c}",
+   "tl": "Whether what you know is truly what the Yoshiwara is—"
   },
   {
    "id": "SC_S/41/83/2",
    "jp": "【桔梗】{r}あたしには、分からないけれどね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}that, I couldn't tell you.{w}{c}",
+   "tl": "that, I couldn't tell you."
   },
   {
    "id": "SC_S/41/83/3",
@@ -3103,7 +3420,8 @@
   {
    "id": "SC_S/41/84/1",
    "jp": "【桔梗】{r}知ってるってなら、いいさ。{r}なにもいう事はないよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}If you say you know, then fine. I've{r}nothing more to say.{w}{c}",
+   "tl": "If you say you know, then fine. I've nothing more to say."
   },
   {
    "id": "SC_S/41/84/2",
@@ -3119,12 +3437,14 @@
   {
    "id": "SC_S/41/85/1",
    "jp": "【桔梗】{r}あんたはなにも知らない。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You don't know a thing.{w}{c}",
+   "tl": "You don't know a thing."
   },
   {
    "id": "SC_S/41/85/2",
    "jp": "【桔梗】{r}もっとも、あんたのような男が、{r}知る必要はないのかもしれないね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Then again, maybe a man like you has{r}no need to know.{w}{c}",
+   "tl": "Then again, maybe a man like you has no need to know."
   },
   {
    "id": "SC_S/41/85/3",
@@ -3140,7 +3460,8 @@
   {
    "id": "SC_S/41/86/1",
    "jp": "【桔梗】{r}その怒りの内訳を、{r}あとで連れに教えてあげるといいさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You ought to explain to your friend{r}later what all that anger's about.{w}{c}",
+   "tl": "You ought to explain to your friend later what all that anger's about."
   },
   {
    "id": "SC_S/41/86/2",
@@ -3156,7 +3477,8 @@
   {
    "id": "SC_S/41/87/1",
    "jp": "【桔梗】{r}あんたのような男も、{r}たまにはいるんだって事だね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}So there are men like you once in a{r}while, too.{w}{c}",
+   "tl": "So there are men like you once in a while, too."
   },
   {
    "id": "SC_S/41/87/2",
@@ -3172,7 +3494,8 @@
   {
    "id": "SC_S/41/88/1",
    "jp": "【桔梗】{r}別世界の事には聞く耳もたない―――{r}都合のいい話だね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Deaf to anything about the other{r}world— how very convenient.{w}{c}",
+   "tl": "Deaf to anything about the other world— how very convenient."
   },
   {
    "id": "SC_S/41/88/2",
@@ -3182,12 +3505,14 @@
   {
    "id": "SC_S/41/89/0",
    "jp": "【桔梗】{r}分からない・・・？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You don't understand...?{w}{c}",
+   "tl": "You don't understand...?"
   },
   {
    "id": "SC_S/41/89/1",
    "jp": "【桔梗】{r}だったら、それこそあんたのとこの{r}《お葉》にでも訊いてみるといいよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Then why not ask that \"Oyo\" of{r}yours?{w}{c}",
+   "tl": "Then why not ask that \"Oyo\" of yours?"
   },
   {
    "id": "SC_S/41/89/2",
@@ -3203,7 +3528,8 @@
   {
    "id": "SC_S/41/90/1",
    "jp": "【桔梗】{r}吉原はあくまで別の世界、か・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}The Yoshiwara is just another world,{r}is it...{w}{c}",
+   "tl": "The Yoshiwara is just another world, is it..."
   },
   {
    "id": "SC_S/41/90/2",
@@ -3219,17 +3545,20 @@
   {
    "id": "SC_S/41/91/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}おっと、すまないね。{r}探し物の邪魔しちまって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Oh, sorry about that. Getting in the{r}way of your search.{w}{c}",
+   "tl": "Oh, sorry about that. Getting in the way of your search."
   },
   {
    "id": "SC_S/41/91/2",
    "jp": "【桔梗】{r}あたしもそろそろ行くよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I'll be going now too.{w}{c}",
+   "tl": "I'll be going now too."
   },
   {
    "id": "SC_S/41/91/3",
    "jp": "{xa30275}{mo3}{ef01x+000y+000w+000h+000s3co3}{w30}【京梧】{r}行っちまった。{w}{c}",
-   "en": ""
+   "en": "{xa30275}{mo3}{ef01x+000y+000w+000h+000s3co3}{w30}【Kyogo】{r}She's gone.{w}{c}",
+   "tl": "She's gone."
   },
   {
    "id": "SC_S/41/91/4",
@@ -3239,7 +3568,8 @@
   {
    "id": "SC_S/41/92/0",
    "jp": "{mi3}{mu33}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}さて―――っと、{r}どうしたもんかな。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu33}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Well now, what to do.{w}{c}",
+   "tl": "Well now, what to do."
   },
   {
    "id": "SC_S/41/92/1",
@@ -3250,47 +3580,56 @@
   {
    "id": "SC_S/41/92/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そうだ、{pr01}。{r}三味線に使う道具なんてどうだ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I know, {pr01}. How about{r}somethin' for playin' the shamisen?{w}{c}",
+   "tl": "I know, {pr01}. How about somethin' for playin' the shamisen?"
   },
   {
    "id": "SC_S/41/92/3",
    "jp": "【京梧】{r}三味線はお葉ちゃんにとっちゃ、{r}俺の刀みてェな{l}道具{(}モ　ン{)}だろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}To Oyo-chan, a shamisen's like what{r}my sword is to me, right?{w}{c}",
+   "tl": "To Oyo-chan, a shamisen's like what my sword is to me, right?"
   },
   {
    "id": "SC_S/41/92/4",
    "jp": "【京梧】{r}きっと喜ぶんじゃねェかな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I bet she'd be happy.{w}{c}",
+   "tl": "I bet she'd be happy."
   },
   {
    "id": "SC_S/41/92/5",
    "jp": "【京梧】{r}ええっと・・・、{r}おッ、あそこだあそこだッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Lemme see... Oh, over there, over{r}there!{w}{c}",
+   "tl": "Lemme see... Oh, over there, over there!"
   },
   {
    "id": "SC_S/41/92/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【三味線屋の男】{r}いらっしゃいッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shamisen Seller】{r}Welcome!!{w}{c}",
+   "tl": "Welcome!!"
   },
   {
    "id": "SC_S/41/92/7",
    "jp": "【京梧】{r}親父、三味線に使う道具とか{r}そういう類のもんを見してくれ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Old man, show me shamisen gear, that{r}sorta thing.{w}{c}",
+   "tl": "Old man, show me shamisen gear, that sorta thing."
   },
   {
    "id": "SC_S/41/92/8",
    "jp": "【三味線屋の男】{r}へいッ。{r}兄さん方が{l}弾{(}や{)}られるんで？{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Sure thing! You gents play, do you?{w}{c}",
+   "tl": "Sure thing! You gents play, do you?"
   },
   {
    "id": "SC_S/41/92/9",
    "jp": "【京梧】{r}いや、吉原の女への手土産にな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Nah, it's a gift for a girl in the{r}Yoshiwara.{w}{c}",
+   "tl": "Nah, it's a gift for a girl in the Yoshiwara."
   },
   {
    "id": "SC_S/41/92/10",
    "jp": "【三味線屋の男】{r}ははァ、そいつはいいですねェ。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Ah-ha, now that's a fine idea.{w}{c}",
+   "tl": "Ah-ha, now that's a fine idea."
   },
   {
    "id": "SC_S/41/92/11",
@@ -3300,57 +3639,69 @@
   {
    "id": "SC_S/41/93/0",
    "jp": "【京梧】{r}三味線か・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A shamisen, huh...{w}{c}",
+   "tl": "A shamisen, huh..."
   },
   {
    "id": "SC_S/41/93/1",
    "jp": "【京梧】{r}いわれてみりゃ、三味線は{r}お葉ちゃんの商売道具だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Come to think of it, the shamisen's{r}the tool of Oyo-chan's trade.{w}{c}",
+   "tl": "Come to think of it, the shamisen's the tool of Oyo-chan's trade."
   },
   {
    "id": "SC_S/41/93/2",
    "jp": "【京梧】{r}三味線を買うにゃ、軍資金が足りねェが{r}三味線の道具か何か見てみるか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I ain't got the funds for a whole{r}shamisen, but let's look at shamisen{w}{c}【Kyogo】{r}gear or somethin'.{w}{c}",
+   "tl": "I ain't got the funds for a whole shamisen, but let's look at shamisen gear or somethin'."
   },
   {
    "id": "SC_S/41/93/3",
    "jp": "【京梧】{r}よし、決めたッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right, decided!{w}{c}",
+   "tl": "All right, decided!"
   },
   {
    "id": "SC_S/41/93/4",
    "jp": "【京梧】{r}親父、ありがとよッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Thanks, old man!{w}{c}",
+   "tl": "Thanks, old man!"
   },
   {
    "id": "SC_S/41/93/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se111}{sbr1}{se50}{sbr2}{se112}{sbr3}{se203}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}浅草寺奥山―――裏手{focw30}【京梧】{r}ええっと・・・、{r}おッ、あそこだあそこだッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se111}{sbr1}{se50}{sbr2}{se112}{sbr3}{se203}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}Okuyama—Back Lanes{focw30}【Kyogo】{r}Lemme see... Oh, over there, over{r}there!{w}{c}",
+   "tl_cap": "Okuyama—Back Lanes",
+   "tl": "Lemme see... Oh, over there, over there!"
   },
   {
    "id": "SC_S/41/93/6",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu33}【三味線屋の男】{r}いらっしゃいッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu33}【Shamisen Seller】{r}Welcome!!{w}{c}",
+   "tl": "Welcome!!"
   },
   {
    "id": "SC_S/41/93/7",
    "jp": "【京梧】{r}おう、三味線に使う道具とか{r}そういう{l}類{(}たぐい{)}のもんを見してくれ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, show me shamisen gear, that{r}sorta thing.{w}{c}",
+   "tl": "Hey, show me shamisen gear, that sorta thing."
   },
   {
    "id": "SC_S/41/93/8",
    "jp": "【三味線屋の男】{r}へいッ。{r}兄さん方が{l}弾{(}や{)}られるんで？{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Sure thing! You gents play, do you?{w}{c}",
+   "tl": "Sure thing! You gents play, do you?"
   },
   {
    "id": "SC_S/41/93/9",
    "jp": "【京梧】{r}いや、吉原の女への手土産にな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Nah, it's a gift for a girl in the{r}Yoshiwara.{w}{c}",
+   "tl": "Nah, it's a gift for a girl in the Yoshiwara."
   },
   {
    "id": "SC_S/41/93/10",
    "jp": "【三味線屋の男】{r}ははァ、そいつはいいですねェ。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Ah-ha, now that's a fine idea.{w}{c}",
+   "tl": "Ah-ha, now that's a fine idea."
   },
   {
    "id": "SC_S/41/93/11",
@@ -3360,47 +3711,58 @@
   {
    "id": "SC_S/41/94/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}浅草海苔ねェ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Asakusa nori, huh...{w}{c}",
+   "tl": "Asakusa nori, huh..."
   },
   {
    "id": "SC_S/41/94/1",
    "jp": "【京梧】{r}まァ、どの道迷ってる足だ。{r}見るだけ見てみるとするか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, we're wanderin' anyway. Might{r}as well have a look.{w}{c}",
+   "tl": "Well, we're wanderin' anyway. Might as well have a look."
   },
   {
    "id": "SC_S/41/94/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}{xa30004}【京梧】{r}親父、ありがとよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}{xa30004}【Kyogo】{r}Thanks, old man!{w}{c}",
+   "tl": "Thanks, old man!"
   },
   {
    "id": "SC_S/41/94/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se004}{sbr3}{se005}{sbr3}{se203}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}浅草寺奥山―――裏手{focw30}【京梧】{r}ん・・・？{r}何だありゃ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{mo3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr0}{se004}{sbr3}{se005}{sbr3}{se203}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}Okuyama—Back Lanes{focw30}【Kyogo】{r}Hm...? What's that?{w}{c}",
+   "tl_cap": "Okuyama—Back Lanes",
+   "tl": "Hm...? What's that?"
   },
   {
    "id": "SC_S/41/94/4",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se002}{sbr2}{se023}{ef01x+000y+000w+000h+000s3bi3}{bg4167}{fi}見世物小屋前{focw20}【京梧】{r}なになに・・・{l}見世物{(}みせもの{)}{r}『{l}真珠{(}しんじゅ{)}の涙を流す{l}魚女{(}さかなおんな{)}』だァ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se002}{sbr2}{se023}{ef01x+000y+000w+000h+000s3bi3}{bg4167}{fi}Outside the Sideshow{focw20}【Kyogo】{r}What's this... a show of \"The{r}Fish-Woman Who Weeps Pearl Tears\"?{w}{c}",
+   "tl_cap": "Outside the Sideshow",
+   "tl": "What's this... a show of \"The Fish-Woman Who Weeps Pearl Tears\"?"
   },
   {
    "id": "SC_S/41/94/5",
    "jp": "【京梧】{r}{l}胡散{(}うさん{)}{l}臭{(}くせ{)}ェ事この上ねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Couldn't get any shadier than that.{w}{c}",
+   "tl": "Couldn't get any shadier than that."
   },
   {
    "id": "SC_S/41/94/6",
    "jp": "【京梧】{r}どうせ、魚の{l}被{(}かぶ{)}り物をした女でも{r}出て来んだろ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Bet it's just some woman wearin' a{r}fish costume.{w}{c}",
+   "tl": "Bet it's just some woman wearin' a fish costume."
   },
   {
    "id": "SC_S/41/94/7",
    "jp": "【京梧】{r}まったく、こんなのに{l}騙{(}だま{)}される{r}馬鹿の顔が見てェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Jeez, I'd love to see the face of{r}the sucker who falls for this.{w}{c}",
+   "tl": "Jeez, I'd love to see the face of the sucker who falls for this."
   },
   {
    "id": "SC_S/41/94/8",
    "jp": "{sbi0}{bk1}{w90}{sbo0}{bk1}【軽そうな若い男の声】{r}ハァハァハァ・・・、{r}まだ、{l}開{(}あ{)}いてねェのか。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w90}{sbo0}{bk1}【Flippant Young Man's Voice】{r}Huff, huff, huff... It ain't open{r}yet?{w}{c}",
+   "tl": "Huff, huff, huff... It ain't open yet?"
   },
   {
    "id": "SC_S/41/94/9",
@@ -3411,12 +3773,14 @@
   {
    "id": "SC_S/41/94/10",
    "jp": "{sbo3}{bk3}{mi0}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch06806}【与助】{r}死ぬ前に、一度で良いから、{r}魚女って奴を拝みてェと思ったのに。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{mi0}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch06806}【Yosuke】{r}And here I wanted to see a{r}fish-woman just once before I die.{w}{c}",
+   "tl": "And here I wanted to see a fish-woman just once before I die."
   },
   {
    "id": "SC_S/41/94/11",
    "jp": "【与助】{r}まったく・・・この世にゃ、人間の{r}見た事もねェ生き物がいるもんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Man... there sure are critters in{r}this world nobody's ever laid eyes{w}{c}【Yosuke】{r}on.{w}{c}",
+   "tl": "Man... there sure are critters in this world nobody's ever laid eyes on."
   },
   {
    "id": "SC_S/41/94/12",
@@ -3427,22 +3791,26 @@
   {
    "id": "SC_S/41/94/13",
    "jp": "【与助】{r}しかし、魚女ってのは、{r}どっちから産まれたんだろうな～？{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}But a fish-woman... which one d'ya{r}figure gave birth to her?{w}{c}",
+   "tl": "But a fish-woman... which one d'ya figure gave birth to her?"
   },
   {
    "id": "SC_S/41/94/14",
    "jp": "【与助】{r}人か魚か―――。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}A person or a fish—{w}{c}",
+   "tl": "A person or a fish—"
   },
   {
    "id": "SC_S/41/94/15",
    "jp": "【京梧】{r}おい・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey...{w}{c}",
+   "tl": "Hey..."
   },
   {
    "id": "SC_S/41/94/16",
    "jp": "【与助】{r}魚か人か―――。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}A fish or a person—{w}{c}",
+   "tl": "A fish or a person—"
   },
   {
    "id": "SC_S/41/94/17",
@@ -3453,17 +3821,20 @@
   {
    "id": "SC_S/41/94/18",
    "jp": "【与助】{r}もしくは、魚女からか・・・。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Or maybe another fish-woman...{w}{c}",
+   "tl": "Or maybe another fish-woman..."
   },
   {
    "id": "SC_S/41/94/19",
    "jp": "【京梧】{r}おいッ、与助ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, Yosuke!!{w}{c}",
+   "tl": "Hey, Yosuke!!"
   },
   {
    "id": "SC_S/41/94/20",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06802}【与助】{r}でも、魚女から産まれたって事は{r}その魚女を産んだ奴がいる訳で・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06802}【Yosuke】{r}But if she was born from a{r}fish-woman, then somebody had to{w}{c}【Yosuke】{r}birth that one...{w}{c}",
+   "tl": "But if she was born from a fish-woman, then somebody had to birth that one..."
   },
   {
    "id": "SC_S/41/94/21",
@@ -3479,17 +3850,20 @@
   {
    "id": "SC_S/41/95/1",
    "jp": "{w30}【与助】{r}くッ・・・痛ててて。{w}{c}",
-   "en": ""
+   "en": "{w30}【Yosuke】{r}Ngh... Ow ow ow.{w}{c}",
+   "tl": "Ngh... Ow ow ow."
   },
   {
    "id": "SC_S/41/95/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06801}【与助】{r}なッ、何しやがんでいッ！！{r}おいらを岡っ引と知っての{l}狼藉{(}ろうぜき{)}かッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06801}【Yosuke】{r}Wh-What's the big idea?! You know{r}you're assaultin' an okappiki?!{w}{c}",
+   "tl": "Wh-What's the big idea?! You know you're assaultin' an okappiki?!"
   },
   {
    "id": "SC_S/41/95/3",
    "jp": "【京梧】{r}あッ、お前、岡っ引だったっけ。{r}忘れてたぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, right, you're an okappiki. I{r}forgot.{w}{c}",
+   "tl": "Oh, right, you're an okappiki. I forgot."
   },
   {
    "id": "SC_S/41/95/4",
@@ -3510,12 +3884,14 @@
   {
    "id": "SC_S/41/97/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【与助】{r}あァァァァッ！！{r}お前らはァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【Yosuke】{r}Aaaaah!! It's you guuuys!!{w}{c}",
+   "tl": "Aaaaah!! It's you guuuys!!"
   },
   {
    "id": "SC_S/41/97/1",
    "jp": "【京梧】{r}やかましいッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Pipe down.{w}{c}",
+   "tl": "Pipe down."
   },
   {
    "id": "SC_S/41/97/2",
@@ -3526,27 +3902,32 @@
   {
    "id": "SC_S/41/97/3",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}でけェ声出しやがって。{w}{c}",
-   "en": ""
+   "en": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Yellin' your head off like that.{w}{c}",
+   "tl": "Yellin' your head off like that."
   },
   {
    "id": "SC_S/41/97/4",
    "jp": "【与助】{r}ううッ・・・痛い・・・。{r}しッ、尻が・・・。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Ugh... it hurts... M-My butt...{w}{c}",
+   "tl": "Ugh... it hurts... M-My butt..."
   },
   {
    "id": "SC_S/41/97/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}大袈裟な野郎だな。{r}何だよ、今日はひとりか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What a drama queen. So, you on your{r}own today?{w}{c}",
+   "tl": "What a drama queen. So, you on your own today?"
   },
   {
    "id": "SC_S/41/97/6",
    "jp": "【与助】{r}おッ、親分は、吉原で仏が{r}上がったんで、その事件を―――{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Th-The boss is on a case, a body{r}turned up in the Yoshiwara—{w}{c}",
+   "tl": "Th-The boss is on a case, a body turned up in the Yoshiwara—"
   },
   {
    "id": "SC_S/41/97/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch06801}【与助】{r}って、何でお前らに、そんな事を{r}教えなきゃならねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch06801}【Yosuke】{r}Hey, wait, why am I tellin' you guys{r}any of this?!{w}{c}",
+   "tl": "Hey, wait, why am I tellin' you guys any of this?!"
   },
   {
    "id": "SC_S/41/97/8",
@@ -3556,12 +3937,14 @@
   {
    "id": "SC_S/41/98/0",
    "jp": "【与助】{r}何でェ、その気味の悪ィ顔は？{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}What's with that creepy look?{w}{c}",
+   "tl": "What's with that creepy look?"
   },
   {
    "id": "SC_S/41/98/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【与助】{r}ま、まさか親分を追っかけしよう{r}ってんじゃねェだろうなッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【Yosuke】{r}D-Don't tell me you're thinkin' of{r}tailin' the boss?!{w}{c}",
+   "tl": "D-Don't tell me you're thinkin' of tailin' the boss?!"
   },
   {
    "id": "SC_S/41/98/2",
@@ -3571,7 +3954,8 @@
   {
    "id": "SC_S/41/99/0",
    "jp": "【与助】{r}嬉しそうな顔しやがって。{r}親分を邪魔したら承知しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Lookin' all pleased with yourself.{r}Get in the boss's way and you'll be{w}{c}【Yosuke】{r}sorry!{w}{c}",
+   "tl": "Lookin' all pleased with yourself. Get in the boss's way and you'll be sorry!"
   },
   {
    "id": "SC_S/41/99/1",
@@ -3581,7 +3965,8 @@
   {
    "id": "SC_S/41/100/0",
    "jp": "【与助】{r}嬉しそうな顔しやがって。{r}親分を邪魔したら承知しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Lookin' all pleased with yourself.{r}Get in the boss's way and you'll be{w}{c}【Yosuke】{r}sorry!{w}{c}",
+   "tl": "Lookin' all pleased with yourself. Get in the boss's way and you'll be sorry!"
   },
   {
    "id": "SC_S/41/100/1",
@@ -3591,7 +3976,8 @@
   {
    "id": "SC_S/41/101/0",
    "jp": "【与助】{r}嬉しそうな顔しやがって。{r}親分を邪魔したら承知しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Lookin' all pleased with yourself.{r}Get in the boss's way and you'll be{w}{c}【Yosuke】{r}sorry!{w}{c}",
+   "tl": "Lookin' all pleased with yourself. Get in the boss's way and you'll be sorry!"
   },
   {
    "id": "SC_S/41/101/1",
@@ -3601,17 +3987,20 @@
   {
    "id": "SC_S/41/102/0",
    "jp": "【与助】{r}俺がお前に報告すんのが、{r}当然だとでもいうのかよッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}You sayin' I oughta report to you,{r}like it's a given?!{w}{c}",
+   "tl": "You sayin' I oughta report to you, like it's a given?!"
   },
   {
    "id": "SC_S/41/102/1",
    "jp": "【与助】{r}例えお前がどういう肩書きでも、{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}I don't care what kinda title you{r}got,{w}{c}",
+   "tl": "I don't care what kinda title you got,"
   },
   {
    "id": "SC_S/41/102/2",
    "jp": "【与助】{r}俺は媚びへつらったりは{r}しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}I ain't gonna go suckin' up to you!{w}{c}",
+   "tl": "I ain't gonna go suckin' up to you!"
   },
   {
    "id": "SC_S/41/102/3",
@@ -3621,17 +4010,20 @@
   {
    "id": "SC_S/41/103/0",
    "jp": "【与助】{r}何でェ、親分がいねェのが{r}そんなに残念かよ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}What, you that sad the boss ain't{r}here?{w}{c}",
+   "tl": "What, you that sad the boss ain't here?"
   },
   {
    "id": "SC_S/41/103/1",
    "jp": "【与助】{r}吉原まで追っかけして、{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}If you go tailin' him all the way to{r}the Yoshiwara,{w}{c}",
+   "tl": "If you go tailin' him all the way to the Yoshiwara,"
   },
   {
    "id": "SC_S/41/103/2",
    "jp": "【与助】{r}親分の邪魔なんてしやがったら{r}承知しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}and get in the boss's way, you'll be{r}sorry!{w}{c}",
+   "tl": "and get in the boss's way, you'll be sorry!"
   },
   {
    "id": "SC_S/41/103/3",
@@ -3641,17 +4033,20 @@
   {
    "id": "SC_S/41/104/0",
    "jp": "【与助】{r}俺がお前に報告すんのが、{r}当然だとでもいうのかよッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}You sayin' I oughta report to you,{r}like it's a given?!{w}{c}",
+   "tl": "You sayin' I oughta report to you, like it's a given?!"
   },
   {
    "id": "SC_S/41/104/1",
    "jp": "【与助】{r}例えお前がどういう肩書きでも、{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}I don't care what kinda title you{r}got,{w}{c}",
+   "tl": "I don't care what kinda title you got,"
   },
   {
    "id": "SC_S/41/104/2",
    "jp": "【与助】{r}俺は媚びへつらったりは{r}しねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}I ain't gonna go suckin' up to you!{w}{c}",
+   "tl": "I ain't gonna go suckin' up to you!"
   },
   {
    "id": "SC_S/41/104/3",
@@ -3661,17 +4056,20 @@
   {
    "id": "SC_S/41/105/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【与助】{r}お、俺のせいにしようってのかよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06805}【Yosuke】{r}Y-You tryin' to pin it on me?!{w}{c}",
+   "tl": "Y-You tryin' to pin it on me?!"
   },
   {
    "id": "SC_S/41/105/1",
    "jp": "【与助】{r}いっとくが、{r}それで親分に怒られても、{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Lemme tell ya, even if the boss{r}chews you out for it,{w}{c}",
+   "tl": "Lemme tell ya, even if the boss chews you out for it,"
   },
   {
    "id": "SC_S/41/105/2",
    "jp": "【与助】{r}俺のせいじゃねェからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}it ain't my fault!{w}{c}",
+   "tl": "it ain't my fault!"
   },
   {
    "id": "SC_S/41/105/3",
@@ -3681,7 +4079,8 @@
   {
    "id": "SC_S/41/106/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【与助】{r}ま、聞いてなかったなら{r}いいけどよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Yosuke】{r}W-Well, if you weren't listenin',{r}that's fine, I guess...{w}{c}",
+   "tl": "W-Well, if you weren't listenin', that's fine, I guess..."
   },
   {
    "id": "SC_S/41/106/1",
@@ -3691,17 +4090,20 @@
   {
    "id": "SC_S/41/107/0",
    "jp": "【京梧】{r}勝手にお前が{r}喋ってんだろうが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're the one blabbin' on your{r}own...{w}{c}",
+   "tl": "You're the one blabbin' on your own..."
   },
   {
    "id": "SC_S/41/107/1",
    "jp": "【与助】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/107/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch06803}【与助】{r}くッ・・・、{r}お前らなんて嫌いだァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch06803}【Yosuke】{r}Ngh... I hate you guuuys!!{w}{c}",
+   "tl": "Ngh... I hate you guuuys!!"
   },
   {
    "id": "SC_S/41/107/3",
@@ -3718,112 +4120,134 @@
   {
    "id": "SC_S/41/107/5",
    "jp": "{mi3}{mu7}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}・・・おっと、{r}やべェやべェ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu7}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}...Whoops, that's no good.{w}{c}",
+   "tl": "...Whoops, that's no good."
   },
   {
    "id": "SC_S/41/107/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}んな事してる場合じゃねェんだ。{r}海苔を売ってる店は―――っと。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Ain't got time for this. Now, a shop{r}sellin' nori—{w}{c}",
+   "tl": "Ain't got time for this. Now, a shop sellin' nori—"
   },
   {
    "id": "SC_S/41/107/7",
    "jp": "【京梧】{r}おッ、あそこじゃねェか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, ain't that it over there?{w}{c}",
+   "tl": "Oh, ain't that it over there?"
   },
   {
    "id": "SC_S/41/107/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr2}{se006}{ef01x+000y+000w+000h+000s3bi3}{bg4385}【親父】{r}さァ、らっしゃい、らっしゃい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr2}{se006}{ef01x+000y+000w+000h+000s3bi3}{bg4385}【Old Man】{r}Come on in, come on in.{w}{c}",
+   "tl": "Come on in, come on in."
   },
   {
    "id": "SC_S/41/107/9",
    "jp": "【京梧】{r}親父、コイツは有名な{r}浅草海苔って奴かい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Old man, is this that famous Asakusa{r}nori?{w}{c}",
+   "tl": "Old man, is this that famous Asakusa nori?"
   },
   {
    "id": "SC_S/41/107/10",
    "jp": "【海苔屋の親父】{r}左様で。{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}That it is.{w}{c}",
+   "tl": "That it is."
   },
   {
    "id": "SC_S/41/107/11",
    "jp": "【海苔屋の親父】{r}海苔は海苔でも、{r}うちは日本橋の名店―――{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}Nori's nori, but ours comes from the{r}master of a famous Nihonbashi shop—{w}{c}",
+   "tl": "Nori's nori, but ours comes from the master of a famous Nihonbashi shop—"
   },
   {
    "id": "SC_S/41/107/12",
    "jp": "【海苔屋の親父】{r}{l}山本海苔店{(}やまもとのりてん{)}の御主人から{r}頂いた{l}傷海苔{(}きずのり{)}でさ。{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}the Yamamoto Nori Shop. Blemished{r}sheets he passed on to us, see.{w}{c}",
+   "tl": "the Yamamoto Nori Shop. Blemished sheets he passed on to us, see."
   },
   {
    "id": "SC_S/41/107/13",
    "jp": "【海苔屋の親父】{r}傷海苔といえど、{r}風味や味は最高ですよ。{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}Blemished they may be, but the{r}flavor's the finest.{w}{c}",
+   "tl": "Blemished they may be, but the flavor's the finest."
   },
   {
    "id": "SC_S/41/107/14",
    "jp": "【京梧】{r}なるほど、いい匂いがすらァな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I see, it sure smells good.{w}{c}",
+   "tl": "I see, it sure smells good."
   },
   {
    "id": "SC_S/41/107/15",
    "jp": "【京梧】{r}こいつを炭火で{l}炙{(}あぶ{)}って朝飯にすりゃ、{r}お葉ちゃんもきっと元気が出るぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Toast this over charcoal for{r}breakfast, and Oyo-chan's sure to{w}{c}【Kyogo】{r}perk up.{w}{c}",
+   "tl": "Toast this over charcoal for breakfast, and Oyo-chan's sure to perk up."
   },
   {
    "id": "SC_S/41/107/16",
    "jp": "【海苔屋の親父】{r}そりゃ、海苔は健康の元ってね。{r}どれ、包みましょうか。{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}Well, they do say nori's the root of{r}good health. Shall I wrap it up?{w}{c}",
+   "tl": "Well, they do say nori's the root of good health. Shall I wrap it up?"
   },
   {
    "id": "SC_S/41/107/17",
    "jp": "【京梧】{r}あァ、頼むぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, please.{w}{c}",
+   "tl": "Yeah, please."
   },
   {
    "id": "SC_S/41/107/18",
    "jp": "【京梧】{r}吉原に持ってっても恥ずかしくねェ{r}{l}粋{(}いき{)}な包みにしてくんな―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Make it a classy wrappin', the kind{r}I won't be ashamed to take to the{w}{c}【Kyogo】{r}Yoshiwara—{w}{c}",
+   "tl": "Make it a classy wrappin', the kind I won't be ashamed to take to the Yoshiwara—"
   },
   {
    "id": "SC_S/41/107/19",
    "jp": "【海苔屋の親父】{r}へい、かしこまりました。{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}Yes, sir, right away.{w}{c}",
+   "tl": "Yes, sir, right away."
   },
   {
    "id": "SC_S/41/107/20",
    "jp": "{mo1}{sbi0}{bk3}{w80}{sbo0}{bk3}{sbi3}{bk3}{xa30744}【男たちの声】{r}いたぞッ、あの野郎だッ！！{r}ウチの海苔を盗みやがった奴だ！！{w}{c}",
-   "en": ""
+   "en": "{mo1}{sbi0}{bk3}{w80}{sbo0}{bk3}{sbi3}{bk3}{xa30744}【Men's Voices】{r}There he is, that bastard!! He's the{r}one who stole our nori!!{w}{c}",
+   "tl": "There he is, that bastard!! He's the one who stole our nori!!"
   },
   {
    "id": "SC_S/41/107/21",
    "jp": "【海苔屋の親父】{r}――――――ッ！？{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}—?!{w}{c}",
+   "tl": "—?!"
   },
   {
    "id": "SC_S/41/107/22",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ん？何だ、あいつらは？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Hm? Who're those guys?{w}{c}",
+   "tl": "Hm? Who're those guys?"
   },
   {
    "id": "SC_S/41/107/23",
    "jp": "【男たちの声】{r}こっちだッ！！{w}{c}",
-   "en": ""
+   "en": "【Men's Voices】{r}Over here!!{w}{c}",
+   "tl": "Over here!!"
   },
   {
    "id": "SC_S/41/107/24",
    "jp": "【海苔屋の親父】{r}こりゃいかん！！{r}おッ、おさらばッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Nori Seller】{r}This is bad!! F-Farewell—!!{w}{c}",
+   "tl": "This is bad!! F-Farewell—!!"
   },
   {
    "id": "SC_S/41/107/25",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}あッ、おい―――、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Ah, hey—{w}{c}",
+   "tl": "Ah, hey—"
   },
   {
    "id": "SC_S/41/107/26",
    "jp": "【男たち】{r}待てェェ、この{l}盗人{(}ぬすっと{)}がッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Men】{r}Get back here, you thief—!!{w}{c}",
+   "tl": "Get back here, you thief—!!"
   },
   {
    "id": "SC_S/41/107/27",
@@ -3834,12 +4258,14 @@
   {
    "id": "SC_S/41/107/28",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}怪しい見世物小屋に盗人の店―――、{r}大丈夫なのかよ、{l}奥山{(}こ　こ{)}は・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A shady sideshow, a thief's stall—{r}is Okuyama gonna be all right...{w}{c}",
+   "tl": "A shady sideshow, a thief's stall— is Okuyama gonna be all right..."
   },
   {
    "id": "SC_S/41/107/29",
    "jp": "【高い男の声】{r}もしもし、そこの兄さん。{w}{c}",
-   "en": ""
+   "en": "【High-Pitched Man's Voice】{r}Pardon me, you there, mister.{w}{c}",
+   "tl": "Pardon me, you there, mister."
   },
   {
    "id": "SC_S/41/107/30",
@@ -3850,52 +4276,62 @@
   {
    "id": "SC_S/41/107/31",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu33}【色白の男】{r}お兄さん方、{r}吉原へのお土産を探してるんで？{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu33}【Pale Man】{r}You gentlemen are looking for a gift{r}for the Yoshiwara?{w}{c}",
+   "tl": "You gentlemen are looking for a gift for the Yoshiwara?"
   },
   {
    "id": "SC_S/41/107/32",
    "jp": "【京梧】{r}あッ、あァ、{r}まァな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ah, uh, somethin' like that.{w}{c}",
+   "tl": "Ah, uh, somethin' like that."
   },
   {
    "id": "SC_S/41/107/33",
    "jp": "【色白の男】{r}だったら、{r}三味線なんてのはいかがですかね。{w}{c}",
-   "en": ""
+   "en": "【Pale Man】{r}Then how about a shamisen?{w}{c}",
+   "tl": "Then how about a shamisen?"
   },
   {
    "id": "SC_S/41/107/34",
    "jp": "【色白の男】{r}吉原の女で三味線を{l}弾{(}や{)}らない女は{r}いないっていいますしね。{w}{c}",
-   "en": ""
+   "en": "【Pale Man】{r}They do say there's no woman in the{r}Yoshiwara who doesn't play the{w}{c}【Pale Man】{r}shamisen.{w}{c}",
+   "tl": "They do say there's no woman in the Yoshiwara who doesn't play the shamisen."
   },
   {
    "id": "SC_S/41/107/35",
    "jp": "【色白の男】{r}きっと喜ばれると思いますよ。{w}{c}",
-   "en": ""
+   "en": "【Pale Man】{r}I'm sure she'd be delighted.{w}{c}",
+   "tl": "I'm sure she'd be delighted."
   },
   {
    "id": "SC_S/41/107/36",
    "jp": "【京梧】{r}三味線？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A shamisen?{w}{c}",
+   "tl": "A shamisen?"
   },
   {
    "id": "SC_S/41/107/37",
    "jp": "【色白の男】{r}あッ、失礼しやした。あたしは、{r}三味線屋をやってる者でしてね。{w}{c}",
-   "en": ""
+   "en": "【Pale Man】{r}Ah, forgive me. I run a shamisen{r}shop, you see.{w}{c}",
+   "tl": "Ah, forgive me. I run a shamisen shop, you see."
   },
   {
    "id": "SC_S/41/107/38",
    "jp": "【三味線屋の男】{r}で、如何ですかね？{r}三味線なんて。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}So, what do you say? A shamisen?{w}{c}",
+   "tl": "So, what do you say? A shamisen?"
   },
   {
    "id": "SC_S/41/107/39",
    "jp": "【京梧】{r}そういや、お葉ちゃんも三味線を{r}弾いてくれたな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Come to think of it, Oyo-chan played{r}the shamisen for us too...{w}{c}",
+   "tl": "Come to think of it, Oyo-chan played the shamisen for us too..."
   },
   {
    "id": "SC_S/41/107/40",
    "jp": "【三味線屋の男】{r}そうでしょ、そうでしょ。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}There, you see, you see.{w}{c}",
+   "tl": "There, you see, you see."
   },
   {
    "id": "SC_S/41/107/41",
@@ -3905,37 +4341,44 @@
   {
    "id": "SC_S/41/108/0",
    "jp": "【三味線屋の男】{r}遊女には、こっちもそれなりの粋で{r}返さないと釣り合いがとれませんから。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}With a courtesan, you have to answer{r}her style with some style of your{w}{c}【Shamisen Seller】{r}own.{w}{c}",
+   "tl": "With a courtesan, you have to answer her style with some style of your own."
   },
   {
    "id": "SC_S/41/108/1",
    "jp": "【京梧】{r}三味線を買う程の金は持ってねェが{r}何か粋な土産ってのはあるかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I ain't got enough for a shamisen,{r}but got any classy gift?{w}{c}",
+   "tl": "I ain't got enough for a shamisen, but got any classy gift?"
   },
   {
    "id": "SC_S/41/108/2",
    "jp": "【三味線屋の男】{r}そうですねェ。それじゃ、{r}三味線の弦なんてのは如何ですか？{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Let me see. Well then, how about{r}shamisen strings?{w}{c}",
+   "tl": "Let me see. Well then, how about shamisen strings?"
   },
   {
    "id": "SC_S/41/108/3",
    "jp": "【三味線屋の男】{r}『まだ、君の三味線の弦が{r}　切れていなくて安心したよ。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}'I'm relieved to find your{r}shamisen's strings have yet to{w}{c}【Shamisen Seller】{r}break.{w}{c}",
+   "tl": "'I'm relieved to find your shamisen's strings have yet to break."
   },
   {
    "id": "SC_S/41/108/4",
    "jp": "【三味線屋の男】{r}　もし、君と僕とを繋ぐその弦が{r}　切れてしまったら・・・。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}If the strings that bind you and me{r}should ever break...{w}{c}",
+   "tl": "If the strings that bind you and me should ever break..."
   },
   {
    "id": "SC_S/41/108/5",
    "jp": "【三味線屋の男】{r}　そう思い、代わりの弦を{r}　こうやって買って来たのさ』{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}With that thought, I bought these{r}spare strings for you.'{w}{c}",
+   "tl": "With that thought, I bought these spare strings for you.'"
   },
   {
    "id": "SC_S/41/108/6",
    "jp": "【三味線屋の男】{r}―――ってね。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}—and so on.{w}{c}",
+   "tl": "—and so on."
   },
   {
    "id": "SC_S/41/108/7",
@@ -3945,12 +4388,14 @@
   {
    "id": "SC_S/41/109/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}なるほどな。{r}上手い文句だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I see. That's a smooth line.{w}{c}",
+   "tl": "I see. That's a smooth line."
   },
   {
    "id": "SC_S/41/109/1",
    "jp": "【京梧】{r}なァ、{pr01}。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right, {pr01}?{w}{c}",
+   "tl": "Right, {pr01}?"
   },
   {
    "id": "SC_S/41/109/2",
@@ -3960,7 +4405,8 @@
   {
    "id": "SC_S/41/110/0",
    "jp": "【京梧】{r}きっと、お葉ちゃんも{r}グッとくるに違いねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I bet it'll get Oyo-chan right in{r}the heart.{w}{c}",
+   "tl": "I bet it'll get Oyo-chan right in the heart."
   },
   {
    "id": "SC_S/41/110/1",
@@ -3970,7 +4416,8 @@
   {
    "id": "SC_S/41/111/0",
    "jp": "【京梧】{r}お前も気に入ったかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You like it too, huh?{w}{c}",
+   "tl": "You like it too, huh?"
   },
   {
    "id": "SC_S/41/111/1",
@@ -3980,7 +4427,8 @@
   {
    "id": "SC_S/41/112/0",
    "jp": "【京梧】{r}お前も気に入ったかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You like it too, huh?{w}{c}",
+   "tl": "You like it too, huh?"
   },
   {
    "id": "SC_S/41/112/1",
@@ -3990,7 +4438,8 @@
   {
    "id": "SC_S/41/113/0",
    "jp": "【京梧】{r}はははッ。{r}お前も気に入ったかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ha ha ha! You like it too, huh?{w}{c}",
+   "tl": "Ha ha ha! You like it too, huh?"
   },
   {
    "id": "SC_S/41/113/1",
@@ -4000,12 +4449,14 @@
   {
    "id": "SC_S/41/114/0",
    "jp": "【京梧】{r}気に入らねェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You don't like it?{w}{c}",
+   "tl": "You don't like it?"
   },
   {
    "id": "SC_S/41/114/1",
    "jp": "【京梧】{r}ちょいと{l}気障{(}き　ざ{)}な気もするが{r}俺は嫌いじゃないぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}It's a little on the slick side, but{r}I don't mind it.{w}{c}",
+   "tl": "It's a little on the slick side, but I don't mind it."
   },
   {
    "id": "SC_S/41/114/2",
@@ -4015,12 +4466,14 @@
   {
    "id": "SC_S/41/115/0",
    "jp": "【京梧】{r}気に入らねェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You don't like it?{w}{c}",
+   "tl": "You don't like it?"
   },
   {
    "id": "SC_S/41/115/1",
    "jp": "【京梧】{r}ちょいと{l}気障{(}き　ざ{)}な気もするが{r}俺は嫌いじゃないぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}It's a little on the slick side, but{r}I don't mind it.{w}{c}",
+   "tl": "It's a little on the slick side, but I don't mind it."
   },
   {
    "id": "SC_S/41/115/2",
@@ -4030,12 +4483,14 @@
   {
    "id": "SC_S/41/116/0",
    "jp": "【京梧】{r}気に入らねェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You don't like it?{w}{c}",
+   "tl": "You don't like it?"
   },
   {
    "id": "SC_S/41/116/1",
    "jp": "【京梧】{r}ちょいと{l}気障{(}き　ざ{)}な気もするが{r}俺は嫌いじゃないぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}It's a little on the slick side, but{r}I don't mind it.{w}{c}",
+   "tl": "It's a little on the slick side, but I don't mind it."
   },
   {
    "id": "SC_S/41/116/2",
@@ -4045,12 +4500,14 @@
   {
    "id": "SC_S/41/117/0",
    "jp": "【京梧】{r}まァ、粋か{l}野暮{(}や　ぼ{)}か何てのは、{r}人それぞれ感じ方が違うモンだからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, stylish or tacky, everybody{r}feels it different.{w}{c}",
+   "tl": "Well, stylish or tacky, everybody feels it different."
   },
   {
    "id": "SC_S/41/117/1",
    "jp": "【京梧】{r}ちなみに俺は、嫌いじゃないぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}For the record, I don't mind it.{w}{c}",
+   "tl": "For the record, I don't mind it."
   },
   {
    "id": "SC_S/41/117/2",
@@ -4060,12 +4517,14 @@
   {
    "id": "SC_S/41/118/0",
    "jp": "【京梧】{r}気に入らねェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You don't like it?{w}{c}",
+   "tl": "You don't like it?"
   },
   {
    "id": "SC_S/41/118/1",
    "jp": "【京梧】{r}ちょいと{l}気障{(}き　ざ{)}な気もするが{r}俺は嫌いじゃないぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}It's a little on the slick side, but{r}I don't mind it.{w}{c}",
+   "tl": "It's a little on the slick side, but I don't mind it."
   },
   {
    "id": "SC_S/41/118/2",
@@ -4075,57 +4534,69 @@
   {
    "id": "SC_S/41/119/0",
    "jp": "【三味線屋の男】{r}お決まりですか？{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Have you decided?{w}{c}",
+   "tl": "Have you decided?"
   },
   {
    "id": "SC_S/41/119/1",
    "jp": "【京梧】{r}そうだな、このまま迷ってても{r}{l}埒{(}らち{)}が明かねェしな。貰ってくぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, dawdlin' won't get us nowhere.{r}I'll take 'em.{w}{c}",
+   "tl": "Yeah, dawdlin' won't get us nowhere. I'll take 'em."
   },
   {
    "id": "SC_S/41/119/2",
    "jp": "【三味線屋の男】{r}へいッ、かしこまりました。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Yes, sir, right away.{w}{c}",
+   "tl": "Yes, sir, right away."
   },
   {
    "id": "SC_S/41/119/3",
    "jp": "【三味線屋の男】{r}弦は、弾けば弾く程、擦り減るもの。{r}幾らあっても邪魔にはなりませんしね。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Strings wear down the more you play.{r}You can never have too many.{w}{c}",
+   "tl": "Strings wear down the more you play. You can never have too many."
   },
   {
    "id": "SC_S/41/119/4",
    "jp": "【三味線屋の男】{r}では、八十文で。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}That'll be eighty mon.{w}{c}",
+   "tl": "That'll be eighty mon."
   },
   {
    "id": "SC_S/41/119/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}ほらよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Here ya go.{w}{c}",
+   "tl": "Here ya go."
   },
   {
    "id": "SC_S/41/119/6",
    "jp": "【三味線屋の男】{r}毎度ありッ―――。{w}{c}",
-   "en": ""
+   "en": "【Shamisen Seller】{r}Thank you kindly—{w}{c}",
+   "tl": "Thank you kindly—"
   },
   {
    "id": "SC_S/41/119/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}へへへッ、土産も買ったし。{r}早いとこお葉ちゃんに逢いに行こうぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Heh heh, gift's bought. Let's hurry{r}and go see Oyo-chan.{w}{c}",
+   "tl": "Heh heh, gift's bought. Let's hurry and go see Oyo-chan."
   },
   {
    "id": "SC_S/41/119/8",
    "jp": "【京梧】{r}いざ出陣ッ、華の吉原へッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Off to battle, to the glamorous{r}Yoshiwara!!{w}{c}",
+   "tl": "Off to battle, to the glamorous Yoshiwara!!"
   },
   {
    "id": "SC_S/41/119/9",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se1}{sbr1}{se004}{sbr2}{se23}{sbr3}{se203}{fx}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bi5}{bg0031}{w20}{fi}吉原―――昼九ツ半刻{focw40}【京梧】{r}流石の吉原も、{r}昼は、{l}長閑{(}のどか{)}なもんだ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se1}{sbr1}{se004}{sbr2}{se23}{sbr3}{se203}{fx}{mi3}{mu50}{ef01x+000y+000w+000h+000s3bi5}{bg0031}{w20}{fi}Yoshiwara—1 p.m.{focw40}【Kyogo】{r}Even the Yoshiwara's pretty sleepy{r}by day.{w}{c}",
+   "tl_cap": "Yoshiwara—1 p.m.",
+   "tl": "Even the Yoshiwara's pretty sleepy by day."
   },
   {
    "id": "SC_S/41/119/10",
    "jp": "【京梧】{r}吉原に通う男連中も、今{l}時分{(}じぶん{)}は{r}{l}貢{(}みつ{)}ぐ金を稼がにゃなんねェって事か。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Guess the fellas who visit gotta be{r}out earnin' the money to spend this{w}{c}【Kyogo】{r}time of day.{w}{c}",
+   "tl": "Guess the fellas who visit gotta be out earnin' the money to spend this time of day."
   },
   {
    "id": "SC_S/41/119/11",
@@ -4135,12 +4606,14 @@
   {
    "id": "SC_S/41/120/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}逢わなきゃ目当ての遊女に{l}袖{(}そで{)}にされ、{r}逢うためにゃ、{l}先立{(}さきだ{)}つもんが必要で、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Don't visit, and your courtesan{r}gives you the cold shoulder. To{w}{c}【Kyogo】{r}visit, you need cash.{w}{c}",
+   "tl": "Don't visit, and your courtesan gives you the cold shoulder. To visit, you need cash."
   },
   {
    "id": "SC_S/41/120/1",
    "jp": "【京梧】{r}いや、実際、{r}男ってのも、つれェよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, it's tough bein' a man,{r}really.{w}{c}",
+   "tl": "Yeah, it's tough bein' a man, really."
   },
   {
    "id": "SC_S/41/120/2",
@@ -4150,12 +4623,14 @@
   {
    "id": "SC_S/41/121/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}ひとえに女への愛って訳か。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}All for the love of a woman, huh.{w}{c}",
+   "tl": "All for the love of a woman, huh."
   },
   {
    "id": "SC_S/41/121/1",
    "jp": "【京梧】{r}哀しいねェ、男の{l}性{(}さが{)}ってのはよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sad thing, a man's nature.{w}{c}",
+   "tl": "Sad thing, a man's nature."
   },
   {
    "id": "SC_S/41/121/2",
@@ -4165,22 +4640,26 @@
   {
    "id": "SC_S/41/122/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}まァ、ここにこうしている{r}俺たちも人のこたいえねェがな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Well, bein' here like this, we ain't{r}ones to talk.{w}{c}",
+   "tl": "Well, bein' here like this, we ain't ones to talk."
   },
   {
    "id": "SC_S/41/122/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}他に、こんな時分に吉原へ来る奴ァ、{r}暇を持て余した侍くらいなもんよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}The only others who come to the{r}Yoshiwara this time of day are{w}{c}【Kyogo】{r}samurai with time to kill.{w}{c}",
+   "tl": "The only others who come to the Yoshiwara this time of day are samurai with time to kill."
   },
   {
    "id": "SC_S/41/122/2",
    "jp": "【京梧】{r}だが、{r}奴らは粋で昼に来てんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But they ain't comin' by day 'cause{r}it's stylish.{w}{c}",
+   "tl": "But they ain't comin' by day 'cause it's stylish."
   },
   {
    "id": "SC_S/41/122/3",
    "jp": "【京梧】{r}主人持ちで遅く帰ると{l}叱{(}しか{)}られちまうから{r}仕方なく昼遊び―――ってなもんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Their masters scold 'em if they're{r}home late, so they settle for{w}{c}【Kyogo】{r}daytime fun.{w}{c}",
+   "tl": "Their masters scold 'em if they're home late, so they settle for daytime fun."
   },
   {
    "id": "SC_S/41/122/4",
@@ -4190,22 +4669,26 @@
   {
    "id": "SC_S/41/123/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}まァ、ここにこうしている{r}俺たちも人のこたいえねェがな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Well, bein' here like this, we ain't{r}ones to talk.{w}{c}",
+   "tl": "Well, bein' here like this, we ain't ones to talk."
   },
   {
    "id": "SC_S/41/123/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}他に、こんな時分に吉原へ来る奴ァ、{r}暇を持て余した侍くらいなもんよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}The only others who come to the{r}Yoshiwara this time of day are{w}{c}【Kyogo】{r}samurai with time to kill.{w}{c}",
+   "tl": "The only others who come to the Yoshiwara this time of day are samurai with time to kill."
   },
   {
    "id": "SC_S/41/123/2",
    "jp": "【京梧】{r}だが、{r}奴らは粋で昼に来てんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But they ain't comin' by day 'cause{r}it's stylish.{w}{c}",
+   "tl": "But they ain't comin' by day 'cause it's stylish."
   },
   {
    "id": "SC_S/41/123/3",
    "jp": "【京梧】{r}主人持ちで遅く帰ると{l}叱{(}しか{)}られちまうから{r}仕方なく昼遊び―――ってなもんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Their masters scold 'em if they're{r}home late, so they settle for{w}{c}【Kyogo】{r}daytime fun.{w}{c}",
+   "tl": "Their masters scold 'em if they're home late, so they settle for daytime fun."
   },
   {
    "id": "SC_S/41/123/4",
@@ -4215,22 +4698,26 @@
   {
    "id": "SC_S/41/124/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}同類がいんのが、そんなに嬉しいか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}You that happy to have company?{w}{c}",
+   "tl": "You that happy to have company?"
   },
   {
    "id": "SC_S/41/124/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}他に、こんな時分に吉原へ来る奴ァ、{r}暇を持て余した侍くらいなもんよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}The only others who come to the{r}Yoshiwara this time of day are{w}{c}【Kyogo】{r}samurai with time to kill.{w}{c}",
+   "tl": "The only others who come to the Yoshiwara this time of day are samurai with time to kill."
   },
   {
    "id": "SC_S/41/124/2",
    "jp": "【京梧】{r}だが、{r}奴らは粋で昼に来てんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But they ain't comin' by day 'cause{r}it's stylish.{w}{c}",
+   "tl": "But they ain't comin' by day 'cause it's stylish."
   },
   {
    "id": "SC_S/41/124/3",
    "jp": "【京梧】{r}主人持ちで遅く帰ると{l}叱{(}しか{)}られちまうから{r}仕方なく昼遊び―――ってなもんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Their masters scold 'em if they're{r}home late, so they settle for{w}{c}【Kyogo】{r}daytime fun.{w}{c}",
+   "tl": "Their masters scold 'em if they're home late, so they settle for daytime fun."
   },
   {
    "id": "SC_S/41/124/4",
@@ -4240,17 +4727,20 @@
   {
    "id": "SC_S/41/125/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前がどう思おうが勝手だがよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Think whatever you like.{w}{c}",
+   "tl": "Think whatever you like."
   },
   {
    "id": "SC_S/41/125/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}小奇麗{(}こぎれい{)}な遊女を隣において{r}酒をちびりとやる―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}A pretty courtesan at your side,{r}sippin' sake nice and slow—{w}{c}",
+   "tl": "A pretty courtesan at your side, sippin' sake nice and slow—"
   },
   {
    "id": "SC_S/41/125/2",
    "jp": "【京梧】{r}それも、男冥利に尽きるってなもんよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that's what makes life as a man{r}worth it.{w}{c}",
+   "tl": "that's what makes life as a man worth it."
   },
   {
    "id": "SC_S/41/125/3",
@@ -4260,17 +4750,20 @@
   {
    "id": "SC_S/41/126/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前がどう思おうが勝手だがよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Think whatever you like.{w}{c}",
+   "tl": "Think whatever you like."
   },
   {
    "id": "SC_S/41/126/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}小奇麗{(}こぎれい{)}な遊女を隣において{r}酒をちびりとやる―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}A pretty courtesan at your side,{r}sippin' sake nice and slow—{w}{c}",
+   "tl": "A pretty courtesan at your side, sippin' sake nice and slow—"
   },
   {
    "id": "SC_S/41/126/2",
    "jp": "【京梧】{r}それも、男冥利に尽きるってなもんよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that's what makes life as a man{r}worth it.{w}{c}",
+   "tl": "that's what makes life as a man worth it."
   },
   {
    "id": "SC_S/41/126/3",
@@ -4280,17 +4773,20 @@
   {
    "id": "SC_S/41/127/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前がどう思おうが勝手だがよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Think whatever you like.{w}{c}",
+   "tl": "Think whatever you like."
   },
   {
    "id": "SC_S/41/127/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}小奇麗{(}こぎれい{)}な遊女を隣において{r}酒をちびりとやる―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}A pretty courtesan at your side,{r}sippin' sake nice and slow—{w}{c}",
+   "tl": "A pretty courtesan at your side, sippin' sake nice and slow—"
   },
   {
    "id": "SC_S/41/127/2",
    "jp": "【京梧】{r}それも、男冥利に尽きるってなもんよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that's what makes life as a man{r}worth it.{w}{c}",
+   "tl": "that's what makes life as a man worth it."
   },
   {
    "id": "SC_S/41/127/3",
@@ -4300,17 +4796,20 @@
   {
    "id": "SC_S/41/128/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前がどう思おうが勝手だがよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Think whatever you like.{w}{c}",
+   "tl": "Think whatever you like."
   },
   {
    "id": "SC_S/41/128/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}小奇麗{(}こぎれい{)}な遊女を隣において{r}酒をちびりとやる―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}A pretty courtesan at your side,{r}sippin' sake nice and slow—{w}{c}",
+   "tl": "A pretty courtesan at your side, sippin' sake nice and slow—"
   },
   {
    "id": "SC_S/41/128/2",
    "jp": "【京梧】{r}それも、男冥利に尽きるってなもんよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that's what makes life as a man{r}worth it.{w}{c}",
+   "tl": "that's what makes life as a man worth it."
   },
   {
    "id": "SC_S/41/128/3",
@@ -4320,17 +4819,20 @@
   {
    "id": "SC_S/41/129/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前がどう思おうが勝手だがよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Think whatever you like.{w}{c}",
+   "tl": "Think whatever you like."
   },
   {
    "id": "SC_S/41/129/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}小奇麗{(}こぎれい{)}な遊女を隣において{r}酒をちびりとやる―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}A pretty courtesan at your side,{r}sippin' sake nice and slow—{w}{c}",
+   "tl": "A pretty courtesan at your side, sippin' sake nice and slow—"
   },
   {
    "id": "SC_S/41/129/2",
    "jp": "【京梧】{r}それも、男冥利に尽きるってなもんよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that's what makes life as a man{r}worth it.{w}{c}",
+   "tl": "that's what makes life as a man worth it."
   },
   {
    "id": "SC_S/41/129/3",
@@ -4340,22 +4842,26 @@
   {
    "id": "SC_S/41/130/0",
    "jp": "{mo3}{xa30677}【甲高い男の声】{r}おーっほっほっほッ。{r}そこのあなたたち。{w}{c}",
-   "en": ""
+   "en": "{mo3}{xa30677}【Shrill Man's Voice】{r}Ohhh ho ho ho! You there, you two.{w}{c}",
+   "tl": "Ohhh ho ho ho! You there, you two."
   },
   {
    "id": "SC_S/41/130/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}んッ？{r}何だ、この不気味な笑い声は。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Hm? What's with that creepy laugh?{w}{c}",
+   "tl": "Hm? What's with that creepy laugh?"
   },
   {
    "id": "SC_S/41/130/2",
    "jp": "{mi3}{mu15}{ef01x+000y+000w+000h+000s3ci3}{ch11200}【目つきの妖しい男】{r}あら？{r}結構、いい男じゃないの。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu15}{ef01x+000y+000w+000h+000s3ci3}{ch11200}【Shifty-Eyed Man】{r}Oh my? Quite the handsome ones,{r}aren't you?{w}{c}",
+   "tl": "Oh my? Quite the handsome ones, aren't you?"
   },
   {
    "id": "SC_S/41/130/3",
    "jp": "【目つきの妖しい男】{r}流石、吉原。{r}男も色男が揃ってるわね。{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}The Yoshiwara, of course. Even the{r}men are all lady-killers.{w}{c}",
+   "tl": "The Yoshiwara, of course. Even the men are all lady-killers."
   },
   {
    "id": "SC_S/41/130/4",
@@ -4366,12 +4872,14 @@
   {
    "id": "SC_S/41/130/5",
    "jp": "【目つきの妖しい男】{r}そうそう。こんな話を{r}している場合じゃないわ。{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Oh yes. This is no time for such{r}talk.{w}{c}",
+   "tl": "Oh yes. This is no time for such talk."
   },
   {
    "id": "SC_S/41/130/6",
    "jp": "【目つきの妖しい男】{r}この辺で、怪しい者を{r}見なかった？{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Have you seen anyone suspicious{r}around here?{w}{c}",
+   "tl": "Have you seen anyone suspicious around here?"
   },
   {
    "id": "SC_S/41/130/7",
@@ -4381,7 +4889,8 @@
   {
    "id": "SC_S/41/131/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}なッ、ななッ、何よ、その{l}瞳{(}め{)}はッ。{r}けッ、汚らわしいッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Wh-Wh-What's with that look in your{r}eyes?! Ugh, how filthy!!{w}{c}",
+   "tl": "Wh-Wh-What's with that look in your eyes?! Ugh, how filthy!!"
   },
   {
    "id": "SC_S/41/131/1",
@@ -4391,7 +4900,8 @@
   {
    "id": "SC_S/41/132/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11205}【目つきの妖しい男】{r}見たのねッ！？{r}どんな奴だったッ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11205}【Shifty-Eyed Man】{r}You saw someone?! What were they{r}like?{w}{c}",
+   "tl": "You saw someone?! What were they like?"
   },
   {
    "id": "SC_S/41/132/1",
@@ -4401,7 +4911,8 @@
   {
    "id": "SC_S/41/133/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11205}【目つきの妖しい男】{r}見たのねッ！？{r}どんな奴だったッ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11205}【Shifty-Eyed Man】{r}You saw someone?! What were they{r}like?{w}{c}",
+   "tl": "You saw someone?! What were they like?"
   },
   {
    "id": "SC_S/41/133/1",
@@ -4411,12 +4922,14 @@
   {
    "id": "SC_S/41/134/0",
    "jp": "【目つきの妖しい男】{r}気持ち悪いわね。{r}にやにやして。{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}How creepy. Grinning like that.{w}{c}",
+   "tl": "How creepy. Grinning like that."
   },
   {
    "id": "SC_S/41/134/1",
    "jp": "【目つきの妖しい男】{r}見たのなら、{r}大人しく教えなさい。{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}If you saw someone, tell me like a{r}good boy.{w}{c}",
+   "tl": "If you saw someone, tell me like a good boy."
   },
   {
    "id": "SC_S/41/134/2",
@@ -4426,12 +4939,14 @@
   {
    "id": "SC_S/41/135/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}なッ、何よ、{r}その態度はッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Wh-What is that attitude?!{w}{c}",
+   "tl": "Wh-What is that attitude?!"
   },
   {
    "id": "SC_S/41/135/1",
    "jp": "【目つきの妖しい男】{r}私を侮辱すると{r}承知しませんよッ！！{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Insult me and you'll be sorry!!{w}{c}",
+   "tl": "Insult me and you'll be sorry!!"
   },
   {
    "id": "SC_S/41/135/2",
@@ -4441,7 +4956,8 @@
   {
    "id": "SC_S/41/136/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}見たの？見てないの？{r}はっきりなさいッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Did you see or didn't you? Speak{r}plainly!{w}{c}",
+   "tl": "Did you see or didn't you? Speak plainly!"
   },
   {
    "id": "SC_S/41/136/1",
@@ -4451,12 +4967,14 @@
   {
    "id": "SC_S/41/137/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}なッ、何よ、{r}その態度はッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Wh-What is that attitude?!{w}{c}",
+   "tl": "Wh-What is that attitude?!"
   },
   {
    "id": "SC_S/41/137/1",
    "jp": "【目つきの妖しい男】{r}私を侮辱すると{r}承知しませんよッ！！{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Insult me and you'll be sorry!!{w}{c}",
+   "tl": "Insult me and you'll be sorry!!"
   },
   {
    "id": "SC_S/41/137/2",
@@ -4466,7 +4984,8 @@
   {
    "id": "SC_S/41/138/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}見たの？見てないの？{r}はっきりなさいッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Did you see or didn't you? Speak{r}plainly!{w}{c}",
+   "tl": "Did you see or didn't you? Speak plainly!"
   },
   {
    "id": "SC_S/41/138/1",
@@ -4476,12 +4995,14 @@
   {
    "id": "SC_S/41/139/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【目つきの妖しい男】{r}なッ、何よ、{r}その態度はッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}【Shifty-Eyed Man】{r}Wh-What is that attitude?!{w}{c}",
+   "tl": "Wh-What is that attitude?!"
   },
   {
    "id": "SC_S/41/139/1",
    "jp": "【目つきの妖しい男】{r}私を侮辱すると{r}承知しませんよッ！！{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Insult me and you'll be sorry!!{w}{c}",
+   "tl": "Insult me and you'll be sorry!!"
   },
   {
    "id": "SC_S/41/139/2",
@@ -4491,72 +5012,86 @@
   {
    "id": "SC_S/41/140/0",
    "jp": "【京梧】{r}怪しい奴なら、俺たちの{r}目の前にいるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If it's somebody suspicious you{r}want, there's one right in front of{w}{c}【Kyogo】{r}us.{w}{c}",
+   "tl": "If it's somebody suspicious you want, there's one right in front of us."
   },
   {
    "id": "SC_S/41/140/1",
    "jp": "【目つきの妖しい男】{r}めッ、目の前ですって！？{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}R-Right in front of you?!{w}{c}",
+   "tl": "R-Right in front of you?!"
   },
   {
    "id": "SC_S/41/140/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【目つきの妖しい男】{r}どこッ！？{r}どいつなのッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shifty-Eyed Man】{r}Where?! Which one is it?!{w}{c}",
+   "tl": "Where?! Which one is it?!"
   },
   {
    "id": "SC_S/41/140/3",
    "jp": "【目つきの妖しい男】{r}あいつッ？{r}それとも、あの男ッ？{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Him? Or that man over there?{w}{c}",
+   "tl": "Him? Or that man over there?"
   },
   {
    "id": "SC_S/41/140/4",
    "jp": "【京梧】{r}何、振り返ってんだよ。{r}てめェだよ、てめェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Why're you lookin' behind you? I{r}mean you, you.{w}{c}",
+   "tl": "Why're you lookin' behind you? I mean you, you."
   },
   {
    "id": "SC_S/41/140/5",
    "jp": "【目つきの妖しい男】{r}てめェって―――わッ、私ッ！？{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}Me—m-me?!{w}{c}",
+   "tl": "Me—m-me?!"
   },
   {
    "id": "SC_S/41/140/6",
    "jp": "【京梧】{r}他に、誰がいんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Who else is there?{w}{c}",
+   "tl": "Who else is there?"
   },
   {
    "id": "SC_S/41/140/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}{xa30678}【目つきの妖しい男】{r}ぶッ、無礼なッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11201}{xa30678}【Shifty-Eyed Man】{r}H-How rude!!{w}{c}",
+   "tl": "H-How rude!!"
   },
   {
    "id": "SC_S/41/140/8",
    "jp": "【目つきの妖しい男】{r}私は、{l}火附盗賊改{(}ひつけとうぞくあらため{)}の{l}与力{(}よりき{)}、{r}{l}榊{(}さかき{)}　{l}茂保衛門{(}もほえもん{)}ですッ。{w}{c}",
-   "en": ""
+   "en": "【Shifty-Eyed Man】{r}I am Mohoemon Sakaki, an inspector{r}of the Arson and Theft Patrol!{w}{c}",
+   "tl": "I am Mohoemon Sakaki, an inspector of the Arson and Theft Patrol!"
   },
   {
    "id": "SC_S/41/140/9",
    "jp": "【京梧】{r}また、{l}火盗改{(}かとうあらため{)}かよ。{r}あの御厨の上司って事か？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The Arson and Theft Patrol again? So{r}you're that Mikuriya's boss?{w}{c}",
+   "tl": "The Arson and Theft Patrol again? So you're that Mikuriya's boss?"
   },
   {
    "id": "SC_S/41/140/10",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11200}【榊】{r}あら嫌だ。御厨さんを{r}知っているのですか、あなたたち？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11200}【Sakaki】{r}Oh, my. You know Mikuriya-san, you{r}two?{w}{c}",
+   "tl": "Oh, my. You know Mikuriya-san, you two?"
   },
   {
    "id": "SC_S/41/140/11",
    "jp": "【京梧】{r}あァ、まあな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, sorta.{w}{c}",
+   "tl": "Yeah, sorta."
   },
   {
    "id": "SC_S/41/140/12",
    "jp": "【榊】{r}ふんッ、御厨さんを知っているからって{r}いい気にならない事ね。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, don't go getting full of{r}yourselves just because you know{w}{c}【Sakaki】{r}Mikuriya-san.{w}{c}",
+   "tl": "Hmph, don't go getting full of yourselves just because you know Mikuriya-san."
   },
   {
    "id": "SC_S/41/140/13",
    "jp": "【榊】{r}大体、昼間から妓楼通いとは、{r}ロクな者じゃないわッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Anyway, anyone off to a brothel in{r}broad daylight is no good at all!{w}{c}",
+   "tl": "Anyway, anyone off to a brothel in broad daylight is no good at all!"
   },
   {
    "id": "SC_S/41/140/14",
@@ -4566,12 +5101,14 @@
   {
    "id": "SC_S/41/141/0",
    "jp": "【榊】{r}ふんッ、馬鹿馬鹿しいッ。{r}遊女遊びなんて、大金を払って{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, how ridiculous! Courtesan{r}games are nothing but paying a{w}{c}【Sakaki】{r}fortune{w}{c}",
+   "tl": "Hmph, how ridiculous! Courtesan games are nothing but paying a fortune"
   },
   {
    "id": "SC_S/41/141/1",
    "jp": "【榊】{r}ままごとをするような{r}もんじゃないですかッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}to play house, aren't they?!{w}{c}",
+   "tl": "to play house, aren't they?!"
   },
   {
    "id": "SC_S/41/141/2",
@@ -4581,12 +5118,14 @@
   {
    "id": "SC_S/41/142/0",
    "jp": "【榊】{r}まともに働きもせず、くだらないと{r}分かっていながら放蕩している・・・。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Never doing honest work, carousing{r}even though you know it's foolish...{w}{c}",
+   "tl": "Never doing honest work, carousing even though you know it's foolish..."
   },
   {
    "id": "SC_S/41/142/1",
    "jp": "【榊】{r}あなたのような人間が、{r}江戸を駄目にしていくのよッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}It's people like you who are ruining{r}Edo!{w}{c}",
+   "tl": "It's people like you who are ruining Edo!"
   },
   {
    "id": "SC_S/41/142/2",
@@ -4596,12 +5135,14 @@
   {
    "id": "SC_S/41/143/0",
    "jp": "【榊】{r}まともに働きもせず、くだらないと{r}分かっていながら放蕩している・・・。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Never doing honest work, carousing{r}even though you know it's foolish...{w}{c}",
+   "tl": "Never doing honest work, carousing even though you know it's foolish..."
   },
   {
    "id": "SC_S/41/143/1",
    "jp": "【榊】{r}あなたのような人間が、{r}江戸を駄目にしていくのよッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}It's people like you who are ruining{r}Edo!{w}{c}",
+   "tl": "It's people like you who are ruining Edo!"
   },
   {
    "id": "SC_S/41/143/2",
@@ -4611,12 +5152,14 @@
   {
    "id": "SC_S/41/144/0",
    "jp": "【榊】{r}ふんッ、馬鹿馬鹿しいッ。{r}遊女遊びなんて、大金を払って{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, how ridiculous! Courtesan{r}games are nothing but paying a{w}{c}【Sakaki】{r}fortune{w}{c}",
+   "tl": "Hmph, how ridiculous! Courtesan games are nothing but paying a fortune"
   },
   {
    "id": "SC_S/41/144/1",
    "jp": "【榊】{r}ままごとをするような{r}もんじゃないですかッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}to play house, aren't they?!{w}{c}",
+   "tl": "to play house, aren't they?!"
   },
   {
    "id": "SC_S/41/144/2",
@@ -4626,12 +5169,14 @@
   {
    "id": "SC_S/41/145/0",
    "jp": "【榊】{r}ふんッ、馬鹿馬鹿しいッ。{r}遊女遊びなんて、大金を払って{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, how ridiculous! Courtesan{r}games are nothing but paying a{w}{c}【Sakaki】{r}fortune{w}{c}",
+   "tl": "Hmph, how ridiculous! Courtesan games are nothing but paying a fortune"
   },
   {
    "id": "SC_S/41/145/1",
    "jp": "【榊】{r}ままごとをするような{r}もんじゃないですかッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}to play house, aren't they?!{w}{c}",
+   "tl": "to play house, aren't they?!"
   },
   {
    "id": "SC_S/41/145/2",
@@ -4641,12 +5186,14 @@
   {
    "id": "SC_S/41/146/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11202}【榊】{r}おほほほッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11202}【Sakaki】{r}Ohhh ho ho ho!!{w}{c}",
+   "tl": "Ohhh ho ho ho!!"
   },
   {
    "id": "SC_S/41/146/1",
    "jp": "【榊】{r}ずばり指摘されてぐうの音も{r}出ないようですねッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hit right on the mark, and you can't{r}say a word, can you?!{w}{c}",
+   "tl": "Hit right on the mark, and you can't say a word, can you?!"
   },
   {
    "id": "SC_S/41/146/2",
@@ -4656,12 +5203,14 @@
   {
    "id": "SC_S/41/147/0",
    "jp": "【榊】{r}ふんッ、馬鹿馬鹿しいッ。{r}遊女遊びなんて、大金を払って{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, how ridiculous! Courtesan{r}games are nothing but paying a{w}{c}【Sakaki】{r}fortune{w}{c}",
+   "tl": "Hmph, how ridiculous! Courtesan games are nothing but paying a fortune"
   },
   {
    "id": "SC_S/41/147/1",
    "jp": "【榊】{r}ままごとをするような{r}もんじゃないですかッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}to play house, aren't they?!{w}{c}",
+   "tl": "to play house, aren't they?!"
   },
   {
    "id": "SC_S/41/147/2",
@@ -4671,12 +5220,14 @@
   {
    "id": "SC_S/41/148/0",
    "jp": "【榊】{r}ふんッ、馬鹿馬鹿しいッ。{r}遊女遊びなんて、大金を払って{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hmph, how ridiculous! Courtesan{r}games are nothing but paying a{w}{c}【Sakaki】{r}fortune{w}{c}",
+   "tl": "Hmph, how ridiculous! Courtesan games are nothing but paying a fortune"
   },
   {
    "id": "SC_S/41/148/1",
    "jp": "【榊】{r}ままごとをするような{r}もんじゃないですかッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}to play house, aren't they?!{w}{c}",
+   "tl": "to play house, aren't they?!"
   },
   {
    "id": "SC_S/41/148/2",
@@ -4686,12 +5237,14 @@
   {
    "id": "SC_S/41/149/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11202}【榊】{r}おほほほッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11202}【Sakaki】{r}Ohhh ho ho ho!!{w}{c}",
+   "tl": "Ohhh ho ho ho!!"
   },
   {
    "id": "SC_S/41/149/1",
    "jp": "【榊】{r}ずばり指摘されてぐうの音も{r}出ないようですねッ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Hit right on the mark, and you can't{r}say a word, can you?!{w}{c}",
+   "tl": "Hit right on the mark, and you can't say a word, can you?!"
   },
   {
    "id": "SC_S/41/149/2",
@@ -4701,17 +5254,20 @@
   {
    "id": "SC_S/41/150/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}へッ、てめェが{r}もてねェからって、{l}僻{(}ひが{)}みやがって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Heh, you're just bitter 'cause no{r}woman'll have you.{w}{c}",
+   "tl": "Heh, you're just bitter 'cause no woman'll have you."
   },
   {
    "id": "SC_S/41/150/1",
    "jp": "【京梧】{r}嫌だねェ、男の嫉妬は。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What a drag, a jealous man.{w}{c}",
+   "tl": "What a drag, a jealous man."
   },
   {
    "id": "SC_S/41/150/2",
    "jp": "【榊】{r}んまァ―――！！{r}なッ、何ですってェ。{w}{c}",
-   "en": ""
+   "en": "【Sakaki】{r}Well, I never—!! Wh-What did you{r}say?!{w}{c}",
+   "tl": "Well, I never—!! Wh-What did you say?!"
   },
   {
    "id": "SC_S/41/150/3",
@@ -5417,7 +5973,8 @@
   {
    "id": "SC_S/41/173/33",
    "jp": "【与助】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/173/34",
@@ -5467,7 +6024,8 @@
   {
    "id": "SC_S/41/175/3",
    "jp": "【与助】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/41/175/4",
@@ -7803,7 +8361,8 @@
   {
    "id": "SC_S/41/248/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w40}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbo0}{bk1}{w30}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg4074}{w20}{fi}内藤新宿{focw20}{sbo0}{bk2}{w40}【雄慶】{r}この辺りに行ったと{r}思ったのだがな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w40}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbo0}{bk1}{w30}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg4074}{w20}{fi}Naito-Shinjuku{focw20}{sbo0}{bk2}{w40}【雄慶】{r}この辺りに行ったと{r}思ったのだがな・・・。{w}{c}",
+   "tl_cap": "Naito-Shinjuku"
   },
   {
    "id": "SC_S/41/248/14",
