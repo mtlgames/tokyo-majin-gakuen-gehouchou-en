@@ -758,4 +758,18 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 無表情な少女 | Expressionless Girl |
 | 嵐王の声 | Ran'o's Voice |
 | 下忍・弍 | Lesser Ninja 2 |
+| 雹の声 | Hyo's Voice |
+| {l}厳{(}いか{)}めしい男 | Stern-Looking Man |
+| 厳めしい男 | Stern-Looking Man |
+| 幕臣の声・壱 | Retainer's Voice 1 |
+| 幕臣の声・弐 | Retainer's Voice 2 |
+| 幕臣の声・参 | Retainer's Voice 3 |
+| 幕臣・壱 | Shogunate Retainer 1 |
+| 幕臣・弐 | Shogunate Retainer 2 |
+| 幕臣・参 | Shogunate Retainer 3 |
+| 幕臣・四 | Shogunate Retainer 4 |
+| 幕臣・伍 | Shogunate Retainer 5 |
+| 幕臣・六 | Shogunate Retainer 6 |
+| 力強い女の声 | Strong Woman's Voice |
+| 大柄な女 | Big Woman |
 
