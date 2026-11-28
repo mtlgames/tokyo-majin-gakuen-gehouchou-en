@@ -524,4 +524,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 幕臣の声 | Retainer's Voice |
 | 幕臣 | Shogunate Retainer |
 | 幕臣たち | Shogunate Retainers |
+| ガンリュウ | Ganryu |
 

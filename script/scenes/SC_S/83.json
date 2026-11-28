@@ -18,42 +18,50 @@
   {
    "id": "SC_S/83/1/1",
    "jp": "{w100}{sbo0}{bk2}{ef08x+000y+000w+000h-448s0bn}{w240}{ef01x+000y+000w+000h+000s3bo3}【美里】{r}雹さん―――。{w}{c}",
-   "en": ""
+   "en": "{w100}{sbo0}{bk2}{ef08x+000y+000w+000h-448s0bn}{w240}{ef01x+000y+000w+000h+000s3bo3}【Misato】{r}Hyo-san—{w}{c}",
+   "tl": "Hyo-san—"
   },
   {
    "id": "SC_S/83/1/2",
    "jp": "{escstop}{fz}{sbr0}{se069}{sbr1}{se070}{sbr2}{se057}{sbr3}{se215}{w10}{sbi3}{bk3}{esc109}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{fy}{w20}【雹】{r}うう・・・。{w}{c}",
-   "en": ""
+   "en": "{escstop}{fz}{sbr0}{se069}{sbr1}{se070}{sbr2}{se057}{sbr3}{se215}{w10}{sbi3}{bk3}{esc109}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{fy}{w20}【Hyo】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/83/1/3",
    "jp": "【美里】{r}よかった・・・。{r}陰気が消えて元に戻ったのね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Thank goodness... The dark ki is{r}gone and you're back to yourself.{w}{c}",
+   "tl": "Thank goodness... The dark ki is gone and you're back to yourself."
   },
   {
    "id": "SC_S/83/1/4",
    "jp": "{ef06w+002h+004s2}{bg4405}{sbi0}{bk0}{w30}【美里】{r}きゃッ！！{w}{c}",
-   "en": ""
+   "en": "{ef06w+002h+004s2}{bg4405}{sbi0}{bk0}{w30}【Misato】{r}Kyah!!{w}{c}",
+   "tl": "Kyah!!"
   },
   {
    "id": "SC_S/83/1/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}やべェ、沈むぞッ！！{r}隣の船に飛び移れッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Crap, we're sinkin'!! Jump to the{r}next boat!!{w}{c}",
+   "tl": "Crap, we're sinkin'!! Jump to the next boat!!"
   },
   {
    "id": "SC_S/83/1/6",
    "jp": "【雄慶】{r}そうだな。{r}みんな、行くぞッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Right. Everyone, let us go!{w}{c}",
+   "tl": "Right. Everyone, let us go!"
   },
   {
    "id": "SC_S/83/1/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}うッ、うんッ！！{r}藍も早くッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}O-Okay!! Aoi, you hurry too!!{w}{c}",
+   "tl": "O-Okay!! Aoi, you hurry too!!"
   },
   {
    "id": "SC_S/83/1/8",
    "jp": "【美里】{r}でッ、でも・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}B-But...{w}{c}",
+   "tl": "B-But..."
   },
   {
    "id": "SC_S/83/1/9",
@@ -64,7 +72,8 @@
   {
    "id": "SC_S/83/1/10",
    "jp": "{sbi0}{bk0}【京梧】{r}あの女、まさか・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Kyogo】{r}That woman... don't tell me...{w}{c}",
+   "tl": "That woman... don't tell me..."
   },
   {
    "id": "SC_S/83/1/11",
@@ -75,17 +84,20 @@
   {
    "id": "SC_S/83/1/12",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}ガンリュウ・・・{r}そなたも共に逝こうぞ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Ganryu... you shall go with me to{r}the next world.{w}{c}",
+   "tl": "Ganryu... you shall go with me to the next world."
   },
   {
    "id": "SC_S/83/1/13",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w30}{sbi3}{bk3}{esc109}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{ef16x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}ちッ、やっぱり、{r}死ぬつもりか―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w30}{sbi3}{bk3}{esc109}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{ef16x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Tch, I knew it, she means to die—{w}{c}",
+   "tl": "Tch, I knew it, she means to die—"
   },
   {
    "id": "SC_S/83/1/14",
    "jp": "【小鈴】{r}ふッ、船が沈んじゃうよ～ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Th-The boat's sinkinggg!!{w}{c}",
+   "tl": "Th-The boat's sinkinggg!!"
   },
   {
    "id": "SC_S/83/1/15",
@@ -95,7 +107,8 @@
   {
    "id": "SC_S/83/2/0",
    "jp": "【京梧】{r}{pr01}、どうすんだよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pr01}, what're we gonna do!!{w}{c}",
+   "tl": "{pr01}, what're we gonna do!!"
   },
   {
    "id": "SC_S/83/2/1",
@@ -111,7 +124,8 @@
   {
    "id": "SC_S/83/3/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}{pr02}―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}{pr02}—{w}{c}",
+   "tl": "{pr02}—"
   },
   {
    "id": "SC_S/83/3/2",
@@ -121,7 +135,8 @@
   {
    "id": "SC_S/83/4/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}雹さん―――！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Hyo-san—!!{w}{c}",
+   "tl": "Hyo-san—!!"
   },
   {
    "id": "SC_S/83/4/1",
@@ -131,22 +146,26 @@
   {
    "id": "SC_S/83/5/0",
    "jp": "【小鈴】{r}どッ、どこ行くの、藍ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Wh-Where are you going, Aoi!!{w}{c}",
+   "tl": "Wh-Where are you going, Aoi!!"
   },
   {
    "id": "SC_S/83/5/1",
    "jp": "【美里】{r}あの人を救けないと。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I have to save her.{w}{c}",
+   "tl": "I have to save her."
   },
   {
    "id": "SC_S/83/5/2",
    "jp": "【小鈴】{r}そんな・・・、{r}もう、無理だよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}No way... It's too late!!{w}{c}",
+   "tl": "No way... It's too late!!"
   },
   {
    "id": "SC_S/83/5/3",
    "jp": "{ef06w+002h+004s2}{bg4405}{sbi0}{bk0}【美里】{r}きゃッ！！{w}{c}",
-   "en": ""
+   "en": "{ef06w+002h+004s2}{bg4405}{sbi0}{bk0}【Misato】{r}Kyah!!{w}{c}",
+   "tl": "Kyah!!"
   },
   {
    "id": "SC_S/83/5/4",
@@ -157,7 +176,8 @@
   {
    "id": "SC_S/83/5/5",
    "jp": "【京梧】{r}沈むぞ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She's goin' down—!!{w}{c}",
+   "tl": "She's goin' down—!!"
   },
   {
    "id": "SC_S/83/5/6",
@@ -174,12 +194,14 @@
   {
    "id": "SC_S/83/5/8",
    "jp": "{sbo3}{bk3}{mi0}{mu46}【美里】{r}なぜ・・・なぜ、{r}逃げなかったの・・・。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{mi0}{mu46}【Misato】{r}Why... why didn't you run...{w}{c}",
+   "tl": "Why... why didn't you run..."
   },
   {
    "id": "SC_S/83/5/9",
    "jp": "【美里】{r}なぜ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why...{w}{c}",
+   "tl": "Why..."
   },
   {
    "id": "SC_S/83/5/10",
@@ -196,12 +218,14 @@
   {
    "id": "SC_S/83/5/12",
    "jp": "{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg5188}{sbi0}{bk0}{w30}【京梧】{r}こいつは、あの女の・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg5188}{sbi0}{bk0}{w30}【Kyogo】{r}This thing's that woman's...{w}{c}",
+   "tl": "This thing's that woman's..."
   },
   {
    "id": "SC_S/83/5/13",
    "jp": "【京梧】{r}形見・・・みてェなもんに{r}なっちまったな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Kinda turned into... a keepsake of{r}hers...{w}{c}",
+   "tl": "Kinda turned into... a keepsake of hers..."
   },
   {
    "id": "SC_S/83/5/14",
@@ -212,12 +236,14 @@
   {
    "id": "SC_S/83/5/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4316}{ed}{mo3}{esc208}【美里】{r}どうして死ななければ{r}ならなかったの・・・？{w100}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4316}{ed}{mo3}{esc208}【Misato】{r}Why did she have to die...?{w100}{c}",
+   "tl": "Why did she have to die...?"
   },
   {
    "id": "SC_S/83/5/16",
    "jp": "【美里】{r}どうして殺さなければ{r}ならなかったの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why did we have to kill her...?{w100}{c}",
+   "tl": "Why did we have to kill her...?"
   },
   {
    "id": "SC_S/83/5/17",
@@ -228,22 +254,26 @@
   {
    "id": "SC_S/83/5/18",
    "jp": "【美里】{r}恨んで、憎んで・・・{r}復讐のために生きて―――、{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Hating, resenting... living for{r}revenge—{w100}{c}",
+   "tl": "Hating, resenting... living for revenge—"
   },
   {
    "id": "SC_S/83/5/19",
    "jp": "【美里】{r}死んでしまったら、{r}何にもならないじゃない。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}and then dying... it all comes to{r}nothing.{w100}{c}",
+   "tl": "and then dying... it all comes to nothing."
   },
   {
    "id": "SC_S/83/5/20",
    "jp": "【美里】{r}あなたは人形じゃない。{r}人間なのに・・・。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}You weren't a puppet. You were a{r}human being...{w100}{c}",
+   "tl": "You weren't a puppet. You were a human being..."
   },
   {
    "id": "SC_S/83/5/21",
    "jp": "【美里】{r}どうして・・・{r}どうして―――。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why... Why—{w100}{c}",
+   "tl": "Why... Why—"
   },
   {
    "id": "SC_S/83/5/22",
@@ -254,17 +284,20 @@
   {
    "id": "SC_S/83/5/23",
    "jp": "【美里】{r}どうしたら、{l}鬼道衆{(}あのひと{)}たちと{r}私たちは分かりあえるの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}How can the Kido Clan and we ever{r}understand each other...?{w100}{c}",
+   "tl": "How can the Kido Clan and we ever understand each other...?"
   },
   {
    "id": "SC_S/83/5/24",
    "jp": "【美里】{r}どうしたら、あの人たちは{r}私たちの罪を許してくれるの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}How can they ever forgive us our{r}sins...?{w100}{c}",
+   "tl": "How can they ever forgive us our sins...?"
   },
   {
    "id": "SC_S/83/5/25",
    "jp": "【美里】{r}誰か・・・教えて・・・。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Someone... tell me...{w100}{c}",
+   "tl": "Someone... tell me..."
   },
   {
    "id": "SC_S/83/5/26",
@@ -274,7 +307,8 @@
   {
    "id": "SC_S/83/6/0",
    "jp": "【京梧】{r}冗談じゃねェ・・・。{r}行くぞ、{pr01}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}No way in hell... Let's go,{r}{pr01}!!{w}{c}",
+   "tl": "No way in hell... Let's go, {pr01}!!"
   },
   {
    "id": "SC_S/83/6/1",
@@ -284,7 +318,8 @@
   {
    "id": "SC_S/83/7/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あァ・・・、{r}それでこそ{pr01}だぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah... That's the {pr01} I{r}know!{w}{c}",
+   "tl": "Yeah... That's the {pr01} I know!"
   },
   {
    "id": "SC_S/83/7/1",
@@ -294,12 +329,14 @@
   {
    "id": "SC_S/83/8/0",
    "jp": "{sbr1}{se070}{sbr0}{se055}{sbr2}{se056}{ef01x+000y+000w+000h+000s3bi3}{bg4249}{w20}【美里】{r}雹さん―――。{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se070}{sbr0}{se055}{sbr2}{se056}{ef01x+000y+000w+000h+000s3bi3}{bg4249}{w20}【Misato】{r}Hyo-san—{w}{c}",
+   "tl": "Hyo-san—"
   },
   {
    "id": "SC_S/83/8/1",
    "jp": "{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch02601}【雹】{r}寄るなッ！！{r}わらわに触るなッ！！{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch02601}【Hyo】{r}Stay back!! Do not touch me!!{w}{c}",
+   "tl": "Stay back!! Do not touch me!!"
   },
   {
    "id": "SC_S/83/8/2",
@@ -310,12 +347,14 @@
   {
    "id": "SC_S/83/8/3",
    "jp": "【雹】{r}邪魔をするでない・・・。{r}お願いじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Do not interfere... I beg you.{w}{c}",
+   "tl": "Do not interfere... I beg you."
   },
   {
    "id": "SC_S/83/8/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02606}【雹】{r}これで、ようやく、{r}皆の元へ逝けるのだから・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02606}【Hyo】{r}At last, now, I can go to where{r}everyone is...{w}{c}",
+   "tl": "At last, now, I can go to where everyone is..."
   },
   {
    "id": "SC_S/83/8/5",
@@ -326,52 +365,62 @@
   {
    "id": "SC_S/83/8/6",
    "jp": "【雹】{r}思えば、わらわは、{r}ずっと、孤独じゃった・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Looking back, I was always alone...{w}{c}",
+   "tl": "Looking back, I was always alone..."
   },
   {
    "id": "SC_S/83/8/7",
    "jp": "【雹】{r}仲間を殺されたあの日から、{r}わらわは心を失ったのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}From the day my people were killed,{r}I lost my heart.{w}{c}",
+   "tl": "From the day my people were killed, I lost my heart."
   },
   {
    "id": "SC_S/83/8/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}泣く事も笑う事もなく、{r}ただ、冷たい水の中を漂っていた。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Neither weeping nor laughing, only{r}drifting in cold water.{w}{c}",
+   "tl": "Neither weeping nor laughing, only drifting in cold water."
   },
   {
    "id": "SC_S/83/8/9",
    "jp": "【雹】{r}復讐という名の人形遣いに{r}操られた人形じゃ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}A puppet, worked by a puppeteer{r}named revenge...{w}{c}",
+   "tl": "A puppet, worked by a puppeteer named revenge..."
   },
   {
    "id": "SC_S/83/8/10",
    "jp": "【雹】{r}まるで、{r}魂のない人形の様に・・・な。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Just like a puppet with no soul...{r}yes.{w}{c}",
+   "tl": "Just like a puppet with no soul... yes."
   },
   {
    "id": "SC_S/83/8/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}でも、人は人形とは違うわ。{r}人は自分で道を選び取ることが出来る。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}But people aren't puppets. People{r}can choose their own path.{w}{c}",
+   "tl": "But people aren't puppets. People can choose their own path."
   },
   {
    "id": "SC_S/83/8/12",
    "jp": "【美里】{r}人は―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}People—{w}{c}",
+   "tl": "People—"
   },
   {
    "id": "SC_S/83/8/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}人は何度だって、どこからだって、{r}やり直す事ができるはずよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}People can start over, as many times{r}as it takes, from anywhere at all.{w}{c}",
+   "tl": "People can start over, as many times as it takes, from anywhere at all."
   },
   {
    "id": "SC_S/83/8/14",
    "jp": "【美里】{r}だからッ―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/83/8/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}やり直せる・・・？{r}こんな・・・わらわでも、か・・・？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}Start over...? Even someone... like{r}me...?{w}{c}",
+   "tl": "Start over...? Even someone... like me...?"
   },
   {
    "id": "SC_S/83/8/16",
@@ -381,7 +430,8 @@
   {
    "id": "SC_S/83/9/0",
    "jp": "【雹】{r}そなた、本気で・・・？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}You truly mean it...?{w}{c}",
+   "tl": "You truly mean it...?"
   },
   {
    "id": "SC_S/83/9/1",
@@ -397,7 +447,8 @@
   {
    "id": "SC_S/83/10/0",
    "jp": "【雹】{r}わらわ・・・わらわは・・・、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I... I am...{w}{c}",
+   "tl": "I... I am..."
   },
   {
    "id": "SC_S/83/10/1",
@@ -413,7 +464,8 @@
   {
    "id": "SC_S/83/11/0",
    "jp": "【雹】{r}わらわ・・・わらわは・・・、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I... I am...{w}{c}",
+   "tl": "I... I am..."
   },
   {
    "id": "SC_S/83/11/1",
@@ -429,7 +481,8 @@
   {
    "id": "SC_S/83/12/0",
    "jp": "【雹】{r}そなた、本気で・・・？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}You truly mean it...?{w}{c}",
+   "tl": "You truly mean it...?"
   },
   {
    "id": "SC_S/83/12/1",
@@ -445,7 +498,8 @@
   {
    "id": "SC_S/83/13/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}・・・そうであろうな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}...I suppose so.{w}{c}",
+   "tl": "...I suppose so."
   },
   {
    "id": "SC_S/83/13/1",
@@ -455,7 +509,8 @@
   {
    "id": "SC_S/83/14/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}・・・そうであろうな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}...I suppose so.{w}{c}",
+   "tl": "...I suppose so."
   },
   {
    "id": "SC_S/83/14/1",
@@ -465,7 +520,8 @@
   {
    "id": "SC_S/83/15/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}・・・そうであろうな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}...I suppose so.{w}{c}",
+   "tl": "...I suppose so."
   },
   {
    "id": "SC_S/83/15/1",
@@ -475,7 +531,8 @@
   {
    "id": "SC_S/83/16/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}・・・そうであろうな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}...I suppose so.{w}{c}",
+   "tl": "...I suppose so."
   },
   {
    "id": "SC_S/83/16/1",
@@ -496,17 +553,20 @@
   {
    "id": "SC_S/83/18/0",
    "jp": "【雹】{r}もう、遅いのじゃ・・・。{r}もう・・・何もかも・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}It is too late now... For...{r}everything...{w}{c}",
+   "tl": "It is too late now... For... everything..."
   },
   {
    "id": "SC_S/83/18/1",
    "jp": "{mo3}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co3}{w30}【美里】{r}あ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co3}{w30}【Misato】{r}Ah—!!{w}{c}",
+   "tl": "Ah—!!"
   },
   {
    "id": "SC_S/83/18/2",
    "jp": "{sbo0}{bk1}【雄慶】{r}くッ、いかんッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk1}【Yukei】{r}Ngh, no!!{w}{c}",
+   "tl": "Ngh, no!!"
   },
   {
    "id": "SC_S/83/18/3",
@@ -517,7 +577,8 @@
   {
    "id": "SC_S/83/18/4",
    "jp": "{sbi0}{bk0}{w30}【京梧】{r}雄慶ッ！！{r}この馬鹿ッ―――、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Kyogo】{r}Yukei!! You idiot—{w}{c}",
+   "tl": "Yukei!! You idiot—"
   },
   {
    "id": "SC_S/83/18/5",
@@ -534,42 +595,50 @@
   {
    "id": "SC_S/83/18/7",
    "jp": "{sbi0}{bk2}{w30}{mi0}{mu47}【小鈴】{r}あ、あそこッ！！{r}あの人形が浮いてる！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w30}{mi0}{mu47}【Kosuzu】{r}Th-There!! That puppet's floating!!{w}{c}",
+   "tl": "Th-There!! That puppet's floating!!"
   },
   {
    "id": "SC_S/83/18/8",
    "jp": "【小鈴】{r}雹サンと雄慶クン、{r}ちゃんと無事だよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hyo-san and Yukei-kun are both{r}safe!!{w}{c}",
+   "tl": "Hyo-san and Yukei-kun are both safe!!"
   },
   {
    "id": "SC_S/83/18/9",
    "jp": "【美里】{r}そうだわ、{r}あの人形は木で・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Of course, that puppet is made of{r}wood...{w}{c}",
+   "tl": "Of course, that puppet is made of wood..."
   },
   {
    "id": "SC_S/83/18/10",
    "jp": "【京梧】{r}雄慶の奴、{r}無茶しやがる・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That Yukei, pullin' crazy stunts...{w}{c}",
+   "tl": "That Yukei, pullin' crazy stunts..."
   },
   {
    "id": "SC_S/83/18/11",
    "jp": "【京梧】{r}よしッ、俺たちもさっさと{r}脱出しようぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right, let's get outta here too,{r}quick!!{w}{c}",
+   "tl": "All right, let's get outta here too, quick!!"
   },
   {
    "id": "SC_S/83/18/12",
    "jp": "【京梧】{r}行くぜ、{pr01}ッ―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's go, {pr01}—{w}{c}",
+   "tl": "Let's go, {pr01}—"
   },
   {
    "id": "SC_S/83/18/13",
    "jp": "{mo3}{fq}{escstop}{sbo3}{bk3}{ef47s5bn}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}{ef07}{bg4405}{ef01x+000y+000w+000h+000s3bo5}{w20}{sbr2}{se057}{sbi0}{bk2}{w60}{sbi0}{bk2}{w60}{sbi0}{bk2}{w90}{sbr1}{se059}{sbr2}{se097}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4248}{w60}{mi0}{mu46}【雹】{r}げほッ・・・、{r}ごほッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{fq}{escstop}{sbo3}{bk3}{ef47s5bn}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}{ef07}{bg4405}{ef01x+000y+000w+000h+000s3bo5}{w20}{sbr2}{se057}{sbi0}{bk2}{w60}{sbi0}{bk2}{w60}{sbi0}{bk2}{w90}{sbr1}{se059}{sbr2}{se097}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4248}{w60}{mi0}{mu46}【Hyo】{r}Cough... Hack...{w}{c}",
+   "tl": "Cough... Hack..."
   },
   {
    "id": "SC_S/83/18/14",
    "jp": "【雄慶】{r}大丈夫か？{r}少し水を飲んだようだな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Are you all right? It seems you{r}swallowed some water.{w}{c}",
+   "tl": "Are you all right? It seems you swallowed some water."
   },
   {
    "id": "SC_S/83/18/15",
@@ -580,27 +649,32 @@
   {
    "id": "SC_S/83/18/16",
    "jp": "【雹】{r}何故・・・何故じゃ。{r}何故、死なせてくれぬ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Why... Why? Why will you not let me{r}die...{w}{c}",
+   "tl": "Why... Why? Why will you not let me die..."
   },
   {
    "id": "SC_S/83/18/17",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}さあな・・・それは、{r}俺にもわからぬ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Who can say... I do not know that{r}myself.{w}{c}",
+   "tl": "Who can say... I do not know that myself."
   },
   {
    "id": "SC_S/83/18/18",
    "jp": "【雄慶】{r}ただ、この手で{r}救えるものがあるならば、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Only, if there is something these{r}hands can save,{w}{c}",
+   "tl": "Only, if there is something these hands can save,"
   },
   {
    "id": "SC_S/83/18/19",
    "jp": "【雄慶】{r}全て残さず救いたい・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I wish to save it all, leaving none{r}behind...{w}{c}",
+   "tl": "I wish to save it all, leaving none behind..."
   },
   {
    "id": "SC_S/83/18/20",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}【雄慶】{r}ははは、御仏の慈悲とは存外{r}貪欲なものでもあるからな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}【Yukei】{r}Ha ha ha, the Buddha's mercy can be{r}surprisingly greedy, after all.{w}{c}",
+   "tl": "Ha ha ha, the Buddha's mercy can be surprisingly greedy, after all."
   },
   {
    "id": "SC_S/83/18/21",
@@ -611,17 +685,20 @@
   {
    "id": "SC_S/83/18/22",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}お主も、お主の大切な人形も{r}無事で何よりだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}I am glad that you and your precious{r}puppet are both safe.{w}{c}",
+   "tl": "I am glad that you and your precious puppet are both safe."
   },
   {
    "id": "SC_S/83/18/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【雹】{r}ガンリュウ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Hyo】{r}Ganryu...{w}{c}",
+   "tl": "Ganryu..."
   },
   {
    "id": "SC_S/83/18/24",
    "jp": "{sbi0}{bk2}{w20}【雹】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w20}【Hyo】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/83/18/25",
@@ -638,42 +715,50 @@
   {
    "id": "SC_S/83/18/27",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6550}{w10}{sbi0}{bk2}{w20}{sbi0}{bk2}{w20}【小鈴】{r}人形の目から涙が―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6550}{w10}{sbi0}{bk2}{w20}{sbi0}{bk2}{w20}【Kosuzu】{r}Tears from the puppet's eyes—{w}{c}",
+   "tl": "Tears from the puppet's eyes—"
   },
   {
    "id": "SC_S/83/18/28",
    "jp": "【ガンリュウ】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ganryu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/83/18/29",
    "jp": "【雹】{r}ガンリュウ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Ganryu...{w}{c}",
+   "tl": "Ganryu..."
   },
   {
    "id": "SC_S/83/18/30",
    "jp": "【ガンリュウ】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ganryu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/83/18/31",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4248}{w30}{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}ガンリュウ、お主もわらわに{r}生きよというておるのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4248}{w30}{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Ganryu, do you too tell me to live?{w}{c}",
+   "tl": "Ganryu, do you too tell me to live?"
   },
   {
    "id": "SC_S/83/18/32",
    "jp": "【雹】{r}生きて、{r}この時代を見届けよ・・・と。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}To live, and see this age through to{r}its end...{w}{c}",
+   "tl": "To live, and see this age through to its end..."
   },
   {
    "id": "SC_S/83/18/33",
    "jp": "【ガンリュウ】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ganryu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/83/18/34",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02606}【雹】{r}ふッ・・・。お主らは、{r}不思議な連中だな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02606}【Hyo】{r}Heh... You are a strange lot.{w}{c}",
+   "tl": "Heh... You are a strange lot."
   },
   {
    "id": "SC_S/83/18/35",
@@ -684,32 +769,38 @@
   {
    "id": "SC_S/83/18/36",
    "jp": "【雹】{r}何故、敵であるわらわに{r}その様に一生懸命になれるのじゃ？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Why can you strive so hard for me,{r}your enemy?{w}{c}",
+   "tl": "Why can you strive so hard for me, your enemy?"
   },
   {
    "id": "SC_S/83/18/37",
    "jp": "【雹】{r}全く以って、{r}理解の{l}範疇{(}はんちゅう{)}を越えておるわ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}It is utterly beyond my{r}understanding.{w}{c}",
+   "tl": "It is utterly beyond my understanding."
   },
   {
    "id": "SC_S/83/18/38",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ふんッ。この世にゃ、数えきれねェ{r}ほどの人間がいるんだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Hmph. There's more people in this{r}world than you can count.{w}{c}",
+   "tl": "Hmph. There's more people in this world than you can count."
   },
   {
    "id": "SC_S/83/18/39",
    "jp": "【京梧】{r}俺たちの様な人間が{r}いたっていいだろよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wouldn't hurt to have a few like us{r}around.{w}{c}",
+   "tl": "Wouldn't hurt to have a few like us around."
   },
   {
    "id": "SC_S/83/18/40",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}俺にいわせりゃ、おめェも{r}十分、変わってるがな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}If ya ask me, you're plenty weird{r}yourself.{w}{c}",
+   "tl": "If ya ask me, you're plenty weird yourself."
   },
   {
    "id": "SC_S/83/18/41",
    "jp": "【雹】{r}ふッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Heh...{w}{c}",
+   "tl": "Heh..."
   },
   {
    "id": "SC_S/83/18/42",
@@ -720,32 +811,38 @@
   {
    "id": "SC_S/83/18/43",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}ガンリュウが、わらわ以外の者に{r}反応するのは初めてじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}This is the first time Ganryu has{r}ever responded to anyone but me.{w}{c}",
+   "tl": "This is the first time Ganryu has ever responded to anyone but me."
   },
   {
    "id": "SC_S/83/18/44",
    "jp": "【雹】{r}この世は、まだまだ広い。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}This world is still so wide.{w}{c}",
+   "tl": "This world is still so wide."
   },
   {
    "id": "SC_S/83/18/45",
    "jp": "【雹】{r}わらわの知らぬ世界が{r}数多く存在する。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}There are many worlds that I do not{r}know.{w}{c}",
+   "tl": "There are many worlds that I do not know."
   },
   {
    "id": "SC_S/83/18/46",
    "jp": "【雹】{r}生き続けて、そういう世界を{r}見てみるのも悪くないかもしれぬな。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Perhaps it would not be so bad to{r}live on and see such worlds.{w}{c}",
+   "tl": "Perhaps it would not be so bad to live on and see such worlds."
   },
   {
    "id": "SC_S/83/18/47",
    "jp": "【雹】{r}ガンリュウよ、{r}帰ろう、わらわたちの{l}村{(}いえ{)}へ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Ganryu, let us go home, to our{r}village.{w}{c}",
+   "tl": "Ganryu, let us go home, to our village."
   },
   {
    "id": "SC_S/83/18/48",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02602}【雹】{r}また、会おうぞ、{r}龍閃組―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02602}【Hyo】{r}We shall meet again, Ryusengumi—!!{w}{c}",
+   "tl": "We shall meet again, Ryusengumi—!!"
   },
   {
    "id": "SC_S/83/18/49",
@@ -762,12 +859,14 @@
   {
    "id": "SC_S/83/18/51",
    "jp": "【京梧】{r}冷てェ～。{r}くっそッ、びしょ濡れだぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Brrr~, cold! Damn it, I'm soaked.{w}{c}",
+   "tl": "Brrr~, cold! Damn it, I'm soaked."
   },
   {
    "id": "SC_S/83/18/52",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00402}【小鈴】{r}あはははッ。{r}みんな、濡れネズミだね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00402}【Kosuzu】{r}Ah ha ha ha! We're all drowned rats,{r}huh.{w}{c}",
+   "tl": "Ah ha ha ha! We're all drowned rats, huh."
   },
   {
    "id": "SC_S/83/18/53",
@@ -778,12 +877,14 @@
   {
    "id": "SC_S/83/18/54",
    "jp": "【京梧】{r}俺の{l}一張羅{(}いっちょうら{)}が・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}My best clothes...{w}{c}",
+   "tl": "My best clothes..."
   },
   {
    "id": "SC_S/83/18/55",
    "jp": "【雄慶】{r}ははは。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Ha ha ha.{w}{c}",
+   "tl": "Ha ha ha."
   },
   {
    "id": "SC_S/83/18/56",
@@ -794,22 +895,26 @@
   {
    "id": "SC_S/83/18/57",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}だけど、危なかったな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Still, that was close.{w}{c}",
+   "tl": "Still, that was close."
   },
   {
    "id": "SC_S/83/18/58",
    "jp": "【京梧】{r}雄慶。お前、下手すりゃ、一緒に{r}川底に引き摺り込まれてたぞ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yukei. One wrong move and you'd have{r}got dragged down to the river bottom{w}{c}【Kyogo】{r}with her, ya know?{w}{c}",
+   "tl": "Yukei. One wrong move and you'd have got dragged down to the river bottom with her, ya know?"
   },
   {
    "id": "SC_S/83/18/59",
    "jp": "【雄慶】{r}そうかも・・・しれんな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Perhaps... that is so.{w}{c}",
+   "tl": "Perhaps... that is so."
   },
   {
    "id": "SC_S/83/18/60",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}そうかも―――って、お前が{r}死んじまったら、元も子もねェだろが。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}\"Perhaps\"—? If you'd gone and died,{r}it'd all be for nothin'.{w}{c}",
+   "tl": "\"Perhaps\"—? If you'd gone and died, it'd all be for nothin'."
   },
   {
    "id": "SC_S/83/18/61",
@@ -820,17 +925,20 @@
   {
    "id": "SC_S/83/18/62",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}死んでいたかも・・・か。{r}だがな、蓬莱寺―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}I might have died... true. But,{r}Horaiji—{w}{c}",
+   "tl": "I might have died... true. But, Horaiji—"
   },
   {
    "id": "SC_S/83/18/63",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg6549}{ed}{mo3}{esc208}【雄慶】{r}だが、俺の心が{r}こういっていたのだ。{w100}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg6549}{ed}{mo3}{esc208}【Yukei】{r}my heart was telling me this:{w100}{c}",
+   "tl": "my heart was telling me this:"
   },
   {
    "id": "SC_S/83/18/64",
    "jp": "【雄慶】{r}あの者を{r}死なせてはならぬ―――とな。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}that I must not let her die.{w100}{c}",
+   "tl": "that I must not let her die."
   },
   {
    "id": "SC_S/83/18/65",
@@ -841,22 +949,26 @@
   {
    "id": "SC_S/83/18/66",
    "jp": "【雄慶】{r}{l}龍閃組{(}おれたち{)}は、誰も見捨てたりはせぬ。{r}誰の涙も見過ごしたりはせぬ。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}The Ryusengumi abandons no one. It{r}overlooks no one's tears.{w100}{c}",
+   "tl": "The Ryusengumi abandons no one. It overlooks no one's tears."
   },
   {
    "id": "SC_S/83/18/67",
    "jp": "【雄慶】{r}幕府の全てが腐敗しているというのなら{r}俺たちもあの者たちと共に闘おう。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}If the shogunate is rotten through{r}and through, we will fight alongside{w}{c}【Yukei】{r}them.{w100}{c}",
+   "tl": "If the shogunate is rotten through and through, we will fight alongside them."
   },
   {
    "id": "SC_S/83/18/68",
    "jp": "【雄慶】{r}だが、俺たちは、まだ、{r}徳川幕府を信じている。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}But we still believe in the Tokugawa{r}shogunate.{w100}{c}",
+   "tl": "But we still believe in the Tokugawa shogunate."
   },
   {
    "id": "SC_S/83/18/69",
    "jp": "【雄慶】{r}きっと、いつかお互いがお互いを{r}許し合える日が来る・・・とな。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}That surely, someday, the day will{r}come when we can forgive one{w}{c}【Yukei】{r}another...{w100}{c}",
+   "tl": "That surely, someday, the day will come when we can forgive one another..."
   },
   {
    "id": "SC_S/83/18/70",
@@ -867,17 +979,20 @@
   {
    "id": "SC_S/83/18/71",
    "jp": "【雄慶】{r}それに―――絶望する程、{r}幕府は腐ってはおらぬよ。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Besides—the shogunate is not so{r}rotten as to despair of.{w100}{c}",
+   "tl": "Besides—the shogunate is not so rotten as to despair of."
   },
   {
    "id": "SC_S/83/18/72",
    "jp": "【雄慶】{r}何故なら、俺たちの様な者を{r}この江戸に遣わしたのだからな。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}After all, it sent people like us to{r}this Edo.{w100}{c}",
+   "tl": "After all, it sent people like us to this Edo."
   },
   {
    "id": "SC_S/83/18/73",
    "jp": "【雄慶】{r}この江戸という町に・・・。{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}To this town called Edo...{w100}{c}",
+   "tl": "To this town called Edo..."
   },
   {
    "id": "SC_S/83/18/74",
@@ -892,7 +1007,8 @@
   {
    "id": "SC_S/83/20/0",
    "jp": "{sbr0}{se069}{sbr1}{se070}{sbr2}{se057}{sbr3}{se215}{w10}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{esc109}{fy}{w20}【雹】{r}ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se069}{sbr1}{se070}{sbr2}{se057}{sbr3}{se215}{w10}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{esc109}{fy}{w20}【Hyo】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/83/20/1",
@@ -903,27 +1019,32 @@
   {
    "id": "SC_S/83/20/2",
    "jp": "{ef06w+008h+008s2}{bg4405}{sbi0}{bk0}{w30}【美里】{r}きゃッ！！{w}{c}",
-   "en": ""
+   "en": "{ef06w+008h+008s2}{bg4405}{sbi0}{bk0}{w30}【Misato】{r}Kyah!!{w}{c}",
+   "tl": "Kyah!!"
   },
   {
    "id": "SC_S/83/20/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}やべェ、沈むぞッ！！{r}隣の船に飛び移れッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Crap, we're sinkin'!! Jump to the{r}next boat!!{w}{c}",
+   "tl": "Crap, we're sinkin'!! Jump to the next boat!!"
   },
   {
    "id": "SC_S/83/20/4",
    "jp": "【雄慶】{r}そうだな。{r}みんな、行くぞッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Right. Everyone, let us go!{w}{c}",
+   "tl": "Right. Everyone, let us go!"
   },
   {
    "id": "SC_S/83/20/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}うッ、うんッ！！{r}藍も早くッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}O-Okay!! Aoi, you hurry too!!{w}{c}",
+   "tl": "O-Okay!! Aoi, you hurry too!!"
   },
   {
    "id": "SC_S/83/20/6",
    "jp": "【美里】{r}でッ、でも、雹さんが・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}B-But, Hyo-san is...{w}{c}",
+   "tl": "B-But, Hyo-san is..."
   },
   {
    "id": "SC_S/83/20/7",
@@ -940,7 +1061,8 @@
   {
    "id": "SC_S/83/20/9",
    "jp": "【京梧】{r}あの女、まさか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That woman... don't tell me...{w}{c}",
+   "tl": "That woman... don't tell me..."
   },
   {
    "id": "SC_S/83/20/10",
@@ -951,42 +1073,50 @@
   {
    "id": "SC_S/83/20/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}ガンリュウ・・・{r}そなたも共に逝こうぞ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Ganryu... you shall go with me to{r}the next world.{w}{c}",
+   "tl": "Ganryu... you shall go with me to the next world."
   },
   {
    "id": "SC_S/83/20/12",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{esc109}{sbo0}{bk0}{ef16x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}ちッ、やっぱり、{r}死ぬつもりか―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4405}{esc109}{sbo0}{bk0}{ef16x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Tch, I knew it, she means to die—{w}{c}",
+   "tl": "Tch, I knew it, she means to die—"
   },
   {
    "id": "SC_S/83/20/13",
    "jp": "【小鈴】{r}ふッ、船が沈んじゃうよ～ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Th-The boat's sinkinggg!!{w}{c}",
+   "tl": "Th-The boat's sinkinggg!!"
   },
   {
    "id": "SC_S/83/20/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}雹さん―――！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Hyo-san—!!{w}{c}",
+   "tl": "Hyo-san—!!"
   },
   {
    "id": "SC_S/83/20/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}どッ、どこ行くの、藍ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Wh-Where are you going, Aoi!!{w}{c}",
+   "tl": "Wh-Where are you going, Aoi!!"
   },
   {
    "id": "SC_S/83/20/16",
    "jp": "【美里】{r}あの人を救けないと。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I have to save her.{w}{c}",
+   "tl": "I have to save her."
   },
   {
    "id": "SC_S/83/20/17",
    "jp": "【小鈴】{r}そんな・・・、{r}もう、無理だよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}No way... It's too late!!{w}{c}",
+   "tl": "No way... It's too late!!"
   },
   {
    "id": "SC_S/83/20/18",
    "jp": "{ef06w+008h+008s2}{bg4405}{sbi0}{bk0}【美里】{r}きゃッ！！{w}{c}",
-   "en": ""
+   "en": "{ef06w+008h+008s2}{bg4405}{sbi0}{bk0}【Misato】{r}Kyah!!{w}{c}",
+   "tl": "Kyah!!"
   },
   {
    "id": "SC_S/83/20/19",
@@ -997,7 +1127,8 @@
   {
    "id": "SC_S/83/20/20",
    "jp": "【京梧】{r}沈むぞ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She's goin' down—!!{w}{c}",
+   "tl": "She's goin' down—!!"
   },
   {
    "id": "SC_S/83/20/21",
@@ -1014,12 +1145,14 @@
   {
    "id": "SC_S/83/20/23",
    "jp": "{mi0}{mu46}【美里】{r}なぜ・・・なぜ、{r}逃げなかったの・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu46}【Misato】{r}Why... why didn't you run...{w}{c}",
+   "tl": "Why... why didn't you run..."
   },
   {
    "id": "SC_S/83/20/24",
    "jp": "【美里】{r}なぜ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why...{w}{c}",
+   "tl": "Why..."
   },
   {
    "id": "SC_S/83/20/25",
@@ -1030,17 +1163,20 @@
   {
    "id": "SC_S/83/20/26",
    "jp": "【小鈴】{r}あれ・・・？{r}あそこ、何か浮いてるよッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Huh...? Hey, something's floating{r}over there!{w}{c}",
+   "tl": "Huh...? Hey, something's floating over there!"
   },
   {
    "id": "SC_S/83/20/27",
    "jp": "{w20}{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5188}【雄慶】{r}これは―――。{w}{c}",
-   "en": ""
+   "en": "{w20}{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5188}【Yukei】{r}This is—{w}{c}",
+   "tl": "This is—"
   },
   {
    "id": "SC_S/83/20/28",
    "jp": "【美里】{r}この珠は、御神槌さんの{r}持っていたのと同じ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}This orb... it's the same as the one{r}Mikazuchi-san had...{w}{c}",
+   "tl": "This orb... it's the same as the one Mikazuchi-san had..."
   },
   {
    "id": "SC_S/83/20/29",
@@ -1057,12 +1193,14 @@
   {
    "id": "SC_S/83/20/31",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4316}{ed}{mo3}{esc208}【美里】{r}どうして死ななければ{r}ならなかったの・・・？{w100}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4316}{ed}{mo3}{esc208}【Misato】{r}Why did she have to die...?{w100}{c}",
+   "tl": "Why did she have to die...?"
   },
   {
    "id": "SC_S/83/20/32",
    "jp": "【美里】{r}どうして殺さなければ{r}ならなかったの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why did we have to kill her...?{w100}{c}",
+   "tl": "Why did we have to kill her...?"
   },
   {
    "id": "SC_S/83/20/33",
@@ -1073,22 +1211,26 @@
   {
    "id": "SC_S/83/20/34",
    "jp": "【美里】{r}恨んで、憎んで・・・{r}復讐のために生きて―――、{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Hating, resenting... living for{r}revenge—{w100}{c}",
+   "tl": "Hating, resenting... living for revenge—"
   },
   {
    "id": "SC_S/83/20/35",
    "jp": "【美里】{r}死んでしまったら、{r}何にもならないじゃない。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}and then dying... it all comes to{r}nothing.{w100}{c}",
+   "tl": "and then dying... it all comes to nothing."
   },
   {
    "id": "SC_S/83/20/36",
    "jp": "【美里】{r}あなたは人形じゃない。{r}人間なのに・・・。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}You weren't a puppet. You were a{r}human being...{w100}{c}",
+   "tl": "You weren't a puppet. You were a human being..."
   },
   {
    "id": "SC_S/83/20/37",
    "jp": "【美里】{r}どうして・・・{r}どうして―――。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why... Why—{w100}{c}",
+   "tl": "Why... Why—"
   },
   {
    "id": "SC_S/83/20/38",
@@ -1099,17 +1241,20 @@
   {
    "id": "SC_S/83/20/39",
    "jp": "【美里】{r}どうしたら、{l}鬼道衆{(}あのひと{)}たちと{r}私たちは{l}解{(}わか{)}りあえるの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}How can the Kido Clan and we ever{r}understand each other...?{w100}{c}",
+   "tl": "How can the Kido Clan and we ever understand each other...?"
   },
   {
    "id": "SC_S/83/20/40",
    "jp": "【美里】{r}どうしたら、あの人たちは{r}私たちの罪を許してくれるの・・・？{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}How can they ever forgive us our{r}sins...?{w100}{c}",
+   "tl": "How can they ever forgive us our sins...?"
   },
   {
    "id": "SC_S/83/20/41",
    "jp": "【美里】{r}誰か・・・教えて・・・。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Someone... tell me...{w100}{c}",
+   "tl": "Someone... tell me..."
   },
   {
    "id": "SC_S/83/20/42",

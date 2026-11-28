@@ -2,14 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ae: b071-b083 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73 done, SC_S/81 started). Progress: `python -X utf8 tools/batches.py progress` (18k units, ~300k / 1.63M JP
-  chars, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+- **Phase:** 6. Translate in progress (session af: b084-b093 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83 done). Progress: `python -X utf8 tools/batches.py progress` (~354k / 1.63M JP chars, 0 problems).
+  Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session af):** b084-b090 split (rest of SC_S/81), not translated: start at b084. Then `split --only
-  SC_S/82/` (then 83, 91 ... numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does
-  not take 311). SC_S/81 so far: River Opening day; Tokisuza reveals the shogun Iemochi at the fireworks is a
-  puppet double (clan of puppeteers) set as bait; Inugami called to Ryusenji, rejects Tokisuza.
+- **Next (session ag):** `split --only SC_S/91/` (then 92, 93, 101 ... numeric order of the 2-digit SC_S scenes
+  first; `--only SC_S/31/` with the slash does not take 311). Episode 8 (SC_S/81-83) story: River Opening; the
+  shogun at the fireworks is Hyo's puppet double; Kyoshiro Kamui (oni-masked swordsman) duels Kyogo; western-domain
+  assassins pose as the Kido Clan; the golden-haired "mermaid" girl from the freak show prophesies ("Yin and yang
+  unite to become the Supreme Ultimate", "the wheel of time is closed"); Hyo (Kido Clan, survivor of the puppeteer
+  village the shogunate wiped out) turns oni, Yukei saves her, she leaves with Ganryu; an orb like Mikazuchi's.
+- **Session af terms / voices:** Hyo (雹: わらわ/そなた/じゃ -> formal archaic, no contractions, "dogs of the
+  shogunate"), Ganryu (her puppet), Kyoshiro Kamui (curt, "I have no name to give the weak"), Enku keeps "you" (not
+  "ye"). Plates: Garyukan Disciple 1-4, Disciples, Takeru's Voice, Samurai, Woman Riding a Puppet (= Hyo),
+  Oni-Masked Man 1/2 / Men / Swordsman, Shady Man / Freak Show Owner, Woman's Voice in His Head, Golden-Haired Girl,
+  Mikuriya's Voice, Crowd, Spectators, Voice, Shogunate Retainer(s), Retainer's Voice. Captions "Hanazono
+  Inari—Noon", "Shido's Row House", "Kyoka's Row House", "Ryogoku Bridge—6 p.m.", "Pleasure Boat—7 p.m.", "Row of
+  Freak Shows—". 人の剣 = "human's sword" (SC_S/51 form), 押忍 = "Osu", 浅葱裏 = "country-bumpkin samurai", Kikaku
+  haiku 壱両が花火間もなき光かな = "A single ryo gone—fireworks, a light that lasts not a moment." Fix:
+  `has_term` skips 両 before の (両の脚 "both legs" tripped the ryo term). Known inconsistency: Enku's 家茂様 lines
+  (b087) say "Lord Iemochi" (check passed: ruby?), crowd / Misato lines say "Iemochi-sama".
 - **Faster loop (session ae):** write one English line per tlview row (spk rows first, same order) to
   `work/tl/bNNN.en.txt` with the Write tool, then `python -X utf8 tools/tlpaste.py bNNN` writes `bNNN.out.tsv`
   with the ids (fails on a count mismatch). Hand-copied ids shifted a block once in b073.
@@ -77,7 +89,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b083 (no reviewer run in sessions x-ae): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b093 (no reviewer run in sessions x-af): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
