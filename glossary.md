@@ -201,6 +201,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 鬼兵隊 | Oni Corps | | the shogunate's trial unit (Mifuyu's?), SC_S/104 | |
 | 泉岳寺 | Sengakuji | | caption "Sengakuji—Afternoon" (24 limit) | |
 | 天の岩戸 | Heavenly Rock Cave | | SC_S/104 Grave Voice | |
+| 金王八幡 | Konno Hachiman | | 金王八幡神社 -> Konno Hachiman Shrine, Kongo's shrine in Hanezawa Village (羽根沢村) on the Shibukawa (渋川), SC_S/111 | |
+| 龍穴 | dragon point | | where dragon veins gather (Kongo, SC_S/111) | |
+| 市子 | medium | | 市子のお七 -> Oshichi the medium; 口寄せ -> call up (the dead); 梓弓 -> azusa bow | |
+| 家光 | Iemitsu | | Lord Iemitsu, 3rd shogun; mother 春日局 -> Lady Kasuga | |
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
