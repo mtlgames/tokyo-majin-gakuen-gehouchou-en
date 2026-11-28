@@ -564,4 +564,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | くぐもった男の声 | Muffled Man's Voice |
 | 鳥面の男 | Bird-Masked Man |
 | 火邑の声 | Homura's Voice |
+| 重々しい声 | Grave Voice |
 
