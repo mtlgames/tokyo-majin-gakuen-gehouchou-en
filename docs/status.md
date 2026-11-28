@@ -2,10 +2,28 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 36 problems
-  (houjin.mscd measured; kanji/numeral/name.misc tables marked noise, D11); torture line done. Last build:
-  2026-11-28 `build.py --marker --fill` (disc 1 sha1 766ff73c; predates session i's extractor id changes, so
-  rebuild before tagging item.* shots), shop_sell + shikigami warps on it ok, b000 state regenerated.
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 33 problems
+  (scroll/scene_list out as dead copies, D12; item.25 gone after the dakuten fix); torture line done. Last build:
+  2026-11-28 session k `build.py --marker --fill` (disc 1 built after the dakuten re-extract; tags current),
+  b000 / reijou / shikigami states regenerated on the previous build (only shop/comp ids differ).
+- **Session 2026-11-28 k (play session `work/play/rk`):**
+  - **Extractor:** separate dakuten 814A/814B (゛゜) count as text in `textscan._parts`: the `J`-prefixed readings
+    are now `ひ゛ゃっこ` etc. (EQUIP, SHOP_OT, Y_HEN, COMP re-extracted; noise marks kept: NAME/OV_OP/SHOP/SIKI/SLPS
+    JSON restored from git since only their kinds changed). Still junk: comp.misc `貴人 ` / `を少し回復させる。`
+    (COMP@200C/@71CA), SHOP_OT `er.mオリハルコン` (@30A4), `　　　.R手甲` (@8EC).
+  - **D12:** all `scroll` pages and `{_}` lists are dead copies, out of the gate (`tools/groups.py` DEAD); phase 9
+    `jp_left` must list them as known JP.
+  - **霊場 battle reached** (new entry `reijou_battle`, regen ok: state lands in the battle on a help box, timing varies: circle until the move prompt): 霊場 grid -> circle deploys 龍斗 ->
+    start -> 編成/戦闘開始 (graphics) -> dungeon card (slps_033.label 総討数/限定品/獲得金 + slps_033.shop description,
+    both measured groups) -> 龍泉寺地下 battle (野犬 x3, toad, crow: REI_ENEM). 5 help boxes (slps_033.battle,
+    ov_slg.exe). Command menu (cross on the move prompt): 5 plaques `#571 / 技 / #571 x3`. **4th = unit status
+    screen** (L2/R2 tabs, equip row = item.14, measured): its tab labels draw as 2x2 cells (`#5`/`?1`, source
+    unknown: not STAT_SCR, which holds skill names + `(readings)` = skill popups). Tab 2 list empty at lv 1.
+    **5th** left the map idle for 1800+ frames with no enemy turn (stall, or a mode needing a key): try the same on
+    the original disc before calling it a marker-build bug.
+  - Enemy names (rei_enem.mscd `野　犬` / `(やけん)`) need the cursor on an enemy: d-pad moves the move-target
+    cursor (right = down-right, up = up-right) but the panel kept showing 龍斗; try the free cursor at turn start
+    (before circle on the unit) or the 4th plaque's view on an enemy turn.
 - **Session 2026-11-28 j (play sessions `work/play/{bs,dp}`):**
   - **houjin.mscd measured** (`docs/boxes/houjin_help.png`): b000 state, `--wait 2600`, circle x4 (gap 120)
     dismisses the tutorial boxes; then circle on the selected unit opens a help box with the formation name +
@@ -29,7 +47,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 式神創成 -> circle opens 式神羅写 (SIKI.MTP, `docs/boxes/siki_record.png`): item.14 name, item.28 lines at 28
     letters with room. Bottom key-help bar (選択 装備 能力 台詞 戻る) and the kana tab row are graphics: check
     they are in the graphics survey. COMP.MFP (comp.*) needs a recorded shikigami: not reached yet.
-  - Still junk in item.misc / item.25: `J`-prefixed readings (`Jゃっこ` EQUIP@B27A = bytes `82D0 814A 82E1..` at
+  - (fixed in session k) Still junk in item.misc / item.25: `J`-prefixed readings (`Jゃっこ` EQUIP@B27A = bytes `82D0 814A 82E1..` at
     B276, びゃっこ with a separate dakuten 814A ゛): 814A/814B are not FONT chars, so the run splits, `ひ` is
     dropped and the grow-back takes the 4A byte as ASCII "J". Fix in `extract.sites`/`textscan` (treat 814A/814B
     as text), then re-extract only the affected JSONs (move them aside, `extract.py`, diff like session i: keeps

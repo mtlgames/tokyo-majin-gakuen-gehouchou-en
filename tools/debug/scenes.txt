@@ -29,6 +29,8 @@ shop save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,circle,w300
 kawaraban save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right,w30,circle,w300
 reijou save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*2,w30,circle,w300
 shikigami save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*3,w30,circle,w300
+# 霊場 -> deploy 龍斗, start, 戦闘開始, dungeon card (龍泉寺地下), REI_ENEM battle; ends on the move prompt after 5 help boxes
+reijou_battle save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*2,w30,circle,w300,circle,w300,start,w600,down,w20,circle,w2400,circle,w3000,circle,w120,circle,w120,circle,w120,circle,w300,circle,w300
 # shop with 100 shared-pool items (records b1 = 0..99): sell list
 shop_sell save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300
 shop_items save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300
