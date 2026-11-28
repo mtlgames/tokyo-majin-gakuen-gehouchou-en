@@ -17,37 +17,44 @@
   {
    "id": "SC_S/262/2/0",
    "jp": "{sbr0}{se57}{sbr1}{se220}{sbr2}{se79}{sbr3}{se215}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4317}【風祭】{r}見ろよ、船が消えるぜッ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se57}{sbr1}{se220}{sbr2}{se79}{sbr3}{se215}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4317}【Kazamatsuri】{r}Look, the ship's vanishin'!{w}{c}",
+   "tl": "Look, the ship's vanishin'!"
   },
   {
    "id": "SC_S/262/2/1",
    "jp": "{esc305}{w100}{ef01x+000y+000w+000h+000s3bo3}{w165}{sbo3}{bk3}{escstop}{sbr0}{se211}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg5160}{w60}【風祭】{r}ここは、鬼哭村―――。{w}{c}",
-   "en": ""
+   "en": "{esc305}{w100}{ef01x+000y+000w+000h+000s3bo3}{w165}{sbo3}{bk3}{escstop}{sbr0}{se211}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg5160}{w60}【Kazamatsuri】{r}This is Kikoku Village—{w}{c}",
+   "tl": "This is Kikoku Village—"
   },
   {
    "id": "SC_S/262/2/2",
    "jp": "【蜉蝣】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}.........{w}{c}",
+   "tl": "........."
   },
   {
    "id": "SC_S/262/2/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}{sbr1}{se19}【蜉蝣】{r}あたしの術を{r}打ち破るとはねえ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}{sbr1}{se19}【Kagero】{r}To think you'd break my art...{w}{c}",
+   "tl": "To think you'd break my art..."
   },
   {
    "id": "SC_S/262/2/4",
    "jp": "【蜉蝣】{r}なかなか面白い真似{r}してくれるじゃないのさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}You've pulled off quite an{r}interesting stunt, haven't you?{w}{c}",
+   "tl": "You've pulled off quite an interesting stunt, haven't you?"
   },
   {
    "id": "SC_S/262/2/5",
    "jp": "{sbo3}{bk0}{mi0}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch04105}【蜉蝣】{r}そうかい。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk0}{mi0}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch04105}【Kagero】{r}I see.{w}{c}",
+   "tl": "I see."
   },
   {
    "id": "SC_S/262/2/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}あの強い氣の正体は、{pm}　{pn}{r}―――あんただったのかい。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}So the source of that strong ki was{r}you—{pm} {pn}.{w}{c}",
+   "tl": "So the source of that strong ki was you—{pm} {pn}."
   },
   {
    "id": "SC_S/262/2/7",
@@ -57,17 +64,20 @@
   {
    "id": "SC_S/262/3/0",
    "jp": "【蜉蝣】{r}ほう？　おもしろい子だねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Oh? What an interesting boy.{w}{c}",
+   "tl": "Oh? What an interesting boy."
   },
   {
    "id": "SC_S/262/3/1",
    "jp": "【蜉蝣】{r}その言葉に嘘が無ければ、{r}あたしが飼ってあげるよ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}If there's no lie in those words,{r}I'll keep you as my pet.{w}{c}",
+   "tl": "If there's no lie in those words, I'll keep you as my pet."
   },
   {
    "id": "SC_S/262/3/2",
    "jp": "【蜉蝣】{r}ほほほほほッ！！{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Ho ho ho ho ho!!{w}{c}",
+   "tl": "Ho ho ho ho ho!!"
   },
   {
    "id": "SC_S/262/3/3",
@@ -77,12 +87,14 @@
   {
    "id": "SC_S/262/4/0",
    "jp": "【蜉蝣】{r}あたしはね、調子のいい{r}ヤツもキライじゃないさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}You know, I don't mind smooth{r}talkers either.{w}{c}",
+   "tl": "You know, I don't mind smooth talkers either."
   },
   {
    "id": "SC_S/262/4/1",
    "jp": "【蜉蝣】{r}ほほほほほ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Ho ho ho ho ho.{w}{c}",
+   "tl": "Ho ho ho ho ho."
   },
   {
    "id": "SC_S/262/4/2",
@@ -92,12 +104,14 @@
   {
    "id": "SC_S/262/5/0",
    "jp": "【蜉蝣】{r}自分の事はよくわかってる・・・。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}You know yourself well...{w}{c}",
+   "tl": "You know yourself well..."
   },
   {
    "id": "SC_S/262/5/1",
    "jp": "【蜉蝣】{r}そういいたいのかい？{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Is that what you want to say?{w}{c}",
+   "tl": "Is that what you want to say?"
   },
   {
    "id": "SC_S/262/5/2",
@@ -107,12 +121,14 @@
   {
    "id": "SC_S/262/6/0",
    "jp": "【蜉蝣】{r}あたしはね、調子のいい{r}ヤツもキライじゃないさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}You know, I don't mind smooth{r}talkers either.{w}{c}",
+   "tl": "You know, I don't mind smooth talkers either."
   },
   {
    "id": "SC_S/262/6/1",
    "jp": "【蜉蝣】{r}ほほほほほ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Ho ho ho ho ho.{w}{c}",
+   "tl": "Ho ho ho ho ho."
   },
   {
    "id": "SC_S/262/6/2",
@@ -122,12 +138,14 @@
   {
    "id": "SC_S/262/7/0",
    "jp": "【蜉蝣】{r}くくくッ・・・まあ、{r}そんな事はどうでもいいさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Heh heh heh... well, never mind{r}that.{w}{c}",
+   "tl": "Heh heh heh... well, never mind that."
   },
   {
    "id": "SC_S/262/7/1",
    "jp": "【蜉蝣】{r}どうせもうすぐ{r}終わりなんだからねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}It'll all be over soon anyway.{w}{c}",
+   "tl": "It'll all be over soon anyway."
   },
   {
    "id": "SC_S/262/7/2",
@@ -137,12 +155,14 @@
   {
    "id": "SC_S/262/8/0",
    "jp": "【蜉蝣】{r}くくくッ・・・その顔いいねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Heh heh heh... I like that face.{w}{c}",
+   "tl": "Heh heh heh... I like that face."
   },
   {
    "id": "SC_S/262/8/1",
    "jp": "【蜉蝣】{r}あたしの好きな顔だよ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}That's the kind of face I love.{w}{c}",
+   "tl": "That's the kind of face I love."
   },
   {
    "id": "SC_S/262/8/2",
@@ -152,12 +172,14 @@
   {
    "id": "SC_S/262/9/0",
    "jp": "【蜉蝣】{r}くくくッ・・・まあ、{r}そんな事はどうでもいいさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Heh heh heh... well, never mind{r}that.{w}{c}",
+   "tl": "Heh heh heh... well, never mind that."
   },
   {
    "id": "SC_S/262/9/1",
    "jp": "【蜉蝣】{r}どうせもうすぐ{r}終わりなんだからねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}It'll all be over soon anyway.{w}{c}",
+   "tl": "It'll all be over soon anyway."
   },
   {
    "id": "SC_S/262/9/2",
@@ -167,12 +189,14 @@
   {
    "id": "SC_S/262/10/0",
    "jp": "【蜉蝣】{r}くくくッ・・・その顔いいねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Heh heh heh... I like that face.{w}{c}",
+   "tl": "Heh heh heh... I like that face."
   },
   {
    "id": "SC_S/262/10/1",
    "jp": "【蜉蝣】{r}あたしの好きな顔だよ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}That's the kind of face I love.{w}{c}",
+   "tl": "That's the kind of face I love."
   },
   {
    "id": "SC_S/262/10/2",
@@ -182,12 +206,14 @@
   {
    "id": "SC_S/262/11/0",
    "jp": "【蜉蝣】{r}くくくッ・・・まあ、{r}そんな事はどうでもいいさ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Heh heh heh... well, never mind{r}that.{w}{c}",
+   "tl": "Heh heh heh... well, never mind that."
   },
   {
    "id": "SC_S/262/11/1",
    "jp": "【蜉蝣】{r}どうせもうすぐ{r}終わりなんだからねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}It'll all be over soon anyway.{w}{c}",
+   "tl": "It'll all be over soon anyway."
   },
   {
    "id": "SC_S/262/11/2",
@@ -197,27 +223,32 @@
   {
    "id": "SC_S/262/12/0",
    "jp": "【蜉蝣】{r}仕方ないねえ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Can't be helped.{w}{c}",
+   "tl": "Can't be helped."
   },
   {
    "id": "SC_S/262/12/1",
    "jp": "【蜉蝣】{r}あたしの{l}蟲毒{(}こどく{)}で、{r}じわじわと殺してあげるよ。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}I'll kill you slowly with my insect{r}poison.{w}{c}",
+   "tl": "I'll kill you slowly with my insect poison."
   },
   {
    "id": "SC_S/262/12/2",
    "jp": "【九角】{r}ふッ、生憎だが、死ぬのはお前だ。{r}覚悟するがいい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Heh, unfortunately, the one dying is{r}you. Prepare yourself.{w}{c}",
+   "tl": "Heh, unfortunately, the one dying is you. Prepare yourself."
   },
   {
    "id": "SC_S/262/12/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04101}【蜉蝣】{r}ふんッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04101}【Kagero】{r}Hmph.{w}{c}",
+   "tl": "Hmph."
   },
   {
    "id": "SC_S/262/12/4",
    "jp": "【{l}威圧的{(}いあつてき{)}な男の声】{r}まあ、待て。{r}蜉蝣よ―――。{w}{c}",
-   "en": ""
+   "en": "【Imposing Man's Voice】{r}Now, wait. Kagero—{w}{c}",
+   "tl": "Now, wait. Kagero—"
   },
   {
    "id": "SC_S/262/12/5",
@@ -228,22 +259,26 @@
   {
    "id": "SC_S/262/12/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04105}【蜉蝣】{r}これは、わざわざ{r}おいで下さいますとは。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04105}【Kagero】{r}To think you'd trouble yourself to{r}come in person.{w}{c}",
+   "tl": "To think you'd trouble yourself to come in person."
   },
   {
    "id": "SC_S/262/12/7",
    "jp": "【威圧的な男の声】{r}後は、俺がやる。{r}お前は{l}退{(}さ{)}がっておれ。{w}{c}",
-   "en": ""
+   "en": "【Imposing Man's Voice】{r}I'll take it from here. Stand back.{w}{c}",
+   "tl": "I'll take it from here. Stand back."
   },
   {
    "id": "SC_S/262/12/8",
    "jp": "【蜉蝣】{r}は―――。{w}{c}",
-   "en": ""
+   "en": "【Kagero】{r}Yes—{w}{c}",
+   "tl": "Yes—"
   },
   {
    "id": "SC_S/262/12/9",
    "jp": "{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co1}{w10}【風祭】{r}あッ！！{r}待ちやがれッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co1}{w10}【Kazamatsuri】{r}Ah!! Hold it right there!!{w}{c}",
+   "tl": "Ah!! Hold it right there!!"
   },
   {
    "id": "SC_S/262/12/10",
@@ -254,7 +289,8 @@
   {
    "id": "SC_S/262/12/11",
    "jp": "【九桐】{r}紅い髪・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Red hair...{w}{c}",
+   "tl": "Red hair..."
   },
   {
    "id": "SC_S/262/12/12",
@@ -277,12 +313,14 @@
   {
    "id": "SC_S/262/12/15",
    "jp": "【九桐】{r}見世物だと？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}A show, you say?{w}{c}",
+   "tl": "A show, you say?"
   },
   {
    "id": "SC_S/262/12/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【紅蓮の髪の男】{r}そうだ。お前らと龍閃組の闘い、{r}全ては俺が仕組んだ事だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Crimson-Haired Man】{r}Yes. Your battles with the{r}Ryusengumi— I arranged them all.{w}{c}",
+   "tl": "Yes. Your battles with the Ryusengumi— I arranged them all."
   },
   {
    "id": "SC_S/262/12/17",
@@ -293,7 +331,8 @@
   {
    "id": "SC_S/262/12/18",
    "jp": "【九角】{r}何だと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What...{w}{c}",
+   "tl": "What..."
   },
   {
    "id": "SC_S/262/12/19",
@@ -304,12 +343,14 @@
   {
    "id": "SC_S/262/12/20",
    "jp": "【紅蓮の髪の男】{r}何故、徳川が、お前たちの計画を{r}容易に知る事ができたのか。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}How did the Tokugawa learn your{r}plans so easily?{w}{c}",
+   "tl": "How did the Tokugawa learn your plans so easily?"
   },
   {
    "id": "SC_S/262/12/21",
    "jp": "【紅蓮の髪の男】{r}何故、お前らが、ああも徳川に{r}恨みを持つようになったか―――、{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}How did you come to bear such a{r}grudge against the Tokugawa—{w}{c}",
+   "tl": "How did you come to bear such a grudge against the Tokugawa—"
   },
   {
    "id": "SC_S/262/12/22",
@@ -326,12 +367,14 @@
   {
    "id": "SC_S/262/12/24",
    "jp": "【紅蓮の髪の男】{r}お前らが、半端な知識で{r}外法を施してくれたお陰で、{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}Thanks to you working the Gehou with{r}only half-baked knowledge,{w}{c}",
+   "tl": "Thanks to you working the Gehou with only half-baked knowledge,"
   },
   {
    "id": "SC_S/262/12/25",
    "jp": "【紅蓮の髪の男】{r}この江戸を走る龍脈を乱す事が{r}容易となったわ。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}disturbing the dragon veins that run{r}through this Edo became easy.{w}{c}",
+   "tl": "disturbing the dragon veins that run through this Edo became easy."
   },
   {
    "id": "SC_S/262/12/26",
@@ -524,22 +567,26 @@
   {
    "id": "SC_S/262/22/0",
    "jp": "【九角】{r}{l}鬼道衆{(}わ　れ　ら{)}の外法が{r}半端なものだと・・・ッ！？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The Kido Clan's Gehou is{r}half-baked...?!{w}{c}",
+   "tl": "The Kido Clan's Gehou is half-baked...?!"
   },
   {
    "id": "SC_S/262/22/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【紅蓮の髪の男】{r}《{l}鬼道書{(}きどうしょ{)}》の真の力を理解せず{r}ただ{l}悪戯{(}いたずら{)}に施した{l}あ{(}・{)}{l}れ{(}・{)}を、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Crimson-Haired Man】{r}Not understanding the Kido Book's{r}true power, you merely toyed with{w}{c}【Crimson-Haired Man】{r}it.{w}{c}",
+   "tl": "Not understanding the Kido Book's true power, you merely toyed with it."
   },
   {
    "id": "SC_S/262/22/2",
    "jp": "【紅蓮の髪の男】{r}半端といわずして{r}何といえばよいのだ・・・？{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}What else could one call that but{r}half-baked...?{w}{c}",
+   "tl": "What else could one call that but half-baked...?"
   },
   {
    "id": "SC_S/262/22/3",
    "jp": "【九桐】{r}《鬼道書》の、真の力だと！？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}The Kido Book's true power?!{w}{c}",
+   "tl": "The Kido Book's true power?!"
   },
   {
    "id": "SC_S/262/22/4",
@@ -550,42 +597,50 @@
   {
    "id": "SC_S/262/22/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【紅蓮の髪の男】{r}{l}卑弥呼{(}ひみこ{)}の{l}遺{(}のこ{)}した《鬼道》とは、{r}ただの外法などではない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Crimson-Haired Man】{r}The Kido Himiko left behind is no{r}mere Gehou.{w}{c}",
+   "tl": "The Kido Himiko left behind is no mere Gehou."
   },
   {
    "id": "SC_S/262/22/6",
    "jp": "【紅蓮の髪の男】{r}{l}日本{(}このくに{)}を走る氣の道、{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}The path of ki that runs through{r}Japan—{w}{c}",
+   "tl": "The path of ki that runs through Japan—"
   },
   {
    "id": "SC_S/262/22/7",
    "jp": "【紅蓮の髪の男】{r}《龍脈》を統べる《力》を持った{r}《{l}黄龍之器{(}こうりゅうのうつわ{)}》を産み出す法なのだ。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}it is the art of giving birth to the{r}Receptacle of the Golden Dragon,{w}{c}【Crimson-Haired Man】{r}with the power to rule the dragon{r}veins.{w}{c}",
+   "tl": "it is the art of giving birth to the Receptacle of the Golden Dragon, with the power to rule the dragon veins."
   },
   {
    "id": "SC_S/262/22/8",
    "jp": "【九角】{r}《黄龍之器》？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The Receptacle of the Golden Dragon?{w}{c}",
+   "tl": "The Receptacle of the Golden Dragon?"
   },
   {
    "id": "SC_S/262/22/9",
    "jp": "【紅蓮の髪の男】{r}そうだ。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}Yes.{w}{c}",
+   "tl": "Yes."
   },
   {
    "id": "SC_S/262/22/10",
    "jp": "【紅蓮の髪の男】{r}俺は、自らをその《器》とする事で、{r}《龍脈》の《力》を手に入れる。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}By making myself that receptacle, I{r}will gain the power of the dragon{w}{c}【Crimson-Haired Man】{r}veins.{w}{c}",
+   "tl": "By making myself that receptacle, I will gain the power of the dragon veins."
   },
   {
    "id": "SC_S/262/22/11",
    "jp": "【紅蓮の髪の男】{r}そして、森羅万象を司り、{r}地上に{l}降臨{(}お{)}りた神となる。{w}{c}",
-   "en": ""
+   "en": "【Crimson-Haired Man】{r}Then I will govern all creation and{r}become a god come down to earth.{w}{c}",
+   "tl": "Then I will govern all creation and become a god come down to earth."
   },
   {
    "id": "SC_S/262/22/12",
    "jp": "【桔梗】{r}あんた・・・一体？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You... who on earth are you?{w}{c}",
+   "tl": "You... who on earth are you?"
   },
   {
    "id": "SC_S/262/22/13",
@@ -608,7 +663,8 @@
   {
    "id": "SC_S/262/22/16",
    "jp": "【九角】{r}柳生だと？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yagyu, you say?{w}{c}",
+   "tl": "Yagyu, you say?"
   },
   {
    "id": "SC_S/262/22/17",
@@ -807,7 +863,8 @@
   {
    "id": "SC_S/262/32/1",
    "jp": "【桔梗】{r}そんな事ないよッ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/262/32/2",
@@ -835,7 +892,8 @@
   {
    "id": "SC_S/262/33/2",
    "jp": "【桔梗】{r}それは違うッ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's wrong!{w}{c}",
+   "tl": "That's wrong!"
   },
   {
    "id": "SC_S/262/33/3",
@@ -851,12 +909,14 @@
   {
    "id": "SC_S/262/34/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr1}{se63}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あたしたちは、{r}夢と希望を信じている。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr1}{se63}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}We believe in dreams and hope.{w}{c}",
+   "tl": "We believe in dreams and hope."
   },
   {
    "id": "SC_S/262/34/1",
    "jp": "【桔梗】{r}人の想いってのは、{r}そんなに軽いものじゃないのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}People's feelings aren't such light{r}things.{w}{c}",
+   "tl": "People's feelings aren't such light things."
   },
   {
    "id": "SC_S/262/34/2",
@@ -895,7 +955,8 @@
   {
    "id": "SC_S/262/36/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}何だと・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}What...{w}{c}",
+   "tl": "What..."
   },
   {
    "id": "SC_S/262/36/3",
@@ -912,12 +973,14 @@
   {
    "id": "SC_S/262/36/5",
    "jp": "【柳生　宗祟】{r}お前らの夢は、{r}今、{l}潰{(}つい{)}える―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Your dreams end now—{w}{c}",
+   "tl": "Your dreams end now—"
   },
   {
    "id": "SC_S/262/36/6",
    "jp": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa01746}【九角】{r}く―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa01746}【Kozunu】{r}Ngh—!!{w}{c}",
+   "tl": "Ngh—!!"
   },
   {
    "id": "SC_S/262/36/7",
@@ -946,12 +1009,14 @@
   {
    "id": "SC_S/262/36/11",
    "jp": "【九桐】{r}桔梗ッ！！{r}若を頼む―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Kikyo!! Look after the young lord—{w}{c}",
+   "tl": "Kikyo!! Look after the young lord—"
   },
   {
    "id": "SC_S/262/36/12",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ああ、わかった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Yes, I've got him.{w}{c}",
+   "tl": "Yes, I've got him."
   },
   {
    "id": "SC_S/262/36/13",
@@ -968,7 +1033,8 @@
   {
    "id": "SC_S/262/36/15",
    "jp": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa30280}【桔梗】{r}あァァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa30280}【Kikyo】{r}Aaaaaaah!!{w}{c}",
+   "tl": "Aaaaaaah!!"
   },
   {
    "id": "SC_S/262/36/16",
@@ -991,7 +1057,8 @@
   {
    "id": "SC_S/262/36/19",
    "jp": "【九桐】{r}風祭ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Kazamatsuri!!{w}{c}",
+   "tl": "Kazamatsuri!!"
   },
   {
    "id": "SC_S/262/36/20",
@@ -1014,7 +1081,8 @@
   {
    "id": "SC_S/262/36/23",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}貴様・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}You bastard...{w}{c}",
+   "tl": "You bastard..."
   },
   {
    "id": "SC_S/262/36/24",
@@ -1031,12 +1099,14 @@
   {
    "id": "SC_S/262/36/26",
    "jp": "【九桐】{r}でりゃァァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Hyaaaaaah!!{w}{c}",
+   "tl": "Hyaaaaaah!!"
   },
   {
    "id": "SC_S/262/36/27",
    "jp": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa30295}【九桐】{r}うおォォォォッ！！{w}{c}",
-   "en": ""
+   "en": "{esc102}{w80}{ef01x+000y+000w+000h+000s3bo0}{w10}{escstop}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{xa30295}【Kudo】{r}Raaaaaagh!!{w}{c}",
+   "tl": "Raaaaaagh!!"
   },
   {
    "id": "SC_S/262/36/28",
@@ -1047,7 +1117,8 @@
   {
    "id": "SC_S/262/36/29",
    "jp": "【九桐】{r}ば・・・馬鹿な・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I-Impossible...{w}{c}",
+   "tl": "I-Impossible..."
   },
   {
    "id": "SC_S/262/36/30",
@@ -1076,7 +1147,8 @@
   {
    "id": "SC_S/262/36/34",
    "jp": "【柳生　宗祟】{r}お前らニンゲンが、{r}この世を終焉に導いたのだ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}It is you humans who have led this{r}world to its end.{w}{c}",
+   "tl": "It is you humans who have led this world to its end."
   },
   {
    "id": "SC_S/262/36/35",
@@ -1447,7 +1519,8 @@
   {
    "id": "SC_S/262/48/4",
    "jp": "{mi0}{mu60}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03100}【九角】{r}お前は・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu60}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03100}【Kozunu】{r}You...{w}{c}",
+   "tl": "You..."
   },
   {
    "id": "SC_S/262/48/5",
@@ -1458,7 +1531,8 @@
   {
    "id": "SC_S/262/48/6",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg4295}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5160}【柳生　宗祟】{r}お前らの仲間だった男だ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg4295}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5160}【Munetaka Yagyu】{r}A man who was your comrade.{w}{c}",
+   "tl": "A man who was your comrade."
   },
   {
    "id": "SC_S/262/48/7",
@@ -1469,7 +1543,8 @@
   {
    "id": "SC_S/262/48/8",
    "jp": "【九角】{r}ぜのん・・・だと？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Zenon, you say...?{w}{c}",
+   "tl": "Zenon, you say...?"
   },
   {
    "id": "SC_S/262/48/9",
@@ -1504,22 +1579,26 @@
   {
    "id": "SC_S/262/48/14",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg6573}【柳生　宗祟】{r}是怨は、俺の{l}命{(}めい{)}で、{r}龍閃組に力を貸していた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg6573}【Munetaka Yagyu】{r}On my orders, Zenon was lending his{r}strength to the Ryusengumi.{w}{c}",
+   "tl": "On my orders, Zenon was lending his strength to the Ryusengumi."
   },
   {
    "id": "SC_S/262/48/15",
    "jp": "【柳生　宗祟】{r}{l}支奴{(}し　ど{)}という名でな。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Under the name Shido.{w}{c}",
+   "tl": "Under the name Shido."
   },
   {
    "id": "SC_S/262/48/16",
    "jp": "【九桐】{r}支奴だと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Shido...{w}{c}",
+   "tl": "Shido..."
   },
   {
    "id": "SC_S/262/48/17",
    "jp": "【柳生　宗祟】{r}鬼道衆と龍閃組―――双方の{r}動向を探り、闘わせる。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}The Kido Clan and the Ryusengumi—{r}spy on the movements of both, and{w}{c}【Munetaka Yagyu】{r}make them fight.{w}{c}",
+   "tl": "The Kido Clan and the Ryusengumi— spy on the movements of both, and make them fight."
   },
   {
    "id": "SC_S/262/48/18",
@@ -1530,32 +1609,38 @@
   {
    "id": "SC_S/262/48/19",
    "jp": "【風祭】{r}嘘つくんじゃねェッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Quit lyin'!!{w}{c}",
+   "tl": "Quit lyin'!!"
   },
   {
    "id": "SC_S/262/48/20",
    "jp": "【風祭】{r}嵐王が、支奴とかいう奴だったら、{r}龍閃組だって怪しむ筈だろ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}If Ran'o was that Shido guy, the{r}Ryusengumi would've gotten{w}{c}【Kazamatsuri】{r}suspicious too!{w}{c}",
+   "tl": "If Ran'o was that Shido guy, the Ryusengumi would've gotten suspicious too!"
   },
   {
    "id": "SC_S/262/48/21",
    "jp": "【九桐】{r}そうだ。それに、嵐王と{r}支奴が同じ人間だというなら、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Yes. Besides, if Ran'o and Shido{r}were the same man,{w}{c}",
+   "tl": "Yes. Besides, if Ran'o and Shido were the same man,"
   },
   {
    "id": "SC_S/262/48/22",
    "jp": "【九桐】{r}片方が存在する時には、{r}もう片方は、存在できない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}whenever one of them was present,{r}the other couldn't be.{w}{c}",
+   "tl": "whenever one of them was present, the other couldn't be."
   },
   {
    "id": "SC_S/262/48/23",
    "jp": "【九桐】{r}それを、今まで、{r}どう誤魔化してきたというのだ？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}How could he have hidden that until{r}now?{w}{c}",
+   "tl": "How could he have hidden that until now?"
   },
   {
    "id": "SC_S/262/48/24",
    "jp": "【柳生　宗祟】{r}ふんッ。では、お前らは、{r}今まで、気付いたというのか？{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Hmph. Then did any of you notice{r}until now?{w}{c}",
+   "tl": "Hmph. Then did any of you notice until now?"
   },
   {
    "id": "SC_S/262/48/25",
@@ -1572,7 +1657,8 @@
   {
    "id": "SC_S/262/48/27",
    "jp": "【桔梗】{r}まさか・・・、{r}{l}式神{(}しきがみ{)}を{l}遣{(}つか{)}って―――。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Don't tell me... he used shikigami—{w}{c}",
+   "tl": "Don't tell me... he used shikigami—"
   },
   {
    "id": "SC_S/262/48/28",
@@ -1583,7 +1669,8 @@
   {
    "id": "SC_S/262/48/29",
    "jp": "{sbr3}{se62}【九角】{r}嵐王・・・、{r}お前・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr3}{se62}【Kozunu】{r}Ran'o... you...{w}{c}",
+   "tl": "Ran'o... you..."
   },
   {
    "id": "SC_S/262/48/30",
@@ -1593,7 +1680,8 @@
   {
    "id": "SC_S/262/49/0",
    "jp": "{sbr0}{se79}{sbr1}{se89}{sbi0}{bk3}【嵐王】{r}我ガ名ハ、是怨―――。{r}コノ世ハ闇ニ包マレル。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se79}{sbr1}{se89}{sbi0}{bk3}【Ran'o】{r}My Name Is Zenon— This World Shall{r}Be Swallowed By Darkness.{w}{c}",
+   "tl": "My Name Is Zenon— This World Shall Be Swallowed By Darkness."
   },
   {
    "id": "SC_S/262/49/1",
@@ -1604,12 +1692,14 @@
   {
    "id": "SC_S/262/49/2",
    "jp": "【嵐王】{r}滅ビルガイイ、{r}愚カナル者共ヨ―――。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Perish, You Fools—{w}{c}",
+   "tl": "Perish, You Fools—"
   },
   {
    "id": "SC_S/262/49/3",
    "jp": "【風祭】{r}嵐王ッ！！{r}目を覚ましやがれッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Ran'o!! Snap out of it!!{w}{c}",
+   "tl": "Ran'o!! Snap out of it!!"
   },
   {
    "id": "SC_S/262/49/4",
@@ -1620,33 +1710,39 @@
   {
    "id": "SC_S/262/49/5",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}仲間だと信じていた者に裏切られ、{r}闘うというのがどういう事か、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Betrayed by one you believed a{r}comrade— what it means to fight him,{w}{c}",
+   "tl": "Betrayed by one you believed a comrade— what it means to fight him,"
   },
   {
    "id": "SC_S/262/49/6",
    "jp": "【柳生　宗祟】{r}その身で、{r}たっぷりと味わうがいい。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}taste it to the full with your own{r}bodies.{w}{c}",
+   "tl": "taste it to the full with your own bodies."
   },
   {
    "id": "SC_S/262/49/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【柳生　宗祟】{r}破ァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Munetaka Yagyu】{r}Haaaaah!!{w}{c}",
+   "tl": "Haaaaah!!"
   },
   {
    "id": "SC_S/262/49/8",
    "jp": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{ef01x+0y+0w+0is}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4005}{fi}甲州街道{foc}【九桐】{r}こ・・・ここは、{l}甲州街道{(}こうしゅうかいどう{)}ッ！！{w}{c}",
-   "en": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{ef01x+0y+0w+0is}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4005}{fi}Koshu Road{foc}【九桐】{r}こ・・・ここは、{l}甲州街道{(}こうしゅうかいどう{)}ッ！！{w}{c}",
-   "tl_cap": "Koshu Road"
+   "en": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{ef01x+0y+0w+0is}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4005}{fi}Koshu Road{foc}【Kudo】{r}Th... This is the Koshu Road!!{w}{c}",
+   "tl_cap": "Koshu Road",
+   "tl": "Th... This is the Koshu Road!!"
   },
   {
    "id": "SC_S/262/49/9",
    "jp": "【柳生　宗祟】{r}くっくっくっ、{r}桜の花と共に散るがよい。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh heh heh. Scatter along with the{r}cherry blossoms.{w}{c}",
+   "tl": "Heh heh heh. Scatter along with the cherry blossoms."
   },
   {
    "id": "SC_S/262/49/10",
    "jp": "【柳生　宗祟】{r}行け、是怨よ―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Go, Zenon—{w}{c}",
+   "tl": "Go, Zenon—"
   },
   {
    "id": "SC_S/262/49/11",
@@ -1657,17 +1753,20 @@
   {
    "id": "SC_S/262/49/12",
    "jp": "【九桐】{r}嵐王ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Ran'o!!{w}{c}",
+   "tl": "Ran'o!!"
   },
   {
    "id": "SC_S/262/49/13",
    "jp": "【嵐王】{r}滅ビノ風ヨ―――。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Wind Of Destruction—{w}{c}",
+   "tl": "Wind Of Destruction—"
   },
   {
    "id": "SC_S/262/49/14",
    "jp": "【嵐王】{r}死ネ、ニンゲンヨ―――。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Die, Human—{w}{c}",
+   "tl": "Die, Human—"
   },
   {
    "id": "SC_S/262/49/15",
@@ -1683,7 +1782,8 @@
   {
    "id": "SC_S/262/50/1",
    "jp": "【九角】{r}嵐王・・・何故だ？{r}何故、俺を裏切った？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Ran'o... why? Why did you betray me?{w}{c}",
+   "tl": "Ran'o... why? Why did you betray me?"
   },
   {
    "id": "SC_S/262/50/2",
@@ -1694,27 +1794,32 @@
   {
    "id": "SC_S/262/50/3",
    "jp": "【九角】{r}答えよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Answer me!!{w}{c}",
+   "tl": "Answer me!!"
   },
   {
    "id": "SC_S/262/50/4",
    "jp": "【嵐王】{r}儂―――いや、{l}あ{(}・{)}{l}ち{(}・{)}{l}き{(}・{)}は、科学という{r}名の力で、この世を変えたかった。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}I— no, yours truly wanted to change{r}this world with the power called{w}{c}【Ran'o】{r}science.{w}{c}",
+   "tl": "I— no, yours truly wanted to change this world with the power called science."
   },
   {
    "id": "SC_S/262/50/5",
    "jp": "【嵐王】{r}科学の力で誰もが豊かになり、誰もが{r}幸せに暮らせる世を創りたかった。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}I wanted to make a world where{r}science made everyone prosperous,{w}{c}【Ran'o】{r}and everyone could live happily.{w}{c}",
+   "tl": "I wanted to make a world where science made everyone prosperous, and everyone could live happily."
   },
   {
    "id": "SC_S/262/50/6",
    "jp": "【嵐王】{r}{l}鬼修{(}きしゅう{)}様も父も・・・、{r}そういう世を望んでいた。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Lord Kishu and my father, too...{r}wished for such a world.{w}{c}",
+   "tl": "Lord Kishu and my father, too... wished for such a world."
   },
   {
    "id": "SC_S/262/50/7",
    "jp": "【嵐王】{r}そのためには、必要だったのです。{r}腐った時代を壊す《力》が―――。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}For that, it was necessary. The{r}power to destroy this rotten age—{w}{c}",
+   "tl": "For that, it was necessary. The power to destroy this rotten age—"
   },
   {
    "id": "SC_S/262/50/8",
@@ -1725,37 +1830,44 @@
   {
    "id": "SC_S/262/50/9",
    "jp": "【嵐王】{r}{l}安寧{(}あんねい{)}とした徳川幕府を倒し、{r}{l}愚昧{(}ぐまい{)}なる人間共を一掃する《力》が。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}the power to overthrow the{r}complacent Tokugawa shogunate and{w}{c}【Ran'o】{r}sweep away the foolish masses.{w}{c}",
+   "tl": "the power to overthrow the complacent Tokugawa shogunate and sweep away the foolish masses."
   },
   {
    "id": "SC_S/262/50/10",
    "jp": "【嵐王】{r}それには、若。{r}あなたは優し過ぎたのです。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}And for that, young lord, you were{r}too kind.{w}{c}",
+   "tl": "And for that, young lord, you were too kind."
   },
   {
    "id": "SC_S/262/50/11",
    "jp": "【嵐王】{r}この動乱の時代を生きるには、{r}余りに、あなたは{l}脆{(}もろ{)}かった。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}To live through this age of{r}upheaval, you were far too fragile.{w}{c}",
+   "tl": "To live through this age of upheaval, you were far too fragile."
   },
   {
    "id": "SC_S/262/50/12",
    "jp": "【嵐王】{r}そのような心では、到底、悲願を{r}成就させる事などできよう筈もない。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}With such a heart, you could never{r}hope to fulfill our long-cherished{w}{c}【Ran'o】{r}wish.{w}{c}",
+   "tl": "With such a heart, you could never hope to fulfill our long-cherished wish."
   },
   {
    "id": "SC_S/262/50/13",
    "jp": "【桔梗】{r}嵐王、あんた、{r}天戒様が、どれほど―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Ran'o, do you have any idea how much{r}Tenkai-sama—{w}{c}",
+   "tl": "Ran'o, do you have any idea how much Tenkai-sama—"
   },
   {
    "id": "SC_S/262/50/14",
    "jp": "【九角】{r}よい、桔梗。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Enough, Kikyo.{w}{c}",
+   "tl": "Enough, Kikyo."
   },
   {
    "id": "SC_S/262/50/15",
    "jp": "【桔梗】{r}でも・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But...{w}{c}",
+   "tl": "But..."
   },
   {
    "id": "SC_S/262/50/16",
@@ -1766,32 +1878,38 @@
   {
    "id": "SC_S/262/50/17",
    "jp": "【嵐王】{r}・・・では、誰が我らの{r}恨みを晴らしてくれるのか。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}...Then who would avenge our grudge?{w}{c}",
+   "tl": "...Then who would avenge our grudge?"
   },
   {
    "id": "SC_S/262/50/18",
    "jp": "【嵐王】{r}では、誰がこの世を{r}変えてくれるのか―――、{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Then who would change this world—{w}{c}",
+   "tl": "Then who would change this world—"
   },
   {
    "id": "SC_S/262/50/19",
    "jp": "【九角】{r}だから、お前は、{r}その男の言葉に乗ったのか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}And so you took that man at his{r}word?{w}{c}",
+   "tl": "And so you took that man at his word?"
   },
   {
    "id": "SC_S/262/50/20",
    "jp": "【嵐王】{r}そうです。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}I did.{w}{c}",
+   "tl": "I did."
   },
   {
    "id": "SC_S/262/50/21",
    "jp": "【嵐王】{r}この方の《力》とあちきの科学の力が{r}あれば、夢が叶うと信じたからです。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Because I believed that with his{r}power and my science, the dream{w}{c}【Ran'o】{r}would come true.{w}{c}",
+   "tl": "Because I believed that with his power and my science, the dream would come true."
   },
   {
    "id": "SC_S/262/50/22",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}嵐王よ。では、訊くが、{r}夢とは何だ？希望とは？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Ran'o. Then let me ask you: what is{r}a dream? What is hope?{w}{c}",
+   "tl": "Ran'o. Then let me ask you: what is a dream? What is hope?"
   },
   {
    "id": "SC_S/262/50/23",
@@ -1802,22 +1920,26 @@
   {
    "id": "SC_S/262/50/24",
    "jp": "【九角】{r}夢や希望とは、人の犠牲の上に{r}成り立つものではない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Dreams and hopes are not built on{r}the sacrifice of others.{w}{c}",
+   "tl": "Dreams and hopes are not built on the sacrifice of others."
   },
   {
    "id": "SC_S/262/50/25",
    "jp": "【九角】{r}我が父やお前の父が{r}望んでいたのは、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What my father and your father{r}wished for{w}{c}",
+   "tl": "What my father and your father wished for"
   },
   {
    "id": "SC_S/262/50/26",
    "jp": "【九角】{r}自分たちが、幸せに暮らせる{r}世を創る事ではない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}was not to create a world where only{r}they could live happily.{w}{c}",
+   "tl": "was not to create a world where only they could live happily."
   },
   {
    "id": "SC_S/262/50/27",
    "jp": "【九角】{r}{l}誰{(}・{)}{l}も{(}・{)}{l}が{(}・{)}、幸せに{r}暮らせる世を創る事だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It was to create a world where{r}everyone could live happily.{w}{c}",
+   "tl": "It was to create a world where everyone could live happily."
   },
   {
    "id": "SC_S/262/50/28",
@@ -1834,17 +1956,20 @@
   {
    "id": "SC_S/262/50/30",
    "jp": "【九角】{r}俺は、{pr17}に出逢い、{r}そう思うようになった。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I came to think so after meeting{r}{pr17}.{w}{c}",
+   "tl": "I came to think so after meeting {pr17}."
   },
   {
    "id": "SC_S/262/50/31",
    "jp": "【九角】{r}人を信じ、大切なものを護りたいと{r}いう強い心があれば、時代は動く。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}With a strong heart that trusts{r}people and wishes to protect what is{w}{c}【Kozunu】{r}precious, the age will move.{w}{c}",
+   "tl": "With a strong heart that trusts people and wishes to protect what is precious, the age will move."
   },
   {
    "id": "SC_S/262/50/32",
    "jp": "【九角】{r}それは、{r}お前も感じている筈だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You must feel it too.{w}{c}",
+   "tl": "You must feel it too."
   },
   {
    "id": "SC_S/262/50/33",
@@ -1855,12 +1980,14 @@
   {
    "id": "SC_S/262/50/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6573}【嵐王】{r}本当に・・・、{r}そう思っているのですか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6573}【Ran'o】{r}Do you... truly believe that?{w}{c}",
+   "tl": "Do you... truly believe that?"
   },
   {
    "id": "SC_S/262/50/35",
    "jp": "【嵐王】{r}それで、時代が変わると・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}That the age will change that way...{w}{c}",
+   "tl": "That the age will change that way..."
   },
   {
    "id": "SC_S/262/50/36",
@@ -1870,7 +1997,8 @@
   {
    "id": "SC_S/262/51/0",
    "jp": "【嵐王】{r}{pr13}・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}{pr13}...{w}{c}",
+   "tl": "{pr13}..."
   },
   {
    "id": "SC_S/262/51/1",
@@ -1880,7 +2008,8 @@
   {
    "id": "SC_S/262/52/0",
    "jp": "【嵐王】{r}{pr13}・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}{pr13}...{w}{c}",
+   "tl": "{pr13}..."
   },
   {
    "id": "SC_S/262/52/1",
@@ -1890,7 +2019,8 @@
   {
    "id": "SC_S/262/53/0",
    "jp": "【嵐王】{r}{pr13}・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}{pr13}...{w}{c}",
+   "tl": "{pr13}..."
   },
   {
    "id": "SC_S/262/53/1",
@@ -1900,7 +2030,8 @@
   {
    "id": "SC_S/262/54/0",
    "jp": "【嵐王】{r}{pr13}・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}{pr13}...{w}{c}",
+   "tl": "{pr13}..."
   },
   {
    "id": "SC_S/262/54/1",
@@ -1965,12 +2096,14 @@
   {
    "id": "SC_S/262/60/0",
    "jp": "【九角】{r}あァ。今では、{r}はっきりと信じられる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes. Now I can believe it without a{r}doubt.{w}{c}",
+   "tl": "Yes. Now I can believe it without a doubt."
   },
   {
    "id": "SC_S/262/60/1",
    "jp": "【九角】{r}俺たち鬼道衆の闘いは、{r}そのためにあるのだと―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That this is what we, the Kido Clan,{r}fight for—{w}{c}",
+   "tl": "That this is what we, the Kido Clan, fight for—"
   },
   {
    "id": "SC_S/262/60/2",
@@ -1981,7 +2114,8 @@
   {
    "id": "SC_S/262/60/3",
    "jp": "【嵐王】{r}・・・愚かだったのは、{r}あちきの方だったという訳ですか。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}...So the fool was yours truly after{r}all, was it?{w}{c}",
+   "tl": "...So the fool was yours truly after all, was it?"
   },
   {
    "id": "SC_S/262/60/4",
@@ -1992,27 +2126,32 @@
   {
    "id": "SC_S/262/60/5",
    "jp": "【嵐王】{r}一体、何処で道を{r}誤ってしまったんでしょうね。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Where on earth did I lose my way, I{r}wonder.{w}{c}",
+   "tl": "Where on earth did I lose my way, I wonder."
   },
   {
    "id": "SC_S/262/60/6",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}それでは、引き返せばよかろう。{r}戻れない道など、ないのだからな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4394}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Then turn back. There is no road you{r}cannot return from.{w}{c}",
+   "tl": "Then turn back. There is no road you cannot return from."
   },
   {
    "id": "SC_S/262/60/7",
    "jp": "【嵐王】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Eh...?{w}{c}",
+   "tl": "Eh...?"
   },
   {
    "id": "SC_S/262/60/8",
    "jp": "【九角】{r}お前も、この村の人間を愛し、{r}時代を憂えていた。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You too loved the people of this{r}village and grieved for the times.{w}{c}",
+   "tl": "You too loved the people of this village and grieved for the times."
   },
   {
    "id": "SC_S/262/60/9",
    "jp": "【九角】{r}その気持ちは、俺たちと{r}何ら変わりはない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That feeling is no different from{r}ours.{w}{c}",
+   "tl": "That feeling is no different from ours."
   },
   {
    "id": "SC_S/262/60/10",
@@ -2029,7 +2168,8 @@
   {
    "id": "SC_S/262/60/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}【柳生　宗祟】{r}ふんッ・・・愚かな。{r}そのような{l}戯言{(}ざれごと{)}に惑わされおって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}【Munetaka Yagyu】{r}Hmph... how foolish. To be swayed by{r}such drivel.{w}{c}",
+   "tl": "Hmph... how foolish. To be swayed by such drivel."
   },
   {
    "id": "SC_S/262/60/13",
@@ -2046,27 +2186,32 @@
   {
    "id": "SC_S/262/60/15",
    "jp": "【柳生　宗祟】{r}お前にも授けた筈だったな。{r}{l}珠{(}たま{)}を―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}I should have given you one as well.{r}An orb—{w}{c}",
+   "tl": "I should have given you one as well. An orb—"
   },
   {
    "id": "SC_S/262/60/16",
    "jp": "【嵐王】{r}何・・・？{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_S/262/60/17",
    "jp": "【柳生　宗祟】{r}見るがいい―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Behold—{w}{c}",
+   "tl": "Behold—"
   },
   {
    "id": "SC_S/262/60/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5191}【嵐王】{r}あちきの{l}懐{(}ふところ{)}の珠が・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5191}【Ran'o】{r}The orb in my coat...{w}{c}",
+   "tl": "The orb in my coat..."
   },
   {
    "id": "SC_S/262/60/19",
    "jp": "【柳生　宗祟】{r}それは、俺が創り出した霊珠だ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}That is a spirit orb I created.{w}{c}",
+   "tl": "That is a spirit orb I created."
   },
   {
    "id": "SC_S/262/60/20",
@@ -2089,22 +2234,26 @@
   {
    "id": "SC_S/262/60/23",
    "jp": "【九角】{r}何だと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What...{w}{c}",
+   "tl": "What..."
   },
   {
    "id": "SC_S/262/60/24",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}お前らに珠を授け、鬼の心を{r}宿らせて、徳川幕府と闘わせる。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}I gave you the orbs, lodged oni{r}hearts within you, and made you{w}{c}【Munetaka Yagyu】{r}fight the Tokugawa shogunate.{w}{c}",
+   "tl": "I gave you the orbs, lodged oni hearts within you, and made you fight the Tokugawa shogunate."
   },
   {
    "id": "SC_S/262/60/25",
    "jp": "【柳生　宗祟】{r}{pm}とかいう小僧の邪魔が入ったが、{r}俺の計略は、ほぼ達成された。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}That boy {pm} got in the way, but{r}my scheme is all but complete.{w}{c}",
+   "tl": "That boy {pm} got in the way, but my scheme is all but complete."
   },
   {
    "id": "SC_S/262/60/26",
    "jp": "【嵐王】{r}それじゃ、初めから・・・、{r}あちきを利用するつもりで・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Then from the very start... you{r}meant to use me...{w}{c}",
+   "tl": "Then from the very start... you meant to use me..."
   },
   {
    "id": "SC_S/262/60/27",
@@ -2139,68 +2288,81 @@
   {
    "id": "SC_S/262/60/32",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}破ァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Haaaaah!!{w}{c}",
+   "tl": "Haaaaah!!"
   },
   {
    "id": "SC_S/262/60/33",
    "jp": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{fy}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3ci3}{ch03700}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}甲州街道{foc}【九桐】{r}こ・・・ここは、{l}甲州街道{(}こうしゅうかいどう{)}ッ！！{w}{c}",
-   "en": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{fy}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3ci3}{ch03700}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}Koshu Road{foc}【九桐】{r}こ・・・ここは、{l}甲州街道{(}こうしゅうかいどう{)}ッ！！{w}{c}",
-   "tl_cap": "Koshu Road"
+   "en": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg5160}{w40}{fy}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3ci3}{ch03700}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}Koshu Road{foc}【Kudo】{r}Th... This is the Koshu Road!!{w}{c}",
+   "tl_cap": "Koshu Road",
+   "tl": "Th... This is the Koshu Road!!"
   },
   {
    "id": "SC_S/262/60/34",
    "jp": "【柳生　宗祟】{r}くっくっくっ、{r}桜の花と共に散るがよい。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh heh heh. Scatter along with the{r}cherry blossoms.{w}{c}",
+   "tl": "Heh heh heh. Scatter along with the cherry blossoms."
   },
   {
    "id": "SC_S/262/60/35",
    "jp": "【柳生　宗祟】{r}是怨よ・・・、{r}こいつらの相手をせよ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Zenon... deal with them.{w}{c}",
+   "tl": "Zenon... deal with them."
   },
   {
    "id": "SC_S/262/60/36",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6536}{esc114}{w96}{escstop}【嵐王】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6536}{esc114}{w96}{escstop}【Ran'o】{r}—!!{w}{c}",
+   "tl": "—!!"
   },
   {
    "id": "SC_S/262/60/37",
    "jp": "{esc114}{w96}{escstop}【嵐王】{r}う・・・うァッ！！{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}【Ran'o】{r}U... Uwaah!!{w}{c}",
+   "tl": "U... Uwaah!!"
   },
   {
    "id": "SC_S/262/60/38",
    "jp": "【九角】{r}嵐王ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Ran'o!!{w}{c}",
+   "tl": "Ran'o!!"
   },
   {
    "id": "SC_S/262/60/39",
    "jp": "【風祭】{r}おッ、おい、嵐王ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}H-Hey, Ran'o!!{w}{c}",
+   "tl": "H-Hey, Ran'o!!"
   },
   {
    "id": "SC_S/262/60/40",
    "jp": "【嵐王】{r}逃げて・・・逃げて下さい。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Run... please, run.{w}{c}",
+   "tl": "Run... please, run."
   },
   {
    "id": "SC_S/262/60/41",
    "jp": "【九桐】{r}お前を置いて行く事など{r}できる訳ないだろうッ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}How could we possibly leave you{r}behind?!{w}{c}",
+   "tl": "How could we possibly leave you behind?!"
   },
   {
    "id": "SC_S/262/60/42",
    "jp": "【嵐王】{r}あちきは・・・もう・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}I'm... already...{w}{c}",
+   "tl": "I'm... already..."
   },
   {
    "id": "SC_S/262/60/43",
    "jp": "{esc114}{w96}{escstop}{xa30485}【嵐王】{r}うわァァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}{xa30485}【Ran'o】{r}Waaaaaaagh!!{w}{c}",
+   "tl": "Waaaaaaagh!!"
   },
   {
    "id": "SC_S/262/60/44",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}【九角】{r}嵐王ォォォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}【Kozunu】{r}Ran'ooooo!!{w}{c}",
+   "tl": "Ran'ooooo!!"
   },
   {
    "id": "SC_S/262/60/45",
