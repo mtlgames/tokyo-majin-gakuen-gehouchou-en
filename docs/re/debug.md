@@ -66,6 +66,20 @@ list in parallel (12 at a time: ADV ~1 s of wall time per entry; all 800 entries
 - **Battles**: battle id = `B+0x125E` (save `0x135E`), `B = *(u32 *)0x800E3AB0 = 0x801FCDDC`; OV_SLG `0x800ED604`
   loads `DAT/MAP/BATTLE.MFP` entry id (502 entries, all load; 500 = ラーメン洞 joke map) and a MAP.MFP map. An
   ep1-end card with episode words 5..14 loads into the battle (mode 0); 2 / 4 go to the hub, 3 to the town.
+- **探索 result popup** (2026-11-28): 予定入力 grid, R2 to tab 4 探索 (check the tab: taps drop), start = 実行.
+  The 実行 path (EXE 0x8009783C) registers window 6's content callback 0x8009944C (name は / place から / item /
+  を入手しました!!, place = PLAN_DAT entry 0 at `*(0x8010B8B8)+0x195`, item pair from entry 1 record 14 at +0x196)
+  when +0x13A == 1, and shows it with a yes/no only when `*(0x8010B8B8)+0x194 == 1` (found). Force it:
+  `poke_at.lua AT=40 POKES={{{0x8010B8B8,0x194},1}}` from the frame start is pressed (state
+  `work/states/search_result.sstate`). Other grid (編成, state byte `*(0x800E3C44)+0x12C`, table 0x8001292C) cases
+  17/18 = the 作成 / 詠む flow.
+- **Shikigami activation** (2026-11-28): slot array `*(0x800E3B58)` (= gp+0x930) -> +0 slots of 0xDC (+0x64: 1
+  loaded, 2 triggered). Battle sub-mode `*(0x800E3AF0)+1` picks the handler (table 0x800D4C10: 1 = phase machine
+  0x800EE2F4, state `*(0x800E3AF0)+9`, table 0x800ECD18); phase 21 -> 22 (when `*(0x800E3B28)+1 == 1`) -> 23
+  scans for slots == 2 and plays the cut-in (name top, attack line bottom). From `reijou_siki2`: route
+  `10 -;8 circle`, `poke_at.lua AT=200 POKES={{0x80147A78,2},{{0x800E3B28,1},1},{{0x800E3AF0,9},0x16},{{0x800E3AF0,1},1}}`
+  (slot 0 at 0x80147A14 on that state). Unit-action machine OV_SLG 0x800EFDF4 (state s3+1, table 0x800ECE28;
+  `tools/lua/slg_state.lua` logs / forces it): case 0x15 runs the trigger check 0x8002E794.
 
 ## File reads (verified with `tools/lua/trace_loads.lua`, needs `--debugger`)
 

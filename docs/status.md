@@ -2,12 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 3 problems (session u:
-  plan_dat.24, plan_dat.misc, siki_scr.mscd) (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys
-  D15, EQUIP2 装備/道具 D16, COMP.MFP dead D17); torture line done. Last build:
-  2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
-  regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party / town on this build; others
-  predate it (stale states can lack glyph-pack fixes: town plates drew blank white until `regen.py town`).
+- **Phase:** 6. Translate (phase 5 done session v: marker build boots, width gate `boxes.py work/text.tsv
+  docs/boxes.tsv` exits 0, every group measured or ruled out: D12, D13, D15-D19). Last build: 2026-11-28 session v
+  `build.py --marker --fill`, smoke ok, sha1 disc1 d2912b53. Every state in `work/states/` predates it (marker ids
+  shifted with the D16-D19 noise marks; savestates keep old RAM text): `regen.py` before any shot that maps ids.
+  reijou_battle regen needs `--frames 18000`.
+- **Phase 6 starts with** (`references/translation.md`): batch export from `work/text.tsv` / `script/`, translator
+  briefs and glossary (D1 honorifics + Western order, D2 romanization, D4 full terms), box limits per group from
+  `docs/boxes.tsv` (in-place rule for MSCD / EXE / table fields: English <= own JP bytes; dialogue 36/line stored
+  wrap; caption vertical 24). Known engine items for phase 7, not blockers for translating: MSCD strings can't grow
+  yet (shikigami / skill / enemy names cut to JP bytes: stat_scr, siki_scr, rei_enem), ADVSYS speaker table rebuild
+  (D15), equip2 status-line full name, horizontal captions. Data `en` must keep leading ASCII record bytes (`[22]`).
+- **Session 2026-11-28 v (play sessions `work/play/{j1,x1,s1}`; 3 -> 0):**
+  - **plan_dat.24 measured** (`docs/boxes/search_result.png`): 探索 result popup only shows on a found item
+    (`*(0x8010B8B8)+0x194 == 1`); poke it at the 実行 frame (recipe `docs/re/debug.md` §探索). Place line = 24
+    letters then the fixed から slot. **plan_dat.misc = noise** (D18: SJIS-like bytes inside item-id pair lists).
+  - **siki_scr.mscd measured** (`docs/boxes/siki_attack.png`, `siki_cutin.png`): shikigami cut-in forced by
+    slot +0x64 = 2 + battle sub-mode 1 + phase 22 (`docs/re/debug.md` §Shikigami). Name top / attack：effect line
+    bottom, centred. Entry 0 template = noise (D19). New probe `tools/lua/slg_state.lua` (OV_SLG unit-action
+    state log / force).
 - **Session 2026-11-28 u (play sessions `work/play/{sv,pb,pd}`; 4 -> 3):**
   - **quote.36 measured** (`docs/boxes/winner_quote.png`): new entry `reijou_party_battle` (霊場 battle, 2 party
     members deployed, help boxes dismissed; regen ok). From its state, `poke_at.lua` AT=10
@@ -402,9 +415,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (stress save) with items, many party members and money, then shop / item-detail entries.
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
-- **Next (phase 5, in order):**
-  000. Remaining 3 (session u leads above): plan_dat.* (探索 result texture: find what displays it), siki_scr
-     (shikigami trigger state). quote.36 done (session u), comp.* done (D17).
+- **Next (phase 5 leftovers, carry into phases 7-8; the width gate is green):**
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the
