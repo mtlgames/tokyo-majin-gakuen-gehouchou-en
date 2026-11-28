@@ -2,9 +2,35 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 20 of 64 groups measured
-  (`boxes.py` 45 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` + 4 QA pages
-  (scratchpad `qa_build.py`; plain `--marker --fill` now differs from b7c92dd0: CN2 markers).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 22 of 65 groups measured
+  (`boxes.py` 43 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` (disc 1 sha1
+  39bdedda), shop_sell warp on it ok.
+- **Session 2026-11-28 h (shots `work/qa/m5h/`, play sessions `work/play/{shop,si,kawaraban,shikigami,rj}`):**
+  - **OV_DTL unlocked:** the between-episode hub *is* OV_DTL (loaded at 0x800ECBC8; top-loop byte 0x3A8C=1,
+    sub 2 = EXE 0x800550E4). Hub struct S = `*(u32 *)0x8010B8B8`: S+0 state byte, S+0x1CC screen (0 menu, 2 shop
+    0x800998C0, 3 瓦版屋, 4 霊場, 5 式神創成). State 0x11 = 寄り道 menu (4 signboards: 如月骨董品店 / 瓦版屋 / 霊場 /
+    式神創成). The hub's own 寄り道 is locked until ep 2 ends (save byte 0x101 + OV_DTL 0x80105200), so warp.lua
+    option **`hub=0x11`** pokes the state on landing. New entries: `yorimichi shop kawaraban reijou shikigami
+    shop_sell shop_items` (all regen ok). Town exit code: OV_TALK 0x800EE800 (G+0x106: 1 hub, 2 OV_OP sub 5, 3
+    mode 5). `docs/re/debug.md` not updated yet: copy these lines there.
+  - **Item stress card:** regen `card=...+items=A-B[:b2[:b3]]` appends shared-pool records (owner 0x1A, b1=A..B).
+    Item key = (b1, b2) (EXE 0x800866FC compares both), b3 = count/rank bins (0x80090D14). `items=0-99` fills the
+    sell list with accessories (ACCESARY.MFP). Weapons / consumables / unappraised need other b1/b2 values: find
+    the category table (b1 ranges) before building the full stress card.
+  - **Extractor blind spot fixed:** a record byte in the SJIS lead range before a name (ACCESARY `03 9B 比売符`)
+    shifted the scan by one byte and dropped the name. `textscan.runs` now re-reads such runs at +1: +6 item names
+    in 5 tables (比売符 浅草紙 洗濯板 湯文字 半被 水筒), +11 shikigami names in COMPOSE.MFP. Still misread in
+    COMPOSE: `桝蜩[FA]如来` (= 大日如来), `拒竃＝@` (相柳氏?), `髢蜷_`: fix by hand-checking COMPOSE records.
+    **New blind spot:** full-width Latin MSCD lines with no kana/kanji (EFCSLG French cut-ins `ａｌｌｏｎｓ－ｙ！！`,
+    `ｃｒｏｉｓ　ｓｕｒ…`, @177F817 / @177F8CF / @17D9613 / @17FA01F / @17FEFFB) are not extracted at all.
+    Re-extracting data JSON loses manual `noise` marks: restore SLPS_033.30 / OV_OP JSON from git after a re-run.
+  - Measured: `news_num.6` (瓦版屋 grid), `ov_dtl.exe` (shop buy screen). Seen in the shop: item.14 names, item.28
+    detail lines (22 letters before the icons, same as measured), slps_033.shop/label, ov_dtl `#198` labels.
+  - Shop menu = 5 options (#571 plaques); option 1 buy (category picker #234 = skill.* tags? then list), option 2
+    sell. `down*k` on the shop menu kept landing on the category picker: check the options' order (L/R?) with
+    play.py from `work/states/shop_items.sstate` (card `work/saves/derived/shop_items.mcd`).
+  - Tools: `tools/callers.py RAM ADDR` (call-graph walk up from an address), `tools/lua/poke_at.lua` (POKES at
+    frame AT), `tools/gate_todo.py [GROUP..]` (unmeasured groups: count, JP max, files, sample tags).
 - **Session 2026-11-28 g (shots `work/qa/m5g/`):**
   - Measured `ov_mem.exe` (古い/データ/異常 = name column of the load/save file card for a bad file; @58 = memory
     card title, BIOS only: keep full-width SJIS) and `efcadv.mscd` (ending staff roll, centred, entry
@@ -159,10 +185,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  00. Biggest unlock still open: a **late-game stress card** (party with shikigami/formations, many items, money)
-     and the **OV_DTL entry** (shop/haiku/notes/compose: `3A8C=1,3A8D=5` needs its shop-id argument): 25+ of the
-     45 open groups (item.*, skill.*, comp.*, quote.*, plan_dat.*, shop.misc, news_num, ov_dtl, stat/siki/houjin)
-     sit behind them. Also many field groups hold junk entries (shop.misc `I簑如`, comp.misc): mark noise.
+  00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
+     sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
+     item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the
+     **late-game stress card** (party with shikigami/formations: stat_scr, siki_scr, houjin; item categories via
+     `+items=`). Many field groups hold junk entries (shop.misc `I簑如`, comp.misc): mark noise.
   0. Remaining UNMEASURED, by screen: battle (play.py from `b000`: circle x3 dismisses the help box; status /
      shikigami / formation screens = stat_scr, siki_scr, houjin, battle.6, rei_enem, efcslg cut-ins); ADV
      (efcadv intro cards, advsys name plates, scroll, scene_list); name entry (name.*, ov_adv.exe); talk tabs

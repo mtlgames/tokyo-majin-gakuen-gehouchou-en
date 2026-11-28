@@ -31,6 +31,7 @@ reijou save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*2,w30,circl
 shikigami save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*3,w30,circle,w300
 # shop with 100 shared-pool items (records b1 = 0..99): sell list
 shop_sell save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300
+shop_items save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300
 save_menu save 7 card=work/saves/ep01_end.mcd route=down*2,circle,w300
 load_menu save 6 card=work/saves/ep01_end.mcd route=down*3,circle,w300
 config save 2 card=work/saves/ep01_end.mcd route=down*4,circle,w300
