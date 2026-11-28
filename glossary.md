@@ -190,6 +190,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
 | 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
 | 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
+| 呪禁 | Jugon | | Nakiri's art (SC_S/163); 呪禁道 -> the Jugon arts | |
 | 太極 | Supreme Ultimate | | 陰陽相交わり太極となる -> "Yin and yang unite to become the Supreme Ultimate" (golden-haired girl, SC_S/81) | |
 | ガンリュウ | Ganryu | | Hyo's giant puppet (SC_S/82) | |
 | 屋形船 | pleasure boat | | the shogun's boat at the River Opening; caption "Pleasure Boat—7 p.m." | |

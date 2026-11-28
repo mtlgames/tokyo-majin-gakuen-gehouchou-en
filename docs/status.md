@@ -2,10 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session al: b157-b171 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161 done). Progress: `python -X utf8
-  tools/batches.py progress` (34.6k / 109.9k units, 0 problems).
-- **Next (session am):** `split --only SC_S/162/`, then 163, 171 ... (there is no SC_S/124/134/144/154; `ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session am: b172-b179 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163 done, 171 started). Progress:
+  `python -X utf8 tools/batches.py progress` (~35.8k / 109.9k units, 0 problems).
+- **Next (session an):** b180, b181, b182 are split (rest of SC_S/171, already in work/tl/), translate them, then
+  `split --only SC_S/172/`, 173, 181 ... (there is no SC_S/124/134/144/154; `ls script/scenes/SC_S`).
+  Session am: `tools/tlview.py` used to drop 《..》 after a kanji as furigana even when it was emphasis
+  (先頃《大蛇屋敷》); now strips kana-only readings. Swept all batches: SC_S/71/308/10 had lost "Foot-Washing
+  Mansion" (fixed in script). Story SC_S/162-163: Sendai Canal thugs flee; Serpent Mansion (大蛇屋敷, glossary)
+  legend near Sokeiji; Ran'o's plan; Kudo/Mikazuchi question the thugs (Mikazuchi "Kudo-dono"); Ran'o goads
+  Mikazuchi to revenge; Koishikawa Clinic Young Helper, Stand-in Doctor sells patients to Inoue as torture bodies;
+  Mikazuchi raises the snake plague in Koishikawa; raid on the Inoue Mansion (Samurai 1-3, Guards 1-2); Mikazuchi's
+  past (burned village, Crimson-Haired Man gave him the orb); Yodo Nakiri (glossary: manic stretched speech, "the great
+  me"), a shikigami double, art = Jugon (呪禁, glossary); Mikazuchi stays in the Kido Clan. SC_S/171 start: teahouse
+  (Shop Owner, Ohana), tsukumogami, Asakusa (Kikyo off to Yoshiwara, "a woman's back door"), Sensoji = demon gate,
+  theater district freak show (fish woman / mermaid, spirit caller). Captions: "Sendai Canal—10 p.m.", "Before an Old
+  Mansion", "Koishikawa—10 p.m.", "Kozunu Manor—10 a.m./8 p.m.", "Koishikawa—2 p.m.", "Koishikawa Clinic—Inside",
+  "Woods behind the Clinic", "Before the Inoue Mansion", "Inoue Mansion—Dungeon/—Grounds", "Kikoku Village Entrance",
+  "Okawa Riverbank", "Teahouse—2 p.m.", "Temple Town—4 p.m.", "Sensoji Temple", "Asakusa Theater District".
   Session al story (Kido route, Kikoku Village): Tenkai cuts down the Man on Horseback ("Hurrah for the Master!!");
   village morning (Kazamatsuri wakes the hero, Kikyo calls him "little boy" (坊や), Village Woman, miso soup); Bodhisattva
   Eye legend, Third Unit (参番隊) missing on the Koshu Road; sacred sites Nachi Falls / Mount Futara / Yoshi Grove / Oni

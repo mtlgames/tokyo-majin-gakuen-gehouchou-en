@@ -7,122 +7,147 @@
   {
    "id": "SC_S/171/0/0",
    "jp": "{sbr0}{se072}{sbr1}{se002}{sbr2}{se003}{sbr3}{se202}{fx}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4001}{fi}茶屋―――昼八ツ刻{focw30}{sbo3}{bk3}{mi0}{mu07}【風祭】{r}おーい、{r}茶はまだかよッ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se072}{sbr1}{se002}{sbr2}{se003}{sbr3}{se202}{fx}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4001}{fi}Teahouse—2 p.m.{focw30}{sbo3}{bk3}{mi0}{mu07}【Kazamatsuri】{r}Heeey, where's our tea?!{w}{c}",
+   "tl_cap": "Teahouse—2 p.m.",
+   "tl": "Heeey, where's our tea?!"
   },
   {
    "id": "SC_S/171/0/1",
    "jp": "【店の親父】{r}へ、へい、ただいまッ―――。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Y-Yes, sir, right away—{w}{c}",
+   "tl": "Y-Yes, sir, right away—"
   },
   {
    "id": "SC_S/171/0/2",
    "jp": "【店の親父】{r}まったく、この忙しいときに{r}どこまで買い物に行ってるんだ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Honestly, of all the busy times, how{r}far did she go to do the shopping?{w}{c}",
+   "tl": "Honestly, of all the busy times, how far did she go to do the shopping?"
   },
   {
    "id": "SC_S/171/0/3",
    "jp": "【店の親父】{r}お花の奴・・・。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}That Ohana...{w}{c}",
+   "tl": "That Ohana..."
   },
   {
    "id": "SC_S/171/0/4",
    "jp": "{sbo3}{bk3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}{xa30285}【桔梗】{r}ふふふ、新しく出来た茶屋の割に{r}随分と繁盛してるみたいだねェ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}{xa30285}【Kikyo】{r}Heh heh heh, for a teahouse that{r}just opened, business seems to be{w}{c}【Kikyo】{r}booming.{w}{c}",
+   "tl": "Heh heh heh, for a teahouse that just opened, business seems to be booming."
   },
   {
    "id": "SC_S/171/0/5",
    "jp": "【桔梗】{r}団子もなかなかだし、{r}茶も悪くない・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}The dumplings are quite good, and{r}the tea's not bad either...{w}{c}",
+   "tl": "The dumplings are quite good, and the tea's not bad either..."
   },
   {
    "id": "SC_S/171/0/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}{xa30309}【風祭】{r}けど、この皿とか机とかは{r}結構、古めかしいぜ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}{xa30309}【Kazamatsuri】{r}But these plates and tables are{r}pretty old-lookin', y'know?{w}{c}",
+   "tl": "But these plates and tables are pretty old-lookin', y'know?"
   },
   {
    "id": "SC_S/171/0/7",
    "jp": "【風祭】{r}今にもガタがきそうな{r}感じだし・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Feels like they could fall apart any{r}second...{w}{c}",
+   "tl": "Feels like they could fall apart any second..."
   },
   {
    "id": "SC_S/171/0/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}おうわッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Whoaaa—{w}{c}",
+   "tl": "Whoaaa—"
   },
   {
    "id": "SC_S/171/0/9",
    "jp": "{mo3}{w20}{sbi0}{bk0}{w30}【店の親父】{r}おおおおおお客さァァんッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{w20}{sbi0}{bk0}{w30}【Shop Owner】{r}Cuuuuustomer, siiir!!{w}{c}",
+   "tl": "Cuuuuustomer, siiir!!"
   },
   {
    "id": "SC_S/171/0/10",
    "jp": "{sbi0}{bk1}{w40}{sbo0}{bk1}{mi0}{mu26}【店の親父】{r}勘弁してくださいよう、{r}ウチの大事な商売道具―――、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w40}{sbo0}{bk1}{mi0}{mu26}【Shop Owner】{r}Please, have mercy, those are my{r}precious tools of the trade—{w}{c}",
+   "tl": "Please, have mercy, those are my precious tools of the trade—"
   },
   {
    "id": "SC_S/171/0/11",
    "jp": "【風祭】{r}何だと！？ボロ机のおかげで{r}怪我しそうになったのは俺の方だぞ！？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What?! I'm the one who almost got{r}hurt thanks to your junky table!{w}{c}",
+   "tl": "What?! I'm the one who almost got hurt thanks to your junky table!"
   },
   {
    "id": "SC_S/171/0/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【店の親父】{r}ボロ机って・・・。{r}お客さん、こいつはねェ、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【Shop Owner】{r}Junky table... Sir, I'll have you{r}know,{w}{c}",
+   "tl": "Junky table... Sir, I'll have you know,"
   },
   {
    "id": "SC_S/171/0/13",
    "jp": "【店の親父】{r}前の店を開いたときからずっと{r}大事に使ってる道具なんですよッ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}that's something I've used with care{r}ever since I opened my last shop.{w}{c}",
+   "tl": "that's something I've used with care ever since I opened my last shop."
   },
   {
    "id": "SC_S/171/0/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【店の親父】{r}それをッ、{r}それをボロだなんて・・・ううッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shop Owner】{r}And you... you call it junk...{r}Uuugh.{w}{c}",
+   "tl": "And you... you call it junk... Uuugh."
   },
   {
    "id": "SC_S/171/0/15",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何だよッ、{r}何も泣く事ないだろうッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What? Ya don't gotta cry about{r}it.{w}{c}",
+   "tl": "Wh-What? Ya don't gotta cry about it."
   },
   {
    "id": "SC_S/171/0/16",
    "jp": "【桔梗】{r}いや、そいつは坊やが悪いよ。{r}そんなに大事な道具だってんならね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}No, you're the one in the wrong,{r}little boy. If it's such a precious{w}{c}【Kikyo】{r}thing, that is.{w}{c}",
+   "tl": "No, you're the one in the wrong, little boy. If it's such a precious thing, that is."
   },
   {
    "id": "SC_S/171/0/17",
    "jp": "【風祭】{r}ええ～。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Aww...{w}{c}",
+   "tl": "Aww..."
   },
   {
    "id": "SC_S/171/0/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}あァ、脚が一本折れちまってる。{r}すまなかったねェ、主人。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Ah, one of the legs has gone and{r}snapped. I'm sorry about this,{w}{c}【Kikyo】{r}master.{w}{c}",
+   "tl": "Ah, one of the legs has gone and snapped. I'm sorry about this, master."
   },
   {
    "id": "SC_S/171/0/19",
    "jp": "【桔梗】{r}金で済む問題じゃないだろうけど、{r}この分はちゃんと弁償するよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Money won't make it right, I'm sure,{r}but I'll pay for this properly.{w}{c}",
+   "tl": "Money won't make it right, I'm sure, but I'll pay for this properly."
   },
   {
    "id": "SC_S/171/0/20",
    "jp": "【店の親父】{r}へ、へェ・・・。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Y-Yes, ma'am...{w}{c}",
+   "tl": "Y-Yes, ma'am..."
   },
   {
    "id": "SC_S/171/0/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch08400}【店の親父】{r}まァ、このくらいなら継ぎ足して{r}まだ使えますから・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch08400}【Shop Owner】{r}Well, something like this I can{r}still patch up and use...{w}{c}",
+   "tl": "Well, something like this I can still patch up and use..."
   },
   {
    "id": "SC_S/171/0/22",
    "jp": "【店の親父】{r}ああ、今お茶をお持ちしますッ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Ah, I'll bring your tea right away.{w}{c}",
+   "tl": "Ah, I'll bring your tea right away."
   },
   {
    "id": "SC_S/171/0/23",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk2}{w20}【桔梗】{r}頼むよ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk2}{w20}【Kikyo】{r}Thanks.{w}{c}",
+   "tl": "Thanks."
   },
   {
    "id": "SC_S/171/0/24",
@@ -133,27 +158,32 @@
   {
    "id": "SC_S/171/0/25",
    "jp": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ふふ、納得いかないって顔してるね。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Heh, you look like you're not{r}convinced.{w}{c}",
+   "tl": "Heh, you look like you're not convinced."
   },
   {
    "id": "SC_S/171/0/26",
    "jp": "【風祭】{r}だって、あんなボロ机{r}買い換えりゃ済む事じゃんか。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}'Cause he could just buy a new one{r}to replace that junky table.{w}{c}",
+   "tl": "'Cause he could just buy a new one to replace that junky table."
   },
   {
    "id": "SC_S/171/0/27",
    "jp": "【桔梗】{r}古くなった物や壊れた物は{r}捨てればいいっていう事かい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You mean old or broken things should{r}just be thrown away?{w}{c}",
+   "tl": "You mean old or broken things should just be thrown away?"
   },
   {
    "id": "SC_S/171/0/28",
    "jp": "【風祭】{r}そりゃあ―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Well—{w}{c}",
+   "tl": "Well—"
   },
   {
    "id": "SC_S/171/0/29",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}物にだってねェ、心はあるんだよ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Even things have hearts, you know?{w}{c}",
+   "tl": "Even things have hearts, you know?"
   },
   {
    "id": "SC_S/171/0/30",
@@ -164,87 +194,104 @@
   {
    "id": "SC_S/171/0/31",
    "jp": "【桔梗】{r}坊や、それに{pr18}。{r}あんたたち{l}付喪{(}つくも{)}って知ってるかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Little boy, and {pr18}. Do you{r}two know about tsukumo?{w}{c}",
+   "tl": "Little boy, and {pr18}. Do you two know about tsukumo?"
   },
   {
    "id": "SC_S/171/0/32",
    "jp": "【風祭】{r}付喪って・・・、{r}あの付喪神とかいう妖怪だろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Tsukumo... Ya mean them yokai called{r}tsukumogami, right?{w}{c}",
+   "tl": "Tsukumo... Ya mean them yokai called tsukumogami, right?"
   },
   {
    "id": "SC_S/171/0/33",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そう、あれはね、作られてから長い{r}年月を経た道具の姿なのさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}That's right. They're what tools{r}become after long years have passed{w}{c}【Kikyo】{r}since they were made.{w}{c}",
+   "tl": "That's right. They're what tools become after long years have passed since they were made."
   },
   {
    "id": "SC_S/171/0/34",
    "jp": "【桔梗】{r}道具は作られてから百年を経ると、{r}魂を得て動き出すという。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}They say that a hundred years after{r}a tool is made, it gains a soul and{w}{c}【Kikyo】{r}starts to move.{w}{c}",
+   "tl": "They say that a hundred years after a tool is made, it gains a soul and starts to move."
   },
   {
    "id": "SC_S/171/0/35",
    "jp": "【桔梗】{r}大切に使われた物は良い妖怪に、{r}乱暴に扱われて捨てられた物は―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Things used with care become good{r}yokai, but things handled roughly{w}{c}【Kikyo】{r}and thrown away—{w}{c}",
+   "tl": "Things used with care become good yokai, but things handled roughly and thrown away—"
   },
   {
    "id": "SC_S/171/0/36",
    "jp": "【桔梗】{r}持ち主に{l}祟{(}たた{)}るとも{r}いわれているんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}are said to curse their owners.{w}{c}",
+   "tl": "are said to curse their owners."
   },
   {
    "id": "SC_S/171/0/37",
    "jp": "【風祭】{r}ただの道具が、{r}そんな力を・・・？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Just some tool's got that kinda{r}power...?{w}{c}",
+   "tl": "Just some tool's got that kinda power...?"
   },
   {
    "id": "SC_S/171/0/38",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}そうさ。{l}刻{(}とき{)}が経てばどんなものでも{r}力をつける事ができる。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}That's right. Given time, anything{r}at all can gain power.{w}{c}",
+   "tl": "That's right. Given time, anything at all can gain power."
   },
   {
    "id": "SC_S/171/0/39",
    "jp": "【桔梗】{r}御神槌がいってたよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Mikazuchi told me.{w}{c}",
+   "tl": "Mikazuchi told me."
   },
   {
    "id": "SC_S/171/0/40",
    "jp": "【桔梗】{r}井上屋敷で聞いた事も無い、{r}幕府の組織と闘ったって―――。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That at the Inoue Mansion, you{r}fought some shogunate group no one{w}{c}【Kikyo】{r}had ever heard of—{w}{c}",
+   "tl": "That at the Inoue Mansion, you fought some shogunate group no one had ever heard of—"
   },
   {
    "id": "SC_S/171/0/41",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}あァ、{r}確か{l}龍閃組{(}りゅうせんぐみ{)}とかいう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Yeah, called the Ryusengumi or{r}somethin'.{w}{c}",
+   "tl": "Yeah, called the Ryusengumi or somethin'."
   },
   {
    "id": "SC_S/171/0/42",
    "jp": "【風祭】{r}そういや御神槌の奴、{r}妙に気にしてたな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Now that ya mention it, Mikazuchi{r}seemed weirdly bothered by 'em.{w}{c}",
+   "tl": "Now that ya mention it, Mikazuchi seemed weirdly bothered by 'em."
   },
   {
    "id": "SC_S/171/0/43",
    "jp": "【風祭】{r}それがどうかしたのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}So what about it?{w}{c}",
+   "tl": "So what about it?"
   },
   {
    "id": "SC_S/171/0/44",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}いっただろう？刻の流れは{r}どんなものにも相応に力を与える。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Didn't I say? The passing of time{r}gives power to anything, in its own{w}{c}【Kikyo】{r}measure.{w}{c}",
+   "tl": "Didn't I say? The passing of time gives power to anything, in its own measure."
   },
   {
    "id": "SC_S/171/0/45",
    "jp": "【桔梗】{r}このボロ机にも、{r}それから―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}To this junky table, and also—{w}{c}",
+   "tl": "To this junky table, and also—"
   },
   {
    "id": "SC_S/171/0/46",
    "jp": "【桔梗】{r}その龍閃組って奴らにも、ね・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}to those Ryusengumi folks, too...{w}{c}",
+   "tl": "to those Ryusengumi folks, too..."
   },
   {
    "id": "SC_S/171/0/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【桔梗】{r}あたしはそれが心配なのさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}That's what worries me.{w}{c}",
+   "tl": "That's what worries me."
   },
   {
    "id": "SC_S/171/0/48",
@@ -270,92 +317,111 @@
   {
    "id": "SC_S/171/3/0",
    "jp": "{sbr0}{se003}{sbr3}{se203}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0041}{fi}門前町―――夕七ツ刻{focw60}{sbo3}{bk3}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}ふー、着いた着いたッ。{r}ここを抜けりゃあ、すぐ浅草寺だな。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se003}{sbr3}{se203}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0041}{fi}Temple Town—4 p.m.{focw60}{sbo3}{bk3}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Phew, we're here, we're here. Get{r}through here and it's Sensoji right{w}{c}【Kazamatsuri】{r}away.{w}{c}",
+   "tl_cap": "Temple Town—4 p.m.",
+   "tl": "Phew, we're here, we're here. Get through here and it's Sensoji right away."
   },
   {
    "id": "SC_S/171/3/1",
    "jp": "【風祭】{r}・・・しかし浅草ってのはいつ来ても、{r}人が多くて{l}煩{(}うるさ{)}いとこだよなァ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}...But man, every time I come to{r}Asakusa, it's crowded and noisy.{w}{c}",
+   "tl": "...But man, every time I come to Asakusa, it's crowded and noisy."
   },
   {
    "id": "SC_S/171/3/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そりゃあ江戸中の{l}娯楽{(}ごらく{)}を{r}寄せ集めたような場所だからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well, it's like all the amusements{r}in Edo were gathered up in one{w}{c}【Kikyo】{r}place.{w}{c}",
+   "tl": "Well, it's like all the amusements in Edo were gathered up in one place."
   },
   {
    "id": "SC_S/171/3/3",
    "jp": "【桔梗】{r}西に上野{l}寛永{(}かんえい{)}寺、{r}北に吉原―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Kan'eiji in Ueno to the west,{r}Yoshiwara to the north—{w}{c}",
+   "tl": "Kan'eiji in Ueno to the west, Yoshiwara to the north—"
   },
   {
    "id": "SC_S/171/3/4",
    "jp": "【桔梗】{r}奥山や猿若町といった{r}歓楽街に囲まれて、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}surrounded by pleasure quarters like{r}Okuyama and Saruwaka-cho,{w}{c}",
+   "tl": "surrounded by pleasure quarters like Okuyama and Saruwaka-cho,"
   },
   {
    "id": "SC_S/171/3/5",
    "jp": "【桔梗】{r}露店に芝居に大道芸、{r}何でも御座れの盛り場さ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}it's a bustling spot where anything{r}goes: stalls, plays, street{w}{c}【Kikyo】{r}performers.{w}{c}",
+   "tl": "it's a bustling spot where anything goes: stalls, plays, street performers."
   },
   {
    "id": "SC_S/171/3/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}だからって、遊びにきた訳じゃない{r}俺たちには邪魔なだけだぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Still, for us, who ain't here to{r}play, it's just in the way.{w}{c}",
+   "tl": "Still, for us, who ain't here to play, it's just in the way."
   },
   {
    "id": "SC_S/171/3/7",
    "jp": "【風祭】{r}は～・・・。仕方ねェ。{r}さっさと片付けて旨いモンでも食うか。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Haaah... Can't be helped. Let's get{r}this done quick and grab somethin'{w}{c}【Kazamatsuri】{r}tasty.{w}{c}",
+   "tl": "Haaah... Can't be helped. Let's get this done quick and grab somethin' tasty."
   },
   {
    "id": "SC_S/171/3/8",
    "jp": "【桔梗】{r}そうかい。{r}じゃあ気をつけてお行きよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Is that so? Then mind how you go.{w}{c}",
+   "tl": "Is that so? Then mind how you go."
   },
   {
    "id": "SC_S/171/3/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}え―――？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Huh—?{w}{c}",
+   "tl": "Huh—?"
   },
   {
    "id": "SC_S/171/3/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}あんたは天戒様にいわれた{r}浅草寺の探索だろう？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}You're on the Sensoji search{r}Tenkai-sama gave you, aren't you?{w}{c}",
+   "tl": "You're on the Sensoji search Tenkai-sama gave you, aren't you?"
   },
   {
    "id": "SC_S/171/3/11",
    "jp": "【桔梗】{r}あたしはあたしで、ちょいと{r}吉原に用事があるのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I've got a bit of business of my own{r}in Yoshiwara.{w}{c}",
+   "tl": "I've got a bit of business of my own in Yoshiwara."
   },
   {
    "id": "SC_S/171/3/12",
    "jp": "【風祭】{r}吉原って・・・、{r}あそこに女は入れないだろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Yoshiwara... But women can't get in{r}there, right?{w}{c}",
+   "tl": "Yoshiwara... But women can't get in there, right?"
   },
   {
    "id": "SC_S/171/3/13",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}おや、坊やにも{r}そのくらいの知識はあるのかい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Oh, so even a little boy knows that{r}much?{w}{c}",
+   "tl": "Oh, so even a little boy knows that much?"
   },
   {
    "id": "SC_S/171/3/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}坊や坊やって、{r}馬鹿にすんなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Quit callin' me \"little boy,\"{r}\"little boy\"! Don't make fun of me!!{w}{c}",
+   "tl": "Quit callin' me \"little boy,\" \"little boy\"! Don't make fun of me!!"
   },
   {
    "id": "SC_S/171/3/15",
    "jp": "【風祭】{r}女と坊主が吉原に入るには{r}奉行が出した手形が必要だって、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}For women and monks to get into{r}Yoshiwara, they need a pass from the{w}{c}【Kazamatsuri】{r}magistrate.{w}{c}",
+   "tl": "For women and monks to get into Yoshiwara, they need a pass from the magistrate."
   },
   {
    "id": "SC_S/171/3/16",
    "jp": "【風祭】{r}そのくらいの事は、{r}俺だって知ってるよッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Even I know that much!{w}{c}",
+   "tl": "Even I know that much!"
   },
   {
    "id": "SC_S/171/3/17",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}お前だってそのくらい{r}知ってんだろ。{pr20}。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}You know that much too, right,{r}{pr20}?{w}{c}",
+   "tl": "You know that much too, right, {pr20}?"
   },
   {
    "id": "SC_S/171/3/18",
@@ -365,7 +431,8 @@
   {
    "id": "SC_S/171/4/0",
    "jp": "{ef13s3ci3}{ch02005}【風祭】{r}ふ、普通に答えろよ、普通にッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02005}【Kazamatsuri】{r}J-Just answer normal, damn it,{r}normal!!{w}{c}",
+   "tl": "J-Just answer normal, damn it, normal!!"
   },
   {
    "id": "SC_S/171/4/1",
@@ -375,7 +442,8 @@
   {
    "id": "SC_S/171/5/0",
    "jp": "{ef13s3ci3}{ch02000}【風祭】{r}あァ、{r}そのくらい当然だよなッ。{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Yeah, of course ya know that much.{w}{c}",
+   "tl": "Yeah, of course ya know that much."
   },
   {
    "id": "SC_S/171/5/1",
@@ -385,7 +453,8 @@
   {
    "id": "SC_S/171/6/0",
    "jp": "{ef13s3ci3}{ch02000}【風祭】{r}ふん、まァ当然だよなッ。{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Hmph, well, 'course ya do.{w}{c}",
+   "tl": "Hmph, well, 'course ya do."
   },
   {
    "id": "SC_S/171/6/1",
@@ -395,12 +464,14 @@
   {
    "id": "SC_S/171/7/0",
    "jp": "【風祭】{r}そのくらい知ってて{r}当然だろ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Anybody oughta know that much...{w}{c}",
+   "tl": "Anybody oughta know that much..."
   },
   {
    "id": "SC_S/171/7/1",
    "jp": "【風祭】{r}まったく餓鬼みてェな奴だな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Geez, you're just like a little kid.{w}{c}",
+   "tl": "Geez, you're just like a little kid."
   },
   {
    "id": "SC_S/171/7/2",
@@ -410,12 +481,14 @@
   {
    "id": "SC_S/171/8/0",
    "jp": "{ef13s3ci3}{ch02000}【風祭】{r}はは～ん、誤魔化そうったって{r}そうはいかねェぞ？{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Heh heh, tryin' to play dumb won't{r}work on me, y'know?{w}{c}",
+   "tl": "Heh heh, tryin' to play dumb won't work on me, y'know?"
   },
   {
    "id": "SC_S/171/8/1",
    "jp": "【風祭】{r}さてはお前、知らないんだろ？{r}このくらい、江戸じゃ常識だぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You don't know, do ya? This is{r}common knowledge in Edo.{w}{c}",
+   "tl": "You don't know, do ya? This is common knowledge in Edo."
   },
   {
    "id": "SC_S/171/8/2",
@@ -425,12 +498,14 @@
   {
    "id": "SC_S/171/9/0",
    "jp": "{ef13s3ci3}{ch02005}【風祭】{r}し・・・知らねェなら{r}仕様がねェけどよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02005}【Kazamatsuri】{r}W-Well, if ya don't know, it can't{r}be helped.{w}{c}",
+   "tl": "W-Well, if ya don't know, it can't be helped."
   },
   {
    "id": "SC_S/171/9/1",
    "jp": "【風祭】{r}とにかく、{r}その陰気な顔はやめろッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Anyway, quit makin' that gloomy{r}face.{w}{c}",
+   "tl": "Anyway, quit makin' that gloomy face."
   },
   {
    "id": "SC_S/171/9/2",
@@ -440,7 +515,8 @@
   {
    "id": "SC_S/171/10/0",
    "jp": "【風祭】{r}・・・ちッ。{r}知らねェのかよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}...Tch. Ya don't know?{w}{c}",
+   "tl": "...Tch. Ya don't know?"
   },
   {
    "id": "SC_S/171/10/1",
@@ -450,12 +526,14 @@
   {
    "id": "SC_S/171/11/0",
    "jp": "{ef13s3ci3}{ch02000}【風祭】{r}はは～ん、誤魔化そうったって{r}そうはいかねェぞ？{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Heh heh, tryin' to play dumb won't{r}work on me, y'know?{w}{c}",
+   "tl": "Heh heh, tryin' to play dumb won't work on me, y'know?"
   },
   {
    "id": "SC_S/171/11/1",
    "jp": "【風祭】{r}さてはお前、知らないんだろ？{r}このくらい、江戸じゃ常識だぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You don't know, do ya? This is{r}common knowledge in Edo.{w}{c}",
+   "tl": "You don't know, do ya? This is common knowledge in Edo."
   },
   {
    "id": "SC_S/171/11/2",
@@ -465,12 +543,14 @@
   {
    "id": "SC_S/171/12/0",
    "jp": "{ef13s3ci3}{ch02000}【風祭】{r}はは～ん、誤魔化そうったって{r}そうはいかねェぞ？{w}{c}",
-   "en": ""
+   "en": "{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Heh heh, tryin' to play dumb won't{r}work on me, y'know?{w}{c}",
+   "tl": "Heh heh, tryin' to play dumb won't work on me, y'know?"
   },
   {
    "id": "SC_S/171/12/1",
    "jp": "【風祭】{r}さてはお前、知らないんだろ？{r}このくらい、江戸じゃ常識だぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You don't know, do ya? This is{r}common knowledge in Edo.{w}{c}",
+   "tl": "You don't know, do ya? This is common knowledge in Edo."
   },
   {
    "id": "SC_S/171/12/2",
@@ -480,27 +560,32 @@
   {
    "id": "SC_S/171/13/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}確かに遊女でもない女が{r}吉原に入る方法はそれしかないさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}True, for a woman who isn't a{r}courtesan, that's the only way into{w}{c}【Kikyo】{r}Yoshiwara.{w}{c}",
+   "tl": "True, for a woman who isn't a courtesan, that's the only way into Yoshiwara."
   },
   {
    "id": "SC_S/171/13/1",
    "jp": "【桔梗】{r}けどねェ、女には女の{r}裏口ってもんもあるんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But you see, a woman has her own{r}back door.{w}{c}",
+   "tl": "But you see, a woman has her own back door."
   },
   {
    "id": "SC_S/171/13/2",
    "jp": "【風祭】{r}ええッ！？{r}何だよそれ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Whaaat?! What's that supposed to{r}mean...{w}{c}",
+   "tl": "Whaaat?! What's that supposed to mean..."
   },
   {
    "id": "SC_S/171/13/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}まァ、それがわからないうちは{r}まだまだ{l}坊{(}・{)}{l}や{(}・{)}だって事さ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Well, so long as you don't get that,{r}you're still a little boy.{w}{c}",
+   "tl": "Well, so long as you don't get that, you're still a little boy."
   },
   {
    "id": "SC_S/171/13/4",
    "jp": "【風祭】{r}な、何ィ～！？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Wh-Whaaat?!{w}{c}",
+   "tl": "Wh-Whaaat?!"
   },
   {
    "id": "SC_S/171/13/5",
@@ -511,12 +596,14 @@
   {
    "id": "SC_S/171/13/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}さて、それじゃあここで{r}二手に分かれるとして―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Now then, let's split up here—{w}{c}",
+   "tl": "Now then, let's split up here—"
   },
   {
    "id": "SC_S/171/13/7",
    "jp": "【桔梗】{r}{pr18}、{r}あんたはどうする？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}{pr18}, what will you do?{w}{c}",
+   "tl": "{pr18}, what will you do?"
   },
   {
    "id": "SC_S/171/13/8",
@@ -526,22 +613,26 @@
   {
    "id": "SC_S/171/14/0",
    "jp": "【桔梗】{r}そうかい。それじゃあ{r}坊やの事は頼んだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I see. Then I'm counting on you to{r}look after the little boy.{w}{c}",
+   "tl": "I see. Then I'm counting on you to look after the little boy."
   },
   {
    "id": "SC_S/171/14/1",
    "jp": "【風祭】{r}こ、こんな奴に、{r}頼まれたくねェよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I-I don't wanna be looked after by{r}the likes of him!!{w}{c}",
+   "tl": "I-I don't wanna be looked after by the likes of him!!"
   },
   {
    "id": "SC_S/171/14/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}はははッ、{r}二人とも、仲良くやるんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Ha ha ha! You two play nice now.{w}{c}",
+   "tl": "Ha ha ha! You two play nice now."
   },
   {
    "id": "SC_S/171/14/3",
    "jp": "{xa30275}{w10}{ef01x+000y+000w+000h+000s3co3}【風祭】{r}お、おい、桔梗ッ―――。{w}{c}",
-   "en": ""
+   "en": "{xa30275}{w10}{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}H-Hey, Kikyo—{w}{c}",
+   "tl": "H-Hey, Kikyo—"
   },
   {
    "id": "SC_S/171/14/4",
@@ -552,17 +643,20 @@
   {
    "id": "SC_S/171/14/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}くそッ、よりによって{r}お前と二人でかよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Damn, of all people, I'm stuck with{r}you...{w}{c}",
+   "tl": "Damn, of all people, I'm stuck with you..."
   },
   {
    "id": "SC_S/171/14/6",
    "jp": "【風祭】{r}・・・仕方ねェな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}...Can't be helped.{w}{c}",
+   "tl": "...Can't be helped."
   },
   {
    "id": "SC_S/171/14/7",
    "jp": "【風祭】{r}俺が連れてってやるから{r}はぐれねェようについてこいよ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I'll take ya there, so follow me and{r}don't get lost, got it?{w}{c}",
+   "tl": "I'll take ya there, so follow me and don't get lost, got it?"
   },
   {
    "id": "SC_S/171/14/8",
@@ -572,7 +666,8 @@
   {
    "id": "SC_S/171/15/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}そ、そういう顔すんなッ！！{r}おいてくぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}D-Don't make that face!! I'll leave{r}ya behind!!{w}{c}",
+   "tl": "D-Don't make that face!! I'll leave ya behind!!"
   },
   {
    "id": "SC_S/171/15/1",
@@ -582,7 +677,8 @@
   {
    "id": "SC_S/171/16/0",
    "jp": "【風祭】{r}素直にそういわれると、{r}それはそれでな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}When ya say it so straight, well,{r}that's somethin' else...{w}{c}",
+   "tl": "When ya say it so straight, well, that's somethin' else..."
   },
   {
    "id": "SC_S/171/16/1",
@@ -592,7 +688,8 @@
   {
    "id": "SC_S/171/17/0",
    "jp": "【風祭】{r}素直にそういわれると、{r}それはそれでな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}When ya say it so straight, well,{r}that's somethin' else...{w}{c}",
+   "tl": "When ya say it so straight, well, that's somethin' else..."
   },
   {
    "id": "SC_S/171/17/1",
@@ -602,7 +699,8 @@
   {
    "id": "SC_S/171/18/0",
    "jp": "【風祭】{r}何はしゃいでんだよ。{r}餓鬼じゃあるまいし。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What're ya so excited about? You{r}ain't a kid.{w}{c}",
+   "tl": "What're ya so excited about? You ain't a kid."
   },
   {
    "id": "SC_S/171/18/1",
@@ -612,12 +710,14 @@
   {
    "id": "SC_S/171/19/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}じゃあ離れて歩けよッ！！{r}ついでにどっか行っちまえッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Then walk somewhere else!! And while{r}you're at it, get lost!!{w}{c}",
+   "tl": "Then walk somewhere else!! And while you're at it, get lost!!"
   },
   {
    "id": "SC_S/171/19/1",
    "jp": "【風祭】{r}お前が仕事を途中で放り出したって{r}御屋形様には報告しとくからよッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I'll tell the Master you ditched{r}your job halfway, y'hear?{w}{c}",
+   "tl": "I'll tell the Master you ditched your job halfway, y'hear?"
   },
   {
    "id": "SC_S/171/19/2",
@@ -627,12 +727,14 @@
   {
    "id": "SC_S/171/20/0",
    "jp": "【風祭】{r}そ、そんなに嫌なのかよッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Y-You hate it that much...?{w}{c}",
+   "tl": "Y-You hate it that much...?"
   },
   {
    "id": "SC_S/171/20/1",
    "jp": "【風祭】{r}なら、桔梗と一緒に{r}行きゃあ良かったじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Then ya shoulda just gone with{r}Kikyo.{w}{c}",
+   "tl": "Then ya shoulda just gone with Kikyo."
   },
   {
    "id": "SC_S/171/20/2",
@@ -648,12 +750,14 @@
   {
    "id": "SC_S/171/21/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}じゃあ離れて歩けよッ！！{r}ついでにどっか行っちまえッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Then walk somewhere else!! And while{r}you're at it, get lost!!{w}{c}",
+   "tl": "Then walk somewhere else!! And while you're at it, get lost!!"
   },
   {
    "id": "SC_S/171/21/1",
    "jp": "【風祭】{r}お前が仕事を途中で放り出したって{r}御屋形様には報告しとくからよッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I'll tell the Master you ditched{r}your job halfway, y'hear?{w}{c}",
+   "tl": "I'll tell the Master you ditched your job halfway, y'hear?"
   },
   {
    "id": "SC_S/171/21/2",
@@ -663,7 +767,8 @@
   {
    "id": "SC_S/171/22/0",
    "jp": "【風祭】{r}嫌な奴だな、お前・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You're a real pain, you know that...{w}{c}",
+   "tl": "You're a real pain, you know that..."
   },
   {
    "id": "SC_S/171/22/1",
@@ -673,7 +778,8 @@
   {
    "id": "SC_S/171/23/0",
    "jp": "【風祭】{r}嫌な奴だな、お前・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You're a real pain, you know that...{w}{c}",
+   "tl": "You're a real pain, you know that..."
   },
   {
    "id": "SC_S/171/23/1",
@@ -683,22 +789,27 @@
   {
    "id": "SC_S/171/24/0",
    "jp": "【風祭】{r}とにかく、日が暮れる前に{r}済ませて帰りたいからな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Anyway, I wanna get this done and go{r}home before dark.{w}{c}",
+   "tl": "Anyway, I wanna get this done and go home before dark."
   },
   {
    "id": "SC_S/171/24/1",
    "jp": "【風祭】{r}さっさと行くぞ―――。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Let's get movin'—{w}{c}",
+   "tl": "Let's get movin'—"
   },
   {
    "id": "SC_S/171/24/2",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{ef01x+000y+000w+000h+000s3bi5}{bg4158}{w30}{fi}浅草寺{focw60}{mi0}{mu33}【風祭】{r}どこをどう見て回っても、{r}まったくただの寺だ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{ef01x+000y+000w+000h+000s3bi5}{bg4158}{w30}{fi}Sensoji Temple{focw60}{mi0}{mu33}【Kazamatsuri】{r}No matter where ya look, it's just a{r}plain old temple...{w}{c}",
+   "tl_cap": "Sensoji Temple",
+   "tl": "No matter where ya look, it's just a plain old temple..."
   },
   {
    "id": "SC_S/171/24/3",
    "jp": "【風祭】{r}まったく《{l}鬼門{(}きもん{)}》なら《鬼門》って{r}わかるようにどっかに書いとけよなァ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Geez, if it's a \"demon gate,\" they{r}oughta write \"demon gate\" somewhere{w}{c}【Kazamatsuri】{r}so ya can tell.{w}{c}",
+   "tl": "Geez, if it's a \"demon gate,\" they oughta write \"demon gate\" somewhere so ya can tell."
   },
   {
    "id": "SC_S/171/24/4",
@@ -709,7 +820,8 @@
   {
    "id": "SC_S/171/24/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}あァ、{pr20}。{r}お前、鬼門って何だかわかるか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Hey, {pr20}. Do ya know what a{r}demon gate is?{w}{c}",
+   "tl": "Hey, {pr20}. Do ya know what a demon gate is?"
   },
   {
    "id": "SC_S/171/24/6",
@@ -719,12 +831,14 @@
   {
    "id": "SC_S/171/25/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}・・・何でそんな事知ってんだよ。{r}フツー知らないだろ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}...How the hell do ya know that?{r}Normal people don't know that,{w}{c}【Kazamatsuri】{r}right?{w}{c}",
+   "tl": "...How the hell do ya know that? Normal people don't know that, right?"
   },
   {
    "id": "SC_S/171/25/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}くそッ、俺なんて九桐に何度{r}説明してもらったかわからねェのによ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Damn, I can't even count how many{r}times Kudo had to explain it to me.{w}{c}",
+   "tl": "Damn, I can't even count how many times Kudo had to explain it to me."
   },
   {
    "id": "SC_S/171/25/2",
@@ -740,27 +854,32 @@
   {
    "id": "SC_S/171/26/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}そうだろそうだろ！！{r}知らねェだろッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}Right, right!! Ya don't know, do{r}ya!!{w}{c}",
+   "tl": "Right, right!! Ya don't know, do ya!!"
   },
   {
    "id": "SC_S/171/26/1",
    "jp": "【風祭】{r}よォし、ここはこの俺が特別に{r}説明してやるから、よく聞いとけよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Okaaay, I'll give ya a special{r}explanation, so listen up good.{w}{c}",
+   "tl": "Okaaay, I'll give ya a special explanation, so listen up good."
   },
   {
    "id": "SC_S/171/26/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}鬼門っていうのはだな―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}A demon gate is—{w}{c}",
+   "tl": "A demon gate is—"
   },
   {
    "id": "SC_S/171/26/3",
    "jp": "【風祭】{r}その・・・風水が・・・、{r}魔の入口で・・・北東の・・・、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}uh... feng shui... the entrance for{r}evil... northeast...{w}{c}",
+   "tl": "uh... feng shui... the entrance for evil... northeast..."
   },
   {
    "id": "SC_S/171/26/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}ええと・・・何だったかな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}um... what was it again...{w}{c}",
+   "tl": "um... what was it again..."
   },
   {
    "id": "SC_S/171/26/5",
@@ -771,7 +890,8 @@
   {
    "id": "SC_S/171/26/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}と、とにかく、江戸にとって{r}汚されちゃヤバイ場所だって事だよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}A-Anyway, it's a place that'd be{r}real bad for Edo if it got defiled!{w}{c}",
+   "tl": "A-Anyway, it's a place that'd be real bad for Edo if it got defiled!"
   },
   {
    "id": "SC_S/171/26/7",
@@ -781,32 +901,38 @@
   {
    "id": "SC_S/171/27/0",
    "jp": "{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}で、御屋形様がいうには、この浅草寺は{r}江戸の《{l}鬼門{(}きもん{)}》だって話だ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}And the Master says this Sensoji is{r}Edo's \"demon gate.\"{w}{c}",
+   "tl": "And the Master says this Sensoji is Edo's \"demon gate.\""
   },
   {
    "id": "SC_S/171/27/1",
    "jp": "【風祭】{r}ただし、上野{l}寛永{(}かんえい{)}寺も{r}そうだって説もあるらしい。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}But apparently there's a theory that{r}Kan'eiji in Ueno is one too.{w}{c}",
+   "tl": "But apparently there's a theory that Kan'eiji in Ueno is one too."
   },
   {
    "id": "SC_S/171/27/2",
    "jp": "【風祭】{r}二段構えの防備なのか、{r}はたまた片方は影武者なのか―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Whether it's a two-layer defense, or{r}one of 'em's a decoy—{w}{c}",
+   "tl": "Whether it's a two-layer defense, or one of 'em's a decoy—"
   },
   {
    "id": "SC_S/171/27/3",
    "jp": "【風祭】{r}まァ、それくらい《鬼門》ってのは{r}守護に{l}躍起{(}やっき{)}になるもんなんだとよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}well, that's how hard they go at{r}guardin' a \"demon gate,\" I guess.{w}{c}",
+   "tl": "well, that's how hard they go at guardin' a \"demon gate,\" I guess."
   },
   {
    "id": "SC_S/171/27/4",
    "jp": "【風祭】{r}風水だかなんだか知らないけど、{r}そんな{l}呪{(}まじな{)}いみたいなもん、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Feng shui or whatever, I dunno, but{r}somethin' like a curse,{w}{c}",
+   "tl": "Feng shui or whatever, I dunno, but somethin' like a curse,"
   },
   {
    "id": "SC_S/171/27/5",
    "jp": "【風祭】{r}俺は到底、信じられないけどさ。{r}お前はそういうの、信じるか？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I can't believe in that at all. Do{r}you believe in that stuff?{w}{c}",
+   "tl": "I can't believe in that at all. Do you believe in that stuff?"
   },
   {
    "id": "SC_S/171/27/6",
@@ -816,7 +942,8 @@
   {
    "id": "SC_S/171/28/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}・・・あっそ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}...Oh, whatever.{w}{c}",
+   "tl": "...Oh, whatever."
   },
   {
    "id": "SC_S/171/28/1",
@@ -826,7 +953,8 @@
   {
    "id": "SC_S/171/29/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ちェッ、お前もかよ。{r}ウチの村はこんな奴ばっかだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Tch, you too? Our village is full of{r}guys like you.{w}{c}",
+   "tl": "Tch, you too? Our village is full of guys like you."
   },
   {
    "id": "SC_S/171/29/1",
@@ -836,7 +964,8 @@
   {
    "id": "SC_S/171/30/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ちェッ、お前もかよ。{r}ウチの村はこんな奴ばっかだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Tch, you too? Our village is full of{r}guys like you.{w}{c}",
+   "tl": "Tch, you too? Our village is full of guys like you."
   },
   {
    "id": "SC_S/171/30/1",
@@ -846,7 +975,8 @@
   {
    "id": "SC_S/171/31/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ちェッ、お前もかよ。{r}ウチの村はこんな奴ばっかだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Tch, you too? Our village is full of{r}guys like you.{w}{c}",
+   "tl": "Tch, you too? Our village is full of guys like you."
   },
   {
    "id": "SC_S/171/31/1",
@@ -856,22 +986,26 @@
   {
    "id": "SC_S/171/32/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}お、俺に怒ったって{r}仕方ねェだろッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Y-Yellin' at me ain't gonna help!!{w}{c}",
+   "tl": "Y-Yellin' at me ain't gonna help!!"
   },
   {
    "id": "SC_S/171/32/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ま、俺もその考え自体には{r}賛成だけどよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Well, I agree with that idea myself,{r}though.{w}{c}",
+   "tl": "Well, I agree with that idea myself, though."
   },
   {
    "id": "SC_S/171/32/2",
    "jp": "【風祭】{r}御屋形様も桔梗も九桐も{r}何かというと呪法だ結界だって、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}The Master, Kikyo, Kudo, every{r}chance they get it's sorcery this,{w}{c}【Kazamatsuri】{r}barrier that,{w}{c}",
+   "tl": "The Master, Kikyo, Kudo, every chance they get it's sorcery this, barrier that,"
   },
   {
    "id": "SC_S/171/32/3",
    "jp": "【風祭】{r}そんな目に見えないもの、{r}どうやって信じろってんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}but how am I supposed to believe in{r}stuff ya can't even see?{w}{c}",
+   "tl": "but how am I supposed to believe in stuff ya can't even see?"
   },
   {
    "id": "SC_S/171/32/4",
@@ -881,12 +1015,14 @@
   {
    "id": "SC_S/171/33/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}はァ？ひょっとしてお前{r}ソウイウのが怖いのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Huh? Don't tell me you're scared of{r}stuff like that?{w}{c}",
+   "tl": "Huh? Don't tell me you're scared of stuff like that?"
   },
   {
    "id": "SC_S/171/33/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}・・・臆病な奴。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}...What a chicken.{w}{c}",
+   "tl": "...What a chicken."
   },
   {
    "id": "SC_S/171/33/2",
@@ -896,17 +1032,20 @@
   {
    "id": "SC_S/171/34/0",
    "jp": "【風祭】{r}へェ、たまにゃ気が合うな。{r}俺もその考え自体には賛成だぜ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Heh, we actually agree for once. I'm{r}with ya on that idea.{w}{c}",
+   "tl": "Heh, we actually agree for once. I'm with ya on that idea."
   },
   {
    "id": "SC_S/171/34/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}御屋形様も桔梗も九桐も{r}何かというと呪法だ結界だって、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}The Master, Kikyo, Kudo, every{r}chance they get it's sorcery this,{w}{c}【Kazamatsuri】{r}barrier that,{w}{c}",
+   "tl": "The Master, Kikyo, Kudo, every chance they get it's sorcery this, barrier that,"
   },
   {
    "id": "SC_S/171/34/2",
    "jp": "【風祭】{r}そんな目に見えないもの、{r}どうやって信じろってんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}but how am I supposed to believe in{r}stuff ya can't even see?{w}{c}",
+   "tl": "but how am I supposed to believe in stuff ya can't even see?"
   },
   {
    "id": "SC_S/171/34/3",
@@ -916,7 +1055,8 @@
   {
    "id": "SC_S/171/35/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}まァ、どっちだっていいけどよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Well, whichever, I don't care.{w}{c}",
+   "tl": "Well, whichever, I don't care."
   },
   {
    "id": "SC_S/171/35/1",
@@ -926,7 +1066,8 @@
   {
    "id": "SC_S/171/36/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}面と向かって無視かよ・・・。{r}お前ってとことん歪んでんな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Ignorin' me to my face...? You're{r}twisted through and through.{w}{c}",
+   "tl": "Ignorin' me to my face...? You're twisted through and through."
   },
   {
    "id": "SC_S/171/36/1",
@@ -936,7 +1077,8 @@
   {
    "id": "SC_S/171/37/0",
    "jp": "【風祭】{r}はァ～、面倒臭ェなあ。{r}こんなの九桐にやらせりゃいいのに。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Haaah, what a pain. They oughta just{r}make Kudo do this.{w}{c}",
+   "tl": "Haaah, what a pain. They oughta just make Kudo do this."
   },
   {
    "id": "SC_S/171/37/1",
@@ -947,57 +1089,69 @@
   {
    "id": "SC_S/171/37/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}仕方ねェ。もうちょっと{r}周りも歩いてみようぜ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Can't be helped. Let's walk around{r}the area a bit more—{w}{c}",
+   "tl": "Can't be helped. Let's walk around the area a bit more—"
   },
   {
    "id": "SC_S/171/37/3",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w90}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4439}{fi}浅草芝居町{focw60}{xa30732}{w100}{sbo3}{bk3}{w30}{mi0}{mu26}{ef13s3ci3}{ch02000}【風祭】{r}この辺は{r}芝居町って呼ばれてるとこだ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w90}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4439}{fi}Asakusa Theater District{focw60}{xa30732}{w100}{sbo3}{bk3}{w30}{mi0}{mu26}{ef13s3ci3}{ch02000}【Kazamatsuri】{r}Around here's what they call the{r}theater district.{w}{c}",
+   "tl_cap": "Asakusa Theater District",
+   "tl": "Around here's what they call the theater district."
   },
   {
    "id": "SC_S/171/37/4",
    "jp": "【風祭】{r}あんな狭くて暑苦しいところに{r}ぎゅうぎゅう詰まって、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}All crammed together in them tiny,{r}stuffy places,{w}{c}",
+   "tl": "All crammed together in them tiny, stuffy places,"
   },
   {
    "id": "SC_S/171/37/5",
    "jp": "【風祭】{r}何が楽しいんだか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}what's so fun about that...{w}{c}",
+   "tl": "what's so fun about that..."
   },
   {
    "id": "SC_S/171/37/6",
    "jp": "【風祭】{r}ん―――？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Hm—?{w}{c}",
+   "tl": "Hm—?"
   },
   {
    "id": "SC_S/171/37/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4168}【風祭】{r}ふゥん、{r}{l}見世物{(}みせもの{)}小屋ねえ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4168}【Kazamatsuri】{r}Huh, a freak show.{w}{c}",
+   "tl": "Huh, a freak show."
   },
   {
    "id": "SC_S/171/37/8",
    "jp": "【風祭】{r}魚女に、口寄せ屋に・・・。{r}ホント、どうでもいいものばっかだな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}A fish woman, a spirit caller...{r}Really, nothin' but junk.{w}{c}",
+   "tl": "A fish woman, a spirit caller... Really, nothin' but junk."
   },
   {
    "id": "SC_S/171/37/9",
    "jp": "【風祭】{r}この手の見世物は{r}インチキばっかりだからな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Shows like this are all frauds.{w}{c}",
+   "tl": "Shows like this are all frauds."
   },
   {
    "id": "SC_S/171/37/10",
    "jp": "【風祭】{r}口寄せなんて、死人の霊を呼び出して{r}代わりに喋るとかいう奴だろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}A spirit caller's the one who calls{r}up dead people's ghosts and talks{w}{c}【Kazamatsuri】{r}for 'em, right?{w}{c}",
+   "tl": "A spirit caller's the one who calls up dead people's ghosts and talks for 'em, right?"
   },
   {
    "id": "SC_S/171/37/11",
    "jp": "【風祭】{r}そんな事、できるかっつーの。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Like anybody can do that.{w}{c}",
+   "tl": "Like anybody can do that."
   },
   {
    "id": "SC_S/171/37/12",
    "jp": "【風祭】{r}魚女なんてのは、お前―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}And a fish woman, I mean, c'mon—{w}{c}",
+   "tl": "And a fish woman, I mean, c'mon—"
   },
   {
    "id": "SC_S/171/37/13",
@@ -1008,12 +1162,14 @@
   {
    "id": "SC_S/171/37/14",
    "jp": "【風祭】{r}『{l}真珠{(}しんじゅ{)}の涙を流す人魚』{r}ねェ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}\"A mermaid who weeps tears of{r}pearl,\" huh...{w}{c}",
+   "tl": "\"A mermaid who weeps tears of pearl,\" huh..."
   },
   {
    "id": "SC_S/171/37/15",
    "jp": "【風祭】{r}お前、興味あるか？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You interested?{w}{c}",
+   "tl": "You interested?"
   },
   {
    "id": "SC_S/171/37/16",
@@ -1023,7 +1179,8 @@
   {
    "id": "SC_S/171/38/0",
    "jp": "【風祭】{r}・・・ちッ、{r}まったく悪趣味な野郎だなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}...Tch, you've got real lousy taste.{w}{c}",
+   "tl": "...Tch, you've got real lousy taste."
   },
   {
    "id": "SC_S/171/38/1",
@@ -1033,7 +1190,8 @@
   {
    "id": "SC_S/171/39/0",
    "jp": "【風祭】{r}へェ、そいつは悪趣味だな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Heh, that's real lousy taste.{w}{c}",
+   "tl": "Heh, that's real lousy taste."
   },
   {
    "id": "SC_S/171/39/1",
@@ -1043,7 +1201,8 @@
   {
    "id": "SC_S/171/40/0",
    "jp": "【風祭】{r}へェ、そいつは悪趣味だな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Heh, that's real lousy taste.{w}{c}",
+   "tl": "Heh, that's real lousy taste."
   },
   {
    "id": "SC_S/171/40/1",
@@ -1053,7 +1212,8 @@
   {
    "id": "SC_S/171/41/0",
    "jp": "【風祭】{r}へェ、そいつは悪趣味だな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Heh, that's real lousy taste.{w}{c}",
+   "tl": "Heh, that's real lousy taste."
   },
   {
    "id": "SC_S/171/41/1",
@@ -1063,12 +1223,14 @@
   {
    "id": "SC_S/171/42/0",
    "jp": "【風祭】{r}なんだよ、{r}可哀想だってのか？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What, ya feel sorry for 'em?{w}{c}",
+   "tl": "What, ya feel sorry for 'em?"
   },
   {
    "id": "SC_S/171/42/1",
    "jp": "【風祭】{r}あんなんだって、生きてくための{r}仕事だろうよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Even stuff like that is a job, to{r}make a livin'.{w}{c}",
+   "tl": "Even stuff like that is a job, to make a livin'."
   },
   {
    "id": "SC_S/171/42/2",
@@ -1078,12 +1240,14 @@
   {
    "id": "SC_S/171/43/0",
    "jp": "【風祭】{r}・・・なんだよ、{r}可哀想だってのか？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}...What, ya feel sorry for 'em?{w}{c}",
+   "tl": "...What, ya feel sorry for 'em?"
   },
   {
    "id": "SC_S/171/43/1",
    "jp": "【風祭】{r}あんなんだって、生きてくための{r}仕事だろうよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Even stuff like that is a job, to{r}make a livin'.{w}{c}",
+   "tl": "Even stuff like that is a job, to make a livin'."
   },
   {
    "id": "SC_S/171/43/2",
@@ -1093,7 +1257,8 @@
   {
    "id": "SC_S/171/44/0",
    "jp": "【風祭】{r}そうだな。{r}金払うだけ馬鹿馬鹿しいぜ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Yeah. Payin' money for it is just{r}plain stupid.{w}{c}",
+   "tl": "Yeah. Payin' money for it is just plain stupid."
   },
   {
    "id": "SC_S/171/44/1",
@@ -1205,7 +1370,8 @@
   {
    "id": "SC_S/171/47/16",
    "jp": "{sbi0}{bk1}{sbo3}{bk0}{mo3}{ef01x+000y+000w+000h+000s3co3}{w160}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4439}{fi}浅草芝居町{focw60}{mi0}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}ふう・・・あぶなかったぜ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{sbo3}{bk0}{mo3}{ef01x+000y+000w+000h+000s3co3}{w160}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4439}{fi}Asakusa Theater District{focw60}{mi0}{mu26}{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}ふう・・・あぶなかったぜ。{w}{c}",
+   "tl_cap": "Asakusa Theater District"
   },
   {
    "id": "SC_S/171/47/17",
