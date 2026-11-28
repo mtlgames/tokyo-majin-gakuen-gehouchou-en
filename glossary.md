@@ -828,4 +828,20 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | しわがれた女の声 | Hoarse Woman's Voice |
 | 肉感的な女 | Voluptuous Woman |
 | {l}蜉蝣{(}かげろう{)} | Kagero |
+| {l}柳生{(}やぎゅう{)}　{l}宗祟{(}むねたか{)} | Munetaka Yagyu |
+| 気の強そうな女の声 | Spirited Woman's Voice |
+| 静かな声 | Quiet Voice |
+| 男の叫び声 | Man's Scream |
+| 風流人らしき男・壱 | Man of Taste 1 |
+| 風流人らしき男・弐 | Man of Taste 2 |
+| 細い男の声 | Thin Man's Voice |
+| 優男 | Dandy |
+| 平野凡堂 | Bondo Hirano |
+| 叫び声 | Scream |
+| 女の影 | Woman's Shadow |
+| 香具師の男 | Peddler |
+| 仲間の香具師 | Fellow Peddler |
+| 妙齢の女 | Comely Woman |
+| 女性の声 | Woman's Voice |
+| 宮本　武蔵 | Musashi Miyamoto |
 

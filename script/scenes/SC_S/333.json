@@ -7098,7 +7098,8 @@
   {
    "id": "SC_S/333/218/0",
    "jp": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4345}{fi}鬼哭村{focw60}{sbo3}{bk3}{w60}【男の声】{r}お―――、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4345}{fi}Kikoku Village{focw60}{sbo3}{bk3}{w60}【男の声】{r}お―――、{w}{c}",
+   "tl_cap": "Kikoku Village"
   },
   {
    "id": "SC_S/333/218/1",
@@ -9289,8 +9290,9 @@
   {
    "id": "SC_S/333/291/0",
    "jp": "{sbr2}{se060}{sbr3}{se203}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}浅草寺―――奥山{foc}{sbi2}{bk3}{w40}{mi0}{mu44}{ef13x+000y+000w+000h+000s3ci3}{ch02200}{xa30333}【弥勒】{r}君か―――。{w}{c}",
-   "en": "{sbr2}{se060}{sbr3}{se203}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}Sensoji Temple—Okuyama{foc}{sbi2}{bk3}{w40}{mi0}{mu44}{ef13x+000y+000w+000h+000s3ci3}{ch02200}{xa30333}【弥勒】{r}君か―――。{w}{c}",
-   "tl_cap": "Sensoji Temple—Okuyama"
+   "en": "{sbr2}{se060}{sbr3}{se203}{ef01x+0y+0w+0is}{ef13x+000y+000w+000h+000s3bi3}{bg4385}{w20}{fi}Sensoji Temple—Okuyama{foc}{sbi2}{bk3}{w40}{mi0}{mu44}{ef13x+000y+000w+000h+000s3ci3}{ch02200}{xa30333}【Miroku】{r}Oh, it's you—{w}{c}",
+   "tl_cap": "Sensoji Temple—Okuyama",
+   "tl": "Oh, it's you—"
   },
   {
    "id": "SC_S/333/291/1",
@@ -10795,7 +10797,8 @@
   {
    "id": "SC_S/333/340/0",
    "jp": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{ef01x+000y+000w+000h+000s3bi3}{bg4351}{fi}鬼哭村{focw60}【男の声】{r}おや―――、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{ef01x+000y+000w+000h+000s3bi3}{bg4351}{fi}Kikoku Village{focw60}【男の声】{r}おや―――、{w}{c}",
+   "tl_cap": "Kikoku Village"
   },
   {
    "id": "SC_S/333/340/1",
@@ -11444,7 +11447,8 @@
   {
    "id": "SC_S/333/365/0",
    "jp": "{sbr0}{se007}{sbr1}{se016}{sbr2}{se060}{sbr3}{se216}{ef01x+0y+0w+0is}{w10}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4371}{fi}鬼哭村{focw60}{sbo3}{bk3}【男の声】{r}{pr25}ッ、{r}そんなとこで、何してんのやッ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se007}{sbr1}{se016}{sbr2}{se060}{sbr3}{se216}{ef01x+0y+0w+0is}{w10}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4371}{fi}Kikoku Village{focw60}{sbo3}{bk3}【男の声】{r}{pr25}ッ、{r}そんなとこで、何してんのやッ。{w}{c}",
+   "tl_cap": "Kikoku Village"
   },
   {
    "id": "SC_S/333/365/1",
@@ -12765,7 +12769,8 @@
   {
    "id": "SC_S/333/416/0",
    "jp": "{sbr0}{se004}{sbr1}{se048}{sbr2}{se060}{ef13x+000y+000w+000h+000s3bi3}{bg4347}{fi}鬼哭村{foc}{fy}{mi0}{mu44}{w10}{ef13x+000y+000w+000h+000s3ci3}{ch02800}{xa30429}{w10}【火邑】{r}ようッ、{pr28}―――。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se004}{sbr1}{se048}{sbr2}{se060}{ef13x+000y+000w+000h+000s3bi3}{bg4347}{fi}Kikoku Village{foc}{fy}{mi0}{mu44}{w10}{ef13x+000y+000w+000h+000s3ci3}{ch02800}{xa30429}{w10}【火邑】{r}ようッ、{pr28}―――。{w}{c}",
+   "tl_cap": "Kikoku Village"
   },
   {
    "id": "SC_S/333/416/1",
@@ -13699,7 +13704,8 @@
   {
    "id": "SC_S/333/440/0",
    "jp": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{ef13x+000y+000w+000h+000s3bi3}{bg4372}{fi}鬼哭村{focw60}【男の声】{r}Ｏｈ―――、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se060}{sbr3}{se216}{ef13x+000y+000w+000h+000s3bi3}{bg4372}{fi}Kikoku Village{focw60}【男の声】{r}Ｏｈ―――、{w}{c}",
+   "tl_cap": "Kikoku Village"
   },
   {
    "id": "SC_S/333/440/1",
