@@ -793,4 +793,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 青年の声 | Young Man's Voice |
 | ジェフの声 | Jeff's Voice |
 | 銃兵たち | Riflemen |
+| クリスの声 | Chris's Voice |
+| ヴラドの声 | Vlad's Voice |
 
