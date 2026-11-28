@@ -17,7 +17,8 @@
   {
    "id": "SC_S/102/2/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}大丈夫か？{r}{pr03}、蓬莱寺―――。{w}{c}",
-   "en": ""
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}大丈夫か？{r}{pr03}、蓬莱寺―――。{w}{c}",
+   "tl_cap": "A Room in Vlad's Mansion"
   },
   {
    "id": "SC_S/102/2/1",
@@ -376,47 +377,56 @@
   {
    "id": "SC_S/102/12/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se108}{ef12x+000y+000w+000h+000s3bi3}{bg4271}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch03600}【ヴラド】{r}ミカエル―――？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se108}{ef12x+000y+000w+000h+000s3bi3}{bg4271}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch03600}【Vlad】{r}Michael—?{w}{c}",
+   "tl": "Michael—?"
   },
   {
    "id": "SC_S/102/12/7",
    "jp": "【ほのか】{r}は、はいっ。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Y-Yes.{w}{c}",
+   "tl": "Y-Yes."
   },
   {
    "id": "SC_S/102/12/8",
    "jp": "【ヴラド】{r}後で私の部屋へいらっしゃい。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Come to my room later.{w}{c}",
+   "tl": "Come to my room later."
   },
   {
    "id": "SC_S/102/12/9",
    "jp": "【ヴラド】{r}今夜はこの礼拝堂で{r}ともに祈りを捧げましょう。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Tonight, let us offer prayers{r}together in this chapel.{w}{c}",
+   "tl": "Tonight, let us offer prayers / together in this chapel."
   },
   {
    "id": "SC_S/102/12/10",
    "jp": "【ほのか】{r}は―――はいっ！！{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Y—Yes!!{w}{c}",
+   "tl": "Y—Yes!!"
   },
   {
    "id": "SC_S/102/12/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}ヴラド様と一緒に{r}主へのお祈りを捧げるなんて・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}To offer prayers to the Lord{r}together with Vlad-sama...{w}{c}",
+   "tl": "To offer prayers to the Lord / together with Vlad-sama..."
   },
   {
    "id": "SC_S/102/12/12",
    "jp": "【ヴラド】{r}そう―――初めての事ですね。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Yes—it will be the first time.{w}{c}",
+   "tl": "Yes—it will be the first time."
   },
   {
    "id": "SC_S/102/12/13",
    "jp": "【ヴラド】{r}ですが、これは遙か昔から、{r}決められた事だったのですよ。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}But this was decided{r}long, long ago.{w}{c}",
+   "tl": "But this was decided / long, long ago."
   },
   {
    "id": "SC_S/102/12/14",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch01105}【ほのか】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch01105}【Honoka】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_S/102/12/15",
@@ -457,7 +467,8 @@
   {
    "id": "SC_S/102/13/0",
    "jp": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}ヴラド邸廊下{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}そうか、では―――この屋敷に{r}いるそのヴラドという男、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}Vlad's Mansion—Hallway{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}そうか、では―――この屋敷に{r}いるそのヴラドという男、{w}{c}",
+   "tl_cap": "Vlad's Mansion—Hallway"
   },
   {
    "id": "SC_S/102/13/1",
@@ -487,7 +498,8 @@
   {
    "id": "SC_S/102/14/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}みんな―――大丈夫か？{w}{c}",
-   "en": ""
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}みんな―――大丈夫か？{w}{c}",
+   "tl_cap": "A Room in Vlad's Mansion"
   },
   {
    "id": "SC_S/102/14/1",
@@ -826,17 +838,20 @@
   {
    "id": "SC_S/102/24/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se108}{ef12x+000y+000w+000h+000s3bi3}{bg4267}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch03600}【ヴラド】{r}ミカエル―――？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se108}{ef12x+000y+000w+000h+000s3bi3}{bg4267}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch03600}【Vlad】{r}Michael—?{w}{c}",
+   "tl": "Michael—?"
   },
   {
    "id": "SC_S/102/24/7",
    "jp": "【ほのか】{r}は、はいっ。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Y-Yes.{w}{c}",
+   "tl": "Y-Yes."
   },
   {
    "id": "SC_S/102/24/8",
    "jp": "【ヴラド】{r}後で私の部屋へいらっしゃい。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Come to my room later.{w}{c}",
+   "tl": "Come to my room later."
   },
   {
    "id": "SC_S/102/24/9",
@@ -846,27 +861,32 @@
   {
    "id": "SC_S/102/24/10",
    "jp": "【ほのか】{r}は―――はいっ！！{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Y—Yes!!{w}{c}",
+   "tl": "Y—Yes!!"
   },
   {
    "id": "SC_S/102/24/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}ヴラド様と一緒に{r}主へのお祈りを捧げるなんて・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}To offer prayers to the Lord{r}together with Vlad-sama...{w}{c}",
+   "tl": "To offer prayers to the Lord / together with Vlad-sama..."
   },
   {
    "id": "SC_S/102/24/12",
    "jp": "【ヴラド】{r}そう―――初めての事ですね。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Yes—it will be the first time.{w}{c}",
+   "tl": "Yes—it will be the first time."
   },
   {
    "id": "SC_S/102/24/13",
    "jp": "【ヴラド】{r}ですが、これは遙か昔から、{r}決められた事だったのですよ。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}But this was decided{r}long, long ago.{w}{c}",
+   "tl": "But this was decided / long, long ago."
   },
   {
    "id": "SC_S/102/24/14",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch01105}【ほのか】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch01105}【Honoka】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_S/102/24/15",
@@ -907,7 +927,8 @@
   {
    "id": "SC_S/102/25/0",
    "jp": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}地下礼拝堂{focw30}【雄慶】{r}ここが、その礼拝堂か。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}Underground Chapel{focw30}【雄慶】{r}ここが、その礼拝堂か。{w}{c}",
+   "tl_cap": "Underground Chapel"
   },
   {
    "id": "SC_S/102/25/1",
@@ -1346,7 +1367,8 @@
   {
    "id": "SC_S/102/36/0",
    "jp": "{sbr1}{se072}{sbr2}{se015}{sbr3}{se062}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg6128}{w10}【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se072}{sbr2}{se015}{sbr3}{se062}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg6128}{w10}【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/36/1",
@@ -1383,7 +1405,8 @@
   {
    "id": "SC_S/102/36/7",
    "jp": "【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/36/8",
@@ -1428,7 +1451,8 @@
   {
    "id": "SC_S/102/37/4",
    "jp": "【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/37/5",
@@ -1448,7 +1472,8 @@
   {
    "id": "SC_S/102/38/2",
    "jp": "【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/38/3",
@@ -1473,7 +1498,8 @@
   {
    "id": "SC_S/102/39/3",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}{mi0}{mu47}【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}{mi0}{mu47}【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/39/4",
@@ -1503,7 +1529,8 @@
   {
    "id": "SC_S/102/41/1",
    "jp": "【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/41/2",
@@ -1528,7 +1555,8 @@
   {
    "id": "SC_S/102/42/3",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}{mi0}{mu47}【ほのか】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}{mi0}{mu47}【Honoka】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/42/4",

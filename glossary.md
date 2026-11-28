@@ -552,4 +552,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 少年らしい声 | Boyish Voice |
 | 真那の声 | Mana's Voice |
 | 下忍 | Lesser Ninja |
+| 清楚な少女 | Demure Girl |
+| もう一人の少女の声 | Other Girl's Voice |
+| 黄金の髪の青年 | Golden-Haired Young Man |
+| 異国の紳士 | Foreign Gentleman |
+| ほのかの声 | Honoka's Voice |
 
