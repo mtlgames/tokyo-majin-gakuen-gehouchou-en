@@ -2,10 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 14 problems
-  (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 11 problems
+  (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys D15); torture line done. Last build:
   2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
-  regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party on this build; others predate it.
+  regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party / town on this build; others
+  predate it (stale states can lack glyph-pack fixes: town plates drew blank white until `regen.py town`).
+- **Session 2026-11-28 q (shots `work/qa/{talk3,hk_*}`):**
+  - **ADVSYS names are lookup keys (D15):** OV_ADV 0x800F9F70 cuts `【name】` from the page, strcmps it against
+    ADVSYS entry 0 (83 records name NUL id) and stores the id at +0x185E. Out of the gate (`groups.py` KEY_FILES);
+    phase 7 must rebuild that table from the English tags (`docs/re/text.md` §Speaker table).
+  - **ov_talk.exe measured** (`docs/boxes/town_plates.png`): town sign name plates, 6 letters per 48 px plate.
+    Probe: town state + pokes `0x801FE054..58 = F0 FF FF FF 0F` (join flags 100+) and the sign's slot list
+    (`*(0x800EE970+0x14) + (ep-1)*0x1B0 + page*0x90 + sign*8` = 0x800F1B04 on the current town state) = ids.
+  - **Haiku (skill.10/.14) lead:** label 句詠み + 4 gauges drawn by OV_DTL 0x801022D4 <- 0x800FFF54 <- EXE
+    0x8009591C (also 0x80097534) <- 0x8004BB18 / 0x8004BB58 (state byte `*(0x800E3C88)+0xA985` == 2) <- OV_DTL
+    sub-screen table 0x800D4F08 entries 1 and 6, and 0x800A20C0 <- OV 0x80104FB4 <- entry 2. Poking
+    `3A8C=1, 3A8D=1/2/6` from the town runs those handlers but the town view stays (they need arguments); none of
+    these run on the hub / 予定入力 states, nor after circle (実行) on 予定入力. Next: find who writes 3A8D=1/2/6
+    (`ramgrep.py` for `0x3a8d(`) and its arguments, or a schedule with an activity set (tiles are empty on ep01).
+  - New probes: `tools/lua/watch_read.lua` (LO/HI read watch), `tools/lua/watch_exec.lua` (EXECS first hits).
 - **Session 2026-11-28 p (shots `work/qa/{hp2,hp3,ss1}`):**
   - **Party join found:** unit i (32 units, RAM *0x800E3C88 + i*0x54C, +0x40 = available) joins when story flag
     100+i is set (EXE 0x8006CC7C; flag n = save 0x136C + n>>3, bit n&7; 200+i / 300+i set +0x161/+0x162). Card
@@ -304,13 +319,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 14 (session p): skill.misc (炎剤 x16 SKILL/WAZA_Y 6-byte names: find their screen, maybe a
+  000. Remaining 11 (session q; advsys = D15 keys, ov_talk measured): skill.misc (炎剤 x16 SKILL/WAZA_Y 6-byte names: find their screen, maybe a
      high-level unit's 技 list on the full-party card; EQUIP2 装備/道具 tabs #23425/6; junk `6.mt..`, `!!!!..`,
-     `..R` entries: mark noise if they never draw) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path);
+     `..R` entries: mark noise if they never draw; `tools/lua/watch_read.lua` on the loaded table tells) and
+     skill.10/.14 (haiku 句詠み: session q lead above);
      siki_scr (battle with a shikigami); quote.36 (WINNER.MTP win quote: a reijou battle on the full-party card,
      level-28 units should win fast; or poke enemy HP); comp.* (式神創成 with a recorded shikigami: save 0xB7A..
-     holds 銀影一.. records, maybe the shikigami list); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe (find
-     its screen: who loads OV_TALK.BIN; KEEP.MFP is in DATS/TALK). ov_disc done (session n).
+     holds 銀影一.. records, maybe the shikigami list); plan_dat.* (寄り道設定 on 編成). ov_disc done (session n).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the
