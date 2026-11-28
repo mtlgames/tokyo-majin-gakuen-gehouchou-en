@@ -849,4 +849,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 浪人の声 | Ronin's Voice |
 | 番衆の声 | Guardsman's Voice |
 | 大柄な番衆 | Burly Guardsman |
+| 小鈴の声 | Kosuzu's Voice |
+| 百鬼の声 | Nakiri's Voice |
+| 怪しい声 | Eerie Voice |
+| 真由の声 | Mayu's Voice |
+| 京梧の寝言 | Kyogo Talking in His Sleep |
+| 京梧の寝息 | Kyogo's Snoring |
+| 若武者 | Young Warrior |
+| 武将 | Warlord |
 
