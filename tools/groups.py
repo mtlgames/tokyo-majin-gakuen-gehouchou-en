@@ -54,6 +54,11 @@ HIRAGANA = re.compile(r"^[ぁ-ゖー゛゜]+$")
 # party roster name records (stride 0x3C from 0x10C): surname 6 + given 4 = status-screen name line, reading 28 =
 # its furigana bar, given 6 = 編成 grid card (docs/boxes/hensei_party.png); the 方陣 rows after stay skill.22/.44
 EQUIP2_NAMES = ("DATY/SHOP/EQUIP2.MFP", 0x868)
+# (family, width) pairs that are one box though under 20 fields: firework colours 橙炎剤.. (WAZA_Y/SKILL 6-byte, the
+# 作成 list of unit 6, docs/boxes/fireworks.png)
+SMALL_FIELDS = {("skill", 6)}
+# ASCII record bytes a field scan grew over (`6.mt`, `!!!!`, `　R`): not drawn; the field's own width is max - their count
+JUNK = re.compile(r"[\x20-\x7e]")
 
 
 def picker(i):
@@ -101,19 +106,26 @@ def rows():
     width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
     for e in data:
         fam = family(e["id"])
+        jp = e["jp"].rstrip("　")  # `　` padding is not drawn text
         if e["kind"] == "field":  # a width shared by 20+ fields is one box (a column); rarer widths share .misc
             mx = e["max"]
             if width[fam, mx] < 20 and width[fam, mx + 1] >= 20:  # a stray ASCII space made the run odd (COMP 貴人 )
                 mx += 1
-            group = f"{fam}.{mx}" if width[fam, mx] >= 20 else f"{fam}.misc"
-            if e["max"] == 28 and e["id"].startswith(RUBY_FILES) and HIRAGANA.match(e["jp"].rstrip("　")):
+            core = JUNK.sub("", jp).rstrip("　")
+            own = e["max"] - len(JUNK.findall(jp))
+            if width[fam, mx] < 20 and core != jp and width[fam, own] >= 20:
+                mx, jp = own, core  # junk-prefixed copy of a column field
+            group = f"{fam}.{mx}" if width[fam, mx] >= 20 or (fam, mx) in SMALL_FIELDS else f"{fam}.misc"
+            if e["max"] == 28 and e["id"].startswith(RUBY_FILES) and HIRAGANA.match(jp):
                 group = f"{fam}.ruby"
+            elif group == "skill.misc" and HIRAGANA.match(core):  # long 方陣 / 式神 readings: furigana bar (D9)
+                group, jp = "skill.44", core
         elif fam in EXE_SPLIT:  # one EXE serves several screens: one group per screen's address range
             off = int(e["id"].split("@")[1], 16)
             group = f"{fam}.{next(name for lo, name in EXE_SPLIT[fam] if off >= lo)}"
         else:
             group = f"{fam}.{e['kind']}"
-        out.append((e["id"], group, e["jp"].rstrip("　"), e["en"]))  # `　` padding is not drawn text
+        out.append((e["id"], group, jp, e["en"]))
     for e in json.load(open(os.path.join(REPO, "script", "cn2.json"), encoding="utf-8"))["entries"]:
         out.append((e["id"], "address", e["jp"], e["en"]))  # {prNN} forms, inline in dialogue (tools/cn2.py)
     return out
