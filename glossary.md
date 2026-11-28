@@ -560,4 +560,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 長屋の子供 | Row House Child |
 | 長屋のおばさん | Row House Woman |
 | 義手の男 | Man with an Artificial Arm |
+| {l}火邑{(}ほむら{)} | Homura |
+| くぐもった男の声 | Muffled Man's Voice |
+| 鳥面の男 | Bird-Masked Man |
+| 火邑の声 | Homura's Voice |
 

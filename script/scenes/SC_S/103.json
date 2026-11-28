@@ -12,22 +12,26 @@
   {
    "id": "SC_S/103/1/0",
    "jp": "{sbr0}{se079}{sbr1}{se062}{sbr2}{se220}{sbr3}{se070}{fx}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【ヴラド】{r}馬鹿な・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se079}{sbr1}{se062}{sbr2}{se220}{sbr3}{se070}{fx}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【Vlad】{r}Impossible...{w}{c}",
+   "tl": "Impossible..."
   },
   {
    "id": "SC_S/103/1/1",
    "jp": "【ヴラド】{r}我が望み・・・が・・・。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}My wish... is...{w}{c}",
+   "tl": "My wish... is..."
   },
   {
    "id": "SC_S/103/1/2",
    "jp": "{esc120}{xa30543}【ヴラド】{r}うおおおおおおおッ！！{w40}{c}",
-   "en": ""
+   "en": "{esc120}{xa30543}【Vlad】{r}Uoooooooh!!{w40}{c}",
+   "tl": "Uoooooooh!!"
   },
   {
    "id": "SC_S/103/1/3",
    "jp": "{ef01x+000y+000w+000h+000s3co4}{sbo0}{bk2}{w60}{escstop}【ほのか】{r}ヴラド様・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co4}{sbo0}{bk2}{w60}{escstop}【Honoka】{r}Vlad-sama...{w}{c}",
+   "tl": "Vlad-sama..."
   },
   {
    "id": "SC_S/103/1/4",
@@ -38,7 +42,8 @@
   {
    "id": "SC_S/103/1/5",
    "jp": "【{l}火邑{(}ほむら{)}】{r}くっくっくっ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/103/1/6",
@@ -49,37 +54,44 @@
   {
    "id": "SC_S/103/1/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}{xa30431}【火邑】{r}見事だったぜ、龍閃組よォ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}{xa30431}【Homura】{r}That was somethin', Ryusengumi.{w}{c}",
+   "tl": "That was somethin', Ryusengumi."
   },
   {
    "id": "SC_S/103/1/8",
    "jp": "【雄慶】{r}火邑ッ！！{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Homura!!{w}{c}",
+   "tl": "Homura!!"
   },
   {
    "id": "SC_S/103/1/9",
    "jp": "【火邑】{r}さすが、俺様たち鬼道衆と{r}張り合ってるだけの事はあるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Guess you're worth somethin' after{r}all,{w}{c}【Homura】{r}goin' toe-to-toe with us Kido Clan.{w}{c}",
+   "tl": "Guess you're worth somethin' after all, / goin' toe-to-toe with us Kido Clan."
   },
   {
    "id": "SC_S/103/1/10",
    "jp": "【火邑】{r}闘いってのは、{r}こうじゃなきゃいけねェよなァ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That's how a fight's{r}supposed to be, ain't it?{w}{c}",
+   "tl": "That's how a fight's / supposed to be, ain't it?"
   },
   {
    "id": "SC_S/103/1/11",
    "jp": "【雄慶】{r}観念しろ、火邑。{r}残るは、お主だけだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Give up, Homura.{r}You are the only one left.{w}{c}",
+   "tl": "Give up, Homura. / You are the only one left."
   },
   {
    "id": "SC_S/103/1/12",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}はははははッ！！{r}観念しろだと？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Ha ha ha ha ha!!{r}Give up, you say?{w}{c}",
+   "tl": "Ha ha ha ha ha!! / Give up, you say?"
   },
   {
    "id": "SC_S/103/1/13",
    "jp": "【火邑】{r}まだ、闘いは{r}始まったばかりだぜ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}This fight's only{r}just gettin' started!!{w}{c}",
+   "tl": "This fight's only / just gettin' started!!"
   },
   {
    "id": "SC_S/103/1/14",
@@ -90,72 +102,86 @@
   {
    "id": "SC_S/103/1/15",
    "jp": "【くぐもった男の声】{r}御主の負けだ、火邑。{r}ここは、{l}退{(}ひ{)}くのだ―――。{w}{c}",
-   "en": ""
+   "en": "【Muffled Man's Voice】{r}You have lost, Homura.{r}Here, you must withdraw—{w}{c}",
+   "tl": "You have lost, Homura. / Here, you must withdraw—"
   },
   {
    "id": "SC_S/103/1/16",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbr0}{se211}【火邑】{r}ん・・・？{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbr0}{se211}【Homura】{r}Hm...?{w}{c}",
+   "tl": "Hm...?"
   },
   {
    "id": "SC_S/103/1/17",
    "jp": "{esc317}{w10}{ef13x+000y+000w+000h+000s3ci4}{ch03100}{sbo3}{bk0}{w40}{escstop}{mi3}{mu27}{xa30483}【鳥面の男】{r}クックックッ。{w}{c}",
-   "en": ""
+   "en": "{esc317}{w10}{ef13x+000y+000w+000h+000s3ci4}{ch03100}{sbo3}{bk0}{w40}{escstop}{mi3}{mu27}{xa30483}【Bird-Masked Man】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/103/1/18",
    "jp": "【火邑】{r}{l}嵐王{(}らんおう{)}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Ran'o!!{w}{c}",
+   "tl": "Ran'o!!"
   },
   {
    "id": "SC_S/103/1/19",
    "jp": "{sbr3}{se215}【雄慶】{r}らんおう？{w}{c}",
-   "en": ""
+   "en": "{sbr3}{se215}【Yukei】{r}Ran'o?{w}{c}",
+   "tl": "Ran'o?"
   },
   {
    "id": "SC_S/103/1/20",
    "jp": "{xa30489}【嵐王】{r}我が名は、鬼道衆がひとり―――嵐王。{r}龍閃組よ、{l}御初{(}おはつ{)}に御目にかかる。{w}{c}",
-   "en": ""
+   "en": "{xa30489}【Ran'o】{r}My name is Ran'o, one of the Kido{r}Clan—{w}{c}【Ran'o】{r}Ryusengumi, I am honored to meet{r}you.{w}{c}",
+   "tl": "My name is Ran'o, one of the Kido Clan— / Ryusengumi, I am honored to meet you."
   },
   {
    "id": "SC_S/103/1/21",
    "jp": "【京梧】{r}ちッ、こいつも鬼道衆かッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Tch, this one's Kido Clan too!{w}{c}",
+   "tl": "Tch, this one's Kido Clan too!"
   },
   {
    "id": "SC_S/103/1/22",
    "jp": "【嵐王】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/103/1/23",
    "jp": "【火邑】{r}嵐王。何でここに・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Ran'o. What're you doin' here...{w}{c}",
+   "tl": "Ran'o. What're you doin' here..."
   },
   {
    "id": "SC_S/103/1/24",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef13x+000y+000w+000h+000s3ci3}{ch03101}【嵐王】{r}御主を連れ戻しに来たのだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef13x+000y+000w+000h+000s3ci3}{ch03101}【Ran'o】{r}I have come to bring you back.{w}{c}",
+   "tl": "I have come to bring you back."
   },
   {
    "id": "SC_S/103/1/25",
    "jp": "【火邑】{r}俺様を？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Me?{w}{c}",
+   "tl": "Me?"
   },
   {
    "id": "SC_S/103/1/26",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03102}【嵐王】{r}深入りするであろう御主を{r}連れ戻すよう―――若の{l}命{(}めい{)}だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03102}【Ran'o】{r}I am to bring you back before you go{r}too deep—so the young lord commands.{w}{c}",
+   "tl": "I am to bring you back before you go / too deep—so the young lord commands."
   },
   {
    "id": "SC_S/103/1/27",
    "jp": "【火邑】{r}御屋形様の・・・？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}The Master's...?{w}{c}",
+   "tl": "The Master's...?"
   },
   {
    "id": "SC_S/103/1/28",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}ここは、一度退くのだ。さすれば、{r}また、再戦する機会はある。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Withdraw for now. Do so,{r}and you shall have the chance to{w}{c}【Ran'o】{r}fight again.{w}{c}",
+   "tl": "Withdraw for now. Do so, / and you shall have the chance to fight again."
   },
   {
    "id": "SC_S/103/1/29",
@@ -166,27 +192,32 @@
   {
    "id": "SC_S/103/1/30",
    "jp": "{sbr1}{se110}【嵐王】{r}火邑。{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se110}【Ran'o】{r}Homura.{w}{c}",
+   "tl": "Homura."
   },
   {
    "id": "SC_S/103/1/31",
    "jp": "【火邑】{r}わかったよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Fine...{w}{c}",
+   "tl": "Fine..."
   },
   {
    "id": "SC_S/103/1/32",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ちッ、御屋形様の命令じゃ仕方ねェ。{r}龍閃組よ、今日はここまでだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Tch, if it's the Master's orders,{r}can't be helped. Ryusengumi, that's{w}{c}【Homura】{r}it for today.{w}{c}",
+   "tl": "Tch, if it's the Master's orders, / can't be helped. Ryusengumi, that's it for today."
   },
   {
    "id": "SC_S/103/1/33",
    "jp": "{sbr2}{se70}【京梧】{r}ふざけるなッ。俺たちが{r}てめェらを逃がすとでも―――、{w}{c}",
-   "en": ""
+   "en": "{sbr2}{se70}【Kyogo】{r}Like hell! You think we're{r}gonna let you get away—{w}{c}",
+   "tl": "Like hell! You think we're / gonna let you get away—"
   },
   {
    "id": "SC_S/103/1/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【火邑】{r}炎よ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Homura】{r}Flames—!!{w}{c}",
+   "tl": "Flames—!!"
   },
   {
    "id": "SC_S/103/1/35",
@@ -197,12 +228,14 @@
   {
    "id": "SC_S/103/1/36",
    "jp": "【火邑の声】{r}あーッはッはッはッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura's Voice】{r}Ahh ha ha ha!!{w}{c}",
+   "tl": "Ahh ha ha ha!!"
   },
   {
    "id": "SC_S/103/1/37",
    "jp": "{xa30432}【火邑の声】{r}あばよ、龍閃組ッ！！{w}{c}",
-   "en": ""
+   "en": "{xa30432}【Homura's Voice】{r}So long, Ryusengumi!!{w}{c}",
+   "tl": "So long, Ryusengumi!!"
   },
   {
    "id": "SC_S/103/1/38",
@@ -213,42 +246,50 @@
   {
    "id": "SC_S/103/1/39",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}では、また会おうぞ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Then we shall meet again.{w}{c}",
+   "tl": "Then we shall meet again."
   },
   {
    "id": "SC_S/103/1/40",
    "jp": "【嵐王】{r}今度、会う時は、{r}{l}儂{(}わし{)}も相手をしてやろう。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}The next time we meet,{r}I too shall face you.{w}{c}",
+   "tl": "The next time we meet, / I too shall face you."
   },
   {
    "id": "SC_S/103/1/41",
    "jp": "{xa30480}【嵐王】{r}さらばだ―――。{w}{c}",
-   "en": ""
+   "en": "{xa30480}【Ran'o】{r}Farewell—{w}{c}",
+   "tl": "Farewell—"
   },
   {
    "id": "SC_S/103/1/42",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{mo3}【京梧】{r}くそッ！！{r}待ちやがれッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}【Kyogo】{r}Damn it!!{r}Get back here!!{w}{c}",
+   "tl": "Damn it!! / Get back here!!"
   },
   {
    "id": "SC_S/103/1/43",
    "jp": "{sbi0}{bk2}{w30}【雄慶】{r}待て、蓬莱寺ッ！！{r}焼け死ぬぞッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w30}【Yukei】{r}Wait, Horaiji!!{r}You will burn to death!!{w}{c}",
+   "tl": "Wait, Horaiji!! / You will burn to death!!"
   },
   {
    "id": "SC_S/103/1/44",
    "jp": "【京梧】{r}くッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ngh—!!{w}{c}",
+   "tl": "Ngh—!!"
   },
   {
    "id": "SC_S/103/1/45",
    "jp": "【美里】{r}早く、{l}地下礼拝堂{(}こ　　こ{)}から{r}出ましょうッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Quickly, let's get out{r}of the underground chapel!{w}{c}",
+   "tl": "Quickly, let's get out / of the underground chapel!"
   },
   {
    "id": "SC_S/103/1/46",
    "jp": "【雄慶】{r}うむ。急げ―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Indeed. Hurry—{w}{c}",
+   "tl": "Indeed. Hurry—"
   },
   {
    "id": "SC_S/103/1/47",
@@ -258,12 +299,15 @@
   {
    "id": "SC_S/103/2/0",
    "jp": "{sbr0}{se003}{sbr3}{se211}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi5}{bg4263}{w30}{fi}ヴラド邸前{focw30}【小鈴】{r}あのお屋敷・・・、{r}誰もいなくなっちゃったね。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se003}{sbr3}{se211}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi5}{bg4263}{w30}{fi}Outside Vlad's Mansion{focw30}【Kosuzu】{r}That mansion...{r}there's nobody left in it now.{w}{c}",
+   "tl_cap": "Outside Vlad's Mansion",
+   "tl": "That mansion... / there's nobody left in it now."
   },
   {
    "id": "SC_S/103/2/1",
    "jp": "【京梧】{r}あァ、そうだな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, I guess not...{w}{c}",
+   "tl": "Yeah, I guess not..."
   },
   {
    "id": "SC_S/103/2/2",
@@ -274,7 +318,8 @@
   {
    "id": "SC_S/103/2/3",
    "jp": "{sbo3}{bk3}{w20}{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}すべてを破壊し尽くして、{r}その後に何が残るというの・・・？{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{w20}{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Once everything has been destroyed,{r}what is it that remains...?{w}{c}",
+   "tl": "Once everything has been destroyed, / what is it that remains...?"
   },
   {
    "id": "SC_S/103/2/4",
@@ -285,12 +330,14 @@
   {
    "id": "SC_S/103/2/5",
    "jp": "【美里】{r}あの人がいっていたように、{r}それが{l}夜魔族{(}ミディアン{)}だというのなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}If that is what the Midian are,{r}as that man said,{w}{c}",
+   "tl": "If that is what the Midian are, / as that man said,"
   },
   {
    "id": "SC_S/103/2/6",
    "jp": "【美里】{r}なんて哀しい・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}how sad it is...{w}{c}",
+   "tl": "how sad it is..."
   },
   {
    "id": "SC_S/103/2/7",
@@ -301,7 +348,8 @@
   {
    "id": "SC_S/103/2/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}私は結局、あの方のために{r}何もできなかったのですね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}In the end, I could not do{r}anything for him, could I...{w}{c}",
+   "tl": "In the end, I could not do / anything for him, could I..."
   },
   {
    "id": "SC_S/103/2/9",
@@ -312,12 +360,14 @@
   {
    "id": "SC_S/103/2/10",
    "jp": "【ほのか】{r}あの方の苦しみを理解する事もなく、{r}あの方の理想を解する事もなく―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Without understanding his suffering,{r}without grasping his ideals—{w}{c}",
+   "tl": "Without understanding his suffering, / without grasping his ideals—"
   },
   {
    "id": "SC_S/103/2/11",
    "jp": "【ほのか】{r}ただ傍にいる事で、何かを{r}成しているような気になってた・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}just by being at his side, I felt as{r}if I were accomplishing something...{w}{c}",
+   "tl": "just by being at his side, I felt as if / I were accomplishing something..."
   },
   {
    "id": "SC_S/103/2/12",
@@ -328,22 +378,26 @@
   {
    "id": "SC_S/103/2/13",
    "jp": "【ほのか】{r}あの雨の中で、私を導き、{r}変えてくれた人の―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Just as I overlooked the true{r}feelings of the man who guided me{w}{c}",
+   "tl": "Just as I overlooked the true feelings / of the man who guided me"
   },
   {
    "id": "SC_S/103/2/14",
    "jp": "【ほのか】{r}その本当の想いを{r}見過ごしたように、{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}in that rain,{r}and changed me—{w}{c}",
+   "tl": "in that rain, / and changed me—"
   },
   {
    "id": "SC_S/103/2/15",
    "jp": "【ほのか】{r}私はまた、{r}真実を見過ごしてしまった・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I have overlooked{r}the truth again...{w}{c}",
+   "tl": "I have overlooked / the truth again..."
   },
   {
    "id": "SC_S/103/2/16",
    "jp": "【ほのか】{r}そうではありませんか・・・？{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Isn't that so...?{w}{c}",
+   "tl": "Isn't that so...?"
   },
   {
    "id": "SC_S/103/2/17",
@@ -359,12 +413,14 @@
   {
    "id": "SC_S/103/3/1",
    "jp": "【ほのか】{r}こんな私にも、あなたは{r}暖かい言葉をくれるんですね・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Even to someone like me,{r}you give such warm words...{w}{c}",
+   "tl": "Even to someone like me, / you give such warm words..."
   },
   {
    "id": "SC_S/103/3/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}暖かい・・・。まるで、{r}この胸の奥に宿った炎のように。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}So warm... Just like the flame that{r}dwells deep in my heart.{w}{c}",
+   "tl": "So warm... Just like / the flame that dwells deep in my heart."
   },
   {
    "id": "SC_S/103/3/3",
@@ -386,12 +442,14 @@
   {
    "id": "SC_S/103/4/1",
    "jp": "【ほのか】{r}こんな私にも、あなたは{r}暖かい言葉をくれるんですね・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Even to someone like me,{r}you give such warm words...{w}{c}",
+   "tl": "Even to someone like me, / you give such warm words..."
   },
   {
    "id": "SC_S/103/4/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}暖かい・・・。まるで、{r}この胸の奥に宿った炎のように。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}So warm... Just like the flame that{r}dwells deep in my heart.{w}{c}",
+   "tl": "So warm... Just like / the flame that dwells deep in my heart."
   },
   {
    "id": "SC_S/103/4/3",
@@ -413,12 +471,14 @@
   {
    "id": "SC_S/103/5/1",
    "jp": "【ほのか】{r}これは私の罪なのです。{r}これから先、ずっと―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}This is my sin.{r}From now on, always—{w}{c}",
+   "tl": "This is my sin. / From now on, always—"
   },
   {
    "id": "SC_S/103/5/2",
    "jp": "【ほのか】{r}背負って歩かねばならない{r}罪なのです・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}it is a sin I must{r}carry as I walk...{w}{c}",
+   "tl": "it is a sin I must / carry as I walk..."
   },
   {
    "id": "SC_S/103/5/3",
@@ -434,12 +494,14 @@
   {
    "id": "SC_S/103/6/1",
    "jp": "【ほのか】{r}これは私の罪なのです。{r}これから先、ずっと―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}This is my sin.{r}From now on, always—{w}{c}",
+   "tl": "This is my sin. / From now on, always—"
   },
   {
    "id": "SC_S/103/6/2",
    "jp": "【ほのか】{r}背負って歩かねばならない{r}罪なのです・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}it is a sin I must{r}carry as I walk...{w}{c}",
+   "tl": "it is a sin I must / carry as I walk..."
   },
   {
    "id": "SC_S/103/6/3",
@@ -455,12 +517,14 @@
   {
    "id": "SC_S/103/7/1",
    "jp": "【ほのか】{r}こんな私にも、あなたは{r}暖かい言葉をくれるんですね・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Even to someone like me,{r}you give such warm words...{w}{c}",
+   "tl": "Even to someone like me, / you give such warm words..."
   },
   {
    "id": "SC_S/103/7/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}暖かい・・・。まるで、{r}この胸の奥に宿った炎のように。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}So warm... Just like the flame that{r}dwells deep in my heart.{w}{c}",
+   "tl": "So warm... Just like / the flame that dwells deep in my heart."
   },
   {
    "id": "SC_S/103/7/3",
@@ -482,12 +546,14 @@
   {
    "id": "SC_S/103/8/1",
    "jp": "【ほのか】{r}こんな私にも、あなたは{r}暖かい言葉をくれるんですね・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Even to someone like me,{r}you give such warm words...{w}{c}",
+   "tl": "Even to someone like me, / you give such warm words..."
   },
   {
    "id": "SC_S/103/8/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}暖かい・・・。まるで、{r}この胸の奥に宿った炎のように。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}So warm... Just like the flame that{r}dwells deep in my heart.{w}{c}",
+   "tl": "So warm... Just like / the flame that dwells deep in my heart."
   },
   {
    "id": "SC_S/103/8/3",
@@ -509,12 +575,14 @@
   {
    "id": "SC_S/103/9/1",
    "jp": "【ほのか】{r}これは私の罪なのです。{r}これから先、ずっと―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}This is my sin.{r}From now on, always—{w}{c}",
+   "tl": "This is my sin. / From now on, always—"
   },
   {
    "id": "SC_S/103/9/2",
    "jp": "【ほのか】{r}背負って歩かねばならない{r}罪なのです・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}it is a sin I must{r}carry as I walk...{w}{c}",
+   "tl": "it is a sin I must / carry as I walk..."
   },
   {
    "id": "SC_S/103/9/3",
@@ -524,12 +592,14 @@
   {
    "id": "SC_S/103/10/0",
    "jp": "【ほのか】{r}いいえっ、これは私の罪なのです。{r}これから先、ずっと―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}No, this is my sin.{r}From now on, always—{w}{c}",
+   "tl": "No, this is my sin. / From now on, always—"
   },
   {
    "id": "SC_S/103/10/1",
    "jp": "【ほのか】{r}背負って歩かねばならない{r}罪なのです・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}it is a sin I must{r}carry as I walk...{w}{c}",
+   "tl": "it is a sin I must / carry as I walk..."
   },
   {
    "id": "SC_S/103/10/2",
@@ -560,12 +630,14 @@
   {
    "id": "SC_S/103/14/0",
    "jp": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}私・・・このところずっと、{r}怖い夢をみていました。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}I... for a long while now, I have{r}been having frightening dreams.{w}{c}",
+   "tl": "I... for a long while now, / I have been having frightening dreams."
   },
   {
    "id": "SC_S/103/14/1",
    "jp": "【雄慶】{r}夢―――？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Dreams—?{w}{c}",
+   "tl": "Dreams—?"
   },
   {
    "id": "SC_S/103/14/2",
@@ -576,17 +648,20 @@
   {
    "id": "SC_S/103/14/3",
    "jp": "【ほのか】{r}何もかもが{r}炎に包まれてしまう夢です。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Dreams in which everything{r}is wrapped in flames.{w}{c}",
+   "tl": "Dreams in which everything / is wrapped in flames."
   },
   {
    "id": "SC_S/103/14/4",
    "jp": "【ほのか】{r}それを私はずっと、破滅の{r}予兆のように感じていました。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}All this time, I felt they were{r}an omen of ruin.{w}{c}",
+   "tl": "All this time, I felt they were / an omen of ruin."
   },
   {
    "id": "SC_S/103/14/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【ほのか】{r}でも、違うんです・・・。{r}そうではなかったんです。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【Honoka】{r}But that was wrong...{r}It was not so.{w}{c}",
+   "tl": "But that was wrong... / It was not so."
   },
   {
    "id": "SC_S/103/14/6",
@@ -597,32 +672,38 @@
   {
    "id": "SC_S/103/14/7",
    "jp": "【ほのか】{r}私を囲んでいた炎は、私を灰にして{r}しまうものではありませんでした。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}The flames around me were not{r}something that would turn me to ash.{w}{c}",
+   "tl": "The flames around me were not / something that would turn me to ash."
   },
   {
    "id": "SC_S/103/14/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【ほのか】{r}その炎は熱いのではなくて、{r}むしろ優しく、暖かい―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01104}【Honoka】{r}They were not hot,{r}but rather gentle and warm—{w}{c}",
+   "tl": "They were not hot, / but rather gentle and warm—"
   },
   {
    "id": "SC_S/103/14/9",
    "jp": "【ほのか】{r}まるで、私をそっと包み込んで{r}くれているような炎でした。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}flames that seemed to wrap{r}softly around me.{w}{c}",
+   "tl": "flames that seemed to wrap / softly around me."
   },
   {
    "id": "SC_S/103/14/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}その燃える景色の中で、{r}誰かが私を呼んでいるんです。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}In that burning scene,{r}someone is calling to me.{w}{c}",
+   "tl": "In that burning scene, / someone is calling to me."
   },
   {
    "id": "SC_S/103/14/11",
    "jp": "【ほのか】{r}その人は、私に何かを{r}警告してくれている・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}That person is warning{r}me of something...{w}{c}",
+   "tl": "That person is warning / me of something..."
   },
   {
    "id": "SC_S/103/14/12",
    "jp": "【ほのか】{r}あれはきっと、雨の中で出遭った{r}あの人だったのだと思います。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I believe it must have been{r}the man I met in the rain.{w}{c}",
+   "tl": "I believe it must have been / the man I met in the rain."
   },
   {
    "id": "SC_S/103/14/13",
@@ -633,27 +714,32 @@
   {
    "id": "SC_S/103/14/14",
    "jp": "【ほのか】{r}あの人はずっと私に{r}呼びかけてくれていたのです。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}All this time, he was{r}calling out to me.{w}{c}",
+   "tl": "All this time, he was / calling out to me."
   },
   {
    "id": "SC_S/103/14/15",
    "jp": "【ほのか】{r}炎がすべてを焼き尽くすと。{r}そして―――{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}That the flames would burn{r}everything. And then—{w}{c}",
+   "tl": "That the flames would burn everything. / And then—"
   },
   {
    "id": "SC_S/103/14/16",
    "jp": "【ほのか】{r}炎が新しい何かを生み出すと。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}that the flames would give birth to{r}something new.{w}{c}",
+   "tl": "that the flames would give birth to something new."
   },
   {
    "id": "SC_S/103/14/17",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【ほのか】{r}それがあなた方との{r}出逢いだったといったら―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【Honoka】{r}If I told you that it was{r}meeting all of you—{w}{c}",
+   "tl": "If I told you that it was / meeting all of you—"
   },
   {
    "id": "SC_S/103/14/18",
    "jp": "【ほのか】{r}・・・信じてくれますか？{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}...would you believe me?{w}{c}",
+   "tl": "...would you believe me?"
   },
   {
    "id": "SC_S/103/14/19",
@@ -663,27 +749,32 @@
   {
    "id": "SC_S/103/15/0",
    "jp": "{xa30172}【ほのか】{r}ありがとうございます、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30172}【Honoka】{r}Thank you,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, / {pr11}..."
   },
   {
    "id": "SC_S/103/15/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}あなた方と一緒なら、私―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}If I am with all of you, I—{w}{c}",
+   "tl": "If I am with all of you, I—"
   },
   {
    "id": "SC_S/103/15/2",
    "jp": "【ほのか】{r}きっと自分の夢を忘れずに、{r}生きていける・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I'm sure I can live on{r}without forgetting my dream...{w}{c}",
+   "tl": "I'm sure I can live on / without forgetting my dream..."
   },
   {
    "id": "SC_S/103/15/3",
    "jp": "【ほのか】{r}そう―――思えるんです。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Yes—that is how I feel.{w}{c}",
+   "tl": "Yes—that is how I feel."
   },
   {
    "id": "SC_S/103/15/4",
    "jp": "【ほのか】{r}本当にありがとう、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Thank you, truly,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, truly, / {pr11}..."
   },
   {
    "id": "SC_S/103/15/5",
@@ -693,27 +784,32 @@
   {
    "id": "SC_S/103/16/0",
    "jp": "{xa30172}【ほのか】{r}ありがとうございます、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30172}【Honoka】{r}Thank you,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, / {pr11}..."
   },
   {
    "id": "SC_S/103/16/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}あなた方と一緒なら、私―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}If I am with all of you, I—{w}{c}",
+   "tl": "If I am with all of you, I—"
   },
   {
    "id": "SC_S/103/16/2",
    "jp": "【ほのか】{r}きっと自分の夢を忘れずに、{r}生きていける・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I'm sure I can live on{r}without forgetting my dream...{w}{c}",
+   "tl": "I'm sure I can live on / without forgetting my dream..."
   },
   {
    "id": "SC_S/103/16/3",
    "jp": "【ほのか】{r}そう―――思えるんです。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Yes—that is how I feel.{w}{c}",
+   "tl": "Yes—that is how I feel."
   },
   {
    "id": "SC_S/103/16/4",
    "jp": "【ほのか】{r}本当にありがとう、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Thank you, truly,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, truly, / {pr11}..."
   },
   {
    "id": "SC_S/103/16/5",
@@ -723,7 +819,8 @@
   {
    "id": "SC_S/103/17/0",
    "jp": "{xa30172}【ほのか】{r}ありがとうございます、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30172}【Honoka】{r}Thank you,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, / {pr11}..."
   },
   {
    "id": "SC_S/103/17/1",
@@ -733,27 +830,32 @@
   {
    "id": "SC_S/103/18/0",
    "jp": "{xa30172}【ほのか】{r}ありがとうございます、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30172}【Honoka】{r}Thank you,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, / {pr11}..."
   },
   {
    "id": "SC_S/103/18/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}あなた方と一緒なら、私―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}If I am with all of you, I—{w}{c}",
+   "tl": "If I am with all of you, I—"
   },
   {
    "id": "SC_S/103/18/2",
    "jp": "【ほのか】{r}きっと自分の夢を忘れずに、{r}生きていける・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I'm sure I can live on{r}without forgetting my dream...{w}{c}",
+   "tl": "I'm sure I can live on / without forgetting my dream..."
   },
   {
    "id": "SC_S/103/18/3",
    "jp": "【ほのか】{r}そう―――思えるんです。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Yes—that is how I feel.{w}{c}",
+   "tl": "Yes—that is how I feel."
   },
   {
    "id": "SC_S/103/18/4",
    "jp": "【ほのか】{r}本当にありがとう、{r}{pr11}・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Thank you, truly,{r}{pr11}...{w}{c}",
+   "tl": "Thank you, truly, / {pr11}..."
   },
   {
    "id": "SC_S/103/18/5",
@@ -769,22 +871,26 @@
   {
    "id": "SC_S/103/19/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あんたには、俺たちみてェな{r}闘いの道は似合わねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A path of fightin' like ours{r}don't suit someone like you.{w}{c}",
+   "tl": "A path of fightin' like ours / don't suit someone like you."
   },
   {
    "id": "SC_S/103/19/2",
    "jp": "【京梧】{r}俺たちと来ても、余計に辛い思いを{r}するだけかもしれねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you come with us, you might{r}only end up hurtin' more.{w}{c}",
+   "tl": "If you come with us, you might / only end up hurtin' more."
   },
   {
    "id": "SC_S/103/19/3",
    "jp": "【京梧】{r}だから―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/103/19/4",
    "jp": "【ほのか】{r}いいんです。{r}私・・・甘えていましたね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}It's all right.{r}I... I was being spoiled, wasn't I.{w}{c}",
+   "tl": "It's all right. / I... I was being spoiled, wasn't I."
   },
   {
    "id": "SC_S/103/19/5",
@@ -806,22 +912,26 @@
   {
    "id": "SC_S/103/20/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あんたには、俺たちみてェな{r}闘いの道は似合わねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A path of fightin' like ours{r}don't suit someone like you.{w}{c}",
+   "tl": "A path of fightin' like ours / don't suit someone like you."
   },
   {
    "id": "SC_S/103/20/2",
    "jp": "【京梧】{r}俺たちと来ても、余計に辛い思いを{r}するだけかもしれねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you come with us, you might{r}only end up hurtin' more.{w}{c}",
+   "tl": "If you come with us, you might / only end up hurtin' more."
   },
   {
    "id": "SC_S/103/20/3",
    "jp": "【京梧】{r}だから―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/103/20/4",
    "jp": "【ほのか】{r}いいんです。{r}私・・・甘えていましたね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}It's all right.{r}I... I was being spoiled, wasn't I.{w}{c}",
+   "tl": "It's all right. / I... I was being spoiled, wasn't I."
   },
   {
    "id": "SC_S/103/20/5",
@@ -843,22 +953,26 @@
   {
    "id": "SC_S/103/21/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あんたには、俺たちみてェな{r}闘いの道は似合わねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A path of fightin' like ours{r}don't suit someone like you.{w}{c}",
+   "tl": "A path of fightin' like ours / don't suit someone like you."
   },
   {
    "id": "SC_S/103/21/2",
    "jp": "【京梧】{r}俺たちと来ても、余計に辛い思いを{r}するだけかもしれねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you come with us, you might{r}only end up hurtin' more.{w}{c}",
+   "tl": "If you come with us, you might / only end up hurtin' more."
   },
   {
    "id": "SC_S/103/21/3",
    "jp": "【京梧】{r}だから―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/103/21/4",
    "jp": "【ほのか】{r}いいんです。{r}私・・・甘えていましたね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}It's all right.{r}I... I was being spoiled, wasn't I.{w}{c}",
+   "tl": "It's all right. / I... I was being spoiled, wasn't I."
   },
   {
    "id": "SC_S/103/21/5",
@@ -880,22 +994,26 @@
   {
    "id": "SC_S/103/22/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あんたには、俺たちみてェな{r}闘いの道は似合わねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A path of fightin' like ours{r}don't suit someone like you.{w}{c}",
+   "tl": "A path of fightin' like ours / don't suit someone like you."
   },
   {
    "id": "SC_S/103/22/2",
    "jp": "【京梧】{r}俺たちと来ても、余計に辛い思いを{r}するだけかもしれねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you come with us, you might{r}only end up hurtin' more.{w}{c}",
+   "tl": "If you come with us, you might / only end up hurtin' more."
   },
   {
    "id": "SC_S/103/22/3",
    "jp": "【京梧】{r}だから―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/103/22/4",
    "jp": "【ほのか】{r}いいんです。{r}私・・・甘えていましたね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}It's all right.{r}I... I was being spoiled, wasn't I.{w}{c}",
+   "tl": "It's all right. / I... I was being spoiled, wasn't I."
   },
   {
    "id": "SC_S/103/22/5",
@@ -917,22 +1035,26 @@
   {
    "id": "SC_S/103/23/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}あんたには、俺たちみてェな{r}闘いの道は似合わねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}A path of fightin' like ours{r}don't suit someone like you.{w}{c}",
+   "tl": "A path of fightin' like ours / don't suit someone like you."
   },
   {
    "id": "SC_S/103/23/2",
    "jp": "【京梧】{r}俺たちと来ても、余計に辛い思いを{r}するだけかもしれねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you come with us, you might{r}only end up hurtin' more.{w}{c}",
+   "tl": "If you come with us, you might / only end up hurtin' more."
   },
   {
    "id": "SC_S/103/23/3",
    "jp": "【京梧】{r}だから―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So—{w}{c}",
+   "tl": "So—"
   },
   {
    "id": "SC_S/103/23/4",
    "jp": "【ほのか】{r}いいんです。{r}私・・・甘えていましたね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}It's all right.{r}I... I was being spoiled, wasn't I.{w}{c}",
+   "tl": "It's all right. / I... I was being spoiled, wasn't I."
   },
   {
    "id": "SC_S/103/23/5",
@@ -948,32 +1070,38 @@
   {
    "id": "SC_S/103/24/0",
    "jp": "{sbr0}{se060}{mo3}【ほのか】{r}私・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se060}{mo3}【Honoka】{r}I...{w}{c}",
+   "tl": "I..."
   },
   {
    "id": "SC_S/103/24/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk0}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6242}{ed}{esc210}【ほのか】{r}私、あなた方に{r}ついて行きたいと思います。{w90}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk0}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6242}{ed}{esc210}【Honoka】{r}I would like{r}to go with all of you.{w90}{c}",
+   "tl": "I would like / to go with all of you."
   },
   {
    "id": "SC_S/103/24/2",
    "jp": "【京梧】{r}本当にいいのか？{r}俺たちと来るって事は―――{w90}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You sure about this?{r}Comin' with us means—{w90}{c}",
+   "tl": "You sure about this? / Comin' with us means—"
   },
   {
    "id": "SC_S/103/24/3",
    "jp": "【京梧】{r}時には{r}闘わなきゃならねェって事だぜ？{w90}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}sometimes{r}you'll have to fight, y'know?{w90}{c}",
+   "tl": "sometimes / you'll have to fight, y'know?"
   },
   {
    "id": "SC_S/103/24/4",
    "jp": "【ほのか】{r}わかっています。{r}だけどそれこそが・・・{w90}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I understand.{r}But that, of all things...{w90}{c}",
+   "tl": "I understand. / But that, of all things..."
   },
   {
    "id": "SC_S/103/24/5",
    "jp": "【ほのか】{r}主が私に指し示してくださった、{r}新しい道だと思うんです。{w100}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I believe it is the new path{r}the Lord has shown me.{w100}{c}",
+   "tl": "I believe it is the new path / the Lord has shown me."
   },
   {
    "id": "SC_S/103/24/6",
@@ -984,32 +1112,38 @@
   {
    "id": "SC_S/103/24/7",
    "jp": "【ほのか】{r}それに、何より私自身の心が{r}あなた方とともにありたいと、{w100}{c}",
-   "en": ""
+   "en": "【Honoka】{r}And above all, my own heart{r}wishes to be with all of you,{w100}{c}",
+   "tl": "And above all, my own heart / wishes to be with all of you,"
   },
   {
    "id": "SC_S/103/24/8",
    "jp": "【ほのか】{r}そう、望んでいるから・・・。{w90}{c}",
-   "en": ""
+   "en": "【Honoka】{r}yes, it wishes that...{w90}{c}",
+   "tl": "yes, it wishes that..."
   },
   {
    "id": "SC_S/103/24/9",
    "jp": "【ほのか】{r}私・・・もう少しだけ{r}強くならなくちゃいけませんよね。{w90}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I... I must become{r}just a little stronger, mustn't I?{w90}{c}",
+   "tl": "I... I must become / just a little stronger, mustn't I?"
   },
   {
    "id": "SC_S/103/24/10",
    "jp": "【ほのか】{r}もう間違えたりしないように―――{r}もう何も、なくしたりしないように。{w100}{c}",
-   "en": ""
+   "en": "【Honoka】{r}So that I never make a mistake{r}again—{w}{c}【Honoka】{r}so that I never lose anything again.{w100}{c}",
+   "tl": "So that I never make a mistake again— / so that I never lose anything again."
   },
   {
    "id": "SC_S/103/24/11",
    "jp": "【ほのか】{r}私を包んでくれた優しい炎と、{r}それから・・・{w90}{c}",
-   "en": ""
+   "en": "【Honoka】{r}To answer the gentle flame{r}that embraced me, and also...{w90}{c}",
+   "tl": "To answer the gentle flame / that embraced me, and also..."
   },
   {
    "id": "SC_S/103/24/12",
    "jp": "【ほのか】{r}私を呼んでくれた声に{r}応えるために―――{w100}{c}",
-   "en": ""
+   "en": "【Honoka】{r}the voice that{r}called out to me—{w100}{c}",
+   "tl": "the voice that / called out to me—"
   },
   {
    "id": "SC_S/103/24/13",
@@ -1019,22 +1153,26 @@
   {
    "id": "SC_S/103/25/0",
    "jp": "{sbr0}{se003}{ef14x+000y+000w+000h+000s3ci3}{ch01100}【ほのか】{r}皆さんとの出逢いを支えに、私は{r}この罪とともに生きていきます。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se003}{ef14x+000y+000w+000h+000s3ci3}{ch01100}【Honoka】{r}With our meeting as my support,{r}I will live with this sin.{w}{c}",
+   "tl": "With our meeting as my support, / I will live with this sin."
   },
   {
    "id": "SC_S/103/25/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【ほのか】{r}この罪を背負い、そして―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01103}【Honoka】{r}I will carry this sin, and then—{w}{c}",
+   "tl": "I will carry this sin, and then—"
   },
   {
    "id": "SC_S/103/25/2",
    "jp": "【ほのか】{r}いつか、私も誰かの心を救う事が{r}出来るようになるまで。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}until the day I too am able{r}to save someone's heart,{w}{c}",
+   "tl": "until the day I too am able / to save someone's heart,"
   },
   {
    "id": "SC_S/103/25/3",
    "jp": "【ほのか】{r}ひとりで・・・生きていきます。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I will... live on alone.{w}{c}",
+   "tl": "I will... live on alone."
   },
   {
    "id": "SC_S/103/25/4",
@@ -1045,12 +1183,14 @@
   {
    "id": "SC_S/103/25/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【ほのか】{r}救けていただいて、{r}本当にありがとうございました。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01100}【Honoka】{r}Thank you so very much{r}for saving me.{w}{c}",
+   "tl": "Thank you so very much / for saving me."
   },
   {
    "id": "SC_S/103/25/6",
    "jp": "【ほのか】{r}またどこかで・・・{r}お会いできるといいですね。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I hope that somewhere...{r}we will meet again.{w}{c}",
+   "tl": "I hope that somewhere... / we will meet again."
   },
   {
    "id": "SC_S/103/25/7",
@@ -1067,32 +1207,38 @@
   {
    "id": "SC_S/103/25/9",
    "jp": "【ほのか】{r}皆さんに主のご加護が{r}ありますように・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}May the Lord's protection{r}be with you all...{w}{c}",
+   "tl": "May the Lord's protection / be with you all..."
   },
   {
    "id": "SC_S/103/25/10",
    "jp": "【ほのか】{r}私はどこにいても、{r}そう祈っています―――。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Wherever I may be,{r}I will be praying for that—{w}{c}",
+   "tl": "Wherever I may be, / I will be praying for that—"
   },
   {
    "id": "SC_S/103/25/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【ほのか】{r}さようなら―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Honoka】{r}Farewell—{w}{c}",
+   "tl": "Farewell—"
   },
   {
    "id": "SC_S/103/25/12",
    "jp": "{mo3}{sbi0}{bk0}{w60}{sbo0}{bk0}{sbi3}{bk1}【小鈴】{r}まッ、待ってよ、{r}ほのかチャン―――！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk0}{w60}{sbo0}{bk0}{sbi3}{bk1}【Kosuzu】{r}W-Wait,{r}Honoka-chan—!!{w}{c}",
+   "tl": "W-Wait, / Honoka-chan—!!"
   },
   {
    "id": "SC_S/103/25/13",
    "jp": "【雄慶】{r}行かせてやれ、小鈴殿。{r}これは彼女自身が望んだ答えだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Let her go, Kosuzu-dono. This is the{r}answer she herself chose.{w}{c}",
+   "tl": "Let her go, Kosuzu-dono. / This is the answer she herself chose."
   },
   {
    "id": "SC_S/103/25/14",
    "jp": "【小鈴】{r}でも・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}But...{w}{c}",
+   "tl": "But..."
   },
   {
    "id": "SC_S/103/25/15",
@@ -1103,12 +1249,14 @@
   {
    "id": "SC_S/103/25/16",
    "jp": "{fy}{ef14x+000y+000w+000h+000s3ci3}{ch00203}{w10}{ed}{sbo3}{bk1}{esc210}【美里】{r}彼女が何も{r}成せなかったというのなら{w90}{c}",
-   "en": ""
+   "en": "{fy}{ef14x+000y+000w+000h+000s3ci3}{ch00203}{w10}{ed}{sbo3}{bk1}{esc210}【Misato】{r}If she could not{r}accomplish anything,{w90}{c}",
+   "tl": "If she could not / accomplish anything,"
   },
   {
    "id": "SC_S/103/25/17",
    "jp": "【美里】{r}それは{r}私たちだって、同じだわ・・・。{w90}{c}",
-   "en": ""
+   "en": "【Misato】{r}then{r}the same is true of us...{w90}{c}",
+   "tl": "then / the same is true of us..."
   },
   {
    "id": "SC_S/103/25/18",
@@ -1119,47 +1267,56 @@
   {
    "id": "SC_S/103/25/19",
    "jp": "【美里】{r}誰かを理解しようとする事は{r}なんて難しい事なのかしら。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}How difficult it is{r}to try to understand someone.{w100}{c}",
+   "tl": "How difficult it is / to try to understand someone."
   },
   {
    "id": "SC_S/103/25/20",
    "jp": "【美里】{r}人は時に、自分の心でさえ見誤る。{w90}{c}",
-   "en": ""
+   "en": "【Misato】{r}People sometimes misjudge even their{r}own hearts.{w90}{c}",
+   "tl": "People sometimes misjudge even their own hearts."
   },
   {
    "id": "SC_S/103/25/21",
    "jp": "【美里】{r}人は生まれながらにして{r}愚かな存在なのかもしれないわ・・・。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Perhaps people are foolish beings{r}from the moment they are born...{w100}{c}",
+   "tl": "Perhaps people are foolish / beings from the moment they are born..."
   },
   {
    "id": "SC_S/103/25/22",
    "jp": "【京梧】{r}けど、それだけじゃねェだろ？{w90}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But that ain't all there is, right?{w90}{c}",
+   "tl": "But that ain't all there is, right?"
   },
   {
    "id": "SC_S/103/25/23",
    "jp": "【京梧】{r}人は確かに間違えることもある。{r}だけど―――{w90}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sure, people make mistakes.{r}But—{w90}{c}",
+   "tl": "Sure, people make mistakes. / But—"
   },
   {
    "id": "SC_S/103/25/24",
    "jp": "【京梧】{r}{l}躓{(}つまづ{)}いても倒れても、また何度だって{r}歩き出せる、両の脚を持ってるだろ。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}no matter how often they trip or{r}fall, they've{w}{c}【Kyogo】{r}got two legs to start walkin' again,{r}right?{w100}{c}",
+   "tl": "no matter how often they trip or fall, they've / got two legs to start walkin' again, right?"
   },
   {
    "id": "SC_S/103/25/25",
    "jp": "【美里】{r}えェ・・・そうね。{w80}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes... that's right.{w80}{c}",
+   "tl": "Yes... that's right."
   },
   {
    "id": "SC_S/103/25/26",
    "jp": "【美里】{r}だからこそ、私たちは・・・、{r}また歩き出さなくてはならないわ。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}And that is exactly why we...{r}must start walking again.{w100}{c}",
+   "tl": "And that is exactly why we... / must start walking again."
   },
   {
    "id": "SC_S/103/25/27",
    "jp": "【美里】{r}まだ見えない・・・{r}{l}未来{(}あした{)}に向かって―――。{w90}{c}",
-   "en": ""
+   "en": "【Misato】{r}Toward a future...{r}we cannot yet see—{w90}{c}",
+   "tl": "Toward a future... / we cannot yet see—"
   },
   {
    "id": "SC_S/103/25/28",
