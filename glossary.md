@@ -204,6 +204,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 大宇宙党 | Great Cosmos Squad | | the noble-thief trio in red / black / pink ninja garb (read おおぞらとう; SC_S/71); "the Great Cosmos Squad"; 義賊 -> noble thieves | |
 | 送り提灯 | Following Lantern | | capitalised, the Honjo wonder (SC_S/71); Shido: ball lightning (雷球) | |
 | 川開き | River Opening | | the Okawa festival with fireworks; the shogun is to watch (SC_S/71) | |
+| 弁天堂 | Bentendo | | Takeru's fireworks house in Ryogoku (Miya's father = "the master"); 《弁天》 -> "Benten" | |
+| 玉屋 | Tamaya | | Edo fireworks house ("the Tamaya"; cry "Tamaya!"); 玉屋市兵衛 -> Ichibei Tamaya | |
+| 鍵屋 | Kagiya | | Edo fireworks house ("the Kagiya"; cry "Kagiya!") | |
+| 玉手箱 | treasure box | | Shido's "treasure box for when you're in trouble" (holds Takeru's costume) | |
 | 鼠小僧 | Nezumi Kozo | | 鼠小僧次郎吉 -> Nezumi Kozo Jirokichi, the famous thief | |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
@@ -474,4 +478,21 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 客の男・壱 | Customer 1 |
 | 客の男・弐 | Customer 2 |
 | 威勢のいい少年の声 | Brash Boy's Voice |
+| 粗野な男の声 | Rough Man's Voice |
+| 気丈そうな少女 | Strong-Willed Girl |
+| 若い職人風の男 | Young Craftsman |
+| 花火師・壱 | Fireworks Maker 1 |
+| 花火師・弐 | Fireworks Maker 2 |
+| 花火師・参 | Fireworks Maker 3 |
+| 弁天堂の親方 | Bentendo's Master |
+| 美弥の声 | Miya's Voice |
+| 聞き覚えのある声 | Familiar Voice |
+| 花火職人の若者・壱 | Young Fireworks Maker 1 |
+| 花火職人の若者・弐 | Young Fireworks Maker 2 |
+| 花火職人の若者・参 | Young Fireworks Maker 3 |
+| 桃影 | Momokage |
+| 紅影・黒影・桃影 | Akakage, Kurokage & Momokage |
+| 花火師の若者・壱 | Young Fireworks Maker 1 |
+| 花火師の若者・参 | Young Fireworks Maker 3 |
+| 浪人・四 | Ronin 4 |
 
