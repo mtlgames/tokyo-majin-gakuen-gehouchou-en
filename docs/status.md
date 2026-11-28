@@ -2,11 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session aq: b210-b222 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+- **Phase:** 6. Translate in progress (session ar: b223-b231 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211 done, 212 part). Progress: `python -X utf8 tools/batches.py progress` (~43.1k / 109.9k units, 0 problems).
-- **Next (session ar):** b223-b227 are split and unstarted (rest of SC_S/212: after the lesser-ninja sparring,
-  Kazamatsuri storms off; River Opening eve); then `split --only SC_S/213/`, 221, 222 ... (`ls script/scenes/SC_S`).
+  201-203, 211-213 done, 221 part). Progress: `python -X utf8 tools/batches.py progress` (~44.3k / 109.9k units, 0 problems).
+- **Next (session as):** b232 is split and unstarted (rest of SC_S/221: Okita on Mount Futara, Taizan); then
+  `split --only SC_S/222/`, 223, 231 ... (`ls script/scenes/SC_S`).
+  Session ar story (Kido route): SC_S/212 end: "Kozunu Manor—4 p.m.", River Opening plan (shogun watches from a
+  pleasure boat, Kido hide on an escort boat, our job "strictly behind the scenes"); "Hyo's Manor", Hyo (plate Hyo's
+  Voice) talks to Ganryu (new gears by Ran'o), Kazamatsuri vs Hyo on puppets / blood (antifreeze) / the heart; Hyo's
+  tale: puppet village in the fog, a samurai's look-alike puppet of Iemochi-sama, village burned (plate Stern-Looking
+  Man), Ganryu built from a dead swordsman's heart, "Live...", the Master (red hair) gave her the blue orb. Kozunu: "The
+  Kido Clan are oni born of human feelings". Ryogoku: Kyoka (bets the shogun is a body double), spirit callers =
+  mediums / itako, Kikyo + Kazamatsuri sent to the medium's hut; "Aboard the Pleasure Boat", "Kawaichi-maru, 'Number
+  One on the River'", retainers' plot (plates Retainer's Voice 1-3; Honda-dono, Naito-dono, Yonekura-dono), Hyo's boat
+  burns; "Pleasure Boat Deck" (plates Shogunate Retainer 1-6), Mifuyu; Katsuno Oribe (plates Strong Woman's Voice, Big
+  Woman; NEW TERMS: Hozoin-style spear of Kofukuji, Ryuzoin style, Kusanagi style, "Mirror Body" for 写せ身); the
+  Golden-Haired Girl's song ("Do not lean...", "Hikari?", "The wheel... of time"), Shady Man (freak-show owner from
+  Mount Futara); Kikyo's medium couldn't call up her father. SC_S/213: Mifuyu spared (Kudo: "mind and body are one"),
+  "Our revenge is here fulfilled", swim ashore ("Okawa Riverbank"), hero can't swim, Hyo returns and retires to her
+  manor ("at least... smile for me"). SC_S/221: rice-storehouse raid plan, Taizan (woodcutter, head wound, gold),
+  "Mount Futara—2 p.m./5 p.m.", Nachi Falls rest, Okita (Cool-Looking Man plate) appears.
   Session aq story (Kido route): SC_S/201 end: Kyoka on the Great Cosmos Squad's masks; Koishikawa Clinic (caption
   time dropped), Kazamatsuri fakes a leg injury (plates Helper Girl, Rough-Looking Doctor: "malignant tumor, cut it
   open"); Hanazono Inari—2 p.m.: Kanon (= Ohana, plate Girl in an Apron, rustic; calls Misato "Aoi-san") hands out
