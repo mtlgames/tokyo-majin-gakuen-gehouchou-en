@@ -109,6 +109,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 千手の支奴 | Thousand-Hands Shido | | Shido's nickname | |
 | 茂保衛門 | Mohoemon | | Mohoemon Sakaki, inspector (与力) of the Arson and Theft Patrol; effeminate, "Ohhh ho ho ho!" | |
 | 京さん | Kyo-san | | what Oyo calls Kyogo | |
+| 但馬守 | Lord Tajima | | Munenori Yagyu's title; 但馬守殿 -> Lord Tajima (SC_S/302) | |
+| 三厳 | Mitsuyoshi | | Jubei Yagyu's given name; 三厳様 -> Mitsuyoshi-sama | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -249,6 +251,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 玉手箱 | treasure box | | Shido's "treasure box for when you're in trouble" (holds Takeru's costume) | |
 | 鼠小僧 | Nezumi Kozo | | 鼠小僧次郎吉 -> Nezumi Kozo Jirokichi, the famous thief | |
 | 依代 | vessel | | Tenkai's spirit is to be brought down into a "vessel" that is a "person"; 器 -> "receptacle" (not a check term: 器 is in 武器 etc.) | |
+| 勾玉 | Magatama | | "the Magatama"; 陽之勾玉 / 陰之勾玉 -> Yang / Yin Magatama (SC_S/302) | |
+| 呪禁師 | Jugon master | | 呪禁道 -> the Way of Jugon; 禁呪 -> forbidden curse; 《禁》 -> "Forbid!" (SC_S/291) | |
 | 縮地の法 | Earth-Shrinking Art | | "a twisted form of the Earth-Shrinking Art" (SC_S/232) | |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
@@ -857,4 +861,15 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 京梧の寝息 | Kyogo's Snoring |
 | 若武者 | Young Warrior |
 | 武将 | Warlord |
+
+| 低い声の男 | Low-Voiced Man |
+| 女の子の声 | Little Girl's Voice |
+| 元気な声 | Cheerful Voice |
+| 蜉蝣の声 | Kagero's Voice |
+| 男の低い声 | Man's Low Voice |
+| 行商の男・壱 | Peddler 1 |
+| 行商の男・弐 | Peddler 2 |
+| 傷ついた男 | Wounded Man |
+| 獣の声 | Beast's Voice |
+| 熊 | Bear |
 

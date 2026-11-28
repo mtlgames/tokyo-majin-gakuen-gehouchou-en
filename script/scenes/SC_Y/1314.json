@@ -7,8 +7,9 @@
   {
    "id": "SC_Y/1314/0/0",
    "jp": "{sbr0}{se019}{sbr1}{se010}{sbr2}{se070}{sbr3}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}長屋前{foc}{sbi0}{bk1}{w60}{sbo0}{bk1}{xa30169}【ほのか】{r}あ―――。{w}{c}",
-   "en": "{sbr0}{se019}{sbr1}{se010}{sbr2}{se070}{sbr3}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{foc}{sbi0}{bk1}{w60}{sbo0}{bk1}{xa30169}【ほのか】{r}あ―――。{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{sbr0}{se019}{sbr1}{se010}{sbr2}{se070}{sbr3}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{foc}{sbi0}{bk1}{w60}{sbo0}{bk1}{xa30169}【Honoka】{r}Oh—{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "Oh—"
   },
   {
    "id": "SC_Y/1314/0/1",
@@ -94,7 +95,8 @@
   {
    "id": "SC_Y/1314/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01114}【ほのか】{r}そうですね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01114}【Honoka】{r}You are right...{w}{c}",
+   "tl": "You are right..."
   },
   {
    "id": "SC_Y/1314/3/1",
