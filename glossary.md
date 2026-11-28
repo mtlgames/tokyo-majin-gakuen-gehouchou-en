@@ -717,4 +717,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 忍装束の大猿 | Great Ape in Ninja Garb |
 | 服部　半蔵 | Hanzo Hattori |
 | 長い髪の少女 | Long-Haired Girl |
+| 役人たち | Officials |
+| 里長 | Village Elder |
+| 如月家当主 | Head of the Kisaragi House |
 
