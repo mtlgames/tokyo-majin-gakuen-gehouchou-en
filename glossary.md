@@ -745,4 +745,10 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 十手を持った男 | Man with a Jitte |
 | 岡っ引の男 | Okappiki Man |
 | 町同心 | Town Constable |
+| 子供たちの声 | Children's Voices |
+| 見張りの下忍・壱 | Lookout Lesser Ninja 1 |
+| 見張りの下忍・弐 | Lookout Lesser Ninja 2 |
+| 下忍の声 | Lesser Ninja's Voice |
+| 下忍・壱 | Lesser Ninja 1 |
+| 九桐の声 | Kudo's Voice |
 
