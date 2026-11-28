@@ -7,17 +7,21 @@
   {
    "id": "SC_S/321/0/0",
    "jp": "{sbr0}{se003}{sbr1}{se078}{sbr2}{se001}{sbr3}{se211}{fz}{sbi3}{bk3}{ef02x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi5}{bg4085}{w30}{fi}内藤新宿通り―――暁七ツ刻{focw90}【杏花】{r}冷えてきたわね・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se003}{sbr1}{se078}{sbr2}{se001}{sbr3}{se211}{fz}{sbi3}{bk3}{ef02x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi5}{bg4085}{w30}{fi}Naito-Shinjuku—4 a.m.{focw90}【Kyoka】{r}It's getting cold...{w}{c}",
+   "tl_cap": "Naito-Shinjuku—4 a.m.",
+   "tl": "It's getting cold..."
   },
   {
    "id": "SC_S/321/0/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03216}{w20}{ef07x+184y+67w+0is}【杏花】{r}でも、夜が明けないっていうのも、{r}{l}不思議{(}お　か　し{)}な話よねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03216}{w20}{ef07x+184y+67w+0is}【Kyoka】{r}Still, a night that never ends—{r}that's one strange story, isn't it?{w}{c}",
+   "tl": "Still, a night that never ends— that's one strange story, isn't it?"
   },
   {
    "id": "SC_S/321/0/2",
    "jp": "【杏花】{r}今まで、当たり前のように感じていた{r}陽の光が射さないっていうのは・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}Sunlight we always took for granted,{r}and now it doesn't shine at all...{w}{c}",
+   "tl": "Sunlight we always took for granted, and now it doesn't shine at all..."
   },
   {
    "id": "SC_S/321/0/3",
@@ -28,87 +32,104 @@
   {
    "id": "SC_S/321/0/4",
    "jp": "{xa30603}【御厨の声】{r}ん・・・？{r}そこにいるのは、瓦版屋か？{w}{c}",
-   "en": ""
+   "en": "{xa30603}【Mikuriya's Voice】{r}Hm...? Who's there? The kawaraban{r}girl?{w}{c}",
+   "tl": "Hm...? Who's there? The kawaraban girl?"
   },
   {
    "id": "SC_S/321/0/5",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4444}{sbi0}{bk2}{w100}{sbo0}{bk2}{w10}{mi0}{mu51}{ef14x+000y+000w+000h+000s3ci3}{ch04910}{w20}{ef07x+155y+76w+0is}【御厨】{r}こんな夜道―――いや、もう明け方か、{r}若い女のひとり歩きとは感心せんな。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4444}{sbi0}{bk2}{w100}{sbo0}{bk2}{w10}{mi0}{mu51}{ef14x+000y+000w+000h+000s3ci3}{ch04910}{w20}{ef07x+155y+76w+0is}【Mikuriya】{r}A young woman walking alone on a{r}night like this— no, it's nearly{w}{c}【Mikuriya】{r}dawn— I can't say I approve.{w}{c}",
+   "tl": "A young woman walking alone on a night like this— no, it's nearly dawn— I can't say I approve."
   },
   {
    "id": "SC_S/321/0/6",
    "jp": "【杏花】{r}あら？八丁堀。{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}Oh? Hatchobori.{w}{c}",
+   "tl": "Oh? Hatchobori."
   },
   {
    "id": "SC_S/321/0/7",
    "jp": "【御厨】{r}何処ぞに用事でもあるなら、{r}近くまで送っていこう。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}If you've an errand somewhere, I'll{r}see you most of the way.{w}{c}",
+   "tl": "If you've an errand somewhere, I'll see you most of the way."
   },
   {
    "id": "SC_S/321/0/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06801}{w20}{ef07x+156y+79w+0is}【与助】{r}親分のいう通りだッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06801}{w20}{ef07x+156y+79w+0is}【Yosuke】{r}The boss is right!{w}{c}",
+   "tl": "The boss is right!"
   },
   {
    "id": "SC_S/321/0/9",
    "jp": "【与助】{r}この闇に乗じて、お江戸の悪党も{r}増える一方だからなッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Edo's crooks keep multiplyin',{r}takin' advantage of this darkness!{w}{c}",
+   "tl": "Edo's crooks keep multiplyin', takin' advantage of this darkness!"
   },
   {
    "id": "SC_S/321/0/10",
    "jp": "【与助】{r}おいらたちが、ビシッと{r}身を寄せ合って送ってくぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}We'll walk ya there, nice and snug,{r}pressed up close!!{w}{c}",
+   "tl": "We'll walk ya there, nice and snug, pressed up close!!"
   },
   {
    "id": "SC_S/321/0/11",
    "jp": "【杏花】{r}遠慮しとくわ。近づいて、{r}あんたの馬鹿が{l}伝染{(}う　つ{)}ると困るしね。{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}No thanks. If I get too close, your{r}stupidity might rub off on me.{w}{c}",
+   "tl": "No thanks. If I get too close, your stupidity might rub off on me."
   },
   {
    "id": "SC_S/321/0/12",
    "jp": "【与助】{r}なッ、何だとうッ！！{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Wh-What was that?!{w}{c}",
+   "tl": "Wh-What was that?!"
   },
   {
    "id": "SC_S/321/0/13",
    "jp": "【杏花】{r}女を口説く暇あったら、{r}ちゃんと仕事しなさい。{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}If you've got time to sweet-talk{r}women, go do your job properly.{w}{c}",
+   "tl": "If you've got time to sweet-talk women, go do your job properly."
   },
   {
    "id": "SC_S/321/0/14",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch06805}{w20}{ef07x+160y+76w+0is}【与助】{r}うぐ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch06805}{w20}{ef07x+160y+76w+0is}【Yosuke】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/321/0/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch06803}{w20}{ef07x+160y+96w+0is}【与助】{r}なッ、何で、瓦版屋にそんな事{r}いわれなきゃならねェんだよォ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch06803}{w20}{ef07x+160y+96w+0is}【Yosuke】{r}Wh-Why do I gotta hear that from{r}some kawaraban girl?{w}{c}",
+   "tl": "Wh-Why do I gotta hear that from some kawaraban girl?"
   },
   {
    "id": "SC_S/321/0/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4085}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03210}{w20}{ef07x+182y+81w+0is}【杏花】{r}しっかし、こう暗くちゃ、{r}商売にもなりゃしないわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4085}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03210}{w20}{ef07x+182y+81w+0is}【Kyoka】{r}Honestly, with it this dark, I can't{r}even do business.{w}{c}",
+   "tl": "Honestly, with it this dark, I can't even do business."
   },
   {
    "id": "SC_S/321/0/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4444}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04916}{w20}{ef07x+163y+75w+0is}【御厨】{r}そうだな・・・。{r}油の値も上がっている。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4444}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04916}{w20}{ef07x+163y+75w+0is}【Mikuriya】{r}Indeed... The price of lamp oil is{r}rising, too.{w}{c}",
+   "tl": "Indeed... The price of lamp oil is rising, too."
   },
   {
    "id": "SC_S/321/0/18",
    "jp": "【御厨】{r}一体、{l}何時{(}い　つ{)}まで、{r}こんな日が続くのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Just how long will days like these{r}go on...?{w}{c}",
+   "tl": "Just how long will days like these go on...?"
   },
   {
    "id": "SC_S/321/0/19",
    "jp": "【杏花】{r}そういえば、龍泉寺は・・・？{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}Come to think of it, how's Ryusenji{r}Temple...?{w}{c}",
+   "tl": "Come to think of it, how's Ryusenji Temple...?"
   },
   {
    "id": "SC_S/321/0/20",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04913}{w20}{ef07x+145y+82w+0is}【御厨】{r}時諏佐殿は、円空殿が付き添っているが{r}相変わらず、石のようになったままだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04913}{w20}{ef07x+145y+82w+0is}【Mikuriya】{r}Enku-dono is watching over{r}Tokisuza-dono, but she's still like{w}{c}【Mikuriya】{r}stone.{w}{c}",
+   "tl": "Enku-dono is watching over Tokisuza-dono, but she's still like stone."
   },
   {
    "id": "SC_S/321/0/21",
@@ -119,37 +140,45 @@
   {
    "id": "SC_S/321/0/22",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04910}{w20}{ef07x+155y+76w+0is}【御厨】{r}{l}あ{(}・{)}{l}い{(}・{)}{l}つ{(}・{)}{l}ら{(}・{)}は、大丈夫だろうか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04910}{w20}{ef07x+155y+76w+0is}【Mikuriya】{r}I wonder whether they are all right.{w}{c}",
+   "tl": "I wonder whether they are all right."
   },
   {
    "id": "SC_S/321/0/23",
    "jp": "【杏花】{r}そうね・・・今は、あいつらだけが{r}あたしたちの希望だものね。{w}{c}",
-   "en": ""
+   "en": "【Kyoka】{r}Yeah... Right now, they're the only{r}hope we have.{w}{c}",
+   "tl": "Yeah... Right now, they're the only hope we have."
   },
   {
    "id": "SC_S/321/0/24",
    "jp": "【御厨】{r}あァ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Aye.{w}{c}",
+   "tl": "Aye."
   },
   {
    "id": "SC_S/321/0/25",
    "jp": "{mo3}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef07ie}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【御厨】{r}生きて帰って来いよ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef07ie}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【Mikuriya】{r}Come back alive.{w}{c}",
+   "tl": "Come back alive."
   },
   {
    "id": "SC_S/321/0/26",
    "jp": "{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【御厨】{r}必ず、生きて帰って来い、{r}{pr49}―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【Mikuriya】{r}Come back alive, no matter what,{r}{pr49}—{w}{c}",
+   "tl": "Come back alive, no matter what, {pr49}—"
   },
   {
    "id": "SC_S/321/0/27",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bo5}{w60}{ef02x+0y+0w+0ie}{w60}{fq}{mr0}{mu06}{sbr3}{se215}{ef01x+000y+000w+000h+000s3bi4}{bg5195}{esc058}{w180}{w40}{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w50}{escstop}{fs}{sbr0}{se089}{sbr1}{se008}{sbr2}{se211}{sbr3}{se062}{fz}{sbi3}{bk2}{ef02x+0y+0w+0is}{w10}{ef01x+000y+000w+000h+000s3bi5}{bg4493}{w30}{fi}富士山頂附近―――暁七ツ刻{focw40}{sbi0}{bk1}{w100}{sbo0}{bk1}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【京梧】{r}ようやく、ここまで来たな。{r}もう山頂まで、目と鼻の先だ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bo5}{w60}{ef02x+0y+0w+0ie}{w60}{fq}{mr0}{mu06}{sbr3}{se215}{ef01x+000y+000w+000h+000s3bi4}{bg5195}{esc058}{w180}{w40}{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w50}{escstop}{fs}{sbr0}{se089}{sbr1}{se008}{sbr2}{se211}{sbr3}{se062}{fz}{sbi3}{bk2}{ef02x+0y+0w+0is}{w10}{ef01x+000y+000w+000h+000s3bi5}{bg4493}{w30}{fi}Near Fuji Summit—4 a.m.{focw40}{sbi0}{bk1}{w100}{sbo0}{bk1}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【Kyogo】{r}We finally made it this far. The{r}summit's right under our noses.{w}{c}",
+   "tl_cap": "Near Fuji Summit—4 a.m.",
+   "tl": "We finally made it this far. The summit's right under our noses."
   },
   {
    "id": "SC_S/321/0/28",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00114}{w20}{ef07x+155y+82w+0is}【京梧】{r}{l}雪崩{(}なだれ{)}に巻き込まれた時は、{r}どうなる事かと思ったけどよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00114}{w20}{ef07x+155y+82w+0is}【Kyogo】{r}When that avalanche swept us up, I{r}didn't know what'd happen, though.{w}{c}",
+   "tl": "When that avalanche swept us up, I didn't know what'd happen, though."
   },
   {
    "id": "SC_S/321/0/29",
@@ -160,12 +189,14 @@
   {
    "id": "SC_S/321/0/30",
    "jp": "【京梧】{r}何だよ、九桐。{r}その顔は。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What, Kudo? What's that look for?{w}{c}",
+   "tl": "What, Kudo? What's that look for?"
   },
   {
    "id": "SC_S/321/0/31",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01910}{w20}{ef07x+155y+63w+0is}【九桐】{r}{l}御目出度{(}お　め　で　た{)}い奴だ―――と思ってな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01910}{w20}{ef07x+155y+63w+0is}【Kudo】{r}I was just thinking what a{r}happy-go-lucky fellow you are.{w}{c}",
+   "tl": "I was just thinking what a happy-go-lucky fellow you are."
   },
   {
    "id": "SC_S/321/0/32",
@@ -176,12 +207,14 @@
   {
    "id": "SC_S/321/0/33",
    "jp": "{sbo3}{bk2}{mi3}{mu27}【九桐】{r}あの雪崩が、本当に{r}自然によるものだと思っているのか？{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk2}{mi3}{mu27}【Kudo】{r}Do you truly believe that avalanche{r}was natural?{w}{c}",
+   "tl": "Do you truly believe that avalanche was natural?"
   },
   {
    "id": "SC_S/321/0/34",
    "jp": "【九桐】{r}あのような場所で、しかも、{r}丁度、俺たちが洞窟から出た時に。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}In a place like that, and right as{r}we came out of the cave.{w}{c}",
+   "tl": "In a place like that, and right as we came out of the cave."
   },
   {
    "id": "SC_S/321/0/35",
@@ -192,7 +225,8 @@
   {
    "id": "SC_S/321/0/36",
    "jp": "【九桐】{r}そういう事も{r}考えられるという事だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'm only saying it's a possibility.{w}{c}",
+   "tl": "I'm only saying it's a possibility."
   },
   {
    "id": "SC_S/321/0/37",
@@ -203,17 +237,20 @@
   {
    "id": "SC_S/321/0/38",
    "jp": "【雄慶】{r}敵は、俺たちが山頂に辿り着くのを{r}何としても、阻止したい筈だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}The enemy must want to stop us from{r}reaching the summit at any cost.{w}{c}",
+   "tl": "The enemy must want to stop us from reaching the summit at any cost."
   },
   {
    "id": "SC_S/321/0/39",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00114}{w20}{ef07x+155y+82w+0is}【京梧】{r}ふんッ。あの雪崩が、奴らの罠だろうが{r}天災だろうがどっちでも関係ねェさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00114}{w20}{ef07x+155y+82w+0is}【Kyogo】{r}Hmph. Trap or act of nature, that{r}avalanche don't matter to me either{w}{c}【Kyogo】{r}way.{w}{c}",
+   "tl": "Hmph. Trap or act of nature, that avalanche don't matter to me either way."
   },
   {
    "id": "SC_S/321/0/40",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【京梧】{r}とっとと柳生を片付けて、{r}江戸に帰ろうぜ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【Kyogo】{r}Let's finish off Yagyu quick and{r}head back to Edo.{w}{c}",
+   "tl": "Let's finish off Yagyu quick and head back to Edo."
   },
   {
    "id": "SC_S/321/0/41",
@@ -229,12 +266,14 @@
   {
    "id": "SC_S/321/1/0",
    "jp": "【京梧】{r}あァ、俺も{l}江戸{(}あのまち{)}が好きだぜ。{r}何つっても、退屈しねェ町だしな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, I love that town too. Whatever{r}else, Edo's never boring.{w}{c}",
+   "tl": "Yeah, I love that town too. Whatever else, Edo's never boring."
   },
   {
    "id": "SC_S/321/1/1",
    "jp": "【京梧】{r}早く帰ってよ、蕎麦でも食って{r}あったまりてェよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I wanna get back soon, eat some soba{r}and warm up.{w}{c}",
+   "tl": "I wanna get back soon, eat some soba and warm up."
   },
   {
    "id": "SC_S/321/1/2",
@@ -244,7 +283,8 @@
   {
    "id": "SC_S/321/2/0",
    "jp": "【京梧】{r}そうだろ？{r}こんな寒い場所に長居は無用だぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right? No sense stickin' around a{r}place this cold.{w}{c}",
+   "tl": "Right? No sense stickin' around a place this cold."
   },
   {
    "id": "SC_S/321/2/1",
@@ -254,7 +294,8 @@
   {
    "id": "SC_S/321/3/0",
    "jp": "【京梧】{r}そうだろ？{r}こんな寒い場所に長居は無用だぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right? No sense stickin' around a{r}place this cold.{w}{c}",
+   "tl": "Right? No sense stickin' around a place this cold."
   },
   {
    "id": "SC_S/321/3/1",
@@ -264,12 +305,14 @@
   {
    "id": "SC_S/321/4/0",
    "jp": "【京梧】{r}あァ、俺も{l}江戸{(}あのまち{)}が好きだぜ。{r}何つっても、退屈しねェ町だしな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, I love that town too. Whatever{r}else, Edo's never boring.{w}{c}",
+   "tl": "Yeah, I love that town too. Whatever else, Edo's never boring."
   },
   {
    "id": "SC_S/321/4/1",
    "jp": "【京梧】{r}早く帰ってよ、蕎麦でも食って{r}あったまりてェよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I wanna get back soon, eat some soba{r}and warm up.{w}{c}",
+   "tl": "I wanna get back soon, eat some soba and warm up."
   },
   {
    "id": "SC_S/321/4/2",
@@ -279,7 +322,8 @@
   {
    "id": "SC_S/321/5/0",
    "jp": "【京梧】{r}わかってるよ。{r}油断なんてしてねェって。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I know. I ain't lettin' my guard{r}down.{w}{c}",
+   "tl": "I know. I ain't lettin' my guard down."
   },
   {
    "id": "SC_S/321/5/1",
@@ -289,12 +333,14 @@
   {
    "id": "SC_S/321/6/0",
    "jp": "【京梧】{r}何だよ。江戸が恋しいのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What? Ya homesick for Edo?{w}{c}",
+   "tl": "What? Ya homesick for Edo?"
   },
   {
    "id": "SC_S/321/6/1",
    "jp": "【京梧】{r}俺も、こんな寒い場所は、{r}おさらばしてェがな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I'd sure like to say goodbye to this{r}cold place too.{w}{c}",
+   "tl": "I'd sure like to say goodbye to this cold place too."
   },
   {
    "id": "SC_S/321/6/2",
@@ -304,7 +350,8 @@
   {
    "id": "SC_S/321/7/0",
    "jp": "【京梧】{r}何だよ、その態度は。お前は、{r}江戸に帰りたかねェのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's with that attitude? Don't ya{r}wanna go back to Edo?{w}{c}",
+   "tl": "What's with that attitude? Don't ya wanna go back to Edo?"
   },
   {
    "id": "SC_S/321/7/1",
@@ -314,7 +361,8 @@
   {
    "id": "SC_S/321/8/0",
    "jp": "【京梧】{r}何だよ、その態度は。お前は、{r}江戸に帰りたかねェのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's with that attitude? Don't ya{r}wanna go back to Edo?{w}{c}",
+   "tl": "What's with that attitude? Don't ya wanna go back to Edo?"
   },
   {
    "id": "SC_S/321/8/1",
@@ -330,7 +378,8 @@
   {
    "id": "SC_S/321/9/1",
    "jp": "【京梧】{r}まッ、お前がどう思おうと{r}俺は構わねェけどよ、別に。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, think what ya like, I don't{r}care either way.{w}{c}",
+   "tl": "Well, think what ya like, I don't care either way."
   },
   {
    "id": "SC_S/321/9/2",
@@ -340,17 +389,20 @@
   {
    "id": "SC_S/321/10/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00416}{w20}{ef07x+156y+85w+0is}【小鈴】{r}江戸で暮らしてたのが、{r}すごく昔みたいな気がするよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00416}{w20}{ef07x+156y+85w+0is}【Kosuzu】{r}It feels like living in Edo was{r}forever ago.{w}{c}",
+   "tl": "It feels like living in Edo was forever ago."
   },
   {
    "id": "SC_S/321/10/1",
    "jp": "【小鈴】{r}今、江戸はどうなってるんだろう？{r}江戸に住んでいるみんなは・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}What's happening in Edo now, I{r}wonder? And everyone living there...{w}{c}",
+   "tl": "What's happening in Edo now, I wonder? And everyone living there..."
   },
   {
    "id": "SC_S/321/10/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00413}{w20}{ef07x+172y+88w+0is}【小鈴】{r}大丈夫かなァ・・・、{r}ねェ、{pr04}。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00413}{w20}{ef07x+172y+88w+0is}【Kosuzu】{r}I hope they're okay... Hey,{r}{pr04}?{w}{c}",
+   "tl": "I hope they're okay... Hey, {pr04}?"
   },
   {
    "id": "SC_S/321/10/3",
@@ -366,12 +418,14 @@
   {
    "id": "SC_S/321/11/1",
    "jp": "【小鈴】{r}そうだねッ。{r}きっと・・・大丈夫だよね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Yeah! I'm sure... they're okay.{w}{c}",
+   "tl": "Yeah! I'm sure... they're okay."
   },
   {
    "id": "SC_S/321/11/2",
    "jp": "【小鈴】{r}キミの顔を見てると・・・、{r}そう、思えるよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Looking at your face... makes me{r}think so.{w}{c}",
+   "tl": "Looking at your face... makes me think so."
   },
   {
    "id": "SC_S/321/11/3",
@@ -381,7 +435,8 @@
   {
    "id": "SC_S/321/12/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00410}{w20}{ef07x+147y+88w+0is}【小鈴】{r}そうだねッ。{r}きっと・・・大丈夫だよね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00410}{w20}{ef07x+147y+88w+0is}【Kosuzu】{r}Yeah! I'm sure... they're okay.{w}{c}",
+   "tl": "Yeah! I'm sure... they're okay."
   },
   {
    "id": "SC_S/321/12/1",
@@ -391,12 +446,14 @@
   {
    "id": "SC_S/321/13/0",
    "jp": "【小鈴】{r}やっぱり、{pr04}も{r}心配なんだね・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}So you're worried too,{r}{pr04}...{w}{c}",
+   "tl": "So you're worried too, {pr04}..."
   },
   {
    "id": "SC_S/321/13/1",
    "jp": "【小鈴】{r}みんな、{r}無事だといいんだけど。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I just hope everyone's safe.{w}{c}",
+   "tl": "I just hope everyone's safe."
   },
   {
    "id": "SC_S/321/13/2",
@@ -418,12 +475,14 @@
   {
    "id": "SC_S/321/14/1",
    "jp": "【小鈴】{r}そうだねッ。{r}きっと・・・大丈夫だよね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Yeah! I'm sure... they're okay.{w}{c}",
+   "tl": "Yeah! I'm sure... they're okay."
   },
   {
    "id": "SC_S/321/14/2",
    "jp": "【小鈴】{r}キミの顔を見てると・・・、{r}そう、思えるよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Looking at your face... makes me{r}think so.{w}{c}",
+   "tl": "Looking at your face... makes me think so."
   },
   {
    "id": "SC_S/321/14/3",
@@ -433,12 +492,14 @@
   {
    "id": "SC_S/321/15/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00411}{w20}{ef07x+160y+86w+0is}【小鈴】{r}もうッ、{pr04}！！{r}いくら心配だからって、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00411}{w20}{ef07x+160y+86w+0is}【Kosuzu】{r}Geez, {pr04}!! I know you're{r}worried, but{w}{c}",
+   "tl": "Geez, {pr04}!! I know you're worried, but"
   },
   {
    "id": "SC_S/321/15/1",
    "jp": "【小鈴】{r}ボクに当たり散らすこと{r}ないじゃないかッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}you don't have to take it out on{r}me!!{w}{c}",
+   "tl": "you don't have to take it out on me!!"
   },
   {
    "id": "SC_S/321/15/2",
@@ -448,12 +509,14 @@
   {
    "id": "SC_S/321/16/0",
    "jp": "【小鈴】{r}やっぱり、{pr04}も{r}心配なんだね・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}So you're worried too,{r}{pr04}...{w}{c}",
+   "tl": "So you're worried too, {pr04}..."
   },
   {
    "id": "SC_S/321/16/1",
    "jp": "【小鈴】{r}みんな、{r}無事だといいんだけど。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I just hope everyone's safe.{w}{c}",
+   "tl": "I just hope everyone's safe."
   },
   {
    "id": "SC_S/321/16/2",
@@ -469,12 +532,14 @@
   {
    "id": "SC_S/321/17/0",
    "jp": "【小鈴】{r}{pr04}は・・・、{r}気にならないっていうの？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}{pr04}... are you saying you{r}don't care?{w}{c}",
+   "tl": "{pr04}... are you saying you don't care?"
   },
   {
    "id": "SC_S/321/17/1",
    "jp": "【小鈴】{r}江戸に残ってる、{r}みんなのこと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}About everyone still back in Edo...{w}{c}",
+   "tl": "About everyone still back in Edo..."
   },
   {
    "id": "SC_S/321/17/2",
@@ -490,12 +555,14 @@
   {
    "id": "SC_S/321/18/0",
    "jp": "【小鈴】{r}そんな顔しないでよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Don't make that face...{w}{c}",
+   "tl": "Don't make that face..."
   },
   {
    "id": "SC_S/321/18/1",
    "jp": "【小鈴】{r}キミがそんなんじゃ、{r}みんなも不安になるよッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}If you're like that, everyone{r}else'll get anxious too!{w}{c}",
+   "tl": "If you're like that, everyone else'll get anxious too!"
   },
   {
    "id": "SC_S/321/18/2",
@@ -505,12 +572,14 @@
   {
    "id": "SC_S/321/19/0",
    "jp": "【小鈴】{r}{pr04}は・・・、{r}気にならないっていうの？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}{pr04}... are you saying you{r}don't care?{w}{c}",
+   "tl": "{pr04}... are you saying you don't care?"
   },
   {
    "id": "SC_S/321/19/1",
    "jp": "【小鈴】{r}江戸に残ってる、{r}みんなのこと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}About everyone still back in Edo...{w}{c}",
+   "tl": "About everyone still back in Edo..."
   },
   {
    "id": "SC_S/321/19/2",
@@ -526,32 +595,38 @@
   {
    "id": "SC_S/321/20/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【九角】{r}空に立ち込める黒雲もこの雪も柳生の{r}いう《龍脈》の乱れが原因だとしたら、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【Kozunu】{r}If the black clouds filling the sky{r}and this snow are caused by the{w}{c}【Kozunu】{r}disturbed dragon veins Yagyu spoke{r}of,{w}{c}",
+   "tl": "If the black clouds filling the sky and this snow are caused by the disturbed dragon veins Yagyu spoke of,"
   },
   {
    "id": "SC_S/321/20/1",
    "jp": "【九角】{r}俺たちに残された刻は、{r}あと{l}僅{(}わず{)}かであろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}then little time remains to us.{w}{c}",
+   "tl": "then little time remains to us."
   },
   {
    "id": "SC_S/321/20/2",
    "jp": "【桔梗】{r}森羅万象を司る《力》・・・、{r}本当にそんなもんがあるのかねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}A power that governs all creation...{r}I wonder if such a thing really{w}{c}【Kikyo】{r}exists.{w}{c}",
+   "tl": "A power that governs all creation... I wonder if such a thing really exists."
   },
   {
    "id": "SC_S/321/20/3",
    "jp": "【九角】{r}それを見極める為に、{r}俺たちは、{l}富士山{(}こ　　こ{)}まで来たのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}We came all the way to Mount Fuji to{r}see that for ourselves.{w}{c}",
+   "tl": "We came all the way to Mount Fuji to see that for ourselves."
   },
   {
    "id": "SC_S/321/20/4",
    "jp": "【九角】{r}柳生のいっていた事が、{r}{l}真{(}まこと{)}なのか{l}偽{(}いつわ{)}りなのか―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Whether what Yagyu said is truth or{r}falsehood—{w}{c}",
+   "tl": "Whether what Yagyu said is truth or falsehood—"
   },
   {
    "id": "SC_S/321/20/5",
    "jp": "【九角】{r}それを、確かめる為にな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That is what we are here to confirm.{w}{c}",
+   "tl": "That is what we are here to confirm."
   },
   {
    "id": "SC_S/321/20/6",
@@ -567,7 +642,8 @@
   {
    "id": "SC_S/321/21/1",
    "jp": "【九角】{r}頼りにしているぞ、{r}{pr17}。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am counting on you, {pr17}.{w}{c}",
+   "tl": "I am counting on you, {pr17}."
   },
   {
    "id": "SC_S/321/21/2",
@@ -583,7 +659,8 @@
   {
    "id": "SC_S/321/22/1",
    "jp": "【九角】{r}頼りにしているぞ、{r}{pr17}。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am counting on you, {pr17}.{w}{c}",
+   "tl": "I am counting on you, {pr17}."
   },
   {
    "id": "SC_S/321/22/2",
@@ -593,7 +670,8 @@
   {
    "id": "SC_S/321/23/0",
    "jp": "【九角】{r}頼りにしているぞ、{r}{pr17}。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am counting on you, {pr17}.{w}{c}",
+   "tl": "I am counting on you, {pr17}."
   },
   {
    "id": "SC_S/321/23/1",
@@ -603,12 +681,14 @@
   {
    "id": "SC_S/321/24/0",
    "jp": "【九角】{r}この非常の時にして、{r}なお笑うか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Even at a time like this, you still{r}smile.{w}{c}",
+   "tl": "Even at a time like this, you still smile."
   },
   {
    "id": "SC_S/321/24/1",
    "jp": "【九角】{r}・・・強いな、お前は。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}...You are strong.{w}{c}",
+   "tl": "...You are strong."
   },
   {
    "id": "SC_S/321/24/2",
@@ -618,12 +698,14 @@
   {
    "id": "SC_S/321/25/0",
    "jp": "【九角】{r}ふむ・・・、{r}随分と気負っているようだが、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hmm... You seem very keyed up,{w}{c}",
+   "tl": "Hmm... You seem very keyed up,"
   },
   {
    "id": "SC_S/321/25/1",
    "jp": "【九角】{r}今からその状態では、{r}体が持たんぞ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}but in that state already, your body{r}will not hold out.{w}{c}",
+   "tl": "but in that state already, your body will not hold out."
   },
   {
    "id": "SC_S/321/25/2",
@@ -633,12 +715,14 @@
   {
    "id": "SC_S/321/26/0",
    "jp": "【九角】{r}ふゥむ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hmm.{w}{c}",
+   "tl": "Hmm."
   },
   {
    "id": "SC_S/321/26/1",
    "jp": "【九角】{r}・・・さすがのお前でも、{r}不安を覚えることがあるのだな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}...So even you can feel uneasy.{w}{c}",
+   "tl": "...So even you can feel uneasy."
   },
   {
    "id": "SC_S/321/26/2",
@@ -654,12 +738,14 @@
   {
    "id": "SC_S/321/27/1",
    "jp": "【九角】{r}その為には、冷静に事の本質を{r}見極めることが肝要だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}For that, it is vital to stay calm{r}and see the true nature of things.{w}{c}",
+   "tl": "For that, it is vital to stay calm and see the true nature of things."
   },
   {
    "id": "SC_S/321/27/2",
    "jp": "【九角】{r}・・・頼りにしているぞ、{r}{pr17}。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}...I am counting on you,{r}{pr17}.{w}{c}",
+   "tl": "...I am counting on you, {pr17}."
   },
   {
    "id": "SC_S/321/27/3",
@@ -669,12 +755,14 @@
   {
    "id": "SC_S/321/28/0",
    "jp": "【九角】{r}ふゥむ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hmm.{w}{c}",
+   "tl": "Hmm."
   },
   {
    "id": "SC_S/321/28/1",
    "jp": "【九角】{r}・・・さすがのお前でも、{r}この期に及んでは、悩むか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}...So even you are troubled, at this{r}late stage.{w}{c}",
+   "tl": "...So even you are troubled, at this late stage."
   },
   {
    "id": "SC_S/321/28/2",
@@ -695,7 +783,8 @@
   {
    "id": "SC_S/321/30/0",
    "jp": "{mo3}{sbi3}{bk2}{xa30560}【不気味な声】{r}クックックッ。{r}真偽ヲ確カメルカ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi3}{bk2}{xa30560}【Eerie Voice】{r}Heh Heh Heh. Confirm The Truth, Will{r}You...{w}{c}",
+   "tl": "Heh Heh Heh. Confirm The Truth, Will You..."
   },
   {
    "id": "SC_S/321/30/1",
@@ -706,7 +795,8 @@
   {
    "id": "SC_S/321/30/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4530}【不気味な声】{r}ソノ願イハ、未来永劫{r}叶ウ事ハナイ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4530}【Eerie Voice】{r}That Wish Shall Never Be Granted,{r}For All Eternity.{w}{c}",
+   "tl": "That Wish Shall Never Be Granted, For All Eternity."
   },
   {
    "id": "SC_S/321/30/3",
@@ -717,32 +807,38 @@
   {
    "id": "SC_S/321/30/4",
    "jp": "{sbo3}{bk2}{mi3}{mu12}{sbi0}{bk0}{ef14x+000y+000w+000h+000s3ci3}{ch04000}【黒蠅翁】{r}ヨウコソ、《{l}不死{(}フ　シ{)}ノ山》ヘ―――。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk2}{mi3}{mu12}{sbi0}{bk0}{ef14x+000y+000w+000h+000s3ci3}{ch04000}【Kokujo-o】{r}Welcome To The Mountain Of The{r}Undying—{w}{c}",
+   "tl": "Welcome To The Mountain Of The Undying—"
   },
   {
    "id": "SC_S/321/30/5",
    "jp": "【雄慶】{r}{l}黒蝿翁{(}こくじょうおう{)}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Kokujo-o!!{w}{c}",
+   "tl": "Kokujo-o!!"
   },
   {
    "id": "SC_S/321/30/6",
    "jp": "【黒蠅翁】{r}ヨクゾ、コノ{l}頂{(}イタダキ{)}マデ{r}登ッテキタナ―――。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Well Done, Climbing All The Way To{r}This Summit—{w}{c}",
+   "tl": "Well Done, Climbing All The Way To This Summit—"
   },
   {
    "id": "SC_S/321/30/7",
    "jp": "【京梧】{r}へッ、望み通り、会いに来てやったぜ。{r}覚悟しやがれッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh, ya got your wish. We came to{r}see ya. Get ready!!{w}{c}",
+   "tl": "Heh, ya got your wish. We came to see ya. Get ready!!"
   },
   {
    "id": "SC_S/321/30/8",
    "jp": "【黒蠅翁】{r}愚カナ・・・{l}下界{(}ゲカイ{)}ニ{l}居{(}オ{)}レバ、{r}何モ知ラズニ死ネタモノヲ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Fools... Had You Stayed Below, You{r}Might Have Died Knowing Nothing...{w}{c}",
+   "tl": "Fools... Had You Stayed Below, You Might Have Died Knowing Nothing..."
   },
   {
    "id": "SC_S/321/30/9",
    "jp": "【黒蠅翁】{r}ココマデ来タ以上、{r}楽ニ死ネルトハ思ワヌ事ダ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Having Come This Far, Do Not Expect{r}An Easy Death.{w}{c}",
+   "tl": "Having Come This Far, Do Not Expect An Easy Death."
   },
   {
    "id": "SC_S/321/30/10",
@@ -752,7 +848,8 @@
   {
    "id": "SC_S/321/31/0",
    "jp": "【黒蠅翁】{r}ホ・・・。{r}恐怖ノアマリ狂ウタカ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Ho... Has Terror Driven You Mad?{w}{c}",
+   "tl": "Ho... Has Terror Driven You Mad?"
   },
   {
    "id": "SC_S/321/31/1",
@@ -762,12 +859,14 @@
   {
    "id": "SC_S/321/32/0",
    "jp": "【黒蠅翁】{r}コノ期ニ及ンデ{r}命乞イトハ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Begging For Your Life, At This{r}Stage.{w}{c}",
+   "tl": "Begging For Your Life, At This Stage."
   },
   {
    "id": "SC_S/321/32/1",
    "jp": "【黒蠅翁】{r}ニンゲントハ、{r}醜キモノヨノ。ホホ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Humans Are Such Ugly Things. Ho Ho.{w}{c}",
+   "tl": "Humans Are Such Ugly Things. Ho Ho."
   },
   {
    "id": "SC_S/321/32/2",
@@ -777,17 +876,20 @@
   {
    "id": "SC_S/321/33/0",
    "jp": "{si0}{se18}【黒蠅翁】{r}覚悟ハデキテイルト？{w}{c}",
-   "en": ""
+   "en": "{si0}{se18}【Kokujo-o】{r}You Say You Are Prepared?{w}{c}",
+   "tl": "You Say You Are Prepared?"
   },
   {
    "id": "SC_S/321/33/1",
    "jp": "【黒蠅翁】{r}デハ、主ノ想像以上ノ{r}苦シミヲ与エテ進ゼヨウ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Then I Shall Give You Suffering{r}Beyond Your Imagining.{w}{c}",
+   "tl": "Then I Shall Give You Suffering Beyond Your Imagining."
   },
   {
    "id": "SC_S/321/33/2",
    "jp": "【黒蠅翁】{r}ソノ顔ガ苦悶ニ歪ムノガ{r}我ラガ最高ノ糧トナルノデナ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}For Your Faces Twisted In Agony Are{r}Our Finest Nourishment.{w}{c}",
+   "tl": "For Your Faces Twisted In Agony Are Our Finest Nourishment."
   },
   {
    "id": "SC_S/321/33/3",
@@ -797,7 +899,8 @@
   {
    "id": "SC_S/321/34/0",
    "jp": "【黒蠅翁】{r}ホ・・・。{r}恐怖ノアマリ狂ウタカ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Ho... Has Terror Driven You Mad?{w}{c}",
+   "tl": "Ho... Has Terror Driven You Mad?"
   },
   {
    "id": "SC_S/321/34/1",
@@ -807,12 +910,14 @@
   {
    "id": "SC_S/321/35/0",
    "jp": "【黒蠅翁】{r}ククククク・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Heh Heh Heh Heh Heh...{w}{c}",
+   "tl": "Heh Heh Heh Heh Heh..."
   },
   {
    "id": "SC_S/321/35/1",
    "jp": "【黒蠅翁】{r}ソノヨウニ強ガレルノハ、{r}今ノウチダケジャテ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}You Can Only Act So Tough For Now,{r}You Know...{w}{c}",
+   "tl": "You Can Only Act So Tough For Now, You Know..."
   },
   {
    "id": "SC_S/321/35/2",
@@ -822,12 +927,14 @@
   {
    "id": "SC_S/321/36/0",
    "jp": "【黒蠅翁】{r}コノ後ニ及ンデ{r}命乞イトハナ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Begging For Your Life, Even Now.{w}{c}",
+   "tl": "Begging For Your Life, Even Now."
   },
   {
    "id": "SC_S/321/36/1",
    "jp": "【黒蠅翁】{r}ニンゲントハ、{r}醜キモノヨノ。ホホ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Humans Are Such Ugly Things. Ho Ho.{w}{c}",
+   "tl": "Humans Are Such Ugly Things. Ho Ho."
   },
   {
    "id": "SC_S/321/36/2",
@@ -837,12 +944,14 @@
   {
    "id": "SC_S/321/37/0",
    "jp": "【黒蠅翁】{r}ククククク・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Heh Heh Heh Heh Heh...{w}{c}",
+   "tl": "Heh Heh Heh Heh Heh..."
   },
   {
    "id": "SC_S/321/37/1",
    "jp": "【黒蠅翁】{r}ソノヨウニ強ガレルノハ、{r}今ノウチダケジャテ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}You Can Only Act So Tough For Now,{r}You Know...{w}{c}",
+   "tl": "You Can Only Act So Tough For Now, You Know..."
   },
   {
    "id": "SC_S/321/37/2",
@@ -852,12 +961,14 @@
   {
    "id": "SC_S/321/38/0",
    "jp": "{si0}{se18}【黒蠅翁】{r}ククククッ、{r}悩メ！！　苦悶セヨ！！{w}{c}",
-   "en": ""
+   "en": "{si0}{se18}【Kokujo-o】{r}Heh Heh Heh! Agonize!! Writhe In{r}Anguish!!{w}{c}",
+   "tl": "Heh Heh Heh! Agonize!! Writhe In Anguish!!"
   },
   {
    "id": "SC_S/321/38/1",
    "jp": "【黒蠅翁】{r}ソレコソガ、{r}我ラガ最高ノ糧トナル。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}That Is Our Finest Nourishment.{w}{c}",
+   "tl": "That Is Our Finest Nourishment."
   },
   {
    "id": "SC_S/321/38/2",
@@ -867,7 +978,8 @@
   {
    "id": "SC_S/321/39/0",
    "jp": "【黒蠅翁】{r}フ・・・恐怖ノアマリ、{r}口モ利ケヌト見エル。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Hm... It Seems Terror Has Robbed You{r}Of Speech.{w}{c}",
+   "tl": "Hm... It Seems Terror Has Robbed You Of Speech."
   },
   {
    "id": "SC_S/321/39/1",
@@ -877,17 +989,20 @@
   {
    "id": "SC_S/321/40/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4493}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02011}{w20}{ef07x+156y+89w+0is}【風祭】{r}上等だッ。{l}殺{(}や{)}れるもんなら{r}{l}殺{(}や{)}ってみやがれってんだッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4493}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02011}{w20}{ef07x+156y+89w+0is}【Kazamatsuri】{r}Bring it on! Kill me if ya can, damn{r}it!!{w}{c}",
+   "tl": "Bring it on! Kill me if ya can, damn it!!"
   },
   {
    "id": "SC_S/321/40/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4530}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}【黒蠅翁】{r}クックックッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4530}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}【Kokujo-o】{r}Heh Heh Heh.{w}{c}",
+   "tl": "Heh Heh Heh."
   },
   {
    "id": "SC_S/321/40/2",
    "jp": "【黒蠅翁】{r}間モナク、コノ世ノ王ガ誕生スル。{r}大イナル《力》ヲ持ッタ覇王ガ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Soon The King Of This World Shall Be{r}Born. A Conqueror Of Great Power.{w}{c}",
+   "tl": "Soon The King Of This World Shall Be Born. A Conqueror Of Great Power."
   },
   {
    "id": "SC_S/321/40/3",
@@ -898,7 +1013,8 @@
   {
    "id": "SC_S/321/40/4",
    "jp": "【黒蠅翁】{r}御主タチモ、苦悶ノ叫ビデ、{r}ソノ誕生ヲ祝ウガ良イ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}You Too Shall Celebrate His Birth{r}With Your Cries Of Agony.{w}{c}",
+   "tl": "You Too Shall Celebrate His Birth With Your Cries Of Agony."
   },
   {
    "id": "SC_S/321/40/5",
@@ -909,22 +1025,27 @@
   {
    "id": "SC_S/321/40/6",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi5}{bg4530}{w40}{ef02x+0y+0w+0ie}{ef13x+000y+000w+000h+000s3ci3}{ch04005}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4123}{w30}{fi}名もなき寺{focw90}【風祭】{r}てッ、寺だとッ！？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi5}{bg4530}{w40}{ef02x+0y+0w+0ie}{ef13x+000y+000w+000h+000s3ci3}{ch04005}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4123}{w30}{fi}A Nameless Temple{focw90}【Kazamatsuri】{r}Wh-What, a temple?!{w}{c}",
+   "tl_cap": "A Nameless Temple",
+   "tl": "Wh-What, a temple?!"
   },
   {
    "id": "SC_S/321/40/7",
    "jp": "【雄慶】{r}またか・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Again...?{w}{c}",
+   "tl": "Again...?"
   },
   {
    "id": "SC_S/321/40/8",
    "jp": "【黒蝿翁】{r}雪バカリデハ、寂シカロウ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Snow Alone Would Be Lonely For You.{w}{c}",
+   "tl": "Snow Alone Would Be Lonely For You."
   },
   {
    "id": "SC_S/321/40/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa30560}【黒蝿翁】{r}御主タチニ相応シイ相手モ用意シタ。{r}心置キナク、死ヌガヨイ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa30560}【Kokujo-o】{r}I Have Prepared Fitting Opponents.{r}Die Without Regret—{w}{c}",
+   "tl": "I Have Prepared Fitting Opponents. Die Without Regret—"
   },
   {
    "id": "SC_S/321/40/10",

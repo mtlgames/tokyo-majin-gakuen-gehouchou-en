@@ -7,12 +7,14 @@
   {
    "id": "SC_S/322/0/0",
    "jp": "{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fy}{mi0}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4123}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch04000}【黒蠅翁】{r}ヤハリ、御主カ・・・、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fy}{mi0}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4123}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch04000}【Kokujo-o】{r}So It Is You After All...{w}{c}",
+   "tl": "So It Is You After All..."
   },
   {
    "id": "SC_S/322/0/1",
    "jp": "【黒蠅翁】{r}御主ガ、我ラノ前ニ立チ塞ガッタカ{r}・・・{pm}　{pn}ヨ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}It Is You Who Has Stood In Our{r}Way... {pn} {pm}.{w}{c}",
+   "tl": "It Is You Who Has Stood In Our Way... {pn} {pm}."
   },
   {
    "id": "SC_S/322/0/2",
@@ -23,27 +25,32 @@
   {
    "id": "SC_S/322/0/3",
    "jp": "【黒蠅翁】{r}クックックッ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Heh Heh Heh.{w}{c}",
+   "tl": "Heh Heh Heh."
   },
   {
    "id": "SC_S/322/0/4",
    "jp": "【黒蠅翁】{r}ダガ、アノ御方ニハ、{r}何者モ勝ツ事ハデキヌ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}But No One Can Defeat That Great{r}One.{w}{c}",
+   "tl": "But No One Can Defeat That Great One."
   },
   {
    "id": "SC_S/322/0/5",
    "jp": "【黒蠅翁】{r}御主ラニ、アノ御方ヲ{r}止メル{l}術{(}すべ{)}ハナイ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}You Have No Means To Stop That Great{r}One.{w}{c}",
+   "tl": "You Have No Means To Stop That Great One."
   },
   {
    "id": "SC_S/322/0/6",
    "jp": "【黒蠅翁】{r}ニンゲンヨ・・・、{r}滅ビノ刻ハ、目ノ前ダ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Humans... The Hour Of Your Ruin Is{r}At Hand.{w}{c}",
+   "tl": "Humans... The Hour Of Your Ruin Is At Hand."
   },
   {
    "id": "SC_S/322/0/7",
    "jp": "{fq}{esc120}【黒蠅翁】{r}クックックッ・・・。{w40}{c}",
-   "en": ""
+   "en": "{fq}{esc120}【Kokujo-o】{r}Heh Heh Heh...{w40}{c}",
+   "tl": "Heh Heh Heh..."
   },
   {
    "id": "SC_S/322/0/8",
@@ -54,62 +61,75 @@
   {
    "id": "SC_S/322/0/9",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4493}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【京梧】{r}これで、残るは柳生だけだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4493}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{w20}{ef07x+159y+80w+0is}【Kyogo】{r}That leaves just Yagyu.{w}{c}",
+   "tl": "That leaves just Yagyu."
   },
   {
    "id": "SC_S/322/0/10",
    "jp": "{mo0}{sbo3}{bk3}{sbi3}{bk2}{ef06x+000y+000w+000h+003s3bi3}{bg4493}{ef07ie}{ef01x+000y+000w+000h+000s3co3}【京梧】{r}うお―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{mo0}{sbo3}{bk3}{sbi3}{bk2}{ef06x+000y+000w+000h+003s3bi3}{bg4493}{ef07ie}{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Whoaaa—!!{w}{c}",
+   "tl": "Whoaaa—!!"
   },
   {
    "id": "SC_S/322/0/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}{w20}{ef07x+159y+68w+0is}【九角】{r}この地鳴りは・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}{w20}{ef07x+159y+68w+0is}【Kozunu】{r}This rumbling...{w}{c}",
+   "tl": "This rumbling..."
   },
   {
    "id": "SC_S/322/0/12",
    "jp": "【風祭】{r}また、雪崩かッ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Another avalanche?!{w}{c}",
+   "tl": "Another avalanche?!"
   },
   {
    "id": "SC_S/322/0/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【九角】{r}・・・山頂へ急ぐぞッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【Kozunu】{r}...Hurry to the summit!{w}{c}",
+   "tl": "...Hurry to the summit!"
   },
   {
    "id": "SC_S/322/0/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{sbi0}{bk0}{w30}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se078}{sbi3}{bk2}{fx}{ef06x+000y+000w+000h+003s3bi5}{bg5256}{w40}{fi}富士山頂―――暁七ツ半刻{focw60}【九角】{r}この氣は・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w10}{sbi0}{bk0}{w30}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se078}{sbi3}{bk2}{fx}{ef06x+000y+000w+000h+003s3bi5}{bg5256}{w40}{fi}Fuji Summit—5 a.m.{focw60}【Kozunu】{r}This ki...{w}{c}",
+   "tl_cap": "Fuji Summit—5 a.m.",
+   "tl": "This ki..."
   },
   {
    "id": "SC_S/322/0/15",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【美里】{r}大地のあらゆる氣が、{r}渦を巻いている・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【Misato】{r}Every ki of the earth is swirling{r}together...{w}{c}",
+   "tl": "Every ki of the earth is swirling together..."
   },
   {
    "id": "SC_S/322/0/16",
    "jp": "{xa30545}【威圧的な男の声】{r}ヒトよ・・・、{r}死すべきモノよ・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30545}【Imposing Man's Voice】{r}Humans... You things destined to{r}die...{w}{c}",
+   "tl": "Humans... You things destined to die..."
   },
   {
    "id": "SC_S/322/0/17",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗崇】{r}ふっふっふっ。{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/322/0/18",
    "jp": "【京梧】{r}柳生―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yagyu—!!{w}{c}",
+   "tl": "Yagyu—!!"
   },
   {
    "id": "SC_S/322/0/19",
    "jp": "【柳生　宗崇】{r}よくぞ、{l}此処{(}こ　こ{)}まで{r}辿り着いたというべきか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Should I say you did well to make it{r}this far?{w}{c}",
+   "tl": "Should I say you did well to make it this far?"
   },
   {
    "id": "SC_S/322/0/20",
    "jp": "【柳生　宗崇】{r}《生と死》の因果に{r}縛られしモノ共よ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}You creatures bound by the karma of{r}life and death.{w}{c}",
+   "tl": "You creatures bound by the karma of life and death."
   },
   {
    "id": "SC_S/322/0/21",
@@ -119,12 +139,14 @@
   {
    "id": "SC_S/322/1/0",
    "jp": "【柳生　宗崇】{r}ふん―――、{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Hmph—{w}{c}",
+   "tl": "Hmph—"
   },
   {
    "id": "SC_S/322/1/1",
    "jp": "【柳生　宗崇】{r}何か思い違いを{r}しているようだな・・・。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}You seem to be mistaken about{r}something...{w}{c}",
+   "tl": "You seem to be mistaken about something..."
   },
   {
    "id": "SC_S/322/1/2",
@@ -134,12 +156,14 @@
   {
    "id": "SC_S/322/2/0",
    "jp": "【柳生　宗崇】{r}ふん―――、{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Hmph—{w}{c}",
+   "tl": "Hmph—"
   },
   {
    "id": "SC_S/322/2/1",
    "jp": "【柳生　宗崇】{r}何か思い違いを{r}しているようだな・・・。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}You seem to be mistaken about{r}something...{w}{c}",
+   "tl": "You seem to be mistaken about something..."
   },
   {
    "id": "SC_S/322/2/2",
@@ -149,12 +173,14 @@
   {
    "id": "SC_S/322/3/0",
    "jp": "【柳生　宗崇】{r}ヒトの身で、{r}よくぞ此処まで辿り着いた。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}For mere humans, you did well to{r}make it here.{w}{c}",
+   "tl": "For mere humans, you did well to make it here."
   },
   {
    "id": "SC_S/322/3/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
+   "tl": "Heh... I shall praise you for that."
   },
   {
    "id": "SC_S/322/3/2",
@@ -164,12 +190,14 @@
   {
    "id": "SC_S/322/4/0",
    "jp": "【柳生　宗崇】{r}ふん―――、{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Hmph—{w}{c}",
+   "tl": "Hmph—"
   },
   {
    "id": "SC_S/322/4/1",
    "jp": "【柳生　宗崇】{r}何か思い違いを{r}しているようだな・・・。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}You seem to be mistaken about{r}something...{w}{c}",
+   "tl": "You seem to be mistaken about something..."
   },
   {
    "id": "SC_S/322/4/2",
@@ -179,12 +207,14 @@
   {
    "id": "SC_S/322/5/0",
    "jp": "【柳生　宗崇】{r}ヒトの身で、{r}よくぞ此処まで辿り着いた。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}For mere humans, you did well to{r}make it here.{w}{c}",
+   "tl": "For mere humans, you did well to make it here."
   },
   {
    "id": "SC_S/322/5/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
+   "tl": "Heh... I shall praise you for that."
   },
   {
    "id": "SC_S/322/5/2",
@@ -194,12 +224,14 @@
   {
    "id": "SC_S/322/6/0",
    "jp": "【柳生　宗崇】{r}此の地へ辿り着いてしまった{r}己を哀れむか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Do you pity yourself for having{r}reached this place?{w}{c}",
+   "tl": "Do you pity yourself for having reached this place?"
   },
   {
    "id": "SC_S/322/6/1",
    "jp": "【柳生　宗崇】{r}過ちに気付くのが{r}遅すぎたな・・・。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}You noticed your mistake far too{r}late...{w}{c}",
+   "tl": "You noticed your mistake far too late..."
   },
   {
    "id": "SC_S/322/6/2",
@@ -209,12 +241,14 @@
   {
    "id": "SC_S/322/7/0",
    "jp": "【柳生　宗崇】{r}ヒトの身で、{r}よくぞ此処まで辿り着いた。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}For mere humans, you did well to{r}make it here.{w}{c}",
+   "tl": "For mere humans, you did well to make it here."
   },
   {
    "id": "SC_S/322/7/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
+   "tl": "Heh... I shall praise you for that."
   },
   {
    "id": "SC_S/322/7/2",
@@ -224,12 +258,14 @@
   {
    "id": "SC_S/322/8/0",
    "jp": "【柳生　宗崇】{r}此の地に辿り着いて尚{r}思い悩むか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Having reached this place, you still{r}agonize?{w}{c}",
+   "tl": "Having reached this place, you still agonize?"
   },
   {
    "id": "SC_S/322/8/1",
    "jp": "【柳生　宗崇】{r}ヒト―――弱き者よ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Humans— you weak things.{w}{c}",
+   "tl": "Humans— you weak things."
   },
   {
    "id": "SC_S/322/8/2",
@@ -239,7 +275,8 @@
   {
    "id": "SC_S/322/9/0",
    "jp": "【柳生　宗崇】{r}フ―――恐怖と疲労で{r}声も出せぬか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Heh— too frightened and weary to{r}even speak?{w}{c}",
+   "tl": "Heh— too frightened and weary to even speak?"
   },
   {
    "id": "SC_S/322/9/1",
@@ -249,32 +286,38 @@
   {
    "id": "SC_S/322/10/0",
    "jp": "【柳生　宗崇】{r}よもや、黒蝿翁を斃すとはな。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}To think you would actually slay{r}Kokujo-o.{w}{c}",
+   "tl": "To think you would actually slay Kokujo-o."
   },
   {
    "id": "SC_S/322/10/1",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【美里】{r}胸が・・・胸が苦しい。{r}大地の氣が震えている・・・{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【Misato】{r}My chest... it hurts. The ki of the{r}earth is trembling...{w}{c}",
+   "tl": "My chest... it hurts. The ki of the earth is trembling..."
   },
   {
    "id": "SC_S/322/10/2",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗崇】{r}ふんッ。{r}《菩薩眼》の女か。{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Hmph. The woman of the Bodhisattva{r}Eye.{w}{c}",
+   "tl": "Hmph. The woman of the Bodhisattva Eye."
   },
   {
    "id": "SC_S/322/10/3",
    "jp": "【柳生　宗崇】{r}所詮、ニンゲンの世界に{r}産まれた{l}脆{(}もろ{)}き存在よ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}In the end, a fragile thing, born{r}into the world of humans.{w}{c}",
+   "tl": "In the end, a fragile thing, born into the world of humans."
   },
   {
    "id": "SC_S/322/10/4",
    "jp": "【柳生　宗崇】{r}俺は、そのような《力》がなくとも、{r}《龍脈》の《力》を統べてみせる。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}I need no such power. I shall rule{r}the power of the dragon veins{w}{c}【Munetaka Yagyu】{r}myself.{w}{c}",
+   "tl": "I need no such power. I shall rule the power of the dragon veins myself."
   },
   {
    "id": "SC_S/322/10/5",
    "jp": "【柳生　宗崇】{r}この富士の頂に流れ込んだ《龍脈》を{r}我が物とし、森羅万象を司ってみせる。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}I shall make the dragon veins{r}pouring into Fuji's summit my own,{w}{c}【Munetaka Yagyu】{r}and govern all creation.{w}{c}",
+   "tl": "I shall make the dragon veins pouring into Fuji's summit my own, and govern all creation."
   },
   {
    "id": "SC_S/322/10/6",
@@ -285,17 +328,20 @@
   {
    "id": "SC_S/322/10/7",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}{xa30547}【柳生　宗崇】{r}はーはははッ！！{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}{xa30547}【Munetaka Yagyu】{r}Ha ha ha ha!!{w}{c}",
+   "tl": "Ha ha ha ha!!"
   },
   {
    "id": "SC_S/322/10/8",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【京梧】{r}くッ、そんな事させるかよッ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【Kyogo】{r}Ngh, like hell we'll let ya!{w}{c}",
+   "tl": "Ngh, like hell we'll let ya!"
   },
   {
    "id": "SC_S/322/10/9",
    "jp": "{mo3}{sbo3}{bk2}{ef07x+000y+000w+000h+000s3bi3}{bg5256}【柳生　宗崇】{r}はーははははは―――ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbo3}{bk2}{ef07x+000y+000w+000h+000s3bi3}{bg5256}【Munetaka Yagyu】{r}Ha ha ha ha ha—?!{w}{c}",
+   "tl": "Ha ha ha ha ha—?!"
   },
   {
    "id": "SC_S/322/10/10",
@@ -306,12 +352,14 @@
   {
    "id": "SC_S/322/10/11",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗崇】{r}む・・・、{r}これは・・・？{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}Hm... What is this...?{w}{c}",
+   "tl": "Hm... What is this...?"
   },
   {
    "id": "SC_S/322/10/12",
    "jp": "【桔梗】{r}氣が・・・{l}鎮{(}しず{)}まっていく。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}The ki... it's calming down.{w}{c}",
+   "tl": "The ki... it's calming down."
   },
   {
    "id": "SC_S/322/10/13",
@@ -328,32 +376,38 @@
   {
    "id": "SC_S/322/10/15",
    "jp": "【柳生　宗崇】{r}・・・貴様か。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}...So it is you.{w}{c}",
+   "tl": "...So it is you."
   },
   {
    "id": "SC_S/322/10/16",
    "jp": "【柳生　宗崇】{r}これは、貴様の《力》か。{r}《菩薩眼》の女よ―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}This is your power, then? Woman of{r}the Bodhisattva Eye—{w}{c}",
+   "tl": "This is your power, then? Woman of the Bodhisattva Eye—"
   },
   {
    "id": "SC_S/322/10/17",
    "jp": "【美里】{r}この世界は、{r}誰のものでもないわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}This world doesn't belong to anyone.{w}{c}",
+   "tl": "This world doesn't belong to anyone."
   },
   {
    "id": "SC_S/322/10/18",
    "jp": "【美里】{r}動物や植物や―――生きている{r}全ての者たちのためにある。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's here for animals and plants—{r}for every living thing.{w}{c}",
+   "tl": "It's here for animals and plants— for every living thing."
   },
   {
    "id": "SC_S/322/10/19",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch00211}【美里】{r}それを支配する権利なんて、{r}誰にもないわッ！！{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch00211}【Misato】{r}No one has the right to rule it!!{w}{c}",
+   "tl": "No one has the right to rule it!!"
   },
   {
    "id": "SC_S/322/10/20",
    "jp": "【美里】{r}そうでしょ？{pr02}。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't that right, {pr02}?{w}{c}",
+   "tl": "Isn't that right, {pr02}?"
   },
   {
    "id": "SC_S/322/10/21",
@@ -363,12 +417,14 @@
   {
    "id": "SC_S/322/11/0",
    "jp": "【美里】{r}ええ―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes—{w}{c}",
+   "tl": "Yes—"
   },
   {
    "id": "SC_S/322/11/1",
    "jp": "【美里】{r}その為にも、私たちは{r}負けるわけにはいかないッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And for that, we can't afford to{r}lose!!{w}{c}",
+   "tl": "And for that, we can't afford to lose!!"
   },
   {
    "id": "SC_S/322/11/2",
@@ -378,12 +434,14 @@
   {
    "id": "SC_S/322/12/0",
    "jp": "【美里】{r}ええ―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes—{w}{c}",
+   "tl": "Yes—"
   },
   {
    "id": "SC_S/322/12/1",
    "jp": "【美里】{r}その為にも、私たちは{r}負けるわけにはいかないッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And for that, we can't afford to{r}lose!!{w}{c}",
+   "tl": "And for that, we can't afford to lose!!"
   },
   {
    "id": "SC_S/322/12/2",
@@ -393,12 +451,14 @@
   {
    "id": "SC_S/322/13/0",
    "jp": "【美里】{r}ええ―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes—{w}{c}",
+   "tl": "Yes—"
   },
   {
    "id": "SC_S/322/13/1",
    "jp": "【美里】{r}その為にも、私たちは{r}負けるわけにはいかないッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And for that, we can't afford to{r}lose!!{w}{c}",
+   "tl": "And for that, we can't afford to lose!!"
   },
   {
    "id": "SC_S/322/13/2",
@@ -408,12 +468,14 @@
   {
    "id": "SC_S/322/14/0",
    "jp": "【美里】{r}ええ―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes—{w}{c}",
+   "tl": "Yes—"
   },
   {
    "id": "SC_S/322/14/1",
    "jp": "【美里】{r}その為にも、私たちは{r}負けるわけにはいかないッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And for that, we can't afford to{r}lose!!{w}{c}",
+   "tl": "And for that, we can't afford to lose!!"
   },
   {
    "id": "SC_S/322/14/2",
@@ -423,7 +485,8 @@
   {
    "id": "SC_S/322/15/0",
    "jp": "【美里】{r}{pr02}・・・、{r}どうして・・・！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}{pr02}... why...?!{w}{c}",
+   "tl": "{pr02}... why...?!"
   },
   {
    "id": "SC_S/322/15/1",
@@ -433,7 +496,8 @@
   {
    "id": "SC_S/322/16/0",
    "jp": "【美里】{r}{pr02}・・・、{r}どうして・・・！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}{pr02}... why...?!{w}{c}",
+   "tl": "{pr02}... why...?!"
   },
   {
    "id": "SC_S/322/16/1",
@@ -443,7 +507,8 @@
   {
    "id": "SC_S/322/17/0",
    "jp": "【美里】{r}{pr02}・・・、{r}どうして・・・！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}{pr02}... why...?!{w}{c}",
+   "tl": "{pr02}... why...?!"
   },
   {
    "id": "SC_S/322/17/1",
@@ -475,7 +540,8 @@
   {
    "id": "SC_S/322/20/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗崇】{r}そうか。《{l}菩薩眼{(}き　さ　ま{)}》の心に{r}《龍脈》の氣が{l}呼応{(}こおう{)}したという訳か。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}I see. So the ki of the dragon veins{r}answered the heart of you, the{w}{c}【Munetaka Yagyu】{r}Bodhisattva Eye.{w}{c}",
+   "tl": "I see. So the ki of the dragon veins answered the heart of you, the Bodhisattva Eye."
   },
   {
    "id": "SC_S/322/20/1",
@@ -486,27 +552,32 @@
   {
    "id": "SC_S/322/20/2",
    "jp": "【柳生　宗崇】{r}ふんッ。ならば、再び、{r}その流れを乱すまでよ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Hmph. Then I need only disturb that{r}flow once more.{w}{c}",
+   "tl": "Hmph. Then I need only disturb that flow once more."
   },
   {
    "id": "SC_S/322/20/3",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗崇】{r}ふっふっふっふっ。{w}{c}",
-   "en": ""
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Heh heh heh heh.{w}{c}",
+   "tl": "Heh heh heh heh."
   },
   {
    "id": "SC_S/322/20/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5128}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch00211}{ef52x+000y+000w+000h+000s3ci3}{ch00211}【美里】{r}そんな事はさせないわ、絶対に。{r}私たちは闘う。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5128}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch00211}{ef52x+000y+000w+000h+000s3ci3}{ch00211}【Misato】{r}I won't let you do that, ever. We{r}will fight.{w}{c}",
+   "tl": "I won't let you do that, ever. We will fight."
   },
   {
    "id": "SC_S/322/20/5",
    "jp": "【美里】{r}この世界のために・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}For the sake of this world...{w}{c}",
+   "tl": "For the sake of this world..."
   },
   {
    "id": "SC_S/322/20/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa00244}【美里】{r}行きます―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa00244}【Misato】{r}Here I come—!!{w}{c}",
+   "tl": "Here I come—!!"
   },
   {
    "id": "SC_S/322/20/7",

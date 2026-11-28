@@ -47,7 +47,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 織部 / 葛乃 | Oribe / Katsuno | | Katsuno Oribe | Kuzuno |
 | 支奴 / 洒門 | Shido / Shamon | | Shamon Shido | |
 | 桧神 / 美冬 | Hinokami / Mifuyu | | Mifuyu Hinokami | |
-| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!") | |
+| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!"), but his Cantonese ruby phrases romanized as Cantonese: M goi (thanks), Joigin (bye), M hou yi si (sorry), San nin hou (happy new year), Ding nei go fai | |
 | 是怨 | Zenon | | Shido's name as Munetaka's servant (SC_S/132); 霊珠 -> spirit orb | |
 | 童В | Tanki | | Ryu's monkey (garbled glyph, ruby タンキー) | |
 | 仙道 | xiandao | | Ryu's art; 仙道士 -> xiandao adept; 神仙道 -> the immortals' way; 仙境 -> land of immortals | |
@@ -872,4 +872,23 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 傷ついた男 | Wounded Man |
 | 獣の声 | Beast's Voice |
 | 熊 | Bear |
+| 武流の声 | Takeru's Voice |
+| 柳生　宗崇の声 | Munetaka Yagyu's Voice |
+| 振り袖の少女 | Girl in a Furisode |
+| 十郎太の声 | Jurota's Voice |
+| 気弱な声 | Timid Voice |
+| 少年剣士・宗一 | Young Swordsman Soichi |
+| 少年剣士・三也 | Young Swordsman Mitsuya |
+| 美冬の声 | Mifuyu's Voice |
+| 花火職人・壱 | Fireworks Maker 1 |
+| 花火職人・弐 | Fireworks Maker 2 |
+| お凛の声 | Orin's Voice |
+| 犬神の声 | Inugami's Voice |
+| 女 | Woman |
+| 野次馬の男 | Onlooker |
+| 野次馬の女 | Woman Onlooker |
+| 町の男 | Townsman |
+| 町の女 | Townswoman |
+| 聞き覚えのある笑い声 | Familiar Laughter |
+| 支奴の声 | Shido's Voice |
 
