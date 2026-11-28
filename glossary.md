@@ -134,6 +134,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 黄龍 | Golden Dragon | | | |
 | 両 | ryo | | currency | |
 | お杏 | Okyo | | Kyoka's nickname (Misato: お杏さん -> Okyo-san) | |
+| 切支丹 | Christian | | Misato's hidden faith (SC_S/22) | Kirishitan |
+| 妖氣 | evil aura | | | |
+| 心毒 | heart-poison | | "the dark ki that builds up in a heart"; 氣 alone -> ki (not a check term) | |
 
 ## Speakers
 Speaker plates (the window's first line). One English plate per JP tag; `spk:` batch rows add to this table.
@@ -250,4 +253,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 白い着物の女 | Woman in a White Kimono |
 | {l}不精髭{(}ぶしょうひげ{)}を生やした男 | Unshaven Man |
 | 不精髭を生やした男 | Unshaven Man |
+| {l}野太{(}のぶと{)}い声 | Deep Voice |
+| {l}大柄{(}おおがら{)}な{l}僧侶{(}そうりょ{)} | Burly Monk |
+| 大柄な僧侶 | Burly Monk |
+| 鬼 | Oni |
 
