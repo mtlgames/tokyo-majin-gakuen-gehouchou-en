@@ -709,4 +709,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 番頭 | Head Clerk |
 | 女の悲鳴 | Woman's Scream |
 | 骨董品屋の主人 | Antique Shop Owner |
+| 鍛冶屋 | Blacksmith |
+| 役人・壱 | Official 1 |
+| 役人・弐 | Official 2 |
+| 下忍たち | Lesser Ninjas |
+| 甲高い雄叫び | Shrill Howl |
+| 忍装束の大猿 | Great Ape in Ninja Garb |
+| 服部　半蔵 | Hanzo Hattori |
+| 長い髪の少女 | Long-Haired Girl |
 
