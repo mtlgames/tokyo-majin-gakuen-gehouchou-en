@@ -197,6 +197,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 妖氣 | evil aura | | | |
 | 心毒 | heart-poison | | "the dark ki that builds up in a heart"; 氣 alone -> ki (not a check term) | |
 | 御屋形様 | Master | | capital M ("the Master", "our Master"); leader of the Kido Clan (Mikazuchi, SC_S/32) | |
+| 夜魔族 | Midian | | ruby ミディアン; Vlad's vampire race (SC_S/102) | |
+| 鬼兵隊 | Oni Corps | | the shogunate's trial unit (Mifuyu's?), SC_S/104 | |
+| 泉岳寺 | Sengakuji | | caption "Sengakuji—Afternoon" (24 limit) | |
+| 天の岩戸 | Heavenly Rock Cave | | SC_S/104 Grave Voice | |
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
