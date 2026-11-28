@@ -2,14 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ai: b116-b123 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104 done, SC_S/111 through b123). Progress: `python -X utf8 tools/batches.py progress`
-  (25.9k / 109.9k units, 0 problems).
+- **Phase:** 6. Translate in progress (session aj: b124-b136 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114 done). Progress: `python -X utf8 tools/batches.py progress`
+  (28.6k / 109.9k units, 0 problems).
   Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session aj):** translate b124-b129 (already split, rest of SC_S/111), then `split --only SC_S/112/`, 113,
-  114, 121 ... (numeric order; `--only SC_S/31/` with the slash does not take 311). Episode 11 (SC_S/111) story so
-  far: oni-masked Kido men abduct Oshichi the medium (市子, azusa bow) at Yotsuya-mitsuke; Tokisuza thanks the hero
+- **Next (session ak):** `split --only SC_S/121/`, then 122, 123 ... (numeric order; `--only SC_S/31/` with the
+  slash does not take 311). Episode 11 end (SC_S/111-114, session aj): Yukei's senburi prank (Kyogo's numb-tongue
+  garble), Enku: shogunate sending new troops (Fufusai's tale), the Patrol and Ryusengumi may go; kitsune soba,
+  caller shrine maidens vanishing (Inugami: 神和 -> "kannagi", 口寄せ巫女 -> "callers"; 外道憑き -> gedo possession,
+  四ツ足 -> "four-legger"); Kyoka: soldiers in strange armor at Edo Castle; Katsuno leads to Todoroki Valley
+  (等々力渓谷, Todoroki Fudo, En no Ozunu); Homura (ex-Choshu patriot 志士, Kinmon Incident) relapses, dies, leaves
+  an orb; Tenkai Kozunu (Crimson-Haired Man) calls up Nankobo Tenkai in Mifuyu (器 -> "vessel", 依代 -> "host"), but
+  Pucelle (ピュセル, Joan of Arc; Kosuzu/Kyogo say "Pisel", cast name) takes her (French lines + English gloss in
+  parentheses); restless dead; Naito-Shinjuku fire, the Patrol Chief (plate Arson and Theft Patrol Chief) puts a
+  retainer's mansion first, Mikuriya throws away his jitte; Tokisuza arrested; Katamori Matsudaira-sama (check wants
+  -sama) orders Ryusenji surrounded and jails Mikuriya; Sakaki, Yosuke and guards free him. Captions "Mountain
+  Path—9 p.m.", "Naito-Shinjuku—Same Hour", "Patrol Headquarters", "Patrol HQ—Again", "Todoroki Valley—4 p.m.",
+  "Todoroki Fudo—6 p.m.", "Row House—1 p.m.". Episode 11 start (SC_S/111) story: oni-masked Kido men abduct Oshichi the medium (市子, azusa bow) at Yotsuya-mitsuke; Tokisuza thanks the hero
   (half a year at Ryusenji), tells her dream of a school for all ranks (name kept secret), sends the group to Konno
   Hachiman Shrine (Hanezawa Village, south of Naito-Shinjuku on the Shibukawa); priest Kongo (big, 60, 儂/お主,
   "Gwa ha ha", calls Tokisuza "little Miss Yuri") lectures on feng shui (dragon veins, dragon point, Four Gods
@@ -124,7 +134,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b123 (no reviewer run in sessions x-ai): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b136 (no reviewer run in sessions x-aj): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
