@@ -173,6 +173,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
 | 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
 | 太極 | Supreme Ultimate | | 陰陽相交わり太極となる -> "Yin and yang unite to become the Supreme Ultimate" (golden-haired girl, SC_S/81) | |
+| ガンリュウ | Ganryu | | Hyo's giant puppet (SC_S/82) | |
+| 屋形船 | pleasure boat | | the shogun's boat at the River Opening; caption "Pleasure Boat—7 p.m." | |
+| 見世物小屋 | freak show / sideshow | | Okuyama / Ryogoku tents; the "mermaid" (golden-haired girl) | |
 | 花園稲荷 | Hanazono Inari | | Shinjuku's guardian shrine; caption "Hanazono Inari—Noon" | |
 | 吉原細見 | Yoshiwara Guide | | 吉原 = Yoshiwara | |
 | 祈祷衆 | Weirdo Clan | | Kyogo's mangling of 鬼道衆 (SC_S/31) | |
@@ -514,4 +517,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 見世物屋主人 | Freak Show Owner |
 | 頭に響く女の声 | Woman's Voice in His Head |
 | 金髪の少女 | Golden-Haired Girl |
+| 御厨の声 | Mikuriya's Voice |
+| 観衆 | Crowd |
+| 観客たち | Spectators |
+| 声 | Voice |
+| 幕臣の声 | Retainer's Voice |
+| 幕臣 | Shogunate Retainer |
+| 幕臣たち | Shogunate Retainers |
 
