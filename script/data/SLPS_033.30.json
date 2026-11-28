@@ -27,7 +27,8 @@
     "SLPS_033.30.w+D3A68"
    ],
    "jp": "はい　　いいえ",
-   "en": ""
+   "en": "Yes    No",
+   "tl": "Yes    No"
   },
   {
    "id": "SLPS_033.30@AAC",
@@ -40,7 +41,8 @@
     "SLPS_033.30.w+C53BC"
    ],
    "jp": "　　する事はできません",
-   "en": ""
+   "en": "  enemy units.",
+   "tl": "  enemy units."
   },
   {
    "id": "SLPS_033.30@AC4",
@@ -53,7 +55,8 @@
     "SLPS_033.30.w+C53B8"
    ],
    "jp": "敵ユニットを操作　　　",
-   "en": ""
+   "en": "You cannot control",
+   "tl": "You cannot control"
   },
   {
    "id": "SLPS_033.30@B08",
@@ -66,7 +69,8 @@
     "SLPS_033.30.w+C53D8"
    ],
    "jp": "戦術指南",
-   "en": ""
+   "en": "Tactics",
+   "tl": "Tactics"
   },
   {
    "id": "SLPS_033.30@B14",
@@ -79,7 +83,8 @@
     "SLPS_033.30.w+C53D4"
    ],
    "jp": "戦闘の流れ",
-   "en": ""
+   "en": "Turn Flow",
+   "tl": "Turn Flow"
   },
   {
    "id": "SLPS_033.30@B20",
@@ -92,7 +97,8 @@
     "SLPS_033.30.w+C53D0"
    ],
    "jp": "勝利条件",
-   "en": ""
+   "en": "Victory",
+   "tl": "Victory"
   },
   {
    "id": "SLPS_033.30@B2C",
@@ -105,7 +111,8 @@
     "SLPS_033.30.w+C53CC"
    ],
    "jp": "やり直し",
-   "en": ""
+   "en": "Retry",
+   "tl": "Retry"
   },
   {
    "id": "SLPS_033.30@B38",
@@ -118,7 +125,8 @@
     "SLPS_033.30.w+C53C4"
    ],
    "jp": "志士一覧",
-   "en": ""
+   "en": "Roster",
+   "tl": "Roster"
   },
   {
    "id": "SLPS_033.30@B44",
@@ -131,7 +139,8 @@
     "SLPS_033.30.w+C53C0"
    ],
    "jp": "全行動終了",
-   "en": ""
+   "en": "End Turn",
+   "tl": "End Turn"
   },
   {
    "id": "SLPS_033.30@C90",
@@ -144,7 +153,8 @@
     "SLPS_033.30.w+C5544"
    ],
    "jp": "　　　　終了しますか？",
-   "en": ""
+   "en": "      turn?",
+   "tl": "      turn?"
   },
   {
    "id": "SLPS_033.30@CA8",
@@ -157,7 +167,8 @@
     "SLPS_033.30.w+C5540"
    ],
    "jp": "味方のターンを　　　　",
-   "en": ""
+   "en": "End your party's",
+   "tl": "End your party's"
   },
   {
    "id": "SLPS_033.30@D20",
@@ -170,7 +181,8 @@
     "SLPS_033.30.w+C5570"
    ],
    "jp": "　　　持っていません",
-   "en": ""
+   "en": "      items.",
+   "tl": "      items."
   },
   {
    "id": "SLPS_033.30@D38",
@@ -183,7 +195,8 @@
     "SLPS_033.30.w+C556C"
    ],
    "jp": "使用可能な道具を　　",
-   "en": ""
+   "en": "You have no usable",
+   "tl": "You have no usable"
   },
   {
    "id": "SLPS_033.30@F64",
@@ -196,7 +209,8 @@
     "SLPS_033.30.w+C5580"
    ],
    "jp": "をご覧ください。",
-   "en": ""
+   "en": "for help.",
+   "tl": "for help."
   },
   {
    "id": "SLPS_033.30@F78",
@@ -209,7 +223,8 @@
     "SLPS_033.30.w+C557C"
    ],
    "jp": "【戦闘の流れ】【戦術指南】",
-   "en": ""
+   "en": "【Turn Flow】【Tactics】",
+   "tl": "【Turn Flow】【Tactics】"
   },
   {
    "id": "SLPS_033.30@F94",
@@ -222,7 +237,8 @@
     "SLPS_033.30.w+C5578"
    ],
    "jp": "表示されるメニューから",
-   "en": ""
+   "en": "in the menu, read",
+   "tl": "in the menu, read"
   },
   {
    "id": "SLPS_033.30@FAC",
@@ -235,7 +251,8 @@
     "SLPS_033.30.w+C5574"
    ],
    "jp": "初心者の方は、△ボタンで",
-   "en": ""
+   "en": "New? Press Triangle and",
+   "tl": "New? Press Triangle and"
   },
   {
    "id": "SLPS_033.30@1018",
@@ -248,7 +265,8 @@
     "SLPS_033.30.w+D3AF0"
    ],
    "jp": "武器　　装飾品",
-   "en": ""
+   "en": "Weapon   Acc.",
+   "tl": "Weapon   Acc."
   },
   {
    "id": "SLPS_033.30@1028",
@@ -261,7 +279,8 @@
     "SLPS_033.30.w+C5588"
    ],
    "jp": "　　　　　捨てますか？",
-   "en": ""
+   "en": "    to discard?",
+   "tl": "    to discard?"
   },
   {
    "id": "SLPS_033.30@1040",
@@ -274,7 +293,8 @@
     "SLPS_033.30.w+C5584"
    ],
    "jp": "どちらの装備品を　　　",
-   "en": ""
+   "en": "Which equipment",
+   "tl": "Which equipment"
   },
   {
    "id": "SLPS_033.30@1058",
@@ -287,7 +307,8 @@
     "SLPS_033.30.w+C5590"
    ],
    "jp": "　　　何か捨てますか？",
-   "en": ""
+   "en": "  Discard one?",
+   "tl": "  Discard one?"
   },
   {
    "id": "SLPS_033.30@1070",
@@ -300,7 +321,8 @@
     "SLPS_033.30.w+C558C"
    ],
    "jp": "装備品がいっぱいです　",
-   "en": ""
+   "en": "Equipment is full.",
+   "tl": "Equipment is full."
   },
   {
    "id": "SLPS_033.30@1088",
@@ -313,7 +335,8 @@
     "SLPS_033.30.w+C5598"
    ],
    "jp": "　　　　　よろしいですか？",
-   "en": ""
+   "en": "  equipment. OK?",
+   "tl": "  equipment. OK?"
   },
   {
    "id": "SLPS_033.30@10A4",
@@ -326,7 +349,8 @@
     "SLPS_033.30.w+C5594"
    ],
    "jp": "取得装備品をあきらめます　",
-   "en": ""
+   "en": "You'll give up the new",
+   "tl": "You'll give up the new"
   },
   {
    "id": "SLPS_033.30@10C0",
@@ -339,7 +363,8 @@
     "SLPS_033.30.w+C55A0"
    ],
    "jp": "　この品を捨てますか？",
-   "en": ""
+   "en": "discard this one?",
+   "tl": "discard this one?"
   },
   {
    "id": "SLPS_033.30@10D8",
@@ -352,7 +377,8 @@
     "SLPS_033.30.w+C559C"
    ],
    "jp": "取得品の代わりに　　　",
-   "en": ""
+   "en": "To take the new item,",
+   "tl": "To take the new item,"
   },
   {
    "id": "SLPS_033.30@1158",
@@ -365,7 +391,8 @@
     "SLPS_033.30.w+D3B04"
    ],
    "jp": "木火土金水",
-   "en": ""
+   "en": "WoFiEaMeWa",
+   "tl": "WoFiEaMeWa"
   },
   {
    "id": "SLPS_033.30@1164",
@@ -378,7 +405,8 @@
     "SLPS_033.30.w+C55D8"
    ],
    "jp": "第戟以降に敵から攻撃を受け発動！！",
-   "en": ""
+   "en": "Fires when hit from strike on!!",
+   "tl": "Fires when hit from strike on!!"
   },
   {
    "id": "SLPS_033.30@1188",
@@ -391,7 +419,8 @@
     "SLPS_033.30.w+C55D4"
    ],
    "jp": "性別がの敵から攻撃を受け発動！！",
-   "en": ""
+   "en": "Fires if hit by foe of sex!!",
+   "tl": "Fires if hit by foe of sex!!"
   },
   {
    "id": "SLPS_033.30@11AC",
@@ -404,7 +433,8 @@
     "SLPS_033.30.w+C55D0"
    ],
    "jp": "属性の敵から攻撃を受け発動！！",
-   "en": ""
+   "en": "Fires if element foe hits!!",
+   "tl": "Fires if element foe hits!!"
   },
   {
    "id": "SLPS_033.30@11CC",
@@ -417,7 +447,8 @@
     "SLPS_033.30.w+C55CC"
    ],
    "jp": "自分よりＬＶ高い敵の攻撃で発動！！",
-   "en": ""
+   "en": "Fires on hit by foe LV above!!",
+   "tl": "Fires on hit by foe LV above!!"
   },
   {
    "id": "SLPS_033.30@11F0",
@@ -430,7 +461,8 @@
     "SLPS_033.30.w+C55C8"
    ],
    "jp": "ダメージ時味方がならば発動！！",
-   "en": ""
+   "en": "Fires when hit if allies are!!",
+   "tl": "Fires when hit if allies are!!"
   },
   {
    "id": "SLPS_033.30@1210",
@@ -443,7 +475,8 @@
     "SLPS_033.30.w+C55C4"
    ],
    "jp": "自分がになり発動！！",
-   "en": ""
+   "en": "Fires on becoming!!",
+   "tl": "Fires on becoming!!"
   },
   {
    "id": "SLPS_033.30@1228",
@@ -456,7 +489,8 @@
     "SLPS_033.30.w+C55C0"
    ],
    "jp": "行動力以上の時に攻撃を受け発動！！",
-   "en": ""
+   "en": "Fires if hit with AP or more!!",
+   "tl": "Fires if hit with AP or more!!"
   },
   {
    "id": "SLPS_033.30@124C",
@@ -469,7 +503,8 @@
     "SLPS_033.30.w+C55BC"
    ],
    "jp": "行動力がの時に攻撃を受け発動！！",
-   "en": ""
+   "en": "Fires if hit when AP is!!",
+   "tl": "Fires if hit when AP is!!"
   },
   {
    "id": "SLPS_033.30@1270",
@@ -482,7 +517,8 @@
     "SLPS_033.30.w+C55B8"
    ],
    "jp": "最大生命力％のダメージで発動！！",
-   "en": ""
+   "en": "Fires on damage of % max HP!!",
+   "tl": "Fires on damage of % max HP!!"
   },
   {
    "id": "SLPS_033.30@1294",
@@ -495,7 +531,8 @@
     "SLPS_033.30.w+C55B4"
    ],
    "jp": "生命力が％以下になり発動！！",
-   "en": ""
+   "en": "Fires at HP % or less!!",
+   "tl": "Fires at HP % or less!!"
   },
   {
    "id": "SLPS_033.30@12B4",
@@ -508,7 +545,8 @@
     "SLPS_033.30.w+C55B0"
    ],
    "jp": "の倍数ダメージを受け発動！！",
-   "en": ""
+   "en": "Fires on hit, multiple of!!",
+   "tl": "Fires on hit, multiple of!!"
   },
   {
    "id": "SLPS_033.30@12D4",
@@ -521,7 +559,8 @@
     "SLPS_033.30.w+C55AC"
    ],
    "jp": "数ダメージを受け発動！！",
-   "en": ""
+   "en": "Fires on number damage!!",
+   "tl": "Fires on number damage!!"
   },
   {
    "id": "SLPS_033.30@12F0",
@@ -534,7 +573,8 @@
     "SLPS_033.30.w+C55A8"
    ],
    "jp": "以下のダメージを受け発動！！",
-   "en": ""
+   "en": "Fires on damage or less!!",
+   "tl": "Fires on damage or less!!"
   },
   {
    "id": "SLPS_033.30@1310",
@@ -547,7 +587,8 @@
     "SLPS_033.30.w+C55A4"
    ],
    "jp": "以上のダメージを受け発動！！",
-   "en": ""
+   "en": "Fires on damage or more!!",
+   "tl": "Fires on damage or more!!"
   },
   {
    "id": "SLPS_033.30@1330",
@@ -561,7 +602,8 @@
     "SLPS_033.30+1F474"
    ],
    "jp": "戦闘不能",
-   "en": ""
+   "en": "KO'd",
+   "tl": "KO'd"
   },
   {
    "id": "SLPS_033.30@133C",
@@ -575,7 +617,8 @@
     "SLPS_033.30+1F49C"
    ],
    "jp": "状態不能",
-   "en": ""
+   "en": "Disabled",
+   "tl": "Disabled"
   },
   {
    "id": "SLPS_033.30@13CC",
@@ -588,7 +631,8 @@
     "SLPS_033.30.w+C5600"
    ],
    "jp": "アイコン",
-   "en": ""
+   "en": "Icons",
+   "tl": "Icons"
   },
   {
    "id": "SLPS_033.30@13D8",
@@ -601,7 +645,8 @@
     "SLPS_033.30.w+C55F8"
    ],
    "jp": "便利機能",
-   "en": ""
+   "en": "Features",
+   "tl": "Features"
   },
   {
    "id": "SLPS_033.30@13E4",
@@ -614,7 +659,8 @@
     "SLPS_033.30.w+C55F4"
    ],
    "jp": "向きと効果",
-   "en": ""
+   "en": "Facing",
+   "tl": "Facing"
   },
   {
    "id": "SLPS_033.30@13F0",
@@ -627,7 +673,8 @@
     "SLPS_033.30.w+C55E8"
    ],
    "jp": "操作説明",
-   "en": ""
+   "en": "Controls",
+   "tl": "Controls"
   },
   {
    "id": "SLPS_033.30@13FC",
@@ -640,7 +687,8 @@
     "SLPS_033.30.w+C55E4"
    ],
    "jp": "状態変化",
-   "en": ""
+   "en": "Ailments",
+   "tl": "Ailments"
   },
   {
    "id": "SLPS_033.30@1408",
@@ -653,7 +701,8 @@
     "SLPS_033.30.w+C55E0"
    ],
    "jp": "技の選択",
-   "en": ""
+   "en": "Skills",
+   "tl": "Skills"
   },
   {
    "id": "SLPS_033.30@1414",
@@ -666,7 +715,8 @@
     "SLPS_033.30.w+C55DC"
    ],
    "jp": "ステータス",
-   "en": ""
+   "en": "Status",
+   "tl": "Status"
   },
   {
    "id": "SLPS_033.30@1420",
@@ -679,7 +729,8 @@
     "SLPS_033.30.w+C5608"
    ],
    "jp": "　　　　　やり直しますか？",
-   "en": ""
+   "en": "     start over?",
+   "tl": "     start over?"
   },
   {
    "id": "SLPS_033.30@143C",
@@ -692,7 +743,8 @@
     "SLPS_033.30.w+C5604"
    ],
    "jp": "セーブデータをロードして　",
-   "en": ""
+   "en": "load saved data and",
+   "tl": "load saved data and"
   },
   {
    "id": "SLPS_033.30@1458",
@@ -705,7 +757,8 @@
     "SLPS_033.30.w+C5614"
    ],
    "jp": "　　　　　よろしいですか？",
-   "en": ""
+   "en": "  equipment. OK?",
+   "tl": "  equipment. OK?"
   },
   {
    "id": "SLPS_033.30@1474",
@@ -718,7 +771,8 @@
     "SLPS_033.30.w+C5610"
    ],
    "jp": "　　失われてしまいますが　",
-   "en": ""
+   "en": "  will be lost, but",
+   "tl": "  will be lost, but"
   },
   {
    "id": "SLPS_033.30@1490",
@@ -731,7 +785,8 @@
     "SLPS_033.30.w+C560C"
    ],
    "jp": "現在のゲームデータは　　　",
-   "en": ""
+   "en": "Current game data",
+   "tl": "Current game data"
   },
   {
    "id": "SLPS_033.30@14C4",
@@ -744,7 +799,8 @@
     "SLPS_033.30.w+C5628"
    ],
    "jp": "初心者用説明",
-   "en": ""
+   "en": "Tutorial",
+   "tl": "Tutorial"
   },
   {
    "id": "SLPS_033.30@14D4",
@@ -757,7 +813,8 @@
     "SLPS_033.30.w+C5624"
    ],
    "jp": "敵の演出",
-   "en": ""
+   "en": "Foe Anim",
+   "tl": "Foe Anim"
   },
   {
    "id": "SLPS_033.30@14E0",
@@ -770,7 +827,8 @@
     "SLPS_033.30.w+C5620"
    ],
    "jp": "味方の演出",
-   "en": ""
+   "en": "Ally Anim",
+   "tl": "Ally Anim"
   },
   {
    "id": "SLPS_033.30@14EC",
@@ -783,7 +841,8 @@
     "SLPS_033.30.w+C561C"
    ],
    "jp": "【リピート速度】",
-   "en": ""
+   "en": "【Repeat Rate】",
+   "tl": "【Repeat Rate】"
   },
   {
    "id": "SLPS_033.30@1500",
@@ -796,7 +855,8 @@
     "SLPS_033.30.w+C5618"
    ],
    "jp": "【リピート開始速度】",
-   "en": ""
+   "en": "【Repeat Delay】",
+   "tl": "【Repeat Delay】"
   },
   {
    "id": "SLPS_033.30@1518",
@@ -809,7 +869,8 @@
     "SLPS_033.30+2051C"
    ],
    "jp": "プレイ時間",
-   "en": ""
+   "en": "Play Time",
+   "tl": "Play Time"
   },
   {
    "id": "SLPS_033.30@1524",
@@ -822,7 +883,8 @@
     "SLPS_033.30.w+D3B50"
    ],
    "jp": "フレーム",
-   "en": ""
+   "en": "Frame",
+   "tl": "Frame"
   },
   {
    "id": "SLPS_033.30@1530",
@@ -835,7 +897,8 @@
     "SLPS_033.30.w+C563C"
    ],
    "jp": "ステレオ",
-   "en": ""
+   "en": "Stereo",
+   "tl": "Stereo"
   },
   {
    "id": "SLPS_033.30@153C",
@@ -848,7 +911,8 @@
     "SLPS_033.30.w+C5638"
    ],
    "jp": "モノラル",
-   "en": ""
+   "en": "Mono",
+   "tl": "Mono"
   },
   {
    "id": "SLPS_033.30@1548",
@@ -861,7 +925,8 @@
     "SLPS_033.30+212C0"
    ],
    "jp": "　　　時間　　分　　秒",
-   "en": ""
+   "en": "      hr      m     s",
+   "tl": "      hr      m     s"
   },
   {
    "id": "SLPS_033.30@176C",
@@ -915,7 +980,8 @@
     "SLPS_033.30+64E34"
    ],
    "jp": "装備可能",
-   "en": ""
+   "en": "Equip OK",
+   "tl": "Equip OK"
   },
   {
    "id": "SLPS_033.30@2B88",
@@ -928,7 +994,8 @@
     "SLPS_033.30+67A68"
    ],
    "jp": "お金が足りません",
-   "en": ""
+   "en": "Not enough money",
+   "tl": "Not enough money"
   },
   {
    "id": "SLPS_033.30@2B9C",
@@ -941,7 +1008,8 @@
     "SLPS_033.30+67B4C"
    ],
    "jp": "装備するには",
-   "en": ""
+   "en": "To equip it,",
+   "tl": "To equip it,"
   },
   {
    "id": "SLPS_033.30@2BAC",
@@ -954,7 +1022,8 @@
     "SLPS_033.30+67B74"
    ],
    "jp": "総討数が",
-   "en": ""
+   "en": "Kills",
+   "tl": "Kills"
   },
   {
    "id": "SLPS_033.30@2BB8",
@@ -967,7 +1036,8 @@
     "SLPS_033.30+67B9C"
    ],
    "jp": "あと　　人必要です",
-   "en": ""
+   "en": "Need     more.",
+   "tl": "Need     more."
   },
   {
    "id": "SLPS_033.30@2BCC",
@@ -980,7 +1050,8 @@
     "SLPS_033.30+67DB4"
    ],
    "jp": "鑑定終了",
-   "en": ""
+   "en": "Done",
+   "tl": "Done"
   },
   {
    "id": "SLPS_033.30@2BF4",
@@ -993,7 +1064,8 @@
     "SLPS_033.30+694E0"
    ],
    "jp": "装備品や道具の売買や、入手した未鑑定",
-   "en": ""
+   "en": "Buy and sell gear and items, have",
+   "tl": "Buy and sell gear and items, have"
   },
   {
    "id": "SLPS_033.30@2C1C",
@@ -1006,7 +1078,8 @@
     "SLPS_033.30+69510"
    ],
    "jp": "装備品の鑑定、物々交換が行えます。　",
-   "en": ""
+   "en": "found gear appraised, or barter.",
+   "tl": "found gear appraised, or barter."
   },
   {
    "id": "SLPS_033.30@2C44",
@@ -1019,7 +1092,8 @@
     "SLPS_033.30+6951C"
    ],
    "jp": "入手した瓦版を閲覧する事ができます。",
-   "en": ""
+   "en": "Read the broadsheets you have found.",
+   "tl": "Read the broadsheets you have found."
   },
   {
    "id": "SLPS_033.30@2C6C",
@@ -1032,7 +1106,8 @@
     "SLPS_033.30+69540"
    ],
    "jp": "戦闘を行い、修行する事ができます。　",
-   "en": ""
+   "en": "Fight battles to train yourself.",
+   "tl": "Fight battles to train yourself."
   },
   {
    "id": "SLPS_033.30@2C94",
@@ -1045,7 +1120,8 @@
     "SLPS_033.30+69560"
    ],
    "jp": "装備品を与え、新たな式神を創ります。",
-   "en": ""
+   "en": "Offer gear to create new shikigami.",
+   "tl": "Offer gear to create new shikigami."
   },
   {
    "id": "SLPS_033.30@2CBC",
@@ -1058,7 +1134,8 @@
     "SLPS_033.30+695C0"
    ],
    "jp": "龍泉寺の地下深く広がる洞窟。その底は",
-   "en": ""
+   "en": "A cave deep under Ryusenji Temple,",
+   "tl": "A cave deep under Ryusenji Temple,"
   },
   {
    "id": "SLPS_033.30@2CE4",
@@ -1071,7 +1148,8 @@
     "SLPS_033.30+695F0"
    ],
    "jp": "黄泉に通じているともいわれている。　",
-   "en": ""
+   "en": "said to reach the Land of the Dead.",
+   "tl": "said to reach the Land of the Dead."
   },
   {
    "id": "SLPS_033.30@2D0C",
@@ -1084,7 +1162,8 @@
     "SLPS_033.30+695FC"
    ],
    "jp": "その昔、地上を追われた鬼たちが逃げ込",
-   "en": ""
+   "en": "A blazing cave where, legend says,",
+   "tl": "A blazing cave where, legend says,"
   },
   {
    "id": "SLPS_033.30@2D34",
@@ -1097,7 +1176,8 @@
     "SLPS_033.30+6962C"
    ],
    "jp": "んだと伝えられる灼熱の洞窟。　　　　",
-   "en": ""
+   "en": "oni driven from the surface hid.",
+   "tl": "oni driven from the surface hid."
   },
   {
    "id": "SLPS_033.30@2D5C",
@@ -1110,7 +1190,8 @@
     "SLPS_033.30+69634"
    ],
    "jp": "天と地とを繋ぐといわれる不老不死の霊",
-   "en": ""
+   "en": "A sacred peak of immortality linking",
+   "tl": "A sacred peak of immortality linking"
   },
   {
    "id": "SLPS_033.30@2D84",
@@ -1123,7 +1204,8 @@
     "SLPS_033.30+69660"
    ],
    "jp": "峰。その頂きは、九色の光りで輝く。　",
-   "en": ""
+   "en": "heaven and earth, crowned in 9 hues.",
+   "tl": "heaven and earth, crowned in 9 hues."
   },
   {
    "id": "SLPS_033.30@2EF0",
@@ -1136,7 +1218,8 @@
     "SLPS_033.30+766A4"
    ],
    "jp": "　物々交換しても　　　　　",
-   "en": ""
+   "en": " Trade for this,",
+   "tl": " Trade for this,"
   },
   {
    "id": "SLPS_033.30@2F0C",
@@ -1149,7 +1232,8 @@
     "SLPS_033.30+766D0"
    ],
    "jp": "　　よろしいですか？　　　",
-   "en": ""
+   "en": "  is that OK?",
+   "tl": "  is that OK?"
   },
   {
    "id": "SLPS_033.30@2F28",
@@ -1162,7 +1246,8 @@
     "SLPS_033.30+766F8"
    ],
    "jp": "　はい　　　いいえ",
-   "en": ""
+   "en": " Yes     No",
+   "tl": " Yes     No"
   },
   {
    "id": "SLPS_033.30@2F3C",
@@ -1175,7 +1260,8 @@
     "SLPS_033.30+76A74"
    ],
    "jp": "交換に必要な物",
-   "en": ""
+   "en": "Needed Items",
+   "tl": "Needed Items"
   },
   {
    "id": "SLPS_033.30@2FCC",
@@ -1188,7 +1274,8 @@
     "SLPS_033.30+79A0C"
    ],
    "jp": "　式神実験をして",
-   "en": ""
+   "en": "Shikigami trial",
+   "tl": "Shikigami trial"
   },
   {
    "id": "SLPS_033.30@2FE0",
@@ -1201,7 +1288,8 @@
     "SLPS_033.30+79A34"
    ],
    "jp": "　よろしいですか？",
-   "en": ""
+   "en": "   proceed?",
+   "tl": "   proceed?"
   },
   {
    "id": "SLPS_033.30@2FF4",
@@ -1214,7 +1302,8 @@
     "SLPS_033.30+79A5C"
    ],
    "jp": "はい　　　いいえ",
-   "en": ""
+   "en": "Yes     No",
+   "tl": "Yes     No"
   },
   {
    "id": "SLPS_033.30@3014",
@@ -1227,7 +1316,8 @@
     "SLPS_033.30+7F020"
    ],
    "jp": "式神羅写は",
-   "en": ""
+   "en": "Shikigami",
+   "tl": "Shikigami"
   },
   {
    "id": "SLPS_033.30@3020",
@@ -1240,7 +1330,8 @@
     "SLPS_033.30+7F054"
    ],
    "jp": "装備することができません",
-   "en": ""
+   "en": "can't be equipped.",
+   "tl": "can't be equipped."
   },
   {
    "id": "SLPS_033.30@31AC",
@@ -1253,7 +1344,8 @@
     "SLPS_033.30+8A064"
    ],
    "jp": "を入手しました！！",
-   "en": ""
+   "en": " obtained!!",
+   "tl": " obtained!!"
   },
   {
    "id": "SLPS_033.30@326C",
@@ -1268,7 +1360,8 @@
     "SLPS_033.30+8AD64"
    ],
    "jp": "如月骨董品店",
-   "en": ""
+   "en": "Kisaragi",
+   "tl": "Kisaragi"
   },
   {
    "id": "SLPS_033.30@34B8",
@@ -1281,7 +1374,8 @@
     "SLPS_033.30+952F0"
    ],
    "jp": "修羅之間",
-   "en": ""
+   "en": "Asura Rm",
+   "tl": "Asura Rm"
   },
   {
    "id": "SLPS_033.30@34C4",
@@ -1294,7 +1388,8 @@
     "SLPS_033.30+95300"
    ],
    "jp": "黄金之間",
-   "en": ""
+   "en": "Gold Rm",
+   "tl": "Gold Rm"
   },
   {
    "id": "SLPS_033.30@34D0",
@@ -1307,7 +1402,8 @@
     "SLPS_033.30+95308"
    ],
    "jp": "宝物之間",
-   "en": ""
+   "en": "Treasure",
+   "tl": "Treasure"
   },
   {
    "id": "SLPS_033.30@35D0",
@@ -1333,7 +1429,8 @@
     "SLPS_033.30.w+CB478"
    ],
    "jp": "伏姫の鑿",
-   "en": ""
+   "en": "Chisel",
+   "tl": "Chisel"
   },
   {
    "id": "SLPS_033.30@35F0",
@@ -1346,7 +1443,8 @@
     "SLPS_033.30.w+CB474"
    ],
    "jp": "七砲身銃",
-   "en": ""
+   "en": "7-Barrel",
+   "tl": "7-Barrel"
   },
   {
    "id": "SLPS_033.30@35FC",
@@ -1359,7 +1457,8 @@
     "SLPS_033.30.w+CB470"
    ],
    "jp": "汪無別の斧",
-   "en": ""
+   "en": "Ou's Axe",
+   "tl": "Ou's Axe"
   },
   {
    "id": "SLPS_033.30@3608",
@@ -1372,7 +1471,8 @@
     "SLPS_033.30.w+CB464"
    ],
    "jp": "赤穂浪士の槍",
-   "en": ""
+   "en": "Ako Spear",
+   "tl": "Ako Spear"
   },
   {
    "id": "SLPS_033.30@3618",
@@ -1385,7 +1485,8 @@
     "SLPS_033.30.w+CB45C"
    ],
    "jp": "李大白の筆",
-   "en": ""
+   "en": "Li's Brush",
+   "tl": "Li's Brush"
   },
   {
    "id": "SLPS_033.30@3624",
@@ -1398,7 +1499,8 @@
     "SLPS_033.30.w+CB458"
    ],
    "jp": "活閃婆の靴",
-   "en": ""
+   "en": "Hag Shoes",
+   "tl": "Hag Shoes"
   },
   {
    "id": "SLPS_033.30@3630",
@@ -1411,7 +1513,8 @@
     "SLPS_033.30.w+CB454"
    ],
    "jp": "グレネードガン",
-   "en": ""
+   "en": "Grenade Gun",
+   "tl": "Grenade Gun"
   },
   {
    "id": "SLPS_033.30@3640",
@@ -1424,7 +1527,8 @@
     "SLPS_033.30.w+CB44C"
    ],
    "jp": "ホープダイヤ",
-   "en": ""
+   "en": "Hope Diamond",
+   "tl": "Hope Diamond"
   },
   {
    "id": "SLPS_033.30@3650",
@@ -1437,7 +1541,8 @@
     "SLPS_033.30.w+CB43C"
    ],
    "jp": "挂甲足纏",
-   "en": ""
+   "en": "Greaves",
+   "tl": "Greaves"
   },
   {
    "id": "SLPS_033.30@365C",
@@ -1450,7 +1555,8 @@
     "SLPS_033.30.w+CB438"
    ],
    "jp": "板額の弓",
-   "en": ""
+   "en": "Hangaku",
+   "tl": "Hangaku"
   },
   {
    "id": "SLPS_033.30@3668",
@@ -1463,7 +1569,8 @@
     "SLPS_033.30.w+CB434"
    ],
    "jp": "お岩髪梳きの櫛",
-   "en": ""
+   "en": "Oiwa's Comb",
+   "tl": "Oiwa's Comb"
   },
   {
    "id": "SLPS_033.30@3678",
@@ -1476,7 +1583,8 @@
     "SLPS_033.30.w+CB430"
    ],
    "jp": "備前長船",
-   "en": ""
+   "en": "Osafune",
+   "tl": "Osafune"
   },
   {
    "id": "SLPS_033.30@3684",
@@ -1489,7 +1597,8 @@
     "SLPS_033.30.w+CB42C"
    ],
    "jp": "鷲ノ巣甲",
-   "en": ""
+   "en": "Eyrie",
+   "tl": "Eyrie"
   },
   {
    "id": "SLPS_033.30@36C4",
@@ -1516,7 +1625,8 @@
     "SLPS_033.30+9BA60"
    ],
    "jp": "霊場を出る",
-   "en": ""
+   "en": "Leave",
+   "tl": "Leave"
   },
   {
    "id": "SLPS_033.30@3708",
@@ -1529,7 +1639,8 @@
     "SLPS_033.30+9B7E0"
    ],
    "jp": "階へ進む",
-   "en": ""
+   "en": "F ahead",
+   "tl": "F ahead"
   },
   {
    "id": "SLPS_033.30@3714",
@@ -1542,7 +1653,8 @@
     "SLPS_033.30+9B7D4"
    ],
    "jp": "合目へ進む",
-   "en": ""
+   "en": " Station",
+   "tl": " Station"
   },
   {
    "id": "SLPS_033.30@3720",
@@ -1555,7 +1667,8 @@
     "SLPS_033.30+9C0A4"
    ],
    "jp": "武器　　　装飾品",
-   "en": ""
+   "en": "Weapon   Acc.",
+   "tl": "Weapon   Acc."
   },
   {
    "id": "SLPS_033.30@3734",
@@ -1569,7 +1682,8 @@
     "SLPS_033.30+9C1F0"
    ],
    "jp": "はい　　　いいえ",
-   "en": ""
+   "en": "Yes     No",
+   "tl": "Yes     No"
   },
   {
    "id": "SLPS_033.30@3818",
@@ -1583,7 +1697,8 @@
     "SLPS_033.30.w+CB4F8"
    ],
    "jp": "福袋・白虎",
-   "en": ""
+   "en": "Tiger Bag",
+   "tl": "Tiger Bag"
   },
   {
    "id": "SLPS_033.30@3824",
@@ -1597,7 +1712,8 @@
     "SLPS_033.30.w+CB4F4"
    ],
    "jp": "福袋・青龍",
-   "en": ""
+   "en": "Dragon Bag",
+   "tl": "Dragon Bag"
   },
   {
    "id": "SLPS_033.30@3830",
@@ -1611,7 +1727,8 @@
     "SLPS_033.30.w+CB4F0"
    ],
    "jp": "福袋・玄武",
-   "en": ""
+   "en": "Turtle Bag",
+   "tl": "Turtle Bag"
   },
   {
    "id": "SLPS_033.30@383C",
@@ -1625,7 +1742,8 @@
     "SLPS_033.30.w+CB4EC"
    ],
    "jp": "福袋・朱雀",
-   "en": ""
+   "en": "Bird Bag",
+   "tl": "Bird Bag"
   },
   {
    "id": "SLPS_033.30@3848",
@@ -1638,7 +1756,8 @@
     "SLPS_033.30.w+CB508"
    ],
    "jp": "ふくぶくろ　びゃっこ",
-   "en": ""
+   "en": "Lucky Bag: Tiger",
+   "tl": "Lucky Bag: Tiger"
   },
   {
    "id": "SLPS_033.30@3860",
@@ -1651,7 +1770,8 @@
     "SLPS_033.30.w+CB504"
    ],
    "jp": "ふくぶくろ　せいりゅう",
-   "en": ""
+   "en": "Lucky Bag: Dragon",
+   "tl": "Lucky Bag: Dragon"
   },
   {
    "id": "SLPS_033.30@3878",
@@ -1664,7 +1784,8 @@
     "SLPS_033.30.w+CB500"
    ],
    "jp": "ふくぶくろ　げんぶ",
-   "en": ""
+   "en": "Lucky Bag: Turtle",
+   "tl": "Lucky Bag: Turtle"
   },
   {
    "id": "SLPS_033.30@388C",
@@ -1677,7 +1798,8 @@
     "SLPS_033.30.w+CB4FC"
    ],
    "jp": "ふくぶくろ　すざく",
-   "en": ""
+   "en": "Lucky Bag: Bird",
+   "tl": "Lucky Bag: Bird"
   },
   {
    "id": "SLPS_033.30@38A0",
@@ -1690,7 +1812,8 @@
     "SLPS_033.30+9EA80"
    ],
    "jp": "何が入っているかは、",
-   "en": ""
+   "en": "What's inside? Buy",
+   "tl": "What's inside? Buy"
   },
   {
    "id": "SLPS_033.30@38B8",
@@ -1703,7 +1826,8 @@
     "SLPS_033.30+9EABC"
    ],
    "jp": "買ってからのお楽しみ。",
-   "en": ""
+   "en": "it and be surprised.",
+   "tl": "it and be surprised."
   },
   {
    "id": "SLPS_033.30@38FC",
@@ -1716,7 +1840,8 @@
     "SLPS_033.30+A4A44"
    ],
    "jp": "品物が足りません",
-   "en": ""
+   "en": "Not enough goods",
+   "tl": "Not enough goods"
   },
   {
    "id": "SLPS_033.30@3910",
@@ -1729,7 +1854,8 @@
     "SLPS_033.30+A5228"
    ],
    "jp": "以上です",
-   "en": ""
+   "en": "All done",
+   "tl": "All done"
   },
   {
    "id": "SLPS_033.30@391C",
@@ -1744,7 +1870,8 @@
     "SLPS_033.30+A6B90"
    ],
    "jp": "装備できるものがありません",
-   "en": ""
+   "en": "You have nothing to equip.",
+   "tl": "You have nothing to equip."
   },
   {
    "id": "SLPS_033.30@3938",
@@ -1757,7 +1884,8 @@
     "SLPS_033.30+A7054"
    ],
    "jp": "装備するには",
-   "en": ""
+   "en": "To equip it,",
+   "tl": "To equip it,"
   },
   {
    "id": "SLPS_033.30@3948",
@@ -1770,7 +1898,8 @@
     "SLPS_033.30+A707C"
    ],
    "jp": "総討数が",
-   "en": ""
+   "en": "Kills",
+   "tl": "Kills"
   },
   {
    "id": "SLPS_033.30@3954",
@@ -1783,7 +1912,8 @@
     "SLPS_033.30+A70A4"
    ],
    "jp": "あと　　人必要です",
-   "en": ""
+   "en": "Need     more.",
+   "tl": "Need     more."
   },
   {
    "id": "SLPS_033.30@6BAB",
@@ -2957,7 +3087,8 @@
     "SLPS_033.30+A9788"
    ],
    "jp": "緋勇",
-   "en": ""
+   "en": "Hiyu",
+   "tl": "Hiyu"
   },
   {
    "id": "SLPS_033.30@D3A30",
@@ -2970,7 +3101,8 @@
     "SLPS_033.30+594C"
    ],
    "jp": "ひゆう",
-   "en": ""
+   "en": "Hiyu",
+   "tl": "Hiyu"
   },
   {
    "id": "SLPS_033.30@D3A38",
@@ -2983,7 +3115,8 @@
     "SLPS_033.30+5970"
    ],
    "jp": "龍斗",
-   "en": ""
+   "en": "Tats",
+   "tl": "Tats"
   },
   {
    "id": "SLPS_033.30@D3A40",
@@ -2996,7 +3129,8 @@
     "SLPS_033.30+5998"
    ],
    "jp": "たつと",
-   "en": ""
+   "en": "Tatsu",
+   "tl": "Tatsu"
   },
   {
    "id": "SLPS_033.30@D3A6C",
@@ -3009,7 +3143,8 @@
     "SLPS_033.30.w+C53C8"
    ],
    "jp": "設定",
-   "en": ""
+   "en": "Opts",
+   "tl": "Opts"
   },
   {
    "id": "SLPS_033.30@D3A74",
@@ -3022,7 +3157,8 @@
     "SLPS_033.30.w+C540C"
    ],
    "jp": "待機",
-   "en": ""
+   "en": "Wait",
+   "tl": "Wait"
   },
   {
    "id": "SLPS_033.30@D3A7C",
@@ -3035,7 +3171,8 @@
     "SLPS_033.30.w+C5408"
    ],
    "jp": "装備",
-   "en": ""
+   "en": "Gear",
+   "tl": "Gear"
   },
   {
    "id": "SLPS_033.30@D3A84",
@@ -3048,7 +3185,8 @@
     "SLPS_033.30.w+C5404"
    ],
    "jp": "道具",
-   "en": ""
+   "en": "Item",
+   "tl": "Item"
   },
   {
    "id": "SLPS_033.30@D3A8C",
@@ -3061,7 +3199,8 @@
     "SLPS_033.30.w+C5400"
    ],
    "jp": "方陣技",
-   "en": ""
+   "en": "Form.",
+   "tl": "Form."
   },
   {
    "id": "SLPS_033.30@D3A98",
@@ -3074,7 +3213,8 @@
     "SLPS_033.30.w+C53F8"
    ],
    "jp": "移動",
-   "en": ""
+   "en": "Move",
+   "tl": "Move"
   },
   {
    "id": "SLPS_033.30@D3AAC",
@@ -3087,7 +3227,8 @@
     "SLPS_033.30+14604"
    ],
    "jp": "地形縁",
-   "en": ""
+   "en": "Ground",
+   "tl": "Ground"
   },
   {
    "id": "SLPS_033.30@D3B10",
@@ -3100,7 +3241,8 @@
     "SLPS_033.30+1F500"
    ],
    "jp": "男性",
-   "en": ""
+   "en": "Male",
+   "tl": "Male"
   },
   {
    "id": "SLPS_033.30@D3B18",
@@ -3113,7 +3255,8 @@
     "SLPS_033.30+1F528"
    ],
    "jp": "女性",
-   "en": ""
+   "en": "Fem.",
+   "tl": "Fem."
   },
   {
    "id": "SLPS_033.30@D3B24",
@@ -3126,7 +3269,8 @@
     "SLPS_033.30.w+C55FC"
    ],
    "jp": "行動力",
-   "en": ""
+   "en": "AP",
+   "tl": "AP"
   },
   {
    "id": "SLPS_033.30@D3B2C",
@@ -3139,7 +3283,8 @@
     "SLPS_033.30.w+C55F0"
    ],
    "jp": "相剋",
-   "en": ""
+   "en": "Bane",
+   "tl": "Bane"
   },
   {
    "id": "SLPS_033.30@D3B34",
@@ -3152,7 +3297,8 @@
     "SLPS_033.30.w+C55EC"
    ],
    "jp": "相生",
-   "en": ""
+   "en": "Boon",
+   "tl": "Boon"
   },
   {
    "id": "SLPS_033.30@D3B3C",
@@ -3165,7 +3311,8 @@
     "SLPS_033.30.w+C5634"
    ],
    "jp": "振動",
-   "en": ""
+   "en": "Vib.",
+   "tl": "Vib."
   },
   {
    "id": "SLPS_033.30@D3B44",
@@ -3178,7 +3325,8 @@
     "SLPS_033.30.w+C5630"
    ],
    "jp": "音響",
-   "en": ""
+   "en": "Snd",
+   "tl": "Snd"
   },
   {
    "id": "SLPS_033.30@D3B54",
@@ -3191,7 +3339,8 @@
     "SLPS_033.30.w+C5644"
    ],
    "jp": "あり",
-   "en": ""
+   "en": "On",
+   "tl": "On"
   },
   {
    "id": "SLPS_033.30@D3B5C",
@@ -3204,7 +3353,8 @@
     "SLPS_033.30.w+C5640"
    ],
    "jp": "なし",
-   "en": ""
+   "en": "Off",
+   "tl": "Off"
   },
   {
    "id": "SLPS_033.30@D3C40",
@@ -3217,7 +3367,8 @@
     "SLPS_033.30+2A510"
    ],
    "jp": "はい",
-   "en": ""
+   "en": "Yes",
+   "tl": "Yes"
   },
   {
    "id": "SLPS_033.30@D3C48",
@@ -3230,7 +3381,8 @@
     "SLPS_033.30+2A544"
    ],
    "jp": "いいえ",
-   "en": ""
+   "en": "No",
+   "tl": "No"
   },
   {
    "id": "SLPS_033.30@D3CC4",
@@ -3243,7 +3395,8 @@
     "SLPS_033.30+43C3C"
    ],
    "jp": "武器",
-   "en": ""
+   "en": "Wpn",
+   "tl": "Wpn"
   },
   {
    "id": "SLPS_033.30@D3CCC",
@@ -3256,7 +3409,8 @@
     "SLPS_033.30+43C88"
    ],
    "jp": "装壱",
-   "en": ""
+   "en": "Acc1",
+   "tl": "Acc1"
   },
   {
    "id": "SLPS_033.30@D3CD4",
@@ -3269,7 +3423,8 @@
     "SLPS_033.30+43CC4"
    ],
    "jp": "装弐",
-   "en": ""
+   "en": "Acc2",
+   "tl": "Acc2"
   },
   {
    "id": "SLPS_033.30@D3CDC",
@@ -3282,7 +3437,8 @@
     "SLPS_033.30+43D00"
    ],
    "jp": "式神",
-   "en": ""
+   "en": "Shik",
+   "tl": "Shik"
   },
   {
    "id": "SLPS_033.30@D3CE8",
@@ -3295,7 +3451,8 @@
     "SLPS_033.30+44124"
    ],
    "jp": "方陣",
-   "en": ""
+   "en": "Form",
+   "tl": "Form"
   },
   {
    "id": "SLPS_033.30@D3CF0",
@@ -3308,7 +3465,8 @@
     "SLPS_033.30+44264"
    ],
    "jp": "記録",
-   "en": ""
+   "en": "Save",
+   "tl": "Save"
   },
   {
    "id": "SLPS_033.30@D3CF8",
@@ -3321,7 +3479,8 @@
     "SLPS_033.30+44548"
    ],
    "jp": "休息",
-   "en": ""
+   "en": "Rest",
+   "tl": "Rest"
   },
   {
    "id": "SLPS_033.30@D3D00",
@@ -3334,7 +3493,8 @@
     "SLPS_033.30+4458C"
    ],
    "jp": "修行",
-   "en": ""
+   "en": "Spar",
+   "tl": "Spar"
   },
   {
    "id": "SLPS_033.30@D3D08",
@@ -3347,7 +3507,8 @@
     "SLPS_033.30+445D4"
    ],
    "jp": "学問",
-   "en": ""
+   "en": "Lore",
+   "tl": "Lore"
   },
   {
    "id": "SLPS_033.30@D3D10",
@@ -3360,7 +3521,8 @@
     "SLPS_033.30+4461C"
    ],
    "jp": "探索",
-   "en": ""
+   "en": "Roam",
+   "tl": "Roam"
   },
   {
    "id": "SLPS_033.30@D3D3C",
@@ -3373,7 +3535,8 @@
     "SLPS_033.30+4957C"
    ],
    "jp": "作成",
-   "en": ""
+   "en": "Make",
+   "tl": "Make"
   },
   {
    "id": "SLPS_033.30@D3D44",
@@ -3386,7 +3549,8 @@
     "SLPS_033.30+495AC"
    ],
    "jp": "詠む",
-   "en": ""
+   "en": "Poem",
+   "tl": "Poem"
   },
   {
    "id": "SLPS_033.30@D3D58",
@@ -3399,7 +3563,8 @@
     "SLPS_033.30+4A644"
    ],
    "jp": "ピセル",
-   "en": ""
+   "en": "Pisel",
+   "tl": "Pisel"
   },
   {
    "id": "SLPS_033.30@D3D84",
@@ -3413,7 +3578,8 @@
     "SLPS_033.30+56A34"
    ],
    "jp": "武器",
-   "en": ""
+   "en": "Wpn",
+   "tl": "Wpn"
   },
   {
    "id": "SLPS_033.30@D3D8C",
@@ -3427,7 +3593,8 @@
     "SLPS_033.30+56A84"
    ],
    "jp": "装壱",
-   "en": ""
+   "en": "Acc1",
+   "tl": "Acc1"
   },
   {
    "id": "SLPS_033.30@D3D94",
@@ -3441,7 +3608,8 @@
     "SLPS_033.30+56AC0"
    ],
    "jp": "装弐",
-   "en": ""
+   "en": "Acc2",
+   "tl": "Acc2"
   },
   {
    "id": "SLPS_033.30@D3D9C",
@@ -3455,7 +3623,8 @@
     "SLPS_033.30+56AFC"
    ],
    "jp": "式神",
-   "en": ""
+   "en": "Shik",
+   "tl": "Shik"
   },
   {
    "id": "SLPS_033.30@D3DA8",
@@ -3468,7 +3637,8 @@
     "SLPS_033.30+540CC"
    ],
    "jp": "方陣",
-   "en": ""
+   "en": "Form",
+   "tl": "Form"
   },
   {
    "id": "SLPS_033.30@D3DB0",
@@ -3481,7 +3651,8 @@
     "SLPS_033.30+54308"
    ],
    "jp": "次へ",
-   "en": ""
+   "en": "Next",
+   "tl": "Next"
   },
   {
    "id": "SLPS_033.30@D3E1C",
@@ -3494,7 +3665,8 @@
     "SLPS_033.30+5BA38"
    ],
    "jp": "寄り道",
-   "en": ""
+   "en": "Detour",
+   "tl": "Detour"
   },
   {
    "id": "SLPS_033.30@D3E24",
@@ -3507,7 +3679,8 @@
     "SLPS_033.30+5BA48"
    ],
    "jp": "霊場",
-   "en": ""
+   "en": "Site",
+   "tl": "Site"
   },
   {
    "id": "SLPS_033.30@D3E6C",
@@ -3525,7 +3698,8 @@
     "SLPS_033.30+66404"
    ],
    "jp": "ピセル",
-   "en": ""
+   "en": "Pisel",
+   "tl": "Pisel"
   },
   {
    "id": "SLPS_033.30@D3E74",
@@ -3541,7 +3715,8 @@
     "SLPS_033.30+663E8"
    ],
    "jp": "美冬",
-   "en": ""
+   "en": "Mifu",
+   "tl": "Mifu"
   },
   {
    "id": "SLPS_033.30@D3E7C",
@@ -3554,7 +3729,8 @@
     "SLPS_033.30+64F10"
    ],
    "jp": "全員",
-   "en": ""
+   "en": "All",
+   "tl": "All"
   },
   {
    "id": "SLPS_033.30@D3E88",
@@ -3567,7 +3743,8 @@
     "SLPS_033.30+66444"
    ],
    "jp": "女性",
-   "en": ""
+   "en": "Fem.",
+   "tl": "Fem."
   },
   {
    "id": "SLPS_033.30@D3E94",
@@ -3580,7 +3757,8 @@
     "SLPS_033.30+67948"
    ],
    "jp": "所持金",
-   "en": ""
+   "en": "Money",
+   "tl": "Money"
   },
   {
    "id": "SLPS_033.30@D3E9C",
@@ -3593,7 +3771,8 @@
     "SLPS_033.30+679A0"
    ],
    "jp": "合計",
-   "en": ""
+   "en": "Sum",
+   "tl": "Sum"
   },
   {
    "id": "SLPS_033.30@D3EA4",
@@ -3606,7 +3785,8 @@
     "SLPS_033.30+67DAC"
    ],
    "jp": "鑑定中",
-   "en": ""
+   "en": "Appr.",
+   "tl": "Appr."
   },
   {
    "id": "SLPS_033.30@D3EBC",
@@ -3620,7 +3800,8 @@
     "SLPS_033.30+6E67C"
    ],
    "jp": "購入",
-   "en": ""
+   "en": "Buy",
+   "tl": "Buy"
   },
   {
    "id": "SLPS_033.30@D3EC4",
@@ -3634,7 +3815,8 @@
     "SLPS_033.30+6E6B8"
    ],
    "jp": "売却",
-   "en": ""
+   "en": "Sell",
+   "tl": "Sell"
   },
   {
    "id": "SLPS_033.30@D3ECC",
@@ -3648,7 +3830,8 @@
     "SLPS_033.30+6E6F4"
    ],
    "jp": "鑑定",
-   "en": ""
+   "en": "Appr",
+   "tl": "Appr"
   },
   {
    "id": "SLPS_033.30@D3ED4",
@@ -3662,7 +3845,8 @@
     "SLPS_033.30+6E730"
    ],
    "jp": "交換",
-   "en": ""
+   "en": "Swap",
+   "tl": "Swap"
   },
   {
    "id": "SLPS_033.30@D3EDC",
@@ -3677,7 +3861,8 @@
     "SLPS_033.30+6E818"
    ],
    "jp": "戻る",
-   "en": ""
+   "en": "Back",
+   "tl": "Back"
   },
   {
    "id": "SLPS_033.30@D3F00",
@@ -3690,7 +3875,8 @@
     "SLPS_033.30+76A2C"
    ],
    "jp": "商品",
-   "en": ""
+   "en": "Shop",
+   "tl": "Shop"
   },
   {
    "id": "SLPS_033.30@D3F48",
@@ -3703,7 +3889,8 @@
     "SLPS_033.30+79390"
    ],
    "jp": "ピセル",
-   "en": ""
+   "en": "Pisel",
+   "tl": "Pisel"
   },
   {
    "id": "SLPS_033.30@D4008",
@@ -3717,7 +3904,8 @@
     "SLPS_033.30+84C34"
    ],
    "jp": "味方用",
-   "en": ""
+   "en": "Ally",
+   "tl": "Ally"
   },
   {
    "id": "SLPS_033.30@D4010",
@@ -3731,7 +3919,8 @@
     "SLPS_033.30+84C70"
    ],
    "jp": "敵用",
-   "en": ""
+   "en": "Foe",
+   "tl": "Foe"
   },
   {
    "id": "SLPS_033.30@D4018",
@@ -3745,7 +3934,8 @@
     "SLPS_033.30+84CB4"
    ],
    "jp": "効果",
-   "en": ""
+   "en": "Eff.",
+   "tl": "Eff."
   },
   {
    "id": "SLPS_033.30@D403C",
@@ -3758,7 +3948,8 @@
     "SLPS_033.30.w+C5C98"
    ],
    "jp": "嵐王",
-   "en": ""
+   "en": "Ran",
+   "tl": "Ran"
   },
   {
    "id": "SLPS_033.30@D4044",
@@ -3771,7 +3962,8 @@
     "SLPS_033.30.w+C5C94"
    ],
    "jp": "比良坂",
-   "en": ""
+   "en": "Hirasa",
+   "tl": "Hirasa"
   },
   {
    "id": "SLPS_033.30@D404C",
@@ -3784,7 +3976,8 @@
     "SLPS_033.30.w+C5C90"
    ],
    "jp": "クリス",
-   "en": ""
+   "en": "Chris",
+   "tl": "Chris"
   },
   {
    "id": "SLPS_033.30@D4054",
@@ -3797,7 +3990,8 @@
     "SLPS_033.30.w+C5C8C"
    ],
    "jp": "火邑",
-   "en": ""
+   "en": "Homu",
+   "tl": "Homu"
   },
   {
    "id": "SLPS_033.30@D405C",
@@ -3810,7 +4004,8 @@
     "SLPS_033.30.w+C5C88"
    ],
    "jp": "泰山",
-   "en": ""
+   "en": "Taiz",
+   "tl": "Taiz"
   },
   {
    "id": "SLPS_033.30@D4068",
@@ -3823,7 +4018,8 @@
     "SLPS_033.30.w+C5C80"
    ],
    "jp": "們天丸",
-   "en": ""
+   "en": "Monten",
+   "tl": "Monten"
   },
   {
    "id": "SLPS_033.30@D4070",
@@ -3836,7 +4032,8 @@
     "SLPS_033.30.w+C5C7C"
    ],
    "jp": "壬生",
-   "en": ""
+   "en": "Mibu",
+   "tl": "Mibu"
   },
   {
    "id": "SLPS_033.30@D4078",
@@ -3849,7 +4046,8 @@
     "SLPS_033.30.w+C5C78"
    ],
    "jp": "奈涸",
-   "en": ""
+   "en": "Naga",
+   "tl": "Naga"
   },
   {
    "id": "SLPS_033.30@D4080",
@@ -3862,7 +4060,8 @@
     "SLPS_033.30.w+C5C74"
    ],
    "jp": "弥勒",
-   "en": ""
+   "en": "Miro",
+   "tl": "Miro"
   },
   {
    "id": "SLPS_033.30@D4088",
@@ -3875,7 +4074,8 @@
     "SLPS_033.30.w+C5C70"
    ],
    "jp": "御神槌",
-   "en": ""
+   "en": "Mikazu",
+   "tl": "Mikazu"
   },
   {
    "id": "SLPS_033.30@D4090",
@@ -3888,7 +4088,8 @@
     "SLPS_033.30.w+C5C6C"
    ],
    "jp": "風祭",
-   "en": ""
+   "en": "Kaza",
+   "tl": "Kaza"
   },
   {
    "id": "SLPS_033.30@D4098",
@@ -3901,7 +4102,8 @@
     "SLPS_033.30.w+C5C68"
    ],
    "jp": "九桐",
-   "en": ""
+   "en": "Kudo",
+   "tl": "Kudo"
   },
   {
    "id": "SLPS_033.30@D40A0",
@@ -3914,7 +4116,8 @@
     "SLPS_033.30.w+C5C64"
    ],
    "jp": "桔梗",
-   "en": ""
+   "en": "Kiky",
+   "tl": "Kiky"
   },
   {
    "id": "SLPS_033.30@D40A8",
@@ -3927,7 +4130,8 @@
     "SLPS_033.30.w+C5C60"
    ],
    "jp": "九角",
-   "en": ""
+   "en": "Kozu",
+   "tl": "Kozu"
   },
   {
    "id": "SLPS_033.30@D40B4",
@@ -3940,7 +4144,8 @@
     "SLPS_033.30.w+C5C54"
    ],
    "jp": "美冬",
-   "en": ""
+   "en": "Mifu",
+   "tl": "Mifu"
   },
   {
    "id": "SLPS_033.30@D40BC",
@@ -3953,7 +4158,8 @@
     "SLPS_033.30.w+C5C50"
    ],
    "jp": "支奴",
-   "en": ""
+   "en": "Sido",
+   "tl": "Sido"
   },
   {
    "id": "SLPS_033.30@D40C4",
@@ -3966,7 +4172,8 @@
     "SLPS_033.30.w+C5C4C"
    ],
    "jp": "葛乃",
-   "en": ""
+   "en": "Kats",
+   "tl": "Kats"
   },
   {
    "id": "SLPS_033.30@D40CC",
@@ -3979,7 +4186,8 @@
     "SLPS_033.30.w+C5C48"
    ],
    "jp": "ほのか",
-   "en": ""
+   "en": "Honoka",
+   "tl": "Honoka"
   },
   {
    "id": "SLPS_033.30@D40D4",
@@ -3992,7 +4200,8 @@
     "SLPS_033.30.w+C5C44"
    ],
    "jp": "梅月",
-   "en": ""
+   "en": "Bai",
+   "tl": "Bai"
   },
   {
    "id": "SLPS_033.30@D40DC",
@@ -4005,7 +4214,8 @@
     "SLPS_033.30.w+C5C40"
    ],
    "jp": "真那",
-   "en": ""
+   "en": "Mana",
+   "tl": "Mana"
   },
   {
    "id": "SLPS_033.30@D40E4",
@@ -4018,7 +4228,8 @@
     "SLPS_033.30.w+C5C3C"
    ],
    "jp": "桃影",
-   "en": ""
+   "en": "Momo",
+   "tl": "Momo"
   },
   {
    "id": "SLPS_033.30@D40EC",
@@ -4031,7 +4242,8 @@
     "SLPS_033.30.w+C5C38"
    ],
    "jp": "黒影",
-   "en": ""
+   "en": "Kuro",
+   "tl": "Kuro"
   },
   {
    "id": "SLPS_033.30@D40F4",
@@ -4044,7 +4256,8 @@
     "SLPS_033.30.w+C5C34"
    ],
    "jp": "紅影",
-   "en": ""
+   "en": "Aka",
+   "tl": "Aka"
   },
   {
    "id": "SLPS_033.30@D40FC",
@@ -4057,7 +4270,8 @@
     "SLPS_033.30.w+C5C30"
    ],
    "jp": "涼浬",
-   "en": ""
+   "en": "Suzu",
+   "tl": "Suzu"
   },
   {
    "id": "SLPS_033.30@D4104",
@@ -4070,7 +4284,8 @@
     "SLPS_033.30.w+C5C2C"
    ],
    "jp": "小鈴",
-   "en": ""
+   "en": "Kosu",
+   "tl": "Kosu"
   },
   {
    "id": "SLPS_033.30@D410C",
@@ -4083,7 +4298,8 @@
     "SLPS_033.30.w+C5C28"
    ],
    "jp": "雄慶",
-   "en": ""
+   "en": "Yuke",
+   "tl": "Yuke"
   },
   {
    "id": "SLPS_033.30@D4114",
@@ -4096,7 +4312,8 @@
     "SLPS_033.30.w+C5C24"
    ],
    "jp": "美里",
-   "en": ""
+   "en": "Misa",
+   "tl": "Misa"
   },
   {
    "id": "SLPS_033.30@D411C",
@@ -4109,7 +4326,8 @@
     "SLPS_033.30.w+C5C20"
    ],
    "jp": "京梧",
-   "en": ""
+   "en": "Kyo",
+   "tl": "Kyo"
   },
   {
    "id": "SLPS_033.30@D4130",
@@ -4122,7 +4340,8 @@
     "SLPS_033.30+89D1C"
    ],
    "jp": "ピセル",
-   "en": ""
+   "en": "Pisel",
+   "tl": "Pisel"
   },
   {
    "id": "SLPS_033.30@D413C",
@@ -4135,7 +4354,8 @@
     "SLPS_033.30+89EE8"
    ],
    "jp": "から",
-   "en": ""
+   "en": "from",
+   "tl": "from"
   },
   {
    "id": "SLPS_033.30@D4164",
@@ -4150,7 +4370,8 @@
     "SLPS_033.30+91B8C"
    ],
    "jp": "瓦版",
-   "en": ""
+   "en": "News",
+   "tl": "News"
   },
   {
    "id": "SLPS_033.30@D4190",
@@ -4164,7 +4385,8 @@
     "SLPS_033.30+94C1C"
    ],
    "jp": "総討数",
-   "en": ""
+   "en": "Kills",
+   "tl": "Kills"
   },
   {
    "id": "SLPS_033.30@D4198",
@@ -4178,7 +4400,8 @@
     "SLPS_033.30+94C7C"
    ],
    "jp": "限定品",
-   "en": ""
+   "en": "Rare",
+   "tl": "Rare"
   },
   {
    "id": "SLPS_033.30@D41A0",
@@ -4192,7 +4415,8 @@
     "SLPS_033.30+94CCC"
    ],
    "jp": "獲得金",
-   "en": ""
+   "en": "Earned",
+   "tl": "Earned"
   },
   {
    "id": "SLPS_033.30@D41D8",
@@ -4205,7 +4429,8 @@
     "SLPS_033.30.w+CB46C"
    ],
    "jp": "ジュル",
-   "en": ""
+   "en": "Jules",
+   "tl": "Jules"
   },
   {
    "id": "SLPS_033.30@D41E0",
@@ -4218,7 +4443,8 @@
     "SLPS_033.30.w+CB468"
    ],
    "jp": "鎌之助",
-   "en": ""
+   "en": "Kamano",
+   "tl": "Kamano"
   },
   {
    "id": "SLPS_033.30@D41E8",
@@ -4231,7 +4457,8 @@
     "SLPS_033.30.w+CB460"
    ],
    "jp": "芭蕉扇",
-   "en": ""
+   "en": "Basho",
+   "tl": "Basho"
   },
   {
    "id": "SLPS_033.30@D41F0",
@@ -4244,7 +4471,8 @@
     "SLPS_033.30.w+CB450"
    ],
    "jp": "安氏鈴",
-   "en": ""
+   "en": "Bell",
+   "tl": "Bell"
   },
   {
    "id": "SLPS_033.30@D41F8",
@@ -4257,7 +4485,8 @@
     "SLPS_033.30.w+CB448"
    ],
    "jp": "千里眼",
-   "en": ""
+   "en": "Seer",
+   "tl": "Seer"
   },
   {
    "id": "SLPS_033.30@D4200",
@@ -4270,7 +4499,8 @@
     "SLPS_033.30.w+CB444"
    ],
    "jp": "鬼武",
-   "en": ""
+   "en": "Oni",
+   "tl": "Oni"
   },
   {
    "id": "SLPS_033.30@D4208",
@@ -4283,7 +4513,8 @@
     "SLPS_033.30.w+CB440"
    ],
    "jp": "光俊",
-   "en": ""
+   "en": "Mits",
+   "tl": "Mits"
   },
   {
    "id": "SLPS_033.30@D4220",
@@ -4296,7 +4527,8 @@
     "SLPS_033.30+99598"
    ],
    "jp": "獲得金",
-   "en": ""
+   "en": "Earned",
+   "tl": "Earned"
   },
   {
    "id": "SLPS_033.30@D422C",
@@ -4309,7 +4541,8 @@
     "SLPS_033.30+99604"
    ],
    "jp": "報奨金",
-   "en": ""
+   "en": "Reward",
+   "tl": "Reward"
   },
   {
    "id": "SLPS_033.30@D4234",
@@ -4322,7 +4555,8 @@
     "SLPS_033.30+99664"
    ],
    "jp": "報奨品",
-   "en": ""
+   "en": "Prize",
+   "tl": "Prize"
   },
   {
    "id": "SLPS_033.30@D4244",
@@ -4335,7 +4569,8 @@
     "SLPS_033.30+9EC74"
    ],
    "jp": "味方用",
-   "en": ""
+   "en": "Ally",
+   "tl": "Ally"
   },
   {
    "id": "SLPS_033.30@D424C",
@@ -4348,7 +4583,8 @@
     "SLPS_033.30+9ECB4"
    ],
    "jp": "敵用",
-   "en": ""
+   "en": "Foe",
+   "tl": "Foe"
   },
   {
    "id": "SLPS_033.30@D4254",
@@ -4361,7 +4597,8 @@
     "SLPS_033.30+9ECF4"
    ],
    "jp": "効果",
-   "en": ""
+   "en": "Eff.",
+   "tl": "Eff."
   }
  ]
 }

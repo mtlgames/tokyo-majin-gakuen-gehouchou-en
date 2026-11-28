@@ -15,7 +15,8 @@
     "DATS/OV/OV_MOV.BIN.w+B9C"
    ],
    "jp": "しばらくお待ち下さい",
-   "en": ""
+   "en": "Please wait...",
+   "tl": "Please wait..."
   },
   {
    "id": "DATS/OV/OV_DISC.BIN@20",
@@ -29,7 +30,8 @@
     "DATY/OV/OV_OP.BIN.w+268C"
    ],
    "jp": "ディスクが違います",
-   "en": ""
+   "en": "Wrong disc.",
+   "tl": "Wrong disc."
   },
   {
    "id": "DATS/OV/OV_DISC.BIN@34",
@@ -42,7 +44,8 @@
     "DATS/OV/OV_DISC.BIN.w+D78"
    ],
    "jp": "ディスクが入っていません",
-   "en": ""
+   "en": "No disc inserted.",
+   "tl": "No disc inserted."
   }
  ]
 }

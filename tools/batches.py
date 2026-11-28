@@ -247,7 +247,12 @@ def problems(u, en, gl):
         out.append('ordinal suffix after a variable')
     jp_plain = TOKEN.sub("", RUBY_VIEW.sub(r"\1", u["view"])).replace("《", "(").replace("》", ")")
     en_flat = " ".join(TOKEN.sub(" ", en).replace(" / ", " ").split()).lower()
+    # a data field too short for every glossary form can only hold an abbreviation (b394-b397 name labels)
+    room = int(u["limit"][:-1]) if u["kind"] == "data" else None
     for jps, ens, avoid in terms:
+        hit = [ens[k] for k, j in enumerate(jps) if has_term(jp_plain, j)] if len(ens) == len(jps) else ens
+        if room is not None and all(data_bytes(e) > room for e in hit):  # 龍斗 alone needs Tatsuto, not Hiyu
+            continue
         if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_flat for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")
         out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
@@ -503,6 +508,8 @@ def _selftest():
     assert data_bytes("Herb") == 4 and data_bytes("Herbs") == 6 and data_bytes("【Map】") == 8
     u = dict(kind="data", view="薬草", limit="4b", speaker="", group="item.14")
     assert problems(u, "Herb", ([], {}, [])) == [] and problems(u, "Herbs", ([], {}, []))
+    assert problems(u, "Herb", ([(["薬草"], ["Medicinal Herb"], [])], {}, [])) == []  # glossary form can't fit 4b
+    assert problems(u, "Leaf", ([(["薬草"], ["Herb"], [])], {}, []))  # it fits, so it is required
     u = dict(kind="dlg", view="京梧さん、{pm}だ", limit="", speaker="少女", group="dialogue")
     gl = ([(["京梧"], ["Kyogo"], [])], sp, ["京梧"])
     assert problems(u, "Kyogo-san, it's {pm}.", gl) == []

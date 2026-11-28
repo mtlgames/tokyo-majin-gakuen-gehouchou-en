@@ -10,7 +10,8 @@
    "max": 22,
    "kind": "field",
    "jp": "メモリーカード差込口を",
-   "en": ""
+   "en": "Please select a",
+   "tl": "Please select a"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@1D0",
@@ -19,7 +20,8 @@
    "max": 30,
    "kind": "field",
    "jp": "　　　　　　　　選んでください",
-   "en": ""
+   "en": "   Memory Card slot.",
+   "tl": "   Memory Card slot."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@1F0",
@@ -28,7 +30,8 @@
    "max": 24,
    "kind": "field",
    "jp": "メモリーカード認識中です",
-   "en": ""
+   "en": "Checking Memory Card...",
+   "tl": "Checking Memory Card..."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@20C",
@@ -37,7 +40,8 @@
    "max": 34,
    "kind": "field",
    "jp": "メモリーカードを抜かないでください",
-   "en": ""
+   "en": "Do not remove the Memory Card.",
+   "tl": "Do not remove the Memory Card."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@230",
@@ -46,7 +50,8 @@
    "max": 22,
    "kind": "field",
    "jp": "メモリーカード差込口１",
-   "en": ""
+   "en": "Memory Card slot 1",
+   "tl": "Memory Card slot 1"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@248",
@@ -55,7 +60,8 @@
    "max": 22,
    "kind": "field",
    "jp": "メモリーカード差込口２",
-   "en": ""
+   "en": "Memory Card slot 2",
+   "tl": "Memory Card slot 2"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@260",
@@ -64,7 +70,8 @@
    "max": 32,
    "kind": "field",
    "jp": "メモリーカードが差さっていません",
-   "en": ""
+   "en": "No Memory Card inserted.",
+   "tl": "No Memory Card inserted."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@284",
@@ -73,7 +80,8 @@
    "max": 20,
    "kind": "field",
    "jp": "データが破損している",
-   "en": ""
+   "en": "The data may be",
+   "tl": "The data may be"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@29C",
@@ -82,7 +90,8 @@
    "max": 30,
    "kind": "field",
    "jp": "　　　　　　恐れがあります！！",
-   "en": ""
+   "en": "      corrupted!!",
+   "tl": "      corrupted!!"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@2BC",
@@ -91,7 +100,8 @@
    "max": 6,
    "kind": "field",
    "jp": "れべる",
-   "en": ""
+   "en": "Level",
+   "tl": "Level"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@2C4",
@@ -100,7 +110,8 @@
    "max": 14,
    "kind": "field",
    "jp": "データ読み込み",
-   "en": ""
+   "en": "Load Data",
+   "tl": "Load Data"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@2D4",
@@ -109,7 +120,8 @@
    "max": 14,
    "kind": "field",
    "jp": "読み込み中です",
-   "en": ""
+   "en": "Loading...",
+   "tl": "Loading..."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@2E4",
@@ -118,7 +130,8 @@
    "max": 22,
    "kind": "field",
    "jp": "読み込みに失敗しました",
-   "en": ""
+   "en": "Load failed.",
+   "tl": "Load failed."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@2FC",
@@ -127,7 +140,8 @@
    "max": 22,
    "kind": "field",
    "jp": "データが破損しています",
-   "en": ""
+   "en": "The data is corrupted.",
+   "tl": "The data is corrupted."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@314",
@@ -136,7 +150,8 @@
    "max": 30,
    "kind": "field",
    "jp": "データ読み込みが中断されました",
-   "en": ""
+   "en": "Loading was interrupted.",
+   "tl": "Loading was interrupted."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@334",
@@ -145,7 +160,8 @@
    "max": 30,
    "kind": "field",
    "jp": "外法帖のデータが見つかりません",
-   "en": ""
+   "en": "No Gehouchou data found.",
+   "tl": "No Gehouchou data found."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@354",
@@ -154,7 +170,8 @@
    "max": 18,
    "kind": "field",
    "jp": "データがありません",
-   "en": ""
+   "en": "No data.",
+   "tl": "No data."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@368",
@@ -163,7 +180,8 @@
    "max": 14,
    "kind": "field",
    "jp": "データ書き込み",
-   "en": ""
+   "en": "Save Data",
+   "tl": "Save Data"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@378",
@@ -172,7 +190,8 @@
    "max": 14,
    "kind": "field",
    "jp": "書き込み中です",
-   "en": ""
+   "en": "Saving...",
+   "tl": "Saving..."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@388",
@@ -181,7 +200,8 @@
    "max": 22,
    "kind": "field",
    "jp": "書き込みに失敗しました",
-   "en": ""
+   "en": "Save failed.",
+   "tl": "Save failed."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@3A0",
@@ -190,7 +210,8 @@
    "max": 30,
    "kind": "field",
    "jp": "データ書き込みが中断されました",
-   "en": ""
+   "en": "Saving was interrupted.",
+   "tl": "Saving was interrupted."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@3C0",
@@ -199,7 +220,8 @@
    "max": 26,
    "kind": "field",
    "jp": "上書きしてよろしいですか？",
-   "en": ""
+   "en": "Overwrite this data?",
+   "tl": "Overwrite this data?"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@3DC",
@@ -208,7 +230,8 @@
    "max": 16,
    "kind": "field",
    "jp": "は　い　　いいえ",
-   "en": ""
+   "en": " Yes        No",
+   "tl": " Yes        No"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@3F0",
@@ -217,7 +240,8 @@
    "max": 32,
    "kind": "field",
    "jp": "メモリーカードに空きがありません",
-   "en": ""
+   "en": "The Memory Card is full.",
+   "tl": "The Memory Card is full."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@414",
@@ -226,7 +250,8 @@
    "max": 36,
    "kind": "field",
    "jp": "メモリーカードが初期化されていません",
-   "en": ""
+   "en": "The Memory Card is not formatted.",
+   "tl": "The Memory Card is not formatted."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@43C",
@@ -235,7 +260,8 @@
    "max": 16,
    "kind": "field",
    "jp": "初期化しますか？",
-   "en": ""
+   "en": "Format it?",
+   "tl": "Format it?"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@450",
@@ -244,7 +270,8 @@
    "max": 16,
    "kind": "field",
    "jp": "は　い　　いいえ",
-   "en": ""
+   "en": " Yes        No",
+   "tl": " Yes        No"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@464",
@@ -253,7 +280,8 @@
    "max": 12,
    "kind": "field",
    "jp": "初期化中です",
-   "en": ""
+   "en": "Formatting.",
+   "tl": "Formatting."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@474",
@@ -262,7 +290,8 @@
    "max": 20,
    "kind": "field",
    "jp": "初期化に失敗しました",
-   "en": ""
+   "en": "Format failed.",
+   "tl": "Format failed."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@48C",
@@ -271,7 +300,8 @@
    "max": 34,
    "kind": "field",
    "jp": "引き続き、外法帖をプレイできます。",
-   "en": ""
+   "en": "You can keep playing Gehouchou.",
+   "tl": "You can keep playing Gehouchou."
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@4B0",
@@ -280,7 +310,8 @@
    "max": 30,
    "kind": "field",
    "jp": "陽と陰、どちらから始めますか？",
-   "en": ""
+   "en": "Start with Yang or Yin?",
+   "tl": "Start with Yang or Yin?"
   },
   {
    "id": "DATS/MEM/SAVELOAD.MFP@4D0",
@@ -289,7 +320,8 @@
    "max": 16,
    "kind": "field",
    "jp": "陽から　　陰から",
-   "en": ""
+   "en": " Yang      Yin",
+   "tl": " Yang      Yin"
   }
  ]
 }

@@ -2,13 +2,35 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session av: b269-b350 merged; all of SC_S done; 63.4k / 109.9k units).
-  Progress: `python -X utf8 tools/batches.py progress`.
-- **Next (session av+):** b351-b370 (SC_Y) and b371-b389 (SC_I) split; translator subagents work them in parallel
-  (5 batches each, never merge), controller adds Speakers/terms rows to glossary, checks, merges, commits. Then the
-  data groups (battle.mscd, efcadv, item.28, ...: `progress` lists them). Translator UNSUREs worth a story-pass look:
+- **Phase:** 6. Translate in progress (session av: b269-b475 merged except b400, b402-b407; SC_S, SC_Y, SC_I and data groups done; 104.9k / 109.9k units).
+  Progress: `python -X utf8 tools/batches.py progress` (left: efcadv.mscd, part of efcslg.mscd, name.4, all held).
+- **Next (session aw):** Phase 6 done-when: review pass (`review_agent.py`, claude; owed b003-b171 + data groups,
+  D20), terminology cleanup (行動力 AP vs "action power", 崩し break/stagger, 昏倒 faint vs Stun, 生命力 HP; add
+  stat terms to glossary), story pass. Then Phase 7.
+  - **b402-b407 (EFCADV staff roll / episode cast credits, EFCSLG 方陣技 cut-in 【name】 titles) translated, held
+    back, not merged:** in-place MSCD (<= own JP bytes, boxes.tsv efcadv/efcslg) and romanized names are longer
+    than kanji (274 rows over, e.g. 'Shuho Imai' 10b in 8b). `work/tl/b402-b407.out.tsv` hold the English. Phase 7
+    (D4): grow EFCADV/EFCSLG strings (font.md: growing EFCSLG shifted the battle heap and hung 戦術指南, so find
+    the loader first) or relocate; then merge. Do not shorten credit names.
+  Translator UNSUREs worth a story-pass look:
   SC_S/332/390 Mayu/Mana tag, SC_S/333/488 Ran'o speaking as Shido, SC_S/312/105/3 narr row as Suzuri.
   Ryu's Cantonese ruby: Cantonese romanization (glossary 劉 row).
+  - **b400 (name.4 provinces) held back, not merged:** NAME.MFP@4514.. slots are 8 bytes (4 JP + 4 zero); script
+    max stays 4 (test_extract pins max to the JP span), so widening belongs in insert. Digraphs make 7 letters =
+    8 bytes, so 16 names (Rikuchu, Musashi, Shimotsuke, Yamashiro ..) need the full 8. Phase 7: find the OV_ADV
+    reader of these slots; if it reads a fixed 8 bytes (no NUL needed), allow 8 and merge b400 as written, else
+    pick <= 6-letter forms. 大隈 in the JP is a typo for 大隅 (Osumi).
+  - **D4 vs tiny data fields (session av ruling):** D4 = engine work before shortening, but over-limit rows fail
+    the pre-commit check, so data rows that cannot fit take provisional short forms now (b394-b397, b447,
+    b466-b475: name labels, STAT_SCR technique names). Phase 7 must widen those fields / grow MSCD strings, then
+    `merge --overwrite` the full forms (glossary names; full technique names in WAZA_Y/WAZA_IN skill.22;
+    work/tl/b466-b470.full.en.txt while work/ survives).
+  - **Truncated name labels (b394-b397):** 4b/6b fields hold "Kiky", "Kozu", "Tokisu", "Monten", "Ran" (嵐王:
+    Rano is Avoid), and the default hero name 龍斗 is "Tats" (SLPS_033.30@D3A38, OV_ADV@14, 4b). `check` now skips
+    a glossary term whose every form is longer than the data field (selftest). Phase 7: widen these fields (or the
+    name buffer) where the reader allows; OV_MEM@58 save title may need to stay SJIS (BIOS).
+  - **Data groups (b390-b475)** were split with no --only: cross-file duplicates sit under their first file
+    (item names under DATY/SHOP...). D21 (reading lines -> romanized) was added for them.
   Session av story: SC_S/291: Yodo Nakiri (Munetaka's Jugon master) traps the party in his realm; forbidden curse
   (禁呪, "Forbid!"), Kozunu's sword ki, Yukei's Fudo Binding (mantra romanized). Speakers added: Kosuzu's Voice,
   Nakiri's Voice, Eerie Voice (怪しい声). `has_term` ignores 勇み.
