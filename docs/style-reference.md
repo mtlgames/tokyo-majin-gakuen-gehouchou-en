@@ -22,6 +22,13 @@ characters appear: one row per voice with the JP markers and the English devices
 | Mikazuchi (御神槌, Christian missionary, Kido Clan) | 私, 貴方, ～です/ます, ～ですよ | calm, courteous, no contractions: "I see.", "you know", sermon cadence; turns into raw cursing when he becomes an oni |
 | Shigehisa Inoue (井上重久, fat magistrate) | 僕ちん, ～でぶ (ですか / でぶ fat pun) | spoiled baby talk: "widdle me", "It huwts", tic "huh-pfff" for でぶ |
 | Yosuke (与助, okappiki) | おいら, ～っすよ, ～ねェ | flirty, dropped g's: "Young miss with the lovely legs", "Boss" for Mikuriya |
+| Jurota (十郎太, courier) | 俺, ～さッ, ソーリィ / フレンドリ loanwords | cocky, fast: "Nice to meetcha!", English loanwords in quotes ("Sorry" = "my bad") |
+| Kanon / Ohana (花音) | おら, ～だか, ～なのけ, ～だども, 京梧さ | rustic: dropped g's, "ya", "ain't", "Eep"; calls him "Kyogo-san" |
+| Bansai Miroku (弥勒, mask carver) | 俺, 君, ～だ, ふッ | terse, aloof, no contractions: "My work chooses its owner." |
+| Oyo (お葉, courtesan) | 私, ～わ, ～の, 京さん | soft, melancholy, complete sentences; calls Kyogo "Kyo-san" |
+| Orin (お凛) / Kikyo as shamisen woman | あたし, ～さ, ～かい, ～ねえ | worldly, wry: "you fellas", "you know" |
+| Mohoemon Sakaki (榊) | 私, ～わよ, ～ですッ, おほほほ | effeminate, prissy: "Ohhh ho ho ho!", "How rude!!", "Well, I never—!!" |
+| Mifuyu Hinokami (美冬) | 私, そなた, 御坊, ～ではないか | samurai-stiff, no contractions: "I am a samurai.", "Monk—" |
 | Kido Clan masked men (鬼面の男) | ～ぞ, ～いわさぬ, ―――。 | cold, archaic-tinged menace: "Your life is ours to take—" |
 
 ## Approved pairs

@@ -103,6 +103,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 小五郎 | Kogoro | | Kogoro Katsura (桂), Renpeikan head student | |
 | お花 | Ohana | | teahouse girl (SC_S/11) | |
 | 千手の支奴 | Thousand-Hands Shido | | Shido's nickname | |
+| 茂保衛門 | Mohoemon | | Mohoemon Sakaki, inspector (与力) of the Arson and Theft Patrol; effeminate, "Ohhh ho ho ho!" | |
+| 京さん | Kyo-san | | what Oyo calls Kyogo | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -126,6 +128,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 小日向 | Kohinata | | in Koishikawa; caption "Kohinata—Inoue Mansion" | |
 | 切支丹屋敷 | Christian Mansion | | Inoue Masashige's prison for Christians (SC_S/32) | |
 | 奉行所 | magistrate's office | | 番所 -> guardhouse, 同心 -> constable | |
+| 浅草寺 | Sensoji | | "Sensoji Temple" where it stands alone | |
+| 奥山 | Okuyama | | stall district behind Sensoji; caption "Sensoji Temple—Okuyama" | |
+| 八丁堀 | Hatchobori | | constables' quarter, also slang for a constable | |
+| 高田村 | Takada Village | | | |
+| 神田川 | Kanda River | | | |
+| 四谷見附 | Yotsuya-mitsuke | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -153,6 +161,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
+| 女衒 | procurer | | buys poor girls and sells them to the quarters (SC_S/41) | zegen |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
 ## Speakers
@@ -328,4 +337,15 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 色白の男 | Pale Man |
 | 甲高い男の声 | Shrill Man's Voice |
 | 目つきの妖しい男 | Shifty-Eyed Man |
+| 妖艶な女の声 | Bewitching Woman's Voice |
+| 妖艶な遊女 | Bewitching Courtesan |
+| {l}番頭新造{(}ばんとうしんぞう{)}の女 | Courtesan's Attendant |
+| 番頭新造の女 | Courtesan's Attendant |
+| 気味の悪い声 | Eerie Voice |
+| 鋭い女の声 | Sharp Woman's Voice |
+| 目つきの鋭い女 | Sharp-Eyed Woman |
+| 刀を差した女 | Woman with a Sword |
+| {l}多葉粉屋{(}た　ば　こ　や{)}の親父 | Tobacconist |
+| 多葉粉屋の親父 | Tobacconist |
+| 女衒の男 | Procurer |
 
