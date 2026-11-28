@@ -569,4 +569,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 鳥面の男 | Bird-Masked Man |
 | 火邑の声 | Homura's Voice |
 | 重々しい声 | Grave Voice |
+| {l}市女笠{(}いちめがさ{)}を{l}被{(}かぶ{)}った女 | Woman in a Broad Hat |
+| 市女笠を被った女 | Woman in a Broad Hat |
+| 大柄な老人 | Large Old Man |
 
