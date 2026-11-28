@@ -805,4 +805,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 柔和な老人 | Gentle Old Man |
 | 鬼道衆下忍 | Kido Clan Lesser Ninja |
 | 又一郎・お政 | Mataichiro and Omasa |
+| 鈴の{l}音{(}ね{)}のような女の声 | Bell-Like Voice |
+| {l}下卑{(}げ　ひ{)}た男の声 | Vulgar Man's Voice |
+| お政の悲鳴 | Omasa's Scream |
+| 下卑た男の声 | Vulgar Man's Voice |
 
