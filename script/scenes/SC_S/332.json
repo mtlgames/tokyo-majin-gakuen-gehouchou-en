@@ -826,7 +826,8 @@
   {
    "id": "SC_S/332/33/0",
    "jp": "{sbr0}{se001}{sbr1}{se030}{sbr2}{se060}{w40}{mo0}{ef01x+000y+000w+000h+000s3bi3}{bg4104}{fi}小石川療養所{foc}【女の声】{r}じゃあ、先生―――、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbr1}{se030}{sbr2}{se060}{w40}{mo0}{ef01x+000y+000w+000h+000s3bi3}{bg4104}{fi}Koishikawa Clinic{foc}【女の声】{r}じゃあ、先生―――、{w}{c}",
+   "tl_cap": "Koishikawa Clinic"
   },
   {
    "id": "SC_S/332/33/1",
@@ -6722,7 +6723,8 @@
   {
    "id": "SC_S/332/235/0",
    "jp": "{xa30285}{w1}【桔梗】{r}うふふ・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30285}{w1}【Kikyo】{r}Hee hee...{w}{c}",
+   "tl": "Hee hee..."
   },
   {
    "id": "SC_S/332/235/1",

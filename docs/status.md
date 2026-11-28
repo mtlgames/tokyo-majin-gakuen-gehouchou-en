@@ -2,10 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ak: b137-b156 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-142 done). Progress: `python -X utf8 tools/batches.py
-  progress` (32.1k / 109.9k units, 0 problems).
-- **Next (session al):** `split --only SC_S/143/`, then 151, 152 ... (there is no SC_S/124/134/144; `ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session al: b157-b171 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161 done). Progress: `python -X utf8
+  tools/batches.py progress` (34.6k / 109.9k units, 0 problems).
+- **Next (session am):** `split --only SC_S/162/`, then 163, 171 ... (there is no SC_S/124/134/144/154; `ls script/scenes/SC_S`).
+  Session al story (Kido route, Kikoku Village): Tenkai cuts down the Man on Horseback ("Hurrah for the Master!!");
+  village morning (Kazamatsuri wakes the hero, Kikyo calls him "little boy" (坊や), Village Woman, miso soup); Bodhisattva
+  Eye legend, Third Unit (参番隊) missing on the Koshu Road; sacred sites Nachi Falls / Mount Futara / Yoshi Grove / Oni
+  Cave (kotodama names, glossary); Ran'o (儂/お主, "the young lord" for 若, "The wind told me"); Mikazuchi's chapel
+  (Woman/Man with a Cross); Kishu Kozunu's death 18 years ago; Naito-Shinjuku inquiry (Peddler 1-3, Shrine Priest,
+  Uka-no-Mitama), Kyoka sells out; Inoue's Mean-Looking Samurai 1/2; Mifuyu beaten, Kudo returns (SC_S/152-153). SC_S/161:
+  Mikazuchi's nightmare (torture at the Christian Mansion), "Heaven helps those who help themselves" (Village Boy, Pa/Ma),
+  Kido Clan sent after Shigehisa Inoue (Fat Man, "huh-pfff") and the spiritings away; Kikyo explains Christians /
+  Shimabara; Koishikawa Clinic (Clinic Assistant, Ronin-Like Man 1-3); Kanda: Sendai Canal, Kanda Myojin (Taira no
+  Masakado, Black-Robed Chancellor), Denzuin (Princess Sen); Ran'o's Shikigami Rasha. Captions: "Kozunu Manor—6 a.m.",
+  "Kozunu Manor—Great Hall", "Manor—Great Hall", "Nachi Falls", "Village Square—7 a.m.", "Before the Workshop", "Chapel",
+  "Hanazono Inari", "Kozunu Manor—3 a.m.", "Kikoku Village—4 p.m.", "Church Square", "Inside the Manor—5 p.m.",
+  "Naito-Shinjuku—7 p.m.", "Koishikawa—9 p.m.", "Koishikawa Clinic", "Sendai Canal—9 p.m.". Check rejects
+  "Kirishitan" (Avoid list) and wants "Kido Book" singular for 鬼道書.
   Session ak story: SC_S/121-123 Patrol raids Ryusenji (captions "Ryusenji Temple—5 a.m./6 a.m."), Yukei's stand,
   Pisel (Pucelle) fronts Mifuyu (gloss form "Merci (thank you), comrade."), Matsudaira disbands the Patrol and fields
   the Oni Corps (鬼兵隊, chant 尽忠報国 -> "Utmost loyalty, for the nation..."); Mikuriya and the Patrol turn; Fufusai =
@@ -147,7 +161,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b156 (no reviewer run in sessions x-ak): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b171 (no reviewer run in sessions x-al): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
