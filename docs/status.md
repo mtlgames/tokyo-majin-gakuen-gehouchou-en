@@ -2,13 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session aj: b124-b136 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114 done). Progress: `python -X utf8 tools/batches.py progress`
-  (28.6k / 109.9k units, 0 problems).
+- **Phase:** 6. Translate in progress (session ak: b137-b156 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-142 done). Progress: `python -X utf8 tools/batches.py
+  progress` (32.1k / 109.9k units, 0 problems).
+- **Next (session al):** `split --only SC_S/143/`, then 151, 152 ... (there is no SC_S/124/134/144; `ls script/scenes/SC_S`).
+  Session ak story: SC_S/121-123 Patrol raids Ryusenji (captions "Ryusenji Temple—5 a.m./6 a.m."), Yukei's stand,
+  Pisel (Pucelle) fronts Mifuyu (gloss form "Merci (thank you), comrade."), Matsudaira disbands the Patrol and fields
+  the Oni Corps (鬼兵隊, chant 尽忠報国 -> "Utmost loyalty, for the nation..."); Mikuriya and the Patrol turn; Fufusai =
+  Navy Magistrate Rintaro / Kaishu Katsu (Katsu Awa-no-kami-sama); Shogun Iemochi; Enku exorcises Kokujo-o (Jet-Black
+  Shadow; katakana speech rendered plain, stiff). SC_S/131-133: three months on; Ryu (xiandao, Hakka Fenglong clan,
+  pinyin lines "Ni hao!") and monkey Tanki; Kamui passes his sword to Kyogo and dies; Munetaka Yagyu (Crimson-Haired
+  Man) behind everything, Tokisuza turned to stone; Hirasaka; Shido = Zenon (spirit orb 霊珠), freed; Kozunu, Kikyo,
+  Kudo, Kazamatsuri side with the Ryusengumi; Munetaka waits at Mount Konron. SC_S/141-142 = Kido route start: fall
+  of the Kozunu house (Aging Man = Tenkai's father, 御屋形様 -> "Master", check enforces), mountain hut (Kikyo, Shady
+  Man bounty hunter, Young Woman in a Red Kimono, Monk Lying Down / Burly Monk = Yukei), Kikoku Village, Man on
+  Horseback (comic embezzling official). Captions: "Kozunu Manor(—Same Hour)", "Old Mountain Hut—2 a.m.", "Bamboo
+  Grove by the Hut", "Dark Path—An Hour Later", "Village Entrance", "Kikoku Village Square". Fix: `has_term` skips
+  勇ましい (Isami false positive), selftest assert added.
   Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ak):** `split --only SC_S/121/`, then 122, 123 ... (numeric order; `--only SC_S/31/` with the
-  slash does not take 311). Episode 11 end (SC_S/111-114, session aj): Yukei's senburi prank (Kyogo's numb-tongue
+- **Story notes, sessions aj and earlier** (`--only SC_S/31/` with the slash does not take 311). Episode 11 end (SC_S/111-114, session aj): Yukei's senburi prank (Kyogo's numb-tongue
   garble), Enku: shogunate sending new troops (Fufusai's tale), the Patrol and Ryusengumi may go; kitsune soba,
   caller shrine maidens vanishing (Inugami: 神和 -> "kannagi", 口寄せ巫女 -> "callers"; 外道憑き -> gedo possession,
   四ツ足 -> "four-legger"); Kyoka: soldiers in strange armor at Edo Castle; Katsuno leads to Todoroki Valley
@@ -134,7 +147,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b136 (no reviewer run in sessions x-aj): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b156 (no reviewer run in sessions x-ak): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is

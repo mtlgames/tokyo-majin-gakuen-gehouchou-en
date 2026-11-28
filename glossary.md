@@ -639,4 +639,16 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 妖しく光る眼 | Eerily Glowing Eyes |
 | 桔梗の声 | Kikyo's Voice |
 | {l}大柄{(}おおがら{)}な僧侶 | Burly Monk |
+| {l}門番{(}もんばん{)}の声 | Gatekeeper's Voice |
+| 門番の声 | Gatekeeper's Voice |
+| 村人・壱 | Villager 1 |
+| 村人・弐 | Villager 2 |
+| 村人・参 | Villager 3 |
+| 村人・四 | Villager 4 |
+| 村人の男たち | Village Men |
+| 九角の声 | Kozunu's Voice |
+| 見張りの声 | Lookout's Voice |
+| 忍び装束の若者 | Young Man in Ninja Garb |
+| 風祭の声 | Kazamatsuri's Voice |
+| 村人 | Villager |
 

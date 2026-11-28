@@ -3159,7 +3159,8 @@
   {
    "id": "SC_S/211/122/0",
    "jp": "【九角】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/211/122/1",
@@ -3169,7 +3170,8 @@
   {
    "id": "SC_S/211/123/0",
    "jp": "【九角】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/211/123/1",
@@ -3219,7 +3221,8 @@
   {
    "id": "SC_S/211/126/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/211/126/1",
@@ -3234,7 +3237,8 @@
   {
    "id": "SC_S/211/127/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/211/127/1",
@@ -3820,8 +3824,9 @@
   {
    "id": "SC_S/211/150/17",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg5159}{w30}{fi}鬼哭村広場{focw30}【九角】{r}・・・・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg5159}{w30}{fi}鬼哭村広場{focw30}【Kozunu】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg5159}{w30}{fi}Kikoku Village Square{focw30}【Kozunu】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Kikoku Village Square"
   },
   {
    "id": "SC_S/211/150/18",
@@ -4333,7 +4338,8 @@
   {
    "id": "SC_S/211/171/3",
    "jp": "{mo3}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{sbr0}{se01}{sbr1}{se19}{sbr2}{se18}{fy}{sbi0}{bk0}{w30}{mi3}{mu11}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{w30}{fi}鬼哭村広場{focw30}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そういえば―――、{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{sbr0}{se01}{sbr1}{se19}{sbr2}{se18}{fy}{sbi0}{bk0}{w30}{mi3}{mu11}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{w30}{fi}Kikoku Village Square{focw30}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そういえば―――、{w}{c}",
+   "tl_cap": "Kikoku Village Square"
   },
   {
    "id": "SC_S/211/171/4",
