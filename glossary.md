@@ -114,7 +114,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 龍泉寺 | Ryusenji Temple | | | |
 | 内藤新宿 | Naito-Shinjuku | | | |
 | 鬼哭村 | Kikoku Village | | | |
-| 新撰組 | Shinsengumi | | | |
+| 新撰組 | Shinsengumi | | 壬生の狼 -> "Wolves of Mibu"; 局中法度 -> the Articles of the Corps; 一番隊 -> First Unit; 局抜け -> desert(ing) the corps; 屯所 -> headquarters | |
+| 芹沢 / 鴨 | Serizawa / Kamo | | Kamo Serizawa, former Shinsengumi leader, ghost on the Sanjo riverbed (SC_S/62); 芹沢はん -> Serizawa-han | |
+| 近藤 / 勇 | Kondo / Isami | | Isami Kondo, Shinsengumi leader | |
+| 会津 | Aizu | | Matsudaira's domain; 京都守護職 -> Protector of Kyoto | |
+| 天然理心流 | Tennen Rishin-ryu | | Okita's sword style | |
+| 太郎坊 | Taro-bo | | tengu of Mount Atago (愛宕山) | |
 | 幕府 | shogunate | | | |
 | 久寿屋 | Kusuya | | soba shop, Naito-Shinjuku | |
 | 練兵館 | Renpeikan | | dojo, Sanbancho | |
@@ -143,7 +148,14 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 小塚原刑場 | Kozukappara execution ground / Kozukappara Grounds | | "Kozukappara Grounds" only in the 24-letter caption (SC_S/52/139/9) | |
 | 如月骨董品店 | Kisaragi Antiques | | the antique shop in Oji (SC_S/51); 如月 -> Kisaragi | |
 | 深川 | Fukagawa | | 深川御船蔵 -> Fukagawa Docks (caption) / the shogunate's boathouses (dialogue) | |
-| 江戸城 | Edo Castle | | | |
+| 江戸城 | Edo Castle | | built by Dokan Ota (太田道灌); 鬼門 / 裏鬼門 -> demon gate / back demon gate; 不忍池 Shinobazu Pond, 弁天島 Benten Island, 大川 Okawa River | |
+| 京都 | Kyoto | | 京 alone -> Kyoto too (not a check term: 京さん, 京梧) | |
+| 木屋町通り | Kiyamachi Street | | | |
+| 池田屋 | Ikedaya Inn | | 旅籠池田屋 | |
+| 祇園 | Gion | | 祇樹給孤独園 -> Gijukikkodoku-on; 島原 -> the Shimabara quarter | |
+| 三条河原 | Sanjo riverbed | | 三条大橋 -> Sanjo Bridge | |
+| 鞍馬寺 | Kurama Temple | | 毘沙門天 -> Bishamonten-sama | |
+| 東大寺 | Todaiji Temple | | 今昔物語 -> the Tales of Times Now Past | |
 | 堺 | Sakai | | port in Osaka (大坂 -> Osaka) | |
 | 日本橋 | Nihonbashi | | | |
 | 薩摩 / 長州 | Satsuma / Choshu | | 長州征伐 -> the Choshu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
@@ -408,4 +420,31 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 船乗り・弐 | Sailor 2 |
 | 雄慶の声 | Yukei's Voice |
 | 謎の兵 | Mysterious Soldier |
+| 船乗りの声 | Sailor's Voice |
+| 中年の男の声 | Middle-Aged Man's Voice |
+| 役人の男 | Official |
+| {l}浅黄色{(}あさぎいろ{)}の{l}羽織{(}はおり{)}の男・壱 | Man in a Pale Blue Haori 1 |
+| 浅黄色の羽織の男・弐 | Man in a Pale Blue Haori 2 |
+| 浅黄色の羽織の男・参 | Man in a Pale Blue Haori 3 |
+| {l}色褪{(}いろあ{)}せた着物の男 | Man in a Faded Kimono |
+| 野次馬の男・壱 | Onlooker 1 |
+| 野次馬の男・弐 | Onlooker 2 |
+| 色褪せた着物の男 | Man in a Faded Kimono |
+| 新撰組の男たち | Shinsengumi Men |
+| 新撰組の男・壱 | Shinsengumi Man 1 |
+| 新撰組の男・弐 | Shinsengumi Man 2 |
+| 涼やかな男 | Cool-Looking Man |
+| 酔っ払った男の声 | Drunk Man's Voice |
+| 遊女・壱 | Courtesan 1 |
+| {l}隻眼{(}せきがん{)}の男 | One-Eyed Man |
+| 隻眼の男 | One-Eyed Man |
+| 遊女・弐 | Courtesan 2 |
+| 遊女たち | Courtesans |
+| 威圧的な声 | Imposing Voice |
+| 羽織の男 | Man in a Haori |
+| 京都守護職・松平　容保 | Lord Katamori Matsudaira |
+| 岩の様な{l}体躯{(}たいく{)}の男 | Man Built Like a Boulder |
+| 岩の様な体躯の男 | Man Built Like a Boulder |
+| 芹沢　鴨 | Kamo Serizawa |
+| 日本刀を背負った男 | Man with a Sword on His Back |
 

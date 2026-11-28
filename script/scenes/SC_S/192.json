@@ -932,12 +932,14 @@
   {
    "id": "SC_S/192/30/0",
    "jp": "{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fz}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11000}【謎の兵】{r}グオォォォォ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fz}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11000}【Mysterious Soldier】{r}Gwoooooh...{w}{c}",
+   "tl": "Gwoooooh..."
   },
   {
    "id": "SC_S/192/30/1",
    "jp": "{fx}{esc120}【謎の兵】{r}グォ・・・グアァァァァ・・・。{w40}{c}",
-   "en": ""
+   "en": "{fx}{esc120}【Mysterious Soldier】{r}Gwoh... Gwaaaaah...{w40}{c}",
+   "tl": "Gwoh... Gwaaaaah..."
   },
   {
    "id": "SC_S/192/30/2",
@@ -2364,12 +2366,14 @@
   {
    "id": "SC_S/192/83/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}しっかし、驚いたわ。{r}わいの頬、張れる奴がおるとはな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Still, that was a shock. Didn't{r}think anybody could slap my face.{w}{c}",
+   "tl": "Still, that was a shock. / Didn't think anybody could slap my face."
   },
   {
    "id": "SC_S/192/83/5",
    "jp": "【們天丸】{r}今まで、わいの頬、張り飛ばしたんは、{r}お父と{l}太郎坊{(}たろうぼう{)}ぐらいやからな。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Only ones who ever slapped me{r}were my old man and Taro-bo.{w}{c}",
+   "tl": "Only ones who ever slapped me / were my old man and Taro-bo."
   },
   {
    "id": "SC_S/192/83/6",
@@ -2379,7 +2383,8 @@
   {
    "id": "SC_S/192/83/7",
    "jp": "【們天丸】{r}あァ、{l}愛宕山{(}あたごやま{)}のな―――って、{r}んな事はどうでもええねん。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Yeah, the one on Mount Atago—{r}ah, never mind that.{w}{c}",
+   "tl": "Yeah, the one on Mount Atago— / ah, never mind that."
   },
   {
    "id": "SC_S/192/83/8",
@@ -2394,7 +2399,8 @@
   {
    "id": "SC_S/192/84/1",
    "jp": "{sbr3}{se019}【們天丸】{r}おっと。{w}{c}",
-   "en": ""
+   "en": "{sbr3}{se019}【Montenmaru】{r}Whoops.{w}{c}",
+   "tl": "Whoops."
   },
   {
    "id": "SC_S/192/84/2",
@@ -2509,12 +2515,14 @@
   {
    "id": "SC_S/192/86/0",
    "jp": "【們天丸】{r}ええで。わいで良けりゃ、{r}相手になってやっても。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Sure thing. If I'll do,{r}I'll keep ya company.{w}{c}",
+   "tl": "Sure thing. If I'll do, / I'll keep ya company."
   },
   {
    "id": "SC_S/192/86/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}わはははははッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Wa ha ha ha ha ha!{w}{c}",
+   "tl": "Wa ha ha ha ha ha!"
   },
   {
    "id": "SC_S/192/86/2",
@@ -2524,7 +2532,8 @@
   {
    "id": "SC_S/192/87/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}ええやっちゃな、あんさん。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}You're a good guy, pal.{w}{c}",
+   "tl": "You're a good guy, pal."
   },
   {
    "id": "SC_S/192/87/1",
@@ -2534,7 +2543,8 @@
   {
    "id": "SC_S/192/88/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}あァ、頼むで。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Yeah, I'm countin' on ya.{w}{c}",
+   "tl": "Yeah, I'm countin' on ya."
   },
   {
    "id": "SC_S/192/88/1",
@@ -2544,7 +2554,8 @@
   {
    "id": "SC_S/192/89/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}はははッ、おもろいやっちゃ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Ha ha ha! What a funny guy.{w}{c}",
+   "tl": "Ha ha ha! What a funny guy."
   },
   {
    "id": "SC_S/192/89/1",
@@ -2574,7 +2585,8 @@
   {
    "id": "SC_S/192/92/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}まッ、わいは{r}どっちでも構へんがな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Well, I don't{r}mind either way.{w}{c}",
+   "tl": "Well, I don't / mind either way."
   },
   {
    "id": "SC_S/192/92/1",
@@ -2584,7 +2596,8 @@
   {
    "id": "SC_S/192/93/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}まッ、わいは{r}どっちでも構へんがな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Well, I don't{r}mind either way.{w}{c}",
+   "tl": "Well, I don't / mind either way."
   },
   {
    "id": "SC_S/192/93/1",
@@ -2594,7 +2607,8 @@
   {
    "id": "SC_S/192/94/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}まッ、わいは{r}どっちでも構へんがな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Well, I don't{r}mind either way.{w}{c}",
+   "tl": "Well, I don't / mind either way."
   },
   {
    "id": "SC_S/192/94/1",
@@ -2624,7 +2638,8 @@
   {
    "id": "SC_S/192/96/2",
    "jp": "【們天丸】{r}ふむふむ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Uh-huh, uh-huh.{w}{c}",
+   "tl": "Uh-huh, uh-huh."
   },
   {
    "id": "SC_S/192/96/3",
@@ -2634,7 +2649,8 @@
   {
    "id": "SC_S/192/97/0",
    "jp": "【們天丸】{r}何や、けち臭いのォ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}What, ain't you stingy.{w}{c}",
+   "tl": "What, ain't you stingy."
   },
   {
    "id": "SC_S/192/97/1",
@@ -2669,7 +2685,8 @@
   {
    "id": "SC_S/192/99/1",
    "jp": "【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/99/2",
@@ -2679,7 +2696,8 @@
   {
    "id": "SC_S/192/99/3",
    "jp": "【們天丸】{r}あァ、{l}愛宕山{(}あたごやま{)}のな―――って、{r}んな事はどうでもええねん。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Yeah, the one on Mount Atago—{r}ah, never mind that.{w}{c}",
+   "tl": "Yeah, the one on Mount Atago— / ah, never mind that."
   },
   {
    "id": "SC_S/192/99/4",
@@ -2855,7 +2873,8 @@
   {
    "id": "SC_S/192/103/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/103/1",
@@ -2865,7 +2884,8 @@
   {
    "id": "SC_S/192/104/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/104/1",
@@ -2900,7 +2920,8 @@
   {
    "id": "SC_S/192/107/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/107/1",
@@ -2940,7 +2961,8 @@
   {
    "id": "SC_S/192/110/2",
    "jp": "【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/110/3",
@@ -3115,7 +3137,8 @@
   {
    "id": "SC_S/192/120/3",
    "jp": "【們天丸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/120/4",
@@ -5338,7 +5361,8 @@
   {
    "id": "SC_S/192/178/16",
    "jp": "【新撰組の男・壱】{r}おッ、{l}沖田{(}おきた{)}さんッ！！{w}{c}",
-   "en": ""
+   "en": "【Shinsengumi Man 1】{r}O-Okita-san!!{w}{c}",
+   "tl": "O-Okita-san!!"
   },
   {
    "id": "SC_S/192/178/17",
@@ -5483,7 +5507,8 @@
   {
    "id": "SC_S/192/188/0",
    "jp": "【新撰組隊士・沖田　総司】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Shinsengumi's Soji Okita】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/188/1",
@@ -5553,7 +5578,8 @@
   {
    "id": "SC_S/192/188/14",
    "jp": "【新撰組隊士・沖田　総司】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Shinsengumi's Soji Okita】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/188/15",
@@ -5573,7 +5599,8 @@
   {
    "id": "SC_S/192/188/18",
    "jp": "【新撰組隊士・沖田　総司】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Shinsengumi's Soji Okita】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/192/188/19",
