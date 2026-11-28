@@ -122,6 +122,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 瓦版 | broadsheet | | | |
 | 岡っ引 | okappiki | | Yosuke's job | |
 | 長屋 | row house | | where Kyoka and Shido live | tenement |
+| 萩原屋 | Hagiwaraya | | Oyo's house in the Yoshiwara; caption "Hagiwaraya—9 p.m."; 大門 -> Great Gate; 遊女 -> courtesan | |
 | 小日向 | Kohinata | | in Koishikawa; caption "Kohinata—Inoue Mansion" | |
 | 切支丹屋敷 | Christian Mansion | | Inoue Masashige's prison for Christians (SC_S/32) | |
 | 奉行所 | magistrate's office | | 番所 -> guardhouse, 同心 -> constable | |
@@ -305,4 +306,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 留守居具足奉行・井上　重久 | Armory Magistrate Shigehisa Inoue |
 | {l}与助{(}よすけ{)} | Yosuke |
 | 黒衣の男 | Man in Black Robes |
+| {l}儚{(}はかな{)}げな遊女 | Frail Courtesan |
+| 儚げな遊女 | Frail Courtesan |
+| {l}文遣{(}ふみつか{)}いの若い男 | Young Letter Carrier |
+| 文遣いの若い男 | Young Letter Carrier |
 

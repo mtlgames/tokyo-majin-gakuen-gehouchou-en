@@ -2,16 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session y: b011-b019 merged; SC_S/11, 12, 13, 21, 22, 23 done, SC_S/31 to
-  seg 227). Progress: `python -X utf8 tools/batches.py progress` (89.7k / 1.63M JP chars incl. dedupe copies; 6108
+- **Phase:** 6. Translate in progress (session z: b020-b030 merged; SC_S/11-13, 21-23, 31-33 done, SC_S/41 to seg
+  15). Progress: `python -X utf8 tools/batches.py progress` (~125k / 1.63M JP chars incl. dedupe copies; 8.3k
   units translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session z):** b020, b021, b022 (rest of SC_S/31, already split in `work/tl/`), then `split --only SC_S/32/`,
-  33, 41, 42 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does not take 311).
-  Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45 rows per call stays under
-  the 4 KB output trim; tlview mangles nested ruby `《力《ちから》》`: `sed -n 'Np' work/tl/bNNN.tsv | cut -f5` shows the
-  raw row). ~8-9 batches fit one worker context. **Never run `split --help`**: it has no help, it splits everything
-  (session x did that once and deleted b005-b421 again).
+- **Next (session aa):** b031-b037 (rest of SC_S/41, already split in `work/tl/`; Oyo, Yoshiwara), then
+  `split --only SC_S/42/`, 43, 51, 52 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
+  slash does not take 311). Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45
+  rows per call stays under the 4 KB output trim). Session z fix: tlview used to drop every `《..》`, including
+  emphasis brackets (`《大蛇の呪い》`, `《妖氣》`, `《鬼》` vanished from the text); it now drops only furigana after a
+  kanji / `}` and `《・》` dots, so emphasis shows. ~10 batches fit one worker context. **Never run `split --help`**:
+  it has no help, it splits everything (session x did that once and deleted b005-b421 again).
+- **Session z terms:** bannerman (旗本), serpent's curse, Master (御屋形様, Kido Clan leader; b002/b005 lines fixed to
+  "our Master"), Commissioner of Christian Affairs (Inoue Chikugo-no-kami Masashige), Armory Magistrate Shigehisa
+  Inoue, Christian Mansion, Kohinata, magistrate's office / guardhouse / constable, Arson and Theft Patrol,
+  Hagiwaraya. Voices added: Mikazuchi, Shigehisa Inoue (baby talk, でぶ -> "huh-pfff"), Yosuke. Plates: Short-Haired
+  Young Woman (= Kosuzu), Young Helper, Sleeping Old Man, Man in Black (= Mikazuchi, SC_S/32), Man in Black Robes
+  (黒衣の男, SC_S/32 alt route), Guard 1/2, Kyogo's Voice, Grating Voice, Fat Man, Frail Courtesan (= Oyo), Young
+  Letter Carrier. Song lines keep `{sbi0}{bk2}{wNN}` codes after the ` / ` (SC_S/41/0/2-4).
 - **Session y fixes:** `batches.wrap()` ignores a translator ` / ` break when keeping it would cost an extra window
   (64 pages spilled to a continuation page because a forced half was > 36 letters); `batches.py render` re-renders
   every translated page after a wrap/render change (ran once). `units()` no longer batches lone `Ψ`/`σ` choice-marker
@@ -31,7 +39,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b019 (no reviewer run in sessions x, y): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b030 (no reviewer run in sessions x, y, z): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
