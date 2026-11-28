@@ -63,14 +63,14 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | クリス | Chris | | | |
 | 比良坂 | Hirasaka | | | |
 | 嵐王 | Ran'o | | | Rano |
-| 時諏佐 | Tokisuza | | | |
-| 杏花 | Kyoka | | | |
+| 時諏佐 / 百合 | Tokisuza / Yuri | | Yuri Tokisuza, Ryusenji's mistress, founds the Ryusengumi (SC_S/23) | |
+| 遠野 / 杏花 | Tono / Kyoka | | Kyoka Tono, broadsheet writer (Tales of Wonder) | |
 | 御厨 | Mikuriya | | | |
 | 円空 | Enku | | | |
 | 風々斎 | Fufusai | | | |
 | 武流 | Takeru | | | |
 | 花音 | Kanon | | | |
-| 犬神 | Inugami | | | |
+| 犬神 | Inugami | | the "Unshaven Man" of the Kusuya scene (SC_S/21), lives in the row house | |
 | 十郎太 | Jurota | | | |
 | お凛 | Orin | | | |
 | 柳生 / 宗祟 / 宗崇 | Yagyu / Munetaka | | Munetaka Yagyu (the game spells 宗祟 and 宗崇) | |
@@ -117,6 +117,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 練兵館 | Renpeikan | | dojo, Sanbancho | |
 | 臥龍館 | Garyukan | | dojo, Yotsuya-mitsuke (Hinokami) | |
 | 甲州街道 | Koshu Road | | | |
+| 小石川療養所 | Koishikawa Clinic | | caption "Koishikawa Clinic—Night"; 老先生 there = "the old doctor" | |
+| 宗慶寺 | Sokeiji Temple | | with the Gokurakusui (極楽水) spring | |
 | 瓦版 | broadsheet | | | |
 | 岡っ引 | okappiki | | Yosuke's job | |
 | 長屋 | row house | | where Kyoka and Shido live | tenement |
@@ -126,6 +128,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 |---|---|---|---|---|
 | 鬼道衆 | Kido Clan | | | |
 | 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
+| 公儀隠密 | shogunate secret agents | | what Tokisuza calls the Ryusengumi | |
+| 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
+| 祈祷衆 | Weirdo Clan | | Kyogo's mangling of 鬼道衆 (SC_S/31) | |
 | 外法 | Gehou | | the forbidden arts; title 外法帖 = Gehouchou | |
 | 式神 | shikigami | | | |
 | 方陣 | formation | | | |
@@ -257,4 +262,22 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}大柄{(}おおがら{)}な{l}僧侶{(}そうりょ{)} | Burly Monk |
 | 大柄な僧侶 | Burly Monk |
 | 鬼 | Oni |
+| 代理の医者 | Stand-in Doctor |
+| 若い女の声 | Young Woman's Voice |
+| 少年の声 | Boy's Voice |
+| 別の少年の声 | Another Boy's Voice |
+| 少年たち | Boys |
+| 病人・壱 | Patient 1 |
+| 病人・弐 | Patient 2 |
+| 大蛇 | Giant Serpent |
+| 京梧・雄慶 | Kyogo and Yukei |
+| {l}妖艶{(}ようえん{)}な女の声 | Alluring Woman's Voice |
+| 妖艶な女 | Alluring Woman |
+| 切れ長の目の女 | Almond-Eyed Woman |
+| 町人の男・壱 | Townsman 1 |
+| 町人の男・弐 | Townsman 2 |
+| 町人の女 | Townswoman |
+| 町人・壱 | Townsfolk 1 |
+| 町人・弐 | Townsfolk 2 |
+| 町人・参 | Townsfolk 3 |
 
