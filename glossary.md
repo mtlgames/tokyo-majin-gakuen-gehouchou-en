@@ -813,4 +813,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}勘定奉行勝手方{(}かんじょうぶぎょうかってがた{)}・{l}倉前{(}くらまえ{)}　{l}佐衛門{(}さえもん{)} | Finance Magistrate Saemon Kuramae |
 | 勘定奉行勝手方・倉前　佐衛門 | Finance Magistrate Saemon Kuramae |
 | 呉服問屋・備前屋　彦三郎 | Draper Hikosaburo of Bizenya |
+| お政の声 | Omasa's Voice |
+| {l}端正{(}たんせい{)}な{l}顔立{(}かおだ{)}ちの少年 | Fine-Featured Boy |
+| 端正な顔立ちの少年 | Fine-Featured Boy |
 
