@@ -559,4 +559,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | ほのかの声 | Honoka's Voice |
 | 長屋の子供 | Row House Child |
 | 長屋のおばさん | Row House Woman |
+| 義手の男 | Man with an Artificial Arm |
 

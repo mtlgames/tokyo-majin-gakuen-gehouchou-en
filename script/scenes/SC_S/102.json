@@ -17,113 +17,135 @@
   {
    "id": "SC_S/102/2/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}大丈夫か？{r}{pr03}、蓬莱寺―――。{w}{c}",
-   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}大丈夫か？{r}{pr03}、蓬莱寺―――。{w}{c}",
-   "tl_cap": "A Room in Vlad's Mansion"
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Are you all right?{r}{pr03}, Horaiji—{w}{c}",
+   "tl_cap": "A Room in Vlad's Mansion",
+   "tl": "Are you all right? / {pr03}, Horaiji—"
   },
   {
    "id": "SC_S/102/2/1",
    "jp": "【京梧】{r}お前ら・・・。{r}よくここがわかったな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You guys...{r}How'd you know we were here?{w}{c}",
+   "tl": "You guys... / How'd you know we were here?"
   },
   {
    "id": "SC_S/102/2/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}茶屋のお花ちゃんに聞いて{r}急いで来たんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}We asked Ohana-chan at the teahouse{r}and came running!{w}{c}",
+   "tl": "We asked Ohana-chan at the teahouse / and came running!"
   },
   {
    "id": "SC_S/102/2/3",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}場所はよくわかんなかったけど、{r}近くまで来たら藍が―――{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}We didn't really know where it was,{r}but once we got close, Aoi—{w}{c}",
+   "tl": "We didn't really know where it was, / but once we got close, Aoi—"
   },
   {
    "id": "SC_S/102/2/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}えェ、何かとても{r}嫌な感じがして・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Yes, I had a really{r}bad feeling...{w}{c}",
+   "tl": "Yes, I had a really / bad feeling..."
   },
   {
    "id": "SC_S/102/2/5",
    "jp": "【美里】{r}それで急いで来たの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}So we hurried here.{w}{c}",
+   "tl": "So we hurried here."
   },
   {
    "id": "SC_S/102/2/6",
    "jp": "【雄慶】{r}しかし、この者たちは{r}一体、何なのだ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}But what in the world{r}are these creatures?{w}{c}",
+   "tl": "But what in the world / are these creatures?"
   },
   {
    "id": "SC_S/102/2/7",
    "jp": "【京梧】{r}正直なとこ、俺もよくは{r}わからねェんだが―――{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Truth is, I don't really{r}know either—{w}{c}",
+   "tl": "Truth is, I don't really / know either—"
   },
   {
    "id": "SC_S/102/2/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【サマエル】{r}ああ、ヴラド様ッ・・・。{r}こ、こんな事って・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【Samael】{r}Ah, Vlad-sama...{r}H-How can this be...{w}{c}",
+   "tl": "Ah, Vlad-sama... / H-How can this be..."
   },
   {
    "id": "SC_S/102/2/9",
    "jp": "【サマエル】{r}永遠の命を{r}約束してくださいましたのに！！{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}You promised us{r}eternal life!!{w}{c}",
+   "tl": "You promised us / eternal life!!"
   },
   {
    "id": "SC_S/102/2/10",
    "jp": "【ケムエル】{r}痛いです、痛いですう。{w}{c}",
-   "en": ""
+   "en": "【Kemuel】{r}It hurts, it hurrrts~{w}{c}",
+   "tl": "It hurts, it hurrrts~"
   },
   {
    "id": "SC_S/102/2/11",
    "jp": "【サマエル】{r}不老にして不死身の身体―――、{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}A body that neither ages nor dies—{w}{c}",
+   "tl": "A body that neither ages nor dies—"
   },
   {
    "id": "SC_S/102/2/12",
    "jp": "【サマエル】{r}美しいまま、損なわれる事のない身体を{r}約束してくださいましたからこそ、{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}it was because you promised us{r}bodies{w}{c}【Samael】{r}that stay beautiful and never decay{w}{c}",
+   "tl": "it was because you promised us bodies / that stay beautiful and never decay"
   },
   {
    "id": "SC_S/102/2/13",
    "jp": "【サマエル】{r}私たちはあなたの{r}{l}下僕{(}しもべ{)}となりましたものを・・・。{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}that we became{r}your servants...{w}{c}",
+   "tl": "that we became / your servants..."
   },
   {
    "id": "SC_S/102/2/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11300}【ケムエル】{r}身体が、{r}身体がくずれちゃいますう！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11300}【Kemuel】{r}My body,{r}my body's crumbling awaaay!!{w}{c}",
+   "tl": "My body, / my body's crumbling awaaay!!"
   },
   {
    "id": "SC_S/102/2/15",
    "jp": "【ケムエル】{r}私たちは真なる{l}夜魔族{(}ミディアン{)}では{r}なかったんですかあ～！？{w}{c}",
-   "en": ""
+   "en": "【Kemuel】{r}Weren't we true Midian{r}after alllll~!?{w}{c}",
+   "tl": "Weren't we true Midian / after alllll~!?"
   },
   {
    "id": "SC_S/102/2/16",
    "jp": "【美里】{r}夜魔族・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Midian...?{w}{c}",
+   "tl": "Midian...?"
   },
   {
    "id": "SC_S/102/2/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【サマエル】{r}くッ・・・、{r}私たちは{l}騙{(}だま{)}されていたのですね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【Samael】{r}Ngh...{r}So we were deceived.{w}{c}",
+   "tl": "Ngh... / So we were deceived."
   },
   {
    "id": "SC_S/102/2/18",
    "jp": "【サマエル】{r}ミカエルの聖なる氣を使って、{r}いつか我らを真なる夜魔族にと―――{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}He said that one day, with Michael's{r}holy ki,{w}{c}【Samael】{r}he would make us true Midian—{w}{c}",
+   "tl": "He said that one day, with Michael's holy ki, / he would make us true Midian—"
   },
   {
    "id": "SC_S/102/2/19",
    "jp": "【サマエル】{r}そうおっしゃったのにッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}That is what he told us...{w}{c}",
+   "tl": "That is what he told us..."
   },
   {
    "id": "SC_S/102/2/20",
    "jp": "【サマエル】{r}今ごろ、あの{l}化{(}・{)}{l}け{(}・{)}{l}物{(}・{)}は、{r}ひとりで―――{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}By now, that monster{r}is alone with her—{w}{c}",
+   "tl": "By now, that monster / is alone with her—"
   },
   {
    "id": "SC_S/102/2/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa30626}【サマエル】{r}あうッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa30626}【Samael】{r}Agh—{w}{c}",
+   "tl": "Agh—"
   },
   {
    "id": "SC_S/102/2/22",
@@ -134,7 +156,8 @@
   {
    "id": "SC_S/102/2/23",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch11300}【ケムエル】{r}痛い、痛いのは嫌ですう。{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch11300}【Kemuel】{r}It hurts, I hate it when it hurrrts~{w}{c}",
+   "tl": "It hurts, I hate it when it hurrrts~"
   },
   {
    "id": "SC_S/102/2/24",
@@ -151,7 +174,8 @@
   {
    "id": "SC_S/102/2/26",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}彼女たちは、そのヴラドという人に{r}利用されていただけなのかも・・・。{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Perhaps they were only being used{r}by that man called Vlad...{w}{c}",
+   "tl": "Perhaps they were only being used / by that man called Vlad..."
   },
   {
    "id": "SC_S/102/2/27",
@@ -168,7 +192,8 @@
   {
    "id": "SC_S/102/2/29",
    "jp": "【美里】{r}せめて、彼女たちの魂が救われるように{r}祈ってあげましょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Shall we at least pray{r}that their souls may be saved?{w}{c}",
+   "tl": "Shall we at least pray / that their souls may be saved?"
   },
   {
    "id": "SC_S/102/2/30",
@@ -184,7 +209,8 @@
   {
    "id": "SC_S/102/3/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too.{w}{c}",
+   "tl": "Surely the Lord will / forgive them too."
   },
   {
    "id": "SC_S/102/3/2",
@@ -206,12 +232,14 @@
   {
    "id": "SC_S/102/4/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "Surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/4/2",
    "jp": "【美里】{r}私はそう信じているわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe.{w}{c}",
+   "tl": "That is what I believe."
   },
   {
    "id": "SC_S/102/4/3",
@@ -227,12 +255,14 @@
   {
    "id": "SC_S/102/5/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "Surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/5/2",
    "jp": "【美里】{r}私はそう信じているわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe.{w}{c}",
+   "tl": "That is what I believe."
   },
   {
    "id": "SC_S/102/5/3",
@@ -248,7 +278,8 @@
   {
    "id": "SC_S/102/6/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too.{w}{c}",
+   "tl": "Surely the Lord will / forgive them too."
   },
   {
    "id": "SC_S/102/6/2",
@@ -264,17 +295,20 @@
   {
    "id": "SC_S/102/7/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/7/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/7/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/7/3",
@@ -284,17 +318,20 @@
   {
    "id": "SC_S/102/8/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/8/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/8/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/8/3",
@@ -304,17 +341,20 @@
   {
    "id": "SC_S/102/9/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/9/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/9/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/9/3",
@@ -346,27 +386,32 @@
   {
    "id": "SC_S/102/12/0",
    "jp": "{sbr0}{se006}{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}そうだね・・・。{r}何か、可哀想だったもんね。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se006}{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}Yeah...{r}I kinda felt sorry for them.{w}{c}",
+   "tl": "Yeah... / I kinda felt sorry for them."
   },
   {
    "id": "SC_S/102/12/1",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}そうだッ、{r}あの{l}娘{(}コ{)}たちがいってたのって―――{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Oh, right!{r}What those girls were saying—{w}{c}",
+   "tl": "Oh, right! / What those girls were saying—"
   },
   {
    "id": "SC_S/102/12/2",
    "jp": "【小鈴】{r}《儀式》とか《ミカエル》とかって、{r}何の事？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}\"The ritual,\" \"Michael\"...{r}what's that all about?{w}{c}",
+   "tl": "\"The ritual,\" \"Michael\"... / what's that all about?"
   },
   {
    "id": "SC_S/102/12/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}《儀式》とかいうのは{r}何の事かわからねェ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}\"The ritual,\" I got no idea{r}what that's about...{w}{c}",
+   "tl": "\"The ritual,\" I got no idea / what that's about..."
   },
   {
    "id": "SC_S/102/12/4",
    "jp": "【京梧】{r}けど、ミカエルってのは―――{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But Michael—{w}{c}",
+   "tl": "But Michael—"
   },
   {
    "id": "SC_S/102/12/5",
@@ -431,27 +476,32 @@
   {
    "id": "SC_S/102/12/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【京梧】{r}あの野郎、まさかッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyogo】{r}Don't tell me that bastard...{w}{c}",
+   "tl": "Don't tell me that bastard..."
   },
   {
    "id": "SC_S/102/12/16",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}{pr01}、地下の礼拝堂だッ。{r}あの{l}娘{(}こ{)}が危ねェッ！！{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}{pr01}, the underground{r}chapel! That girl's in danger!!{w}{c}",
+   "tl": "{pr01}, the underground chapel! / That girl's in danger!!"
   },
   {
    "id": "SC_S/102/12/17",
    "jp": "【京梧】{r}行こうぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's go!!{w}{c}",
+   "tl": "Let's go!!"
   },
   {
    "id": "SC_S/102/12/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【雄慶】{r}おい、蓬莱寺ッ―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yukei】{r}Hey, Horaiji—{w}{c}",
+   "tl": "Hey, Horaiji—"
   },
   {
    "id": "SC_S/102/12/19",
    "jp": "【雄慶】{r}とにかく、俺たちも行くぞ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Anyhow, we are going too.{w}{c}",
+   "tl": "Anyhow, we are going too."
   },
   {
    "id": "SC_S/102/12/20",
@@ -467,28 +517,33 @@
   {
    "id": "SC_S/102/13/0",
    "jp": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}ヴラド邸廊下{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}そうか、では―――この屋敷に{r}いるそのヴラドという男、{w}{c}",
-   "en": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}Vlad's Mansion—Hallway{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}そうか、では―――この屋敷に{r}いるそのヴラドという男、{w}{c}",
-   "tl_cap": "Vlad's Mansion—Hallway"
+   "en": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}Vlad's Mansion—Hallway{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}I see, then—that man named Vlad{r}who is in this mansion{w}{c}",
+   "tl_cap": "Vlad's Mansion—Hallway",
+   "tl": "I see, then—that man named Vlad / who is in this mansion"
   },
   {
    "id": "SC_S/102/13/1",
    "jp": "【雄慶】{r}そのほのかという少女を―――ッ、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}means to do that to the girl,{r}Honoka—{w}{c}",
+   "tl": "means to do that to the girl, / Honoka—"
   },
   {
    "id": "SC_S/102/13/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00401}【小鈴】{r}許せないッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00401}【Kosuzu】{r}I won't forgive him!!{w}{c}",
+   "tl": "I won't forgive him!!"
   },
   {
    "id": "SC_S/102/13/3",
    "jp": "【小鈴】{r}一生懸命、神様を信仰してる{r}女の子をだますなんて！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Tricking a girl who believes{r}in God with all her heart!!{w}{c}",
+   "tl": "Tricking a girl who believes / in God with all her heart!!"
   },
   {
    "id": "SC_S/102/13/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}急ぎましょう！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Let's hurry!!{w}{c}",
+   "tl": "Let's hurry!!"
   },
   {
    "id": "SC_S/102/13/5",
@@ -498,18 +553,21 @@
   {
    "id": "SC_S/102/14/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}みんな―――大丈夫か？{w}{c}",
-   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}みんな―――大丈夫か？{w}{c}",
-   "tl_cap": "A Room in Vlad's Mansion"
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Everyone—are you all right?{w}{c}",
+   "tl_cap": "A Room in Vlad's Mansion",
+   "tl": "Everyone—are you all right?"
   },
   {
    "id": "SC_S/102/14/1",
    "jp": "【京梧】{r}あァ、何とかな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, somehow.{w}{c}",
+   "tl": "Yeah, somehow."
   },
   {
    "id": "SC_S/102/14/2",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}しかし、この者たちは{r}一体、何なのだ？{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}But what in the world{r}are these creatures?{w}{c}",
+   "tl": "But what in the world / are these creatures?"
   },
   {
    "id": "SC_S/102/14/3",
@@ -520,72 +578,86 @@
   {
    "id": "SC_S/102/14/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【サマエル】{r}ああ、ヴラド様ッ・・・。{r}こ、こんな事って・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【Samael】{r}Ah, Vlad-sama...{r}H-How can this be...{w}{c}",
+   "tl": "Ah, Vlad-sama... / H-How can this be..."
   },
   {
    "id": "SC_S/102/14/5",
    "jp": "【サマエル】{r}永遠の命を{r}約束してくださいましたのに！！{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}You promised us{r}eternal life!!{w}{c}",
+   "tl": "You promised us / eternal life!!"
   },
   {
    "id": "SC_S/102/14/6",
    "jp": "【ケムエル】{r}痛いです、痛いですう。{w}{c}",
-   "en": ""
+   "en": "【Kemuel】{r}It hurts, it hurrrts~{w}{c}",
+   "tl": "It hurts, it hurrrts~"
   },
   {
    "id": "SC_S/102/14/7",
    "jp": "【サマエル】{r}不老にして不死身の身体―――、{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}A body that neither ages nor dies—{w}{c}",
+   "tl": "A body that neither ages nor dies—"
   },
   {
    "id": "SC_S/102/14/8",
    "jp": "【サマエル】{r}美しいまま、損なわれる事のない身体を{r}約束してくださいましたからこそ、{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}it was because you promised us{r}bodies{w}{c}【Samael】{r}that stay beautiful and never decay{w}{c}",
+   "tl": "it was because you promised us bodies / that stay beautiful and never decay"
   },
   {
    "id": "SC_S/102/14/9",
    "jp": "【サマエル】{r}私たちはあなたの{r}{l}下僕{(}しもべ{)}となりましたものを・・・。{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}that we became{r}your servants...{w}{c}",
+   "tl": "that we became / your servants..."
   },
   {
    "id": "SC_S/102/14/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11300}【ケムエル】{r}身体が、{r}身体がくずれちゃいますう！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch11300}【Kemuel】{r}My body,{r}my body's crumbling awaaay!!{w}{c}",
+   "tl": "My body, / my body's crumbling awaaay!!"
   },
   {
    "id": "SC_S/102/14/11",
    "jp": "【ケムエル】{r}私たちは真なる{l}夜魔族{(}ミディアン{)}では{r}なかったんですかあ～！？{w}{c}",
-   "en": ""
+   "en": "【Kemuel】{r}Weren't we true Midian{r}after alllll~!?{w}{c}",
+   "tl": "Weren't we true Midian / after alllll~!?"
   },
   {
    "id": "SC_S/102/14/12",
    "jp": "【美里】{r}夜魔族・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Midian...?{w}{c}",
+   "tl": "Midian...?"
   },
   {
    "id": "SC_S/102/14/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【サマエル】{r}くッ・・・、{r}私たちは{l}騙{(}だま{)}されていたのですね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch06300}【Samael】{r}Ngh...{r}So we were deceived.{w}{c}",
+   "tl": "Ngh... / So we were deceived."
   },
   {
    "id": "SC_S/102/14/14",
    "jp": "【サマエル】{r}ミカエルの聖なる氣を使って、{r}いつか我らを真なる夜魔族にと―――{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}He said that one day, with Michael's{r}holy ki,{w}{c}【Samael】{r}he would make us true Midian—{w}{c}",
+   "tl": "He said that one day, with Michael's holy ki, / he would make us true Midian—"
   },
   {
    "id": "SC_S/102/14/15",
    "jp": "【サマエル】{r}そうおっしゃったのにッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}That is what he told us...{w}{c}",
+   "tl": "That is what he told us..."
   },
   {
    "id": "SC_S/102/14/16",
    "jp": "【サマエル】{r}今ごろ、あの{l}化{(}・{)}{l}け{(}・{)}{l}物{(}・{)}は、{r}ひとりで―――{w}{c}",
-   "en": ""
+   "en": "【Samael】{r}By now, that monster{r}is alone with her—{w}{c}",
+   "tl": "By now, that monster / is alone with her—"
   },
   {
    "id": "SC_S/102/14/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa30626}【サマエル】{r}あうッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa30626}【Samael】{r}Agh—{w}{c}",
+   "tl": "Agh—"
   },
   {
    "id": "SC_S/102/14/18",
@@ -596,7 +668,8 @@
   {
    "id": "SC_S/102/14/19",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch11300}【ケムエル】{r}痛い、痛いのは嫌ですう。{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch11300}【Kemuel】{r}It hurts, I hate it when it hurrrts~{w}{c}",
+   "tl": "It hurts, I hate it when it hurrrts~"
   },
   {
    "id": "SC_S/102/14/20",
@@ -613,7 +686,8 @@
   {
    "id": "SC_S/102/14/22",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}彼女たちは、あのヴラドという人に{r}利用されていただけなのかも・・・。{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Perhaps they were only being used{r}by that man called Vlad...{w}{c}",
+   "tl": "Perhaps they were only being used / by that man called Vlad..."
   },
   {
    "id": "SC_S/102/14/23",
@@ -630,7 +704,8 @@
   {
    "id": "SC_S/102/14/25",
    "jp": "【美里】{r}せめて、彼女たちの魂が救われるように{r}祈ってあげましょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Shall we at least pray{r}that their souls may be saved?{w}{c}",
+   "tl": "Shall we at least pray / that their souls may be saved?"
   },
   {
    "id": "SC_S/102/14/26",
@@ -646,7 +721,8 @@
   {
    "id": "SC_S/102/15/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too.{w}{c}",
+   "tl": "Surely the Lord will / forgive them too."
   },
   {
    "id": "SC_S/102/15/2",
@@ -668,12 +744,14 @@
   {
    "id": "SC_S/102/16/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "Surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/16/2",
    "jp": "【美里】{r}私はそう信じているわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe.{w}{c}",
+   "tl": "That is what I believe."
   },
   {
    "id": "SC_S/102/16/3",
@@ -689,12 +767,14 @@
   {
    "id": "SC_S/102/17/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "Surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/17/2",
    "jp": "【美里】{r}私はそう信じているわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe.{w}{c}",
+   "tl": "That is what I believe."
   },
   {
    "id": "SC_S/102/17/3",
@@ -710,7 +790,8 @@
   {
    "id": "SC_S/102/18/1",
    "jp": "【美里】{r}主はきっと、彼女たちの事も{r}御許しになってくれるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Surely the Lord will{r}forgive them too.{w}{c}",
+   "tl": "Surely the Lord will / forgive them too."
   },
   {
    "id": "SC_S/102/18/2",
@@ -726,17 +807,20 @@
   {
    "id": "SC_S/102/19/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/19/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/19/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/19/3",
@@ -746,17 +830,20 @@
   {
    "id": "SC_S/102/20/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/20/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/20/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/20/3",
@@ -766,17 +853,20 @@
   {
    "id": "SC_S/102/21/0",
    "jp": "【美里】{r}私は彼女たちの事を{r}何も知らないかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I may not know anything{r}about them...{w}{c}",
+   "tl": "I may not know anything / about them..."
   },
   {
    "id": "SC_S/102/21/1",
    "jp": "【美里】{r}でも主はきっと、彼女たちの事も{r}御許しになってくれる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But surely the Lord will{r}forgive them too...{w}{c}",
+   "tl": "But surely the Lord will / forgive them too..."
   },
   {
    "id": "SC_S/102/21/2",
    "jp": "【美里】{r}私はそう信じているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That is what I believe...{w}{c}",
+   "tl": "That is what I believe..."
   },
   {
    "id": "SC_S/102/21/3",
@@ -808,32 +898,38 @@
   {
    "id": "SC_S/102/24/0",
    "jp": "{sbr0}{se006}{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}そうだね・・・。{r}何か、可哀想だったもんね。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se006}{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}Yeah...{r}I kinda felt sorry for them.{w}{c}",
+   "tl": "Yeah... / I kinda felt sorry for them."
   },
   {
    "id": "SC_S/102/24/1",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}そうだッ、{r}あの{l}娘{(}コ{)}たちがいってたのって、{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Oh, right!{r}What those girls were saying,{w}{c}",
+   "tl": "Oh, right! / What those girls were saying,"
   },
   {
    "id": "SC_S/102/24/2",
    "jp": "【小鈴】{r}ほのかチャンの事だよね！？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}they meant Honoka-chan, right!?{w}{c}",
+   "tl": "they meant Honoka-chan, right!?"
   },
   {
    "id": "SC_S/102/24/3",
    "jp": "【美里】{r}そうだわ、《儀式》というのは{r}何の事なのかしら・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's right. And what could \"the{r}ritual\" be, I wonder...{w}{c}",
+   "tl": "That's right. And what could \"the ritual\" / be, I wonder..."
   },
   {
    "id": "SC_S/102/24/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}わからねェ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}No idea...{w}{c}",
+   "tl": "No idea..."
   },
   {
    "id": "SC_S/102/24/5",
    "jp": "【京梧】{r}けど、確か―――{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But if I remember right—{w}{c}",
+   "tl": "But if I remember right—"
   },
   {
    "id": "SC_S/102/24/6",
@@ -892,27 +988,32 @@
   {
    "id": "SC_S/102/24/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【京梧】{r}あの野郎、まさかッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyogo】{r}Don't tell me that bastard...{w}{c}",
+   "tl": "Don't tell me that bastard..."
   },
   {
    "id": "SC_S/102/24/16",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}{pr01}、地下の礼拝堂だッ。{r}あの{l}娘{(}こ{)}が危ねェッ！！{w}{c}",
-   "en": ""
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}{pr01}, the underground{r}chapel! That girl's in danger!!{w}{c}",
+   "tl": "{pr01}, the underground chapel! / That girl's in danger!!"
   },
   {
    "id": "SC_S/102/24/17",
    "jp": "【京梧】{r}行こうぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's go!!{w}{c}",
+   "tl": "Let's go!!"
   },
   {
    "id": "SC_S/102/24/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【雄慶】{r}待て、蓬莱寺ッ―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yukei】{r}Wait, Horaiji—{w}{c}",
+   "tl": "Wait, Horaiji—"
   },
   {
    "id": "SC_S/102/24/19",
    "jp": "【雄慶】{r}とにかく、俺たちも行くぞ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Anyhow, we are going too.{w}{c}",
+   "tl": "Anyhow, we are going too."
   },
   {
    "id": "SC_S/102/24/20",
@@ -928,38 +1029,45 @@
   {
    "id": "SC_S/102/25/0",
    "jp": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}地下礼拝堂{focw30}【雄慶】{r}ここが、その礼拝堂か。{w}{c}",
-   "en": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}Underground Chapel{focw30}【雄慶】{r}ここが、その礼拝堂か。{w}{c}",
-   "tl_cap": "Underground Chapel"
+   "en": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}Underground Chapel{focw30}【Yukei】{r}So this is that chapel.{w}{c}",
+   "tl_cap": "Underground Chapel",
+   "tl": "So this is that chapel."
   },
   {
    "id": "SC_S/102/25/1",
    "jp": "{mi3}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch03600}{xa30539}【ヴラド】{r}{l}ブナ・セアラ{(}こ　ん　ば　ん　は{)}―――。{r}よくぞいらした、龍閃組の諸君！！{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch03600}{xa30539}【Vlad】{r}Buna seara—good evening—. Welcome,{r}gentlemen of the Ryusengumi!!{w}{c}",
+   "tl": "Buna seara—good evening—. / Welcome, gentlemen of the Ryusengumi!!"
   },
   {
    "id": "SC_S/102/25/2",
    "jp": "【京梧】{r}何ッ！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What!?{w}{c}",
+   "tl": "What!?"
   },
   {
    "id": "SC_S/102/25/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03602}【ヴラド】{r}私の可愛いメイドたちを退けて{r}ここまでやって来るとは・・・{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03602}【Vlad】{r}To drive off my lovely maids{r}and come all the way here...{w}{c}",
+   "tl": "To drive off my lovely maids / and come all the way here..."
   },
   {
    "id": "SC_S/102/25/4",
    "jp": "【ヴラド】{r}なるほど確かに、{r}ニンゲンにしてはやるようですね。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}I see that indeed,{r}for Humans, you do well.{w}{c}",
+   "tl": "I see that indeed, / for Humans, you do well."
   },
   {
    "id": "SC_S/102/25/5",
    "jp": "{xa30430}【男の声】{r}だからいったじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{xa30430}【Man's Voice】{r}Didn't I tell ya?{w}{c}",
+   "tl": "Didn't I tell ya?"
   },
   {
    "id": "SC_S/102/25/6",
    "jp": "【男の声】{r}何しろ、この俺が直々に{r}相手をしてやるぐらいだからな―――。{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}After all, they're good enough that{r}I'm takin' 'em on myself—{w}{c}",
+   "tl": "After all, they're good enough that / I'm takin' 'em on myself—"
   },
   {
    "id": "SC_S/102/25/7",
@@ -970,32 +1078,38 @@
   {
    "id": "SC_S/102/25/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}だ、誰ッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Wh-Who's there!?{w}{c}",
+   "tl": "Wh-Who's there!?"
   },
   {
    "id": "SC_S/102/25/9",
    "jp": "【男の声】{r}ふッ・・・{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}Heh...{w}{c}",
+   "tl": "Heh..."
   },
   {
    "id": "SC_S/102/25/10",
    "jp": "{xa30435}【男の声】{r}あーッはッはッはッ！！{w}{c}",
-   "en": ""
+   "en": "{xa30435}【Man's Voice】{r}Ahh ha ha ha!!{w}{c}",
+   "tl": "Ahh ha ha ha!!"
   },
   {
    "id": "SC_S/102/25/11",
    "jp": "{mo3}{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{w20}{mi0}{mu12}{ef13x+000y+000w+000h+000s3ci4}{ch02800}{xa30442}【義手の男】{r}俺の名は、{r}鬼道衆が一人、{l}火邑{(}ほむら{)}―――{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{w20}{mi0}{mu12}{ef13x+000y+000w+000h+000s3ci4}{ch02800}{xa30442}【Man with an Artificial Arm】{r}My name is Homura,{r}one of the Kido Clan—{w}{c}",
+   "tl": "My name is Homura, / one of the Kido Clan—"
   },
   {
    "id": "SC_S/102/25/12",
    "jp": "【火邑】{r}てめェらを地獄の業火で{r}焼き尽くす者の名よ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}the name of the one who'll burn you{r}all to ash in the fires of hell.{w}{c}",
+   "tl": "the name of the one who'll burn you all / to ash in the fires of hell."
   },
   {
    "id": "SC_S/102/25/13",
    "jp": "【火邑】{r}しっかり頭に叩きこんどきなッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Pound it into your skulls good!{w}{c}",
+   "tl": "Pound it into your skulls good!"
   },
   {
    "id": "SC_S/102/25/14",
@@ -1006,32 +1120,38 @@
   {
    "id": "SC_S/102/25/15",
    "jp": "【京梧】{r}てめェらが{r}裏で糸を引いてやがったのかッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you were the ones{r}pullin' the strings!{w}{c}",
+   "tl": "So you were the ones / pullin' the strings!"
   },
   {
    "id": "SC_S/102/25/16",
    "jp": "【京梧】{r}ほのかを使って{r}一体、何をする気だッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What are you plannin' to do{r}with Honoka!!{w}{c}",
+   "tl": "What are you plannin' to do / with Honoka!!"
   },
   {
    "id": "SC_S/102/25/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}人聞きの悪い事いうんじゃねェよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Don't go sayin' things that make me{r}look bad.{w}{c}",
+   "tl": "Don't go sayin' things that make me look bad."
   },
   {
    "id": "SC_S/102/25/18",
    "jp": "【火邑】{r}俺様はここで、てめェらが{r}罠に掛かるのを待ってただけだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I was just waitin' here{r}for you lot to fall into the trap.{w}{c}",
+   "tl": "I was just waitin' here / for you lot to fall into the trap."
   },
   {
    "id": "SC_S/102/25/19",
    "jp": "【火邑】{r}その他の事は、このヴラドと、{r}こいつの仲間がやった事よ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Everything else was done by Vlad{r}here and his buddies.{w}{c}",
+   "tl": "Everything else was done by Vlad here / and his buddies."
   },
   {
    "id": "SC_S/102/25/20",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}ま、信じる信じないは{r}てめェらの勝手だ。好きにしな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Well, believe it or don't,{r}that's up to you. Suit yourselves.{w}{c}",
+   "tl": "Well, believe it or don't, / that's up to you. Suit yourselves."
   },
   {
    "id": "SC_S/102/25/21",
@@ -1041,17 +1161,20 @@
   {
    "id": "SC_S/102/26/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ほう、おもしれェ野郎だ。{r}敵のいう事に耳を貸すってのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh, you're an interestin' one.{r}Gonna lend an ear to what your enemy{w}{c}【Homura】{r}says?{w}{c}",
+   "tl": "Heh, you're an interestin' one. / Gonna lend an ear to what your enemy says?"
   },
   {
    "id": "SC_S/102/26/1",
    "jp": "【火邑】{r}お前みてェなのはな、{r}戦場じゃ真っ先に死んでくんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Guys like you, y'know, are the first{r}to die on the battlefield.{w}{c}",
+   "tl": "Guys like you, y'know, / are the first to die on the battlefield."
   },
   {
    "id": "SC_S/102/26/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/26/3",
@@ -1061,17 +1184,20 @@
   {
    "id": "SC_S/102/27/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ほう、おもしれェ野郎だ。{r}敵のいう事に耳を貸すってのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh, you're an interestin' one.{r}Gonna lend an ear to what your enemy{w}{c}【Homura】{r}says?{w}{c}",
+   "tl": "Heh, you're an interestin' one. / Gonna lend an ear to what your enemy says?"
   },
   {
    "id": "SC_S/102/27/1",
    "jp": "【火邑】{r}お前みてェなのはな、{r}戦場じゃ真っ先に死んでくんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Guys like you, y'know, are the first{r}to die on the battlefield.{w}{c}",
+   "tl": "Guys like you, y'know, / are the first to die on the battlefield."
   },
   {
    "id": "SC_S/102/27/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/27/3",
@@ -1081,17 +1207,20 @@
   {
    "id": "SC_S/102/28/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ふん、おもしれェ野郎だ。{r}敵のいう事に耳を貸すってのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Hmph, you're an interestin' one.{r}Gonna lend an ear to what your enemy{w}{c}【Homura】{r}says?{w}{c}",
+   "tl": "Hmph, you're an interestin' one. / Gonna lend an ear to what your enemy says?"
   },
   {
    "id": "SC_S/102/28/1",
    "jp": "【火邑】{r}お前みてェなのはな、{r}戦場じゃ真っ先に死んでくんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Guys like you, y'know, are the first{r}to die on the battlefield.{w}{c}",
+   "tl": "Guys like you, y'know, / are the first to die on the battlefield."
   },
   {
    "id": "SC_S/102/28/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/28/3",
@@ -1101,12 +1230,14 @@
   {
    "id": "SC_S/102/29/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}ちッ、{r}よくわからねェ野郎だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch,{r}I can't figure this guy out.{w}{c}",
+   "tl": "Tch, / I can't figure this guy out."
   },
   {
    "id": "SC_S/102/29/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/29/2",
@@ -1116,12 +1247,14 @@
   {
    "id": "SC_S/102/30/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}そうだ、怒れ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}That's it, get mad!!{w}{c}",
+   "tl": "That's it, get mad!!"
   },
   {
    "id": "SC_S/102/30/1",
    "jp": "【火邑】{r}お前らの内に眠ってる{r}ドス黒い炎を見せてみろッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Show me the pitch-black flames{r}sleepin' inside you!!{w}{c}",
+   "tl": "Show me the pitch-black flames / sleepin' inside you!!"
   },
   {
    "id": "SC_S/102/30/2",
@@ -1131,12 +1264,14 @@
   {
    "id": "SC_S/102/31/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}ちッ、{r}よくわからねェ野郎だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch,{r}I can't figure this guy out.{w}{c}",
+   "tl": "Tch, / I can't figure this guy out."
   },
   {
    "id": "SC_S/102/31/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/31/2",
@@ -1146,12 +1281,14 @@
   {
    "id": "SC_S/102/32/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、{r}気に食わねェ野郎だぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch,{r}I can't stand this guy!{w}{c}",
+   "tl": "Tch, / I can't stand this guy!"
   },
   {
    "id": "SC_S/102/32/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/32/2",
@@ -1161,17 +1298,20 @@
   {
    "id": "SC_S/102/33/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ふん、おもしれェ野郎だ。{r}敵のいう事に耳を貸すってのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Hmph, you're an interestin' one.{r}Gonna lend an ear to what your enemy{w}{c}【Homura】{r}says?{w}{c}",
+   "tl": "Hmph, you're an interestin' one. / Gonna lend an ear to what your enemy says?"
   },
   {
    "id": "SC_S/102/33/1",
    "jp": "【火邑】{r}お前みてェなのはな、{r}戦場じゃ真っ先に死んでくんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Guys like you, y'know, are the first{r}to die on the battlefield.{w}{c}",
+   "tl": "Guys like you, y'know, / are the first to die on the battlefield."
   },
   {
    "id": "SC_S/102/33/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだがなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/33/3",
@@ -1181,12 +1321,14 @@
   {
    "id": "SC_S/102/34/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、{r}気に食わねェ野郎だぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch,{r}I can't stand this guy!{w}{c}",
+   "tl": "Tch, / I can't stand this guy!"
   },
   {
    "id": "SC_S/102/34/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ま、どの道お前らは{r}ここで皆殺しだけどなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Well, either way, you're all{r}gettin' slaughtered right here!!{w}{c}",
+   "tl": "Well, either way, you're all / gettin' slaughtered right here!!"
   },
   {
    "id": "SC_S/102/34/2",
@@ -1196,32 +1338,38 @@
   {
    "id": "SC_S/102/35/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03600}【ヴラド】{r}まァ、お待ちなさい火邑殿。{r}刻限もちょうどいい―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03600}【Vlad】{r}Now, now, wait, Homura-dono.{r}The hour is just right—{w}{c}",
+   "tl": "Now, now, wait, Homura-dono. / The hour is just right—"
   },
   {
    "id": "SC_S/102/35/1",
    "jp": "【火邑】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/35/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03602}【ヴラド】{r}愚かなニンゲンどもよ。{r}そこで見ているがよい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03602}【Vlad】{r}Foolish Humans.{r}Stay there and watch.{w}{c}",
+   "tl": "Foolish Humans. / Stay there and watch."
   },
   {
    "id": "SC_S/102/35/3",
    "jp": "【ヴラド】{r}これより我が{l}眷属{(}けんぞく{)}により、{r}この世は闇に包まれるであろう。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}From this moment, through my kin,{r}this world shall be shrouded in{w}{c}【Vlad】{r}darkness.{w}{c}",
+   "tl": "From this moment, through my kin, / this world shall be shrouded in darkness."
   },
   {
    "id": "SC_S/102/35/4",
    "jp": "【ヴラド】{r}再び、我ら{l}夜魔族{(}ミディアン{)}が、{r}万物の頂点に君臨する{l}刻{(}とき{)}が来たのだ。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}The hour has come again for us{r}Midian{w}{c}【Vlad】{r}to reign at the summit of all{r}things.{w}{c}",
+   "tl": "The hour has come again for us Midian / to reign at the summit of all things."
   },
   {
    "id": "SC_S/102/35/5",
    "jp": "【ヴラド】{r}見よ―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Behold—{w}{c}",
+   "tl": "Behold—"
   },
   {
    "id": "SC_S/102/35/6",
@@ -1232,87 +1380,104 @@
   {
    "id": "SC_S/102/35/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{mi3}{mu42}{ef01x+000y+000w+000h+000s3bi3}{bg6128}{w10}【ヴラド】{r}{l}この娘{(}ミカエル{)}の{r}汚れ無き魂とその身体は、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{mi3}{mu42}{ef01x+000y+000w+000h+000s3bi3}{bg6128}{w10}【Vlad】{r}This girl's{r}pure soul and body{w}{c}",
+   "tl": "This girl's / pure soul and body"
   },
   {
    "id": "SC_S/102/35/8",
    "jp": "【ヴラド】{r}我ら{l}夜魔族{(}ミディアン{)}が、{r}長年、捜し求めてきた《{l}器{(}うつわ{)}》―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}are the \"Vessel\" that we Midian{r}have long sought—{w}{c}",
+   "tl": "are the \"Vessel\" that we Midian / have long sought—"
   },
   {
    "id": "SC_S/102/35/9",
    "jp": "【雄慶】{r}《器》だと―――？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}A \"Vessel\"—?{w}{c}",
+   "tl": "A \"Vessel\"—?"
   },
   {
    "id": "SC_S/102/35/10",
    "jp": "【ヴラド】{r}そうだ。ミカエルはその身に、我らが{r}暗黒の救世主を宿す事となる・・・。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Yes. Within her body, Michael shall{r}bear our Messiah of Darkness...{w}{c}",
+   "tl": "Yes. Within her body, Michael shall bear / our Messiah of Darkness..."
   },
   {
    "id": "SC_S/102/35/11",
    "jp": "【ヴラド】{r}そして、その《力》が{r}この世界に降りれば―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}And when that \"Power\"{r}descends upon this world—{w}{c}",
+   "tl": "And when that \"Power\" / descends upon this world—"
   },
   {
    "id": "SC_S/102/35/12",
    "jp": "【ヴラド】{r}世界は破壊され、闇と化すだろう。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}the world shall be destroyed,{r}and become darkness.{w}{c}",
+   "tl": "the world shall be destroyed, / and become darkness."
   },
   {
    "id": "SC_S/102/35/13",
    "jp": "【ヴラド】{r}その{l}刻{(}とき{)}は、すでに目前だ・・・。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}That hour is already at hand...{w}{c}",
+   "tl": "That hour is already at hand..."
   },
   {
    "id": "SC_S/102/35/14",
    "jp": "【ヴラド】{r}ミカエルの心が屈した瞬間、{r}世界は《闇》に包まれるだろう。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}The moment Michael's heart yields,{r}the world shall be shrouded in{w}{c}【Vlad】{r}\"Darkness.\"{w}{c}",
+   "tl": "The moment Michael's heart yields, / the world shall be shrouded in \"Darkness.\""
   },
   {
    "id": "SC_S/102/35/15",
    "jp": "【美里】{r}何て事を・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}How could you...{w}{c}",
+   "tl": "How could you..."
   },
   {
    "id": "SC_S/102/35/16",
    "jp": "【小鈴】{r}世界を破壊って・・・、{r}そんな事して何になるんだよ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Destroy the world...{r}What good would that do anybody!!{w}{c}",
+   "tl": "Destroy the world... / What good would that do anybody!!"
   },
   {
    "id": "SC_S/102/35/17",
    "jp": "【ヴラド】{r}貴様等ニンゲンには{r}説明してもわかるまい。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}You Humans would not understand{r}even if I explained.{w}{c}",
+   "tl": "You Humans would not understand / even if I explained."
   },
   {
    "id": "SC_S/102/35/18",
    "jp": "【ヴラド】{r}《闇》こそが我らの安息、{r}破壊こそが我らの本能―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}\"Darkness\" is our repose,{r}destruction our instinct—{w}{c}",
+   "tl": "\"Darkness\" is our repose, / destruction our instinct—"
   },
   {
    "id": "SC_S/102/35/19",
    "jp": "【ヴラド】{r}ククク・・・、{r}さァ、もうすぐだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Heh heh heh...{r}Now, very soon...{w}{c}",
+   "tl": "Heh heh heh... / Now, very soon..."
   },
   {
    "id": "SC_S/102/35/20",
    "jp": "【ヴラド】{r}もうすぐ、{r}あの娘は{l}堕{(}お{)}ちる―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Very soon,{r}the girl shall fall—{w}{c}",
+   "tl": "Very soon, / the girl shall fall—"
   },
   {
    "id": "SC_S/102/35/21",
    "jp": "【火邑】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/35/22",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}ほのかッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Honoka!!{w}{c}",
+   "tl": "Honoka!!"
   },
   {
    "id": "SC_S/102/35/23",
    "jp": "【雄慶】{r}意識が{l}混濁{(}こんだく{)}しているようだな。{r}ここからでは声は届かんかッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}She seems to have lost her senses.{r}Our voices will not reach her from{w}{c}【Yukei】{r}here...{w}{c}",
+   "tl": "She seems to have lost her senses. / Our voices will not reach her from here..."
   },
   {
    "id": "SC_S/102/35/24",
@@ -1323,12 +1488,14 @@
   {
    "id": "SC_S/102/35/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}そんなッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}No way...{w}{c}",
+   "tl": "No way..."
   },
   {
    "id": "SC_S/102/35/26",
    "jp": "【美里】{r}ほのかさん・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Honoka-san...{w}{c}",
+   "tl": "Honoka-san..."
   },
   {
    "id": "SC_S/102/35/27",
@@ -1339,27 +1506,32 @@
   {
    "id": "SC_S/102/35/28",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}お前はいってたじゃねェか、{r}雨の中で変わったと―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}You told us, didn't ya?{r}That you changed in the rain—{w}{c}",
+   "tl": "You told us, didn't ya? / That you changed in the rain—"
   },
   {
    "id": "SC_S/102/35/29",
    "jp": "【京梧】{r}上着をかけてくれた男に{r}変えてもらったんだと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that the man who gave you his coat{r}was the one who changed you...{w}{c}",
+   "tl": "that the man who gave you his coat / was the one who changed you..."
   },
   {
    "id": "SC_S/102/35/30",
    "jp": "【京梧】{r}そいつはお前を信じて、{r}託したんじゃねェのか！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Didn't he believe in you{r}and leave it in your hands!?{w}{c}",
+   "tl": "Didn't he believe in you / and leave it in your hands!?"
   },
   {
    "id": "SC_S/102/35/31",
    "jp": "【京梧】{r}自分の未来を・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Your future...{w}{c}",
+   "tl": "Your future..."
   },
   {
    "id": "SC_S/102/35/32",
    "jp": "【京梧】{r}そうだろ、ほのかッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ain't that right, Honoka!!{w}{c}",
+   "tl": "Ain't that right, Honoka!!"
   },
   {
    "id": "SC_S/102/35/33",
@@ -1375,12 +1547,14 @@
   {
    "id": "SC_S/102/36/1",
    "jp": "【ヴラド】{r}フフフ、無駄な事を。{r}ミカエルはもう、我が術の{l}虜{(}とりこ{)}だ。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Heh heh heh, how futile. Michael is{r}already the thrall of my art.{w}{c}",
+   "tl": "Heh heh heh, how futile. / Michael is already the thrall of my art."
   },
   {
    "id": "SC_S/102/36/2",
    "jp": "【ヴラド】{r}その心はもう、決して、{r}この世界に戻る事はない―――。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Her heart shall never again{r}return to this world—{w}{c}",
+   "tl": "Her heart shall never again / return to this world—"
   },
   {
    "id": "SC_S/102/36/3",
@@ -1397,12 +1571,14 @@
   {
    "id": "SC_S/102/36/5",
    "jp": "【京梧】{r}お前は・・・変わったんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You... changed, didn't ya?{w}{c}",
+   "tl": "You... changed, didn't ya?"
   },
   {
    "id": "SC_S/102/36/6",
    "jp": "【京梧】{r}お前が変わったように、他の人にも{r}変わって欲しいと思ってるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}And just like you changed, you want{r}other people to change too, right?{w}{c}",
+   "tl": "And just like you changed, you want / other people to change too, right?"
   },
   {
    "id": "SC_S/102/36/7",
@@ -1413,17 +1589,20 @@
   {
    "id": "SC_S/102/36/8",
    "jp": "【京梧】{r}だったら、簡単に諦めんなよ。{r}手前の夢は手前で叶えるしかねェだろ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then don't give up so easy. Your{r}dream's yours to make come true.{w}{c}",
+   "tl": "Then don't give up so easy. / Your dream's yours to make come true."
   },
   {
    "id": "SC_S/102/36/9",
    "jp": "【京梧】{r}諦めちまったら・・・、{r}そこで全部が終わっちまうじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you give up... then that's the{r}end of everything, ain't it?{w}{c}",
+   "tl": "If you give up... / then that's the end of everything, ain't it?"
   },
   {
    "id": "SC_S/102/36/10",
    "jp": "【京梧】{r}夢も希望も未来も、全部・・・。{r}そうだろう、{pr01}？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Dreams, hope, the future, all of{r}it...{w}{c}【Kyogo】{r}Ain't that right, {pr01}?{w}{c}",
+   "tl": "Dreams, hope, the future, all of it... / Ain't that right, {pr01}?"
   },
   {
    "id": "SC_S/102/36/11",
@@ -1438,17 +1617,20 @@
   {
    "id": "SC_S/102/37/1",
    "jp": "【京梧】{r}あァ、そうだぜ。そいつは{r}簡単に諦めていいもんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, that's right. That ain't{r}somethin' you can just give up on.{w}{c}",
+   "tl": "Yeah, that's right. That ain't somethin' / you can just give up on."
   },
   {
    "id": "SC_S/102/37/2",
    "jp": "【京梧】{r}てめェの命にかけても、{r}譲れるもんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Even if it costs you your life, it{r}ain't somethin' you can hand over.{w}{c}",
+   "tl": "Even if it costs you your life, / it ain't somethin' you can hand over."
   },
   {
    "id": "SC_S/102/37/3",
    "jp": "【京梧】{r}そうだろう、ほのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ain't that right, Honoka?{w}{c}",
+   "tl": "Ain't that right, Honoka?"
   },
   {
    "id": "SC_S/102/37/4",
@@ -1464,12 +1646,14 @@
   {
    "id": "SC_S/102/38/0",
    "jp": "【京梧】{r}あァ、そうだ。そいつは{r}簡単に譲れるもんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, that's right. That ain't{r}somethin' you can just hand over.{w}{c}",
+   "tl": "Yeah, that's right. That ain't somethin' / you can just hand over."
   },
   {
    "id": "SC_S/102/38/1",
    "jp": "【京梧】{r}そうだろう、ほのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ain't that right, Honoka?{w}{c}",
+   "tl": "Ain't that right, Honoka?"
   },
   {
    "id": "SC_S/102/38/2",
@@ -1485,17 +1669,20 @@
   {
    "id": "SC_S/102/39/0",
    "jp": "【ヴラド】{r}ふん。{r}無駄だといって―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Hmph.{r}I told you, it is futile—{w}{c}",
+   "tl": "Hmph. / I told you, it is futile—"
   },
   {
    "id": "SC_S/102/39/1",
    "jp": "{mo3}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【ヴラド】{r}――――――ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【Vlad】{r}——!?{w}{c}",
+   "tl": "——!?"
   },
   {
    "id": "SC_S/102/39/2",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【ヴラド】{r}な、何だ、この光は・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【Vlad】{r}Wh-What is this light...{w}{c}",
+   "tl": "Wh-What is this light..."
   },
   {
    "id": "SC_S/102/39/3",
@@ -1506,12 +1693,14 @@
   {
    "id": "SC_S/102/39/4",
    "jp": "【ほのか】{r}{pr11}、蓬莱寺さん・・・{r}私・・・{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}{pr11}, Horaiji-san...{r}I...{w}{c}",
+   "tl": "{pr11}, Horaiji-san... / I..."
   },
   {
    "id": "SC_S/102/39/5",
    "jp": "【京梧】{r}ほのかッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Honoka!!{w}{c}",
+   "tl": "Honoka!!"
   },
   {
    "id": "SC_S/102/39/6",
@@ -1526,7 +1715,8 @@
   {
    "id": "SC_S/102/41/0",
    "jp": "【京梧】{r}{pr01}ッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "tl": "{pr01}..."
   },
   {
    "id": "SC_S/102/41/1",
@@ -1542,17 +1732,20 @@
   {
    "id": "SC_S/102/42/0",
    "jp": "【ヴラド】{r}ふん。{r}無駄だといって―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Hmph.{r}I told you, it is futile—{w}{c}",
+   "tl": "Hmph. / I told you, it is futile—"
   },
   {
    "id": "SC_S/102/42/1",
    "jp": "{mo3}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【ヴラド】{r}――――――ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【Vlad】{r}——!?{w}{c}",
+   "tl": "——!?"
   },
   {
    "id": "SC_S/102/42/2",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【ヴラド】{r}な、何だ、この光は・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【Vlad】{r}Wh-What is this light...{w}{c}",
+   "tl": "Wh-What is this light..."
   },
   {
    "id": "SC_S/102/42/3",
@@ -1563,12 +1756,14 @@
   {
    "id": "SC_S/102/42/4",
    "jp": "【ほのか】{r}蓬莱寺さん・・・{r}私・・・{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Horaiji-san...{r}I...{w}{c}",
+   "tl": "Horaiji-san... / I..."
   },
   {
    "id": "SC_S/102/42/5",
    "jp": "【京梧】{r}ほのかッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Honoka!!{w}{c}",
+   "tl": "Honoka!!"
   },
   {
    "id": "SC_S/102/42/6",
@@ -1593,102 +1788,122 @@
   {
    "id": "SC_S/102/46/0",
    "jp": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【火邑】{r}こいつは・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6128}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6128}【Homura】{r}What's this...{w}{c}",
+   "tl": "What's this..."
   },
   {
    "id": "SC_S/102/46/1",
    "jp": "【火邑】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/102/46/2",
    "jp": "{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w30}{escstop}{sbi0}{bk1}{w60}{xa30169}【ほのか】{r}きゃっ―――。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w30}{escstop}{sbi0}{bk1}{w60}{xa30169}【Honoka】{r}Kyaa—{w}{c}",
+   "tl": "Kyaa—"
   },
   {
    "id": "SC_S/102/46/3",
    "jp": "{w20}{sbi0}{bk2}{w20}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{sbr1}{se209}{sbr2}{se207}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【ヴラド】{r}何だ、あの炎は・・・。{w}{c}",
-   "en": ""
+   "en": "{w20}{sbi0}{bk2}{w20}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{sbr1}{se209}{sbr2}{se207}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【Vlad】{r}What are those flames...{w}{c}",
+   "tl": "What are those flames..."
   },
   {
    "id": "SC_S/102/46/4",
    "jp": "【ヴラド】{r}馬鹿なッ、{r}聖なる火だとでもいうつもりか！？{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Impossible! Do you mean to say they{r}are holy fire!?{w}{c}",
+   "tl": "Impossible! / Do you mean to say they are holy fire!?"
   },
   {
    "id": "SC_S/102/46/5",
    "jp": "【火邑】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/102/46/6",
    "jp": "{sbr0}{se79}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}だ、大丈夫？{r}ほのかチャン・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se79}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}A-Are you okay?{r}Honoka-chan...{w}{c}",
+   "tl": "A-Are you okay? / Honoka-chan..."
   },
   {
    "id": "SC_S/102/46/7",
    "jp": "【ほのか】{r}は、はいっ。{r}私・・・私にこんな《力》が？{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Y-Yes.{r}Me... I have this kind of \"Power\"?{w}{c}",
+   "tl": "Y-Yes. / Me... I have this kind of \"Power\"?"
   },
   {
    "id": "SC_S/102/46/8",
    "jp": "【ほのか】{r}炎が、まるで{r}私を護ってくれるみたいに・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}The flames, it's as if{r}they're protecting me...{w}{c}",
+   "tl": "The flames, it's as if / they're protecting me..."
   },
   {
    "id": "SC_S/102/46/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【ヴラド】{r}こんな・・・、{r}こんな小さな島国で、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03605}【Vlad】{r}To think...{r}that in so small an island nation,{w}{c}",
+   "tl": "To think... / that in so small an island nation,"
   },
   {
    "id": "SC_S/102/46/10",
    "jp": "【ヴラド】{r}たかがニンゲン如きに{r}この私が遅れを取るなど―――{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}I should fall behind{r}mere Humans—{w}{c}",
+   "tl": "I should fall behind / mere Humans—"
   },
   {
    "id": "SC_S/102/46/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}化け物にゃわからねェだろうが、{r}その、たかがニンゲンってのはよ、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}A monster like you wouldn't get it,{r}but these \"mere Humans,\" see,{w}{c}",
+   "tl": "A monster like you wouldn't get it, / but these \"mere Humans,\" see,"
   },
   {
    "id": "SC_S/102/46/12",
    "jp": "【火邑】{r}ここぞって時に{r}すげェ《力》を発揮したりするもんよ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}are the kind who show some amazin'{r}\"Power\" right when it counts.{w}{c}",
+   "tl": "are the kind who show some amazin' \"Power\" / right when it counts."
   },
   {
    "id": "SC_S/102/46/13",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}てめェも惨めに死にたくなけりゃ{r}本性見せて、俺様に力を貸すんだなッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}If you don't wanna die a sorry{r}death,{w}{c}【Homura】{r}show your true form and lend me your{r}strength!{w}{c}",
+   "tl": "If you don't wanna die a sorry death, / show your true form and lend me your strength!"
   },
   {
    "id": "SC_S/102/46/14",
    "jp": "【ヴラド】{r}くッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}Ngh...{w}{c}",
+   "tl": "Ngh..."
   },
   {
    "id": "SC_S/102/46/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03601}【ヴラド】{r}いいだろう、ニンゲンよ。{r}私を{l}愚弄{(}ぐろう{)}した事、後悔させてやろう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03601}【Vlad】{r}Very well, Humans.{r}I shall make you regret mocking me.{w}{c}",
+   "tl": "Very well, Humans. / I shall make you regret mocking me."
   },
   {
    "id": "SC_S/102/46/16",
    "jp": "【ほのか】{r}――――――！！{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/102/46/17",
    "jp": "【雄慶】{r}何ッ！？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What!?{w}{c}",
+   "tl": "What!?"
   },
   {
    "id": "SC_S/102/46/18",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03601}{w30}{sbi0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch03600}【ヴラド】{r}我が《血》よ、{r}我が《力》よ―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03601}{w30}{sbi0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch03600}【Vlad】{r}O my \"Blood,\"{r}O my \"Power\"—{w}{c}",
+   "tl": "O my \"Blood,\" / O my \"Power\"—"
   },
   {
    "id": "SC_S/102/46/19",
    "jp": "【ヴラド】{r}今こそ、ニンゲンなど{r}歯牙にもかけぬ力をッ！！{w}{c}",
-   "en": ""
+   "en": "【Vlad】{r}now give me the might to treat{r}Humans as less than nothing!!{w}{c}",
+   "tl": "now give me the might to treat / Humans as less than nothing!!"
   },
   {
    "id": "SC_S/102/46/20",
