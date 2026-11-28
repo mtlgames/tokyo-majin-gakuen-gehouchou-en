@@ -822,4 +822,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}比良坂{(}ひらさか{)} | Hirasaka |
 | {l}威丈高{(}いたけだか{)}な声 | Overbearing Voice |
 | 馬上の侍 | Mounted Samurai |
+| 馬から落ちている侍 | Unhorsed Samurai |
+| 遠き日の天戒 | Tenkai, Long Ago |
+| 遠き日の桔梗 | Kikyo, Long Ago |
+| しわがれた女の声 | Hoarse Woman's Voice |
+| 肉感的な女 | Voluptuous Woman |
 
