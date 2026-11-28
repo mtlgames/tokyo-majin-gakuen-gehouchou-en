@@ -7,187 +7,225 @@
   {
    "id": "SC_S/11/0/0",
    "jp": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5005}{w90}{ef01x+000y+000w+000h+000s3bo4}{w100}{sbr0}{se03}{sbr1}{se44}{sbr2}{se29}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4155}{fi}内藤新宿―――丑三ツ刻{focw60}{sbi0}{bk1}{w60}【黒い{l}羽織{(}はおり{)}の男】{r}それでは、帰るとするか。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5005}{w90}{ef01x+000y+000w+000h+000s3bo4}{w100}{sbr0}{se03}{sbr1}{se44}{sbr2}{se29}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4155}{fi}Naito-Shinjuku, 2 a.m.{focw60}{sbi0}{bk1}{w60}【Man in a Black Haori】{r}Well then, I shall take my leave.{w}{c}",
+   "tl_cap": "Naito-Shinjuku, 2 a.m.",
+   "tl": "Well then, I shall take my leave."
   },
   {
    "id": "SC_S/11/0/1",
    "jp": "{sbi0}{bk2}{mi3}{mu50}【黒い羽織の男】{r}{l}今宵{(}こよい{)}は{l}愉快{(}ゆかい{)}であった。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{mi3}{mu50}【Man in a Black Haori】{r}Tonight was most enjoyable.{w}{c}",
+   "tl": "Tonight was most enjoyable."
   },
   {
    "id": "SC_S/11/0/2",
    "jp": "【店の主人】{r}これからも{l}御贔屓{(}ごひいき{)}に。{w}{c}",
-   "en": ""
+   "en": "【Proprietor】{r}We look forward to your continued{r}patronage, sir.{w}{c}",
+   "tl": "We look forward to your continued patronage, sir."
   },
   {
    "id": "SC_S/11/0/3",
    "jp": "【黒い羽織の男】{r}うむ。{r}また、寄らせてもらうぞ。{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}Mm.{r}I shall stop by again.{w}{c}",
+   "tl": "Mm. / I shall stop by again."
   },
   {
    "id": "SC_S/11/0/4",
    "jp": "【黒い羽織の男】{r}冷えてきたな。{r}早く屋敷に戻るとしよう。{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}It has grown chilly.{r}Let us hurry back to the manor.{w}{c}",
+   "tl": "It has grown chilly. / Let us hurry back to the manor."
   },
   {
    "id": "SC_S/11/0/5",
    "jp": "【店の主人】{r}ありがとうございました。{w}{c}",
-   "en": ""
+   "en": "【Proprietor】{r}Thank you kindly, sir!{w}{c}",
+   "tl": "Thank you kindly, sir!"
   },
   {
    "id": "SC_S/11/0/6",
    "jp": "{sbi0}{bk0}{w60}【店の主人】{r}さて・・・っと。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}【Proprietor】{r}Well now...{w}{c}",
+   "tl": "Well now..."
   },
   {
    "id": "SC_S/11/0/7",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bo3}{sbr0}{se079}{sbr1}{se78}{sbr2}{se30}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{mo3}{w60}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【店の主人】{r}こりゃ、ひと雨来そうだな。{w}{c}",
-   "en": ""
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bo3}{sbr0}{se079}{sbr1}{se78}{sbr2}{se30}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{mo3}{w60}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【Proprietor】{r}Looks like we're in for some rain.{w}{c}",
+   "tl": "Looks like we're in for some rain."
   },
   {
    "id": "SC_S/11/0/8",
    "jp": "{fx}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4155}【店の主人】{r}こんな夜は、早く店じまいして、{r}{l}熱燗{(}あつかん{)}でもつけるに限る―――ってね。{w}{c}",
-   "en": ""
+   "en": "{fx}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4155}【Proprietor】{r}On a night like this, best close up{r}early and warm up some sake—that's{w}{c}【Proprietor】{r}what I say.{w}{c}",
+   "tl": "On a night like this, best close up early and warm up some sake—that's what I say."
   },
   {
    "id": "SC_S/11/0/9",
    "jp": "【店の主人】{r}う～、寒い寒い。{w}{c}",
-   "en": ""
+   "en": "【Proprietor】{r}Brrr, it's cold, it's cold.{w}{c}",
+   "tl": "Brrr, it's cold, it's cold."
   },
   {
    "id": "SC_S/11/0/10",
    "jp": "{sbi0}{bk2}{w40}{fz}{ef01x+000y+000w+000h+000s3bo3}{sbr3}{se53}{sbr2}{se219}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{w90}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{w60}{sbi0}{bk0}{ef47x+000y+000w+000h+000s3bi3}{bg5015}{ef01x+000y+000w+000h+000s3bo3}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg4088}{ef00x+0y+0w+0is}{sbi0}{bk1}【黒い羽織の男】{r}む・・・雨か。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w40}{fz}{ef01x+000y+000w+000h+000s3bo3}{sbr3}{se53}{sbr2}{se219}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{w90}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{w60}{sbi0}{bk0}{ef47x+000y+000w+000h+000s3bi3}{bg5015}{ef01x+000y+000w+000h+000s3bo3}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg4088}{ef00x+0y+0w+0is}{sbi0}{bk1}【Man in a Black Haori】{r}Hm... Rain?{w}{c}",
+   "tl": "Hm... Rain?"
   },
   {
    "id": "SC_S/11/0/11",
    "jp": "【御付きの男】{r}傘をどうぞ。{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}Your umbrella, my lord.{w}{c}",
+   "tl": "Your umbrella, my lord."
   },
   {
    "id": "SC_S/11/0/12",
    "jp": "【黒い羽織の男】{r}いや、{l}春雨{(}はるさめ{)}だ。{r}濡れていこう。{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}No, it is only a spring drizzle.{r}I shall walk in it.{w}{c}",
+   "tl": "No, it is only a spring drizzle. / I shall walk in it."
   },
   {
    "id": "SC_S/11/0/13",
    "jp": "【御付きの男】{r}はッ。{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}Yes, my lord.{w}{c}",
+   "tl": "Yes, my lord."
   },
   {
    "id": "SC_S/11/0/14",
    "jp": "【黒い羽織の男】{r}しかし、{l}先刻{(}せんこく{)}まで、月が{l}覗{(}のぞ{)}いていたと{r}いうのに・・・{l}面妖{(}めんよう{)}な。{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}And yet, the moon was peeking out{r}only a moment ago... How strange.{w}{c}",
+   "tl": "And yet, the moon was peeking out only a moment ago... How strange."
   },
   {
    "id": "SC_S/11/0/15",
    "jp": "【黒い羽織の男】{r}最近、江戸を騒がしている鬼の{r}{l}仕業{(}しわざ{)}やもしれぬのう。{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}Perhaps it is the work of the demons{r}that have been stirring up Edo of{w}{c}【Man in a Black Haori】{r}late.{w}{c}",
+   "tl": "Perhaps it is the work of the demons that have been stirring up Edo of late."
   },
   {
    "id": "SC_S/11/0/16",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg4483}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4088}{w20}{xa30804}【男の声】{r}くっくっくっ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg4483}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4088}{w20}{xa30804}【Man's Voice】{r}Heh heh heh...{w}{c}",
+   "tl": "Heh heh heh..."
   },
   {
    "id": "SC_S/11/0/17",
    "jp": "【黒い羽織の男】{r}ん・・・？{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}Hm...?{w}{c}",
+   "tl": "Hm...?"
   },
   {
    "id": "SC_S/11/0/18",
    "jp": "【御付きの男】{r}{l}何奴{(}なにやつ{)}！？{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}Who goes there?!{w}{c}",
+   "tl": "Who goes there?!"
   },
   {
    "id": "SC_S/11/0/19",
    "jp": "{sbi0}{bk1}【御付きの男】{r}出て来いッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}【Attendant】{r}Show yourself!!{w}{c}",
+   "tl": "Show yourself!!"
   },
   {
    "id": "SC_S/11/0/20",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{mi3}{mu12}{w30}{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6037}{w20}【鬼面の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{mi3}{mu12}{w30}{sbi0}{bk1}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6037}{w20}【Oni-Masked Man】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/0/21",
    "jp": "【御付きの男】{r}おッ、鬼ッ！！{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}A-An oni!!{w}{c}",
+   "tl": "A-An oni!!"
   },
   {
    "id": "SC_S/11/0/22",
    "jp": "{sbi0}{bk3}{w40}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg5095}{w60}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg5096}{w40}【黒い羽織の男】{r}ほう・・・噂をすればだな。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{w40}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg5095}{w60}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg5096}{w40}【Man in a Black Haori】{r}Oh ho... Speak of the devil.{w}{c}",
+   "tl": "Oh ho... Speak of the devil."
   },
   {
    "id": "SC_S/11/0/23",
    "jp": "【黒い羽織の男】{r}その方が、{l}件{(}くだん{)}の{l}異形{(}いぎょう{)}か？{r}それとも、{l}憂国{(}ゆうこく{)}の{l}志士{(}しし{)}とやらか？{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}Are you the monster everyone talks{r}of? Or one of these so-called{w}{c}【Man in a Black Haori】{r}patriots?{w}{c}",
+   "tl": "Are you the monster everyone talks of? Or one of these so-called patriots?"
   },
   {
    "id": "SC_S/11/0/24",
    "jp": "【鬼面の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Oni-Masked Man】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/0/25",
    "jp": "【御付きの男】{r}答えよッ！！{r}このお{l}方{(}かた{)}を誰と{l}心得{(}こころえ{)}るッ！！{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}Answer!!{r}Do you know who stands before you?!{w}{c}",
+   "tl": "Answer!! / Do you know who stands before you?!"
   },
   {
    "id": "SC_S/11/0/26",
    "jp": "【黒い羽織の男】{r}{l}儂{(}わし{)}を、幕府{l}老中{(}ろうじゅう{)}・{l}支蔵{(}はぜくら{)}　{l}藤兵衛{(}とうべえ{)}{r}と知っての{l}狼藉{(}ろうぜき{)}か？{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}Do you dare this outrage knowing I{r}am Tobei Hazekura, Elder of the{w}{c}【Man in a Black Haori】{r}shogunate?{w}{c}",
+   "tl": "Do you dare this outrage knowing I am Tobei Hazekura, Elder of the shogunate?"
   },
   {
    "id": "SC_S/11/0/27",
    "jp": "【鬼面の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Oni-Masked Man】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/0/28",
    "jp": "【御付きの男】{r}答えよ、鬼めッ！！{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}Answer me, demon!!{w}{c}",
+   "tl": "Answer me, demon!!"
   },
   {
    "id": "SC_S/11/0/29",
    "jp": "【鬼面の男】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Oni-Masked Man】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/0/30",
    "jp": "{w20}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5097}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5096}{w20}{xa30803}【鬼面の男】{r}我らは、{l}鬼道衆{(}きどうしゅう{)}―――。{w}{c}",
-   "en": ""
+   "en": "{w20}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5097}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5096}{w20}{xa30803}【Oni-Masked Man】{r}We are the Kido Clan—{w}{c}",
+   "tl": "We are the Kido Clan—"
   },
   {
    "id": "SC_S/11/0/31",
    "jp": "【御付きの男】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Attendant】{r}——————!!{w}{c}",
+   "tl": "——————!!"
   },
   {
    "id": "SC_S/11/0/32",
    "jp": "【鬼面の男】{r}{l}徳川{(}とくがわ{)}よ・・・{l}昔日{(}せきじつ{)}の{l}怨{(}うら{)}み{r}忘れたとはいわさぬぞ・・・。{w}{c}",
-   "en": ""
+   "en": "【Oni-Masked Man】{r}Tokugawa... Do not think we have{r}forgotten our grudge of old...{w}{c}",
+   "tl": "Tokugawa... Do not think we have forgotten our grudge of old..."
   },
   {
    "id": "SC_S/11/0/33",
    "jp": "【黒い羽織の男】{r}何だと？{w}{c}",
-   "en": ""
+   "en": "【Man in a Black Haori】{r}What did you say?{w}{c}",
+   "tl": "What did you say?"
   },
   {
    "id": "SC_S/11/0/34",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w30}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4088}【黒い羽織の男】{r}貴様ら、いったい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w30}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4088}【Man in a Black Haori】{r}Who in blazes are you people...?{w}{c}",
+   "tl": "Who in blazes are you people...?"
   },
   {
    "id": "SC_S/11/0/35",
    "jp": "【鬼面の男】{r}その命、{l}貰{(}もら{)}い受ける―――。{w}{c}",
-   "en": ""
+   "en": "【Oni-Masked Man】{r}Your life is ours to take—{w}{c}",
+   "tl": "Your life is ours to take—"
   },
   {
    "id": "SC_S/11/0/36",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{esc102}{w90}{xa30422}【黒い羽織の男】{r}うォォォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{esc102}{w90}{xa30422}【Man in a Black Haori】{r}Aaaagh!!{w}{c}",
+   "tl": "Aaaagh!!"
   },
   {
    "id": "SC_S/11/0/37",
@@ -207,92 +245,111 @@
   {
    "id": "SC_S/11/3/0",
    "jp": "{sbr0}{se03}{sbr1}{se15}{sbr2}{se75}{sbr3}{se202}{w120}【男の声】{r}おい・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se03}{sbr1}{se15}{sbr2}{se75}{sbr3}{se202}{w120}【Man's Voice】{r}Hey...{w}{c}",
+   "tl": "Hey..."
   },
   {
    "id": "SC_S/11/3/1",
    "jp": "【男の声】{r}おい―――。{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}Hey—{w}{c}",
+   "tl": "Hey—"
   },
   {
    "id": "SC_S/11/3/2",
    "jp": "【男の声】{r}お客さん―――。{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}Mister—{w}{c}",
+   "tl": "Mister—"
   },
   {
    "id": "SC_S/11/3/3",
    "jp": "{w40}【男の声】{r}ちょっと、お客さん―――。{w}{c}",
-   "en": ""
+   "en": "{w40}【Man's Voice】{r}Hey, mister—{w}{c}",
+   "tl": "Hey, mister—"
   },
   {
    "id": "SC_S/11/3/4",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3bo5}{ef01x+000y+000w+000h+000s3bi5}{bg0000}{fi}甲州街道の茶屋―――夕刻{focw30}{sbi3}{bk3}{w60}【男の声】{r}やれやれ、お目覚めかい？{w}{c}",
-   "en": ""
+   "en": "{w30}{ef01x+000y+000w+000h+000s3bo5}{ef01x+000y+000w+000h+000s3bi5}{bg0000}{fi}Koshu Road Teahouse—Dusk{focw30}{sbi3}{bk3}{w60}【Man's Voice】{r}Well, well. Awake at last?{w}{c}",
+   "tl_cap": "Koshu Road Teahouse—Dusk",
+   "tl": "Well, well. Awake at last?"
   },
   {
    "id": "SC_S/11/3/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【店の親父】{r}{l}寝息{(}ねいき{)}も聴こえないから、{r}死んでんのかと思ったよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【Shop Owner】{r}Couldn't even hear you breathing.{r}Thought you'd gone and died on me.{w}{c}",
+   "tl": "Couldn't even hear you breathing. Thought you'd gone and died on me."
   },
   {
    "id": "SC_S/11/3/6",
    "jp": "【店の親父】{r}この間も、そこの{l}甲州街道{(}こうしゅうかいどう{)}で、{r}行き倒れを見かけたばかりだからねえ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Just the other day, I saw a fella{r}collapsed dead on the Koshu Road{w}{c}【Shop Owner】{r}right out there.{w}{c}",
+   "tl": "Just the other day, I saw a fella collapsed dead on the Koshu Road right out there."
   },
   {
    "id": "SC_S/11/3/7",
    "jp": "【店の親父】{r}{l}開国{(}かいこく{)}だか{l}攘夷{(}じょうい{)}だか{r}知らねえが、迷惑な話だよ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Open the country, expel the{r}foreigners, whatever. It's all just{w}{c}【Shop Owner】{r}trouble to me.{w}{c}",
+   "tl": "Open the country, expel the foreigners, whatever. It's all just trouble to me."
   },
   {
    "id": "SC_S/11/3/8",
    "jp": "【店の親父】{r}理想で{l}御飯{(}おまんま{)}が食えるかってんだ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Can't fill your belly with ideals, I{r}say.{w}{c}",
+   "tl": "Can't fill your belly with ideals, I say."
   },
   {
    "id": "SC_S/11/3/9",
    "jp": "【店の親父】{r}金のない{l}浪人{(}ろうにん{)}どもはうろつくわ、{r}妙な噂が流れるわで商売上がったりだ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Broke ronin loitering around, weird{r}rumors going about... Business is{w}{c}【Shop Owner】{r}going to pot.{w}{c}",
+   "tl": "Broke ronin loitering around, weird rumors going about... Business is going to pot."
   },
   {
    "id": "SC_S/11/3/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【店の親父】{r}あッ、いらっしゃい～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shop Owner】{r}Oh, welcome, welcome!{w}{c}",
+   "tl": "Oh, welcome, welcome!"
   },
   {
    "id": "SC_S/11/3/11",
    "jp": "【店の親父】{r}どうぞ、そちらへ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Right this way, please.{w}{c}",
+   "tl": "Right this way, please."
   },
   {
    "id": "SC_S/11/3/12",
    "jp": "{w40}{ef01x+000y+000w+000h+000s3ci3}{ch08400}【店の親父】{r}とにかく―――、{w}{c}",
-   "en": ""
+   "en": "{w40}{ef01x+000y+000w+000h+000s3ci3}{ch08400}【Shop Owner】{r}Anyhow—{w}{c}",
+   "tl": "Anyhow—"
   },
   {
    "id": "SC_S/11/3/13",
    "jp": "【店の親父】{r}そんなとこで寝られたら、{r}他のお客の迷惑だ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}If you go sleeping in a spot like{r}that, you're a bother to my other{w}{c}【Shop Owner】{r}customers.{w}{c}",
+   "tl": "If you go sleeping in a spot like that, you're a bother to my other customers."
   },
   {
    "id": "SC_S/11/3/14",
    "jp": "【店の親父】{r}居座んなら、何か注文しとくれ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}If you're staying, order something.{w}{c}",
+   "tl": "If you're staying, order something."
   },
   {
    "id": "SC_S/11/3/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【店の親父】{r}まったく、どいつもこいつも・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shop Owner】{r}Honestly, every last one of 'em...{w}{c}",
+   "tl": "Honestly, every last one of 'em..."
   },
   {
    "id": "SC_S/11/3/16",
    "jp": "{sbi0}{bk0}{w60}{xa30026}【少女】{r}あの・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{xa30026}【Girl】{r}Um...{w}{c}",
+   "tl": "Um..."
   },
   {
    "id": "SC_S/11/3/17",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi3}{mu07}{ef01x+000y+000w+000h+000s3bi3}{bg6000}【少女】{r}あの・・・大丈夫ですか？{r}どこか具合でも悪いんじゃ？{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi3}{mu07}{ef01x+000y+000w+000h+000s3bi3}{bg6000}【Girl】{r}Um... Are you all right? Are you{r}feeling unwell?{w}{c}",
+   "tl": "Um... Are you all right? Are you feeling unwell?"
   },
   {
    "id": "SC_S/11/3/18",
@@ -302,12 +359,14 @@
   {
    "id": "SC_S/11/4/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00205}【少女】{r}え・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00205}【Girl】{r}Oh...{w}{c}",
+   "tl": "Oh..."
   },
   {
    "id": "SC_S/11/4/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}あの・・・。{r}何だか具合が悪そうだったので。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Um...{r}You just looked like you weren't{w}{c}【Girl】{r}feeling well.{w}{c}",
+   "tl": "Um... / You just looked like you weren't feeling well."
   },
   {
    "id": "SC_S/11/4/2",
@@ -317,7 +376,8 @@
   {
    "id": "SC_S/11/5/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【少女】{r}うふふ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【Girl】{r}Hee hee.{w}{c}",
+   "tl": "Hee hee."
   },
   {
    "id": "SC_S/11/5/1",
@@ -327,7 +387,8 @@
   {
    "id": "SC_S/11/6/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}どこか痛いところはあります？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Does anything hurt?{w}{c}",
+   "tl": "Does anything hurt?"
   },
   {
    "id": "SC_S/11/6/1",
@@ -337,12 +398,14 @@
   {
    "id": "SC_S/11/7/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【少女】{r}うふふ。{r}面白い人。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【Girl】{r}Hee hee.{r}You're a funny one.{w}{c}",
+   "tl": "Hee hee. / You're a funny one."
   },
   {
    "id": "SC_S/11/7/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}でも・・・、{r}あまり、顔色が良くないわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}But...{r}you don't look very well.{w}{c}",
+   "tl": "But... / you don't look very well."
   },
   {
    "id": "SC_S/11/7/2",
@@ -352,12 +415,14 @@
   {
    "id": "SC_S/11/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00203}【少女】{r}ごめんなさい。{r}よけいな事いって・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00203}【Girl】{r}I'm sorry.{r}I shouldn't pry...{w}{c}",
+   "tl": "I'm sorry. / I shouldn't pry..."
   },
   {
    "id": "SC_S/11/8/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}でも、あまり、顔色が良くないわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}But you don't look very well.{w}{c}",
+   "tl": "But you don't look very well."
   },
   {
    "id": "SC_S/11/8/2",
@@ -367,7 +432,8 @@
   {
    "id": "SC_S/11/9/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}どこか痛むの？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Does it hurt somewhere?{w}{c}",
+   "tl": "Does it hurt somewhere?"
   },
   {
    "id": "SC_S/11/9/1",
@@ -377,12 +443,14 @@
   {
    "id": "SC_S/11/10/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}ごめんなさい。{r}よけいな事いって・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}I'm sorry.{r}I shouldn't pry...{w}{c}",
+   "tl": "I'm sorry. / I shouldn't pry..."
   },
   {
    "id": "SC_S/11/10/1",
    "jp": "【少女】{r}でも、あまり、顔色が良くないわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}But you don't look very well.{w}{c}",
+   "tl": "But you don't look very well."
   },
   {
    "id": "SC_S/11/10/2",
@@ -392,12 +460,14 @@
   {
    "id": "SC_S/11/11/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}どうかしましたか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Is something wrong?{w}{c}",
+   "tl": "Is something wrong?"
   },
   {
    "id": "SC_S/11/11/1",
    "jp": "【少女】{r}あまり、顔色が良くないわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}You look rather pale.{w}{c}",
+   "tl": "You look rather pale."
   },
   {
    "id": "SC_S/11/11/2",
@@ -407,12 +477,14 @@
   {
    "id": "SC_S/11/12/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}ごめんなさい。{r}よけいな事いって・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}I'm sorry.{r}I shouldn't pry...{w}{c}",
+   "tl": "I'm sorry. / I shouldn't pry..."
   },
   {
    "id": "SC_S/11/12/1",
    "jp": "【少女】{r}でも、あまり、顔色が良くないわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}But you don't look very well.{w}{c}",
+   "tl": "But you don't look very well."
   },
   {
    "id": "SC_S/11/12/2",
@@ -422,7 +494,8 @@
   {
    "id": "SC_S/11/13/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}私で良ければ、{r}診てあげましょうか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}If you don't mind, shall I take a{r}look at you?{w}{c}",
+   "tl": "If you don't mind, shall I take a look at you?"
   },
   {
    "id": "SC_S/11/13/1",
@@ -432,7 +505,8 @@
   {
    "id": "SC_S/11/14/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【少女】{r}あの・・・私は別に・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【Girl】{r}Oh... I didn't mean anything by{r}it...{w}{c}",
+   "tl": "Oh... I didn't mean anything by it..."
   },
   {
    "id": "SC_S/11/14/1",
@@ -442,12 +516,14 @@
   {
    "id": "SC_S/11/15/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【少女】{r}困っている時はお互い様よ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【Girl】{r}We should all help each other when{r}we're in trouble.{w}{c}",
+   "tl": "We should all help each other when we're in trouble."
   },
   {
    "id": "SC_S/11/15/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}それじゃ、ちょっと、{r}じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Now then, just hold still for a{r}moment—{w}{c}",
+   "tl": "Now then, just hold still for a moment—"
   },
   {
    "id": "SC_S/11/15/2",
@@ -457,12 +533,14 @@
   {
    "id": "SC_S/11/16/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}いいわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}All right.{w}{c}",
+   "tl": "All right."
   },
   {
    "id": "SC_S/11/16/1",
    "jp": "【少女】{r}それじゃ、ちょっと、{r}じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Now then, just hold still for a{r}moment—{w}{c}",
+   "tl": "Now then, just hold still for a moment—"
   },
   {
    "id": "SC_S/11/16/2",
@@ -472,12 +550,14 @@
   {
    "id": "SC_S/11/17/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【少女】{r}うふふ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【Girl】{r}Hee hee.{w}{c}",
+   "tl": "Hee hee."
   },
   {
    "id": "SC_S/11/17/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}それじゃ、ちょっと、{r}じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Now then, just hold still for a{r}moment—{w}{c}",
+   "tl": "Now then, just hold still for a moment—"
   },
   {
    "id": "SC_S/11/17/2",
@@ -487,12 +567,14 @@
   {
    "id": "SC_S/11/18/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}・・・子供みたいな人ね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}...You're like a little child.{w}{c}",
+   "tl": "...You're like a little child."
   },
   {
    "id": "SC_S/11/18/1",
    "jp": "【少女】{r}そんな顔をしても、{r}具合は良くならないわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Making that face won't make you feel{r}any better.{w}{c}",
+   "tl": "Making that face won't make you feel any better."
   },
   {
    "id": "SC_S/11/18/2",
@@ -502,12 +584,14 @@
   {
    "id": "SC_S/11/19/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/19/1",
    "jp": "【少女】{r}ちょっと、じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Just hold still for a moment—{w}{c}",
+   "tl": "Just hold still for a moment—"
   },
   {
    "id": "SC_S/11/19/2",
@@ -517,12 +601,14 @@
   {
    "id": "SC_S/11/20/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}いいわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}All right.{w}{c}",
+   "tl": "All right."
   },
   {
    "id": "SC_S/11/20/1",
    "jp": "【少女】{r}ちょっと、じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Just hold still for a moment—{w}{c}",
+   "tl": "Just hold still for a moment—"
   },
   {
    "id": "SC_S/11/20/2",
@@ -532,12 +618,14 @@
   {
    "id": "SC_S/11/21/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}安心して下さい。{r}これでも、医術の心得はありますから。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Don't worry.{r}I do know a little about medicine.{w}{c}",
+   "tl": "Don't worry. / I do know a little about medicine."
   },
   {
    "id": "SC_S/11/21/1",
    "jp": "【少女】{r}ちょっと、じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Just hold still for a moment—{w}{c}",
+   "tl": "Just hold still for a moment—"
   },
   {
    "id": "SC_S/11/21/2",
@@ -547,12 +635,14 @@
   {
    "id": "SC_S/11/22/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}いいわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}All right.{w}{c}",
+   "tl": "All right."
   },
   {
    "id": "SC_S/11/22/1",
    "jp": "【少女】{r}それじゃ、ちょっと、{r}じっとしてて―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Now then, just hold still for a{r}moment—{w}{c}",
+   "tl": "Now then, just hold still for a moment—"
   },
   {
    "id": "SC_S/11/22/2",
@@ -562,22 +652,26 @@
   {
    "id": "SC_S/11/23/0",
    "jp": "【少女】{r}脈が少し乱れているわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Your pulse is a little uneven...{w}{c}",
+   "tl": "Your pulse is a little uneven..."
   },
   {
    "id": "SC_S/11/23/1",
    "jp": "【少女】{r}それに、身体のあちこちに{r}擦り傷が・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}And you have scrapes all over your{r}body...{w}{c}",
+   "tl": "And you have scrapes all over your body..."
   },
   {
    "id": "SC_S/11/23/2",
    "jp": "【少女】{r}うん―――。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Mm-hm—{w}{c}",
+   "tl": "Mm-hm—"
   },
   {
    "id": "SC_S/11/23/3",
    "jp": "【少女】{r}他には、これといって{r}異常はないみたいだけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Other than that, nothing seems{r}especially wrong, but...{w}{c}",
+   "tl": "Other than that, nothing seems especially wrong, but..."
   },
   {
    "id": "SC_S/11/23/4",
@@ -587,17 +681,20 @@
   {
    "id": "SC_S/11/24/0",
    "jp": "【少女】{r}あら・・・？{r}この傷は何かしら？{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Oh...?{r}What's this wound?{w}{c}",
+   "tl": "Oh...? / What's this wound?"
   },
   {
    "id": "SC_S/11/24/1",
    "jp": "【少女】{r}額の中央に―――。{r}斬り傷みたいだけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Right in the middle of your{r}forehead— It looks like a sword{w}{c}【Girl】{r}cut...{w}{c}",
+   "tl": "Right in the middle of your forehead— It looks like a sword cut..."
   },
   {
    "id": "SC_S/11/24/2",
    "jp": "【少女】{r}痛くない？{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Doesn't it hurt?{w}{c}",
+   "tl": "Doesn't it hurt?"
   },
   {
    "id": "SC_S/11/24/3",
@@ -607,12 +704,14 @@
   {
    "id": "SC_S/11/25/0",
    "jp": "【少女】{r}・・・ふふ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}...Hee hee.{w}{c}",
+   "tl": "...Hee hee."
   },
   {
    "id": "SC_S/11/25/1",
    "jp": "【少女】{r}どうやら{r}心配するほどじゃないみたいね。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}It seems it's nothing to worry{r}about.{w}{c}",
+   "tl": "It seems it's nothing to worry about."
   },
   {
    "id": "SC_S/11/25/2",
@@ -622,7 +721,8 @@
   {
    "id": "SC_S/11/26/0",
    "jp": "【少女】{r}そう、{r}なら良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}I see.{r}I'm glad, then.{w}{c}",
+   "tl": "I see. / I'm glad, then."
   },
   {
    "id": "SC_S/11/26/1",
@@ -632,7 +732,8 @@
   {
    "id": "SC_S/11/27/0",
    "jp": "【少女】{r}そう、{r}なら良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}I see.{r}I'm glad, then.{w}{c}",
+   "tl": "I see. / I'm glad, then."
   },
   {
    "id": "SC_S/11/27/1",
@@ -642,17 +743,20 @@
   {
    "id": "SC_S/11/28/0",
    "jp": "【少女】{r}そう・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/11/28/1",
    "jp": "【少女】{r}無理をしているのでなければ、{r}良いのだけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}As long as you're not pushing{r}yourself too hard...{w}{c}",
+   "tl": "As long as you're not pushing yourself too hard..."
   },
   {
    "id": "SC_S/11/28/2",
    "jp": "【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/28/3",
@@ -662,17 +766,20 @@
   {
    "id": "SC_S/11/29/0",
    "jp": "【少女】{r}あ・・・、{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Oh...{w}{c}",
+   "tl": "Oh..."
   },
   {
    "id": "SC_S/11/29/1",
    "jp": "【少女】{r}ごめんなさい。{r}悪い事をきいてしまったみたいね。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}I'm sorry.{r}It seems I asked something I{w}{c}【Girl】{r}shouldn't have.{w}{c}",
+   "tl": "I'm sorry. / It seems I asked something I shouldn't have."
   },
   {
    "id": "SC_S/11/29/2",
    "jp": "【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/29/3",
@@ -682,17 +789,20 @@
   {
    "id": "SC_S/11/30/0",
    "jp": "【少女】{r}・・・大丈夫？{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}...Are you all right?{w}{c}",
+   "tl": "...Are you all right?"
   },
   {
    "id": "SC_S/11/30/1",
    "jp": "【少女】{r}無理に話さなくてもいいの。{r}何かとても、{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}You don't have to talk about it.{r}If something truly{w}{c}",
+   "tl": "You don't have to talk about it. / If something truly"
   },
   {
    "id": "SC_S/11/30/2",
    "jp": "【美里】{r}辛い事があったのなら・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}painful has happened to you...{w}{c}",
+   "tl": "painful has happened to you..."
   },
   {
    "id": "SC_S/11/30/3",
@@ -702,12 +812,14 @@
   {
    "id": "SC_S/11/31/0",
    "jp": "【少女】{r}そう・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/11/31/1",
    "jp": "【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/31/2",
@@ -717,17 +829,20 @@
   {
    "id": "SC_S/11/32/0",
    "jp": "【少女】{r}大丈夫？{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Are you all right?{w}{c}",
+   "tl": "Are you all right?"
   },
   {
    "id": "SC_S/11/32/1",
    "jp": "【少女】{r}何だかとても、{r}辛そうな顔をしてるわ？{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}You look like you're in a great deal{r}of pain.{w}{c}",
+   "tl": "You look like you're in a great deal of pain."
   },
   {
    "id": "SC_S/11/32/2",
    "jp": "【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/32/3",
@@ -737,7 +852,8 @@
   {
    "id": "SC_S/11/33/0",
    "jp": "【少女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/33/1",
@@ -747,17 +863,20 @@
   {
    "id": "SC_S/11/34/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}私の名前は、{l}美里{(}みさと{)}　{l}藍{(}あおい{)}。{r}美しい里に、{l}藍色{(}あいいろ{)}の{l}藍{(}あい{)}―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}My name is Aoi Misato.{r}\"Misato\" for a beautiful village,{w}{c}【Girl】{r}\"Aoi\" for indigo—{w}{c}",
+   "tl": "My name is Aoi Misato. / \"Misato\" for a beautiful village, \"Aoi\" for indigo—"
   },
   {
    "id": "SC_S/11/34/1",
    "jp": "【美里】{r}この街道の先の{l}内藤新宿{(}ないとうしんじゅく{)}で、{r}診療所の手伝いをしているの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I help out at a clinic in{r}Naito-Shinjuku, just down this road.{w}{c}",
+   "tl": "I help out at a clinic in Naito-Shinjuku, just down this road."
   },
   {
    "id": "SC_S/11/34/2",
    "jp": "【美里】{r}あなたの名前は？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What's your name?{w}{c}",
+   "tl": "What's your name?"
   },
   {
    "id": "SC_S/11/34/3",
@@ -767,22 +886,26 @@
   {
    "id": "SC_S/11/35/0",
    "jp": "【美里】{r}でも・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But...{w}{c}",
+   "tl": "But..."
   },
   {
    "id": "SC_S/11/35/1",
    "jp": "【美里】{r}こうしてこんなところで会えたのも、{r}きっと何かの巡り合わせだもの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Meeting like this, here of all{r}places, must be some kind of fate.{w}{c}",
+   "tl": "Meeting like this, here of all places, must be some kind of fate."
   },
   {
    "id": "SC_S/11/35/2",
    "jp": "【美里】{r}それに、このままじゃあなたの事、{r}なんて呼んだらいいかわからないわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Besides, at this rate I won't know{r}what to call you.{w}{c}",
+   "tl": "Besides, at this rate I won't know what to call you."
   },
   {
    "id": "SC_S/11/35/3",
    "jp": "【美里】{r}だから・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}So...{w}{c}",
+   "tl": "So..."
   },
   {
    "id": "SC_S/11/35/4",
@@ -792,42 +915,50 @@
   {
    "id": "SC_S/11/36/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}私の名前は、{l}美里{(}みさと{)}　{l}藍{(}あおい{)}。{r}美しい里に、{l}藍色{(}あいいろ{)}の{l}藍{(}あい{)}―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}My name is Aoi Misato.{r}\"Misato\" for a beautiful village,{w}{c}【Girl】{r}\"Aoi\" for indigo—{w}{c}",
+   "tl": "My name is Aoi Misato. / \"Misato\" for a beautiful village, \"Aoi\" for indigo—"
   },
   {
    "id": "SC_S/11/36/1",
    "jp": "【美里】{r}この街道の先の{l}内藤新宿{(}ないとうしんじゅく{)}で、{r}診療所の手伝いをしているの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I help out at a clinic in{r}Naito-Shinjuku, just down this road.{w}{c}",
+   "tl": "I help out at a clinic in Naito-Shinjuku, just down this road."
   },
   {
    "id": "SC_S/11/36/2",
    "jp": "【美里】{r}あなたの名前は？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What's your name?{w}{c}",
+   "tl": "What's your name?"
   },
   {
    "id": "SC_S/11/36/3",
    "jp": "{on}{or}【美里】{r}いい名前ね。{pm}　{pn}さん。{w}{c}",
-   "en": ""
+   "en": "{on}{or}【Misato】{r}What a nice name. {pn}{r}{pm}-san.{w}{c}",
+   "tl": "What a nice name. {pn} {pm}-san."
   },
   {
    "id": "SC_S/11/36/4",
    "jp": "{oa}{ef01x+000y+000w+000h+000s3ci3}{ch00202}【美里】{r}うふふ、{pa}ね。{w}{c}",
-   "en": ""
+   "en": "{oa}{ef01x+000y+000w+000h+000s3ci3}{ch00202}【Misato】{r}Hee hee, {pa}, then.{w}{c}",
+   "tl": "Hee hee, {pa}, then."
   },
   {
    "id": "SC_S/11/36/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}さっきより、顔色は良くなっている{r}みたいだけど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}You do look better than you did{r}earlier, but...{w}{c}",
+   "tl": "You do look better than you did earlier, but..."
   },
   {
    "id": "SC_S/11/36/6",
    "jp": "【美里】{r}そうだ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Oh, I know.{w}{c}",
+   "tl": "Oh, I know."
   },
   {
    "id": "SC_S/11/36/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5086}【美里】{r}この{l}漢方薬{(}かんぽうやく{)}を飲むといいわ。{r}気分が楽になるから。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5086}【Misato】{r}You should take this herbal{r}medicine.{w}{c}【Misato】{r}It will make you feel better.{w}{c}",
+   "tl": "You should take this herbal medicine. / It will make you feel better."
   },
   {
    "id": "SC_S/11/36/8",
@@ -837,7 +968,8 @@
   {
    "id": "SC_S/11/37/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/37/1",
@@ -847,17 +979,20 @@
   {
    "id": "SC_S/11/38/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}遠慮しないで。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Please, don't hold back.{w}{c}",
+   "tl": "Please, don't hold back."
   },
   {
    "id": "SC_S/11/38/1",
    "jp": "【美里】{r}丁度、薬の仕入れの買い付けに{r}行った帰りなの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I was just on my way back from{r}buying medicine supplies.{w}{c}",
+   "tl": "I was just on my way back from buying medicine supplies."
   },
   {
    "id": "SC_S/11/38/2",
    "jp": "【美里】{r}役に立って良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm glad it could be of use.{w}{c}",
+   "tl": "I'm glad it could be of use."
   },
   {
    "id": "SC_S/11/38/3",
@@ -867,17 +1002,20 @@
   {
    "id": "SC_S/11/39/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}遠慮しないで。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Please, don't hold back.{w}{c}",
+   "tl": "Please, don't hold back."
   },
   {
    "id": "SC_S/11/39/1",
    "jp": "【美里】{r}丁度、薬の仕入れの買い付けに{r}行った帰りなの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I was just on my way back from{r}buying medicine supplies.{w}{c}",
+   "tl": "I was just on my way back from buying medicine supplies."
   },
   {
    "id": "SC_S/11/39/2",
    "jp": "【美里】{r}役に立って良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm glad it could be of use.{w}{c}",
+   "tl": "I'm glad it could be of use."
   },
   {
    "id": "SC_S/11/39/3",
@@ -887,17 +1025,20 @@
   {
    "id": "SC_S/11/40/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}遠慮しないで。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Please, don't hold back.{w}{c}",
+   "tl": "Please, don't hold back."
   },
   {
    "id": "SC_S/11/40/1",
    "jp": "【美里】{r}丁度、薬の仕入れの買い付けに{r}行った帰りなの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I was just on my way back from{r}buying medicine supplies.{w}{c}",
+   "tl": "I was just on my way back from buying medicine supplies."
   },
   {
    "id": "SC_S/11/40/2",
    "jp": "【美里】{r}役に立って良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm glad it could be of use.{w}{c}",
+   "tl": "I'm glad it could be of use."
   },
   {
    "id": "SC_S/11/40/3",
@@ -907,12 +1048,14 @@
   {
    "id": "SC_S/11/41/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/41/1",
    "jp": "【美里】{r}でも、具合の悪そうな人を{r}見過ごす事ができなくて。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But I just can't ignore someone who{r}looks unwell.{w}{c}",
+   "tl": "But I just can't ignore someone who looks unwell."
   },
   {
    "id": "SC_S/11/41/2",
@@ -922,7 +1065,8 @@
   {
    "id": "SC_S/11/42/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/42/1",
@@ -932,12 +1076,14 @@
   {
    "id": "SC_S/11/43/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/43/1",
    "jp": "【美里】{r}でも、具合の悪そうな人を{r}見過ごす事ができなくて。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But I just can't ignore someone who{r}looks unwell.{w}{c}",
+   "tl": "But I just can't ignore someone who looks unwell."
   },
   {
    "id": "SC_S/11/43/2",
@@ -947,12 +1093,14 @@
   {
    "id": "SC_S/11/44/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}丁度、薬の仕入れの買い付けに{r}行った帰りなの。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I was just on my way back from{r}buying medicine supplies.{w}{c}",
+   "tl": "I was just on my way back from buying medicine supplies."
   },
   {
    "id": "SC_S/11/44/1",
    "jp": "【美里】{r}遠慮はしないで。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Please, don't be shy.{w}{c}",
+   "tl": "Please, don't be shy."
   },
   {
    "id": "SC_S/11/44/2",
@@ -962,12 +1110,14 @@
   {
    "id": "SC_S/11/45/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/45/1",
    "jp": "【美里】{r}でも、具合の悪そうな人を{r}見過ごす事ができなくて。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But I just can't ignore someone who{r}looks unwell.{w}{c}",
+   "tl": "But I just can't ignore someone who looks unwell."
   },
   {
    "id": "SC_S/11/45/2",
@@ -977,152 +1127,182 @@
   {
    "id": "SC_S/11/46/0",
    "jp": "【美里】{r}あッ、すみません。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Oh, excuse me.{w}{c}",
+   "tl": "Oh, excuse me."
   },
   {
    "id": "SC_S/11/46/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【美里】{r}お水を頂けますか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Could we have some water, please?{w}{c}",
+   "tl": "Could we have some water, please?"
   },
   {
    "id": "SC_S/11/46/2",
    "jp": "【茶屋の娘】{r}へえ。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl】{r}Yes'm.{w}{c}",
+   "tl": "Yes'm."
   },
   {
    "id": "SC_S/11/46/3",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}待っててね。{r}今、お水を頼んだから。{w}{c}",
-   "en": ""
+   "en": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Wait here.{r}I've asked for some water.{w}{c}",
+   "tl": "Wait here. / I've asked for some water."
   },
   {
    "id": "SC_S/11/46/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi3}{bk3}【客の声】{r}おい、いよいよ、幕府が{l}長州{(}ちょうしゅう{)}に{r}出兵するらしいぞ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi3}{bk3}【Customer's Voice】{r}Hey, word is the shogunate's finally{r}sending troops to Choshu.{w}{c}",
+   "tl": "Hey, word is the shogunate's finally sending troops to Choshu."
   },
   {
    "id": "SC_S/11/46/5",
    "jp": "【客の声】{r}だけどよ、この前の{l}長州征伐{(}ちょうしゅうせいばつ{)}じゃ、{r}何の戦果も上げられなかったんだろ？{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}But last time they marched on{r}Choshu, they didn't win a thing,{w}{c}【Customer's Voice】{r}right?{w}{c}",
+   "tl": "But last time they marched on Choshu, they didn't win a thing, right?"
   },
   {
    "id": "SC_S/11/46/6",
    "jp": "【客の声】{r}ありゃ、{l}薩摩{(}さつま{)}の{l}西郷{(}イ　モ{)}が、{l}征長軍{(}せいちょうぐん{)}を{r}{l}誑{(}たぶら{)}かしたって話だぜ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Folks say that Satsuma bumpkin Saigo{r}pulled the wool over the army's{w}{c}【Customer's Voice】{r}eyes.{w}{c}",
+   "tl": "Folks say that Satsuma bumpkin Saigo pulled the wool over the army's eyes."
   },
   {
    "id": "SC_S/11/46/7",
    "jp": "【客の声】{r}じゃ、今度は、激しい{l}戦{(}いくさ{)}に{r}なるんかいな。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}So this time it's gonna be a real{r}bloody war, huh?{w}{c}",
+   "tl": "So this time it's gonna be a real bloody war, huh?"
   },
   {
    "id": "SC_S/11/46/8",
    "jp": "【客の声】{r}おォ。江戸でもそのための兵を{r}募集してるって話だ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Yeah. Heard they're even recruiting{r}soldiers for it here in Edo.{w}{c}",
+   "tl": "Yeah. Heard they're even recruiting soldiers for it here in Edo."
   },
   {
    "id": "SC_S/11/46/9",
    "jp": "【客の声】{r}{l}手柄{(}てがら{)}を立てれば、{l}褒美{(}ほうび{)}も貰えるってよ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Do something brave and you'll get a{r}reward, they say.{w}{c}",
+   "tl": "Do something brave and you'll get a reward, they say."
   },
   {
    "id": "SC_S/11/46/10",
    "jp": "【客の声】{r}おォおォ、そうだそうだ―――。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Oh yeah, that's right, that's right—{w}{c}",
+   "tl": "Oh yeah, that's right, that's right—"
   },
   {
    "id": "SC_S/11/46/11",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6137}{mi3}{mu27}【美里】{r}嫌な時代ね・・・。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6137}{mi3}{mu27}【Misato】{r}What awful times these are...{w}{c}",
+   "tl": "What awful times these are..."
   },
   {
    "id": "SC_S/11/46/12",
    "jp": "【美里】{r}同じ国の人間同士が傷つけあって。{r}同じ街に住む人間さえも争って・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}People of the same country hurting{r}each other. Even neighbors in the{w}{c}【Misato】{r}same town fighting...{w}{c}",
+   "tl": "People of the same country hurting each other. Even neighbors in the same town fighting..."
   },
   {
    "id": "SC_S/11/46/13",
    "jp": "【美里】{r}きっと、こんな時代は間違っていると{r}わかっていても、誰も止められない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Everyone surely knows these times{r}are wrong, yet no one can stop it.{w}{c}",
+   "tl": "Everyone surely knows these times are wrong, yet no one can stop it."
   },
   {
    "id": "SC_S/11/46/14",
    "jp": "【美里】{r}こうしている間にも、{l}尊{(}とうと{)}い命が{r}失われていく・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Even as we sit here, precious lives{r}are being lost...{w}{c}",
+   "tl": "Even as we sit here, precious lives are being lost..."
   },
   {
    "id": "SC_S/11/46/15",
    "jp": "【美里】{r}どうなってしまうのかしら・・・{r}この国は。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What will become of it...{r}of this country?{w}{c}",
+   "tl": "What will become of it... / of this country?"
   },
   {
    "id": "SC_S/11/46/16",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/46/17",
    "jp": "{xa30018}【美里】{r}あッ、ごめんなさい。{r}あなたにいっても仕方ないのに。{w}{c}",
-   "en": ""
+   "en": "{xa30018}【Misato】{r}Oh, I'm sorry.{r}There's no use telling you all this.{w}{c}",
+   "tl": "Oh, I'm sorry. / There's no use telling you all this."
   },
   {
    "id": "SC_S/11/46/18",
    "jp": "【美里】{r}何だか、あなたを見ていると―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Somehow, when I look at you—{w}{c}",
+   "tl": "Somehow, when I look at you—"
   },
   {
    "id": "SC_S/11/46/19",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/46/20",
    "jp": "{mo3}【美里】{r}いえ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Misato】{r}No...{w}{c}",
+   "tl": "No..."
   },
   {
    "id": "SC_S/11/46/21",
    "jp": "【美里】{r}何でもないの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's nothing.{w}{c}",
+   "tl": "It's nothing."
   },
   {
    "id": "SC_S/11/46/22",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}{mi3}{mu07}【美里】{r}{pm}さんは、{l}何処{(}ど　こ{)}のご出身？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{ef01x+000y+000w+000h+000s3ci3}{ch00200}{mi3}{mu07}【Misato】{r}Where are you from, {pm}-san?{w}{c}",
+   "tl": "Where are you from, {pm}-san?"
   },
   {
    "id": "SC_S/11/46/23",
    "jp": "{op}【美里】{r}歳は、お{l}幾{(}いく{)}つ？{w}{c}",
-   "en": ""
+   "en": "{op}【Misato】{r}And how old are you?{w}{c}",
+   "tl": "And how old are you?"
   },
   {
    "id": "SC_S/11/46/24",
    "jp": "{ob}【美里】{r}そう・・・。{w}{c}",
-   "en": ""
+   "en": "{ob}【Misato】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/11/46/25",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/46/26",
    "jp": "【茶屋の娘の声】{r}お待たせしました～。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl's Voice】{r}Here y'are!{w}{c}",
+   "tl": "Here y'are!"
   },
   {
    "id": "SC_S/11/46/27",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu26}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30120}【茶屋の娘】{r}どうぞ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu26}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30120}【Teahouse Girl】{r}Here.{w}{c}",
+   "tl": "Here."
   },
   {
    "id": "SC_S/11/46/28",
    "jp": "【美里】{r}ありがとう。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Thank you.{w}{c}",
+   "tl": "Thank you."
   },
   {
    "id": "SC_S/11/46/29",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【茶屋の娘】{r}お客さん、具合悪いだか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【Teahouse Girl】{r}Mister, ya feelin' poorly?{w}{c}",
+   "tl": "Mister, ya feelin' poorly?"
   },
   {
    "id": "SC_S/11/46/30",
@@ -1132,32 +1312,38 @@
   {
    "id": "SC_S/11/47/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【茶屋の娘】{r}{l}おしょすごど{(}は　ず　か　し　い{)}～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Teahouse Girl】{r}Oh, how embarrassin'!{w}{c}",
+   "tl": "Oh, how embarrassin'!"
   },
   {
    "id": "SC_S/11/47/1",
    "jp": "【茶屋の娘】{r}もう、お客さんたら、おらを{r}からかったって、何も出ないだよ。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl】{r}Aw, mister, teasin' me won't get ya{r}nothin' extra, y'know.{w}{c}",
+   "tl": "Aw, mister, teasin' me won't get ya nothin' extra, y'know."
   },
   {
    "id": "SC_S/11/47/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【茶屋の娘】{r}だども、その様子なら、{r}大丈夫なようだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}【Teahouse Girl】{r}Still, lookin' at ya, seems ya'll be{r}just fine.{w}{c}",
+   "tl": "Still, lookin' at ya, seems ya'll be just fine."
   },
   {
    "id": "SC_S/11/47/3",
    "jp": "【美里】{r}そうね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I think so.{w}{c}",
+   "tl": "Yes, I think so."
   },
   {
    "id": "SC_S/11/47/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/47/5",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/47/6",
@@ -1167,7 +1353,8 @@
   {
    "id": "SC_S/11/48/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【茶屋の娘】{r}大丈夫だか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Teahouse Girl】{r}Ya all right?{w}{c}",
+   "tl": "Ya all right?"
   },
   {
    "id": "SC_S/11/48/1",
@@ -1177,7 +1364,8 @@
   {
    "id": "SC_S/11/49/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【茶屋の娘】{r}え？どっか痛いだか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Teahouse Girl】{r}Huh? Somethin' hurtin' ya?{w}{c}",
+   "tl": "Huh? Somethin' hurtin' ya?"
   },
   {
    "id": "SC_S/11/49/1",
@@ -1187,27 +1375,32 @@
   {
    "id": "SC_S/11/50/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30125}【茶屋の娘】{r}変な人だなや。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30125}【Teahouse Girl】{r}What a strange fella.{w}{c}",
+   "tl": "What a strange fella."
   },
   {
    "id": "SC_S/11/50/1",
    "jp": "【茶屋の娘】{r}だども、その様子なら、{r}大丈夫なようだな。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl】{r}Still, lookin' at ya, seems ya'll be{r}just fine.{w}{c}",
+   "tl": "Still, lookin' at ya, seems ya'll be just fine."
   },
   {
    "id": "SC_S/11/50/2",
    "jp": "【美里】{r}そうね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I think so.{w}{c}",
+   "tl": "Yes, I think so."
   },
   {
    "id": "SC_S/11/50/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/50/4",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/50/5",
@@ -1217,7 +1410,8 @@
   {
    "id": "SC_S/11/51/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【茶屋の娘】{r}あわわ、すまねえだッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Teahouse Girl】{r}Eek, I'm awful sorry!!{w}{c}",
+   "tl": "Eek, I'm awful sorry!!"
   },
   {
    "id": "SC_S/11/51/1",
@@ -1262,7 +1456,8 @@
   {
    "id": "SC_S/11/54/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【茶屋の娘】{r}大丈夫だか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00805}【Teahouse Girl】{r}Ya all right?{w}{c}",
+   "tl": "Ya all right?"
   },
   {
    "id": "SC_S/11/54/1",
@@ -1297,7 +1492,8 @@
   {
    "id": "SC_S/11/56/2",
    "jp": "【美里】{r}そうね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I think so.{w}{c}",
+   "tl": "Yes, I think so."
   },
   {
    "id": "SC_S/11/56/3",
@@ -1332,7 +1528,8 @@
   {
    "id": "SC_S/11/58/0",
    "jp": "【美里】{r}そう・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/11/58/1",
@@ -1362,12 +1559,14 @@
   {
    "id": "SC_S/11/59/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/59/3",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/59/4",
@@ -1427,17 +1626,20 @@
   {
    "id": "SC_S/11/63/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/63/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/63/2",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/63/3",
@@ -1457,17 +1659,20 @@
   {
    "id": "SC_S/11/65/0",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/65/1",
    "jp": "【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/65/2",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/65/3",
@@ -1487,17 +1692,20 @@
   {
    "id": "SC_S/11/67/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/67/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}まだ、少しの間、そこにいるから、{r}具合が悪くなったら、声をかけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I'll be over there a little while{r}longer, so call me if you start{w}{c}【Misato】{r}feeling unwell.{w}{c}",
+   "tl": "I'll be over there a little while longer, so call me if you start feeling unwell."
   },
   {
    "id": "SC_S/11/67/2",
    "jp": "{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/67/3",
@@ -2337,7 +2545,8 @@
   {
    "id": "SC_S/11/99/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa30017}【美里】{r}それじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa30017}【Misato】{r}Take care, then.{w}{c}",
+   "tl": "Take care, then."
   },
   {
    "id": "SC_S/11/99/5",
@@ -2562,7 +2771,8 @@
   {
    "id": "SC_S/11/101/12",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/101/13",
@@ -2697,7 +2907,8 @@
   {
    "id": "SC_S/11/111/0",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/111/1",
@@ -3467,7 +3678,8 @@
   {
    "id": "SC_S/11/135/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00204}【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/135/2",
@@ -3522,7 +3734,8 @@
   {
    "id": "SC_S/11/139/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/139/1",
@@ -3552,7 +3765,8 @@
   {
    "id": "SC_S/11/141/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/141/1",
@@ -3582,7 +3796,8 @@
   {
    "id": "SC_S/11/143/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I'm sorry...{w}{c}",
+   "tl": "I'm sorry..."
   },
   {
    "id": "SC_S/11/143/1",
@@ -3612,7 +3827,8 @@
   {
    "id": "SC_S/11/144/3",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/144/4",
@@ -4152,17 +4368,20 @@
   {
    "id": "SC_S/11/158/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}さっきより、顔色は良くなっている{r}みたいだけど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}You do look better than you did{r}earlier, but...{w}{c}",
+   "tl": "You do look better than you did earlier, but..."
   },
   {
    "id": "SC_S/11/158/3",
    "jp": "【美里】{r}そうだ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Oh, I know.{w}{c}",
+   "tl": "Oh, I know."
   },
   {
    "id": "SC_S/11/158/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5086}【美里】{r}この{l}漢方薬{(}かんぽうやく{)}を飲むといいわ。{r}気分が楽になるから。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5086}【Misato】{r}You should take this herbal{r}medicine.{w}{c}【Misato】{r}It will make you feel better.{w}{c}",
+   "tl": "You should take this herbal medicine. / It will make you feel better."
   },
   {
    "id": "SC_S/11/158/5",
@@ -4172,32 +4391,38 @@
   {
    "id": "SC_S/11/159/0",
    "jp": "【美里】{r}あッ、すみません。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Oh, excuse me.{w}{c}",
+   "tl": "Oh, excuse me."
   },
   {
    "id": "SC_S/11/159/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【美里】{r}お水を頂けますか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Could we have some water, please?{w}{c}",
+   "tl": "Could we have some water, please?"
   },
   {
    "id": "SC_S/11/159/2",
    "jp": "【茶屋の娘】{r}へえ。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl】{r}Yes'm.{w}{c}",
+   "tl": "Yes'm."
   },
   {
    "id": "SC_S/11/159/3",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}待っててね。{r}今、お水を頼んだから。{w}{c}",
-   "en": ""
+   "en": "{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Wait here.{r}I've asked for some water.{w}{c}",
+   "tl": "Wait here. / I've asked for some water."
   },
   {
    "id": "SC_S/11/159/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi3}{bk3}【客の声】{r}おい、いよいよ、幕府が{l}長州{(}ちょうしゅう{)}に{r}出兵するらしいぞ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi3}{bk3}【Customer's Voice】{r}Hey, word is the shogunate's finally{r}sending troops to Choshu.{w}{c}",
+   "tl": "Hey, word is the shogunate's finally sending troops to Choshu."
   },
   {
    "id": "SC_S/11/159/5",
    "jp": "【客の声】{r}だけどよ、この前の{l}長州征伐{(}ちょうしゅうせいばつ{)}じゃ、{r}何の戦果も上げられなかったんだろ？{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}But last time they marched on{r}Choshu, they didn't win a thing,{w}{c}【Customer's Voice】{r}right?{w}{c}",
+   "tl": "But last time they marched on Choshu, they didn't win a thing, right?"
   },
   {
    "id": "SC_S/11/159/6",
@@ -4207,97 +4432,116 @@
   {
    "id": "SC_S/11/159/7",
    "jp": "【客の声】{r}じゃ、今度は、激しい{l}戦{(}いくさ{)}に{r}なるんかいな。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}So this time it's gonna be a real{r}bloody war, huh?{w}{c}",
+   "tl": "So this time it's gonna be a real bloody war, huh?"
   },
   {
    "id": "SC_S/11/159/8",
    "jp": "【客の声】{r}おォ。江戸でもそのための兵を{r}募集してるって話だ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Yeah. Heard they're even recruiting{r}soldiers for it here in Edo.{w}{c}",
+   "tl": "Yeah. Heard they're even recruiting soldiers for it here in Edo."
   },
   {
    "id": "SC_S/11/159/9",
    "jp": "【客の声】{r}{l}手柄{(}てがら{)}を立てれば、{l}褒美{(}ほうび{)}も貰えるってよ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Do something brave and you'll get a{r}reward, they say.{w}{c}",
+   "tl": "Do something brave and you'll get a reward, they say."
   },
   {
    "id": "SC_S/11/159/10",
    "jp": "【客の声】{r}おォおォ、そうだそうだ―――。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Oh yeah, that's right, that's right—{w}{c}",
+   "tl": "Oh yeah, that's right, that's right—"
   },
   {
    "id": "SC_S/11/159/11",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6137}{mi3}{mu27}【美里】{r}嫌な時代ね・・・。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6137}{mi3}{mu27}【Misato】{r}What awful times these are...{w}{c}",
+   "tl": "What awful times these are..."
   },
   {
    "id": "SC_S/11/159/12",
    "jp": "【美里】{r}同じ国の人間同士が傷つけあって。{r}同じ街に住む人間さえも争って・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}People of the same country hurting{r}each other. Even neighbors in the{w}{c}【Misato】{r}same town fighting...{w}{c}",
+   "tl": "People of the same country hurting each other. Even neighbors in the same town fighting..."
   },
   {
    "id": "SC_S/11/159/13",
    "jp": "【美里】{r}きっと、こんな時代は間違っていると{r}わかっていても、誰も止められない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Everyone surely knows these times{r}are wrong, yet no one can stop it.{w}{c}",
+   "tl": "Everyone surely knows these times are wrong, yet no one can stop it."
   },
   {
    "id": "SC_S/11/159/14",
    "jp": "【美里】{r}こうしている間にも、{l}尊{(}とうと{)}い命が{r}失われていく・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Even as we sit here, precious lives{r}are being lost...{w}{c}",
+   "tl": "Even as we sit here, precious lives are being lost..."
   },
   {
    "id": "SC_S/11/159/15",
    "jp": "【美里】{r}どうなってしまうのかしら・・・{r}この国は。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What will become of it...{r}of this country?{w}{c}",
+   "tl": "What will become of it... / of this country?"
   },
   {
    "id": "SC_S/11/159/16",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/159/17",
    "jp": "{xa30018}【美里】{r}あッ、ごめんなさい。{r}あなたにいっても仕方ないのに。{w}{c}",
-   "en": ""
+   "en": "{xa30018}【Misato】{r}Oh, I'm sorry.{r}There's no use telling you all this.{w}{c}",
+   "tl": "Oh, I'm sorry. / There's no use telling you all this."
   },
   {
    "id": "SC_S/11/159/18",
    "jp": "【美里】{r}何だか、あなたを見ていると―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Somehow, when I look at you—{w}{c}",
+   "tl": "Somehow, when I look at you—"
   },
   {
    "id": "SC_S/11/159/19",
    "jp": "【美里】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/159/20",
    "jp": "{mo3}【美里】{r}いえ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Misato】{r}No...{w}{c}",
+   "tl": "No..."
   },
   {
    "id": "SC_S/11/159/21",
    "jp": "【美里】{r}何でもないの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's nothing.{w}{c}",
+   "tl": "It's nothing."
   },
   {
    "id": "SC_S/11/159/22",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w20}【茶屋の娘の声】{r}お待たせしました～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg0000}{w20}【Teahouse Girl's Voice】{r}Here y'are!{w}{c}",
+   "tl": "Here y'are!"
   },
   {
    "id": "SC_S/11/159/23",
    "jp": "{mi3}{mu26}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30120}【茶屋の娘】{r}どうぞ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu26}{w30}{ef01x+000y+000w+000h+000s3ci3}{ch00802}{xa30120}【Teahouse Girl】{r}Here.{w}{c}",
+   "tl": "Here."
   },
   {
    "id": "SC_S/11/159/24",
    "jp": "【美里】{r}ありがとう。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Thank you.{w}{c}",
+   "tl": "Thank you."
   },
   {
    "id": "SC_S/11/159/25",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【茶屋の娘】{r}お客さん、具合悪いだか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00800}【Teahouse Girl】{r}Mister, ya feelin' poorly?{w}{c}",
+   "tl": "Mister, ya feelin' poorly?"
   },
   {
    "id": "SC_S/11/159/26",

@@ -196,8 +196,12 @@ def main(argv=None):
                     help="untranslated pages become <id> filler (only ids starting with a PREFIX, if given: bisecting)")
     ap.add_argument("--qa", action="append", default=[], help="ID=TEXT: override one page's English")
     ap.add_argument("--fill", action="store_true", help="data markers fill the whole field (box measuring)")
+    ap.add_argument("--no-en", action="store_true", help="ignore script/ English (tests: identity and marker builds)")
     args = ap.parse_args(argv)
     qa = dict(x.split("=", 1) for x in args.qa)
+
+    def en_of(e):
+        return qa.get(e["id"]) or ("" if args.no_en else e["en"])
 
     full = font.fpk_parse(open(os.path.join(TREE, "DATS/ADV/FONT1.FPK"), "rb").read())
     full.update(font.fpk_parse(open(os.path.join(TREE, "DATS/ADV/FONT2.FPK"), "rb").read()))
@@ -210,7 +214,7 @@ def main(argv=None):
     for docs in banks.values():
         for d in docs.values():
             for e in d["entries"]:
-                en = qa.get(e["id"]) or e["en"]
+                en = en_of(e)
                 pages[e["id"]] = (en, True) if en else ((marker(e), True) if marked(e["id"]) else (e["jp"], False))
     data_docs = load_docs("data/*.json")
     strings, tags = [], []  # (doc, entry, English text) for every data string that changes
@@ -220,12 +224,12 @@ def main(argv=None):
                 continue
             tag = f"#{len(tags):05d}"
             tags.append(f"{tag}\t{e['id']}\n")
-            en = qa.get(e["id"]) or e["en"]
+            en = en_of(e)
             if en or marked(e["id"]):
                 strings.append((d, e, en or data_marker(e, tag, args.fill)))
     # address forms ({prNN}): one table copied into every scene's sub-entry 4 (tools/cn2.py)
     cn2_doc = json.load(open(cn2.JSON, encoding="utf-8"))["entries"]
-    forms = {e["off"]: (qa.get(e["id"]) or e["en"] or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
+    forms = {e["off"]: (en_of(e) or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
              for k, e in enumerate(cn2_doc)}
     forms_en = {e["off"] for e in cn2_doc if forms[e["off"]] != e["jp"]}
     used = jp_used()

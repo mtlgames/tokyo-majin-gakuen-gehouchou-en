@@ -1,0 +1,491 @@
+"""Translation batches (docs/translator-brief.md): split untranslated text, check translator output, merge it back.
+
+    python -X utf8 tools/batches.py split [--size 3500] [--only PREFIX]  work/tl/bNNN.tsv + build/terms_bNNN.txt
+    python -X utf8 tools/batches.py check [bNNN ...]   a batch's .out.tsv; with no batch, all shipped English (check.py)
+    python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
+    python -X utf8 tools/batches.py speakers           speaker tags with no row in glossary.md ## Speakers
+    python -X utf8 tools/batches.py progress           translated / total units and JP chars, per bank / group
+
+Copied from the skill's assets/batches.py, adapter rewritten for this game. Units:
+  scene page body  `SC_S/101/0/5`      the text between the speaker tag and the page end; English auto-wraps into
+                                       36-letter lines, 2 per window, extra lines go on continuation pages
+  scene caption    `SC_S/101/0/9#cap`  the {fi}..{fo} location caption (vertical, 24 letters)
+  data string      `DAT/..@882`        written in place: English bytes <= the field's own (1 per letter, odd padded)
+  address form     `CN2@3F5`           {prNN} forms ({pn}さん -> {pn}-san)
+Identical units (same speaker + text, or same group + text) are one batch row; merge writes every copy.
+Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order.
+"""
+import json
+import re
+import sys
+from collections import Counter, defaultdict
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "tools"))
+TL = ROOT / "work/tl"
+SCRIPT = ROOT / "script"
+GLOSSARY = ROOT / "glossary.md"
+MAX_ENTRIES = 150
+
+# ---- ADAPTER: this game's text format ----
+LINE = 36  # letters per window line (docs/boxes.tsv dialogue: 18 digraph cells)
+LINES = 2  # window lines under the speaker plate
+MAX_PAGES = 2  # an English page may spill onto one continuation page, no more
+CAPTION_MAX = 24  # vertical caption letters (docs/boxes.tsv caption)
+SPEAKER_MAX = 34  # speaker plate = the window's first line, 【】 take a cell
+# display width of inline name commands (shortcut: real names are player-chosen, 7 = default 龍斗 -> Tatsuto)
+NAME_W = {"pm": 7, "pn": 7, "pa": 7}
+PR_W = 12  # {prNN} address form ("Tatsuto-san"); shortcut: the longest English cn2 form, re-measure in phase 7
+CMD = re.compile(r"\{[^{}]*\}")
+RAWB = re.compile(r"\[[0-9A-Fa-f]{2}\]")
+TOKEN = re.compile(r"\{[^{}]*\}|\[[0-9A-Fa-f]{2}\]")  # must survive translation
+CAPTION = re.compile(r"\{fi\}(.*?)(\{fo[^}]*\})")
+RUBY_VIEW = re.compile(r"\{l\}(.*?)\{\(\}(.*?)\{\)\}")
+CHARSET = set(map(chr, range(0x20, 0x7F))) | set("…—éè")  # tools/font.py CHARSET: the digraph letters
+KEEP_CHARS = set("【】Ψσ　")  # drawn from the Japanese font, 2 bytes each
+NO_TL_GROUPS = {"item.ruby", "item.30", "skill.44"}  # furigana bars: blank (D9), filled in phase 7
+VARIABLE = r"\{p[mna]\}|\{pr\d+\}"
+# D1 keeps honorifics: a glossary name followed by one of these needs the English suffix
+HONORIFICS = {"さん": "-san", "殿": "-dono", "様": "-sama", "さま": "-sama", "くん": "-kun", "クン": "-kun",
+              "君": "-kun", "ちゃん": "-chan", "先生": "-sensei", "どの": "-dono"}
+
+
+def kind_of(char):
+    if "぀" <= char <= "ゟ":
+        return "hiragana"
+    if "゠" <= char <= "ヿ":
+        return "katakana"
+    if "一" <= char <= "鿿" or char == "々":
+        return "kanji"
+    return "other"
+
+
+def has_term(jp, term):
+    """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
+    jp = jp.replace(" / ", "")
+    for m in re.finditer(re.escape(term), jp):
+        a, b = m.start(), m.end()
+        if (a == 0 or kind_of(jp[a - 1]) != kind_of(term[0])) and (b == len(jp) or kind_of(jp[b]) != kind_of(term[-1])):
+            return True
+    return False
+
+
+def scene_files():
+    for bank in ("SC_S", "SC_Y", "SC_I"):  # main story first, then the side events
+        for p in sorted((SCRIPT / "scenes" / bank).glob("*.json"), key=lambda p: int(p.stem)):
+            yield p
+
+
+def parse_page(jp):
+    """Page -> dict(head, tail, cap=(a, b, text) | None, span=(a, b) | None, speaker, view)."""
+    head, sep, tail = jp.partition("{_}")
+    caps = list(CAPTION.finditer(head))
+    cap = (caps[0].start(1), caps[0].end(1), caps[0][1]) if caps else None
+    toks = [(m.start(), m.end()) for m in re.finditer(r"[^{}]+(?![^{]*\})", head)
+            if not (cap and cap[0] <= m.start() < cap[1])]
+    out = {"head": head, "tail": sep + tail, "cap": cap, "span": None, "speaker": "", "view": ""}
+    if not toks:
+        return out
+    a, b = toks[0][0], toks[-1][1]
+    if head[b:].startswith("{)}"):
+        b += 3
+    if head[:a].endswith("{l}"):
+        a -= 3
+    body = head[a:b]
+    m = re.match(r"【([^】]*)】(\{r\})?", body)
+    if m:
+        out["speaker"] = m[1]
+        body = body[m.end():]
+    view = RUBY_VIEW.sub(lambda r: f"{r[1]}《{r[2]}》", body)
+    view = re.sub(r"^(\{r\})+|(\{r\})+$", "", view).replace("{r}", " / ")
+    out.update(span=(a, b), view=view)
+    return out
+
+
+def units():
+    """Every translatable unit: dict(id, kind, group, speaker, view, limit, doc path, entry)."""
+    import groups
+    out = []
+    for path in scene_files():
+        for e in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+            p = parse_page(e["jp"])
+            if p["cap"] and p["cap"][2].strip():
+                out.append(dict(id=e["id"] + "#cap", kind="caption", group="caption", speaker="",
+                                view=p["cap"][2], limit=f"{CAPTION_MAX}", path=path, eid=e["id"], field="tl_cap"))
+            if p["view"].strip(" /"):
+                out.append(dict(id=e["id"], kind="dlg" if p["speaker"] else "narr", group="dialogue",
+                                speaker=p["speaker"], view=p["view"], limit=f"{LINE}x{LINES}", path=path,
+                                eid=e["id"], field="tl"))
+    data_paths = {}
+    for path in sorted((SCRIPT / "data").glob("*.json")):
+        for e in json.loads(path.read_text(encoding="utf-8"))["entries"]:
+            data_paths[e["id"]] = (path, e)
+    for i, group, jp, _ in groups.rows():
+        if group in ("dialogue", "caption", "scroll", "scene_list") or group in NO_TL_GROUPS:
+            continue
+        if group == "address":
+            out.append(dict(id=i, kind="address", group=group, speaker="", view=jp, limit="", path=SCRIPT / "cn2.json",
+                            eid=i, field="tl"))
+            continue
+        path, e = data_paths[i]
+        junk = re.match(r"[\x20-\x7e]*", e["jp"])[0]
+        core = e["jp"][len(junk):].rstrip("　")
+        if not core.strip("　"):
+            continue
+        out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{e['max'] - len(junk)}b",
+                        path=path, eid=i, field="tl", junk=junk))
+    return out
+
+
+def dup_key(u):
+    return (u["group"], u["speaker"], u["view"])
+
+
+def data_bytes(en):
+    """In-place byte count of an English data string: ASCII runs pair into 2-byte digraphs, kept chars 2 bytes."""
+    n = 0
+    for m in re.finditer(r"\[[0-9A-Fa-f]{2}\]|[^\[\]【】Ψσ　]+|.", en):
+        s = m[0]
+        n += 1 if RAWB.fullmatch(s) else 2 if s in KEEP_CHARS else len(s) + len(s) % 2
+    return n
+
+
+def width(text):
+    return len(CMD.sub(lambda m: "x" * (PR_W if m[0].startswith("{pr") else NAME_W.get(m[0][1:-1], 0)), text))
+
+
+def wrap(en):
+    """English body -> lines of <= LINE letters; ` / ` forces a break."""
+    lines = []
+    for part in en.split(" / "):
+        cur = ""
+        for word in part.split():
+            if cur and width(cur + " " + word) > LINE:
+                lines.append(cur)
+                cur = word
+            else:
+                cur = f"{cur} {word}" if cur else word
+        lines.append(cur)
+    return lines
+
+
+def render_page(jp, tl, tl_cap, speakers):
+    """Japanese page + English body/caption -> the English page (commands kept, ruby dropped)."""
+    p = parse_page(jp)
+    head = p["head"]
+    edits = []
+    if p["cap"] and tl_cap:
+        edits.append((p["cap"][0], p["cap"][1], tl_cap))
+    if p["span"] and tl:
+        lines = wrap(tl)
+        spk = f"【{speakers[p['speaker']]}】{{r}}" if p["speaker"] else ""
+        pages = [spk + "{r}".join(lines[i:i + LINES]) for i in range(0, len(lines), LINES)]
+        edits.append((*p["span"], "{w}{c}".join(pages)))
+    for a, b, text in sorted(edits, reverse=True):
+        head = head[:a] + text + head[b:]
+    return head + p["tail"]
+
+
+def encodable(char):
+    return char in CHARSET
+# ---- end of ADAPTER ----
+
+
+def glossary():
+    """(terms, speakers, names): terms = [(JP forms, EN forms, avoid)] from every | JP | EN | max | notes | Avoid |
+    table except ## Speakers, which maps a JP speaker tag to its English plate; names = JP character names."""
+    terms, speakers, names, section = [], {}, [], ""
+    if not GLOSSARY.exists():
+        return terms, speakers, names
+    for line in GLOSSARY.read_text(encoding="utf-8").splitlines():
+        if line.startswith("## "):
+            section = line[3:].strip()
+            continue
+        cells = [c.strip() for c in line.strip().strip("|").split("|")]
+        if not line.startswith("|") or len(cells) < 2 or cells[0] in ("JP", "") or set(cells[0]) <= set("-: "):
+            continue
+        if section == "Speakers":
+            speakers[cells[0]] = cells[1]
+            continue
+        jps = [x.strip() for x in cells[0].split("/") if x.strip()]
+        avoid = [x.strip() for x in cells[4].split("/") if x.strip()] if len(cells) > 4 else []
+        terms.append((jps, [x.strip() for x in cells[1].split("/")], avoid))
+        if section == "Characters":
+            names += jps
+    return terms, speakers, names
+
+
+def problems(u, en, gl):
+    """Every rule, on one line of English."""
+    terms, speakers, names = gl
+    if not en.strip():
+        return ["empty English"]
+    out = []
+    if bad := sorted({c for c in TOKEN.sub("", en) if not encodable(c) and c not in KEEP_CHARS}):
+        out.append(f"unencodable characters {bad}")
+    if re.search(r"\\u[0-9a-fA-F]{4}|\\n", en) or "\t" in en:
+        out.append("escape sequence or tab in the English")
+    want, have = Counter(TOKEN.findall(u["view"])), Counter(TOKEN.findall(en))
+    if want != have:
+        out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
+    if re.search(f"({VARIABLE})(st|nd|rd|th)\\b", en):
+        out.append('ordinal suffix after a variable')
+    jp_plain = TOKEN.sub("", RUBY_VIEW.sub(r"\1", u["view"])).replace("《", "(").replace("》", ")")
+    en_flat = " ".join(TOKEN.sub(" ", en).replace(" / ", " ").split()).lower()
+    for jps, ens, avoid in terms:
+        if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_flat for e in ens):
+            out.append(f"glossary: {jps[0]} -> {ens[0]}")
+        out += [f"glossary Avoid: {a}" for a in avoid if re.search(rf"\b{re.escape(a)}\b", en)]
+    for name in names:
+        for jp_form, en_form in HONORIFICS.items():
+            if name + jp_form in jp_plain and en_form not in en:
+                out.append(f"honorific {name}{jp_form} needs {en_form}")
+    if u["kind"] in ("dlg", "narr"):
+        if u["speaker"] and u["speaker"] not in speakers:
+            out.append(f"speaker 【{u['speaker']}】 has no row in glossary.md ## Speakers")
+        lines = wrap(en)
+        if any(width(x) > LINE for x in lines):
+            out.append(f"a word wider than {LINE} letters")
+        if len(lines) > LINES * MAX_PAGES:
+            out.append(f"{len(lines)} lines: over {MAX_PAGES} windows of {LINES}, tighten it")
+    elif u["kind"] == "caption" and len(en) > CAPTION_MAX:
+        out.append(f"caption over {CAPTION_MAX} letters")
+    elif u["kind"] == "data" and data_bytes(en) > int(u["limit"][:-1]):
+        out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")
+    return out
+
+
+def index():
+    """id -> unit, and dup key -> [units]."""
+    us = units()
+    by_id = {}
+    dups = defaultdict(list)
+    for u in us:
+        assert u["id"] not in by_id, f"duplicate unit id {u['id']}"
+        by_id[u["id"]] = u
+        dups[dup_key(u)].append(u)
+    return by_id, dups
+
+
+_docs = {}
+
+
+def doc(path):
+    if path not in _docs:
+        _docs[path] = json.loads(path.read_text(encoding="utf-8"))
+    return _docs[path]
+
+
+def entry(u):
+    return next(e for e in doc(u["path"])["entries"] if e["id"] == u["eid"])
+
+
+def current(u):
+    return entry(u).get(u["field"], "")
+
+
+def read_tsv(path):
+    return [line.split("\t") for line in path.read_text(encoding="utf-8").splitlines() if line.strip()]
+
+
+def existing():
+    return sorted(TL.glob("b[0-9][0-9][0-9].tsv"))
+
+
+def split(size, only):
+    """Numbers on from the last batch and leaves out ids already batched, so a repeat run can't duplicate work."""
+    by_id, dups = index()
+    TL.mkdir(parents=True, exist_ok=True)
+    (ROOT / "build").mkdir(exist_ok=True)
+    taken = {r[0] for p in existing() for r in read_tsv(p)}
+    taken_keys = {dup_key(by_id[i]) for i in taken if i in by_id}
+    n = max((int(p.stem[1:]) for p in existing()), default=0)
+    _, speakers, _ = glossary()
+    terms = glossary()[0]
+    todo = []
+    for key, group in dups.items():
+        u = group[0]
+        if key in taken_keys or not u["id"].startswith(only) or all(current(x) for x in group):
+            continue
+        todo.append(u)
+    batches, cur, chars = [], [], 0
+    for u in todo:
+        c = len(TOKEN.sub("", u["view"]))
+        if cur and (chars + c > size or len(cur) >= MAX_ENTRIES or u["path"] != cur[-1]["path"] and chars > size * .7):
+            batches.append(cur)
+            cur, chars = [], 0
+        cur.append(u)
+        chars += c
+    if cur:
+        batches.append(cur)
+    new_spk = set(speakers) | {i[4:] for i in taken if i.startswith("spk:")}
+    for batch in batches:
+        n += 1
+        name = f"b{n:03d}"
+        path = TL / f"{name}.tsv"
+        if path.exists():
+            sys.exit(f"{path} already exists")
+        tags = list(dict.fromkeys(u["speaker"] for u in batch if u["speaker"] and u["speaker"] not in new_spk))
+        new_spk.update(tags)
+        rows = [f"spk:{t}\t\tspeaker\t{SPEAKER_MAX}\t{t}" for t in tags]
+        rows += [f"{u['id']}\t{speakers.get(u['speaker'], u['speaker'])}\t{u['kind'] if u['kind'] != 'data' else u['group']}"
+                f"\t{u['limit']}\t{u['view']}" for u in batch]
+        path.write_text("\n".join(rows) + "\n", encoding="utf-8", newline="\n")
+        jps = " ".join(TOKEN.sub("", u["view"]) for u in batch)
+        used = sorted({(j, ens[k] if len(ens) == len(jpl) else ens[0]) for jpl, ens, _ in terms
+                       for k, j in enumerate(jpl) if has_term(jps, j)})
+        (ROOT / f"build/terms_{name}.txt").write_text("".join(f"{j}\t{e}\n" for j, e in used)
+                                                      or "(no glossary terms in this batch)\n", encoding="utf-8",
+                                                      newline="\n")
+    print(f"{len(batches)} new batches in {TL}, {len(taken)} ids already batched")
+
+
+def check_batch(batch, by_id, gl):
+    want = [r[0] for r in read_tsv(TL / f"{batch}.tsv")]
+    rows = [(r[0], "\t".join(r[1:])) for r in read_tsv(TL / f"{batch}.out.tsv")]
+    bad = []
+    got = [r[0] for r in rows]
+    if got != want:
+        dup = sorted(i for i, c in Counter(got).items() if c > 1)
+        bad.append(f"ids differ: missing {sorted(set(want) - set(got))[:8]} extra {sorted(set(got) - set(want))[:8]} "
+                   f"duplicate {dup[:8]} (order must match too)")
+    spk = dict(gl[1])
+    for eid, en in rows:
+        if eid.startswith("spk:"):
+            spk[eid[4:]] = en
+    gl = (gl[0], spk, gl[2])
+    for eid, en in rows:
+        if eid.startswith("spk:"):
+            if not en.strip() or len(en) > SPEAKER_MAX or any(not encodable(c) for c in en) or "【" in en:
+                bad.append(f"{eid}: speaker plate must be 1-{SPEAKER_MAX} plain letters, no 【】: {en!r}")
+        elif eid in by_id:
+            bad += [f"{eid}: {p}: {en!r}" for p in problems(by_id[eid], en, gl)]
+    return bad, dict(rows)
+
+
+def add_speakers(new):
+    """Append spk: rows to glossary.md ## Speakers (the merge is the only writer)."""
+    text = GLOSSARY.read_text(encoding="utf-8")
+    have = glossary()[1]
+    rows = "".join(f"| {t} | {en} |\n" for t, en in new.items() if t not in have)
+    if not rows:
+        return
+    head = text.index("\n## Speakers") + 1
+    end = text.find("\n## ", head + 1)
+    end = len(text) if end < 0 else end + 1
+    block = text[head:end].rstrip("\n") + "\n" + rows + "\n"
+    GLOSSARY.write_text(text[:head] + block + text[end:], encoding="utf-8", newline="\n")
+
+
+def apply(u, en, speakers):
+    """Write one unit's English into its entry (tl field) and re-render the entry's en."""
+    e = entry(u)
+    e[u["field"]] = en
+    if u["kind"] in ("dlg", "narr", "caption"):
+        e["en"] = render_page(e["jp"], e.get("tl", ""), e.get("tl_cap", ""), speakers)
+    elif u["kind"] == "data":
+        e["en"] = "".join(f"[{ord(c):02X}]" for c in u["junk"]) + en
+    else:
+        e["en"] = en
+
+
+def merge(new, overwrite, by_id, dups, speakers):
+    """Refuses to replace different English unless told to, before anything is written."""
+    targets = [(x, en) for i, en in new.items() for x in dups[dup_key(by_id[i])]]
+    if not overwrite:
+        for u, en in targets:
+            if current(u) and current(u) != en:
+                sys.exit(f"{u['id']} would lose {current(u)!r}: pass --overwrite if that is meant")
+    changed = set()
+    for u, en in targets:
+        if current(u) != en:
+            apply(u, en, speakers)
+            changed.add(u["path"])
+    for path in changed:
+        path.write_text(json.dumps(doc(path), ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+    print(f"merged: {len(targets)} units, {len(changed)} files changed")
+
+
+def progress(by_id):
+    tot, done = Counter(), Counter()
+    for u in by_id.values():
+        k = u["id"].split("/")[0] if u["group"] in ("dialogue", "caption") else u["group"]
+        c = len(TOKEN.sub("", u["view"]))
+        tot[k] += c
+        done[k] += c if current(u) else 0
+    for k in sorted(tot):
+        print(f"{k:22} {done[k]:8} / {tot[k]:8} JP chars")
+    print(f"{'total':22} {sum(done.values()):8} / {sum(tot.values()):8}")
+
+
+def main(argv):
+    if not argv:
+        sys.exit(__doc__)
+    cmd, args = argv[0], argv[1:]
+    if cmd == "split":
+        size = int(args[args.index("--size") + 1]) if "--size" in args else 3500
+        return split(size, args[args.index("--only") + 1] if "--only" in args else "")
+    by_id, dups = index()
+    gl = glossary()
+    if cmd == "progress":
+        return progress(by_id)
+    if cmd == "speakers":
+        c = Counter(u["speaker"] for u in by_id.values() if u["speaker"] and u["speaker"] not in gl[1])
+        for s, k in c.most_common():
+            print(f"{s}\t{k}")
+        return 0
+    overwrite = "--overwrite" in args
+    names = [a for a in args if a != "--overwrite"]
+    if cmd == "check" and not names:
+        bad = [f"{u['id']}: {p}: {current(u)!r}" for u in by_id.values() if current(u)
+               for p in problems(u, current(u), gl)]
+        print(f"{len(by_id)} units, {sum(1 for u in by_id.values() if current(u))} translated, {len(bad)} problems")
+        print("\n".join(bad[:200]))
+        return 1 if bad else 0
+    if cmd not in ("check", "merge") or not names:
+        sys.exit(__doc__)
+    failed = 0
+    for batch in names:
+        bad, rows = check_batch(batch, by_id, gl)
+        failed += bool(bad)
+        print(f"{batch}: " + ("OK" if not bad else f"{len(bad)} problems"))
+        for line in bad:
+            print("  " + line)
+        if cmd == "merge" and not bad:
+            add_speakers({i[4:]: en for i, en in rows.items() if i.startswith("spk:")})
+            gl = glossary()
+            merge({i: en for i, en in rows.items() if not i.startswith("spk:")}, overwrite, by_id, dups, gl[1])
+    return 1 if failed else 0
+
+
+def _selftest():
+    sp = {"少女": "Girl"}
+    jp = "{xa1}【少女】{r}{l}紅{(}あか{)}く揺らめく{r}輝き{w}{c}"
+    p = parse_page(jp)
+    assert p["speaker"] == "少女" and p["view"] == "紅《あか》く揺らめく / 輝き", p
+    long = " ".join(["word"] * 20)  # 99 letters: 3 lines -> continuation page
+    out = render_page(jp, long, "", sp)
+    assert out.startswith("{xa1}【Girl】{r}word") and out.count("{w}{c}【Girl】{r}") == 1 and out.endswith("{w}{c}"), out
+    assert all(len(x) <= LINE for x in CMD.sub("|", out).split("|") if "【" not in x)
+    cap = "{fi}少女の部屋{focw30}【少女】{r}あッ{w}{c}"
+    assert parse_page(cap)["cap"][2] == "少女の部屋"
+    assert render_page(cap, "Ah-!", "Girl's room", sp) == "{fi}Girl's room{focw30}【Girl】{r}Ah-!{w}{c}"
+    assert wrap("a / b") == ["a", "b"] and width("{pm}-san") == 11
+    assert data_bytes("Herb") == 4 and data_bytes("Herbs") == 6 and data_bytes("【Map】") == 8
+    u = dict(kind="data", view="薬草", limit="4b", speaker="", group="item.14")
+    assert problems(u, "Herb", ([], {}, [])) == [] and problems(u, "Herbs", ([], {}, []))
+    u = dict(kind="dlg", view="京梧さん、{pm}だ", limit="", speaker="少女", group="dialogue")
+    gl = ([(["京梧"], ["Kyogo"], [])], sp, ["京梧"])
+    assert problems(u, "Kyogo-san, it's {pm}.", gl) == []
+    assert "honorific 京梧さん needs -san" in problems(u, "Kyogo, it's {pm}.", gl)
+    assert any("control codes" in x for x in problems(u, "Kyogo-san.", gl))
+    print("selftest ok")
+
+
+if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")
+    if sys.argv[1:] == ["--selftest"]:
+        _selftest()
+    else:
+        sys.exit(main(sys.argv[1:]))

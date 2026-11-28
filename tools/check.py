@@ -5,5 +5,13 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 
+
+def run(*args):
+    return subprocess.call([sys.executable, "-X", "utf8", *args], cwd=ROOT)
+
+
 if __name__ == "__main__":
-    sys.exit(subprocess.call([sys.executable, "-X", "utf8", "-m", "pytest", "-q", str(ROOT / "tests")], cwd=ROOT))
+    rc = run("-m", "pytest", "-q", str(ROOT / "tests"))
+    rc |= run(str(ROOT / "tools/batches.py"), "--selftest")
+    rc |= run(str(ROOT / "tools/batches.py"), "check")  # every shipped English line passes the batch rules
+    sys.exit(rc)

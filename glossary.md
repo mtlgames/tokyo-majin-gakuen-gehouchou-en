@@ -1,29 +1,213 @@
 # Glossary - Tokyo Majin Gakuen: Gehouchou
 
-Binding for every translator and reviewer. Agents propose additions in reports; only the controller edits this file.
+Binding for every translator and reviewer. Translators propose additions as `NEW TERM:` lines; only the controller
+edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speakers table by itself).
 
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
-- Honorifics: kept, hyphenated (-san, -dono, -sama). Name order: Western (given name first).
-- Romanisation source: official English names where they exist, else an earlier fan patch, else Hepburn without macrons.
+- Honorifics: kept, hyphenated (-san, -dono, -sama, -kun, -chan, -sensei). Name order: Western (given name first).
+  Titles stay English words (Lord, Master, Sensei only as a suffix).
+- Romanisation: no official English release or earlier fan patch exists, so Hepburn without macrons, from the
+  game's own readings (`DATY/SHOP/EQUIP2.MFP` roster, page furigana): おう -> o, うう -> u, ん before a vowel -> n'.
 - Credits: English.
-- Register / flavour: <e.g. keep light JP flavour>. Sound effects: <*Slam!*>.
-- Abbreviations: full names and terms everywhere, prefer engine changes over shortening.
+- Register: Bakumatsu Edo (1860s). Plain modern English, no thee/thou; light period flavour through words (ronin,
+  shogunate, magistrate, ryo, sake), never through fake archaism. Each character keeps a voice (docs/style-reference.md).
+- Sound effects: *Clang!* style is not used in dialogue; onomatopoeia becomes an action word or is dropped.
+- Abbreviations: full names and terms everywhere, engine work before shortening (D4).
 
 ## Style rules
-- Punctuation map: 「」 -> "...", 『』 -> '...', ・・・ -> ..., ！？ -> !?, <more>.
-- <voice notes per character, or point to docs/style-reference.md>
+- Punctuation map: 「」 -> "...", 『』 -> '...' (titles: plain), ・・・ / … -> ... , ――― / ― -> — (one em dash; a line
+  cut off ends with "—"), ！？ -> ?!, ッ at the end of a cry (あッ) -> "Ah!" or "Ah—", 〜 / ー stretch -> repeat a
+  letter ("Nooo") sparingly.
+- One space after sentence punctuation. Plain ASCII plus … — é è only (the font has nothing else).
+- `{pm}` / `{pn}` / `{pa}` = the player's names, `{prNN}` = an address form ("Tatsuto-san", "Boss"): keep them as
+  they are, never add a suffix to them yourself (the form already holds it).
+- Line breaks: do not place any; the merge wraps at 36 letters. ` / ` forces a break (poems, lists, a pause).
+- Window budget: 2 lines of 36 letters (72) per page; one continuation page is allowed (144 letters) when the
+  meaning needs it. Shorter is better: most pages should fit 72.
+- Kanji furigana in the batch show as 漢字《かな》: translate the meaning; when the reading is a deliberate twist
+  (力《ちから》, 主《あるじ》, 風祭《ぼうや》 = Kazamatsuri called "the brat"), the English carries the reading's sense.
 
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 緋勇 / 龍斗 | Hiyu / Tatsuto | | protagonist's default name; in text he is {pm}/{pn} | |
+| 蓬莱寺 / 京梧 | Horaiji / Kyogo | | Kyogo Horaiji, swordsman | Kyougo |
+| 美里 / 藍 | Misato / Aoi | | Aoi Misato | |
+| 醍醐 / 雄慶 | Daigo / Yukei | | Yukei Daigo, warrior monk | Yuukei |
+| 桜井 / 小鈴 | Sakurai / Kosuzu | | Kosuzu Sakurai, archer | |
+| 涼浬 | Suzuri | | | |
+| 紅影 | Akakage | | | |
+| 黒影 | Kurokage | | | |
+| 桃影 | Momokage | | | |
+| 真那 | Mana | | | |
+| 梅月 | Baigetsu | | Baigetsu Kasumi (surname 霞 = also the word "haze": not a check term) | |
+| ほのか | Honoka | | | |
+| 織部 / 葛乃 | Oribe / Katsuno | | Katsuno Oribe | Kuzuno |
+| 支奴 / 洒門 | Shido / Shamon | | Shamon Shido | |
+| 桧神 / 美冬 | Hinokami / Mifuyu | | Mifuyu Hinokami | |
+| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2) | |
+| 九角 / 天戒 | Kozunu / Tenkai | | Tenkai Kozunu (reading こづぬ) | Kuzumi |
+| 桔梗 | Kikyo | | | |
+| 九桐 / 尚雲 | Kudo / Shoun | | Shoun Kudo | |
+| 風祭 / 澳継 | Kazamatsuri / Okitsugu | | Okitsugu Kazamatsuri | |
+| 御神槌 | Mikazuchi | | | |
+| 弥勒 / 万斎 | Miroku / Bansai | | Bansai Miroku | |
+| 奈涸 | Nagare | | | |
+| 壬生 / 霜葉 | Mibu / Soha | | Soha Mibu | |
+| 們天丸 | Montenmaru | | | |
+| 雹 | Hyo | | | |
+| 泰山 | Taizan | | | |
+| 火邑 | Homura | | | |
+| クリス | Chris | | | |
+| 比良坂 | Hirasaka | | | |
+| 嵐王 | Ran'o | | | Rano |
+| 時諏佐 | Tokisuza | | | |
+| 杏花 | Kyoka | | | |
+| 御厨 | Mikuriya | | | |
+| 円空 | Enku | | | |
+| 風々斎 | Fufusai | | | |
+| 武流 | Takeru | | | |
+| 花音 | Kanon | | | |
+| 犬神 | Inugami | | | |
+| 十郎太 | Jurota | | | |
+| お凛 | Orin | | | |
+| 柳生 / 宗祟 / 宗崇 | Yagyu / Munetaka | | Munetaka Yagyu (the game spells 宗祟 and 宗崇) | |
+| 十兵衛 | Jubei | | Jubei Yagyu | |
+| 百鬼 | Nakiri | | | |
+| 松平 / 容保 | Matsudaira / Katamori | | Katamori Matsudaira | |
+| 崑崙 | Konron | | | |
+| 与助 | Yosuke | | | |
+| 美弥 | Miya | | | |
+| お葉 | Oyo | | | |
+| ピセル | Pisel | | | |
+| ヴラド | Vlad | | | |
+| 真由 | Mayu | | | |
+| 蜉蝣 | Kagero | | | |
+| 金剛 | Kongo | | | |
+| お政 | Omasa | | | |
+| 安倍 / 晴明 | Abe / Seimei | | Abe no Seimei | |
+| サマエル | Samael | | | |
+| ケムエル | Kemuel | | | |
+| 榊 | Sakaki | | | |
+| 黒蝿翁 / 黒蠅翁 | Kokujo-o | | | |
+| 又一郎 | Mataichiro | | | |
+| 徳川 / 家茂 | Tokugawa / Iemochi | | Iemochi Tokugawa, 14th shogun | |
+| 沖田 / 総司 | Okita / Soji | | Soji Okita | |
+| 神夷 / 京士浪 | Kamui / Kyoshiro | | Kyoshiro Kamui | |
+| 麟太郎 | Rintaro | | Rintaro Katsu (surname 勝 = also "win": not a check term) | |
+| ジェフ | Jeff | | | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 江戸 | Edo | | | |
+| 龍泉寺 | Ryusenji Temple | | | |
+| 内藤新宿 | Naito-Shinjuku | | | |
+| 鬼哭村 | Kikoku Village | | | |
+| 新撰組 | Shinsengumi | | | |
+| 幕府 | shogunate | | | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
+| 鬼道衆 | Kido Clan | | | |
+| 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
+| 外法 | Gehou | | the forbidden arts; title 外法帖 = Gehouchou | |
+| 式神 | shikigami | | | |
+| 方陣 | formation | | | |
+| 宿星 | destiny star | | | |
+| 菩薩眼 | Bodhisattva Eye | | | |
+| 黄龍 | Golden Dragon | | | |
+| 両 | ryo | | currency | |
 
-## Decisions from earlier batches
-- <batch> <JP> -> <EN> (reason)
+## Speakers
+Speaker plates (the window's first line). One English plate per JP tag; `spk:` batch rows add to this table.
+| JP | EN |
+|---|---|
+| 京梧 | Kyogo |
+| 桔梗 | Kikyo |
+| 九角 | Kozunu |
+| 雄慶 | Yukei |
+| 美里 | Misato |
+| 風祭 | Kazamatsuri |
+| 九桐 | Kudo |
+| 小鈴 | Kosuzu |
+| 御神槌 | Mikazuchi |
+| 涼浬 | Suzuri |
+| 時諏佐 | Tokisuza |
+| 杏花 | Kyoka |
+| 火邑 | Homura |
+| ほのか | Honoka |
+| 雹 | Hyo |
+| 葛乃 | Katsuno |
+| 真那 | Mana |
+| 美冬 | Mifuyu |
+| 支奴 | Shido |
+| 御厨 | Mikuriya |
+| 嵐王 | Ran'o |
+| 円空 | Enku |
+| 梅月 | Baigetsu |
+| 風々斎 | Fufusai |
+| 武流 | Takeru |
+| 壬生 | Mibu |
+| 奈涸 | Nagare |
+| 們天丸 | Montenmaru |
+| 花音 | Kanon |
+| クリス | Chris |
+| 泰山 | Taizan |
+| 比良坂 | Hirasaka |
+| 弥勒 | Miroku |
+| 劉 | Ryu |
+| 犬神 | Inugami |
+| 十郎太 | Jurota |
+| お凛 | Orin |
+| 柳生　宗祟 | Munetaka Yagyu |
+| 柳生　宗崇 | Munetaka Yagyu |
+| 柳生　十兵衛 | Jubei Yagyu |
+| 百鬼 | Nakiri |
+| 京都守護職・松平容保 | Lord Katamori Matsudaira |
+| 崑崙 | Konron |
+| 与助 | Yosuke |
+| 美弥 | Miya |
+| お葉 | Oyo |
+| ピセル | Pisel |
+| ヴラド | Vlad |
+| ヴラド伯爵 | Count Vlad |
+| 真由 | Mayu |
+| 蜉蝣 | Kagero |
+| 金剛 | Kongo |
+| お政 | Omasa |
+| 安倍　晴明 | Abe no Seimei |
+| サマエル | Samael |
+| ケムエル | Kemuel |
+| 紅影 | Akakage |
+| 黒影 | Kurokage |
+| 榊 | Sakaki |
+| 黒蝿翁 | Kokujo-o |
+| 黒蠅翁 | Kokujo-o |
+| 又一郎 | Mataichiro |
+| 十四代将軍・徳川家茂 | Shogun Iemochi Tokugawa |
+| 新撰組隊士・沖田　総司 | Shinsengumi's Soji Okita |
+| 沖田　総司 | Soji Okita |
+| 沖田 | Okita |
+| 高野山阿闍梨・円空 | Enku, Koya Abbot |
+| 神夷　京士浪 | Kyoshiro Kamui |
+| 軍艦奉行・勝麟太郎 | Navy Magistrate Rintaro Katsu |
+| ジェフ | Jeff |
+| 少年 | Boy |
+| 少女 | Girl |
+| 老人 | Old Man |
+| 男の声 | Man's Voice |
+| 女の声 | Woman's Voice |
+| 少女の声 | Girl's Voice |
+| 大勢の声 | Many Voices |
+| 黒い{l}羽織{(}はおり{)}の男 | Man in a Black Haori |
+| 黒い羽織の男 | Man in a Black Haori |
+| 店の主人 | Proprietor |
+| 御付きの男 | Attendant |
+| 鬼面の男 | Oni-Masked Man |
+| 店の親父 | Shop Owner |
+| 茶屋の娘 | Teahouse Girl |
+| 客の声 | Customer's Voice |
+| 茶屋の娘の声 | Teahouse Girl's Voice |
+

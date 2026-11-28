@@ -2,17 +2,39 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate (phase 5 done session v: marker build boots, width gate `boxes.py work/text.tsv
-  docs/boxes.tsv` exits 0, every group measured or ruled out: D12, D13, D15-D19). Last build: 2026-11-28 session v
-  `build.py --marker --fill`, smoke ok, sha1 disc1 d2912b53. Every state in `work/states/` predates it (marker ids
-  shifted with the D16-D19 noise marks; savestates keep old RAM text): `regen.py` before any shot that maps ids.
-  reijou_battle regen needs `--frames 18000`.
-- **Phase 6 starts with** (`references/translation.md`): batch export from `work/text.tsv` / `script/`, translator
-  briefs and glossary (D1 honorifics + Western order, D2 romanization, D4 full terms), box limits per group from
-  `docs/boxes.tsv` (in-place rule for MSCD / EXE / table fields: English <= own JP bytes; dialogue 36/line stored
-  wrap; caption vertical 24). Known engine items for phase 7, not blockers for translating: MSCD strings can't grow
-  yet (shikigami / skill / enemy names cut to JP bytes: stat_scr, siki_scr, rei_enem), ADVSYS speaker table rebuild
-  (D15), equip2 status-line full name, horizontal captions. Data `en` must keep leading ASCII record bytes (`[22]`).
+- **Phase:** 6. Translate in progress (session w: pipeline + pilot; b001 merged = 723 units, 0 problems).
+  Progress: `python -X utf8 tools/batches.py progress` (1.65M JP chars total, 1.15M after dedupe, ~61.6k unique
+  units, ~330 batches of 3500 chars). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+  see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
+- **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
+  translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
+  left), `docs/style-reference.md` (voices + pilot pairs), `glossary.md` (rulings, ~70 cast names from the EQUIP2
+  roster readings, Speakers table that merge grows from `spk:` rows). `tools/batches.py`: units = scene page body
+  (after the 【speaker】 tag), `#cap` captions, data strings (in place, limit `Nb`), cn2 forms; identical
+  (group, speaker, text) units are one row and merge writes every copy; merge stores the translator text in `tl` /
+  `tl_cap` and renders `en` (auto-wrap 36 letters, 2 lines per window, overflow -> `{w}{c}【plate】{r}` continuation
+  page, max 2 windows). D9 furigana groups (item.ruby, item.30, skill.44) are not batched: phase 7 blanks them.
+  check.py now runs `batches.py --selftest` + `check` (all shipped English). `insert.py --no-en` (tests).
+- **Pilot evidence (work/qa/p6/s11, s11b):** English pages, plates `【..】` (drawn as [..]), vertical caption and a
+  continuation page all draw in s11; a 3rd body line is NOT shown (`z3line.png`): LINES=2 is the budget.
+- **Batches so far:** b001 merged (SC_S/11 segs 0-51: prologue, Misato at the teahouse). b002-b004 split (rest of
+  SC_S/11), not translated. Split later stretches lazily (`split --only SC_S/12/` ...) so speaker columns and term
+  files use the merged glossary.
+- **Phase 6 still to do:** translate every batch (SC_S, SC_Y, SC_I, then data groups; data `en` keeps leading ASCII
+  record bytes automatically via `junk`); `docs/synopsis.md` (not written: build it from the script as episodes get
+  translated, routes = SC_S part numbers?); per-batch review (no subagents: `review_agent.py` with the review agent,
+  default `codex` or a fresh read-only pass) and the story pass per chapter (`references/translation.md` §Review).
+- **Bugs / phase 7 items found in session w:**
+  - **build fails once SC_S/71 has English:** `insert.py` asserts SCENE_MAX 0x45CA6 (a guess = largest original);
+    s71 with b001's deduped lines is 0x45F90. Measure the real scene buffer (or shrink) before the next build;
+    pilot builds can hold `script/scenes/SC_S/71.json` back with git checkout.
+  - Digraph pool / per-scene subset (SUBSET_MAX 1447) unmeasured against full English: check when a big scene is
+    translated.
+  - D15 speaker table: two JP tags may share one English plate (柳生 宗祟 / 宗崇 -> Munetaka Yagyu; both 黒い羽織の男
+    forms): the ADVSYS rebuild must keep each tag's own speaker id.
+  - Known engine items, not blockers for translating: MSCD strings can't grow yet (shikigami / skill / enemy names cut
+    to JP bytes: stat_scr, siki_scr, rei_enem), equip2 status-line full name (given name field 4 bytes: "Kyogo" is 5),
+    horizontal captions.
 - **Session 2026-11-28 v (play sessions `work/play/{j1,x1,s1}`; 3 -> 0):**
   - **plan_dat.24 measured** (`docs/boxes/search_result.png`): 探索 result popup only shows on a found item
     (`*(0x8010B8B8)+0x194 == 1`); poke it at the 実行 frame (recipe `docs/re/debug.md` §探索). Place line = 24
