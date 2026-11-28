@@ -22,6 +22,15 @@ sched_tab3 save 2 card=work/saves/ep01_end.mcd route=circle,w300,r2*2,w200
 sched_tab4 save 2 card=work/saves/ep01_end.mcd route=circle,w300,r2*3,w200
 sched_r1 save 2 card=work/saves/ep01_end.mcd route=circle,w300,r1,w300
 yorimichi_locked save 2 card=work/saves/ep01_end.mcd route=down,circle,w300
+# 寄り道 menu (OV_DTL hub state 0x11): 如月骨董品店 (shop, screen 2) / 瓦版屋 (3) / 霊場 (4) / 式神創成 (5)
+# (the hub's own 寄り道 is locked until ep 2 ends; an +ep4 card plays an ep-3 scene instead, so hub= pokes the state)
+yorimichi save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200
+shop save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,circle,w300
+kawaraban save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right,w30,circle,w300
+reijou save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*2,w30,circle,w300
+shikigami save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*3,w30,circle,w300
+# shop with 100 shared-pool items (records b1 = 0..99): sell list
+shop_sell save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300
 save_menu save 7 card=work/saves/ep01_end.mcd route=down*2,circle,w300
 load_menu save 6 card=work/saves/ep01_end.mcd route=down*3,circle,w300
 config save 2 card=work/saves/ep01_end.mcd route=down*4,circle,w300

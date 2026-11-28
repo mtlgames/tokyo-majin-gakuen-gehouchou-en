@@ -70,23 +70,37 @@ def font_chars():
 FONT = None
 
 
-def runs(d, minc):
+def runs(d, minc, pos=0, endpos=None, realign=True):
     global FONT
     FONT = FONT or font_chars()
-    for m in SJIS.finditer(d):
+    for m in SJIS.finditer(d, pos, len(d) if endpos is None else endpos):
         try:
             t = m.group().decode("cp932")
         except UnicodeDecodeError:
-            continue
-        # split at chars outside the game's fonts; keep the stretches made only of font chars
-        start = 0
-        for i, ch in enumerate(t + "\0"):
-            if ch in FONT:
+            t = None
+        # a record byte in the SJIS lead range (ACCESARY.MFP: 03 9B + name) shifts the pairs by one: when the
+        # run is read one byte later too when its first two chars aren't both font chars (a clean run of font
+        # chars, e.g. full-width Latin MSCD lines in EFCSLG, is real text); keep that reading when it finds more
+        if realign and (t is None or any(ch not in FONT for ch in t[:2])):
+            alt = list(runs(d, minc, m.start() + 1, min(len(d), m.end() + 1), False))
+            if t is None or sum(len(p) for _, p in alt) > sum(len(p) for _, p in _parts(t, m.start(), minc)):
+                yield from alt
                 continue
-            part = t[start:i]
-            if len(part) >= minc and KANA_KANJI.search(part):
-                yield m.start() + start * 2, part
-            start = i + 1
+        if t is not None:
+            yield from _parts(t, m.start(), minc)
+
+
+def _parts(t, base, minc):
+    """Split a decoded run at chars outside the game's fonts; keep the stretches made only of font chars."""
+    start, out = 0, []
+    for i, ch in enumerate(t + "\0"):
+        if ch in FONT:
+            continue
+        part = t[start:i]
+        if len(part) >= minc and KANA_KANJI.search(part):
+            out.append((base + start * 2, part))
+        start = i + 1
+    return out
 
 
 def walk(data, path, depth=0):

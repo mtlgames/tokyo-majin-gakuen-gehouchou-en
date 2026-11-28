@@ -38,7 +38,7 @@ def entries(path=SCENES):
 
 
 def derive_card(spec, name):
-    """card=BASE[+epN][+OFF=VAL].. -> path of BASE, or of a copy edited by save.py (work/saves/derived/<name>.mcd)."""
+    """card=BASE[+epN][+OFF=VAL][+items=A-B[:b2[:b3]]].. -> path of BASE, or of a copy edited by save.py (work/saves/derived/<name>.mcd)."""
     base, *edits = spec.split("+")
     src = ROOT / base
     if not edits or not src.is_file():
@@ -49,6 +49,16 @@ def derive_card(spec, name):
     for e in edits:
         if e.startswith("ep"):
             save.set_episode(blk, int(e[2:]))
+        elif e.startswith("items="):  # items=A-B[:b2[:b3]]: shared-pool item records b1 = A..B (save_layout.txt)
+            rng, *rest = e[6:].split(":")
+            lo, hi = (int(x, 0) for x in rng.split("-"))
+            b2, b3 = (int(x, 0) for x in (rest + ["0", "0"])[:2])
+            n = struct.unpack_from("<H", blk, 0x1BE0)[0]
+            for b1 in range(lo, hi + 1):
+                blk[0x140F + 4 * n:0x140F + 4 * n + 4] = bytes((0x1A, b1, b2, b3))
+                n += 1
+            assert n <= 500, "item records: the loader keeps 500"
+            struct.pack_into("<H", blk, 0x1BE0, n)
         else:
             k, v = e.split("=")
             struct.pack_into("<H", blk, int(k, 0), int(v, 0))

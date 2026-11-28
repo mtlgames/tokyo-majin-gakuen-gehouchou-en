@@ -9,6 +9,7 @@
 --   save M       Continue from the card's slot-1 file (lands in mode 2 hub, 4 town or 0 battle), expect mode M.
 -- Options (key=value, any kind): route=TAPS played after landing, before the check (see play());
 -- until=M then taps R1+circle until the game reaches mode M (after=N frames before the shot, default 60);
+-- hub=S (save kind, hub landing) sets the OV_DTL hub state byte to S before the route (0x11 = 寄り道 menu);
 -- dark=1 accepts a screen that stays black (known gaps only, see scenes.txt); card=/disc= are read by regen.py (card to boot with, disc 1-3); ep=/part= (mode kind) set G+0x110/0x112.
 -- Every kind logs "warp: ok" only after the RAM check passes; tools/debug/regen.py asserts on it.
 local function u16(m, o) return m[o] + m[o + 1] * 256 end
@@ -113,7 +114,16 @@ L.on_frame(function(n)
     w16(m, o + 0x10c, bank); w16(m, o + 0x10e, id); w16(m, o + 0x110, ep); w16(m, o + 0x112, part)
     if n >= at then landed(n, 0); L.log("warp: released at frame " .. n) end
   end
-  if state == "land" and n >= at then state, from_mode = "route", mode; play(opt.route) end
+  if state == "land" and n >= at then
+    -- hub=S: the between-episode hub is OV_DTL; its state byte *(*(u32 *)0x8010B8B8) picks the screen (0x11 寄り道)
+    if opt.hub then
+      local s = u32(m, 0x10b8b8)
+      m[s & 0x1fffff] = tonumber(opt.hub)
+      L.log(string.format("warp: hub state %08X = %s at frame %d", s, opt.hub, n))
+      L.press("-", 120)
+    end
+    state, from_mode = "route", mode; play(opt.route)
+  end
   -- setmode=M: the route ends on a menu action that switches mode (e.g. hub 記録 -> 7); replace that mode with M
   if (state == "setmode" or state == "route" and opt.setmode) and mode ~= from_mode then
     w16(m, o + 0x100, tonumber(opt.setmode))
