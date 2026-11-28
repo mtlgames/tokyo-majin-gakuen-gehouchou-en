@@ -827,4 +827,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 遠き日の桔梗 | Kikyo, Long Ago |
 | しわがれた女の声 | Hoarse Woman's Voice |
 | 肉感的な女 | Voluptuous Woman |
+| {l}蜉蝣{(}かげろう{)} | Kagero |
 
