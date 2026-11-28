@@ -2,11 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session as: b232-b244 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+- **Phase:** 6. Translate in progress (session at: b245-b252 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211-213, 221-223, 231 done). Progress: `python -X utf8 tools/batches.py progress` (~46.5k / 109.9k units, 0 problems).
-- **Next (session at):** b245-b250 are split and unstarted (SC_S/232: Vlad mansion fight continues); then
-  `split --only SC_S/233/`, 241, 242 ... (`ls script/scenes/SC_S`).
+  201-203, 211-213, 221-223, 231-233 done). Progress: `python -X utf8 tools/batches.py progress` (~47.8k / 109.9k units, 0 problems).
+- **Next (session au):** `split --only SC_S/241/` (or the next unstarted `work/tl/bNNN.tsv` if one exists), then 242,
+  243, 251 ... (`ls script/scenes/SC_S`).
+  Session at story (Kido route): SC_S/232: Chris kills Jeff with his ki "R.I.P. shot", faints; caption "Vlad's
+  Mansion—10 p.m."; Vlad (plates Chris's Voice, Vlad's Voice) claims Honoka/Michael went to a hidden-Christian
+  meeting, "La revedere— until then—"; Homura plans to use Vlad as bait for the Ryusengumi; night talk: Homura was a
+  Choshu retainer (Katsura, Kusaka), Hamaguri Gate ("Enemies of the Court!!"), lost his arm, the Master's red orb
+  ("I'll die for that man"); "Vlad's Mansion—Morning"; Chris joins the hero ("Road Near Omori—9 a.m."), meets Kudo /
+  Kazamatsuri (sarcasm gag), Kudo's lecture: 依代 = "vessel", 器 = "receptacle" (a "person" to bring down Tenkai);
+  soba owner: spiritings + dried corpses Shinagawa-Omori, Garyukan swordsman missing; "Suzugamori—7 p.m.", Head-Washing
+  Well, "Woods Behind the Grounds", Great Vengeful Spirit (plate). Kikyo route: "Inside the Shop", Gentle Old Man
+  (plate) tells the Abeno / Kamo Yasunori / white fox tale (Kikyo bristles), Mifuyu possessed; "Broadsheet Shop" Kyoka
+  (two holes on the neck), "Shinagawa Outskirts", Earth-Shrinking Art (縮地の法). SC_S/233: groups meet, Mifuyu = a
+  receptacle, Garyukan disciples frozen by Kikyo, carried off by a Kido Clan Lesser Ninja (plate); Chris goes back to
+  protect Honoka; credit "Atsuhito Isoda" (33/44/2, reading 敦仁 = Atsuhito assumed). Glossary added: Hamaguri Gate,
+  Kuwana, Suzugamori, Shinagawa (品川宿), vessel, Earth-Shrinking Art; b128's two 依代 "host" lines -> "vessel".
   Session as story (Kido route): SC_S/221 end: Okita's soul-parting art (離魂の法 -> "soul-parting art"), bargain with the
   shogunate to kill the Kido Clan, Mibu duels him; Okita's soul returns to his body ("The oni of Edo"). SC_S/222:
   Taizan (rustic voice: dropped g's, "ya", "ain't", "I reckon", "the Master", calls Kazamatsuri "kiddo"; plates Wolf,

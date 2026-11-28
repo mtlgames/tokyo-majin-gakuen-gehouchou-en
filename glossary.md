@@ -803,4 +803,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | ヴラドの声 | Vlad's Voice |
 | 鈴ヶ森の大怨霊 | Great Vengeful Spirit |
 | 柔和な老人 | Gentle Old Man |
+| 鬼道衆下忍 | Kido Clan Lesser Ninja |
 
