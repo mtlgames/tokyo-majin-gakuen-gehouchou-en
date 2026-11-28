@@ -12,12 +12,14 @@
   {
    "id": "SC_S/203/1/0",
    "jp": "{sbr0}{se16}{sbr1}{se04}{fz}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{w30}{xa05147}【獣のような哭き声】{r}グギャアアアアッ！！{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se16}{sbr1}{se04}{fz}{mi3}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{w30}{xa05147}【Beastlike Wail】{r}Gugyaaaaaah!!{w}{c}",
+   "tl": "Gugyaaaaaah!!"
   },
   {
    "id": "SC_S/203/1/1",
    "jp": "【九桐】{r}斃したか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Did we finish it...?{w}{c}",
+   "tl": "Did we finish it...?"
   },
   {
    "id": "SC_S/203/1/2",
@@ -28,22 +30,26 @@
   {
    "id": "SC_S/203/1/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}どうも、嫌な感じがする。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}I have a bad feeling about this.{w}{c}",
+   "tl": "I have a bad feeling about this."
   },
   {
    "id": "SC_S/203/1/4",
    "jp": "【九桐】{r}このような{l}魑魅魍魎{(}ちみもうりょう{)}が{r}表に出て来ているとなれば、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}If goblins and demons like this are{r}coming out into the open,{w}{c}",
+   "tl": "If goblins and demons like this are coming out into the open,"
   },
   {
    "id": "SC_S/203/1/5",
    "jp": "【九桐】{r}この辺りの氣が、{r}かなり乱れている証拠だろう。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}it must mean the ki around here is{r}badly disturbed.{w}{c}",
+   "tl": "it must mean the ki around here is badly disturbed."
   },
   {
    "id": "SC_S/203/1/6",
    "jp": "【九桐】{r}しかし、一体、{r}何故、突然・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But why, all of a sudden...{w}{c}",
+   "tl": "But why, all of a sudden..."
   },
   {
    "id": "SC_S/203/1/7",
@@ -54,43 +60,51 @@
   {
    "id": "SC_S/203/1/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}村が気になるな。{r}急いで戻るとしようッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}I'm worried about the village. Let's{r}hurry back!{w}{c}",
+   "tl": "I'm worried about the village. Let's hurry back!"
   },
   {
    "id": "SC_S/203/1/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九桐】{r}行くぞッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kudo】{r}Let's go!{w}{c}",
+   "tl": "Let's go!"
   },
   {
    "id": "SC_S/203/1/10",
    "jp": "{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{fi}鬼哭村広場{focw30}【下忍たち】{r}早く、早く運べッ！！{w}{c}",
-   "en": "{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{fi}Kikoku Village Square{focw30}【下忍たち】{r}早く、早く運べッ！！{w}{c}",
-   "tl_cap": "Kikoku Village Square"
+   "en": "{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{fi}Kikoku Village Square{focw30}【Lesser Ninjas】{r}Hurry, carry them, hurry!!{w}{c}",
+   "tl_cap": "Kikoku Village Square",
+   "tl": "Hurry, carry them, hurry!!"
   },
   {
    "id": "SC_S/203/1/11",
    "jp": "【下忍たち】{r}血止めはまだかッ！？{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninjas】{r}Where's the stuff to stop the{r}bleeding!?{w}{c}",
+   "tl": "Where's the stuff to stop the bleeding!?"
   },
   {
    "id": "SC_S/203/1/12",
    "jp": "【下忍たち】{r}このままでは全然数が足りぬぞッ。{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninjas】{r}At this rate we won't have nearly{r}enough!{w}{c}",
+   "tl": "At this rate we won't have nearly enough!"
   },
   {
    "id": "SC_S/203/1/13",
    "jp": "【九桐】{r}この有様は・・・、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What is all this...{w}{c}",
+   "tl": "What is all this..."
   },
   {
    "id": "SC_S/203/1/14",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}無事だったか、{r}{pr17}に尚雲。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}You're safe, {pr17}, Shoun.{w}{c}",
+   "tl": "You're safe, {pr17}, Shoun."
   },
   {
    "id": "SC_S/203/1/15",
    "jp": "【九桐】{r}若ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Young lord!!{w}{c}",
+   "tl": "Young lord!!"
   },
   {
    "id": "SC_S/203/1/16",
@@ -101,17 +115,20 @@
   {
    "id": "SC_S/203/1/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}やはり、村の方にも{r}下りて来ていたか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}So they came down to the village{r}too...{w}{c}",
+   "tl": "So they came down to the village too..."
   },
   {
    "id": "SC_S/203/1/18",
    "jp": "【九桐】{r}しかし、{r}この鎧のような物は・・・？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But this armor-like thing...?{w}{c}",
+   "tl": "But this armor-like thing...?"
   },
   {
    "id": "SC_S/203/1/19",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}その様子だと、あんたたちの方も、{r}何かあったみたいだね？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}From the look of you, something{r}happened on your end too?{w}{c}",
+   "tl": "From the look of you, something happened on your end too?"
   },
   {
    "id": "SC_S/203/1/20",
@@ -121,12 +138,14 @@
   {
    "id": "SC_S/203/2/0",
    "jp": "【桔梗】{r}何いってるんだい。{r}あたしなら無傷だよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}What are you talking about? I'm not{r}hurt at all.{w}{c}",
+   "tl": "What are you talking about? I'm not hurt at all."
   },
   {
    "id": "SC_S/203/2/1",
    "jp": "【桔梗】{r}それより―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}More importantly—,{w}{c}",
+   "tl": "More importantly—,"
   },
   {
    "id": "SC_S/203/2/2",
@@ -142,12 +161,14 @@
   {
    "id": "SC_S/203/3/0",
    "jp": "【桔梗】{r}やっぱりかい・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I thought so...{w}{c}",
+   "tl": "I thought so..."
   },
   {
    "id": "SC_S/203/3/1",
    "jp": "【桔梗】{r}九桐やあんたの様子を一目見て{r}すぐ分かったよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I knew the moment I saw how you and{r}Kudo looked...{w}{c}",
+   "tl": "I knew the moment I saw how you and Kudo looked..."
   },
   {
    "id": "SC_S/203/3/2",
@@ -157,12 +178,14 @@
   {
    "id": "SC_S/203/4/0",
    "jp": "【桔梗】{r}やっぱりかい・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I thought so...{w}{c}",
+   "tl": "I thought so..."
   },
   {
    "id": "SC_S/203/4/1",
    "jp": "【桔梗】{r}九桐やあんたの様子を一目見て{r}すぐ分かったよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I knew the moment I saw how you and{r}Kudo looked...{w}{c}",
+   "tl": "I knew the moment I saw how you and Kudo looked..."
   },
   {
    "id": "SC_S/203/4/2",
@@ -183,7 +206,8 @@
   {
    "id": "SC_S/203/6/0",
    "jp": "【桔梗】{r}あァ、あたしだって同じ思いさ。{r}何だって、こんな事に・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Yes, I feel the same. Why did it{r}have to come to this...{w}{c}",
+   "tl": "Yes, I feel the same. Why did it have to come to this..."
   },
   {
    "id": "SC_S/203/6/1",
@@ -193,7 +217,8 @@
   {
    "id": "SC_S/203/7/0",
    "jp": "【桔梗】{r}あァ、あたしだって同じ思いさ。{r}何だって、こんな事に・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Yes, I feel the same. Why did it{r}have to come to this...{w}{c}",
+   "tl": "Yes, I feel the same. Why did it have to come to this..."
   },
   {
    "id": "SC_S/203/7/1",
@@ -203,7 +228,8 @@
   {
    "id": "SC_S/203/8/0",
    "jp": "【桔梗】{r}あァ、あたしだって同じ思いさ。{r}何だって、こんな事に・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Yes, I feel the same. Why did it{r}have to come to this...{w}{c}",
+   "tl": "Yes, I feel the same. Why did it have to come to this..."
   },
   {
    "id": "SC_S/203/8/1",
@@ -213,12 +239,14 @@
   {
    "id": "SC_S/203/9/0",
    "jp": "【桔梗】{r}いや、遭ったはずだ。{r}こういう、ただならない連中にさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}No, you must have met them. These{r}extraordinary things, I mean.{w}{c}",
+   "tl": "No, you must have met them. These extraordinary things, I mean."
   },
   {
    "id": "SC_S/203/9/1",
    "jp": "【桔梗】{r}九桐やあんたの様子を一目見て{r}すぐ分かったよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I knew the moment I saw how you and{r}Kudo looked...{w}{c}",
+   "tl": "I knew the moment I saw how you and Kudo looked..."
   },
   {
    "id": "SC_S/203/9/2",
@@ -239,22 +267,26 @@
   {
    "id": "SC_S/203/11/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}俺たちが闘ったのは、{r}こんな鎧の武者ではない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}What we fought wasn't some armored{r}warrior like this.{w}{c}",
+   "tl": "What we fought wasn't some armored warrior like this."
   },
   {
    "id": "SC_S/203/11/1",
    "jp": "【九桐】{r}何なんだ、これは？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What is this thing?{w}{c}",
+   "tl": "What is this thing?"
   },
   {
    "id": "SC_S/203/11/2",
    "jp": "【桔梗】{r}あたしらは、前にも見た事があるよ。{r}大坂に向かう船の中でね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}We've seen these before. On the ship{r}bound for Osaka.{w}{c}",
+   "tl": "We've seen these before. On the ship bound for Osaka."
   },
   {
    "id": "SC_S/203/11/3",
    "jp": "【九桐】{r}船の中で？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}On the ship?{w}{c}",
+   "tl": "On the ship?"
   },
   {
    "id": "SC_S/203/11/4",
@@ -276,27 +308,32 @@
   {
    "id": "SC_S/203/12/2",
    "jp": "{xa05147}{ef01x+000y+000w+000h+000s3co4}{sbo3}{bk2}{w60}【九角】{r}消えていく・・・。{w}{c}",
-   "en": ""
+   "en": "{xa05147}{ef01x+000y+000w+000h+000s3co4}{sbo3}{bk2}{w60}【Kozunu】{r}It's fading away...{w}{c}",
+   "tl": "It's fading away..."
   },
   {
    "id": "SC_S/203/12/3",
    "jp": "{escstop}{fz}{sbr0}{se16}{sbr1}{se05}{sbr2}{se002}【九角】{r}この兵は、一体・・・。{w}{c}",
-   "en": ""
+   "en": "{escstop}{fz}{sbr0}{se16}{sbr1}{se05}{sbr2}{se002}【Kozunu】{r}These soldiers, what are they...{w}{c}",
+   "tl": "These soldiers, what are they..."
   },
   {
    "id": "SC_S/203/12/4",
    "jp": "【九桐】{r}若ッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Young lord—!!{w}{c}",
+   "tl": "Young lord—!!"
   },
   {
    "id": "SC_S/203/12/5",
    "jp": "【九角】{r}おォ、尚雲か。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Oh, Shoun.{w}{c}",
+   "tl": "Oh, Shoun."
   },
   {
    "id": "SC_S/203/12/6",
    "jp": "{sbi0}{bk2}{w80}{sbo0}{bk2}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}若、御無事で！？{r}{pr19}も大丈夫そうだな。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w80}{sbo0}{bk2}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Young lord, are you all right!?{r}{pr19} looks fine too.{w}{c}",
+   "tl": "Young lord, are you all right!? {pr19} looks fine too."
   },
   {
    "id": "SC_S/203/12/7",
@@ -307,32 +344,38 @@
   {
    "id": "SC_S/203/12/8",
    "jp": "【九桐】{r}これは一体、どうしたんです？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What on earth happened here?{w}{c}",
+   "tl": "What on earth happened here?"
   },
   {
    "id": "SC_S/203/12/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}判らぬ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}I don't know...{w}{c}",
+   "tl": "I don't know..."
   },
   {
    "id": "SC_S/203/12/10",
    "jp": "【九角】{r}獣のごとき速さで疾駆する脚力、{r}鍛えられた者を一撃でなぎ倒す腕力、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Legs that run with the speed of a{r}beast, arms that fell trained men{w}{c}【Kozunu】{r}with a single blow,{w}{c}",
+   "tl": "Legs that run with the speed of a beast, arms that fell trained men with a single blow,"
   },
   {
    "id": "SC_S/203/12/11",
    "jp": "【九角】{r}そして―――こちらの刃を{l}嘲笑{(}あざわら{)}うかの{r}如き、恐るべき屈強な身体。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and—a terribly sturdy body that{r}seems to laugh at our blades.{w}{c}",
+   "tl": "and—a terribly sturdy body that seems to laugh at our blades."
   },
   {
    "id": "SC_S/203/12/12",
    "jp": "【九角】{r}人でありながら人ではない・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Human, and yet not human...{w}{c}",
+   "tl": "Human, and yet not human..."
   },
   {
    "id": "SC_S/203/12/13",
    "jp": "【風祭】{r}おい、桔梗。{r}こいつら、あの時の―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Hey, Kikyo. These guys, they're the{r}ones from back then—,{w}{c}",
+   "tl": "Hey, Kikyo. These guys, they're the ones from back then—,"
   },
   {
    "id": "SC_S/203/12/14",
@@ -349,17 +392,20 @@
   {
    "id": "SC_S/203/12/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あたしらは、この鎧武者を{r}前にも見た事があるんです。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}We've seen these armored warriors{r}before.{w}{c}",
+   "tl": "We've seen these armored warriors before."
   },
   {
    "id": "SC_S/203/12/17",
    "jp": "【桔梗】{r}大坂に向かう船の中で・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}On the ship bound for Osaka...{w}{c}",
+   "tl": "On the ship bound for Osaka..."
   },
   {
    "id": "SC_S/203/12/18",
    "jp": "【九角】{r}船の中でだと？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}On the ship, you say?{w}{c}",
+   "tl": "On the ship, you say?"
   },
   {
    "id": "SC_S/203/12/19",
@@ -369,7 +415,8 @@
   {
    "id": "SC_S/203/13/0",
    "jp": "{sbr0}{se04}{sbr1}{se01}{sbr2}{se03}{sbr3}{se62}{xa12845}【傷ついた若い下忍】{r}お・・・御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se04}{sbr1}{se01}{sbr2}{se03}{sbr3}{se62}{xa12845}【Wounded Young Lesser Ninja】{r}M... Master...{w}{c}",
+   "tl": "M... Master..."
   },
   {
    "id": "SC_S/203/13/1",
@@ -380,17 +427,20 @@
   {
    "id": "SC_S/203/13/2",
    "jp": "{mi3}{mu25}【傷ついた若い下忍】{r}おやかた・・・さまは、{r}・・・御無事ですか？{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu25}【Wounded Young Lesser Ninja】{r}Is the Mas...ter... all right...?{w}{c}",
+   "tl": "Is the Mas...ter... all right...?"
   },
   {
    "id": "SC_S/203/13/3",
    "jp": "【九角】{r}うむ、無事だ。お前たちが、{r}護ってくれた御蔭でな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Mm, I'm all right. Thanks to you all{r}protecting me.{w}{c}",
+   "tl": "Mm, I'm all right. Thanks to you all protecting me."
   },
   {
    "id": "SC_S/203/13/4",
    "jp": "【傷ついた若い下忍】{r}そうですか・・・良かった。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}I see... Thank goodness.{w}{c}",
+   "tl": "I see... Thank goodness."
   },
   {
    "id": "SC_S/203/13/5",
@@ -401,12 +451,14 @@
   {
    "id": "SC_S/203/13/6",
    "jp": "【傷ついた若い下忍】{r}おッ、お願いです・・・、{r}御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}P-Please... Master...{w}{c}",
+   "tl": "P-Please... Master..."
   },
   {
    "id": "SC_S/203/13/7",
    "jp": "【傷ついた若い下忍】{r}おッ、俺が、死んだら、{l}骸{(}むくろ{)}は、{r}この山の土に・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}I-If I die, bury my body... in the{r}soil of these mountains...{w}{c}",
+   "tl": "I-If I die, bury my body... in the soil of these mountains..."
   },
   {
    "id": "SC_S/203/13/8",
@@ -417,102 +469,122 @@
   {
    "id": "SC_S/203/13/9",
    "jp": "【九桐】{r}若。この傷では、{r}この者は、もう・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Young lord. With wounds like these,{r}this man is already...{w}{c}",
+   "tl": "Young lord. With wounds like these, this man is already..."
   },
   {
    "id": "SC_S/203/13/10",
    "jp": "【傷ついた若い下忍】{r}御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}Master...{w}{c}",
+   "tl": "Master..."
   },
   {
    "id": "SC_S/203/13/11",
    "jp": "【九角】{r}馬鹿者ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You fool!!{w}{c}",
+   "tl": "You fool!!"
   },
   {
    "id": "SC_S/203/13/12",
    "jp": "【傷ついた若い下忍】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}.........?{w}{c}",
+   "tl": ".........?"
   },
   {
    "id": "SC_S/203/13/13",
    "jp": "【九角】{r}馬鹿者が・・・。{r}このような傷で死ぬ奴があるか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You fool... Who dies of a wound like{r}this?{w}{c}",
+   "tl": "You fool... Who dies of a wound like this?"
   },
   {
    "id": "SC_S/203/13/14",
    "jp": "【傷ついた若い下忍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}.........{w}{c}",
+   "tl": "........."
   },
   {
    "id": "SC_S/203/13/15",
    "jp": "【九角】{r}しっかりしろッ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Pull yourself together.{w}{c}",
+   "tl": "Pull yourself together."
   },
   {
    "id": "SC_S/203/13/16",
    "jp": "【九角】{r}今年の秋は、母親と{l}紅葉{(}こうよう{)}を見に行くと{r}いっておったではないか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Didn't you say you'd go see the{r}autumn leaves with your mother this{w}{c}【Kozunu】{r}fall?{w}{c}",
+   "tl": "Didn't you say you'd go see the autumn leaves with your mother this fall?"
   },
   {
    "id": "SC_S/203/13/17",
    "jp": "【傷ついた若い下忍】{r}え・・・？{r}何故、そのような事を・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}Huh...? How do you know about{r}that...{w}{c}",
+   "tl": "Huh...? How do you know about that..."
   },
   {
    "id": "SC_S/203/13/18",
    "jp": "【九角】{r}俺は、お前たちの事なら、{r}何でも知っている―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}When it comes to all of you, I know{r}everything—.{w}{c}",
+   "tl": "When it comes to all of you, I know everything—."
   },
   {
    "id": "SC_S/203/13/19",
    "jp": "【九角】{r}この村もお前たちも、俺にとっては、{r}この命より大切なものだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}This village and all of you are more{r}precious to me than my own life.{w}{c}",
+   "tl": "This village and all of you are more precious to me than my own life."
   },
   {
    "id": "SC_S/203/13/20",
    "jp": "【九角】{r}お前たちの願いは、俺の願い。{r}お前たちの夢は、俺の夢。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Your wishes are my wishes. Your{r}dreams are my dreams.{w}{c}",
+   "tl": "Your wishes are my wishes. Your dreams are my dreams."
   },
   {
    "id": "SC_S/203/13/21",
    "jp": "【九角】{r}お前たちが幸せに暮らしている姿が{r}俺にとっては、何より嬉しい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Seeing you all living happily makes{r}me happier than anything.{w}{c}",
+   "tl": "Seeing you all living happily makes me happier than anything."
   },
   {
    "id": "SC_S/203/13/22",
    "jp": "【傷ついた若い下忍】{r}御屋形様・・・、そのような、{r}もったいない御言葉・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}Master... Such words... I don't{r}deserve them...{w}{c}",
+   "tl": "Master... Such words... I don't deserve them..."
   },
   {
    "id": "SC_S/203/13/23",
    "jp": "【九角】{r}だから、死ぬなどというな。{r}俺が、何としても{l}救{(}たす{)}けてやる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}So don't talk about dying. I'll save{r}you, no matter what.{w}{c}",
+   "tl": "So don't talk about dying. I'll save you, no matter what."
   },
   {
    "id": "SC_S/203/13/24",
    "jp": "【九角】{r}判ったな？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Understood?{w}{c}",
+   "tl": "Understood?"
   },
   {
    "id": "SC_S/203/13/25",
    "jp": "【傷ついた若い下忍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}.........{w}{c}",
+   "tl": "........."
   },
   {
    "id": "SC_S/203/13/26",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}おいッ、もっと、{r}血止めを持って来いッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Hey, bring more to stop the{r}bleeding!!{w}{c}",
+   "tl": "Hey, bring more to stop the bleeding!!"
   },
   {
    "id": "SC_S/203/13/27",
    "jp": "【九角】{r}早くしろッ！！{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hurry!!{w}{c}",
+   "tl": "Hurry!!"
   },
   {
    "id": "SC_S/203/13/28",
    "jp": "【他の下忍】{r}はッ、はいッ！！{w}{c}",
-   "en": ""
+   "en": "【Another Lesser Ninja】{r}Y-Yes sir!!{w}{c}",
+   "tl": "Y-Yes sir!!"
   },
   {
    "id": "SC_S/203/13/29",
@@ -523,37 +595,44 @@
   {
    "id": "SC_S/203/13/30",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}桔梗、お前の術で{r}何とかならねェのかよッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Kikyo, can't your arts do{r}somethin'!?{w}{c}",
+   "tl": "Kikyo, can't your arts do somethin'!?"
   },
   {
    "id": "SC_S/203/13/31",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}{l}先刻{(}さっき{)}から、やってるさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}I've been trying this whole time.{w}{c}",
+   "tl": "I've been trying this whole time."
   },
   {
    "id": "SC_S/203/13/32",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01803}【桔梗】{r}でも、あたしの術だって、離れようと{r}する魂を引き止める事は・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}But even my arts can't hold back a{r}soul that's trying to leave...{w}{c}",
+   "tl": "But even my arts can't hold back a soul that's trying to leave..."
   },
   {
    "id": "SC_S/203/13/33",
    "jp": "【風祭】{r}くそッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Damn it...{w}{c}",
+   "tl": "Damn it..."
   },
   {
    "id": "SC_S/203/13/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}この化け物共―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}These monsters—.{w}{c}",
+   "tl": "These monsters—."
   },
   {
    "id": "SC_S/203/13/35",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}まだ、他にもいるなら、{r}皆殺しにしてやるぜッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}If there's any more of 'em, I'll{r}kill every last one!!{w}{c}",
+   "tl": "If there's any more of 'em, I'll kill every last one!!"
   },
   {
    "id": "SC_S/203/13/36",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}お前だって、そう思うだろ？{r}{pr20}。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}You feel the same, right?{r}{pr20}.{w}{c}",
+   "tl": "You feel the same, right? {pr20}."
   },
   {
    "id": "SC_S/203/13/37",
@@ -563,12 +642,14 @@
   {
    "id": "SC_S/203/14/0",
    "jp": "【風祭】{r}ばッ、馬鹿ッ、{r}そんな瞳で見んじゃねェよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}D-Dummy, don't look at me with eyes{r}like that.{w}{c}",
+   "tl": "D-Dummy, don't look at me with eyes like that."
   },
   {
    "id": "SC_S/203/14/1",
    "jp": "【風祭】{r}後にしろ、後にッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Later, later!!{w}{c}",
+   "tl": "Later, later!!"
   },
   {
    "id": "SC_S/203/14/2",
@@ -578,7 +659,8 @@
   {
    "id": "SC_S/203/15/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}そうだッ―――。{r}許せるかよ、こんなのッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}That's right—. Like I could ever{r}forgive this!{w}{c}",
+   "tl": "That's right—. Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/15/1",
@@ -588,7 +670,8 @@
   {
    "id": "SC_S/203/16/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}そうだッ―――。{r}許せるかよ、こんなのッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}That's right—. Like I could ever{r}forgive this!{w}{c}",
+   "tl": "That's right—. Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/16/1",
@@ -598,7 +681,8 @@
   {
    "id": "SC_S/203/17/0",
    "jp": "【風祭】{r}もう一度おんなじ顔してみやがれ。{r}てめェも一緒にぶっ殺すぞッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Make that face one more time. I'll{r}kill you right along with 'em!{w}{c}",
+   "tl": "Make that face one more time. I'll kill you right along with 'em!"
   },
   {
    "id": "SC_S/203/17/1",
@@ -608,7 +692,8 @@
   {
    "id": "SC_S/203/18/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}そうだッ―――。{r}許せるかよ、こんなのッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}That's right—. Like I could ever{r}forgive this!{w}{c}",
+   "tl": "That's right—. Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/18/1",
@@ -618,7 +703,8 @@
   {
    "id": "SC_S/203/19/0",
    "jp": "【風祭】{r}べそかいてる場合じゃねェッ。{r}化け物どもに代償を払わせてやるッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}This ain't the time for blubberin'.{r}I'm gonna make those monsters pay!{w}{c}",
+   "tl": "This ain't the time for blubberin'. I'm gonna make those monsters pay!"
   },
   {
    "id": "SC_S/203/19/1",
@@ -628,7 +714,8 @@
   {
    "id": "SC_S/203/20/0",
    "jp": "【風祭】{r}どうして黙ってられんだよッ・・・。{r}許せるかよ、こんなのがッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}How can you just keep quiet...? Like{r}I could ever forgive this!{w}{c}",
+   "tl": "How can you just keep quiet...? Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/20/1",
@@ -638,7 +725,8 @@
   {
    "id": "SC_S/203/21/0",
    "jp": "【風祭】{r}どうして黙ってられんだよッ・・・。{r}許せるかよ、こんなのがッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}How can you just keep quiet...? Like{r}I could ever forgive this!{w}{c}",
+   "tl": "How can you just keep quiet...? Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/21/1",
@@ -648,7 +736,8 @@
   {
    "id": "SC_S/203/22/0",
    "jp": "【風祭】{r}どうして黙ってられんだよッ・・・。{r}許せるかよ、こんなのがッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}How can you just keep quiet...? Like{r}I could ever forgive this!{w}{c}",
+   "tl": "How can you just keep quiet...? Like I could ever forgive this!"
   },
   {
    "id": "SC_S/203/22/1",
@@ -658,12 +747,14 @@
   {
    "id": "SC_S/203/23/0",
    "jp": "【九角】{r}澳継・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Okitsugu...{w}{c}",
+   "tl": "Okitsugu..."
   },
   {
    "id": "SC_S/203/23/1",
    "jp": "{mo3}【下忍の声】{r}貴様ッ、なぜここにッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}【Lesser Ninja's Voice】{r}You, why are you here!!{w}{c}",
+   "tl": "You, why are you here!!"
   },
   {
    "id": "SC_S/203/23/2",
@@ -680,27 +771,32 @@
   {
    "id": "SC_S/203/23/4",
    "jp": "【桔梗】{r}あんたはッ！？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You!?{w}{c}",
+   "tl": "You!?"
   },
   {
    "id": "SC_S/203/23/5",
    "jp": "【桔梗】{r}誰だい、ちゃんと{r}見張ってなかったのはッ！！{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Who wasn't keeping proper watch!!{w}{c}",
+   "tl": "Who wasn't keeping proper watch!!"
   },
   {
    "id": "SC_S/203/23/6",
    "jp": "【下忍】{r}もッ、申し訳ありませんッ！！{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninja】{r}I-I'm terribly sorry!!{w}{c}",
+   "tl": "I-I'm terribly sorry!!"
   },
   {
    "id": "SC_S/203/23/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}こいつッ、混乱に乗じて離れを{r}抜け出して来やがったかッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Damn her, she slipped out of the{r}detached manor in all the confusion!{w}{c}",
+   "tl": "Damn her, she slipped out of the detached manor in all the confusion!"
   },
   {
    "id": "SC_S/203/23/8",
    "jp": "【風祭】{r}この村から、逃げ出そうたって、{r}そうはいかないぞッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Don't think you're gettin' out of{r}this village!{w}{c}",
+   "tl": "Don't think you're gettin' out of this village!"
   },
   {
    "id": "SC_S/203/23/9",
@@ -711,12 +807,14 @@
   {
    "id": "SC_S/203/23/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}【風祭】{r}あッ、おいッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}【Kazamatsuri】{r}Ah, hey!!{w}{c}",
+   "tl": "Ah, hey!!"
   },
   {
    "id": "SC_S/203/23/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6091}【傷ついた若い下忍】{r}ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6091}【Wounded Young Lesser Ninja】{r}Uuugh...{w}{c}",
+   "tl": "Uuugh..."
   },
   {
    "id": "SC_S/203/23/12",
@@ -727,22 +825,26 @@
   {
    "id": "SC_S/203/23/13",
    "jp": "{mo3}【美里】{r}しっかりして、もう大丈夫よ。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Misato】{r}Hang on, you're going to be all{r}right now.{w}{c}",
+   "tl": "Hang on, you're going to be all right now."
   },
   {
    "id": "SC_S/203/23/14",
    "jp": "【傷ついた若い下忍】{r}うッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/203/23/15",
    "jp": "{xa00201}【美里】{r}がんばって―――。{w}{c}",
-   "en": ""
+   "en": "{xa00201}【Misato】{r}Stay strong—.{w}{c}",
+   "tl": "Stay strong—."
   },
   {
    "id": "SC_S/203/23/16",
    "jp": "{mi3}{mu43}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6091}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6091}【九桐】{r}この光は・・・。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu43}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi3}{bg6091}{w40}{ef10x+000y+000w+000h+000s3bi3}{bg6091}【Kudo】{r}This light...{w}{c}",
+   "tl": "This light..."
   },
   {
    "id": "SC_S/203/23/17",
@@ -753,7 +855,8 @@
   {
    "id": "SC_S/203/23/18",
    "jp": "【美里】{r}私が、必ず救けてあげる・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'll save you, I promise...{w}{c}",
+   "tl": "I'll save you, I promise..."
   },
   {
    "id": "SC_S/203/23/19",
@@ -764,17 +867,20 @@
   {
    "id": "SC_S/203/23/20",
    "jp": "{sbr0}{se05}{sbr1}{se06}【傷ついた若い下忍】{r}うッ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se05}{sbr1}{se06}【Wounded Young Lesser Ninja】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/203/23/21",
    "jp": "【風祭】{r}あッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Ah!!{w}{c}",
+   "tl": "Ah!!"
   },
   {
    "id": "SC_S/203/23/22",
    "jp": "【傷ついた若い下忍】{r}うッ・・・俺は・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}Ugh... I'm...{w}{c}",
+   "tl": "Ugh... I'm..."
   },
   {
    "id": "SC_S/203/23/23",
@@ -785,37 +891,44 @@
   {
    "id": "SC_S/203/23/24",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4358}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}もう、大丈夫です。御屋敷の中に{r}運び込んで、傷口の手当てを。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4358}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}He's all right now. Carry him into{r}the manor and treat his wounds.{w}{c}",
+   "tl": "He's all right now. Carry him into the manor and treat his wounds."
   },
   {
    "id": "SC_S/203/23/25",
    "jp": "【下忍たち】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninjas】{r}.........{w}{c}",
+   "tl": "........."
   },
   {
    "id": "SC_S/203/23/26",
    "jp": "【美里】{r}早くッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Hurry.{w}{c}",
+   "tl": "Hurry."
   },
   {
    "id": "SC_S/203/23/27",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}【下忍たち】{r}はッ、はいッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}【Lesser Ninjas】{r}Y-Yes ma'am!!{w}{c}",
+   "tl": "Y-Yes ma'am!!"
   },
   {
    "id": "SC_S/203/23/28",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}【下忍・壱】{r}おいッ、そっちを持て。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}【Lesser Ninja 1】{r}Hey, grab that end.{w}{c}",
+   "tl": "Hey, grab that end."
   },
   {
    "id": "SC_S/203/23/29",
    "jp": "【下忍・弐】{r}あッ、あァ。{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninja 2】{r}Y-Yeah.{w}{c}",
+   "tl": "Y-Yeah."
   },
   {
    "id": "SC_S/203/23/30",
    "jp": "【傷ついた若い下忍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Wounded Young Lesser Ninja】{r}.........{w}{c}",
+   "tl": "........."
   },
   {
    "id": "SC_S/203/23/31",
@@ -826,7 +939,8 @@
   {
    "id": "SC_S/203/23/32",
    "jp": "【九角】{r}美里　藍・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Aoi Misato...{w}{c}",
+   "tl": "Aoi Misato..."
   },
   {
    "id": "SC_S/203/23/33",
@@ -837,7 +951,8 @@
   {
    "id": "SC_S/203/23/34",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}自分が今、何をしたのか―――{r}理解しているのだろうな？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}You do understand what you've just{r}done—?{w}{c}",
+   "tl": "You do understand what you've just done—?"
   },
   {
    "id": "SC_S/203/23/35",
@@ -848,12 +963,14 @@
   {
    "id": "SC_S/203/23/36",
    "jp": "【九角】{r}ふッ、愚かな。お前は、今、{r}敵である者の命を救ったのだぞ？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Heh, foolish. You've just saved the{r}life of your enemy, you know?{w}{c}",
+   "tl": "Heh, foolish. You've just saved the life of your enemy, you know?"
   },
   {
    "id": "SC_S/203/23/37",
    "jp": "【九角】{r}それが、どういう事か判っているのか{r}といっているのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I'm asking if you understand what{r}that means.{w}{c}",
+   "tl": "I'm asking if you understand what that means."
   },
   {
    "id": "SC_S/203/23/38",
@@ -864,12 +981,14 @@
   {
    "id": "SC_S/203/23/39",
    "jp": "【九角】{r}お前の行為は、敵を救い―――、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What you did was save the enemy—,{w}{c}",
+   "tl": "What you did was save the enemy—,"
   },
   {
    "id": "SC_S/203/23/40",
    "jp": "【美里】{r}あなたたちはッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}You people!!{w}{c}",
+   "tl": "You people!!"
   },
   {
    "id": "SC_S/203/23/41",
@@ -880,17 +999,20 @@
   {
    "id": "SC_S/203/23/42",
    "jp": "{mi0}{mu60}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4358}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}あなたたちは、目の前で死んでいく人を{r}見て何とも思わないのッ？{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu60}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4358}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}You people, can you see someone{r}dying right in front of you and feel{w}{c}【Misato】{r}nothing?{w}{c}",
+   "tl": "You people, can you see someone dying right in front of you and feel nothing?"
   },
   {
    "id": "SC_S/203/23/43",
    "jp": "【美里】{r}確かに、私たちは、{r}今は争っているかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's true that we may be fighting{r}each other right now.{w}{c}",
+   "tl": "It's true that we may be fighting each other right now."
   },
   {
    "id": "SC_S/203/23/44",
    "jp": "【美里】{r}でも、そこにある命の{l}尊{(}とうと{)}さに{r}違いはないはずだわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But there should be no difference in{r}how precious each life is!{w}{c}",
+   "tl": "But there should be no difference in how precious each life is!"
   },
   {
    "id": "SC_S/203/23/45",
@@ -901,7 +1023,8 @@
   {
    "id": "SC_S/203/23/46",
    "jp": "【美里】{r}そうじゃなくて？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't that so?{w}{c}",
+   "tl": "Isn't that so?"
   },
   {
    "id": "SC_S/203/23/47",
@@ -911,12 +1034,14 @@
   {
    "id": "SC_S/203/24/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうよ。生まれた命には、{r}全て愛される資格がある。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes. Every life that's born deserves{r}to be loved.{w}{c}",
+   "tl": "Yes. Every life that's born deserves to be loved."
   },
   {
    "id": "SC_S/203/24/1",
    "jp": "【美里】{r}生き続ける権利がある。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It has the right to go on living.{w}{c}",
+   "tl": "It has the right to go on living."
   },
   {
    "id": "SC_S/203/24/2",
@@ -926,7 +1051,8 @@
   {
    "id": "SC_S/203/25/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes...{w}{c}",
+   "tl": "Yes..."
   },
   {
    "id": "SC_S/203/25/1",
@@ -936,7 +1062,8 @@
   {
    "id": "SC_S/203/26/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうよ・・・{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes...{w}{c}",
+   "tl": "Yes..."
   },
   {
    "id": "SC_S/203/26/1",
@@ -946,7 +1073,8 @@
   {
    "id": "SC_S/203/27/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうよ。{r}全ての命は、称えられるべき。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes. Every life deserves to be{r}honored.{w}{c}",
+   "tl": "Yes. Every life deserves to be honored."
   },
   {
    "id": "SC_S/203/27/1",
@@ -962,7 +1090,8 @@
   {
    "id": "SC_S/203/28/1",
    "jp": "【美里】{r}どうしてそこまで、あなたたちは{r}敵味方を区別しなければならないの？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why must you people draw such a line{r}between friend and foe?{w}{c}",
+   "tl": "Why must you people draw such a line between friend and foe?"
   },
   {
    "id": "SC_S/203/28/2",
@@ -972,12 +1101,14 @@
   {
    "id": "SC_S/203/29/0",
    "jp": "【美里】{r}敵の前で命を散らす事が{r}尊いとでもいうの！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Are you saying it's noble to throw{r}your life away before the enemy!?{w}{c}",
+   "tl": "Are you saying it's noble to throw your life away before the enemy!?"
   },
   {
    "id": "SC_S/203/29/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}死んでしまったら、何もかも{r}終わってしまうというのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}When you die, everything ends...{w}{c}",
+   "tl": "When you die, everything ends..."
   },
   {
    "id": "SC_S/203/29/2",
@@ -987,12 +1118,14 @@
   {
    "id": "SC_S/203/30/0",
    "jp": "【美里】{r}敵の前で命を散らす事が{r}尊いとでもいうの！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Are you saying it's noble to throw{r}your life away before the enemy!?{w}{c}",
+   "tl": "Are you saying it's noble to throw your life away before the enemy!?"
   },
   {
    "id": "SC_S/203/30/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}死んでしまったら、何もかも{r}終わってしまうというのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}When you die, everything ends...{w}{c}",
+   "tl": "When you die, everything ends..."
   },
   {
    "id": "SC_S/203/30/2",
@@ -1002,12 +1135,14 @@
   {
    "id": "SC_S/203/31/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}いいえ、あなたたちは自らを{r}暗示にかけているだけよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}No, you're only fooling yourselves.{w}{c}",
+   "tl": "No, you're only fooling yourselves."
   },
   {
    "id": "SC_S/203/31/1",
    "jp": "【美里】{r}誰だって死ぬのは恐いし、敵の前で{r}命を散らす事が尊いはずがない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Everyone's afraid to die, and{r}throwing your life away before the{w}{c}【Misato】{r}enemy can't be noble...{w}{c}",
+   "tl": "Everyone's afraid to die, and throwing your life away before the enemy can't be noble..."
   },
   {
    "id": "SC_S/203/31/2",
@@ -1017,12 +1152,14 @@
   {
    "id": "SC_S/203/32/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}あなたたちは自らを{r}暗示にかけているだけよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}You're only fooling yourselves.{w}{c}",
+   "tl": "You're only fooling yourselves."
   },
   {
    "id": "SC_S/203/32/1",
    "jp": "【美里】{r}誰だって死ぬのは恐いし、敵の前で{r}命を散らす事が尊いはずがない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Everyone's afraid to die, and{r}throwing your life away before the{w}{c}【Misato】{r}enemy can't be noble...{w}{c}",
+   "tl": "Everyone's afraid to die, and throwing your life away before the enemy can't be noble..."
   },
   {
    "id": "SC_S/203/32/2",
@@ -1038,22 +1175,26 @@
   {
    "id": "SC_S/203/33/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}あなたたちに夢や希望があるように、{r}私たちにも夢や希望があります。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Just as you people have dreams and{r}hopes, we have dreams and hopes too.{w}{c}",
+   "tl": "Just as you people have dreams and hopes, we have dreams and hopes too."
   },
   {
    "id": "SC_S/203/33/2",
    "jp": "【美里】{r}全ての人が幸せに過ごせる世を{r}創りたい―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}We want to make a world where{r}everyone can live happily—,{w}{c}",
+   "tl": "We want to make a world where everyone can live happily—,"
   },
   {
    "id": "SC_S/203/33/3",
    "jp": "【美里】{r}闘いによって、多くの人の命が{r}奪われる事のない世の中を創りたい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}a world where battles don't take so{r}many people's lives.{w}{c}",
+   "tl": "a world where battles don't take so many people's lives."
   },
   {
    "id": "SC_S/203/33/4",
    "jp": "【美里】{r}私たちは、そう思っています。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's what we believe.{w}{c}",
+   "tl": "That's what we believe."
   },
   {
    "id": "SC_S/203/33/5",
@@ -1064,12 +1205,14 @@
   {
    "id": "SC_S/203/33/6",
    "jp": "【美里】{r}見たところ、まだ、他にも{r}怪我をした人たちがいるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}From the look of it, there are still{r}others who are hurt.{w}{c}",
+   "tl": "From the look of it, there are still others who are hurt."
   },
   {
    "id": "SC_S/203/33/7",
    "jp": "【美里】{r}手当てをします。{r}そこをどいて下さい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'll treat them. Please step aside.{w}{c}",
+   "tl": "I'll treat them. Please step aside."
   },
   {
    "id": "SC_S/203/33/8",
@@ -1090,7 +1233,8 @@
   {
    "id": "SC_S/203/35/0",
    "jp": "【美里】{r}ええ、ひとりでも多くの命を{r}救わなければ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I have to save as many lives as{r}I can...{w}{c}",
+   "tl": "Yes, I have to save as many lives as I can..."
   },
   {
    "id": "SC_S/203/35/1",
@@ -1100,7 +1244,8 @@
   {
    "id": "SC_S/203/36/0",
    "jp": "【美里】{r}ええ、消えつつある命を{r}放っておく事はできないわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I can't leave a life that's{r}fading away.{w}{c}",
+   "tl": "Yes, I can't leave a life that's fading away."
   },
   {
    "id": "SC_S/203/36/1",
@@ -1110,7 +1255,8 @@
   {
    "id": "SC_S/203/37/0",
    "jp": "【美里】{r}ええ、ひとりでも多くの命を{r}救わなければ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, I have to save as many lives as{r}I can...{w}{c}",
+   "tl": "Yes, I have to save as many lives as I can..."
   },
   {
    "id": "SC_S/203/37/1",
@@ -1120,12 +1266,14 @@
   {
    "id": "SC_S/203/38/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}人の命が消え去ろうと{r}しているのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}A person's life is about to slip{r}away, and yet...{w}{c}",
+   "tl": "A person's life is about to slip away, and yet..."
   },
   {
    "id": "SC_S/203/38/1",
    "jp": "【美里】{r}何故、判ってくれないの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why won't you understand...{w}{c}",
+   "tl": "Why won't you understand..."
   },
   {
    "id": "SC_S/203/38/2",
@@ -1135,12 +1283,14 @@
   {
    "id": "SC_S/203/39/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}まだそんな事を・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Still saying that...{w}{c}",
+   "tl": "Still saying that..."
   },
   {
    "id": "SC_S/203/39/1",
    "jp": "【美里】{r}消え去ろうとしている命を{r}放っておいていい訳がないでしょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}How could it be all right to leave a{r}life that's slipping away?{w}{c}",
+   "tl": "How could it be all right to leave a life that's slipping away?"
   },
   {
    "id": "SC_S/203/39/2",
@@ -1150,12 +1300,14 @@
   {
    "id": "SC_S/203/40/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}人の命が消え去ろうと{r}しているのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}A person's life is about to slip{r}away, and yet...{w}{c}",
+   "tl": "A person's life is about to slip away, and yet..."
   },
   {
    "id": "SC_S/203/40/1",
    "jp": "【美里】{r}何故、判ってくれないの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why won't you understand...{w}{c}",
+   "tl": "Why won't you understand..."
   },
   {
    "id": "SC_S/203/40/2",
@@ -1165,17 +1317,20 @@
   {
    "id": "SC_S/203/41/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}あなたがそうしている間に{r}命が消え去ろうとしているのよ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}While you stand there like that, a{r}life is slipping away, you know?{w}{c}",
+   "tl": "While you stand there like that, a life is slipping away, you know?"
   },
   {
    "id": "SC_S/203/41/1",
    "jp": "【美里】{r}人の命が消え去ろうと{r}しているのに・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}A person's life is about to slip{r}away, and yet...{w}{c}",
+   "tl": "A person's life is about to slip away, and yet..."
   },
   {
    "id": "SC_S/203/41/2",
    "jp": "【美里】{r}何故、判ってくれないの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why won't you understand...{w}{c}",
+   "tl": "Why won't you understand..."
   },
   {
    "id": "SC_S/203/41/3",
@@ -1185,12 +1340,14 @@
   {
    "id": "SC_S/203/42/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}人の命が消え去ろうと{r}しているのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}A person's life is about to slip{r}away, and yet...{w}{c}",
+   "tl": "A person's life is about to slip away, and yet..."
   },
   {
    "id": "SC_S/203/42/1",
    "jp": "【美里】{r}何故、判ってくれないの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Why won't you understand...{w}{c}",
+   "tl": "Why won't you understand..."
   },
   {
    "id": "SC_S/203/42/2",
@@ -1206,7 +1363,8 @@
   {
    "id": "SC_S/203/43/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}尚雲・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4349}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Shoun...{w}{c}",
+   "tl": "Shoun..."
   },
   {
    "id": "SC_S/203/43/2",
@@ -1217,7 +1375,8 @@
   {
    "id": "SC_S/203/43/3",
    "jp": "【九角】{r}この女が逃げないように見張ってろ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Watch this woman so she doesn't run.{w}{c}",
+   "tl": "Watch this woman so she doesn't run."
   },
   {
    "id": "SC_S/203/43/4",
@@ -1228,12 +1387,14 @@
   {
    "id": "SC_S/203/43/5",
    "jp": "【九角】{r}手当てをするのは、お前の勝手だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If she wants to treat them, that's{r}her business.{w}{c}",
+   "tl": "If she wants to treat them, that's her business."
   },
   {
    "id": "SC_S/203/43/6",
    "jp": "【九角】{r}だが、おかしな真似をすれば、{r}命がないものと思え。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But if she tries anything funny,{r}consider her life forfeit.{w}{c}",
+   "tl": "But if she tries anything funny, consider her life forfeit."
   },
   {
    "id": "SC_S/203/43/7",
@@ -1244,17 +1405,20 @@
   {
    "id": "SC_S/203/43/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6570}【九角】{r}手当てが済んだら、{r}屋敷へ連れて来い。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6570}【Kozunu】{r}When she's done treating them, bring{r}her to the manor.{w}{c}",
+   "tl": "When she's done treating them, bring her to the manor."
   },
   {
    "id": "SC_S/203/43/9",
    "jp": "【九桐】{r}判りました。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Understood.{w}{c}",
+   "tl": "Understood."
   },
   {
    "id": "SC_S/203/43/10",
    "jp": "{xa30258}【九角】{r}待っているぞ・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30258}【Kozunu】{r}I'll be waiting...{w}{c}",
+   "tl": "I'll be waiting..."
   },
   {
    "id": "SC_S/203/43/11",
@@ -1265,32 +1429,39 @@
   {
    "id": "SC_S/203/43/12",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se29}{sbr1}{se30}{sbr2}{se212}{sbr3}{se105}{fz}{sbi3}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4364}{w30}{fi}九角屋敷―――暁七ツ刻{focw60}{sbi0}{bk0}{w60}{sbi0}{bk1}{w10}{sbi0}{bk3}{w80}{sbo0}{bk3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch01900}{sbo3}{bk2}【九桐】{r}美里　藍を連れて来ました。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se29}{sbr1}{se30}{sbr2}{se212}{sbr3}{se105}{fz}{sbi3}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4364}{w30}{fi}Kozunu Manor—4 a.m.{focw60}{sbi0}{bk0}{w60}{sbi0}{bk1}{w10}{sbi0}{bk3}{w80}{sbo0}{bk3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch01900}{sbo3}{bk2}【Kudo】{r}I've brought Aoi Misato.{w}{c}",
+   "tl_cap": "Kozunu Manor—4 a.m.",
+   "tl": "I've brought Aoi Misato."
   },
   {
    "id": "SC_S/203/43/13",
    "jp": "{mi3}{mu44}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}うむ。御苦労。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu44}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm. Good work.{w}{c}",
+   "tl": "Mm. Good work."
   },
   {
    "id": "SC_S/203/43/14",
    "jp": "【九角】{r}怪我人の具合はどうだ？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}How are the wounded?{w}{c}",
+   "tl": "How are the wounded?"
   },
   {
    "id": "SC_S/203/43/15",
    "jp": "【九桐】{r}死者もなく、怪我をした者も{r}命に別状はありません。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}No one died, and none of the wounded{r}are in danger.{w}{c}",
+   "tl": "No one died, and none of the wounded are in danger."
   },
   {
    "id": "SC_S/203/43/16",
    "jp": "【九角】{r}桔梗と澳継は？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What about Kikyo and Okitsugu?{w}{c}",
+   "tl": "What about Kikyo and Okitsugu?"
   },
   {
    "id": "SC_S/203/43/17",
    "jp": "【九桐】{r}怪我人の看病に。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Tending to the wounded.{w}{c}",
+   "tl": "Tending to the wounded."
   },
   {
    "id": "SC_S/203/43/18",
@@ -1307,12 +1478,14 @@
   {
    "id": "SC_S/203/43/20",
    "jp": "【九角】{r}お前の《力》で村の者の命が救われた。{r}とりあえず、礼をいっておこう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Your power saved the lives of the{r}villagers. For now, let me thank{w}{c}【Kozunu】{r}you.{w}{c}",
+   "tl": "Your power saved the lives of the villagers. For now, let me thank you."
   },
   {
    "id": "SC_S/203/43/21",
    "jp": "【美里】{r}お礼なんて・・・どうしても、あのまま{r}見過ごす事ができなっただけです。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Thanks... I just couldn't bring{r}myself to look away and leave them{w}{c}【Misato】{r}like that.{w}{c}",
+   "tl": "Thanks... I just couldn't bring myself to look away and leave them like that."
   },
   {
    "id": "SC_S/203/43/22",
@@ -1323,7 +1496,8 @@
   {
    "id": "SC_S/203/43/23",
    "jp": "【九角】{r}《菩薩眼》の女は、{r}富と栄光をもたらす―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The woman of the Bodhisattva Eye{r}brings wealth and glory—.{w}{c}",
+   "tl": "The woman of the Bodhisattva Eye brings wealth and glory—."
   },
   {
    "id": "SC_S/203/43/24",
@@ -1334,12 +1508,14 @@
   {
    "id": "SC_S/203/43/25",
    "jp": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{ef12x+000y+000w+000h+000s3bi3}{bg5012}【九角】{r}それ故、世の{l}施政者{(}しせいしゃ{)}たちは、{r}その女を求め、{l}手許{(}てもと{)}に置いた。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{ef12x+000y+000w+000h+000s3bi3}{bg5012}【Kozunu】{r}That is why the rulers of the world{r}sought her and kept her at their{w}{c}【Kozunu】{r}side.{w}{c}",
+   "tl": "That is why the rulers of the world sought her and kept her at their side."
   },
   {
    "id": "SC_S/203/43/26",
    "jp": "【九角】{r}多くの《菩薩眼の女》が、産まれては{r}死に、死んでは産まれた。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Many Bodhisattva Eye women were born{r}and died, died and were born.{w}{c}",
+   "tl": "Many Bodhisattva Eye women were born and died, died and were born."
   },
   {
    "id": "SC_S/203/43/27",
@@ -1350,47 +1526,56 @@
   {
    "id": "SC_S/203/43/28",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5105}【九角】{r}《菩薩眼の女》は、自分の命と{r}引き換えに子を産むといわれている。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5105}【Kozunu】{r}It's said the woman of the{r}Bodhisattva Eye gives birth at the{w}{c}【Kozunu】{r}cost of her own life.{w}{c}",
+   "tl": "It's said the woman of the Bodhisattva Eye gives birth at the cost of her own life."
   },
   {
    "id": "SC_S/203/43/29",
    "jp": "【九角】{r}だが、正確にはそうではない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But strictly speaking, that isn't{r}so.{w}{c}",
+   "tl": "But strictly speaking, that isn't so."
   },
   {
    "id": "SC_S/203/43/30",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5267}【九角】{r}死ぬのではなく、殺されるのだ。{r}この大地を流れる《龍脈》に―――な。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5267}【Kozunu】{r}She doesn't die—she is killed. By{r}the dragon veins flowing through{w}{c}【Kozunu】{r}this land.{w}{c}",
+   "tl": "She doesn't die—she is killed. By the dragon veins flowing through this land."
   },
   {
    "id": "SC_S/203/43/31",
    "jp": "【九角】{r}《龍脈》を{l}視{(}み{)}る《力》をもつ{r}《菩薩眼の女》は、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The Bodhisattva Eye woman, who has{r}the power to see the dragon veins,{w}{c}",
+   "tl": "The Bodhisattva Eye woman, who has the power to see the dragon veins,"
   },
   {
    "id": "SC_S/203/43/32",
    "jp": "【九角】{r}子が産まれると、{r}その《力》を失うのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}loses that power when her child is{r}born.{w}{c}",
+   "tl": "loses that power when her child is born."
   },
   {
    "id": "SC_S/203/43/33",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5265}【九角】{r}今までその身に宿り、女を護ってきた{r}強大な《力》が失われた時、{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5265}【Kozunu】{r}When the great power that dwelt in{r}her and protected her is lost,{w}{c}",
+   "tl": "When the great power that dwelt in her and protected her is lost,"
   },
   {
    "id": "SC_S/203/43/34",
    "jp": "【九角】{r}《菩薩眼の女》は、{r}ただの女に戻る。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}the Bodhisattva Eye woman becomes an{r}ordinary woman again.{w}{c}",
+   "tl": "the Bodhisattva Eye woman becomes an ordinary woman again."
   },
   {
    "id": "SC_S/203/43/35",
    "jp": "【九角】{r}そして、それまで、抑えられていた{l}禍{(}わざわい{)}が{r}{l}堰{(}せき{)}を切ったかの様に襲いかかる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}And the calamities held back until{r}then fall upon her as if a dam had{w}{c}【Kozunu】{r}burst.{w}{c}",
+   "tl": "And the calamities held back until then fall upon her as if a dam had burst."
   },
   {
    "id": "SC_S/203/43/36",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fz}{ef10x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}身を護る{l}術{(}すべ{)}のない普通の女に、{r}その運命から逃れる事はできない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fz}{ef10x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}An ordinary woman with no means to{r}protect herself cannot escape that{w}{c}【Kozunu】{r}fate.{w}{c}",
+   "tl": "An ordinary woman with no means to protect herself cannot escape that fate."
   },
   {
    "id": "SC_S/203/43/37",
@@ -1401,57 +1586,68 @@
   {
    "id": "SC_S/203/43/38",
    "jp": "{mi3}{mu46}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{sbr3}{se19}{ef12x+000y+000w+000h+000s3bi3}{bg4364}【九角】{r}昔―――。その《菩薩眼》の女を{r}救おうとした男がいた。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu46}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{sbr3}{se19}{ef12x+000y+000w+000h+000s3bi3}{bg4364}【Kozunu】{r}Long ago—. There was a man who tried{r}to save a woman of the Bodhisattva{w}{c}【Kozunu】{r}Eye.{w}{c}",
+   "tl": "Long ago—. There was a man who tried to save a woman of the Bodhisattva Eye."
   },
   {
    "id": "SC_S/203/43/39",
    "jp": "【九角】{r}権力に{l}翻弄{(}ほんろう{)}され、{r}生きる意味さえ奪われたその女を{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That woman, toyed with by those in{r}power, robbed even of a reason to{w}{c}【Kozunu】{r}live—{w}{c}",
+   "tl": "That woman, toyed with by those in power, robbed even of a reason to live—"
   },
   {
    "id": "SC_S/203/43/40",
    "jp": "【九角】{r}男は救おうとしたのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}the man tried to save her.{w}{c}",
+   "tl": "the man tried to save her."
   },
   {
    "id": "SC_S/203/43/41",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5001}【九角】{r}その女を利用していた{r}徳川幕府は慌てふためいた。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5001}【Kozunu】{r}The Tokugawa shogunate, which had{r}been using her, panicked.{w}{c}",
+   "tl": "The Tokugawa shogunate, which had been using her, panicked."
   },
   {
    "id": "SC_S/203/43/42",
    "jp": "【九角】{r}自らの富と栄光が崩れるのを{r}怖れたのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}They feared their wealth and glory{r}would crumble.{w}{c}",
+   "tl": "They feared their wealth and glory would crumble."
   },
   {
    "id": "SC_S/203/43/43",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5032}【九角】{r}男は闘った。{r}女を護る為に―――。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5032}【Kozunu】{r}The man fought. To protect the{r}woman—.{w}{c}",
+   "tl": "The man fought. To protect the woman—."
   },
   {
    "id": "SC_S/203/43/44",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg6141}【九角】{r}闘いは、何年も続いた。男は闘い続け、{r}やがて、女は子を宿した。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg6141}【Kozunu】{r}The fighting went on for years. The{r}man kept fighting, and in time, the{w}{c}【Kozunu】{r}woman was with child.{w}{c}",
+   "tl": "The fighting went on for years. The man kept fighting, and in time, the woman was with child."
   },
   {
    "id": "SC_S/203/43/45",
    "jp": "【九角】{r}先刻いった通り、《菩薩眼の女》が{r}子を産む事は死を意味する。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}As I said, for a Bodhisattva Eye{r}woman to bear a child means death.{w}{c}",
+   "tl": "As I said, for a Bodhisattva Eye woman to bear a child means death."
   },
   {
    "id": "SC_S/203/43/46",
    "jp": "【九角】{r}だが、女は、自分の命と引き換えに{r}子を産む事を決心した。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But the woman resolved to bear the{r}child at the cost of her own life.{w}{c}",
+   "tl": "But the woman resolved to bear the child at the cost of her own life."
   },
   {
    "id": "SC_S/203/43/47",
    "jp": "【九角】{r}女は、男を愛していたのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The woman loved the man.{w}{c}",
+   "tl": "The woman loved the man."
   },
   {
    "id": "SC_S/203/43/48",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg6142}【九角】{r}やがて、子が産まれ、{r}女は、その《力》を失った。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg6142}【Kozunu】{r}In time the child was born, and the{r}woman lost her power.{w}{c}",
+   "tl": "In time the child was born, and the woman lost her power."
   },
   {
    "id": "SC_S/203/43/49",
@@ -1462,17 +1658,20 @@
   {
    "id": "SC_S/203/43/50",
    "jp": "【九角】{r}その{l}報{(}ほう{)}は、徳川の耳にも入った。{r}《菩薩眼の女》が《力》を失ったと。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The news reached the Tokugawa too.{r}That the Bodhisattva Eye woman had{w}{c}【Kozunu】{r}lost her power.{w}{c}",
+   "tl": "The news reached the Tokugawa too. That the Bodhisattva Eye woman had lost her power."
   },
   {
    "id": "SC_S/203/43/51",
    "jp": "【九角】{r}しかし、徳川は追撃の手を{r}緩めなかった。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But the Tokugawa did not let up{r}their pursuit.{w}{c}",
+   "tl": "But the Tokugawa did not let up their pursuit."
   },
   {
    "id": "SC_S/203/43/52",
    "jp": "【九角】{r}何故だと思う？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Why do you think that was?{w}{c}",
+   "tl": "Why do you think that was?"
   },
   {
    "id": "SC_S/203/43/53",
@@ -1483,7 +1682,8 @@
   {
    "id": "SC_S/203/43/54",
    "jp": "【九角】{r}女の産んだ子が《菩薩眼》の《力》を{r}持っていると考えたからだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Because they believed the child she{r}bore had the power of the{w}{c}【Kozunu】{r}Bodhisattva Eye.{w}{c}",
+   "tl": "Because they believed the child she bore had the power of the Bodhisattva Eye."
   },
   {
    "id": "SC_S/203/43/55",
@@ -1494,32 +1694,38 @@
   {
    "id": "SC_S/203/43/56",
    "jp": "【九角】{r}そう・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes...{w}{c}",
+   "tl": "Yes..."
   },
   {
    "id": "SC_S/203/43/57",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg6141}【九角】{r}《力》は伝えられる―――。{r}親から子へ、そのまた子へ。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg6141}【Kozunu】{r}The power is passed down—. From{r}parent to child, and to that child's{w}{c}【Kozunu】{r}child.{w}{c}",
+   "tl": "The power is passed down—. From parent to child, and to that child's child."
   },
   {
    "id": "SC_S/203/43/58",
    "jp": "【九角】{r}血の流れとともに、{r}受け継がれるのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It is inherited along with the flow{r}of blood.{w}{c}",
+   "tl": "It is inherited along with the flow of blood."
   },
   {
    "id": "SC_S/203/43/59",
    "jp": "【九角】{r}女は死んだが、その子には、{r}《力》が宿っているかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The woman was dead, but her child{r}might hold the power.{w}{c}",
+   "tl": "The woman was dead, but her child might hold the power."
   },
   {
    "id": "SC_S/203/43/60",
    "jp": "【九角】{r}そう考えた徳川は、今度は《菩薩眼》の{r}《力》を持つであろうその{l}赤子{(}あかご{)}を{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Thinking so, the Tokugawa now wanted{r}the baby who would likely have the{w}{c}【Kozunu】{r}Bodhisattva Eye's power,{w}{c}",
+   "tl": "Thinking so, the Tokugawa now wanted the baby who would likely have the Bodhisattva Eye's power,"
   },
   {
    "id": "SC_S/203/43/61",
    "jp": "【九角】{r}{l}掌中{(}しょうちゅう{)}に収めるため、{r}男を追い詰めた。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and to get it in their grasp, they{r}hunted the man down.{w}{c}",
+   "tl": "and to get it in their grasp, they hunted the man down."
   },
   {
    "id": "SC_S/203/43/62",
@@ -1530,12 +1736,14 @@
   {
    "id": "SC_S/203/43/63",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg6143}【九角】{r}男は、闘った。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg6143}【Kozunu】{r}The man fought.{w}{c}",
+   "tl": "The man fought."
   },
   {
    "id": "SC_S/203/43/64",
    "jp": "【九角】{r}愛する者を―――自分と女の間に{r}産まれた子供を護る為に。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}To protect the one he loved—the{r}child born between him and the{w}{c}【Kozunu】{r}woman.{w}{c}",
+   "tl": "To protect the one he loved—the child born between him and the woman."
   },
   {
    "id": "SC_S/203/43/65",
@@ -1546,22 +1754,26 @@
   {
    "id": "SC_S/203/43/66",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg6145}【九角】{r}だが、激しい戦の末、{r}男は炎の中で{l}絶命{(}ぜつめい{)}した。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg6145}【Kozunu】{r}But after a fierce battle, the man{r}died in the flames.{w}{c}",
+   "tl": "But after a fierce battle, the man died in the flames."
   },
   {
    "id": "SC_S/203/43/67",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}【九角】{r}子の行方は、{r}炎と共に消え、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}【Kozunu】{r}The child's whereabouts vanished{r}along with the flames,{w}{c}",
+   "tl": "The child's whereabouts vanished along with the flames,"
   },
   {
    "id": "SC_S/203/43/68",
    "jp": "【九角】{r}やがて、《菩薩眼》を知る者も{r}いなくなった―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and in time, no one was left who{r}knew of the Bodhisattva Eye—.{w}{c}",
+   "tl": "and in time, no one was left who knew of the Bodhisattva Eye—."
   },
   {
    "id": "SC_S/203/43/69",
    "jp": "【九角】{r}その伝説だけを残して・・・な。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Leaving behind only the legend...{w}{c}",
+   "tl": "Leaving behind only the legend..."
   },
   {
    "id": "SC_S/203/43/70",
@@ -1572,7 +1784,8 @@
   {
    "id": "SC_S/203/43/71",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}徳川の歴史は、{l}略奪{(}りゃくだつ{)}の歴史。{r}多くの{l}屍{(}しかばね{)}の上に築かれた血の歴史だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}The history of the Tokugawa is a{r}history of plunder. A history of{w}{c}【Kozunu】{r}blood, built on many corpses.{w}{c}",
+   "tl": "The history of the Tokugawa is a history of plunder. A history of blood, built on many corpses."
   },
   {
    "id": "SC_S/203/43/72",
@@ -1583,17 +1796,20 @@
   {
    "id": "SC_S/203/43/73",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01703}【九角】{r}そのような歴史は、{r}終わらせなければならない。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01703}【Kozunu】{r}A history like that must be brought{r}to an end.{w}{c}",
+   "tl": "A history like that must be brought to an end."
   },
   {
    "id": "SC_S/203/43/74",
    "jp": "【九角】{r}たとえ、その為に、{r}多くの命が失われようとも{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Even if many lives are lost for it,{w}{c}",
+   "tl": "Even if many lives are lost for it,"
   },
   {
    "id": "SC_S/203/43/75",
    "jp": "【九角】{r}誰かが、それをやらなければ{r}ならないのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}someone has to do it.{w}{c}",
+   "tl": "someone has to do it."
   },
   {
    "id": "SC_S/203/43/76",
@@ -1604,27 +1820,32 @@
   {
    "id": "SC_S/203/43/77",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00203}{mi0}{mu47}【美里】{r}確かに、今は戦乱の時代―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00203}{mi0}{mu47}【Misato】{r}It's true, these are times of war—.{w}{c}",
+   "tl": "It's true, these are times of war—."
   },
   {
    "id": "SC_S/203/43/78",
    "jp": "【美里】{r}人が人の命を奪って、{r}それを正義と{l}見誤{(}みあやま{)}っている。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}People take each other's lives and{r}mistake it for justice.{w}{c}",
+   "tl": "People take each other's lives and mistake it for justice."
   },
   {
    "id": "SC_S/203/43/79",
    "jp": "【美里】{r}お互いの思想を相手に押し付ける{r}だけで、{l}解{(}わか{)}り合おうともしない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}They only push their beliefs onto{r}each other, and never even try to{w}{c}【Misato】{r}understand.{w}{c}",
+   "tl": "They only push their beliefs onto each other, and never even try to understand."
   },
   {
    "id": "SC_S/203/43/80",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}でも、それは、{l}徳川幕府{(}わたしたち{)}と{r}{l}鬼道衆{(}あなたたち{)}にもいえる事だわ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}But that can be said of the Tokugawa{r}shogunate and the Kido Clan too.{w}{c}",
+   "tl": "But that can be said of the Tokugawa shogunate and the Kido Clan too."
   },
   {
    "id": "SC_S/203/43/81",
    "jp": "【美里】{r}どんな因縁があったにせよ、{r}闘いで何かを解決などできない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Whatever ties of fate there may have{r}been, fighting can't settle{w}{c}【Misato】{r}anything.{w}{c}",
+   "tl": "Whatever ties of fate there may have been, fighting can't settle anything."
   },
   {
    "id": "SC_S/203/43/82",
@@ -1635,22 +1856,26 @@
   {
    "id": "SC_S/203/43/83",
    "jp": "【美里】{r}この世に、平穏を望まない{r}人間なんていないでしょ？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}There's no one in this world who{r}doesn't wish for peace, is there?{w}{c}",
+   "tl": "There's no one in this world who doesn't wish for peace, is there?"
   },
   {
    "id": "SC_S/203/43/84",
    "jp": "【美里】{r}誰の命も失われず、よりいい時代が{r}来れば、その方がいいでしょ？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}If a better age could come without{r}anyone's life being lost, that would{w}{c}【Misato】{r}be better, wouldn't it?{w}{c}",
+   "tl": "If a better age could come without anyone's life being lost, that would be better, wouldn't it?"
   },
   {
    "id": "SC_S/203/43/85",
    "jp": "【美里】{r}人は、お互いの罪を許し合えれば、{r}きっと、変わって行ける。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}If people can forgive each other's{r}sins, I'm sure they can change.{w}{c}",
+   "tl": "If people can forgive each other's sins, I'm sure they can change."
   },
   {
    "id": "SC_S/203/43/86",
    "jp": "【美里】{r}きっと、解り合える―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm sure they can understand each{r}other—.{w}{c}",
+   "tl": "I'm sure they can understand each other—."
   },
   {
    "id": "SC_S/203/43/87",
@@ -1661,47 +1886,56 @@
   {
    "id": "SC_S/203/43/88",
    "jp": "【美里】{r}そうじゃなくて？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't that so?{w}{c}",
+   "tl": "Isn't that so?"
   },
   {
    "id": "SC_S/203/43/89",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}それは、幻だ・・・。{r}{l}水面{(}みなも{)}に映った月と何ら変わらぬ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}That is an illusion... No different{r}from the moon reflected on the{w}{c}【Kozunu】{r}water.{w}{c}",
+   "tl": "That is an illusion... No different from the moon reflected on the water."
   },
   {
    "id": "SC_S/203/43/90",
    "jp": "【九角】{r}力なき者は、全てを奪われ、{r}その言葉が天に届く事もない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Those without power have everything{r}taken, and their words never reach{w}{c}【Kozunu】{r}heaven.{w}{c}",
+   "tl": "Those without power have everything taken, and their words never reach heaven."
   },
   {
    "id": "SC_S/203/43/91",
    "jp": "【九角】{r}理想も叶わなければ、ただの夢。{r}希望も叶わなければ、ただの幻だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}An ideal unrealized is just a dream.{r}A hope unrealized is just an{w}{c}【Kozunu】{r}illusion.{w}{c}",
+   "tl": "An ideal unrealized is just a dream. A hope unrealized is just an illusion."
   },
   {
    "id": "SC_S/203/43/92",
    "jp": "【美里】{r}だから、そのために私たちは{r}解り合う必要があるんじゃない？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's exactly why we need to{r}understand each other, isn't it?{w}{c}",
+   "tl": "That's exactly why we need to understand each other, isn't it?"
   },
   {
    "id": "SC_S/203/43/93",
    "jp": "【美里】{r}その理想と希望を実現するために、{r}手を取る必要があるのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}To make those ideals and hopes real,{r}we need to join hands.{w}{c}",
+   "tl": "To make those ideals and hopes real, we need to join hands."
   },
   {
    "id": "SC_S/203/43/94",
    "jp": "【九角】{r}それでは、聞くが、ここで、{r}俺がお前の命を奪ったらどうする？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Then let me ask you. What if I took{r}your life right here?{w}{c}",
+   "tl": "Then let me ask you. What if I took your life right here?"
   },
   {
    "id": "SC_S/203/43/95",
    "jp": "【九角】{r}それでも、そのような事を{r}いっていられるか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Could you still say such things?{w}{c}",
+   "tl": "Could you still say such things?"
   },
   {
    "id": "SC_S/203/43/96",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}えェ、いえます。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes, I could.{w}{c}",
+   "tl": "Yes, I could."
   },
   {
    "id": "SC_S/203/43/97",
@@ -1712,27 +1946,32 @@
   {
    "id": "SC_S/203/43/98",
    "jp": "【美里】{r}たとえ、私のいっている事が{r}あなたにとって、理想だとしても{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Even if what I'm saying is only an{r}ideal to you,{w}{c}",
+   "tl": "Even if what I'm saying is only an ideal to you,"
   },
   {
    "id": "SC_S/203/43/99",
    "jp": "【美里】{r}人には、その理想を{r}叶えようとする力がある。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}people have the strength to try to{r}make that ideal come true.{w}{c}",
+   "tl": "people have the strength to try to make that ideal come true."
   },
   {
    "id": "SC_S/203/43/100",
    "jp": "【美里】{r}誰かに、伝えていく心がある。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}They have hearts that pass it on to{r}someone.{w}{c}",
+   "tl": "They have hearts that pass it on to someone."
   },
   {
    "id": "SC_S/203/43/101",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}それがある限り、そういう想いは{r}決して、失われる事はないわ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}As long as those exist, such{r}feelings will never be lost.{w}{c}",
+   "tl": "As long as those exist, such feelings will never be lost."
   },
   {
    "id": "SC_S/203/43/102",
    "jp": "【美里】{r}いつか、その願いの叶う日が来る―――{r}私は、そう信じています。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Someday, the day will come when that{r}wish comes true—. That's what I{w}{c}【Misato】{r}believe.{w}{c}",
+   "tl": "Someday, the day will come when that wish comes true—. That's what I believe."
   },
   {
    "id": "SC_S/203/43/103",
@@ -1749,12 +1988,14 @@
   {
    "id": "SC_S/203/43/105",
    "jp": "【九角】{r}そうか。{r}では、そこで死ぬがいい―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I see. Then die right there—.{w}{c}",
+   "tl": "I see. Then die right there—."
   },
   {
    "id": "SC_S/203/43/106",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}それで、あなたの考えが変わるのなら、{r}私は喜んで、この命を捧げるわ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}If it would change your mind, I'd{r}gladly give my life.{w}{c}",
+   "tl": "If it would change your mind, I'd gladly give my life."
   },
   {
    "id": "SC_S/203/43/107",
@@ -1771,32 +2012,38 @@
   {
    "id": "SC_S/203/43/109",
    "jp": "{sbi3}{bk2}【九角】{r}誰か{l}居{(}お{)}るかッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi3}{bk2}【Kozunu】{r}Is anyone there!!{w}{c}",
+   "tl": "Is anyone there!!"
   },
   {
    "id": "SC_S/203/43/110",
    "jp": "{sbi0}{bk0}【下忍】{r}はッ、御呼びで御座いましょうか？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Lesser Ninja】{r}Yes, you called for me?{w}{c}",
+   "tl": "Yes, you called for me?"
   },
   {
    "id": "SC_S/203/43/111",
    "jp": "【九角】{r}この女を離れに連れて行け。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Take this woman to the detached{r}manor.{w}{c}",
+   "tl": "Take this woman to the detached manor."
   },
   {
    "id": "SC_S/203/43/112",
    "jp": "【下忍】{r}{l}御意{(}ぎょい{)}。{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninja】{r}As you command.{w}{c}",
+   "tl": "As you command."
   },
   {
    "id": "SC_S/203/43/113",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【美里】{r}あの・・・私・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Um... I...{w}{c}",
+   "tl": "Um... I..."
   },
   {
    "id": "SC_S/203/43/114",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}いつの日か、{r}我らとお前らが―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Someday, if we and your people—,{w}{c}",
+   "tl": "Someday, if we and your people—,"
   },
   {
    "id": "SC_S/203/43/115",
@@ -1807,17 +2054,20 @@
   {
    "id": "SC_S/203/43/116",
    "jp": "【九角】{r}いや・・・何でもない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}No... it's nothing.{w}{c}",
+   "tl": "No... it's nothing."
   },
   {
    "id": "SC_S/203/43/117",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九角】{r}連れて行け。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Take her away.{w}{c}",
+   "tl": "Take her away."
   },
   {
    "id": "SC_S/203/43/118",
    "jp": "【下忍】{r}はッ。{w}{c}",
-   "en": ""
+   "en": "【Lesser Ninja】{r}Yes, sir.{w}{c}",
+   "tl": "Yes, sir."
   },
   {
    "id": "SC_S/203/43/119",
@@ -1828,37 +2078,44 @@
   {
    "id": "SC_S/203/43/120",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg6551}【九角】{r}尚雲よ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg6551}【Kozunu】{r}Shoun.{w}{c}",
+   "tl": "Shoun."
   },
   {
    "id": "SC_S/203/43/121",
    "jp": "【九角】{r}悪いが、{pr17}と二人で、藍を{r}夜が明ける前に、町に戻せ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Sorry, but you and {pr17},{r}take Aoi back to the town before{w}{c}【Kozunu】{r}dawn.{w}{c}",
+   "tl": "Sorry, but you and {pr17}, take Aoi back to the town before dawn."
   },
   {
    "id": "SC_S/203/43/122",
    "jp": "【九桐】{r}いいのですか？{r}帰してしまって―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Is that all right? Letting her go{r}home—.{w}{c}",
+   "tl": "Is that all right? Letting her go home—."
   },
   {
    "id": "SC_S/203/43/123",
    "jp": "【九角】{r}構わぬ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It's fine.{w}{c}",
+   "tl": "It's fine."
   },
   {
    "id": "SC_S/203/43/124",
    "jp": "【九角】{r}《菩薩眼》の《力》は、{r}伝説のまま、消えていくのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The power of the Bodhisattva Eye{r}will fade away, a legend.{w}{c}",
+   "tl": "The power of the Bodhisattva Eye will fade away, a legend."
   },
   {
    "id": "SC_S/203/43/125",
    "jp": "【九桐】{r}いえ、《力》の事ではなく、{r}あの女は、若の―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}No, I don't mean the power. That{r}woman is the young lord's—,{w}{c}",
+   "tl": "No, I don't mean the power. That woman is the young lord's—,"
   },
   {
    "id": "SC_S/203/43/126",
    "jp": "{ed}{sbo3}{bk2}{esc220}【九角】{r}・・・やはり、気付いておったか。{w100}{c}",
-   "en": ""
+   "en": "{ed}{sbo3}{bk2}{esc220}【Kozunu】{r}...So you noticed after all.{w100}{c}",
+   "tl": "...So you noticed after all."
   },
   {
    "id": "SC_S/203/43/127",
@@ -1869,27 +2126,32 @@
   {
    "id": "SC_S/203/43/128",
    "jp": "【九角】{r}血筋というのは、{r}受け継がれるものだな。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Bloodlines really are passed down,{r}aren't they?{w100}{c}",
+   "tl": "Bloodlines really are passed down, aren't they?"
   },
   {
    "id": "SC_S/203/43/129",
    "jp": "【九角】{r}{l}藍{(}あれ{)}の母親も、{r}そういう{l}女{(}ひと{)}だった・・・。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Aoi's mother was that kind of woman{r}too...{w100}{c}",
+   "tl": "Aoi's mother was that kind of woman too..."
   },
   {
    "id": "SC_S/203/43/130",
    "jp": "【九角】{r}人を信じて疑わぬ{r}強い意思をもった―――。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}With a strong will that trusted{r}people without a doubt—.{w100}{c}",
+   "tl": "With a strong will that trusted people without a doubt—."
   },
   {
    "id": "SC_S/203/43/131",
    "jp": "【九角】{r}息を引き取るその時まで、{r}闘いを{l}止{(}と{)}めようと必死だった。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Right up until she breathed her{r}last, she was desperate to stop the{w}{c}【Kozunu】{r}fighting.{w100}{c}",
+   "tl": "Right up until she breathed her last, she was desperate to stop the fighting."
   },
   {
    "id": "SC_S/203/43/132",
    "jp": "【九角】{r}そう・・・幼い頃から、{r}村の者たちに聞かされていた。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes... I heard it from the villagers{r}since I was little.{w100}{c}",
+   "tl": "Yes... I heard it from the villagers since I was little."
   },
   {
    "id": "SC_S/203/43/133",
@@ -1906,12 +2168,14 @@
   {
    "id": "SC_S/203/43/135",
    "jp": "【九角】{r}いつか、お互いの願いが交わるのなら、{r}その時は、また会いたいものだ。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If someday our wishes meet, I'd like{r}to see her again then.{w100}{c}",
+   "tl": "If someday our wishes meet, I'd like to see her again then."
   },
   {
    "id": "SC_S/203/43/136",
    "jp": "【九角】{r}美里　藍よ―――。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Aoi Misato—.{w100}{c}",
+   "tl": "Aoi Misato—."
   },
   {
    "id": "SC_S/203/43/137",

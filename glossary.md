@@ -751,4 +751,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 下忍の声 | Lesser Ninja's Voice |
 | 下忍・壱 | Lesser Ninja 1 |
 | 九桐の声 | Kudo's Voice |
+| 獣のような哭き声 | Beastlike Wail |
+| 傷ついた若い下忍 | Wounded Young Lesser Ninja |
+| 他の下忍 | Another Lesser Ninja |
+| 下忍・弐 | Lesser Ninja 2 |
 
