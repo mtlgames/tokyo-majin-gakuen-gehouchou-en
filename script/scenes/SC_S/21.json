@@ -221,8 +221,8 @@
   {
    "id": "SC_S/21/3/3",
    "jp": "【美里】{r}普段は、{l}甲州街道{(}こうしゅうかいどう{)}と{l}青梅街道{(}おうめかいどう{)}を{r}行き来する人たちで賑わっているのよ。{w}{c}",
-   "en": "【Misato】{r}but it's usually bustling with{r}people traveling{w}{c}【Misato】{r}the Koshu and Ome Roads.{w}{c}",
-   "tl": "but it's usually bustling with people traveling / the Koshu and Ome Roads."
+   "en": "【Misato】{r}but it's usually bustling with{r}people traveling{w}{c}【Misato】{r}the Koshu Road and the Ome Road.{w}{c}",
+   "tl": "but it's usually bustling with people traveling / the Koshu Road and the Ome Road."
   },
   {
    "id": "SC_S/21/3/4",
@@ -2281,8 +2281,8 @@
   {
    "id": "SC_S/21/63/17",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}西に{l}十間{(}じゅっけん{)}ほど行った処にある{l}長屋{(}ながや{)}の{r}{l}杏花{(}きょうか{)}って若い娘が配ってる瓦版でね。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}A young girl named Kyoka hands 'em{r}out. Lives{w}{c}【Soba Shop Owner】{r}in the row house about ten ken west{r}of here.{w}{c}",
-   "tl": "A young girl named Kyoka hands 'em out. Lives / in the row house about ten ken west of here."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}That broadsheet's handed out by a{r}young girl named Kyoka from the row{w}{c}【Soba Shop Owner】{r}house ten ken west of here.{w}{c}",
+   "tl": "That broadsheet's handed out by a young girl named Kyoka from the row house ten ken west of here."
   },
   {
    "id": "SC_S/21/63/18",
@@ -2663,8 +2663,8 @@
   {
    "id": "SC_S/21/65/17",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}西に{l}十間{(}じゅっけん{)}ほど行った処にある{l}長屋{(}ながや{)}の{r}{l}杏花{(}きょうか{)}って若い娘が配ってる瓦版でね。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}A young girl named Kyoka hands 'em{r}out. Lives{w}{c}【Soba Shop Owner】{r}in the row house about ten ken west{r}of here.{w}{c}",
-   "tl": "A young girl named Kyoka hands 'em out. Lives / in the row house about ten ken west of here."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}That broadsheet's handed out by a{r}young girl named Kyoka from the row{w}{c}【Soba Shop Owner】{r}house ten ken west of here.{w}{c}",
+   "tl": "That broadsheet's handed out by a young girl named Kyoka from the row house ten ken west of here."
   },
   {
    "id": "SC_S/21/65/18",
@@ -2816,12 +2816,14 @@
   {
    "id": "SC_S/21/68/0",
    "jp": "【京梧】{r}悩むな悩むな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't sweat it, don't sweat it.{w}{c}",
+   "tl": "Don't sweat it, don't sweat it."
   },
   {
    "id": "SC_S/21/68/1",
    "jp": "【京梧】{r}幽霊の正体見たり、{l}枯尾花{(}かれおばな{)}―――って{r}いうだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}\"The ghost you saw was just dead{r}pampas{w}{c}【Kyogo】{r}grass,\" as they say, right?{w}{c}",
+   "tl": "\"The ghost you saw was just dead pampas / grass,\" as they say, right?"
   },
   {
    "id": "SC_S/21/68/2",
@@ -2837,7 +2839,8 @@
   {
    "id": "SC_S/21/69/1",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/69/2",
@@ -2847,12 +2850,14 @@
   {
    "id": "SC_S/21/70/0",
    "jp": "【京梧】{r}お前も、そう思うだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You think so too, right?{w}{c}",
+   "tl": "You think so too, right?"
   },
   {
    "id": "SC_S/21/70/1",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/70/2",
@@ -2862,12 +2867,14 @@
   {
    "id": "SC_S/21/71/0",
    "jp": "【京梧】{r}まァ、当然だよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, of course.{w}{c}",
+   "tl": "Well, of course."
   },
   {
    "id": "SC_S/21/71/1",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/71/2",
@@ -2877,12 +2884,14 @@
   {
    "id": "SC_S/21/72/0",
    "jp": "【京梧】{r}なんだよ、そんな顔しなくたって{r}鬼なんていやしねェよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What, no need to make that face.{r}There ain't no such thing as oni.{w}{c}",
+   "tl": "What, no need to make that face. / There ain't no such thing as oni."
   },
   {
    "id": "SC_S/21/72/1",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/72/2",
@@ -2898,12 +2907,14 @@
   {
    "id": "SC_S/21/73/1",
    "jp": "【京梧】{r}あいにく俺は、この目で見たモンしか{r}信じねェ事に決めてんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sorry, but I made up my mind to only{r}believe what I see with my own eyes.{w}{c}",
+   "tl": "Sorry, but I made up my mind to only / believe what I see with my own eyes."
   },
   {
    "id": "SC_S/21/73/2",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/73/3",
@@ -2913,22 +2924,26 @@
   {
    "id": "SC_S/21/74/0",
    "jp": "【京梧】{r}なッ、何だよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-What?{w}{c}",
+   "tl": "Wh-What?"
   },
   {
    "id": "SC_S/21/74/1",
    "jp": "【京梧】{r}何も、そんなにムキになるこたァ{r}ねェだろう？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}No need to get{r}all worked up about it.{w}{c}",
+   "tl": "No need to get / all worked up about it."
   },
   {
    "id": "SC_S/21/74/2",
    "jp": "【京梧】{r}あいにく俺は、この目で見たモンしか{r}信じねェ事に決めてんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sorry, but I made up my mind to only{r}believe what I see with my own eyes.{w}{c}",
+   "tl": "Sorry, but I made up my mind to only / believe what I see with my own eyes."
   },
   {
    "id": "SC_S/21/74/3",
    "jp": "【京梧】{r}そんなのは結局、昔の人間が{r}勝手に{l}拵{(}こしら{)}えた作り話さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That stuff's all just stories{r}folks made up way back when.{w}{c}",
+   "tl": "That stuff's all just stories / folks made up way back when."
   },
   {
    "id": "SC_S/21/74/4",
@@ -2938,7 +2953,8 @@
   {
    "id": "SC_S/21/75/0",
    "jp": "【京梧】{r}興味ねェか・・・。{r}まッ、いいさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Not interested, huh...{r}Well, fine.{w}{c}",
+   "tl": "Not interested, huh... / Well, fine."
   },
   {
    "id": "SC_S/21/75/1",
@@ -2948,12 +2964,14 @@
   {
    "id": "SC_S/21/76/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}やれやれ。あんたたち、怖いもの{r}知らずっていうか何ていうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Good grief. You folks are fearless,{r}or somethin' like that...{w}{c}",
+   "tl": "Good grief. You folks are fearless, / or somethin' like that..."
   },
   {
    "id": "SC_S/21/76/1",
    "jp": "【蕎麦屋の親父】{r}今じゃ、子供から大の大人まで{r}鬼を信じて疑わねェってのに。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}These days, everyone from kids to{r}grown men{w}{c}【Soba Shop Owner】{r}believes in oni without a doubt.{w}{c}",
+   "tl": "These days, everyone from kids to grown men / believes in oni without a doubt."
   },
   {
    "id": "SC_S/21/76/2",
@@ -2963,7 +2981,8 @@
   {
    "id": "SC_S/21/77/0",
    "jp": "【蕎麦屋の親父】{r}{l}本所{(}ほんじょ{)}の七不思議ってのを{r}知ってやすかい？{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}You know about the Seven{r}Wonders of Honjo?{w}{c}",
+   "tl": "You know about the Seven / Wonders of Honjo?"
   },
   {
    "id": "SC_S/21/77/1",
@@ -2973,27 +2992,32 @@
   {
    "id": "SC_S/21/78/0",
    "jp": "【蕎麦屋の親父】{r}知ってるんなら{r}わかるでしょうけど、{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}If you know 'em,{r}you'll understand,{w}{c}",
+   "tl": "If you know 'em, / you'll understand,"
   },
   {
    "id": "SC_S/21/78/1",
    "jp": "【蕎麦屋の親父】{r}ありゃ、どう考えたって、人の{l}悪戯{(}いたずら{)}じゃ{r}済まされないでしょうよ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}no matter how you look at it, those{r}can't{w}{c}【Soba Shop Owner】{r}just be people playin' pranks.{w}{c}",
+   "tl": "no matter how you look at it, those can't / just be people playin' pranks."
   },
   {
    "id": "SC_S/21/78/2",
    "jp": "【蕎麦屋の親父】{r}それに、鬼に限った事じゃ{r}ねェですが、{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}And it ain't just oni,{r}mind you,{w}{c}",
+   "tl": "And it ain't just oni, / mind you,"
   },
   {
    "id": "SC_S/21/78/3",
    "jp": "【蕎麦屋の親父】{r}人間が、預かり知らない世界ってのは、{r}あるんじゃないですかね。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}but maybe there's a world{r}people know nothin' about.{w}{c}",
+   "tl": "but maybe there's a world / people know nothin' about."
   },
   {
    "id": "SC_S/21/78/4",
    "jp": "【蕎麦屋の親父】{r}この{l}現世{(}うつしよ{)}―――って奴にゃ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}In this here world of the living.{w}{c}",
+   "tl": "In this here world of the living."
   },
   {
    "id": "SC_S/21/78/5",
@@ -3003,57 +3027,68 @@
   {
    "id": "SC_S/21/79/0",
    "jp": "【蕎麦屋の親父】{r}おや、知らないんですかい？{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Oh, you don't know?{w}{c}",
+   "tl": "Oh, you don't know?"
   },
   {
    "id": "SC_S/21/79/1",
    "jp": "【蕎麦屋の親父】{r}本所には昔っから不思議な{r}話があるんでさァ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Honjo's had strange tales{r}since way back.{w}{c}",
+   "tl": "Honjo's had strange tales / since way back."
   },
   {
    "id": "SC_S/21/79/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5034}{esc105}{sbi0}{bk1}【蕎麦屋の親父】{r}夜な夜な若い娘を手招きするっていう{r}《送り{l}提灯{(}ちょうちん{)}》や、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5034}{esc105}{sbi0}{bk1}【Soba Shop Owner】{r}There's the Following Lantern that{r}beckons{w}{c}【Soba Shop Owner】{r}young girls night after night,{w}{c}",
+   "tl": "There's the Following Lantern that beckons / young girls night after night,"
   },
   {
    "id": "SC_S/21/79/3",
    "jp": "【蕎麦屋の親父】{r}夜廻りの後を付いて、火の用心の{r}{l}拍子木{(}ひょうしぎ{)}を鳴らす《送り拍子木》。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}the night watchman's clappers that{r}follow{w}{c}【Soba Shop Owner】{r}him and clack out \"Beware of fire.\"{w}{c}",
+   "tl": "the night watchman's clappers that follow / him and clack out \"Beware of fire.\""
   },
   {
    "id": "SC_S/21/79/4",
    "jp": "【蕎麦屋の親父】{r}魚の入った{l}魚籠{(}び　く{)}を持って歩いてると、{r}どこからともなく、{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}And when you walk by with a creel{r}full{w}{c}【Soba Shop Owner】{r}of fish, from out of nowhere,{w}{c}",
+   "tl": "And when you walk by with a creel full / of fish, from out of nowhere,"
   },
   {
    "id": "SC_S/21/79/5",
    "jp": "【蕎麦屋の親父】{r}『おいてけェ～』って声が聞こえてきて{r}釣った魚を捕られちまうっていう、{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}you hear a voice sayin' \"Leave it{r}behiiind~\"{w}{c}【Soba Shop Owner】{r}and your catch gets taken. That's{w}{c}",
+   "tl": "you hear a voice sayin' \"Leave it behiiind~\" / and your catch gets taken. That's"
   },
   {
    "id": "SC_S/21/79/6",
    "jp": "【蕎麦屋の親父】{r}《おいてけ堀》。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}the Leave-It-Behind Moat.{w}{c}",
+   "tl": "the Leave-It-Behind Moat."
   },
   {
    "id": "SC_S/21/79/7",
    "jp": "{sbo3}{bk1}{escstop}{ef01x+000y+000w+000h+000s3bo3}{w30}{ef10x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}どれもこれも、どう考えたって{r}人の{l}悪戯{(}いたずら{)}じゃ済まされねェでしょう。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk1}{escstop}{ef01x+000y+000w+000h+000s3bo3}{w30}{ef10x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}No matter how you look at 'em, those{r}can't{w}{c}【Soba Shop Owner】{r}just be people playin' pranks.{w}{c}",
+   "tl": "No matter how you look at 'em, those can't / just be people playin' pranks."
   },
   {
    "id": "SC_S/21/79/8",
    "jp": "【蕎麦屋の親父】{r}それに、そういう話に{r}限った事じゃねェですが、{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}And it ain't just stories{r}like those, mind you,{w}{c}",
+   "tl": "And it ain't just stories / like those, mind you,"
   },
   {
    "id": "SC_S/21/79/9",
    "jp": "【蕎麦屋の親父】{r}人間が、預かり知らない世界ってのは、{r}あるんじゃないですかね。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}but maybe there's a world{r}people know nothin' about.{w}{c}",
+   "tl": "but maybe there's a world / people know nothin' about."
   },
   {
    "id": "SC_S/21/79/10",
    "jp": "【蕎麦屋の親父】{r}この{l}現世{(}うつしよ{)}―――って奴にゃ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}In this here world of the living.{w}{c}",
+   "tl": "In this here world of the living."
   },
   {
    "id": "SC_S/21/79/11",
@@ -3063,27 +3098,32 @@
   {
    "id": "SC_S/21/80/0",
    "jp": "【京梧】{r}それじゃ、俺たちも{r}そろそろ、蕎麦でも頼むかな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well then, guess it's about{r}time we ordered some soba.{w}{c}",
+   "tl": "Well then, guess it's about / time we ordered some soba."
   },
   {
    "id": "SC_S/21/80/1",
    "jp": "【京梧】{r}親父ッ、もり蕎麦ふたつ{r}もって来てくんなッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Old man! Two plates{r}of cold soba!{w}{c}",
+   "tl": "Old man! Two plates / of cold soba!"
   },
   {
    "id": "SC_S/21/80/2",
    "jp": "【蕎麦屋の親父】{r}あいよ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Comin' up.{w}{c}",
+   "tl": "Comin' up."
   },
   {
    "id": "SC_S/21/80/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}それじゃ腹ごしらえでもしたら、{r}宿を探しに―――{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Once we've filled up, we'll go{r}look for an inn—{w}{c}",
+   "tl": "Once we've filled up, we'll go / look for an inn—"
   },
   {
    "id": "SC_S/21/80/4",
    "jp": "{sbo0}{bk3}{xa30765}【町人の声】{r}おッ、鬼が出たぞォォッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk3}{xa30765}【Townsman's Voice】{r}O-Oni! An oni's here!!{w}{c}",
+   "tl": "O-Oni! An oni's here!!"
   },
   {
    "id": "SC_S/21/80/5",
@@ -3094,62 +3134,74 @@
   {
    "id": "SC_S/21/80/6",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}おいッ、{pr01}ッ！！{r}行ってみようぜッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Hey, {pr01}!!{r}Let's go check it out!!{w}{c}",
+   "tl": "Hey, {pr01}!! / Let's go check it out!!"
   },
   {
    "id": "SC_S/21/80/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}やッ、やめときなッ！！{r}鬼に取って{l}喰{(}く{)}われちまうよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}D-Don't do it!!{r}The oni'll eat you alive!!{w}{c}",
+   "tl": "D-Don't do it!! / The oni'll eat you alive!!"
   },
   {
    "id": "SC_S/21/80/8",
    "jp": "【蕎麦屋の親父】{r}戸を閉めて、家ん中に{r}閉じこもってた方が安全だよ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}You're safer shuttin' the door{r}and stayin' inside.{w}{c}",
+   "tl": "You're safer shuttin' the door / and stayin' inside."
   },
   {
    "id": "SC_S/21/80/9",
    "jp": "【京梧】{r}だって、鬼が出たんだぜ？{r}見てみてェじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But an oni showed up, right?{r}Don't ya wanna see it?{w}{c}",
+   "tl": "But an oni showed up, right? / Don't ya wanna see it?"
   },
   {
    "id": "SC_S/21/80/10",
    "jp": "【蕎麦屋の親父】{r}だからさッ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}That's what I'm sayin'!{w}{c}",
+   "tl": "That's what I'm sayin'!"
   },
   {
    "id": "SC_S/21/80/11",
    "jp": "【蕎麦屋の親父】{r}鬼に殺された人間は、{r}数知れねェ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}There's no countin' the folks{r}the oni have killed.{w}{c}",
+   "tl": "There's no countin' the folks / the oni have killed."
   },
   {
    "id": "SC_S/21/80/12",
    "jp": "【蕎麦屋の親父】{r}今となっちゃ、町人にとって、{r}恐怖の対象でしかないんだよ。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}By now, they're nothin' but{r}pure terror to the townsfolk.{w}{c}",
+   "tl": "By now, they're nothin' but / pure terror to the townsfolk."
   },
   {
    "id": "SC_S/21/80/13",
    "jp": "【蕎麦屋の親父】{r}《鬼》って奴は・・・。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Those oni...{w}{c}",
+   "tl": "Those oni..."
   },
   {
    "id": "SC_S/21/80/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ふんッ。{r}ますます、面白ェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Hmph.{r}Now it's gettin' even better.{w}{c}",
+   "tl": "Hmph. / Now it's gettin' even better."
   },
   {
    "id": "SC_S/21/80/15",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}鬼だか妖怪だかに、俺の剣が{r}効くかどうか試してみるのも{l}一興{(}いっきょう{)}さ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Could be fun to see if my sword{r}works{w}{c}【Kyogo】{r}on oni, ghosts, whatever they are.{w}{c}",
+   "tl": "Could be fun to see if my sword works / on oni, ghosts, whatever they are."
   },
   {
    "id": "SC_S/21/80/16",
    "jp": "【蕎麦屋の親父】{r}なッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Wha...{w}{c}",
+   "tl": "Wha..."
   },
   {
    "id": "SC_S/21/80/17",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{pr01}ッ！！{r}お前はどうするよ？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}{pr01}!!{r}What're you gonna do?{w}{c}",
+   "tl": "{pr01}!! / What're you gonna do?"
   },
   {
    "id": "SC_S/21/80/18",
@@ -3159,27 +3211,32 @@
   {
    "id": "SC_S/21/81/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30005}【京梧】{r}へへへッ。{r}そうこなくっちゃなッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30005}【Kyogo】{r}Heh heh!{r}That's what I like to hear!{w}{c}",
+   "tl": "Heh heh! / That's what I like to hear!"
   },
   {
    "id": "SC_S/21/81/1",
    "jp": "【京梧】{r}じゃ、行こうぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then let's go!!{w}{c}",
+   "tl": "Then let's go!!"
   },
   {
    "id": "SC_S/21/81/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}あッ、ちょっと、お客さんッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Ah, hey, mister!!{w}{c}",
+   "tl": "Ah, hey, mister!!"
   },
   {
    "id": "SC_S/21/81/3",
    "jp": "【京梧】{r}心配すんなッ！！{r}鬼とやらの正体、暴いてやるぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't worry!!{r}I'll find out what this oni really{w}{c}【Kyogo】{r}is!!{w}{c}",
+   "tl": "Don't worry!! / I'll find out what this oni really is!!"
   },
   {
    "id": "SC_S/21/81/4",
    "jp": "【蕎麦屋の親父】{r}いや、そうじゃなくて、お勘定ッ！！{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}No, that ain't it—your bill!!{w}{c}",
+   "tl": "No, that ain't it—your bill!!"
   },
   {
    "id": "SC_S/21/81/5",
@@ -3190,37 +3247,44 @@
   {
    "id": "SC_S/21/81/6",
    "jp": "{sbi0}{bk0}【京梧】{r}ツケといてくんなッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Kyogo】{r}Put it on my tab!!{w}{c}",
+   "tl": "Put it on my tab!!"
   },
   {
    "id": "SC_S/21/81/7",
    "jp": "{sbi0}{bk2}【蕎麦屋の親父】{r}ちょっと、お客さんッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}【Soba Shop Owner】{r}Hey, mister!!{w}{c}",
+   "tl": "Hey, mister!!"
   },
   {
    "id": "SC_S/21/81/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbo0}{bk2}{ef16x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}あッ、おじさん。{r}これで―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbo0}{bk2}{ef16x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Ah, sir.{r}Here—{w}{c}",
+   "tl": "Ah, sir. / Here—"
   },
   {
    "id": "SC_S/21/81/9",
    "jp": "【蕎麦屋の親父】{r}あッ、あァ、{r}いいのかい？藍ちゃん。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Oh, uh,{r}you sure, Aoi-chan?{w}{c}",
+   "tl": "Oh, uh, / you sure, Aoi-chan?"
   },
   {
    "id": "SC_S/21/81/10",
    "jp": "【美里】{r}えェ。それじゃ、{r}また今度、ゆっくり来ます。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes. I'll come again{r}when I have more time.{w}{c}",
+   "tl": "Yes. I'll come again / when I have more time."
   },
   {
    "id": "SC_S/21/81/11",
    "jp": "【蕎麦屋の親父】{r}気をつけてな。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Take care.{w}{c}",
+   "tl": "Take care."
   },
   {
    "id": "SC_S/21/81/12",
    "jp": "【美里】{r}はい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I will.{w}{c}",
+   "tl": "I will."
   },
   {
    "id": "SC_S/21/81/13",
@@ -3230,27 +3294,32 @@
   {
    "id": "SC_S/21/82/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}噂の鬼ってヤツを{r}見てみたいと思わねェのかよッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Don't ya wanna see this oni{r}everyone's talkin' about?{w}{c}",
+   "tl": "Don't ya wanna see this oni / everyone's talkin' about?"
   },
   {
    "id": "SC_S/21/82/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}おらッ、行くぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}C'mon, let's go!!{w}{c}",
+   "tl": "C'mon, let's go!!"
   },
   {
    "id": "SC_S/21/82/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}あッ、ちょっと、お客さんッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Ah, hey, mister!!{w}{c}",
+   "tl": "Ah, hey, mister!!"
   },
   {
    "id": "SC_S/21/82/3",
    "jp": "【京梧】{r}心配すんなッ！！{r}鬼とやらの正体、暴いてやるぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't worry!!{r}I'll find out what this oni really{w}{c}【Kyogo】{r}is!!{w}{c}",
+   "tl": "Don't worry!! / I'll find out what this oni really is!!"
   },
   {
    "id": "SC_S/21/82/4",
    "jp": "【蕎麦屋の親父】{r}いや、そうじゃなくて、お勘定ッ！！{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}No, that ain't it—your bill!!{w}{c}",
+   "tl": "No, that ain't it—your bill!!"
   },
   {
    "id": "SC_S/21/82/5",
@@ -3261,37 +3330,44 @@
   {
    "id": "SC_S/21/82/6",
    "jp": "{sbi0}{bk0}【京梧】{r}ツケといてくんなッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Kyogo】{r}Put it on my tab!!{w}{c}",
+   "tl": "Put it on my tab!!"
   },
   {
    "id": "SC_S/21/82/7",
    "jp": "{sbi0}{bk2}【蕎麦屋の親父】{r}ちょっと、お客さんッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}【Soba Shop Owner】{r}Hey, mister!!{w}{c}",
+   "tl": "Hey, mister!!"
   },
   {
    "id": "SC_S/21/82/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbo0}{bk2}{ef16x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}あッ、おじさん。{r}これで―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbo0}{bk2}{ef16x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Ah, sir.{r}Here—{w}{c}",
+   "tl": "Ah, sir. / Here—"
   },
   {
    "id": "SC_S/21/82/9",
    "jp": "【蕎麦屋の親父】{r}あッ、あァ、{r}いいのかい？藍ちゃん。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Oh, uh,{r}you sure, Aoi-chan?{w}{c}",
+   "tl": "Oh, uh, / you sure, Aoi-chan?"
   },
   {
    "id": "SC_S/21/82/10",
    "jp": "【美里】{r}えェ。それじゃ、{r}また今度、ゆっくり来ます。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes. I'll come again{r}when I have more time.{w}{c}",
+   "tl": "Yes. I'll come again / when I have more time."
   },
   {
    "id": "SC_S/21/82/11",
    "jp": "【蕎麦屋の親父】{r}気をつけてな。{w}{c}",
-   "en": ""
+   "en": "【Soba Shop Owner】{r}Take care.{w}{c}",
+   "tl": "Take care."
   },
   {
    "id": "SC_S/21/82/12",
    "jp": "【美里】{r}はい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I will.{w}{c}",
+   "tl": "I will."
   },
   {
    "id": "SC_S/21/82/13",
@@ -3301,13 +3377,15 @@
   {
    "id": "SC_S/21/83/0",
    "jp": "{fz}{sbr1}{se002}{sbr2}{se62}{sbr3}{se04}{ef01x+000y+000w+000h+000s3bi3}{bg4079}{fi}内藤新宿通り{focw20}{sbi0}{bk1}{w60}{sbo0}{bk1}【京梧】{r}こっちだッ。{w}{c}",
-   "en": "{fz}{sbr1}{se002}{sbr2}{se62}{sbr3}{se04}{ef01x+000y+000w+000h+000s3bi3}{bg4079}{fi}Naito-Shinjuku Street{focw20}{sbi0}{bk1}{w60}{sbo0}{bk1}【京梧】{r}こっちだッ。{w}{c}",
-   "tl_cap": "Naito-Shinjuku Street"
+   "en": "{fz}{sbr1}{se002}{sbr2}{se62}{sbr3}{se04}{ef01x+000y+000w+000h+000s3bi3}{bg4079}{fi}Naito-Shinjuku Street{focw20}{sbi0}{bk1}{w60}{sbo0}{bk1}【Kyogo】{r}This way!{w}{c}",
+   "tl_cap": "Naito-Shinjuku Street",
+   "tl": "This way!"
   },
   {
    "id": "SC_S/21/83/1",
    "jp": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}確か、この辺りで{r}声が聞こえたんだがな・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I'm sure I heard the voice{r}around here...{w}{c}",
+   "tl": "I'm sure I heard the voice / around here..."
   },
   {
    "id": "SC_S/21/83/2",
@@ -3318,7 +3396,8 @@
   {
    "id": "SC_S/21/83/3",
    "jp": "{xa13045}【男の声】{r}うゥ・・・。{w}{c}",
-   "en": ""
+   "en": "{xa13045}【Man's Voice】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/21/83/4",
@@ -3329,7 +3408,8 @@
   {
    "id": "SC_S/21/83/5",
    "jp": "{mi0}{mu41}【男の声】{r}たす・・・けて・・・{r}くれ・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu41}【Man's Voice】{r}He... help...{r}me...{w}{c}",
+   "tl": "He... help... / me..."
   },
   {
    "id": "SC_S/21/83/6",
@@ -3340,17 +3420,20 @@
   {
    "id": "SC_S/21/83/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}おいッ、こっちに人が{r}倒れているぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Hey, there's somebody{r}down over here!!{w}{c}",
+   "tl": "Hey, there's somebody / down over here!!"
   },
   {
    "id": "SC_S/21/83/8",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{fy}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6036}【美里】{r}しっかりしてッ！！{r}誰が、こんな事を・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{fy}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6036}【Misato】{r}Hang on!!{r}Who would do such a thing...{w}{c}",
+   "tl": "Hang on!! / Who would do such a thing..."
   },
   {
    "id": "SC_S/21/83/9",
    "jp": "【若い侍】{r}お・・・鬼・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}O... Oni...{w}{c}",
+   "tl": "O... Oni..."
   },
   {
    "id": "SC_S/21/83/10",
@@ -3361,22 +3444,26 @@
   {
    "id": "SC_S/21/83/11",
    "jp": "【若い侍】{r}鬼が・・・来る・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}The oni... are coming...{w}{c}",
+   "tl": "The oni... are coming..."
   },
   {
    "id": "SC_S/21/83/12",
    "jp": "【若い侍】{r}お・・・鬼が・・・、{r}だッ、誰か・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}O... Oni...{r}s-someone...{w}{c}",
+   "tl": "O... Oni... / s-someone..."
   },
   {
    "id": "SC_S/21/83/13",
    "jp": "【美里】{r}しっかりッ！！{r}しっかりしてッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Hang on!!{r}Please hang on!!{w}{c}",
+   "tl": "Hang on!! / Please hang on!!"
   },
   {
    "id": "SC_S/21/83/14",
    "jp": "【京梧】{r}やべェな、傷が深い。{r}こりゃ、もう・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}This is bad, the wound's deep.{r}He's already...{w}{c}",
+   "tl": "This is bad, the wound's deep. / He's already..."
   },
   {
    "id": "SC_S/21/83/15",
@@ -3387,17 +3474,20 @@
   {
    "id": "SC_S/21/83/16",
    "jp": "【若い侍】{r}あいつらは、この江戸を・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}They're going to... Edo...{w}{c}",
+   "tl": "They're going to... Edo..."
   },
   {
    "id": "SC_S/21/83/17",
    "jp": "【京梧】{r}江戸？{r}江戸がどうしたんだよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Edo?{r}What about Edo?!{w}{c}",
+   "tl": "Edo? / What about Edo?!"
   },
   {
    "id": "SC_S/21/83/18",
    "jp": "【若い侍】{r}うッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/21/83/19",
@@ -3408,22 +3498,26 @@
   {
    "id": "SC_S/21/83/20",
    "jp": "【若い侍】{r}死にたく・・・ない・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}I don't... want to... die...{w}{c}",
+   "tl": "I don't... want to... die..."
   },
   {
    "id": "SC_S/21/83/21",
    "jp": "【京梧】{r}おッ、おいッ！！{r}しっかりしろッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}H-Hey!!{r}Hang in there!!{w}{c}",
+   "tl": "H-Hey!! / Hang in there!!"
   },
   {
    "id": "SC_S/21/83/22",
    "jp": "【若い侍】{r}死にた・・・く・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}I don't... want to...{w}{c}",
+   "tl": "I don't... want to..."
   },
   {
    "id": "SC_S/21/83/23",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{fz}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4079}【京梧】{r}くそッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{fz}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4079}【Kyogo】{r}Damn it!!{w}{c}",
+   "tl": "Damn it!!"
   },
   {
    "id": "SC_S/21/83/24",
@@ -3434,97 +3528,116 @@
   {
    "id": "SC_S/21/83/25",
    "jp": "【若い侍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/83/26",
    "jp": "【美里】{r}待ってて―――。{r}今、救けてあげるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Wait—{r}I'll save you now.{w}{c}",
+   "tl": "Wait— / I'll save you now."
   },
   {
    "id": "SC_S/21/83/27",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}止めときな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Forget it.{w}{c}",
+   "tl": "Forget it."
   },
   {
    "id": "SC_S/21/83/28",
    "jp": "【京梧】{r}いくら、医者の心得があるからって、{r}もう救からねェ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Doctor's trainin' or not,{r}he's past savin'...{w}{c}",
+   "tl": "Doctor's trainin' or not, / he's past savin'..."
   },
   {
    "id": "SC_S/21/83/29",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}それより、まだ、この近くに{r}賊がいるかもしれねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}More importantly, whoever did this{r}might still be nearby.{w}{c}",
+   "tl": "More importantly, whoever did this / might still be nearby."
   },
   {
    "id": "SC_S/21/83/30",
    "jp": "【京梧】{r}俺と{pr01}で、{r}ちょっとその辺を―――ッ！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pr01} and me'll go take{r}a look around—?!{w}{c}",
+   "tl": "{pr01} and me'll go take / a look around—?!"
   },
   {
    "id": "SC_S/21/83/31",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{fy}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5112}{ef01x+000y+000w+000h+000s3ci3}{ch09400}【美里】{r}『この川が流れて行くところは{r}　どこでも―――、{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{fy}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5112}{ef01x+000y+000w+000h+000s3ci3}{ch09400}【Misato】{r}'And wherever the river goes,{r}everything—{w}{c}",
+   "tl": "'And wherever the river goes, / everything—"
   },
   {
    "id": "SC_S/21/83/32",
    "jp": "【美里】{r}そこに群がるあらゆる生物は生き、{r}非常に多くの魚がいるようになる』{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}every living creature that swarms{r}there will{w}{c}【Misato】{r}live, and there will be very many{r}fish.'{w}{c}",
+   "tl": "every living creature that swarms there will / live, and there will be very many fish.'"
   },
   {
    "id": "SC_S/21/83/33",
    "jp": "【京梧】{r}おッ、おい・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}H-Hey...{w}{c}",
+   "tl": "H-Hey..."
   },
   {
    "id": "SC_S/21/83/34",
    "jp": "{mi3}{mu43}【美里】{r}『この水がはいると、{r}　そこの水が良くなるからである。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu43}【Misato】{r}'For this water goes there,{r}so that the waters become fresh;{w}{c}",
+   "tl": "'For this water goes there, / so that the waters become fresh;"
   },
   {
    "id": "SC_S/21/83/35",
    "jp": "【美里】{r}この水のはいる所では、{r}すべてのものが生きる』{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}everything will live{r}where the river goes.'{w}{c}",
+   "tl": "everything will live / where the river goes.'"
   },
   {
    "id": "SC_S/21/83/36",
    "jp": "【若い侍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/83/37",
    "jp": "【美里】{r}{l}主{(}しゅ{)}よ・・・{r}どうか、この者を救い{l}給{(}たま{)}え。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}O Lord...{r}please save this man.{w}{c}",
+   "tl": "O Lord... / please save this man."
   },
   {
    "id": "SC_S/21/83/38",
    "jp": "【美里】{r}そして、どうか、{r}その傷を{l}癒{(}いや{)}し給え。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And please,{r}heal his wounds.{w}{c}",
+   "tl": "And please, / heal his wounds."
   },
   {
    "id": "SC_S/21/83/39",
    "jp": "【若い侍】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Young Samurai】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/83/40",
    "jp": "{xa00201}{ef52x+000y+000w+000h+000s3ci3}{ch09400}{sbi0}{bk2}【美里】{r}がんばって・・・。{r}私の手を握って・・・。{w}{c}",
-   "en": ""
+   "en": "{xa00201}{ef52x+000y+000w+000h+000s3ci3}{ch09400}{sbi0}{bk2}【Misato】{r}Hold on...{r}Take my hand...{w}{c}",
+   "tl": "Hold on... / Take my hand..."
   },
   {
    "id": "SC_S/21/83/41",
    "jp": "【京梧】{r}こ・・・こりゃァ、{r}一体・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh... What the hell{r}is this...{w}{c}",
+   "tl": "Wh... What the hell / is this..."
   },
   {
    "id": "SC_S/21/83/42",
    "jp": "{sbi0}{bk2}{w20}【若い侍】{r}うッ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w20}【Young Samurai】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/21/83/43",
    "jp": "{sbi0}{bk2}【京梧】{r}傷が治っていく・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}【Kyogo】{r}The wound's healin'...{w}{c}",
+   "tl": "The wound's healin'..."
   },
   {
    "id": "SC_S/21/83/44",
@@ -3535,7 +3648,8 @@
   {
    "id": "SC_S/21/83/45",
    "jp": "【京梧】{r}あんた、一体・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Just who are you...{w}{c}",
+   "tl": "Just who are you..."
   },
   {
    "id": "SC_S/21/83/46",
@@ -3552,7 +3666,8 @@
   {
    "id": "SC_S/21/83/48",
    "jp": "【美里】{r}私・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I...{w}{c}",
+   "tl": "I..."
   },
   {
    "id": "SC_S/21/83/49",
@@ -3702,28 +3817,34 @@
   {
    "id": "SC_S/21/112/0",
    "jp": "{sbr2}{se44}{sbr3}{se016}{ef01x+000y+000w+000h+000s3bi5}{bg0012}{fi}内藤新宿通り{focw60}{sbi0}{bk2}{w30}【京梧】{r}えェっと、旅籠は―――っと。{w}{c}",
-   "en": "{sbr2}{se44}{sbr3}{se016}{ef01x+000y+000w+000h+000s3bi5}{bg0012}{fi}Naito-Shinjuku Street{focw60}{sbi0}{bk2}{w30}【京梧】{r}えェっと、旅籠は―――っと。{w}{c}",
-   "tl_cap": "Naito-Shinjuku Street"
+   "en": "{sbr2}{se44}{sbr3}{se016}{ef01x+000y+000w+000h+000s3bi5}{bg0012}{fi}Naito-Shinjuku Street{focw60}{sbi0}{bk2}{w30}【Kyogo】{r}Now, about an inn—{w}{c}",
+   "tl_cap": "Naito-Shinjuku Street",
+   "tl": "Now, about an inn—"
   },
   {
    "id": "SC_S/21/112/1",
    "jp": "【京梧】{r}おッ、あそこじゃねェか？{r}空いてりゃいいがな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, ain't that one there?{r}Hope they got a room.{w}{c}",
+   "tl": "Oh, ain't that one there? / Hope they got a room."
   },
   {
    "id": "SC_S/21/112/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se003}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4418}{fi}内藤新宿旅籠{focw20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}とりあえず、宿をとったら、{r}飯にでもしようぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se003}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4418}{fi}Naito-Shinjuku Inn{focw20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Let's get a room, then grab{r}somethin' to eat.{w}{c}",
+   "tl_cap": "Naito-Shinjuku Inn",
+   "tl": "Let's get a room, then grab / somethin' to eat."
   },
   {
    "id": "SC_S/21/112/3",
    "jp": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3co3}【京梧】{r}おっとッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Whoa!!{w}{c}",
+   "tl": "Whoa!!"
   },
   {
    "id": "SC_S/21/112/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{sbr0}{se060}{sbr2}{se203}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6002}{mi0}{mu50}{xa30523}【白い着物の女】{r}ごめんよ。大丈夫かい？{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{sbr0}{se060}{sbr2}{se203}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6002}{mi0}{mu50}{xa30523}【Woman in a White Kimono】{r}Sorry. You all right?{w}{c}",
+   "tl": "Sorry. You all right?"
   },
   {
    "id": "SC_S/21/112/5",
@@ -3733,12 +3854,14 @@
   {
    "id": "SC_S/21/113/0",
    "jp": "【白い着物の女】{r}あたしみたいな{l}年増{(}としま{)}に{r}そんな{l}色目{(}いろめ{)}を使うもんじゃないよ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}You shouldn't make eyes like that{r}at an old woman like me.{w}{c}",
+   "tl": "You shouldn't make eyes like that / at an old woman like me."
   },
   {
    "id": "SC_S/21/113/1",
    "jp": "【京梧】{r}{pr01}、お前、{r}意外と手が早ェんだな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pr01}, you're quicker{r}with the ladies than I thought.{w}{c}",
+   "tl": "{pr01}, you're quicker / with the ladies than I thought."
   },
   {
    "id": "SC_S/21/113/2",
@@ -3748,7 +3871,8 @@
   {
    "id": "SC_S/21/114/0",
    "jp": "【白い着物の女】{r}どっか打ったかい？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Did you hit something?{w}{c}",
+   "tl": "Did you hit something?"
   },
   {
    "id": "SC_S/21/114/1",
@@ -3758,7 +3882,8 @@
   {
    "id": "SC_S/21/115/0",
    "jp": "【白い着物の女】{r}その様子なら、{r}大丈夫なようだね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}From the look of you,{r}you'll be fine.{w}{c}",
+   "tl": "From the look of you, / you'll be fine."
   },
   {
    "id": "SC_S/21/115/1",
@@ -3768,7 +3893,8 @@
   {
    "id": "SC_S/21/116/0",
    "jp": "【白い着物の女】{r}その様子なら、{r}大丈夫なようだね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}From the look of you,{r}you'll be fine.{w}{c}",
+   "tl": "From the look of you, / you'll be fine."
   },
   {
    "id": "SC_S/21/116/1",
@@ -3778,7 +3904,8 @@
   {
    "id": "SC_S/21/117/0",
    "jp": "【白い着物の女】{r}そりゃ、良かったよ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Well, that's good.{w}{c}",
+   "tl": "Well, that's good."
   },
   {
    "id": "SC_S/21/117/1",
@@ -3788,7 +3915,8 @@
   {
    "id": "SC_S/21/118/0",
    "jp": "【白い着物の女】{r}どっか打ったかい？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Did you hit something?{w}{c}",
+   "tl": "Did you hit something?"
   },
   {
    "id": "SC_S/21/118/1",
@@ -3798,7 +3926,8 @@
   {
    "id": "SC_S/21/119/0",
    "jp": "【白い着物の女】{r}その様子なら、{r}大丈夫なようだね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}From the look of you,{r}you'll be fine.{w}{c}",
+   "tl": "From the look of you, / you'll be fine."
   },
   {
    "id": "SC_S/21/119/1",
@@ -3808,7 +3937,8 @@
   {
    "id": "SC_S/21/120/0",
    "jp": "【白い着物の女】{r}その様子なら、{r}大丈夫なようだね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}From the look of you,{r}you'll be fine.{w}{c}",
+   "tl": "From the look of you, / you'll be fine."
   },
   {
    "id": "SC_S/21/120/1",
@@ -3818,7 +3948,8 @@
   {
    "id": "SC_S/21/121/0",
    "jp": "【白い着物の女】{r}どっか打ったかい？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Did you hit something?{w}{c}",
+   "tl": "Did you hit something?"
   },
   {
    "id": "SC_S/21/121/1",
@@ -3828,12 +3959,14 @@
   {
    "id": "SC_S/21/122/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}悪い事はいわないよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}Take my advice.{w}{c}",
+   "tl": "Take my advice."
   },
   {
    "id": "SC_S/21/122/1",
    "jp": "【白い着物の女】{r}あんたたちも、長生きしたければ、{r}早く{l}故郷{(}く　に{)}に帰るんだね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}If you want to live long,{r}you'd best go home soon.{w}{c}",
+   "tl": "If you want to live long, / you'd best go home soon."
   },
   {
    "id": "SC_S/21/122/2",
@@ -3843,17 +3976,20 @@
   {
    "id": "SC_S/21/123/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/123/1",
    "jp": "【白い着物の女】{r}悪いけど、相手を捜してるなら、{r}他を当たっておくれ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Sorry, but if you're looking for{r}company,{w}{c}【Woman in a White Kimono】{r}try somewhere else.{w}{c}",
+   "tl": "Sorry, but if you're looking for company, / try somewhere else."
   },
   {
    "id": "SC_S/21/123/2",
    "jp": "【京梧】{r}やる事って？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/123/3",
@@ -3863,17 +3999,20 @@
   {
    "id": "SC_S/21/124/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/124/1",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/124/2",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/124/3",
@@ -3883,42 +4022,50 @@
   {
    "id": "SC_S/21/125/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【白い着物の女】{r}それがいいよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【Woman in a White Kimono】{r}That's the spirit.{w}{c}",
+   "tl": "That's the spirit."
   },
   {
    "id": "SC_S/21/125/1",
    "jp": "【京梧】{r}おッ、おいッ、{pr01}ッ。{r}本気かよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}H-Hey, {pr01}.{r}You serious?{w}{c}",
+   "tl": "H-Hey, {pr01}. / You serious?"
   },
   {
    "id": "SC_S/21/125/2",
    "jp": "【京梧】{r}俺は、帰らねェからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I sure ain't goin' home.{w}{c}",
+   "tl": "I sure ain't goin' home."
   },
   {
    "id": "SC_S/21/125/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/125/4",
    "jp": "【京梧】{r}あんたこそ、帰らねェのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What about you, ain't you goin'{r}home?{w}{c}【Kyogo】{r}You got a hometown, right?{w}{c}",
+   "tl": "What about you, ain't you goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/125/5",
    "jp": "【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/125/6",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/125/7",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/125/8",
@@ -3928,32 +4075,38 @@
   {
    "id": "SC_S/21/126/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03405}【白い着物の女】{r}笑ってるけど、{r}冗談じゃないんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03405}【Woman in a White Kimono】{r}You're laughing, but{r}I'm not joking.{w}{c}",
+   "tl": "You're laughing, but / I'm not joking."
   },
   {
    "id": "SC_S/21/126/1",
    "jp": "【白い着物の女】{r}命あっての{l}物種{(}ものだね{)}って{r}いうだろ？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}\"Life comes before all else,\"{r}as they say, right?{w}{c}",
+   "tl": "\"Life comes before all else,\" / as they say, right?"
   },
   {
    "id": "SC_S/21/126/2",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/126/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/126/4",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/126/5",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/126/6",
@@ -3963,27 +4116,32 @@
   {
    "id": "SC_S/21/127/0",
    "jp": "【白い着物の女】{r}人の忠告は、{r}素直に聞くもんさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}When someone gives you advice,{r}you ought to listen.{w}{c}",
+   "tl": "When someone gives you advice, / you ought to listen."
   },
   {
    "id": "SC_S/21/127/1",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/127/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/127/3",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/127/4",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/127/5",
@@ -3993,27 +4151,32 @@
   {
    "id": "SC_S/21/128/0",
    "jp": "【白い着物の女】{r}人の忠告は、{r}素直に聞くもんさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}When someone gives you advice,{r}you ought to listen.{w}{c}",
+   "tl": "When someone gives you advice, / you ought to listen."
   },
   {
    "id": "SC_S/21/128/1",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/128/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/128/3",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/128/4",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/128/5",
@@ -4023,27 +4186,32 @@
   {
    "id": "SC_S/21/129/0",
    "jp": "【白い着物の女】{r}人の忠告は、{r}素直に聞くもんさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}When someone gives you advice,{r}you ought to listen.{w}{c}",
+   "tl": "When someone gives you advice, / you ought to listen."
   },
   {
    "id": "SC_S/21/129/1",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/129/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/129/3",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/129/4",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/129/5",
@@ -4053,27 +4221,32 @@
   {
    "id": "SC_S/21/130/0",
    "jp": "【白い着物の女】{r}人の忠告は、{r}素直に聞くもんさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}When someone gives you advice,{r}you ought to listen.{w}{c}",
+   "tl": "When someone gives you advice, / you ought to listen."
   },
   {
    "id": "SC_S/21/130/1",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/130/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/130/3",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/130/4",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/130/5",
@@ -4083,27 +4256,32 @@
   {
    "id": "SC_S/21/131/0",
    "jp": "【白い着物の女】{r}人の忠告は、{r}素直に聞くもんさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}When someone gives you advice,{r}you ought to listen.{w}{c}",
+   "tl": "When someone gives you advice, / you ought to listen."
   },
   {
    "id": "SC_S/21/131/1",
    "jp": "【京梧】{r}あんたは、帰らないのかよ。{r}{l}故郷{(}ふるさと{)}とかあるんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So you ain't goin' home?{r}You got a hometown, right?{w}{c}",
+   "tl": "So you ain't goin' home? / You got a hometown, right?"
   },
   {
    "id": "SC_S/21/131/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}あたしは、まだ、ここで{r}やる事が残ってるからねェ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}I've still got things{r}to do here, you see.{w}{c}",
+   "tl": "I've still got things / to do here, you see."
   },
   {
    "id": "SC_S/21/131/3",
    "jp": "【白い着物の女】{r}それが終わるまで、江戸を{r}離れる訳にはいかないのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Until it's done, I can't{r}leave Edo.{w}{c}",
+   "tl": "Until it's done, I can't / leave Edo."
   },
   {
    "id": "SC_S/21/131/4",
    "jp": "【京梧】{r}やる事？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Things to do?{w}{c}",
+   "tl": "Things to do?"
   },
   {
    "id": "SC_S/21/131/5",
@@ -4113,52 +4291,62 @@
   {
    "id": "SC_S/21/132/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【白い着物の女】{r}あァ。まァ、あたしの{r}夢みたいなもんかね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【Woman in a White Kimono】{r}Yes. Well, I suppose{r}it's a dream of mine.{w}{c}",
+   "tl": "Yes. Well, I suppose / it's a dream of mine."
   },
   {
    "id": "SC_S/21/132/1",
    "jp": "【京梧】{r}夢？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A dream?{w}{c}",
+   "tl": "A dream?"
   },
   {
    "id": "SC_S/21/132/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}あァ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}Yes.{w}{c}",
+   "tl": "Yes."
   },
   {
    "id": "SC_S/21/132/3",
    "jp": "【白い着物の女】{r}そいつを叶えるために、{r}あたしは、{l}こ{(}・{)}{l}こ{(}・{)}にいるのさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}I'm here to make{r}that dream come true.{w}{c}",
+   "tl": "I'm here to make / that dream come true."
   },
   {
    "id": "SC_S/21/132/4",
    "jp": "【京梧】{r}ふ～ん。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmm.{w}{c}",
+   "tl": "Hmm."
   },
   {
    "id": "SC_S/21/132/5",
    "jp": "【京梧】{r}よくわかんねェけど、まァ、{r}俺も似たようなもんかもな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't really get it, but{r}maybe I'm kinda the same.{w}{c}",
+   "tl": "Don't really get it, but / maybe I'm kinda the same."
   },
   {
    "id": "SC_S/21/132/6",
    "jp": "【京梧】{r}俺も、自分の腕を試しに{r}江戸に来たんだしよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I came to Edo to test{r}my skills, after all.{w}{c}",
+   "tl": "I came to Edo to test / my skills, after all."
   },
   {
    "id": "SC_S/21/132/7",
    "jp": "【白い着物の女】{r}へェ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Oh?{w}{c}",
+   "tl": "Oh?"
   },
   {
    "id": "SC_S/21/132/8",
    "jp": "【白い着物の女】{r}あんたたちも、幕府と倒幕派の戦に、{r}ひと口乗ろうって腹かい？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}So you're after a piece of the war{r}between{w}{c}【Woman in a White Kimono】{r}the shogunate and the anti-shogunate{r}lot too?{w}{c}",
+   "tl": "So you're after a piece of the war between / the shogunate and the anti-shogunate lot too?"
   },
   {
    "id": "SC_S/21/132/9",
    "jp": "【白い着物の女】{r}それとも、鬼退治の{r}報奨金目当ての{l}山師{(}やまし{)}とか？{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Or are you speculators out{r}for the bounty on oni?{w}{c}",
+   "tl": "Or are you speculators out / for the bounty on oni?"
   },
   {
    "id": "SC_S/21/132/10",
@@ -4168,62 +4356,74 @@
   {
    "id": "SC_S/21/133/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03403}【白い着物の女】{r}そうかい。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Woman in a White Kimono】{r}I see.{w}{c}",
+   "tl": "I see."
   },
   {
    "id": "SC_S/21/133/1",
    "jp": "【白い着物の女】{r}あたしは、倒幕だの{l}佐幕{(}さばく{)}だの、{r}下らないと思うけどね。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}Overthrow the shogunate, support{r}it...{w}{c}【Woman in a White Kimono】{r}I think it's all foolishness.{w}{c}",
+   "tl": "Overthrow the shogunate, support it... / I think it's all foolishness."
   },
   {
    "id": "SC_S/21/133/2",
    "jp": "【白い着物の女】{r}同じ国の人間が争うなんざ、{r}賢い奴のする事じゃないさ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}People of the same country fighting{r}each other isn't what wise folk do.{w}{c}",
+   "tl": "People of the same country fighting / each other isn't what wise folk do."
   },
   {
    "id": "SC_S/21/133/3",
    "jp": "【白い着物の女】{r}このままじゃ、この国の{r}夜明けもまだまだ遠いねェ。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}At this rate, this country's{r}dawn is still a long way off.{w}{c}",
+   "tl": "At this rate, this country's / dawn is still a long way off."
   },
   {
    "id": "SC_S/21/133/4",
    "jp": "【京梧】{r}ずいぶんと、{l}辛辣{(}しんらつ{)}な意見だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That's a pretty harsh opinion.{w}{c}",
+   "tl": "That's a pretty harsh opinion."
   },
   {
    "id": "SC_S/21/133/5",
    "jp": "【京梧】{r}{l}世情{(}せじょう{)}が世情なんだ、闘わなきゃ、{r}仕方ねェだろ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The way things are, we gotta fight.{r}Can't be helped.{w}{c}",
+   "tl": "The way things are, we gotta fight. / Can't be helped."
   },
   {
    "id": "SC_S/21/133/6",
    "jp": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch03405}【白い着物の女】{r}仕方ない？{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch03405}【Woman in a White Kimono】{r}Can't be helped?{w}{c}",
+   "tl": "Can't be helped?"
   },
   {
    "id": "SC_S/21/133/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03401}【白い着物の女】{r}その仕方ないで、一体、どれだけの命が{r}失われたと思ってんだい。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03401}【Woman in a White Kimono】{r}How many lives do you think have{r}been{w}{c}【Woman in a White Kimono】{r}lost to that \"can't be helped\"?{w}{c}",
+   "tl": "How many lives do you think have been / lost to that \"can't be helped\"?"
   },
   {
    "id": "SC_S/21/133/8",
    "jp": "{mi3}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch03403}【白い着物の女】{r}そういう{l}後先{(}あとさき{)}考えない大人たちの{r}愚かな行いで―――、{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Woman in a White Kimono】{r}To the foolish acts of grown men{r}who never think ahead—{w}{c}",
+   "tl": "To the foolish acts of grown men / who never think ahead—"
   },
   {
    "id": "SC_S/21/133/9",
    "jp": "【白い着物の女】{r}若い命がどれだけ失われたか。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}how many young lives have been lost.{w}{c}",
+   "tl": "how many young lives have been lost."
   },
   {
    "id": "SC_S/21/133/10",
    "jp": "【京梧】{r}なッ、何だよいきなりッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-Where's this comin' from?{w}{c}",
+   "tl": "Wh-Where's this comin' from?"
   },
   {
    "id": "SC_S/21/133/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}誰にも、他人の夢や希望を{r}奪う権利なんてありゃしないよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}Nobody has the right to steal{r}another's dreams and hopes.{w}{c}",
+   "tl": "Nobody has the right to steal / another's dreams and hopes."
   },
   {
    "id": "SC_S/21/133/12",
@@ -4234,17 +4434,20 @@
   {
    "id": "SC_S/21/133/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}確かに、戦で死んでいった奴も{r}多かっただろうさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Sure, lots of guys have died{r}in the fighting, I bet.{w}{c}",
+   "tl": "Sure, lots of guys have died / in the fighting, I bet."
   },
   {
    "id": "SC_S/21/133/14",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}だけど、それは、{r}そいつが弱かっただけの話だろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}But that's just 'cause{r}they were weak, right?{w}{c}",
+   "tl": "But that's just 'cause / they were weak, right?"
   },
   {
    "id": "SC_S/21/133/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}なァ、{pr01}？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Right, {pr01}?{w}{c}",
+   "tl": "Right, {pr01}?"
   },
   {
    "id": "SC_S/21/133/16",
@@ -4254,7 +4457,8 @@
   {
    "id": "SC_S/21/134/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}いや、そこまで共感してくれなくても{r}いいんだけどよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Nah, ya don't have to agree{r}with me that hard...{w}{c}",
+   "tl": "Nah, ya don't have to agree / with me that hard..."
   },
   {
    "id": "SC_S/21/134/1",
@@ -4264,7 +4468,8 @@
   {
    "id": "SC_S/21/135/0",
    "jp": "【京梧】{r}なッ、そう思うだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}See, you think so too, right?{w}{c}",
+   "tl": "See, you think so too, right?"
   },
   {
    "id": "SC_S/21/135/1",
@@ -4274,7 +4479,8 @@
   {
    "id": "SC_S/21/136/0",
    "jp": "【京梧】{r}なッ、そう思うだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}See, you think so too, right?{w}{c}",
+   "tl": "See, you think so too, right?"
   },
   {
    "id": "SC_S/21/136/1",
@@ -4284,7 +4490,8 @@
   {
    "id": "SC_S/21/137/0",
    "jp": "【京梧】{r}なッ、そう思うだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}See, you think so too, right?{w}{c}",
+   "tl": "See, you think so too, right?"
   },
   {
    "id": "SC_S/21/137/1",
@@ -4294,7 +4501,8 @@
   {
    "id": "SC_S/21/138/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}何だよ、違うってのかよ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}What, you're sayin' I'm wrong?{w}{c}",
+   "tl": "What, you're sayin' I'm wrong?"
   },
   {
    "id": "SC_S/21/138/1",
@@ -4304,7 +4512,8 @@
   {
    "id": "SC_S/21/139/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}何だよ、その顔は。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}What's with that face?{w}{c}",
+   "tl": "What's with that face?"
   },
   {
    "id": "SC_S/21/139/1",
@@ -4319,7 +4528,8 @@
   {
    "id": "SC_S/21/140/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}何だよ、その顔は。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}What's with that face?{w}{c}",
+   "tl": "What's with that face?"
   },
   {
    "id": "SC_S/21/140/1",
@@ -4334,7 +4544,8 @@
   {
    "id": "SC_S/21/141/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}何だよ、その顔は。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}What's with that face?{w}{c}",
+   "tl": "What's with that face?"
   },
   {
    "id": "SC_S/21/141/1",
@@ -4349,7 +4560,8 @@
   {
    "id": "SC_S/21/142/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}何だよ、その顔は。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}What's with that face?{w}{c}",
+   "tl": "What's with that face?"
   },
   {
    "id": "SC_S/21/142/1",
@@ -4414,7 +4626,8 @@
   {
    "id": "SC_S/21/143/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/143/11",
@@ -4497,7 +4710,8 @@
   {
    "id": "SC_S/21/144/0",
    "jp": "【白い着物の女】{r}そうかい。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}I see.{w}{c}",
+   "tl": "I see."
   },
   {
    "id": "SC_S/21/144/1",
@@ -4532,7 +4746,8 @@
   {
    "id": "SC_S/21/145/1",
    "jp": "{mo3}【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/145/2",
@@ -4552,7 +4767,8 @@
   {
    "id": "SC_S/21/145/5",
    "jp": "【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/145/6",
@@ -5320,7 +5536,8 @@
   {
    "id": "SC_S/21/161/7",
    "jp": "【京梧】{r}なッ、何だよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-What?{w}{c}",
+   "tl": "Wh-What?"
   },
   {
    "id": "SC_S/21/161/8",
@@ -5654,7 +5871,8 @@
   {
    "id": "SC_S/21/164/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03406}【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/164/11",
@@ -5719,7 +5937,8 @@
   {
    "id": "SC_S/21/164/23",
    "jp": "【白い着物の女】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Woman in a White Kimono】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/21/164/24",

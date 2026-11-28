@@ -2,10 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session w: pipeline + pilot; b001 merged = 723 units, 0 problems).
-  Progress: `python -X utf8 tools/batches.py progress` (1.65M JP chars total, 1.15M after dedupe, ~61.6k unique
-  units, ~330 batches of 3500 chars). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+- **Phase:** 6. Translate in progress (session x: b003-b010 merged; SC_S/11, 12, 13 done, SC_S/21 to seg 139).
+  Progress: `python -X utf8 tools/batches.py progress` (45.5k / 1.63M JP chars incl. dedupe copies; 3256 units
+  translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
+- **Next (session y):** b011, b012 (rest of SC_S/21, already split in `work/tl/`), then `split --only SC_S/22/`, 23,
+  31 ... Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (40-50 rows per call stays under the 4 KB
+  output trim). ~8 batches fit one worker context. **Never run `split --help`**: it has no help, it splits everything
+  (session x did that once and deleted b005-b421 again).
+- **Session x fixes:** `batches.units()` skips D12 `scroll` pages (the SC_S/11 province list leaked into b004);
+  `parse_page` view drops broken source ruby (orphan `{(}..{)}`, stray `{l}`: SC_S/21 4/2, 9/1), which the render
+  drops with the span. Glossary: Soshu, Ryojin, Kogoro, Ohana, Thousand-Hands Shido, Kusuya, Renpeikan, Garyukan,
+  Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
+  Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
+  Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
+- **Review still owed** for b003-b010 (no reviewer run this session): per-batch `review_agent.py` pass before the
+  story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
   left), `docs/style-reference.md` (voices + pilot pairs), `glossary.md` (rulings, ~70 cast names from the EQUIP2

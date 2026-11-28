@@ -96,6 +96,11 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 神夷 / 京士浪 | Kamui / Kyoshiro | | Kyoshiro Kamui | |
 | 麟太郎 | Rintaro | | Rintaro Katsu (surname 勝 = also "win": not a check term) | |
 | ジェフ | Jeff | | | |
+| 惣洲 | Soshu | | Soshu Mikuriya, Arson and Theft Patrol (火附盗賊改) | |
+| 良仁 | Ryojin | | Ryojin-sensei, Dutch-studies doctor Misato works for | |
+| 小五郎 | Kogoro | | Kogoro Katsura (桂), Renpeikan head student | |
+| お花 | Ohana | | teahouse girl (SC_S/11) | |
+| 千手の支奴 | Thousand-Hands Shido | | Shido's nickname | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
@@ -106,6 +111,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 鬼哭村 | Kikoku Village | | | |
 | 新撰組 | Shinsengumi | | | |
 | 幕府 | shogunate | | | |
+| 久寿屋 | Kusuya | | soba shop, Naito-Shinjuku | |
+| 練兵館 | Renpeikan | | dojo, Sanbancho | |
+| 臥龍館 | Garyukan | | dojo, Yotsuya-mitsuke (Hinokami) | |
+| 甲州街道 | Koshu Road | | | |
+| 瓦版 | broadsheet | | | |
+| 岡っ引 | okappiki | | Yosuke's job | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -230,4 +241,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 軽そうな若い男 | Flippant Young Man |
 | 十手をさした男 | Man with a Jitte |
 | 蕎麦屋の親父 | Soba Shop Owner |
+| 町人の声 | Townsman's Voice |
+| 若い侍 | Young Samurai |
+| 白い着物の女 | Woman in a White Kimono |
 
