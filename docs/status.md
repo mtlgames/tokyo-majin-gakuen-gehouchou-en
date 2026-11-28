@@ -2,9 +2,23 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 17 problems
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 16 problems
   (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
-  2026-11-28 session n `build.py --marker --fill` (embedded packs patched). reijou_battle regen needs `--frames 18000`.
+  2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
+  regen needs `--frames 18000`. States b000 / hensei regenerated on this build; others predate it (regen before use).
+- **Session 2026-11-28 o (play sessions `work/play/{tc,tj,he}`):**
+  - **Bug fixed: battle hang on 戦術指南 and 志士一覧.** `DAT/FONT/STATIC.FPK` grown by 144 digraphs (+0x2520) shifted
+    the battle heap by exactly that; EFCSLG entry 1138 loaded, then the MSCD VM (0x8003A35C, `tools/lua/pc_sample.lua`)
+    waited forever (JP goes on to load EFCEAT). A/B build with STATIC ungrown opened the page. insert.py `fpks` now
+    evicts kanji no remaining Japanese text draws (rarest first) so packs keep their JP size (D14; test in
+    test_insert). Every marker-build pack but ITEM/FINISH/OPEN/DISC/KEEP/EX_BUKI stays at its JP size now.
+  - **efcslg.mscd measured** (`docs/boxes/efcslg_tutorial.png`): b000 -> circle, triangle (system menu: 全行動終了 /
+    志士一覧 / 設定 / やり直し / 勝利条件 / 戦闘の流れ / 戦術指南), `up*8` = 戦術指南 (wraps), circle x2 -> topic 1.
+    Taps need `circle*8` holds; single 6-frame taps are often dropped. EFCSLG = 方陣技 cut-in dialogue + tutorial pages.
+  - Hensei grid: triangle = unit status screen (player name + furigana from the save), cross = back to 寄り道,
+    R1 nothing seen. EQUIP2 names (skill.6/.28/.misc) are other party members' names: need a card with party
+    members (character records 0x13C, stride 0x2C, 32 records; no join flag found yet: story flags 0x136C?).
+  - New tools: `tools/disram.py` (capstone disassembly of a RAM dump), `tools/lua/pc_sample.lua` (pc/ra sampler).
 - **Session 2026-11-28 n (shots `work/qa/m5n/`, play session `work/play/hs`):**
   - **Bug fixed: glyph packs inside MFPs were never patched.** Scan of every MFP entry: `DATS/SYSTEM/DISC.MFP#0`,
     `DATS/TALK/KEEP.MFP#0`, `DATY/FONT/EX_BUKI.MFP#0-16`. insert.py `EMBEDDED_FPK` grows them like table packs
@@ -275,9 +289,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 18 (session m): skill.6/.28/.misc (EQUIP2 = 編成 battle-prep screen, reach via a story battle's
-     prep grid) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path); siki_scr / efcslg (battle with a
-     shikigami / a party member's special skill: cut-in lines); quote.36 (WINNER.MTP win quote: finish the
+  000. Remaining 16 (session o): skill.6/.28/.misc (EQUIP2 = party members' names on the 編成 / status screens:
+     need a card with party members) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path); siki_scr (battle
+     with a shikigami); quote.36 (WINNER.MTP win quote: finish the
      reijou battle from `work/play/rb` step 33, 3 dogs + 2 crows left, or poke enemy HP); comp.* (式神創成 with a
      recorded shikigami); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe (find its screen: who loads
      OV_TALK.BIN; KEEP.MFP is in DATS/TALK). ov_disc done (session n).
