@@ -187,6 +187,13 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 品川宿 | Shinagawa | | "Shinagawa Station" in dialogue (SC_S/232); caption "Shinagawa Outskirts" | |
 | 本所 | Honjo | | 本所七不思議 -> the Seven Wonders of Honjo (SC_S/71/308: Leave-It-Behind Canal, One-Sided Reeds, Tanuki Music, the foot that asks to be washed, Following Clappers 送り拍子木, Unquenchable Lantern, Following Lantern); 本所三笠町 -> Honjo Mikasa-cho | |
 
+## Stat / status terms (UI labels; a list, not a table, so `check` does not bind them: data descriptions split
+a term across rows)
+- 生命力 -> HP in menus and data; "life force" allowed in story dialogue.
+- 行動力 -> AP (not "action power"); 行動力回復 -> "Refresh" in tight effect columns.
+- 昏倒 -> Stun / Stunned (status; not "faint(ing)"); "knock out" allowed in skill flavour text.
+- 崩し(状態) -> Break / Broken (status; not "stagger"); 体勢を崩す in flavour text -> "unbalance".
+
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|

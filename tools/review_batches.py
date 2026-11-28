@@ -2,6 +2,7 @@
 
     python -X utf8 tools/review_batches.py run [bNNN ..] [--jobs 4] [--spec claude]   # missing reports only
     python -X utf8 tools/review_batches.py summary                                     # Critical/Important per batch
+    python -X utf8 tools/review_batches.py apply [bNNN ..]   # report ```fixes block -> out.tsv; then merge --overwrite
 
 Reports: work/qa/review/bNNN.md (review_agent.py output). Prompt = skill reviewer brief + style reference +
 glossary + the batch's terms + every row as `>> id | speaker | JP` / `EN` in batch order (that order is the context).
@@ -26,9 +27,35 @@ def pairs(b: str) -> str:
     for l in (TL / f"{b}.tsv").read_text("utf-8").splitlines():
         f = l.split("\t")
         if len(f) >= 5 and not f[0].startswith("spk:"):
-            rows.append(f">> {f[0]} | {f[1]} | {f[4]}\n{en.get(f[0], '(missing)')}")
+            rows.append(f">> {f[0]} | {f[1]} | {f[3]} | {f[4]}\n{en.get(f[0], '(missing)')}")
     return "\n".join(rows)
 
+
+FIX_RULE = ("After the Assessment, end your message with a fenced block opened by ```fixes and holding one line per "
+            "Critical or Important issue: `id<TAB>full corrected EN for that row` (the whole row, same ` / ` break "
+            "style, within its budget). No fixes -> an empty ```fixes block.")
+
+def fixes(text: str) -> dict:
+    """id -> EN from the report's ```fixes block (tab or ' | ' separated)."""
+    m = re.search(r"```fixes\n(.*?)```", text, re.S)
+    out = {}
+    for l in (m.group(1).splitlines() if m else []):
+        k, sep, v = l.partition("\t") if "\t" in l else l.partition(" | ")
+        if sep and k.strip() and v.strip():
+            out[k.strip().strip("`*")] = v.strip()
+    return out
+
+def apply(b: str) -> int:
+    """Write the report's fixes into work/tl/bNNN.out.tsv; returns rows changed (ids not in the batch are skipped)."""
+    p = TL / f"{b}.out.tsv"
+    lines = p.read_text("utf-8").splitlines()
+    fx, n = fixes((OUT / f"{b}.md").read_text("utf-8")), 0
+    for i, l in enumerate(lines):
+        k, _, v = l.partition("\t")
+        if k in fx and fx[k] != v:
+            lines[i], n = f"{k}\t{fx[k]}", n + 1
+    p.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
+    return n
 
 def prompt(b: str) -> str:
     terms = ROOT / f"build/terms_{b}.txt"
@@ -38,7 +65,10 @@ def prompt(b: str) -> str:
         brief,
         "The pairs, terms, glossary and style reference are inlined below; you may also Read glossary.md and "
         "docs/style-reference.md in the working directory. There is no translator report. Data rows (item, skill, "
-        "menu names) have hard byte limits: short forms there are allowed by the glossary rulings, do not flag them.",
+        "menu names) have hard byte limits: short forms there are allowed by the glossary rulings, do not flag them. "
+        "Row header: `>> id | speaker | budget | JP` (budget = chars x lines for dialogue, bytes for data; ` / ` in "
+        "EN is a translator line break, keep the style).",
+        FIX_RULE,
         "# docs/style-reference.md\n" + (ROOT / "docs/style-reference.md").read_text("utf-8"),
         "# Binding terms for this batch (JP<TAB>EN)\n" + (terms.read_text("utf-8") if terms.exists() else "(none)"),
         f"# Pairs file {b}\n" + pairs(b),
@@ -68,7 +98,7 @@ def counts(text: str) -> dict:
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["run", "summary", "selftest"])
+    ap.add_argument("cmd", choices=["run", "summary", "apply", "selftest"])
     ap.add_argument("batches", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--spec", default="claude")
@@ -76,9 +106,16 @@ def main(argv):
     if a.cmd == "selftest":
         assert counts("### Critical\n- none\n#### Important\n- x - a\n- y - b\n#### Minor\n1. z\n### Assessment\n- q") \
             == {"Critical": 0, "Important": 2, "Minor": 1}
+        assert fixes("x\n```fixes\nSC_S/1/2/3\tHi. / There.\n`A@1` | Sword\n```\n") \
+            == {"SC_S/1/2/3": "Hi. / There.", "A@1": "Sword"} and fixes("none") == {}
         return print("selftest ok")
     OUT.mkdir(parents=True, exist_ok=True)
     all_b = sorted(p.name.split(".")[0] for p in TL.glob("b*.out.tsv"))
+    if a.cmd == "apply":  # then: batches.py merge <batches> --overwrite
+        for b in a.batches or all_b:
+            if (OUT / f"{b}.md").exists():
+                print(f"{b}: {apply(b)} rows")
+        return
     if a.cmd == "summary":
         for b in all_b:
             p = OUT / f"{b}.md"
