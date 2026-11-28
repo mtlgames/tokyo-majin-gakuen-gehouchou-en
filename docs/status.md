@@ -2,14 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ab: b042-b051 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51 done,
-  SC_S/52 through b051). Progress: `python -X utf8 tools/batches.py progress` (11.9k units translated, 0
+- **Phase:** 6. Translate in progress (session ac: b052-b065 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63
+  done). Progress: `python -X utf8 tools/batches.py progress` (15.6k units, 255k / 1.63M JP chars, 0
   problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ac):** b052, b053 are split and untranslated (rest of SC_S/52: the party heads for the Kozukappara
-  execution ground at sundown to see the swordsmith's crucifixion; the antique-shop old man has an old scar on his
-  hand = Suzuri's clue, keep it unremarked). Then `split --only SC_S/53/`, 61, 62 ... (numeric order of the 2-digit
-  SC_S scenes first; `--only SC_S/31/` with the slash does not take 311).
+- **Next (session ad):** no batch left in work/tl. `split --only SC_S/71/` (then 72, 73, 81 ... numeric order of
+  the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does not take 311). SC_S/63 ended with the party
+  in Sakai heading home from Kyoto (Mibu escaped with Kikyo; Yukei knocked Matsudaira out).
+- **Session ac terms:** Kozukappara Grounds (caption-only alt form, glossary), Inquiry Constable / Inquiry Officer
+  Matabei Morikawa (吟味方), Nagare = Suzuri's brother, Kido Clan; 里長様 -> "our Elder"; Fufusai Sokoyama (損山,
+  Katsu-like: quotes Katsu on America, Laozi), Ryoma / Sakamoto, Fukagawa Docks / boathouses, Edo Castle, Sakai,
+  Osaka, Nihonbashi, Satsuma / Choshu, America / US, Kyoto places (Kiyamachi Street, Ikedaya Inn, Gion, Sanjo
+  riverbed / Bridge, Kurama Temple, Todaiji), Shinsengumi terms (Wolves of Mibu, Articles of the Corps, First
+  Unit), Kamo Serizawa, Isami Kondo, Aizu, Protector of Kyoto, Tennen Rishin-ryu, Taro-bo of Mount Atago, Tenkai's
+  Edo spell (demon gate, Shinobazu Pond = Lake Biwa ...). Puns adapted: 力/カ/刀 -> "might / night / knight"
+  (SC_S/61/31), あめんぼ/アメリカ -> "meerkat / America" (SC_S/61/185), グッバイ kept as quoted "good-bye".
+  Voices not yet in style-reference: Fufusai (laid-back Edo uncle: "Now, don't be like that", "my tongue slipped"),
+  Okita (gentle-polite, coughing, no contractions), Montenmaru (Kansai: "ya", "pal", "lass", "Wa ha ha"), Mibu
+  (grave, no contractions), Matsudaira (lordly 儂/そち).
 - **Session ab terms:** Jokanji Temple ("Dumping Temple" 投込寺), Asukayama, Oji (Oji Inari Shrine, Oji Teahouse),
   Itabashi (Station), Nakasendo Road, Kozukappara execution ground, Kisaragi Antiques, feng shui (dragon veins, ki
   channels), Four Gods (Azure Dragon / Vermilion Bird / White Tiger / Black Tortoise), "Four Gods Accord", High Priest
@@ -54,7 +64,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b051 (no reviewer run in sessions x, y, z, aa, ab): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b065 (no reviewer run in sessions x, y, z, aa, ab, ac): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
