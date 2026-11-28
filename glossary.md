@@ -128,6 +128,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 小石川療養所 | Koishikawa Clinic | | caption "Koishikawa Clinic—Night"; 老先生 there = "the old doctor" | |
 | 宗慶寺 | Sokeiji Temple | | with the Gokurakusui (極楽水) spring | |
 | 瓦版 | broadsheet | | | |
+| 織部神社 | Oribe Shrine | | Katsuno's shrine, toward Umeda Village (梅田村); 爺様 there = "Grandpa" | |
+| 郷蔵 | storehouse | | "the village storehouse" in dialogue (rice-tax store); caption "Storehouse—6 p.m." (24 limit) | |
+| 青雲寺 | Seiunji Temple | | 《ひぐらしの里》 -> "the Village Where Day Slips Away"; 長屋通り caption -> "Row House Lane" | |
+| 九角 / 鬼修 | Kozunu / Kishu | | Kishu Kozunu; 静姫 -> Princess Shizu, 家慶公 -> Lord Ieyoshi, 等々力 -> Todoroki, 鬼道 -> Kido (the demonic art) | |
 | 岡っ引 | okappiki | | Yosuke's job | |
 | 長屋 | row house | | where Kyoka and Shido live | tenement |
 | 萩原屋 | Hagiwaraya | | Oyo's house in the Yoshiwara; caption "Hagiwaraya—9 p.m."; 大門 -> Great Gate; 遊女 -> courtesan | |
@@ -525,4 +529,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 幕臣 | Shogunate Retainer |
 | 幕臣たち | Shogunate Retainers |
 | ガンリュウ | Ganryu |
+| 魚屋 | Fishmonger |
+| 豪快な女の声 | Bold Woman's Voice |
+| 豪快な女 | Bold Woman |
+| 若き俳諧師 | Young Haiku Poet |
+| 女たち | Women |
+| 獣のうなり声 | Beast's Growl |
+| 謎の声 | Mysterious Voice |
+| 百姓たち | Farmers |
 

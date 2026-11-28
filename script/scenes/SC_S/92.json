@@ -443,7 +443,8 @@
   {
    "id": "SC_S/92/2/0",
    "jp": "{sbr0}{se020}{sbr1}{se004}{sbr2}{se007}{fz}{ef10x+000y+000w+000h+000s3bi5}{bg4253}{fi}郷蔵―――宵五ツ刻{focw30}{mi0}{mu27}【雄慶】{r}しかし、何故急に野犬が{r}集まってきたりしたんだ・・・？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se020}{sbr1}{se004}{sbr2}{se007}{fz}{ef10x+000y+000w+000h+000s3bi5}{bg4253}{fi}Storehouse—8 p.m.{focw30}{mi0}{mu27}【雄慶】{r}しかし、何故急に野犬が{r}集まってきたりしたんだ・・・？{w}{c}",
+   "tl_cap": "Storehouse—8 p.m."
   },
   {
    "id": "SC_S/92/2/1",
@@ -3491,12 +3492,14 @@
   {
    "id": "SC_S/92/107/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg4253}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch00906}【粗末な着物の少女】{r}・・・にしても{r}饅頭一個なんて、しけてるなァ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg4253}{w10}{ef12x+000y+000w+000h+000s3ci3}{ch00906}【Girl in a Shabby Kimono】{r}...Still, just one manju? How{r}stingy.{w}{c}",
+   "tl": "...Still, just one manju? How stingy."
   },
   {
    "id": "SC_S/92/107/8",
    "jp": "【粗末な着物の少女】{r}でもアイツ、でっかい図体して{r}甘いモン好きやし・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl in a Shabby Kimono】{r}But that guy's got a sweet tooth for{r}all his size...{w}{c}",
+   "tl": "But that guy's got a sweet tooth for all his size..."
   },
   {
    "id": "SC_S/92/107/9",
@@ -3706,7 +3709,8 @@
   {
    "id": "SC_S/92/112/2",
    "jp": "{mo3}{w30}{mi0}{mu33}【女の声】{r}ふふふ、もう、先生ってばぁ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{w30}{mi0}{mu33}【Woman's Voice】{r}Hee hee, oh, Sensei, really~{w}{c}",
+   "tl": "Hee hee, oh, Sensei, really~"
   },
   {
    "id": "SC_S/92/112/3",
@@ -3716,12 +3720,14 @@
   {
    "id": "SC_S/92/112/4",
    "jp": "【女の声】{r}えェ～、次は私の番でしょォ。{r}ね、そうでしょ、先生。{w}{c}",
-   "en": ""
+   "en": "【Woman's Voice】{r}Ehh, I'm next, aren't I? Right,{r}Sensei?{w}{c}",
+   "tl": "Ehh, I'm next, aren't I? Right, Sensei?"
   },
   {
    "id": "SC_S/92/112/5",
    "jp": "【女の声】{r}いや～ん、アタシが先よォ。{r}ねェ、先生ったらァ。{w}{c}",
-   "en": ""
+   "en": "【Woman's Voice】{r}Oh no~ I'm first~ Come on, Sensei~{w}{c}",
+   "tl": "Oh no~ I'm first~ Come on, Sensei~"
   },
   {
    "id": "SC_S/92/112/6",
@@ -3731,27 +3737,32 @@
   {
    "id": "SC_S/92/112/7",
    "jp": "【小鈴】{r}一体、何者だろ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Who in the world is he?{w}{c}",
+   "tl": "Who in the world is he?"
   },
   {
    "id": "SC_S/92/112/8",
    "jp": "【京梧】{r}さーな。{r}どうせロクでもねえ軟派野郎だろ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Who knows. Must be some no-good{r}skirt-chaser.{w}{c}",
+   "tl": "Who knows. Must be some no-good skirt-chaser."
   },
   {
    "id": "SC_S/92/112/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}お前にいわれたくは{r}ないと思うが・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}I don't think you're one to talk...{w}{c}",
+   "tl": "I don't think you're one to talk..."
   },
   {
    "id": "SC_S/92/112/10",
    "jp": "【雄慶】{r}まあ、見たところ、{r}{l}俳諧師{(}はいかいし{)}か何かのようだな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Well, by the look of him, he seems{r}to be a haiku poet or some such.{w}{c}",
+   "tl": "Well, by the look of him, he seems to be a haiku poet or some such."
   },
   {
    "id": "SC_S/92/112/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}はー、こんな時代でも、{r}あんなんがもてるのかねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Huh, guys like that can still be{r}popular even in times like these,{w}{c}【Kyogo】{r}eh?{w}{c}",
+   "tl": "Huh, guys like that can still be popular even in times like these, eh?"
   },
   {
    "id": "SC_S/92/112/12",
@@ -3761,7 +3772,8 @@
   {
    "id": "SC_S/92/112/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}何ーッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Whaaat!?{w}{c}",
+   "tl": "Whaaat!?"
   },
   {
    "id": "SC_S/92/112/14",
@@ -3771,22 +3783,26 @@
   {
    "id": "SC_S/92/112/15",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【若き俳諧師】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【Young Haiku Poet】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/112/16",
    "jp": "{xa30166}{w20}【若き俳諧師】{r}《{l}龍水{(}りゅうすい{)}の流るる先は川か{l}州{(}す{)}か―――》{w}{c}",
-   "en": ""
+   "en": "{xa30166}{w20}【Young Haiku Poet】{r}\"Where dragon waters flow—to a river{r}or a sandbar—\"{w}{c}",
+   "tl": "\"Where dragon waters flow—to a river or a sandbar—\""
   },
   {
    "id": "SC_S/92/112/17",
    "jp": "【小鈴】{r}え―――？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Huh—?{w}{c}",
+   "tl": "Huh—?"
   },
   {
    "id": "SC_S/92/112/18",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01006}{xa30165}【若き俳諧師】{r}やれやれ・・・だから今日、{r}この方角は嫌だといったのに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01006}{xa30165}【Young Haiku Poet】{r}Good grief... This is why I said I{r}disliked this direction today...{w}{c}",
+   "tl": "Good grief... This is why I said I disliked this direction today..."
   },
   {
    "id": "SC_S/92/112/19",
@@ -3806,12 +3822,14 @@
   {
    "id": "SC_S/92/112/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【女たち】{r}ちょっと、なによアナタ。{r}{l}霞{(}かすみ{)}　{l}梅月{(}ばいげつ{)}先生を知らないの？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Women】{r}Hey, what's with you? Don't you know{r}Baigetsu Kasumi-sensei?{w}{c}",
+   "tl": "Hey, what's with you? Don't you know Baigetsu Kasumi-sensei?"
   },
   {
    "id": "SC_S/92/112/23",
    "jp": "【女たち】{r}ここにいらっしゃる{r}{l}梅月{(}ばいげつ{)}先生はねえ、{w}{c}",
-   "en": ""
+   "en": "【Women】{r}Baigetsu-sensei here, you see,{w}{c}",
+   "tl": "Baigetsu-sensei here, you see,"
   },
   {
    "id": "SC_S/92/112/24",
@@ -3826,22 +3844,26 @@
   {
    "id": "SC_S/92/112/26",
    "jp": "【女たち】{r}それに先生の占いは{r}すっごく当たるんだからねッ。{w}{c}",
-   "en": ""
+   "en": "【Women】{r}And Sensei's fortunes are sooo{r}accurate, you know!{w}{c}",
+   "tl": "And Sensei's fortunes are sooo accurate, you know!"
   },
   {
    "id": "SC_S/92/112/27",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/112/28",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}君たち、少し向こうに{r}行っていてくれないか。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Would you ladies go over there for a{r}little while?{w}{c}",
+   "tl": "Would you ladies go over there for a little while?"
   },
   {
    "id": "SC_S/92/112/29",
    "jp": "【女たち】{r}えェ～、先生～。{w}{c}",
-   "en": ""
+   "en": "【Women】{r}Ehh, Sensei~{w}{c}",
+   "tl": "Ehh, Sensei~"
   },
   {
    "id": "SC_S/92/112/30",
@@ -3851,7 +3873,8 @@
   {
    "id": "SC_S/92/112/31",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01006}【梅月】{r}僕にとって今日、この方角は{r}もっとも{l}忌{(}い{)}むべきものなんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01006}【Baigetsu】{r}For me, this direction is the most{r}ill-omened of all today.{w}{c}",
+   "tl": "For me, this direction is the most ill-omened of all today."
   },
   {
    "id": "SC_S/92/112/32",
@@ -3866,7 +3889,8 @@
   {
    "id": "SC_S/92/112/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【女たち】{r}ンもう、{r}先生の、いじわるゥ～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Women】{r}Oh, Sensei, you're so mean~{w}{c}",
+   "tl": "Oh, Sensei, you're so mean~"
   },
   {
    "id": "SC_S/92/112/35",
@@ -3876,22 +3900,26 @@
   {
    "id": "SC_S/92/112/36",
    "jp": "【女たち】{r}アタシもよッ！！{w}{c}",
-   "en": ""
+   "en": "【Women】{r}Me too!!{w}{c}",
+   "tl": "Me too!!"
   },
   {
    "id": "SC_S/92/112/37",
    "jp": "{sbi0}{bk1}{w40}{sbo0}{bk1}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}けッ、いいご身分じゃねェか。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w40}{sbo0}{bk1}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Heh, must be nice bein' you.{w}{c}",
+   "tl": "Heh, must be nice bein' you."
   },
   {
    "id": "SC_S/92/112/38",
    "jp": "【京梧】{r}俳諧だか何だか知らねェが、{r}言葉遊びしかできねェ{l}青瓢箪{(}あおびょうたん{)}に、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I dunno what haiku is or whatever,{r}but a pasty weakling who can only{w}{c}【Kyogo】{r}play with words{w}{c}",
+   "tl": "I dunno what haiku is or whatever, but a pasty weakling who can only play with words"
   },
   {
    "id": "SC_S/92/112/39",
    "jp": "【京梧】{r}俺たちの事を{r}とやかくいわれる筋合いはねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}has got no business runnin' his{r}mouth about us.{w}{c}",
+   "tl": "has got no business runnin' his mouth about us."
   },
   {
    "id": "SC_S/92/112/40",
@@ -3901,22 +3929,26 @@
   {
    "id": "SC_S/92/112/41",
    "jp": "【梅月】{r}戦乱の世に乗じて、さも剣の腕だけが{r}人の価値であるかのようにうそぶく。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Riding the tide of war, you boast as{r}if skill with a sword were the only{w}{c}【Baigetsu】{r}measure of a man.{w}{c}",
+   "tl": "Riding the tide of war, you boast as if skill with a sword were the only measure of a man."
   },
   {
    "id": "SC_S/92/112/42",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}まあ・・・、{r}僕には所詮、関係のない話だがね。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Well... it has nothing to do with{r}me, in the end.{w}{c}",
+   "tl": "Well... it has nothing to do with me, in the end."
   },
   {
    "id": "SC_S/92/112/43",
    "jp": "【梅月】{r}斬り合いが好きな者は好きな者同士、{r}いくらでも殺し合えばいいさ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Let those who love crossing blades{r}kill each other as much as they{w}{c}【Baigetsu】{r}like.{w}{c}",
+   "tl": "Let those who love crossing blades kill each other as much as they like."
   },
   {
    "id": "SC_S/92/112/44",
    "jp": "【梅月】{r}そうだろう？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Isn't that so?{w}{c}",
+   "tl": "Isn't that so?"
   },
   {
    "id": "SC_S/92/112/45",
@@ -3926,12 +3958,14 @@
   {
    "id": "SC_S/92/113/0",
    "jp": "【梅月】{r}愛の{l}詠{(}うた{)}は嫌いではないが・・・、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I do not dislike verses of love,{r}but...{w}{c}",
+   "tl": "I do not dislike verses of love, but..."
   },
   {
    "id": "SC_S/92/113/1",
    "jp": "【梅月】{r}初対面の君と、それについて{r}語り合う気にはなれないね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I am in no mood to discuss them with{r}someone I have only just met.{w}{c}",
+   "tl": "I am in no mood to discuss them with someone I have only just met."
   },
   {
    "id": "SC_S/92/113/2",
@@ -3941,12 +3975,14 @@
   {
    "id": "SC_S/92/114/0",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}君がそれをいうのかい？{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}You of all people say that?{w}{c}",
+   "tl": "You of all people say that?"
   },
   {
    "id": "SC_S/92/114/1",
    "jp": "【梅月】{r}無意味な同調は、{r}{l}侮辱{(}ぶじょく{)}以外の何物でもないね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Empty agreement is nothing short of{r}an insult.{w}{c}",
+   "tl": "Empty agreement is nothing short of an insult."
   },
   {
    "id": "SC_S/92/114/2",
@@ -3956,7 +3992,8 @@
   {
    "id": "SC_S/92/115/0",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}フッ、{r}心にもない事を。{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}Hmph, you don't mean a word of it.{w}{c}",
+   "tl": "Hmph, you don't mean a word of it."
   },
   {
    "id": "SC_S/92/115/1",
@@ -3966,12 +4003,14 @@
   {
    "id": "SC_S/92/116/0",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}君がそれをいうのかい？{w}{c}",
-   "en": ""
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}You of all people say that?{w}{c}",
+   "tl": "You of all people say that?"
   },
   {
    "id": "SC_S/92/116/1",
    "jp": "【梅月】{r}無意味な同調は、{r}{l}侮辱{(}ぶじょく{)}以外の何物でもないね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Empty agreement is nothing short of{r}an insult.{w}{c}",
+   "tl": "Empty agreement is nothing short of an insult."
   },
   {
    "id": "SC_S/92/116/2",
@@ -3981,12 +4020,14 @@
   {
    "id": "SC_S/92/117/0",
    "jp": "【梅月】{r}ああ、怒鳴らないでくれないか。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Ah, would you mind not shouting?{w}{c}",
+   "tl": "Ah, would you mind not shouting?"
   },
   {
    "id": "SC_S/92/117/1",
    "jp": "【梅月】{r}そんな声をあげなくても、{r}聞こえているよ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I can hear you without your raising{r}your voice so.{w}{c}",
+   "tl": "I can hear you without your raising your voice so."
   },
   {
    "id": "SC_S/92/117/2",
@@ -3996,7 +4037,8 @@
   {
    "id": "SC_S/92/118/0",
    "jp": "【梅月】{r}君に同情される覚えはないね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I have no reason to be pitied by{r}you.{w}{c}",
+   "tl": "I have no reason to be pitied by you."
   },
   {
    "id": "SC_S/92/118/1",
@@ -4006,7 +4048,8 @@
   {
    "id": "SC_S/92/119/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/119/1",
@@ -4016,12 +4059,14 @@
   {
    "id": "SC_S/92/120/0",
    "jp": "【梅月】{r}別に君が悩む事など何もない。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}There is nothing at all for you to{r}fret about.{w}{c}",
+   "tl": "There is nothing at all for you to fret about."
   },
   {
    "id": "SC_S/92/120/1",
    "jp": "【梅月】{r}僕たちは別の個人なのだから、{r}互いに好きに生きるだけさ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}We are separate people, so we each{r}simply live as we please.{w}{c}",
+   "tl": "We are separate people, so we each simply live as we please."
   },
   {
    "id": "SC_S/92/120/2",
@@ -4031,7 +4076,8 @@
   {
    "id": "SC_S/92/121/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/121/1",
@@ -4041,22 +4087,26 @@
   {
    "id": "SC_S/92/122/0",
    "jp": "【小鈴】{r}関係ないって、そんな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}\"Nothing to do with you\"? But...{w}{c}",
+   "tl": "\"Nothing to do with you\"? But..."
   },
   {
    "id": "SC_S/92/122/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}こんな奴に構うなよ、小鈴。どうせ{r}俺たちとは生きてる世界が違うんだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Don't bother with a guy like this,{r}Kosuzu. He lives in a different{w}{c}【Kyogo】{r}world from us anyway.{w}{c}",
+   "tl": "Don't bother with a guy like this, Kosuzu. He lives in a different world from us anyway."
   },
   {
    "id": "SC_S/92/122/2",
    "jp": "【京梧】{r}勝手にいわしときゃいいさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Just let him talk all he wants.{w}{c}",
+   "tl": "Just let him talk all he wants."
   },
   {
    "id": "SC_S/92/122/3",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/122/4",
@@ -4096,7 +4146,8 @@
   {
    "id": "SC_S/92/123/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}馬鹿ッ、{r}そんな事ある訳ねェだろッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Idiot, there's no way that's it!!{w}{c}",
+   "tl": "Idiot, there's no way that's it!!"
   },
   {
    "id": "SC_S/92/123/7",
@@ -4146,7 +4197,8 @@
   {
    "id": "SC_S/92/124/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}馬鹿ッ、{r}そんな事ある訳ねェだろッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Idiot, there's no way that's it!!{w}{c}",
+   "tl": "Idiot, there's no way that's it!!"
   },
   {
    "id": "SC_S/92/124/7",
@@ -4256,7 +4308,8 @@
   {
    "id": "SC_S/92/126/8",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/126/9",
@@ -4291,12 +4344,14 @@
   {
    "id": "SC_S/92/127/4",
    "jp": "【梅月】{r}君は―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}You are—{w}{c}",
+   "tl": "You are—"
   },
   {
    "id": "SC_S/92/127/5",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/127/6",
@@ -4342,7 +4397,8 @@
   {
    "id": "SC_S/92/128/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/128/1",
@@ -4372,7 +4428,8 @@
   {
    "id": "SC_S/92/131/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/131/1",
@@ -4432,7 +4489,8 @@
   {
    "id": "SC_S/92/136/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/136/1",
@@ -4859,7 +4917,8 @@
   {
    "id": "SC_S/92/150/11",
    "jp": "【小鈴】{r}わあッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Whoa!!{w}{c}",
+   "tl": "Whoa!!"
   },
   {
    "id": "SC_S/92/150/12",
@@ -5863,7 +5922,8 @@
   {
    "id": "SC_S/92/196/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/196/1",
@@ -5878,7 +5938,8 @@
   {
    "id": "SC_S/92/197/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/197/1",
@@ -5988,7 +6049,8 @@
   {
    "id": "SC_S/92/201/13",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/201/14",
@@ -6221,7 +6283,8 @@
   {
    "id": "SC_S/92/212/9",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/212/10",
@@ -6241,7 +6304,8 @@
   {
    "id": "SC_S/92/212/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01006}【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01006}【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/212/14",
@@ -6307,7 +6371,8 @@
   {
    "id": "SC_S/92/212/26",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/212/27",
@@ -6342,7 +6407,8 @@
   {
    "id": "SC_S/92/212/33",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/212/34",
@@ -6524,7 +6590,8 @@
   {
    "id": "SC_S/92/222/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/222/1",
@@ -6539,7 +6606,8 @@
   {
    "id": "SC_S/92/222/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/222/4",
@@ -6659,7 +6727,8 @@
   {
    "id": "SC_S/92/226/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}―――！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}—!?{w}{c}",
+   "tl": "—!?"
   },
   {
    "id": "SC_S/92/226/6",
@@ -6749,7 +6818,8 @@
   {
    "id": "SC_S/92/226/23",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/226/24",
@@ -6829,7 +6899,8 @@
   {
    "id": "SC_S/92/227/14",
    "jp": "{mo3}【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/227/15",
@@ -7095,7 +7166,8 @@
   {
    "id": "SC_S/92/237/16",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/237/17",
@@ -7205,7 +7277,8 @@
   {
    "id": "SC_S/92/241/0",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/241/1",
@@ -7240,7 +7313,8 @@
   {
    "id": "SC_S/92/243/3",
    "jp": "【梅月】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/92/243/4",
