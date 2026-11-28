@@ -776,4 +776,21 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 大きな声 | Loud Voice |
 | 異形のもの | Misshapen Thing |
 | {l}沖田{(}おきた{)}　{l}総司{(}そうじ{)} | Soji Okita |
+| 怯えた男の声 | Frightened Man's Voice |
+| 異装の男 | Oddly Dressed Man |
+| メイド・壱 | Maid 1 |
+| メイド・弐 | Maid 2 |
+| メイドたち | Maids |
+| 村の男 | Village Man |
+| 黄金の髪の女 | Golden-Haired Woman |
+| 偉丈夫の農夫 | Strapping Farmer |
+| 夜魔族の男 | Midian Man |
+| {l}異端審問官{(}いたんしんもんかん{)}・壱 | Inquisitor 1 |
+| 異端審問官・壱 | Inquisitor 1 |
+| 異端審問官・弐 | Inquisitor 2 |
+| 夜魔族の女 | Midian Woman |
+| 初老の執事 | Elderly Butler |
+| 青年の声 | Young Man's Voice |
+| ジェフの声 | Jeff's Voice |
+| 銃兵たち | Riflemen |
 
