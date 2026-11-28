@@ -725,4 +725,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 飄々とした男の声 | Easygoing Man's Voice |
 | 行商人風の男 | Peddler-Looking Man |
 | 上空から聞こえる声 | Voice from the Sky |
+| {l}鴉天狗{(}からすてんぐ{)}・壱 | Crow Tengu 1 |
+| 鴉天狗・弐 | Crow Tengu 2 |
+| 鴉天狗たち | Crow Tengu |
+| {l}浅黄色{(}あさぎいろ{)}の{l}羽織{(}はおり{)}の男・弐 | Man in a Pale Blue Haori 2 |
+| 地の底から響く声 | Voice from Deep Below |
+| 浪士風の男 | Ronin-Like Man |
+| 涼やかな男の声 | Cool-Looking Man's Voice |
 
