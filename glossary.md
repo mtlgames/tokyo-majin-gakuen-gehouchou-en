@@ -772,4 +772,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 幕臣・六 | Shogunate Retainer 6 |
 | 力強い女の声 | Strong Woman's Voice |
 | 大柄な女 | Big Woman |
+| 狼 | Wolf |
+| 大きな声 | Loud Voice |
+| 異形のもの | Misshapen Thing |
+| {l}沖田{(}おきた{)}　{l}総司{(}そうじ{)} | Soji Okita |
 

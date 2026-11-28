@@ -3420,7 +3420,8 @@
   {
    "id": "SC_S/221/130/12",
    "jp": "【九角】{r}今のお前は到底、{r}誇り高き{l}壬生狼{(}み　ぶ　ろ{)}とは思えぬが。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}As you are now, you hardly seem a{r}proud Wolf of Mibu.{w}{c}",
+   "tl": "As you are now, you hardly seem a proud Wolf of Mibu."
   },
   {
    "id": "SC_S/221/130/13",
@@ -3431,7 +3432,8 @@
   {
    "id": "SC_S/221/130/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【沖田　総司】{r}何故、新撰組隊士である私が{r}このようなところにいると思います？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【Soji Okita】{r}Why do you think a Shinsengumi{r}swordsman like me would be in a{w}{c}【Soji Okita】{r}place like this?{w}{c}",
+   "tl": "Why do you think a Shinsengumi swordsman like me would be in a place like this?"
   },
   {
    "id": "SC_S/221/130/15",
@@ -3442,27 +3444,32 @@
   {
    "id": "SC_S/221/130/16",
    "jp": "【沖田　総司】{r}《力》をね、貰ったんですよ。{r}病にも、掟にも縛られる事なく、{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}I was given power, you see. Power{r}free of the bonds of sickness and of{w}{c}【Soji Okita】{r}law,{w}{c}",
+   "tl": "I was given power, you see. Power free of the bonds of sickness and of law,"
   },
   {
    "id": "SC_S/221/130/17",
    "jp": "【沖田　総司】{r}私が私の目的の為に、自在に動き回る{r}事のできる《力》をね・・・。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}power that lets me move as I please,{r}for my own purpose...{w}{c}",
+   "tl": "power that lets me move as I please, for my own purpose..."
   },
   {
    "id": "SC_S/221/130/18",
    "jp": "【沖田　総司】{r}そのお陰で、忌まわしい結界に{r}{l}隠蔽{(}いんぺい{)}された鬼の{l}棲家{(}すみか{)}にも、{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}Thanks to it, even the oni's lair,{r}hidden behind that loathsome{w}{c}【Soji Okita】{r}barrier,{w}{c}",
+   "tl": "Thanks to it, even the oni's lair, hidden behind that loathsome barrier,"
   },
   {
    "id": "SC_S/221/130/19",
    "jp": "【沖田　総司】{r}こうして容易く{r}入り込む事ができたという訳です。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}was this easy for me to enter. That{r}is all there is to it.{w}{c}",
+   "tl": "was this easy for me to enter. That is all there is to it."
   },
   {
    "id": "SC_S/221/130/20",
    "jp": "【風祭】{r}力を貰った・・・？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Given power...?{w}{c}",
+   "tl": "Given power...?"
   },
   {
    "id": "SC_S/221/130/21",
@@ -3473,7 +3480,8 @@
   {
    "id": "SC_S/221/130/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}力など・・・誰かに与えてもらう{r}ものではないはずだろう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Power isn't something another person{r}hands you. It shouldn't be.{w}{c}",
+   "tl": "Power isn't something another person hands you. It shouldn't be."
   },
   {
    "id": "SC_S/221/130/23",
@@ -3484,37 +3492,44 @@
   {
    "id": "SC_S/221/130/24",
    "jp": "【九桐】{r}やはりその病のせいなのか、沖田。{r}お前ほどの剣士が―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Is it the sickness after all, Okita?{r}A swordsman of your caliber—{w}{c}",
+   "tl": "Is it the sickness after all, Okita? A swordsman of your caliber—"
   },
   {
    "id": "SC_S/221/130/25",
    "jp": "【九桐】{r}そんな事もわからなくなるほど{r}弱っていたというのかッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}were you so weakened that you can no{r}longer see even that...?{w}{c}",
+   "tl": "were you so weakened that you can no longer see even that...?"
   },
   {
    "id": "SC_S/221/130/26",
    "jp": "{mo2}{sbr0}{se089}【沖田　総司】{r}何といわれようと構いませんよ。{w}{c}",
-   "en": ""
+   "en": "{mo2}{sbr0}{se089}【Soji Okita】{r}Say what you will. It does not{r}matter to me.{w}{c}",
+   "tl": "Say what you will. It does not matter to me."
   },
   {
    "id": "SC_S/221/130/27",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{sbi0}{bk0}{ef13s3cn}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【沖田　総司】{r}私は新たな《力》を手に入れた。{r}今はもう、{l}煩{(}わずら{)}わしい{l}あ{(}・{)}{l}の{(}・{)}咳もない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{sbi0}{bk0}{ef13s3cn}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【Soji Okita】{r}I have obtained a new power. That{r}wretched cough is gone now.{w}{c}",
+   "tl": "I have obtained a new power. That wretched cough is gone now."
   },
   {
    "id": "SC_S/221/130/28",
    "jp": "【沖田　総司】{r}あの病に弱りきった、{r}忌々しい体から抜け出した私の魂は、{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}My soul has left that hateful body,{r}so worn down by sickness,{w}{c}",
+   "tl": "My soul has left that hateful body, so worn down by sickness,"
   },
   {
    "id": "SC_S/221/130/29",
    "jp": "【沖田　総司】{r}何にも縛られる事はない・・・。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}and now nothing binds it at all...{w}{c}",
+   "tl": "and now nothing binds it at all..."
   },
   {
    "id": "SC_S/221/130/30",
    "jp": "【沖田　総司】{r}これでもう、私とあの男を{r}{l}隔{(}へだ{)}てるものは何も無い―――。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}Now nothing stands between that man{r}and me any longer—{w}{c}",
+   "tl": "Now nothing stands between that man and me any longer—"
   },
   {
    "id": "SC_S/221/130/31",
@@ -3575,32 +3590,38 @@
   {
    "id": "SC_S/221/140/0",
    "jp": "【沖田　総司】{r}私の目的のためには、貴方たちに{r}死んでもらわねばなりません。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}For my purpose, I must ask all of{r}you to die.{w}{c}",
+   "tl": "For my purpose, I must ask all of you to die."
   },
   {
    "id": "SC_S/221/140/1",
    "jp": "【沖田　総司】{r}私が、{r}より高みへと近づくために―――。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}So that I may come closer to greater{r}heights—{w}{c}",
+   "tl": "So that I may come closer to greater heights—"
   },
   {
    "id": "SC_S/221/140/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}力のみを追い求めるか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}You seek only power...{w}{c}",
+   "tl": "You seek only power..."
   },
   {
    "id": "SC_S/221/140/3",
    "jp": "【九桐】{r}その先には決して、お前の望むような{r}ものは決して待ってはいないぞ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What lies at the end of that road is{r}never what you hope for. Never.{w}{c}",
+   "tl": "What lies at the end of that road is never what you hope for. Never."
   },
   {
    "id": "SC_S/221/140/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【沖田　総司】{r}それは・・・私自身の目で{r}確かめる事にしましょう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【Soji Okita】{r}That... I shall see for myself, with{r}my own eyes.{w}{c}",
+   "tl": "That... I shall see for myself, with my own eyes."
   },
   {
    "id": "SC_S/221/140/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【沖田　総司】{r}貴方たちを斃した後でね―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Soji Okita】{r}After I have struck you all down—{w}{c}",
+   "tl": "After I have struck you all down—"
   },
   {
    "id": "SC_S/221/140/6",
@@ -3610,7 +3631,8 @@
   {
    "id": "SC_S/221/141/0",
    "jp": "{sbi0}{bk3}{w20}【男の声】{r}待て―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{w20}【Man's Voice】{r}Wait—{w}{c}",
+   "tl": "Wait—"
   },
   {
    "id": "SC_S/221/141/1",
@@ -3621,37 +3643,44 @@
   {
    "id": "SC_S/221/141/2",
    "jp": "{w20}{sbo0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30370}【壬生】{r}狼は狼でも、この殺気―――、{r}山に住まう獣の氣だけではあるまい。{w}{c}",
-   "en": ""
+   "en": "{w20}{sbo0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30370}【Mibu】{r}A wolf, yes, but this bloodlust— it{r}is not only the ki of a mountain{w}{c}【Mibu】{r}beast.{w}{c}",
+   "tl": "A wolf, yes, but this bloodlust— it is not only the ki of a mountain beast."
   },
   {
    "id": "SC_S/221/141/3",
    "jp": "【九角】{r}壬生・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Mibu...{w}{c}",
+   "tl": "Mibu..."
   },
   {
    "id": "SC_S/221/141/4",
    "jp": "【桔梗】{r}あんた・・・、{r}こんなとこで、どうしたんだい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You... What are you doing in a place{r}like this?{w}{c}",
+   "tl": "You... What are you doing in a place like this?"
   },
   {
    "id": "SC_S/221/141/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}鍛錬の途中でよく知った氣を{r}感じたような気がしたのでな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}In the midst of my training, I{r}thought I sensed a ki I knew well.{w}{c}",
+   "tl": "In the midst of my training, I thought I sensed a ki I knew well."
   },
   {
    "id": "SC_S/221/141/6",
    "jp": "【壬生】{r}ここにあるはずのない―――、{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}One that should not be here—{w}{c}",
+   "tl": "One that should not be here—"
   },
   {
    "id": "SC_S/221/141/7",
    "jp": "【壬生】{r}俺の知る頃とはずいぶんと、{r}性質を変えてしまった氣を、な・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}A ki whose nature has changed{r}greatly since the days I knew it...{w}{c}",
+   "tl": "A ki whose nature has changed greatly since the days I knew it..."
   },
   {
    "id": "SC_S/221/141/8",
    "jp": "{mo3}{xa30588}【涼やかな男の声】{r}{l}流石{(}さすが{)}は{l}新撰組{(}しんせんぐみ{)}最強といわれた男。{r}気づいていましたか・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{xa30588}【Cool-Looking Man's Voice】{r}As expected of the man called the{r}Shinsengumi's strongest. So you{w}{c}【Cool-Looking Man's Voice】{r}noticed...{w}{c}",
+   "tl": "As expected of the man called the Shinsengumi's strongest. So you noticed..."
   },
   {
    "id": "SC_S/221/141/9",
@@ -3662,27 +3691,32 @@
   {
    "id": "SC_S/221/141/10",
    "jp": "【九桐】{r}お前は―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You are—{w}{c}",
+   "tl": "You are—"
   },
   {
    "id": "SC_S/221/141/11",
    "jp": "{mi0}{mu30}{xa30589}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【涼やかな男】{r}久しぶりですね、壬生さん。{r}ずいぶんと、捜しましたよ。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu30}{xa30589}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【Cool-Looking Man】{r}It has been a long time, Mibu-san. I{r}searched for you a great while.{w}{c}",
+   "tl": "It has been a long time, Mibu-san. I searched for you a great while."
   },
   {
    "id": "SC_S/221/141/12",
    "jp": "【壬生】{r}{l}総司{(}そうじ{)}・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Soji...{w}{c}",
+   "tl": "Soji..."
   },
   {
    "id": "SC_S/221/141/13",
    "jp": "【風祭】{r}総司って・・・、{r}新撰組の沖田　総司か！？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Soji...? You mean Soji Okita of the{r}Shinsengumi!?{w}{c}",
+   "tl": "Soji...? You mean Soji Okita of the Shinsengumi!?"
   },
   {
    "id": "SC_S/221/141/14",
    "jp": "【風祭】{r}何でそんな奴が、{r}こんなとこにいんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What's a guy like that doin' out{r}here!?{w}{c}",
+   "tl": "What's a guy like that doin' out here!?"
   },
   {
    "id": "SC_S/221/141/15",
@@ -3693,7 +3727,8 @@
   {
    "id": "SC_S/221/141/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}俺を追ってきたのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Did you follow me here?{w}{c}",
+   "tl": "Did you follow me here?"
   },
   {
    "id": "SC_S/221/141/17",
@@ -3704,22 +3739,26 @@
   {
    "id": "SC_S/221/141/18",
    "jp": "【壬生】{r}何の為に―――？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}For what purpose—?{w}{c}",
+   "tl": "For what purpose—?"
   },
   {
    "id": "SC_S/221/141/19",
    "jp": "【沖田　総司】{r}貴方と―――闘うために。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}To fight—you.{w}{c}",
+   "tl": "To fight—you."
   },
   {
    "id": "SC_S/221/141/20",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}闘う―――？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}Fight—?{w}{c}",
+   "tl": "Fight—?"
   },
   {
    "id": "SC_S/221/141/21",
    "jp": "【壬生】{r}お前は、{l}局中法度{(}きょくちゅうはっと{)}に従い{r}俺を処断しにきた訳ではないのか？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Did you not come to cut me down, as{r}the Articles of the Corps demand?{w}{c}",
+   "tl": "Did you not come to cut me down, as the Articles of the Corps demand?"
   },
   {
    "id": "SC_S/221/141/22",
@@ -3730,7 +3769,8 @@
   {
    "id": "SC_S/221/141/23",
    "jp": "【壬生】{r}総司・・・{l}土方{(}ひじかた{)}や{l}近藤{(}こんどう{)}が今のお前を{r}見たら、何というだろうな。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Soji... What would Hijikata or Kondo{r}say if they could see you now?{w}{c}",
+   "tl": "Soji... What would Hijikata or Kondo say if they could see you now?"
   },
   {
    "id": "SC_S/221/141/24",
@@ -3741,12 +3781,14 @@
   {
    "id": "SC_S/221/141/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}{l}退{(}ひ{)}け、総司。{r}俺はお前を―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}Stand down, Soji. I have no wish—{w}{c}",
+   "tl": "Stand down, Soji. I have no wish—"
   },
   {
    "id": "SC_S/221/141/26",
    "jp": "【壬生】{r}―――斬りたくはない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}—to cut you down.{w}{c}",
+   "tl": "—to cut you down."
   },
   {
    "id": "SC_S/221/141/27",
@@ -3757,52 +3799,62 @@
   {
    "id": "SC_S/221/141/28",
    "jp": "{mo3}【沖田　総司】{r}・・・ふふふッ。{r}あーっはっはっはっはっ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}【Soji Okita】{r}...Heh heh heh. Aaah ha ha ha ha{r}ha!!{w}{c}",
+   "tl": "...Heh heh heh. Aaah ha ha ha ha ha!!"
   },
   {
    "id": "SC_S/221/141/29",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}総司・・・？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}Soji...?{w}{c}",
+   "tl": "Soji...?"
   },
   {
    "id": "SC_S/221/141/30",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{ef13s3cn}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【沖田　総司】{r}いつまでそうして私を{r}見下ろしているつもりなんです？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{ef13s3cn}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【Soji Okita】{r}How long do you intend to go on{r}looking down on me like that?{w}{c}",
+   "tl": "How long do you intend to go on looking down on me like that?"
   },
   {
    "id": "SC_S/221/141/31",
    "jp": "【沖田　総司】{r}私は新たな《力》を手に入れたのです。{r}今はもう、{l}煩{(}わずら{)}わしい{l}あ{(}・{)}{l}の{(}・{)}咳もない。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}I have obtained a new power. That{r}wretched cough is gone now.{w}{c}",
+   "tl": "I have obtained a new power. That wretched cough is gone now."
   },
   {
    "id": "SC_S/221/141/32",
    "jp": "【沖田　総司】{r}そう―――鬼道衆という、{r}幕敵を斃す代わりに、{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}Yes— in exchange for striking down{r}the Kido Clan, enemies of the{w}{c}【Soji Okita】{r}shogunate,{w}{c}",
+   "tl": "Yes— in exchange for striking down the Kido Clan, enemies of the shogunate,"
   },
   {
    "id": "SC_S/221/141/33",
    "jp": "【沖田　総司】{r}あなたと闘うための力をね―――。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}I was given the power to fight you—{w}{c}",
+   "tl": "I was given the power to fight you—"
   },
   {
    "id": "SC_S/221/141/34",
    "jp": "【九角】{r}名実ともに、徳川の{l}狗{(}いぬ{)}と{r}成り下がったか、沖田・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}So you have sunk to a Tokugawa dog{r}in name and in deed, Okita...{w}{c}",
+   "tl": "So you have sunk to a Tokugawa dog in name and in deed, Okita..."
   },
   {
    "id": "SC_S/221/141/35",
    "jp": "【沖田　総司】{r}そう解釈して頂いて構いません。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}You may take it that way if you{r}like.{w}{c}",
+   "tl": "You may take it that way if you like."
   },
   {
    "id": "SC_S/221/141/36",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}総司、お前は・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}Soji, did you...{w}{c}",
+   "tl": "Soji, did you..."
   },
   {
    "id": "SC_S/221/141/37",
    "jp": "【壬生】{r}幕府との取引によって{r}力を得たというのか？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Did you gain this power through a{r}bargain with the shogunate?{w}{c}",
+   "tl": "Did you gain this power through a bargain with the shogunate?"
   },
   {
    "id": "SC_S/221/141/38",
@@ -3813,27 +3865,32 @@
   {
    "id": "SC_S/221/141/39",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}誰かにそんなものを与えてもらわねば{r}ならぬほど、お前は弱っていたのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}Were you so weakened that you needed{r}someone to hand you such a thing?{w}{c}",
+   "tl": "Were you so weakened that you needed someone to hand you such a thing?"
   },
   {
    "id": "SC_S/221/141/40",
    "jp": "【壬生】{r}お前ほどの男が、何故・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}A man like you... Why...?{w}{c}",
+   "tl": "A man like you... Why...?"
   },
   {
    "id": "SC_S/221/141/41",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【沖田　総司】{r}貴方にはわからないでしょう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【Soji Okita】{r}You would not understand.{w}{c}",
+   "tl": "You would not understand."
   },
   {
    "id": "SC_S/221/141/42",
    "jp": "【沖田　総司】{r}日に日に、{l}病{(}やまい{)}に{l}蝕{(}むしば{)}まれ、{r}思うように動かせなくなっていく体で、{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}Day after day, my body was eaten{r}away by sickness, and would not move{w}{c}【Soji Okita】{r}as I wished.{w}{c}",
+   "tl": "Day after day, my body was eaten away by sickness, and would not move as I wished."
   },
   {
    "id": "SC_S/221/141/43",
    "jp": "【沖田　総司】{r}私がどれほどの{l}焦燥{(}しょうそう{)}に耐えてきたか。{r}貴方には・・・わからない。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}You cannot know how I endured that{r}torment of frustration... You could{w}{c}【Soji Okita】{r}not.{w}{c}",
+   "tl": "You cannot know how I endured that torment of frustration... You could not."
   },
   {
    "id": "SC_S/221/141/44",
@@ -3844,17 +3901,20 @@
   {
    "id": "SC_S/221/141/45",
    "jp": "【沖田　総司】{r}私はただ、今この時のためだけに{r}多くのものを捨ててきた。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}I have cast away so much, only for{r}the sake of this very moment.{w}{c}",
+   "tl": "I have cast away so much, only for the sake of this very moment."
   },
   {
    "id": "SC_S/221/141/46",
    "jp": "【沖田　総司】{r}最強の狼、壬生　霜葉・・・。{r}貴方と―――闘うために。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}The strongest wolf, Soha Mibu... To{r}fight—you.{w}{c}",
+   "tl": "The strongest wolf, Soha Mibu... To fight—you."
   },
   {
    "id": "SC_S/221/141/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}それが・・・、{r}お前の理由か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}So that is... your reason...{w}{c}",
+   "tl": "So that is... your reason..."
   },
   {
    "id": "SC_S/221/141/48",
@@ -3865,17 +3925,20 @@
   {
    "id": "SC_S/221/141/49",
    "jp": "【壬生】{r}ならば俺も全力を持って{r}それに応えねばなるまい。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Then I, too, must answer it with all{r}my strength.{w}{c}",
+   "tl": "Then I, too, must answer it with all my strength."
   },
   {
    "id": "SC_S/221/141/50",
    "jp": "【壬生】{r}お前たちは手を出すな。{r}この場は俺に任せて、{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}None of you are to interfere. Leave{r}this place to me,{w}{c}",
+   "tl": "None of you are to interfere. Leave this place to me,"
   },
   {
    "id": "SC_S/221/141/51",
    "jp": "【壬生】{r}お前たちは―――行け。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}and go— all of you.{w}{c}",
+   "tl": "and go— all of you."
   },
   {
    "id": "SC_S/221/141/52",
@@ -3891,7 +3954,8 @@
   {
    "id": "SC_S/221/142/1",
    "jp": "【壬生】{r}これは俺と奴の問題だ。{r}お前たちに迷惑をかけたくはない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}This is between him and me. I do not{r}wish to trouble you with it.{w}{c}",
+   "tl": "This is between him and me. I do not wish to trouble you with it."
   },
   {
    "id": "SC_S/221/142/2",
@@ -3901,7 +3965,8 @@
   {
    "id": "SC_S/221/143/0",
    "jp": "【壬生】{r}あァ、それでいい。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Aye, that is well.{w}{c}",
+   "tl": "Aye, that is well."
   },
   {
    "id": "SC_S/221/143/1",
@@ -3911,7 +3976,8 @@
   {
    "id": "SC_S/221/144/0",
    "jp": "【壬生】{r}あァ、それでいい。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Aye, that is well.{w}{c}",
+   "tl": "Aye, that is well."
   },
   {
    "id": "SC_S/221/144/1",
@@ -3927,7 +3993,8 @@
   {
    "id": "SC_S/221/145/1",
    "jp": "【壬生】{r}これは俺と奴の問題だ。{r}お前たちに迷惑をかけたくはない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}This is between him and me. I do not{r}wish to trouble you with it.{w}{c}",
+   "tl": "This is between him and me. I do not wish to trouble you with it."
   },
   {
    "id": "SC_S/221/145/2",
@@ -3937,12 +4004,14 @@
   {
    "id": "SC_S/221/146/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}{pr24}―――、{r}お前がここで闘う事に何の利がある？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}{pr24}— What do you stand to{r}gain by fighting here?{w}{c}",
+   "tl": "{pr24}— What do you stand to gain by fighting here?"
   },
   {
    "id": "SC_S/221/146/1",
    "jp": "【壬生】{r}元はといえば、俺の蒔いた種も同然。{r}奴を止めるのは―――俺の仕事だ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}I sowed the seed of this myself, in{r}a sense. Stopping him is my task.{w}{c}",
+   "tl": "I sowed the seed of this myself, in a sense. Stopping him is my task."
   },
   {
    "id": "SC_S/221/146/2",
@@ -3952,12 +4021,14 @@
   {
    "id": "SC_S/221/147/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}{pr24}・・・。{r}お前がここで闘う事に何の利がある？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}{pr24}... What do you stand to{r}gain by fighting here?{w}{c}",
+   "tl": "{pr24}... What do you stand to gain by fighting here?"
   },
   {
    "id": "SC_S/221/147/1",
    "jp": "【壬生】{r}元はといえば、俺の蒔いた種も同然。{r}お前に・・・迷惑をかける気はない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}I sowed the seed of this myself, in{r}a sense. I have no wish to trouble{w}{c}【Mibu】{r}you.{w}{c}",
+   "tl": "I sowed the seed of this myself, in a sense. I have no wish to trouble you."
   },
   {
    "id": "SC_S/221/147/2",
@@ -3967,12 +4038,14 @@
   {
    "id": "SC_S/221/148/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}{pr24}―――、{r}お前がここで闘う事に何の利がある？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}{pr24}— What do you stand to{r}gain by fighting here?{w}{c}",
+   "tl": "{pr24}— What do you stand to gain by fighting here?"
   },
   {
    "id": "SC_S/221/148/1",
    "jp": "【壬生】{r}元はといえば、俺の蒔いた種も同然。{r}奴を止めるのは―――俺の仕事だ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}I sowed the seed of this myself, in{r}a sense. Stopping him is my task.{w}{c}",
+   "tl": "I sowed the seed of this myself, in a sense. Stopping him is my task."
   },
   {
    "id": "SC_S/221/148/2",
@@ -3982,7 +4055,8 @@
   {
    "id": "SC_S/221/149/0",
    "jp": "【壬生】{r}気にすることはない。{r}これは俺と奴の勝負だ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Think nothing of it. This is a duel{r}between him and me.{w}{c}",
+   "tl": "Think nothing of it. This is a duel between him and me."
   },
   {
    "id": "SC_S/221/149/1",
@@ -3992,7 +4066,8 @@
   {
    "id": "SC_S/221/150/0",
    "jp": "【壬生】{r}・・・早く行け。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}...Go, quickly.{w}{c}",
+   "tl": "...Go, quickly."
   },
   {
    "id": "SC_S/221/150/1",
@@ -4002,7 +4077,8 @@
   {
    "id": "SC_S/221/151/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}壬生、お前の事情はわかったが、{r}俺たちにも退けぬ理由がある。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Mibu, I understand your situation,{r}but we too have reasons we cannot{w}{c}【Kozunu】{r}back down.{w}{c}",
+   "tl": "Mibu, I understand your situation, but we too have reasons we cannot back down."
   },
   {
    "id": "SC_S/221/151/1",
@@ -4013,27 +4089,32 @@
   {
    "id": "SC_S/221/151/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【九角】{r}奴の凄まじい陰氣のせいで、{r}双羅山の結界がひどく弱まっている。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}His terrible dark ki has badly{r}weakened the barrier on Mount{w}{c}【Kozunu】{r}Futara.{w}{c}",
+   "tl": "His terrible dark ki has badly weakened the barrier on Mount Futara."
   },
   {
    "id": "SC_S/221/151/3",
    "jp": "【九角】{r}ましてや、{r}このまま山を下れば村まではすぐだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}And if he goes down the mountain{r}from here, the village is close by.{w}{c}",
+   "tl": "And if he goes down the mountain from here, the village is close by."
   },
   {
    "id": "SC_S/221/151/4",
    "jp": "【九角】{r}お前を信頼していない訳ではないが、{r}ここで確実に奴を止めねばならぬ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It's not that I don't trust you, but{r}we must stop him here, without fail.{w}{c}",
+   "tl": "It's not that I don't trust you, but we must stop him here, without fail."
   },
   {
    "id": "SC_S/221/151/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}せっかくの{l}死合{(}し　あ{)}いに水を差す{r}など無粋極まりないとは思うがね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}I know it's the height of bad taste{r}to interfere in a duel to the{w}{c}【Kudo】{r}death...{w}{c}",
+   "tl": "I know it's the height of bad taste to interfere in a duel to the death..."
   },
   {
    "id": "SC_S/221/151/6",
    "jp": "【九桐】{r}あの男の力は最早・・・、{r}人の力から外れている。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But that man's strength is no{r}longer... the strength of a human{w}{c}【Kudo】{r}being.{w}{c}",
+   "tl": "But that man's strength is no longer... the strength of a human being."
   },
   {
    "id": "SC_S/221/151/7",
@@ -4044,17 +4125,20 @@
   {
    "id": "SC_S/221/151/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【沖田　総司】{r}私は一向に構いませんよ。{r}どのみち、貴方たちにも死んでもらう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04702}【Soji Okita】{r}I do not mind in the least. Either{r}way, all of you must die as well.{w}{c}",
+   "tl": "I do not mind in the least. Either way, all of you must die as well."
   },
   {
    "id": "SC_S/221/151/9",
    "jp": "【沖田　総司】{r}それが―――条件でしたから。{w}{c}",
-   "en": ""
+   "en": "【Soji Okita】{r}That was—the condition.{w}{c}",
+   "tl": "That was—the condition."
   },
   {
    "id": "SC_S/221/151/10",
    "jp": "【九角】{r}条件・・・？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Condition...?{w}{c}",
+   "tl": "Condition...?"
   },
   {
    "id": "SC_S/221/151/11",
@@ -4065,17 +4149,20 @@
   {
    "id": "SC_S/221/151/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}総司―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}Soji—{w}{c}",
+   "tl": "Soji—"
   },
   {
    "id": "SC_S/221/151/13",
    "jp": "【壬生】{r}力のみを追い求めるその先には、決して{r}お前の望むようなものは待っていない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}At the end of a road that seeks only{r}power, what you hope for never{w}{c}【Mibu】{r}waits.{w}{c}",
+   "tl": "At the end of a road that seeks only power, what you hope for never waits."
   },
   {
    "id": "SC_S/221/151/14",
    "jp": "【壬生】{r}お前とてそれは、{r}わかっているはずだろう？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Surely even you know that?{w}{c}",
+   "tl": "Surely even you know that?"
   },
   {
    "id": "SC_S/221/151/15",
@@ -4086,12 +4173,14 @@
   {
    "id": "SC_S/221/151/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【沖田　総司】{r}それは・・・私自身の目で{r}確かめる事にしますよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch04700}【Soji Okita】{r}That... I shall see for myself, with{r}my own eyes.{w}{c}",
+   "tl": "That... I shall see for myself, with my own eyes."
   },
   {
    "id": "SC_S/221/151/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【沖田　総司】{r}貴方を斃した後でね―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Soji Okita】{r}After I have struck you down—{w}{c}",
+   "tl": "After I have struck you down—"
   },
   {
    "id": "SC_S/221/151/18",
