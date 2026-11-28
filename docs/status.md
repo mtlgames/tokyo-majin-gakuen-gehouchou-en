@@ -2,10 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ap: b199-b207 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+- **Phase:** 6. Translate in progress (session ap: b199-b209 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193
-  done). Progress: `python -X utf8 tools/batches.py progress` (~40.5k / 109.9k units, 0 problems).
-- **Next (session aq):** `split --only SC_S/201/`, then 202, 203, 211 ... (`ls script/scenes/SC_S`).
+  done, 201 part). Progress: `python -X utf8 tools/batches.py progress` (~40.8k / 109.9k units, 0 problems).
+- **Next (session aq):** b210-b212 are split and unstarted (rest of SC_S/201: Kyoka's broadsheet, Hanazono Inari,
+  Koishikawa clinic); then `split --only SC_S/202/`, 203, 211 ... (`ls script/scenes/SC_S`).
+  SC_S/201 so far: Tenkai orders Misato captured (Bodhisattva Eye reads ki channels, breaks Tenkai's Edo spell);
+  Naito-Shinjuku, party split (Kikyo + hero to the teahouse, "Teahouse—11 a.m.", caption "Kozunu Manor—9 a.m."; Kudo +
+  Kazamatsuri to Koishikawa); Shop Owner says Ohana went to Hanazono Inari with a girlfriend (= Misato); Kikyo passes
+  the hero off as smitten with Misato; Mikuriya and Yosuke (Flippant Man plate, "Kikyo-san's man of destiny") ask about
+  the Great Cosmos Squad (noble thieves, "Nezumi Kozo Jirokichi of the Keio era"); Kyoka (Brash Voice) sells Tales of
+  Wonder, Kudo avoids asking her about Misato. Lesser ninjas (下忍) report to the clan.
   Session ap story (Kido route, Kyoto): SC_S/191 end: Fufusai in the ship's hold (Grinning Man plate; "my Oni friends",
   "The sword is the man..." quote, Japan as an innocent maiden in the cradle of seclusion, a new age, "Good-bye" quoted),
   the cargo = living armor. SC_S/192: Kudo spares the Crow Tengu (鴉天狗/烏天狗, plates Crow Tengu 1/2, Crow Tengu);

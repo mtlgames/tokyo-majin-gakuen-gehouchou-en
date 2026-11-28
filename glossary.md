@@ -732,4 +732,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 地の底から響く声 | Voice from Deep Below |
 | 浪士風の男 | Ronin-Like Man |
 | 涼やかな男の声 | Cool-Looking Man's Voice |
+| 客の男 | Customer |
+| 軽そうな男 | Flippant Man |
+| 威勢のいい声 | Brash Voice |
 
