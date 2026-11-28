@@ -2,10 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 25 problems
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 18 problems
   (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
-  2026-11-28 session k `build.py --marker --fill` (tags current); session l regenerated sched* / eq_test / shop* /
-  shikigami / reijou / kawaraban / hub states on it (reijou_battle FAILED regen this time: timing, rerun alone).
+  2026-11-28 session k `build.py --marker --fill` (tags current; session m changed only JSON kinds/ids of
+  REI_ENEM/BATTLE `噛みつく`, no rebuild needed for measuring). reijou_battle regen needs `--frames 18000`.
+- **Session 2026-11-28 m (play session `work/play/rb` from `reijou_battle`):**
+  - **item.ruby:** all-hiragana 28-byte fields of SIKI.MTP / OMIT_SK / HEN_DAT = shikigami furigana bar
+    (`tools/groups.py` RUBY_FILES), measured on siki_record.png. item.28 passes.
+  - **Extractor fix:** MSCD strings whose lead kanji the font scan lacks (`噛みつく`: 噛 not in textscan.FONT) were
+    cut to a 6-byte field `みつく` (battle.6 / rei_enem.6, 143 strings). `extract.sites` now grows a site back to a
+    matching `08 00 slot len` header over table chars. Only BATTLE/REI_ENEM JSON changed (no noise marks there).
+  - Odd-width fields from a stray ASCII space (COMP `貴人 ` max 13, `を少し回復させる。 ` 19) fold into the
+    family's width+1 group (groups.py). 2 SIKI.MTP binary runs (@6F90, @98E4) marked `noise`.
+  - **Battle controls learned:** turn start = free cursor (d-pad hold `down*20` etc. moves it; 6-frame taps often
+    ignored). Cursor on an enemy shows its name in the panel; circle on it -> plaques, 4th = its status screen
+    (L2/R2 tabs; skill tab empty for crows). Circle on an empty tile = system menu (戦術指南..全行動終了);
+    全行動終了 -> confirm defaults to いいえ: `circle*12`, `left*12`, `circle*12` -> enemy turn (enemy attack name
+    popup at top). On the unit: plaques 移動 / 技 / ..; 技 needs a pause before circle (`l1*1 circle*4`), then
+    skill list (stat_scr name + reading), circle, target, circle -> skill popup, crow dies, item-drop box.
+  - Measured: rei_enem.mscd (panel / status / attack popup), stat_scr.mscd (技 list + popup); item drop box =
+    item.28 at 22 letters (`docs/boxes/item_drop.png`).
 - **Session 2026-11-28 l:**
   - **D13 dead files:** Y_HEN, COMPOSE, EQUIP, SHOP_OT (DATY/SHOP), both E_ALL.MTP, WIN_WORD, both Y_WAZA: no code
     names them, `trace_loads.lua` never reads them (runs `work/qa/tl/<entry>/log.txt`, script `work/tl_run.sh
@@ -247,11 +263,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 25 (session l): item.28 readings split (above); skill.6/.28/.misc (EQUIP2 = 編成 battle-prep
-     screen, reach via a story battle's prep grid) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path);
-     stat_scr / siki_scr / rei_enem.* / battle.6 / efcslg (battle: reijou_battle state, 4th plaque, enemy cursor);
-     comp.* (式神創成 with a recorded shikigami); plan_dat.* (寄り道設定 on 編成), quote.36 (WINNER.MTP, battle
-     win quote); item.misc (2 SIKI.MTP); advsys.*, ov_talk.exe, ov_disc.exe (lid).
+  000. Remaining 18 (session m): skill.6/.28/.misc (EQUIP2 = 編成 battle-prep screen, reach via a story battle's
+     prep grid) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path); siki_scr / efcslg (battle with a
+     shikigami / a party member's special skill: cut-in lines); quote.36 (WINNER.MTP win quote: finish the
+     reijou battle from `work/play/rb` step 33, 3 dogs + 2 crows left, or poke enemy HP); comp.* (式神創成 with a
+     recorded shikigami); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe, ov_disc.exe (lid).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the

@@ -93,7 +93,10 @@ def rows():
     for e in data:
         fam = family(e["id"])
         if e["kind"] == "field":  # a width shared by 20+ fields is one box (a column); rarer widths share .misc
-            group = f"{fam}.{e['max']}" if width[fam, e["max"]] >= 20 else f"{fam}.misc"
+            mx = e["max"]
+            if width[fam, mx] < 20 and width[fam, mx + 1] >= 20:  # a stray ASCII space made the run odd (COMP 貴人 )
+                mx += 1
+            group = f"{fam}.{mx}" if width[fam, mx] >= 20 else f"{fam}.misc"
             if e["max"] == 28 and e["id"].startswith(RUBY_FILES) and HIRAGANA.match(e["jp"].rstrip("　")):
                 group = f"{fam}.ruby"
         elif fam in EXE_SPLIT:  # one EXE serves several screens: one group per screen's address range
