@@ -9,4 +9,6 @@ rows = Path(f"work/tl/{name}.tsv").read_text(encoding="utf-8").splitlines()
 for n, line in enumerate(rows[a - 1:b], a):
     rid, spk, form, _limit, jp = line.split("\t")
     spk = re.sub(r"\{\(\}.*?\{\)\}|\{l\}", "", spk).split("・")[-1][:8]
-    print(n, rid.split("/", 2)[-1], spk or form, "|", re.sub(r"《[^》]*》", "", jp))  # stays under the 4 KB trim
+    # drop furigana (after a kanji or a {pr}/name code) and 《・》 dots; keep emphasis 《大蛇の呪い》 after kana/punctuation
+    jp = re.sub(r"《・》|(?<=[一-鿿々}])《[^》]*》", "", jp)
+    print(n, rid.split("/", 2)[-1], spk or form, "|", jp)  # stays under the 4 KB trim

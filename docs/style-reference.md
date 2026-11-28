@@ -19,6 +19,9 @@ characters appear: one row per voice with the JP markers and the English devices
 | Kyoka Tono (杏花) | ～わよ, ～でしょッ, あ・た・り・ま・え | snappy, tsundere: "It's not like I like you or anything", "Of. Course. Not!!" |
 | Shamon Shido (支奴) | あちき, ～ですかい, ～ですねえ | fussy-polite tinkerer: "I'd wager", "my fellow", "A pleasure, I'm sure." |
 | Inugami (犬神) | 俺, ～だ, ふん, くっくっくっ | curt, contemptuous, no contractions much: "Pathetic.", "brats like you" |
+| Mikazuchi (御神槌, Christian missionary, Kido Clan) | 私, 貴方, ～です/ます, ～ですよ | calm, courteous, no contractions: "I see.", "you know", sermon cadence; turns into raw cursing when he becomes an oni |
+| Shigehisa Inoue (井上重久, fat magistrate) | 僕ちん, ～でぶ (ですか / でぶ fat pun) | spoiled baby talk: "widdle me", "It huwts", tic "huh-pfff" for でぶ |
+| Yosuke (与助, okappiki) | おいら, ～っすよ, ～ねェ | flirty, dropped g's: "Young miss with the lovely legs", "Boss" for Mikuriya |
 | Kido Clan masked men (鬼面の男) | ～ぞ, ～いわさぬ, ―――。 | cold, archaic-tinged menace: "Your life is ours to take—" |
 
 ## Approved pairs

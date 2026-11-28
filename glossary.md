@@ -122,6 +122,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 瓦版 | broadsheet | | | |
 | 岡っ引 | okappiki | | Yosuke's job | |
 | 長屋 | row house | | where Kyoka and Shido live | tenement |
+| 小日向 | Kohinata | | in Koishikawa; caption "Kohinata—Inoue Mansion" | |
+| 切支丹屋敷 | Christian Mansion | | Inoue Masashige's prison for Christians (SC_S/32) | |
+| 奉行所 | magistrate's office | | 番所 -> guardhouse, 同心 -> constable | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -145,6 +148,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 切支丹 | Christian | | Misato's hidden faith (SC_S/22) | Kirishitan |
 | 妖氣 | evil aura | | | |
 | 心毒 | heart-poison | | "the dark ki that builds up in a heart"; 氣 alone -> ki (not a check term) | |
+| 御屋形様 | Master | | capital M ("the Master", "our Master"); leader of the Kido Clan (Mikazuchi, SC_S/32) | |
+| 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
+| 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
@@ -290,4 +296,13 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 髪の短い若い女 | Short-Haired Young Woman |
 | 手伝いの若者 | Young Helper |
 | 眠っている老人 | Sleeping Old Man |
+| 黒服の男 | Man in Black |
+| 見張り・壱 | Guard 1 |
+| 見張り・弐 | Guard 2 |
+| 京梧の声 | Kyogo's Voice |
+| 耳障りな声 | Grating Voice |
+| 太った男 | Fat Man |
+| 留守居具足奉行・井上　重久 | Armory Magistrate Shigehisa Inoue |
+| {l}与助{(}よすけ{)} | Yosuke |
+| 黒衣の男 | Man in Black Robes |
 
