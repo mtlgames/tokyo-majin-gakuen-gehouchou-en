@@ -219,4 +219,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 浪人・参 | Ronin 3 |
 | 浪人たち | Ronin |
 | 若い僧侶 | Young Monk |
+| 若い僧侶の声 | Young Monk's Voice |
+| 浪人 | Ronin |
+| 若い男 | Young Man |
+| {l}大坂城城代{(}おおさかじょうじょうだい{)}・{l}大久保{(}おおくぼ{)}{l}一翁{(}いちおう{)} | Osaka Castellan Ichio Okubo |
+| 大坂城城代・大久保一翁 | Osaka Castellan Ichio Okubo |
+| 十四代将軍・{l}徳川家茂{(}とくがわいえもち{)} | Shogun Iemochi Tokugawa |
+| {l}高野山阿闍梨{(}こうやさんあじゃり{)}・{l}円空{(}えんくう{)} | Enku, Koya Abbot |
 
