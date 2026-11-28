@@ -2,9 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 18 of 64 groups measured
-  (`boxes.py` 47 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` + 4 QA pages
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 20 of 64 groups measured
+  (`boxes.py` 45 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` + 4 QA pages
   (scratchpad `qa_build.py`; plain `--marker --fill` now differs from b7c92dd0: CN2 markers).
+- **Session 2026-11-28 g (shots `work/qa/m5g/`):**
+  - Measured `ov_mem.exe` (古い/データ/異常 = name column of the load/save file card for a bad file; @58 = memory
+    card title, BIOS only: keep full-width SJIS) and `efcadv.mscd` (ending staff roll, centred, entry
+    `ending_324` shots f30200-31600).
+  - New entries: `disc_prompt` (save 11: ep-15 card on disc 1 -> DISC.MFP swap screen, regen ok; warp.lua lands
+    `save 11` entries on mode 11), `ep10_end_save` (s103 until=7: passes the ep-10 credits `scroll`).
+    `shot.py --mash-every N` (mash faster than the shot interval).
+  - `ov_disc.exe` (wait / wrong disc / no disc) needs a lid open/close in the emulator: no Lua API found yet; the
+    swap screen itself is graphics (docs/re/graphics.md row). Next: try PCSX-Redux `PCSX.*` CD/ISO Lua calls or
+    poke the OV_DISC message index.
+  - Battle/hub exploration: `play.py` from a JP-build state shows JP for files already in RAM (equip names) =
+    cold-boot warps for marker shots. Hub party grid (sched) R2 on the skill screen = 方陣 tab, empty at ep 1;
+    R1 on the grid did not open 姿見. b000 first battle: tutorial prompts on every action; no status screen found
+    with select/triangle/square/start. stat_scr / siki_scr / houjin need a later save (party with shikigami and
+    formations) or the battle unit-info key.
 - **Session 2026-11-28 f (shots `work/qa/m5f/`):**
   - **Torture line OK** (done-when item): QA pages SC_S/41/0/1-2 (warp s41, land 4300, R1 every 100) draw all of
     `font.CHARSET` but `{}` (command syntax) plus double spaces correctly: `docs/boxes/torture1.png`, `torture2.png`.
@@ -144,6 +159,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
+  00. Biggest unlock still open: a **late-game stress card** (party with shikigami/formations, many items, money)
+     and the **OV_DTL entry** (shop/haiku/notes/compose: `3A8C=1,3A8D=5` needs its shop-id argument): 25+ of the
+     45 open groups (item.*, skill.*, comp.*, quote.*, plan_dat.*, shop.misc, news_num, ov_dtl, stat/siki/houjin)
+     sit behind them. Also many field groups hold junk entries (shop.misc `I簑如`, comp.misc): mark noise.
   0. Remaining UNMEASURED, by screen: battle (play.py from `b000`: circle x3 dismisses the help box; status /
      shikigami / formation screens = stat_scr, siki_scr, houjin, battle.6, rei_enem, efcslg cut-ins); ADV
      (efcadv intro cards, advsys name plates, scroll, scene_list); name entry (name.*, ov_adv.exe); talk tabs

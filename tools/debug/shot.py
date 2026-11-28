@@ -28,6 +28,7 @@ def main():
     ap.add_argument("--every", type=int, default=150)
     ap.add_argument("--mash", default="r1")
     ap.add_argument("--land", type=int, help="frame of the first shot (default by kind)")
+    ap.add_argument("--mash-every", type=int, help="press --mash this often (default --every)")
     a = ap.parse_args()
     entry = next(line.split() for line in SCENES.read_text(encoding="utf-8").splitlines()
                  if line.split()[:1] == [a.name])
@@ -42,7 +43,7 @@ def main():
            "--var", f"SCENE='{a.name}'", "--var", f"SCENES=[[{SCENES.resolve().as_posix()}]]",
            "--frames", str(shots[-1]), "--shots", ",".join(map(str, shots)), "--sheet"]
     if a.mash:
-        cmd += ["--mash", str(a.every), "--mash-key", a.mash]
+        cmd += ["--mash", str(a.mash_every or a.every), "--mash-key", a.mash]
     if kind == "save":
         cmd += ["--sav", str(derive_card(opt.get("card", ""), a.name))]
     return subprocess.run(cmd).returncode

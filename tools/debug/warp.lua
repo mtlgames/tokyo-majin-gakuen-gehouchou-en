@@ -106,7 +106,8 @@ L.on_frame(function(n)
       if L.route_done() and n >= mash_at then L.press("circle", 6); mash_at = n + 60 end
     end
     -- the file card stays up 500-850 frames after the mode changes
-    if seen6 and mode ~= 6 and mode ~= 11 then landed(n, 1000) end
+    -- `save 11` entries (disc-swap prompt) land on the file-card mode itself
+    if seen6 and (mode ~= 6 and mode ~= 11 or want_mode == 11 and mode == 11) then landed(n, 1000) end
   end
   if state == "hold" then
     w16(m, o + 0x10c, bank); w16(m, o + 0x10e, id); w16(m, o + 0x110, ep); w16(m, o + 0x112, part)

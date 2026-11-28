@@ -10,6 +10,8 @@
 #
 # Hub menu (mode 2, ADV overlay): 予定入力 / 寄り道 / 記録 (save) / 読込 (load) / 設定 / 次の話へ.
 hub save 2 card=work/saves/ep01_end.mcd
+# wrong disc: an ep-15 save loaded from disc 1 stays in mode 11 on the DISC.MFP swap screen (陰之章を入れて下さい)
+disc_prompt save 11 card=work/saves/ep01_end.mcd+ep15
 sched save 2 card=work/saves/ep01_end.mcd route=circle,w300
 sched_triangle save 2 card=work/saves/ep01_end.mcd route=circle,w300,triangle,w300
 eq_test save 2 card=work/saves/ep01_end.mcd+0x1BE0=4+0x140F=0x001a+0x1411=0+0x1413=0x011a+0x1415=0+0x1417=0x0500+0x1419=0+0x141B=0x0200+0x141D=0x0101 route=circle,w300,triangle,w300
@@ -32,6 +34,7 @@ movie mode 14
 name_entry adv 0 11 route=r1*720
 ep1_end_movie adv 0 13 until=14 after=300
 ep1_end_save adv 0 13 until=7 after=300
+ep10_end_save adv 0 103 until=7 after=300
 ending_324 adv 0 324 until=7 after=300
 ending_333 adv 0 333 until=7 after=300
 # SLG battles: battle id = save u16 0x135E (RAM *(0x800E3AB0)+0x125E), DAT/MAP/BATTLE.MFP entry; 502 ids (0-501).
