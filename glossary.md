@@ -496,4 +496,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 花火師の若者・参 | Young Fireworks Maker 3 |
 | 浪人・四 | Ronin 4 |
 | 花火職人の若者たち | Young Fireworks Makers |
+| 陰気な声 | Gloomy Voice |
 

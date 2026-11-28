@@ -2,13 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ac: b052-b065 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63
-  done). Progress: `python -X utf8 tools/batches.py progress` (15.6k units, 255k / 1.63M JP chars, 0
-  problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+- **Phase:** 6. Translate in progress (session ae: b071-b083 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73 done, SC_S/81 started). Progress: `python -X utf8 tools/batches.py progress` (18k units, ~300k / 1.63M JP
+  chars, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ad):** no batch left in work/tl. `split --only SC_S/71/` (then 72, 73, 81 ... numeric order of
-  the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does not take 311). SC_S/63 ended with the party
-  in Sakai heading home from Kyoto (Mibu escaped with Kikyo; Yukei knocked Matsudaira out).
+- **Next (session af):** b084-b090 split (rest of SC_S/81), not translated: start at b084. Then `split --only
+  SC_S/82/` (then 83, 91 ... numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does
+  not take 311). SC_S/81 so far: River Opening day; Tokisuza reveals the shogun Iemochi at the fireworks is a
+  puppet double (clan of puppeteers) set as bait; Inugami called to Ryusenji, rejects Tokisuza.
+- **Faster loop (session ae):** write one English line per tlview row (spk rows first, same order) to
+  `work/tl/bNNN.en.txt` with the Write tool, then `python -X utf8 tools/tlpaste.py bNNN` writes `bNNN.out.tsv`
+  with the ids (fails on a count mismatch). Hand-copied ids shifted a block once in b073.
+- **Session ae terms:** Bentendo (弁天堂, Takeru's fireworks house; Miya = the master's daughter), Tamaya / Kagiya
+  (+ Ichibei Tamaya, the 1843 fire), treasure box (玉手箱, Shido's gift = Akakage's costume), 公儀隠密 glossary
+  form made singular "shogunate secret agent". Reveals: Great Cosmos Squad = Akakage (Takeru), Kurokage (Jurota,
+  "cool", "okay"), Momokage (Ohana/Kanon); Kudo of the Kido Clan (SC_S/72-73, rival speech). Plates: Strong-Willed
+  Girl (= Miya), Rough Man's Voice, Young Craftsman, Fireworks Maker 1-3, Young Fireworks Maker(s) 1-3, Bentendo's
+  Master, Miya's Voice, Familiar Voice (= Shido), Akakage, Kurokage & Momokage, Ronin 4, Gloomy Voice (= Inugami).
+  Voices: Takeru (timid, おいら -> "I", "I-I'm sorry"; as Akakage rough "ya", "ain't"), Miya (brisk Edo girl,
+  "What goes around comes around"), the Bentendo master (gruff Edo craftsman). Captions: "Oji Inari Shrine—3 p.m.",
+  "Bentendo—5 p.m.", "Bentendo—Back Room", "Bentendo—1 a.m.", "Behind Bentendo", "Ryusenji Temple—10 a.m.".
 - **Session ac terms:** Kozukappara Grounds (caption-only alt form, glossary), Inquiry Constable / Inquiry Officer
   Matabei Morikawa (吟味方), Nagare = Suzuri's brother, Kido Clan; 里長様 -> "our Elder"; Fufusai Sokoyama (損山,
   Katsu-like: quotes Katsu on America, Laozi), Ryoma / Sakamoto, Fukagawa Docks / boathouses, Edo Castle, Sakai,
@@ -64,7 +77,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b065 (no reviewer run in sessions x, y, z, aa, ab, ac): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b083 (no reviewer run in sessions x-ae): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is

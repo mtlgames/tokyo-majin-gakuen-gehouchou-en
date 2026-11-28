@@ -7,23 +7,27 @@
   {
    "id": "SC_S/81/0/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se105}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}龍泉寺―――朝五ツ刻{focw30}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu10}{ef15x+000y+000w+000h+000s3ci3}{ch00400}{xa30044}【小鈴】{r}おっはようございまーすッ！！{w}{c}",
-   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se105}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}Ryusenji Temple—8 a.m.{focw30}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu10}{ef15x+000y+000w+000h+000s3ci3}{ch00400}{xa30044}【小鈴】{r}おっはようございまーすッ！！{w}{c}",
-   "tl_cap": "Ryusenji Temple—8 a.m."
+   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se105}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}Ryusenji Temple—8 a.m.{focw30}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu10}{ef15x+000y+000w+000h+000s3ci3}{ch00400}{xa30044}【Kosuzu】{r}Goooood mooorning!!{w}{c}",
+   "tl_cap": "Ryusenji Temple—8 a.m.",
+   "tl": "Goooood mooorning!!"
   },
   {
    "id": "SC_S/81/0/1",
    "jp": "【雄慶】{r}おう、{r}小鈴殿に藍殿か。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Ah, Kosuzu-dono and Aoi-dono.{w}{c}",
+   "tl": "Ah, Kosuzu-dono and Aoi-dono."
   },
   {
    "id": "SC_S/81/0/2",
    "jp": "【京梧】{r}おせェぞ、お前らッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're late, you two.{w}{c}",
+   "tl": "You're late, you two."
   },
   {
    "id": "SC_S/81/0/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}しょ、しょーがないだろッ。{r}こっちにだって、色々―――。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}W-Well, it couldn't be helped! We{r}had all kinds of stuff going on{w}{c}【Kosuzu】{r}too—.{w}{c}",
+   "tl": "W-Well, it couldn't be helped! We had all kinds of stuff going on too—."
   },
   {
    "id": "SC_S/81/0/4",
@@ -34,17 +38,20 @@
   {
    "id": "SC_S/81/0/5",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}{xa30519}【時諏佐】{r}珍しいね、{r}あんたたちが刻限に遅れてくるなんて。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}{xa30519}【Tokisuza】{r}That's unusual, you two being late{r}for the appointed hour.{w}{c}",
+   "tl": "That's unusual, you two being late for the appointed hour."
   },
   {
    "id": "SC_S/81/0/6",
    "jp": "【小鈴】{r}あッ、センセ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Ah, Sensei...{w}{c}",
+   "tl": "Ah, Sensei..."
   },
   {
    "id": "SC_S/81/0/7",
    "jp": "【小鈴】{r}えーっと、{r}あはは・・・そ、そーかな。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Umm, ah ha ha... I-Is it?{w}{c}",
+   "tl": "Umm, ah ha ha... I-Is it?"
   },
   {
    "id": "SC_S/81/0/8",
@@ -55,22 +62,26 @@
   {
    "id": "SC_S/81/0/9",
    "jp": "【美里】{r}遅れてすみません、先生。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm sorry we're late, Sensei.{w}{c}",
+   "tl": "I'm sorry we're late, Sensei."
   },
   {
    "id": "SC_S/81/0/10",
    "jp": "【時諏佐】{r}顔色が悪いよ、藍。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}You look pale, Aoi.{w}{c}",
+   "tl": "You look pale, Aoi."
   },
   {
    "id": "SC_S/81/0/11",
    "jp": "【時諏佐】{r}その様子じゃ、{r}あんまり寝てないんじゃないかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}From the look of you, you haven't{r}slept much, have you?{w}{c}",
+   "tl": "From the look of you, you haven't slept much, have you?"
   },
   {
    "id": "SC_S/81/0/12",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}いえ・・・大丈夫です。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}No... I'm fine.{w}{c}",
+   "tl": "No... I'm fine."
   },
   {
    "id": "SC_S/81/0/13",
@@ -81,32 +92,38 @@
   {
    "id": "SC_S/81/0/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}わかった。あんたがそういうなら{r}信用しとくよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}All right. If you say so, I'll take{r}your word for it.{w}{c}",
+   "tl": "All right. If you say so, I'll take your word for it."
   },
   {
    "id": "SC_S/81/0/15",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03406}【時諏佐】{r}そういや、あんたたちに調べてもらった{r}例の送り提灯だけど―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03406}【Tokisuza】{r}Speaking of which, that Following{r}Lantern I had you look into—{w}{c}",
+   "tl": "Speaking of which, that Following Lantern I had you look into—"
   },
   {
    "id": "SC_S/81/0/16",
    "jp": "【時諏佐】{r}あたしの方でも、ちょいと情報を{r}集めてみたんだが、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I gathered a bit of information on{r}my end too,{w}{c}",
+   "tl": "I gathered a bit of information on my end too,"
   },
   {
    "id": "SC_S/81/0/17",
    "jp": "【時諏佐】{r}最近はすっかりなりを{r}潜めちまったみたいだね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}and it seems it's gone completely{r}quiet lately.{w}{c}",
+   "tl": "and it seems it's gone completely quiet lately."
   },
   {
    "id": "SC_S/81/0/18",
    "jp": "【時諏佐】{r}結局、送り提灯に攫われたと思われる{r}娘は皆、戻って来たようだし、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}In the end, every girl thought{r}snatched by the Following Lantern{w}{c}【Tokisuza】{r}seems to have come back.{w}{c}",
+   "tl": "In the end, every girl thought snatched by the Following Lantern seems to have come back."
   },
   {
    "id": "SC_S/81/0/19",
    "jp": "【時諏佐】{r}まったく、{r}不可解極まりない事件だったよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Honestly, it was an utterly baffling{r}affair.{w}{c}",
+   "tl": "Honestly, it was an utterly baffling affair."
   },
   {
    "id": "SC_S/81/0/20",
@@ -117,22 +134,26 @@
   {
    "id": "SC_S/81/0/21",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}これが何を意味するのかわからないが、{r}用心するに越した事はない。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}I don't know what it means, but it{r}never hurts to be careful.{w}{c}",
+   "tl": "I don't know what it means, but it never hurts to be careful."
   },
   {
    "id": "SC_S/81/0/22",
    "jp": "【時諏佐】{r}あんたたちも知っての通り、{r}今日は大川の川開きだ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}As you all know, today is the River{r}Opening on the Okawa.{w}{c}",
+   "tl": "As you all know, today is the River Opening on the Okawa."
   },
   {
    "id": "SC_S/81/0/23",
    "jp": "【時諏佐】{r}今夜は何が起こっても{r}おかしくない夜だからね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Tonight, anything could happen, you{r}know.{w}{c}",
+   "tl": "Tonight, anything could happen, you know."
   },
   {
    "id": "SC_S/81/0/24",
    "jp": "【京梧】{r}川開きか・・・。{r}んで、俺たちはどうすりゃいい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The River Opening, huh... So what're{r}we supposed to do?{w}{c}",
+   "tl": "The River Opening, huh... So what're we supposed to do?"
   },
   {
    "id": "SC_S/81/0/25",
@@ -143,62 +164,74 @@
   {
    "id": "SC_S/81/0/26",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi3}{mu30}{ef01x+000y+000w+000h+000s3bi3}{bg6547}【時諏佐】{r}もちろん、{r}龍閃組もその警護に当たる。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi3}{mu30}{ef01x+000y+000w+000h+000s3bi3}{bg6547}【Tokisuza】{r}The Ryusengumi will be on guard duty{r}too, of course.{w}{c}",
+   "tl": "The Ryusengumi will be on guard duty too, of course."
   },
   {
    "id": "SC_S/81/0/27",
    "jp": "【京梧】{r}それってまさか花火見物の{r}警備だとかいうんじゃねェだろうな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't tell me you mean guardin' the{r}crowds watchin' the fireworks?{w}{c}",
+   "tl": "Don't tell me you mean guardin' the crowds watchin' the fireworks?"
   },
   {
    "id": "SC_S/81/0/28",
    "jp": "【時諏佐】{r}おや、その方がいいってんなら{r}あんたはそっちへ回ってもいいんだよ？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Oh? If you'd prefer that, you're{r}welcome to go do it, you know.{w}{c}",
+   "tl": "Oh? If you'd prefer that, you're welcome to go do it, you know."
   },
   {
    "id": "SC_S/81/0/29",
    "jp": "【京梧】{r}じょ、冗談じゃねェよッ。{r}何で俺が・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}N-No way! Why would I...{w}{c}",
+   "tl": "N-No way! Why would I..."
   },
   {
    "id": "SC_S/81/0/30",
    "jp": "【時諏佐】{r}あはは、まァそんな事は{r}{l}龍閃組{(}う　　ち{)}がするまでもなく、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Ha ha, well, the Ryusengumi needn't{r}bother with that sort of thing.{w}{c}",
+   "tl": "Ha ha, well, the Ryusengumi needn't bother with that sort of thing."
   },
   {
    "id": "SC_S/81/0/31",
    "jp": "【時諏佐】{r}すでに万全の警備体制が{r}{l}布{(}し{)}かれてる事だろうさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I'm sure a full guard is already in{r}place.{w}{c}",
+   "tl": "I'm sure a full guard is already in place."
   },
   {
    "id": "SC_S/81/0/32",
    "jp": "【時諏佐】{r}それこそ北町南町から{r}{l}火盗改{(}かとうあらため{)}まで総出でね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Everyone from the North and South{r}Magistrates to the Arson and Theft{w}{c}【Tokisuza】{r}Patrol, all hands out.{w}{c}",
+   "tl": "Everyone from the North and South Magistrates to the Arson and Theft Patrol, all hands out."
   },
   {
    "id": "SC_S/81/0/33",
    "jp": "【雄慶】{r}それじゃあ・・・、{r}まさか、あの噂は―――、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Then... surely that rumor is—{w}{c}",
+   "tl": "Then... surely that rumor is—"
   },
   {
    "id": "SC_S/81/0/34",
    "jp": "【時諏佐】{r}あァ、本当さ。{r}今夜の川開き―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Yes, it's true. Tonight's River{r}Opening—{w}{c}",
+   "tl": "Yes, it's true. Tonight's River Opening—"
   },
   {
    "id": "SC_S/81/0/35",
    "jp": "【時諏佐】{r}将軍{l}家茂{(}いえもち{)}公が、{r}直々に、ご観覧にいらっしゃる。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}the shogun, Lord Iemochi, is coming{r}to watch in person.{w}{c}",
+   "tl": "the shogun, Lord Iemochi, is coming to watch in person."
   },
   {
    "id": "SC_S/81/0/36",
    "jp": "【京梧】{r}な・・・何だとッ！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh... What?!{w}{c}",
+   "tl": "Wh... What?!"
   },
   {
    "id": "SC_S/81/0/37",
    "jp": "【小鈴】{r}将軍がッ！？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}The shogun?!{w}{c}",
+   "tl": "The shogun?!"
   },
   {
    "id": "SC_S/81/0/38",
@@ -209,27 +242,32 @@
   {
    "id": "SC_S/81/0/39",
    "jp": "【雄慶】{r}ですが家茂公は、{l}病{(}やまい{)}のため大坂城にて{r}{l}臥{(}ふ{)}せっておられるはずでは・・・、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}But surely Lord Iemochi lies ill at{r}Osaka Castle...{w}{c}",
+   "tl": "But surely Lord Iemochi lies ill at Osaka Castle..."
   },
   {
    "id": "SC_S/81/0/40",
    "jp": "【時諏佐】{r}それをおして、江戸の大安請願のために{r}わざわざお越しになるのさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}He's pushing through it, coming all{r}this way to pray for Edo's peace.{w}{c}",
+   "tl": "He's pushing through it, coming all this way to pray for Edo's peace."
   },
   {
    "id": "SC_S/81/0/41",
    "jp": "【時諏佐】{r}知っての通り、川開きの花火は吉宗公が{r}死者の霊を{l}慰{(}なぐさ{)}めるために始めたもの。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}As you know, the River Opening{r}fireworks were begun by Lord{w}{c}【Tokisuza】{r}Yoshimune to console the spirits of{r}the dead.{w}{c}",
+   "tl": "As you know, the River Opening fireworks were begun by Lord Yoshimune to console the spirits of the dead."
   },
   {
    "id": "SC_S/81/0/42",
    "jp": "【時諏佐】{r}家茂公がそれに習い、鬼の犠牲になった{r}者の慰霊の為に御帰還されるとなれば、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}If Lord Iemochi follows his example{r}and returns to console those who{w}{c}【Tokisuza】{r}fell to the oni,{w}{c}",
+   "tl": "If Lord Iemochi follows his example and returns to console those who fell to the oni,"
   },
   {
    "id": "SC_S/81/0/43",
    "jp": "【時諏佐】{r}江戸はさぞかし{r}活気を取り戻す事だろう―――。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Edo will surely regain its spirit—.{w}{c}",
+   "tl": "Edo will surely regain its spirit—."
   },
   {
    "id": "SC_S/81/0/44",
@@ -240,7 +278,8 @@
   {
    "id": "SC_S/81/0/45",
    "jp": "{mo3}【時諏佐】{r}―――というのが{r}建前だとしておこうか。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Tokisuza】{r}—or so the official story goes,{r}let's say.{w}{c}",
+   "tl": "—or so the official story goes, let's say."
   },
   {
    "id": "SC_S/81/0/46",
@@ -251,92 +290,110 @@
   {
    "id": "SC_S/81/0/47",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}{mi0}{mu33}【時諏佐】{r}幕府は川開きの花火を御覧になるために{r}将軍が大坂から戻られるという噂を、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}{mi0}{mu33}【Tokisuza】{r}The rumor that the shogun is{r}returning from Osaka to see the{w}{c}【Tokisuza】{r}River Opening fireworks— the{r}shogunate{w}{c}",
+   "tl": "The rumor that the shogun is returning from Osaka to see the River Opening fireworks— the shogunate"
   },
   {
    "id": "SC_S/81/0/48",
    "jp": "【時諏佐】{r}頃合を見計らい、{r}あえて市中に{l}流布{(}るふ{)}させた・・・。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}picked its moment and deliberately{r}spread it about town...{w}{c}",
+   "tl": "picked its moment and deliberately spread it about town..."
   },
   {
    "id": "SC_S/81/0/49",
    "jp": "【雄慶】{r}なんと、あの噂は幕府自らが{r}流したものだったのですか！？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What? The shogunate itself spread{r}that rumor?!{w}{c}",
+   "tl": "What? The shogunate itself spread that rumor?!"
   },
   {
    "id": "SC_S/81/0/50",
    "jp": "【時諏佐】{r}そう―――、{r}{l}餌{(}えさ{)}は十分に{l}撒{(}ま{)}いた。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That's right— the bait's been well{r}scattered.{w}{c}",
+   "tl": "That's right— the bait's been well scattered."
   },
   {
    "id": "SC_S/81/0/51",
    "jp": "【時諏佐】{r}後は、獲物が喰らいついてくるのを{r}待つだけって寸法さ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}All that's left is to wait for the{r}prey to bite. That's the plan.{w}{c}",
+   "tl": "All that's left is to wait for the prey to bite. That's the plan."
   },
   {
    "id": "SC_S/81/0/52",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}なるほど、そういう{l}魂胆{(}こんたん{)}かよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I see, so that's the scheme.{w}{c}",
+   "tl": "I see, so that's the scheme."
   },
   {
    "id": "SC_S/81/0/53",
    "jp": "【京梧】{r}罠に掛かるのは野良犬か、{r}はたまた鬼か―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Whether it's a stray dog that falls{r}in the trap, or an oni—.{w}{c}",
+   "tl": "Whether it's a stray dog that falls in the trap, or an oni—."
   },
   {
    "id": "SC_S/81/0/54",
    "jp": "【雄慶】{r}つまり・・・影武者ですか？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}In other words... a body double?{w}{c}",
+   "tl": "In other words... a body double?"
   },
   {
    "id": "SC_S/81/0/55",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}{l}有体{(}ありてい{)}にいえばそうさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}To put it plainly, yes.{w}{c}",
+   "tl": "To put it plainly, yes."
   },
   {
    "id": "SC_S/81/0/56",
    "jp": "【時諏佐】{r}だが{l}生憎{(}あいにく{)}と、{r}そんな生易しいものじゃない。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}But unfortunately, it's nothing so{r}simple.{w}{c}",
+   "tl": "But unfortunately, it's nothing so simple."
   },
   {
    "id": "SC_S/81/0/57",
    "jp": "【時諏佐】{r}家茂公をよく知る者でさえ、その真偽を{r}見極めるには困難を要するだろうね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Even those who know Lord Iemochi{r}well would have a hard time telling{w}{c}【Tokisuza】{r}the real from the fake.{w}{c}",
+   "tl": "Even those who know Lord Iemochi well would have a hard time telling the real from the fake."
   },
   {
    "id": "SC_S/81/0/58",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あれを―――人形と見破るには。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}Seeing through it—to see it's a{r}puppet.{w}{c}",
+   "tl": "Seeing through it—to see it's a puppet."
   },
   {
    "id": "SC_S/81/0/59",
    "jp": "【美里】{r}人形・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}A puppet...?{w}{c}",
+   "tl": "A puppet...?"
   },
   {
    "id": "SC_S/81/0/60",
    "jp": "【時諏佐】{r}そう、あたしも詳しい事は知らないが、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Yes. I don't know the details{r}myself, but{w}{c}",
+   "tl": "Yes. I don't know the details myself, but"
   },
   {
    "id": "SC_S/81/0/61",
    "jp": "【時諏佐】{r}なんでもからくりに{l}長{(}た{)}けた{r}人形遣いの一族がいて、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}it seems there's a clan of{r}puppeteers skilled in mechanical{w}{c}【Tokisuza】{r}arts,{w}{c}",
+   "tl": "it seems there's a clan of puppeteers skilled in mechanical arts,"
   },
   {
    "id": "SC_S/81/0/62",
    "jp": "【時諏佐】{r}それはもう、{r}見事な人形を作り、{l}傀儡{(}あやつ{)}るという。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}who make the most splendid puppets{r}and work them.{w}{c}",
+   "tl": "who make the most splendid puppets and work them."
   },
   {
    "id": "SC_S/81/0/63",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【時諏佐】{r}まるで―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Tokisuza】{r}Just like—{w}{c}",
+   "tl": "Just like—"
   },
   {
    "id": "SC_S/81/0/64",
    "jp": "【時諏佐】{r}血肉の通った人間と{r}寸分、{l}違{(}たが{)}わぬ人形をね・・・。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}puppets not one hair different from{r}humans of flesh and blood...{w}{c}",
+   "tl": "puppets not one hair different from humans of flesh and blood..."
   },
   {
    "id": "SC_S/81/0/65",
@@ -356,12 +413,15 @@
   {
    "id": "SC_S/81/3/0",
    "jp": "{sbr0}{se29}{sbr1}{se107}{sbr2}{se105}{sbr3}{se30}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}龍泉寺―――昼四ツ刻{foc}{sbi0}{bk0}{w20}{xa30510}【陰気な声】{r}ふんッ。ここが、{r}百合がいっていたボロ寺か。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se29}{sbr1}{se107}{sbr2}{se105}{sbr3}{se30}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}Ryusenji Temple—10 a.m.{foc}{sbi0}{bk0}{w20}{xa30510}【Gloomy Voice】{r}Hmph. So this is the ramshackle{r}temple Yuri spoke of.{w}{c}",
+   "tl_cap": "Ryusenji Temple—10 a.m.",
+   "tl": "Hmph. So this is the ramshackle temple Yuri spoke of."
   },
   {
    "id": "SC_S/81/3/1",
    "jp": "【京梧】{r}あッ、てめェは、{r}長屋の―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ah, you're the guy from the row{r}houses—,{w}{c}",
+   "tl": "Ah, you're the guy from the row houses—,"
   },
   {
    "id": "SC_S/81/3/2",
@@ -372,42 +432,50 @@
   {
    "id": "SC_S/81/3/3",
    "jp": "【京梧】{r}何で、こんなとこにいんだよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What're you doin' in a place like{r}this?!{w}{c}",
+   "tl": "What're you doin' in a place like this?!"
   },
   {
    "id": "SC_S/81/3/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03302}{xa30516}【犬神】{r}そいつは、御挨拶だな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03302}{xa30516}【Inugami】{r}That's quite a greeting.{w}{c}",
+   "tl": "That's quite a greeting."
   },
   {
    "id": "SC_S/81/3/5",
    "jp": "【犬神】{r}一度でいいから、{l}寺{(}ここ{)}に来てくれと{r}いうから、来てやっただけだ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}She asked me to come to the temple{r}just once, so I came. That's all.{w}{c}",
+   "tl": "She asked me to come to the temple just once, so I came. That's all."
   },
   {
    "id": "SC_S/81/3/6",
    "jp": "【犬神】{r}俺だって、お前らに{r}干渉されて迷惑している。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I'm annoyed by your meddling too.{w}{c}",
+   "tl": "I'm annoyed by your meddling too."
   },
   {
    "id": "SC_S/81/3/7",
    "jp": "【京梧】{r}何だと？一体誰に・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What? Who the hell...{w}{c}",
+   "tl": "What? Who the hell..."
   },
   {
    "id": "SC_S/81/3/8",
    "jp": "【時諏佐の声】{r}あたしだよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza's Voice】{r}Me.{w}{c}",
+   "tl": "Me."
   },
   {
    "id": "SC_S/81/3/9",
    "jp": "{mo3}【京梧】{r}百合ちゃんッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}【Kyogo】{r}Yuri-chan!!{w}{c}",
+   "tl": "Yuri-chan!!"
   },
   {
    "id": "SC_S/81/3/10",
    "jp": "{mi3}{mu46}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}あたしが呼んだのさ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu46}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}I'm the one who called him.{w}{c}",
+   "tl": "I'm the one who called him."
   },
   {
    "id": "SC_S/81/3/11",
@@ -418,12 +486,14 @@
   {
    "id": "SC_S/81/3/12",
    "jp": "【時諏佐】{r}よく来てくれたね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Thanks for coming.{w}{c}",
+   "tl": "Thanks for coming."
   },
   {
    "id": "SC_S/81/3/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【犬神】{r}ふッ、ここが{r}希望の楽園という訳か？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【Inugami】{r}Heh. So this is your paradise of{r}hope?{w}{c}",
+   "tl": "Heh. So this is your paradise of hope?"
   },
   {
    "id": "SC_S/81/3/14",
@@ -434,7 +504,8 @@
   {
    "id": "SC_S/81/3/15",
    "jp": "【犬神】{r}随分と汚い楽園があったものだ。{r}{l}掃{(}は{)}き{l}溜{(}だ{)}めの間違いではないのか？{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Quite a filthy paradise. Are you{r}sure it isn't a rubbish heap?{w}{c}",
+   "tl": "Quite a filthy paradise. Are you sure it isn't a rubbish heap?"
   },
   {
    "id": "SC_S/81/3/16",
@@ -444,7 +515,8 @@
   {
    "id": "SC_S/81/4/0",
    "jp": "【犬神】{r}掃き溜めが、好きか？ふッ、{r}お前らのような野良犬にはお似合いだ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}You like rubbish heaps? Heh. It{r}suits stray dogs like you.{w}{c}",
+   "tl": "You like rubbish heaps? Heh. It suits stray dogs like you."
   },
   {
    "id": "SC_S/81/4/1",
@@ -454,7 +526,8 @@
   {
    "id": "SC_S/81/5/0",
    "jp": "【犬神】{r}ふッ。そうだ、お前らは、{r}掃き溜めに群がる野良犬だ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Heh. That's right. You're stray{r}dogs, swarming a rubbish heap.{w}{c}",
+   "tl": "Heh. That's right. You're stray dogs, swarming a rubbish heap."
   },
   {
    "id": "SC_S/81/5/1",
@@ -464,7 +537,8 @@
   {
    "id": "SC_S/81/6/0",
    "jp": "【犬神】{r}ふッ。そうだ、お前らは、{r}掃き溜めに群がる野良犬だ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Heh. That's right. You're stray{r}dogs, swarming a rubbish heap.{w}{c}",
+   "tl": "Heh. That's right. You're stray dogs, swarming a rubbish heap."
   },
   {
    "id": "SC_S/81/6/1",
@@ -474,7 +548,8 @@
   {
    "id": "SC_S/81/7/0",
    "jp": "【犬神】{r}ふッ。そうだ、お前らは、{r}掃き溜めに群がる野良犬だ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Heh. That's right. You're stray{r}dogs, swarming a rubbish heap.{w}{c}",
+   "tl": "Heh. That's right. You're stray dogs, swarming a rubbish heap."
   },
   {
    "id": "SC_S/81/7/1",
@@ -484,17 +559,20 @@
   {
    "id": "SC_S/81/8/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}大切なものを馬鹿にされて、{r}腹が立つか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Does it make you angry, hearing what{r}you cherish mocked?{w}{c}",
+   "tl": "Does it make you angry, hearing what you cherish mocked?"
   },
   {
    "id": "SC_S/81/8/1",
    "jp": "【犬神】{r}だが、貴様ら人間が{r}犯してきた罪に比べれば、{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}But compared to the sins you humans{r}have committed,{w}{c}",
+   "tl": "But compared to the sins you humans have committed,"
   },
   {
    "id": "SC_S/81/8/2",
    "jp": "【犬神】{r}こんな言葉は、{r}優しいものだと思え。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}consider these words gentle.{w}{c}",
+   "tl": "consider these words gentle."
   },
   {
    "id": "SC_S/81/8/3",
@@ -504,17 +582,20 @@
   {
    "id": "SC_S/81/9/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}大切なものを馬鹿にされて、{r}悲しいか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Does it make you sad, hearing what{r}you cherish mocked?{w}{c}",
+   "tl": "Does it make you sad, hearing what you cherish mocked?"
   },
   {
    "id": "SC_S/81/9/1",
    "jp": "【犬神】{r}だが、貴様ら人間が{r}犯してきた罪に比べれば、{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}But compared to the sins you humans{r}have committed,{w}{c}",
+   "tl": "But compared to the sins you humans have committed,"
   },
   {
    "id": "SC_S/81/9/2",
    "jp": "【犬神】{r}こんな言葉は、{r}優しいものだと思え。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}consider these words gentle.{w}{c}",
+   "tl": "consider these words gentle."
   },
   {
    "id": "SC_S/81/9/3",
@@ -524,17 +605,20 @@
   {
    "id": "SC_S/81/10/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}大切なものを馬鹿にされて、{r}面白くないか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Does it not amuse you, hearing what{r}you cherish mocked?{w}{c}",
+   "tl": "Does it not amuse you, hearing what you cherish mocked?"
   },
   {
    "id": "SC_S/81/10/1",
    "jp": "【犬神】{r}だが、貴様ら人間が{r}犯してきた罪に比べれば、{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}But compared to the sins you humans{r}have committed,{w}{c}",
+   "tl": "But compared to the sins you humans have committed,"
   },
   {
    "id": "SC_S/81/10/2",
    "jp": "【犬神】{r}こんな言葉は、{r}優しいものだと思え。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}consider these words gentle.{w}{c}",
+   "tl": "consider these words gentle."
   },
   {
    "id": "SC_S/81/10/3",
@@ -544,7 +628,8 @@
   {
    "id": "SC_S/81/11/0",
    "jp": "【犬神】{r}ふんッ。掃き溜めにいるのは、{r}やはり、ただの野良犬か。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Hmph. The things in a rubbish heap{r}are nothing but stray dogs after{w}{c}【Inugami】{r}all.{w}{c}",
+   "tl": "Hmph. The things in a rubbish heap are nothing but stray dogs after all."
   },
   {
    "id": "SC_S/81/11/1",
@@ -554,17 +639,20 @@
   {
    "id": "SC_S/81/12/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}大切なものを馬鹿にされて、{r}腹が立つか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Does it make you angry, hearing what{r}you cherish mocked?{w}{c}",
+   "tl": "Does it make you angry, hearing what you cherish mocked?"
   },
   {
    "id": "SC_S/81/12/1",
    "jp": "【犬神】{r}だが、貴様ら人間が{r}犯してきた罪に比べれば、{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}But compared to the sins you humans{r}have committed,{w}{c}",
+   "tl": "But compared to the sins you humans have committed,"
   },
   {
    "id": "SC_S/81/12/2",
    "jp": "【犬神】{r}こんな言葉は、{r}優しいものだと思え。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}consider these words gentle.{w}{c}",
+   "tl": "consider these words gentle."
   },
   {
    "id": "SC_S/81/12/3",
@@ -574,22 +662,26 @@
   {
    "id": "SC_S/81/13/0",
    "jp": "【京梧】{r}てめェ、{r}もう一度いってみやがれッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You bastard, say that again!!{w}{c}",
+   "tl": "You bastard, say that again!!"
   },
   {
    "id": "SC_S/81/13/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03405}【時諏佐】{r}お止めッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03405}【Tokisuza】{r}Stop it!!{w}{c}",
+   "tl": "Stop it!!"
   },
   {
    "id": "SC_S/81/13/2",
    "jp": "【京梧】{r}だって、百合ちゃん、{r}この野郎がよ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But, Yuri-chan, this guy—{w}{c}",
+   "tl": "But, Yuri-chan, this guy—"
   },
   {
    "id": "SC_S/81/13/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}いいから、黙っておいで。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Just hush.{w}{c}",
+   "tl": "Just hush."
   },
   {
    "id": "SC_S/81/13/4",
@@ -600,12 +692,14 @@
   {
    "id": "SC_S/81/13/5",
    "jp": "【時諏佐】{r}そんなに、{r}あたしら人間が嫌いかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Do you hate us humans that much?{w}{c}",
+   "tl": "Do you hate us humans that much?"
   },
   {
    "id": "SC_S/81/13/6",
    "jp": "【犬神】{r}あァ、嫌いだ。{r}{l}反吐{(}へ　ど{)}が出るほどにな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Yes, I hate you. Enough to make me{r}sick.{w}{c}",
+   "tl": "Yes, I hate you. Enough to make me sick."
   },
   {
    "id": "SC_S/81/13/7",
@@ -616,27 +710,32 @@
   {
    "id": "SC_S/81/13/8",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03406}【時諏佐】{r}確かに、人間は愚かで、あんたに{r}とっては許されざる存在かもしれない。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03406}【Tokisuza】{r}It's true humans are foolish, and to{r}you, perhaps unforgivable.{w}{c}",
+   "tl": "It's true humans are foolish, and to you, perhaps unforgivable."
   },
   {
    "id": "SC_S/81/13/9",
    "jp": "【時諏佐】{r}でも、力もなく、ただ時代に{r}流されるだけの存在じゃない。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}But they aren't just powerless{r}things that drift along with the{w}{c}【Tokisuza】{r}times.{w}{c}",
+   "tl": "But they aren't just powerless things that drift along with the times."
   },
   {
    "id": "SC_S/81/13/10",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}人は、誰も変わっていける。{r}信じる心と願う心がある限り。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}People can all change, as long as{r}they have hearts that believe and{w}{c}【Tokisuza】{r}hearts that hope.{w}{c}",
+   "tl": "People can all change, as long as they have hearts that believe and hearts that hope."
   },
   {
    "id": "SC_S/81/13/11",
    "jp": "【時諏佐】{r}ここにいるのは、{r}そういう心を持った者ばかりさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Everyone here has a heart like that.{w}{c}",
+   "tl": "Everyone here has a heart like that."
   },
   {
    "id": "SC_S/81/13/12",
    "jp": "【時諏佐】{r}そうだよね？{pr34}。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Isn't that right, {pr34}?{w}{c}",
+   "tl": "Isn't that right, {pr34}?"
   },
   {
    "id": "SC_S/81/13/13",
@@ -646,7 +745,8 @@
   {
    "id": "SC_S/81/14/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あたしも、あんたたちの事を{r}愛しているよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}I love you all too.{w}{c}",
+   "tl": "I love you all too."
   },
   {
    "id": "SC_S/81/14/1",
@@ -656,7 +756,8 @@
   {
    "id": "SC_S/81/15/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あたしも、あんたたちの事を{r}いつも信じているよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}I always believe in you all too.{w}{c}",
+   "tl": "I always believe in you all too."
   },
   {
    "id": "SC_S/81/15/1",
@@ -666,7 +767,8 @@
   {
    "id": "SC_S/81/16/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あたしも、あんたたちの事を{r}いつも信じているよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}I always believe in you all too.{w}{c}",
+   "tl": "I always believe in you all too."
   },
   {
    "id": "SC_S/81/16/1",
@@ -676,7 +778,8 @@
   {
    "id": "SC_S/81/17/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あははッ。あたしも、あんたたちの事を{r}いつも信じているよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}Ah ha ha. I always believe in you{r}all too.{w}{c}",
+   "tl": "Ah ha ha. I always believe in you all too."
   },
   {
    "id": "SC_S/81/17/1",
@@ -719,7 +822,8 @@
   {
    "id": "SC_S/81/21/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03405}【時諏佐】{r}悩む事はないだろう？あんたが{r}ここにいるのが、その証拠さ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03405}【Tokisuza】{r}No need to agonize, is there? You{r}being here is the proof.{w}{c}",
+   "tl": "No need to agonize, is there? You being here is the proof."
   },
   {
    "id": "SC_S/81/21/1",
@@ -740,17 +844,20 @@
   {
    "id": "SC_S/81/23/0",
    "jp": "【犬神】{r}こんな餓鬼ばかり集めて{r}何をしようというのだ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}What do you mean to do, gathering a{r}bunch of brats like this?{w}{c}",
+   "tl": "What do you mean to do, gathering a bunch of brats like this?"
   },
   {
    "id": "SC_S/81/23/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}時代を変えるのさ―――。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Change the times—.{w}{c}",
+   "tl": "Change the times—."
   },
   {
    "id": "SC_S/81/23/2",
    "jp": "【時諏佐】{r}誰もが明日を夢見て、{r}生きていけるような時代にね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Into times when everyone can dream{r}of tomorrow and live.{w}{c}",
+   "tl": "Into times when everyone can dream of tomorrow and live."
   },
   {
    "id": "SC_S/81/23/3",
@@ -761,42 +868,50 @@
   {
    "id": "SC_S/81/23/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03403}【時諏佐】{r}あたしたち{l}人{(}・{)}{l}間{(}・{)}はね―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03403}【Tokisuza】{r}We humans, you see—{w}{c}",
+   "tl": "We humans, you see—"
   },
   {
    "id": "SC_S/81/23/5",
    "jp": "【時諏佐】{r}そのためには、何をすべきなのか、{r}何が大切なのかを学ぶ必要がある。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}need to learn what we must do for{r}that, and what matters.{w}{c}",
+   "tl": "need to learn what we must do for that, and what matters."
   },
   {
    "id": "SC_S/81/23/6",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}ここにいる連中は、{r}あたしが見込んで集めた連中さ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}The ones here are people I saw{r}promise in and gathered.{w}{c}",
+   "tl": "The ones here are people I saw promise in and gathered."
   },
   {
    "id": "SC_S/81/23/7",
    "jp": "【時諏佐】{r}情熱と強い意思を持つ者だけが、{r}この国を救う事ができる・・・。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Only those with passion and a strong{r}will can save this country...{w}{c}",
+   "tl": "Only those with passion and a strong will can save this country..."
   },
   {
    "id": "SC_S/81/23/8",
    "jp": "【時諏佐】{r}そうじゃないかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Don't you think?{w}{c}",
+   "tl": "Don't you think?"
   },
   {
    "id": "SC_S/81/23/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【犬神】{r}国を救うだと？馬鹿馬鹿しい。{r}今の人間共を見てみろ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【Inugami】{r}Save the country? Ridiculous. Look{r}at humans today.{w}{c}",
+   "tl": "Save the country? Ridiculous. Look at humans today."
   },
   {
    "id": "SC_S/81/23/10",
    "jp": "【犬神】{r}同じ人間同士で殺し合い、{r}私欲の為に戦を続けている。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Killing their own kind, waging war{r}on and on for their own greed.{w}{c}",
+   "tl": "Killing their own kind, waging war on and on for their own greed."
   },
   {
    "id": "SC_S/81/23/11",
    "jp": "【犬神】{r}自分の頭の上の{l}蝿{(}はえ{)}も追われぬ人間が、{r}国を救う事などできる筈がなかろう。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Humans who can't even swat the flies{r}on their own heads could never save{w}{c}【Inugami】{r}a country.{w}{c}",
+   "tl": "Humans who can't even swat the flies on their own heads could never save a country."
   },
   {
    "id": "SC_S/81/23/12",
@@ -806,7 +921,8 @@
   {
    "id": "SC_S/81/24/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}そうだ。愛で国が{r}救えたら、誰も苦労はせん。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Exactly. If love could save a{r}country, no one would struggle.{w}{c}",
+   "tl": "Exactly. If love could save a country, no one would struggle."
   },
   {
    "id": "SC_S/81/24/1",
@@ -816,7 +932,8 @@
   {
    "id": "SC_S/81/25/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}己のしている事の無意味さが、{r}よく判ってるじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}So you do understand how meaningless{r}your efforts are.{w}{c}",
+   "tl": "So you do understand how meaningless your efforts are."
   },
   {
    "id": "SC_S/81/25/1",
@@ -826,7 +943,8 @@
   {
    "id": "SC_S/81/26/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}己のしている事の無意味さが、{r}よく判ってるじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}So you do understand how meaningless{r}your efforts are.{w}{c}",
+   "tl": "So you do understand how meaningless your efforts are."
   },
   {
    "id": "SC_S/81/26/1",
@@ -836,7 +954,8 @@
   {
    "id": "SC_S/81/27/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}ふんッ、気持ち悪い奴だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Hmph. Creepy fellow.{w}{c}",
+   "tl": "Hmph. Creepy fellow."
   },
   {
    "id": "SC_S/81/27/1",
@@ -846,7 +965,8 @@
   {
    "id": "SC_S/81/28/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}本当の事をいわれて怒るなど、{r}益々もって、期待はできんな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Getting angry at the truth. All the{r}more reason to expect nothing of{w}{c}【Inugami】{r}you.{w}{c}",
+   "tl": "Getting angry at the truth. All the more reason to expect nothing of you."
   },
   {
    "id": "SC_S/81/28/1",
@@ -856,7 +976,8 @@
   {
    "id": "SC_S/81/29/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}ふんッ、そんな顔をする暇があるなら、{r}己の愚かさを恥じるんだな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Hmph. If you have time to make that{r}face, be ashamed of your own{w}{c}【Inugami】{r}foolishness.{w}{c}",
+   "tl": "Hmph. If you have time to make that face, be ashamed of your own foolishness."
   },
   {
    "id": "SC_S/81/29/1",
@@ -866,7 +987,8 @@
   {
    "id": "SC_S/81/30/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}ふん。何だ、その{l}瞳{(}め{)}は。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Hmph. What's with that look in your{r}eyes?{w}{c}",
+   "tl": "Hmph. What's with that look in your eyes?"
   },
   {
    "id": "SC_S/81/30/1",
@@ -876,7 +998,8 @@
   {
    "id": "SC_S/81/31/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}考えずとも、判る事だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}It's obvious without thinking about{r}it.{w}{c}",
+   "tl": "It's obvious without thinking about it."
   },
   {
    "id": "SC_S/81/31/1",
@@ -897,17 +1020,20 @@
   {
    "id": "SC_S/81/33/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}あたしも、言葉だけで信じてもらおう{r}なんて甘い事は思ってないよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}I'm not naive enough to think you'll{r}believe me on words alone.{w}{c}",
+   "tl": "I'm not naive enough to think you'll believe me on words alone."
   },
   {
    "id": "SC_S/81/33/1",
    "jp": "【時諏佐】{r}だから、あんたを、{r}{l}龍泉寺{(}こ　　こ{)}に呼んだのさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That's why I called you to Ryusenji{r}Temple.{w}{c}",
+   "tl": "That's why I called you to Ryusenji Temple."
   },
   {
    "id": "SC_S/81/33/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}あたしたちの全てを{r}見てもらおうと思ってね。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}I wanted you to see all of who we{r}are.{w}{c}",
+   "tl": "I wanted you to see all of who we are."
   },
   {
    "id": "SC_S/81/33/3",
@@ -918,27 +1044,32 @@
   {
    "id": "SC_S/81/33/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}百合ちゃん、何でこんな奴に{r}そこまでしてやる必要があんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Yuri-chan, why go that far for a guy{r}like this?{w}{c}",
+   "tl": "Yuri-chan, why go that far for a guy like this?"
   },
   {
    "id": "SC_S/81/33/5",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}いいじゃねェか、放っておきゃ。{r}こいつだって、それを望んでんだろ？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Who cares? Just leave him be. That's{r}what he wants anyway, right?{w}{c}",
+   "tl": "Who cares? Just leave him be. That's what he wants anyway, right?"
   },
   {
    "id": "SC_S/81/33/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}時諏佐先生。御言葉ですが、{r}俺も、蓬莱寺と同じ意見です。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Tokisuza-sensei, with respect, I{r}agree with Horaiji.{w}{c}",
+   "tl": "Tokisuza-sensei, with respect, I agree with Horaiji."
   },
   {
    "id": "SC_S/81/33/7",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}この者の{l}無礼{(}ぶれい{)}な態度、{r}先生に対する暴言。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}This man's rude manner, his insults{r}toward you, Sensei.{w}{c}",
+   "tl": "This man's rude manner, his insults toward you, Sensei."
   },
   {
    "id": "SC_S/81/33/8",
    "jp": "【雄慶】{r}どれも、許し{l}難{(}がた{)}いものばかりです。{r}こういう{l}輩{(}やから{)}には何をいっても無駄かと。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}All of it is unforgivable. Nothing{r}we say will reach a man like this.{w}{c}",
+   "tl": "All of it is unforgivable. Nothing we say will reach a man like this."
   },
   {
    "id": "SC_S/81/33/9",
@@ -949,32 +1080,38 @@
   {
    "id": "SC_S/81/33/10",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}先生。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Sensei.{w}{c}",
+   "tl": "Sensei."
   },
   {
    "id": "SC_S/81/33/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03403}【時諏佐】{r}・・・この男はね、かつて、{r}人間たちによって、全てを奪われた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03403}【Tokisuza】{r}...This man, you see, once had{r}everything taken from him by humans.{w}{c}",
+   "tl": "...This man, you see, once had everything taken from him by humans."
   },
   {
    "id": "SC_S/81/33/12",
    "jp": "【時諏佐】{r}平穏な暮らしを―――、{r}愛する仲間たちを―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}His peaceful life—, the comrades he{r}loved—,{w}{c}",
+   "tl": "His peaceful life—, the comrades he loved—,"
   },
   {
    "id": "SC_S/81/33/13",
    "jp": "【時諏佐】{r}そして、生き続けていくための{r}希望って奴を・・・ね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}and that thing called hope, which{r}keeps you living on... you know.{w}{c}",
+   "tl": "and that thing called hope, which keeps you living on... you know."
   },
   {
    "id": "SC_S/81/33/14",
    "jp": "【雄慶】{r}それは、どういう・・・？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What do you mean...?{w}{c}",
+   "tl": "What do you mean...?"
   },
   {
    "id": "SC_S/81/33/15",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}この世には、人間が侵してはならない{r}領域っていうもんがあるのさ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}There are realms in this world that{r}humans must never trespass upon.{w}{c}",
+   "tl": "There are realms in this world that humans must never trespass upon."
   },
   {
    "id": "SC_S/81/33/16",
@@ -985,17 +1122,20 @@
   {
    "id": "SC_S/81/33/17",
    "jp": "【時諏佐】{r}人間は、この男から多くを奪った。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Humans took a great deal from this{r}man.{w}{c}",
+   "tl": "Humans took a great deal from this man."
   },
   {
    "id": "SC_S/81/33/18",
    "jp": "【時諏佐】{r}だからこそ―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}And that's exactly why—{w}{c}",
+   "tl": "And that's exactly why—"
   },
   {
    "id": "SC_S/81/33/19",
    "jp": "【時諏佐】{r}だからこそ必要なのさ。{r}あたしたちには、こういう男が。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}that's exactly why we need a man{r}like this.{w}{c}",
+   "tl": "that's exactly why we need a man like this."
   },
   {
    "id": "SC_S/81/33/20",
@@ -1006,47 +1146,56 @@
   {
    "id": "SC_S/81/33/21",
    "jp": "【時諏佐】{r}{l}真{(}しん{)}に、心の痛みを知り、{r}哀しみを知る者こそ、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Someone who truly knows heartache,{r}who knows sorrow—{w}{c}",
+   "tl": "Someone who truly knows heartache, who knows sorrow—"
   },
   {
    "id": "SC_S/81/33/22",
    "jp": "【時諏佐】{r}あたしは、生きる上で大切な事を{r}教えるに{l}相応{(}ふさわ{)}しいと思っている。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}that's who I think is fit to teach{r}what matters in living.{w}{c}",
+   "tl": "that's who I think is fit to teach what matters in living."
   },
   {
    "id": "SC_S/81/33/23",
    "jp": "【時諏佐】{r}若い連中を正しい道に導けるのは、{r}そういう者だとね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That it's someone like that who can{r}lead the young down the right path.{w}{c}",
+   "tl": "That it's someone like that who can lead the young down the right path."
   },
   {
    "id": "SC_S/81/33/24",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【犬神】{r}今更、罪滅ぼしか？失われたものは{r}二度と返っては来ない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03302}【Inugami】{r}Atonement, now? What's lost never{r}comes back.{w}{c}",
+   "tl": "Atonement, now? What's lost never comes back."
   },
   {
    "id": "SC_S/81/33/25",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}少しばかり、親切にしたぐらいで、{r}いい気になるな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Don't get full of yourself over{r}showing a little kindness.{w}{c}",
+   "tl": "Don't get full of yourself over showing a little kindness."
   },
   {
    "id": "SC_S/81/33/26",
    "jp": "【犬神】{r}そんなもの、所詮は、{r}ただの{l}御為転{(}おためごか{)}しに過ぎん。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}In the end, that's nothing but{r}self-serving charity.{w}{c}",
+   "tl": "In the end, that's nothing but self-serving charity."
   },
   {
    "id": "SC_S/81/33/27",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4007}【時諏佐】{r}この場所は、あたしたちにとって、{r}とても大切な場所さ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4007}【Tokisuza】{r}This place is very precious to us.{w}{c}",
+   "tl": "This place is very precious to us."
   },
   {
    "id": "SC_S/81/33/28",
    "jp": "【時諏佐】{r}あたしは、行く行くは、{r}もっと多くの者たちにとって、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Someday, I want to make it a place{r}that, for many more people,{w}{c}",
+   "tl": "Someday, I want to make it a place that, for many more people,"
   },
   {
    "id": "SC_S/81/33/29",
    "jp": "【時諏佐】{r}忘れる事のできぬ、かけがえのない{r}場所にしたいと思ってる。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}is irreplaceable, a place they can{r}never forget.{w}{c}",
+   "tl": "is irreplaceable, a place they can never forget."
   },
   {
    "id": "SC_S/81/33/30",
@@ -1057,12 +1206,14 @@
   {
    "id": "SC_S/81/33/31",
    "jp": "【時諏佐】{r}あたしはね。あんたにとってもこの場所{r}がそうなればいいと思ってるんだよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}You know, I hope this place can{r}become that for you, too.{w}{c}",
+   "tl": "You know, I hope this place can become that for you, too."
   },
   {
    "id": "SC_S/81/33/32",
    "jp": "【時諏佐】{r}あんたの居場所に{r}なればいいって・・・。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That it could become a place where{r}you belong...{w}{c}",
+   "tl": "That it could become a place where you belong..."
   },
   {
    "id": "SC_S/81/33/33",
@@ -1079,7 +1230,8 @@
   {
    "id": "SC_S/81/33/35",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}下らん夢だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}A worthless dream.{w}{c}",
+   "tl": "A worthless dream."
   },
   {
    "id": "SC_S/81/33/36",
@@ -1090,17 +1242,20 @@
   {
    "id": "SC_S/81/33/37",
    "jp": "【犬神】{r}俺は、そんな叶いようもない夢や{r}希望を信じるほど、暇じゃない。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I'm not idle enough to believe in{r}dreams and hopes that can never come{w}{c}【Inugami】{r}true.{w}{c}",
+   "tl": "I'm not idle enough to believe in dreams and hopes that can never come true."
   },
   {
    "id": "SC_S/81/33/38",
    "jp": "{xa30511}【犬神】{r}じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30511}【Inugami】{r}So long.{w}{c}",
+   "tl": "So long."
   },
   {
    "id": "SC_S/81/33/39",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w40}{sbo0}{bk1}【時諏佐】{r}あたしたち人間には、{r}あんたのような者が必要なんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w40}{sbo0}{bk1}【Tokisuza】{r}We humans need someone like you, you{r}know.{w}{c}",
+   "tl": "We humans need someone like you, you know."
   },
   {
    "id": "SC_S/81/33/40",
@@ -1111,7 +1266,8 @@
   {
    "id": "SC_S/81/33/41",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}あたしは、{r}いつまででも待っているよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}I'll wait for you, as long as it{r}takes.{w}{c}",
+   "tl": "I'll wait for you, as long as it takes."
   },
   {
    "id": "SC_S/81/33/42",
