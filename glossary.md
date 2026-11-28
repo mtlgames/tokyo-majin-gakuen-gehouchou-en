@@ -497,4 +497,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 浪人・四 | Ronin 4 |
 | 花火職人の若者たち | Young Fireworks Makers |
 | 陰気な声 | Gloomy Voice |
+| 臥龍館門下生・壱 | Garyukan Disciple 1 |
+| 臥龍館門下生・弐 | Garyukan Disciple 2 |
+| 臥龍館門下生・参 | Garyukan Disciple 3 |
+| 臥龍館門下生・四 | Garyukan Disciple 4 |
+| 門下生たち | Disciples |
 
