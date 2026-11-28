@@ -67,7 +67,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 遠野 / 杏花 | Tono / Kyoka | | Kyoka Tono, broadsheet writer (Tales of Wonder) | |
 | 御厨 | Mikuriya | | | |
 | 円空 | Enku | | | |
-| 風々斎 | Fufusai | | | |
+| 風々斎 | Fufusai | | Fufusai Sokoyama (損山 そこやま), shogunate escort on the Osaka ship (SC_S/61); laid-back Edo uncle, "Now, don't be like that", "my tongue slipped"; quotes Katsu on America | |
+| 龍馬 / 坂本 | Ryoma / Sakamoto | | Fufusai's acquaintance (SC_S/61) | |
 | 武流 | Takeru | | | |
 | 花音 | Kanon | | | |
 | 犬神 | Inugami | | the "Unshaven Man" of the Kusuya scene (SC_S/21), lives in the row house | |
@@ -141,6 +142,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 板橋宿 | Itabashi | | post town on the 中山道 Nakasendo Road: "Itabashi Station" alone, "Itabashi" in a list of post towns | |
 | 小塚原刑場 | Kozukappara execution ground / Kozukappara Grounds | | "Kozukappara Grounds" only in the 24-letter caption (SC_S/52/139/9) | |
 | 如月骨董品店 | Kisaragi Antiques | | the antique shop in Oji (SC_S/51); 如月 -> Kisaragi | |
+| 深川 | Fukagawa | | 深川御船蔵 -> Fukagawa Docks (caption) / the shogunate's boathouses (dialogue) | |
+| 江戸城 | Edo Castle | | | |
+| 堺 | Sakai | | port in Osaka (大坂 -> Osaka) | |
+| 日本橋 | Nihonbashi | | | |
+| 薩摩 / 長州 | Satsuma / Choshu | | 長州征伐 -> the Choshu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
+| 米国 / アメリカ | America / US | | "US" in 米国東インド艦隊 -> US East India Squadron | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -393,4 +400,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | くノ一の少女・壱 | Kunoichi Girl 1 |
 | くノ一の少女・弐 | Kunoichi Girl 2 |
 | 門番 | Gatekeeper |
+| 町人風の男 | Man Dressed as a Townsman |
+| 茶屋の親父 | Teahouse Owner |
+| にやけた男 | Grinning Man |
+| 男の大声 | Man's Loud Voice |
+| 船乗り・壱 | Sailor 1 |
+| 船乗り・弐 | Sailor 2 |
+| 雄慶の声 | Yukei's Voice |
+| 謎の兵 | Mysterious Soldier |
 
