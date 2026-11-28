@@ -735,4 +735,14 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 客の男 | Customer |
 | 軽そうな男 | Flippant Man |
 | 威勢のいい声 | Brash Voice |
+| 手伝いの娘 | Helper Girl |
+| 手荒そうな医師 | Rough-Looking Doctor |
+| 男・壱 | Man 1 |
+| 男・弐 | Man 2 |
+| 前掛け姿の娘 | Girl in an Apron |
+| 子供 | Child |
+| 父親 | Father |
+| 十手を持った男 | Man with a Jitte |
+| 岡っ引の男 | Okappiki Man |
+| 町同心 | Town Constable |
 
