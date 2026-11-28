@@ -2,17 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session z: b020-b030 merged; SC_S/11-13, 21-23, 31-33 done, SC_S/41 to seg
-  15). Progress: `python -X utf8 tools/batches.py progress` (~125k / 1.63M JP chars incl. dedupe copies; 8.3k
+- **Phase:** 6. Translate in progress (session aa: b031-b041 merged; SC_S/11-13, 21-23, 31-33, 41-42 done).
+  Progress: `python -X utf8 tools/batches.py progress` (~165k / 1.63M JP chars incl. dedupe copies; 10.2k
   units translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session aa):** b031-b037 (rest of SC_S/41, already split in `work/tl/`; Oyo, Yoshiwara), then
-  `split --only SC_S/42/`, 43, 51, 52 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
+- **Next (session ab):** `split --only SC_S/43/` (SC_S/42 ended mid-fight: Oyo's tsukumogami shamisen turns on
+  Kyogo, Kikyo of the Kido Clan behind it), then 51, 52 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
   slash does not take 311). Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45
   rows per call stays under the 4 KB output trim). Session z fix: tlview used to drop every `《..》`, including
   emphasis brackets (`《大蛇の呪い》`, `《妖氣》`, `《鬼》` vanished from the text); it now drops only furigana after a
   kanji / `}` and `《・》` dots, so emphasis shows. ~10 batches fit one worker context. **Never run `split --help`**:
   it has no help, it splits everything (session x did that once and deleted b005-b421 again).
+- **Session aa terms:** Sensoji (Temple), Okuyama, Hatchobori, Takada Village, Kanda River, Yotsuya-mitsuke (kept
+  from SC_S/21), procurer (女衒), Mohoemon Sakaki (与力 -> inspector), Kyo-san (Oyo's name for Kyogo), dark ki (陰氣),
+  tsukumogami / mononoke, Nagarjuna Bodhisattva Eye, brothel master (忘八), Nakanocho. Voices added to
+  style-reference: Jurota, Kanon, Miroku, Oyo, Orin, Sakaki, Mifuyu. Plates: Courier Boy, Freckled Girl (= Kanon),
+  Peddler 1-3, Mask Carver (= Miroku), Woman with a Shamisen (= Kikyo), Shifty-Eyed Man (= Sakaki), Bewitching
+  Courtesan (= Orin), Courtesan's Attendant, Sharp-Eyed Woman / Woman with a Sword (= Mifuyu), Tobacconist,
+  Procurer, Procurer's Ghost. Jurota's English loanwords ("Sorry", "friendly") kept as quoted English.
 - **Session z terms:** bannerman (旗本), serpent's curse, Master (御屋形様, Kido Clan leader; b002/b005 lines fixed to
   "our Master"), Commissioner of Christian Affairs (Inoue Chikugo-no-kami Masashige), Armory Magistrate Shigehisa
   Inoue, Christian Mansion, Kohinata, magistrate's office / guardhouse / constable, Arson and Theft Patrol,
@@ -39,7 +46,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b030 (no reviewer run in sessions x, y, z): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b041 (no reviewer run in sessions x, y, z, aa): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is

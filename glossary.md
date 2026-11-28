@@ -161,6 +161,11 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
+| 陰氣 | dark ki | | the orb's power (Tokisuza, SC_S/42); 陰 alone -> darkness | |
+| 付喪神 | tsukumogami | | object spirits; 物の怪 -> mononoke, "thing-spirit"; 付喪 = 九十九 "ninety-nine" | |
+| 龍樹菩薩眼 | Nagarjuna Bodhisattva Eye | | full name of the Bodhisattva Eye | |
+| 忘八 | brothel master | | 忘八屋 too | |
+| 仲の町 | Nakanocho | | Yoshiwara main street; caption "Nakanocho—6 p.m." | |
 | 女衒 | procurer | | buys poor girls and sells them to the quarters (SC_S/41) | zegen |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
@@ -348,4 +353,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}多葉粉屋{(}た　ば　こ　や{)}の親父 | Tobacconist |
 | 多葉粉屋の親父 | Tobacconist |
 | 女衒の男 | Procurer |
+| 怨霊 | Vengeful Spirit |
+| 時諏佐の声 | Tokisuza's Voice |
+| 女衒の男の霊 | Procurer's Ghost |
+| 与助の声 | Yosuke's Voice |
 
