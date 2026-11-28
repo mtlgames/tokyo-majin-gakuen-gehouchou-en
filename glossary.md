@@ -600,4 +600,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 甲高い声 | Shrill Voice |
 | 番衆たち | Guards |
 | 御厨たち | Mikuriya and the Others |
+| 火盗改方同心の声 | Patrol Constable's Voice |
+| 番衆・壱 | Guard 1 |
+| 番衆・弐 | Guard 2 |
+| 火盗改方同心 | Arson and Theft Patrol Constable |
+| 火盗改たちの声 | Patrol Officers' Voices |
+| 火盗改の声 | Patrol Officer's Voice |
+| 鬼兵隊 | Oni Corps |
 

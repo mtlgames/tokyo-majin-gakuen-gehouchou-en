@@ -68,6 +68,8 @@ def has_term(jp, term):
         a, b = m.start(), m.end()
         if term == "両" and re.match(r"(\(・\))?の", jp[b:]):  # 両の脚 / 両の眼 = "both", not the ryo coin
             continue
+        if term == "勇" and jp[b:b + 1] == "ま":  # 勇ましい = "brave", not Isami
+            continue
         if (a == 0 or kind_of(jp[a - 1]) != kind_of(term[0])) and (b == len(jp) or kind_of(jp[b]) != kind_of(term[-1])):
             return True
     return False
@@ -506,6 +508,7 @@ def _selftest():
     assert problems(u, "Kyogo-san, it's {pm}.", gl) == []
     assert "honorific 京梧さん needs -san" in problems(u, "Kyogo, it's {pm}.", gl)
     assert any("control codes" in x for x in problems(u, "Kyogo-san.", gl))
+    assert not has_term("勇ましいだけ", "勇") and has_term("勇は", "勇")
     print("selftest ok")
 
 
