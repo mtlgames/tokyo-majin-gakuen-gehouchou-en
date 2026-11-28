@@ -63,7 +63,8 @@
   {
    "id": "SC_S/212/4/7",
    "jp": "【雹】{r}御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Master...{w}{c}",
+   "tl": "Master..."
   },
   {
    "id": "SC_S/212/4/8",
@@ -135,7 +136,8 @@
   {
    "id": "SC_S/212/4/21",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hyo—.{w}{c}",
+   "tl": "Hyo—."
   },
   {
    "id": "SC_S/212/4/22",
@@ -160,12 +162,14 @@
   {
    "id": "SC_S/212/5/0",
    "jp": "【雹】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/212/5/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}{pr26}、そなたは、{r}本当に不思議な目をする・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}{pr26}, you truly have strange{r}eyes...{w}{c}",
+   "tl": "{pr26}, you truly have strange eyes..."
   },
   {
    "id": "SC_S/212/5/2",
@@ -180,7 +184,8 @@
   {
    "id": "SC_S/212/6/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/212/6/1",
@@ -200,7 +205,8 @@
   {
    "id": "SC_S/212/7/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/212/7/1",
@@ -220,12 +226,14 @@
   {
    "id": "SC_S/212/8/0",
    "jp": "【雹】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/212/8/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}{pr26}、そなたは、{r}本当に不思議な目をする・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}{pr26}, you truly have strange{r}eyes...{w}{c}",
+   "tl": "{pr26}, you truly have strange eyes..."
   },
   {
    "id": "SC_S/212/8/2",
@@ -320,7 +328,8 @@
   {
    "id": "SC_S/212/14/1",
    "jp": "【九角】{r}だがな、雹。{r}俺も{pr17}と同じ想いだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But you know, Hyo. I feel the same{r}as {pr17}.{w}{c}",
+   "tl": "But you know, Hyo. I feel the same as {pr17}."
   },
   {
    "id": "SC_S/212/14/2",
@@ -341,27 +350,32 @@
   {
    "id": "SC_S/212/14/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}忘れるな、雹。{r}お前は決して人形などではないのだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Never forget, Hyo. You are by no{r}means a puppet.{w}{c}",
+   "tl": "Never forget, Hyo. You are by no means a puppet."
   },
   {
    "id": "SC_S/212/14/6",
    "jp": "【九角】{r}お前はお前の意思で、{r}己の進むべき道を選ぶがいい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Choose the path you must walk by{r}your own will.{w}{c}",
+   "tl": "Choose the path you must walk by your own will."
   },
   {
    "id": "SC_S/212/14/7",
    "jp": "【雹】{r}御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Master...{w}{c}",
+   "tl": "Master..."
   },
   {
    "id": "SC_S/212/14/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}雹―――、{r}今一度、お前に問う。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Hyo—, I ask you once more.{w}{c}",
+   "tl": "Hyo—, I ask you once more."
   },
   {
    "id": "SC_S/212/14/9",
    "jp": "{mo3}【九角】{r}お前からあらゆるものを{r}奪っていった幕府が憎くはないか？{w}{c}",
-   "en": ""
+   "en": "{mo3}【Kozunu】{r}Do you not hate the shogunate that{r}took everything from you?{w}{c}",
+   "tl": "Do you not hate the shogunate that took everything from you?"
   },
   {
    "id": "SC_S/212/14/10",
@@ -372,42 +386,50 @@
   {
    "id": "SC_S/212/14/11",
    "jp": "{mi0}{mu44}{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch02601}【雹】{r}憎うございます・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu44}{ef01x+000y+000w+000h+000s3co3}{w20}{ef10x+000y+000w+000h+000s3ci3}{ch02601}【Hyo】{r}I hate them...{w}{c}",
+   "tl": "I hate them..."
   },
   {
    "id": "SC_S/212/14/12",
    "jp": "【雹】{r}我が村の燃える様を、{r}侍どもの下卑た笑いを思い出すたび、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Each time I recall my village{r}burning, the vulgar laughter of the{w}{c}【Hyo】{r}samurai,{w}{c}",
+   "tl": "Each time I recall my village burning, the vulgar laughter of the samurai,"
   },
   {
    "id": "SC_S/212/14/13",
    "jp": "【雹】{r}怒りと憎しみと―――恐怖が、{r}止めど無くこみ上げてまいります。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}anger and hatred and—fear well up in{r}me without end.{w}{c}",
+   "tl": "anger and hatred and—fear well up in me without end."
   },
   {
    "id": "SC_S/212/14/14",
    "jp": "【九角】{r}ならば行け、雹よ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Then go, Hyo.{w}{c}",
+   "tl": "Then go, Hyo."
   },
   {
    "id": "SC_S/212/14/15",
    "jp": "【九角】{r}行って・・・お前を縛る忌わしい鎖を{r}お前自身の手で断ち切ってくるがいい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Go... and sever the cursed chains{r}that bind you, with your own hands.{w}{c}",
+   "tl": "Go... and sever the cursed chains that bind you, with your own hands."
   },
   {
    "id": "SC_S/212/14/16",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}御意にございます・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}As you command...{w}{c}",
+   "tl": "As you command..."
   },
   {
    "id": "SC_S/212/14/17",
    "jp": "【雹】{r}鬼道衆がひとり、雹、{r}例えこの命に代えても・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I, Hyo, one of the Kido Clan, even{r}should it cost me this life...{w}{c}",
+   "tl": "I, Hyo, one of the Kido Clan, even should it cost me this life..."
   },
   {
    "id": "SC_S/212/14/18",
    "jp": "【雹】{r}我が敵を斃す覚悟にござります。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}am resolved to strike down my foe.{w}{c}",
+   "tl": "am resolved to strike down my foe."
   },
   {
    "id": "SC_S/212/14/19",
@@ -418,22 +440,26 @@
   {
    "id": "SC_S/212/14/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}だがな、雹。{r}死ぬ事は許さん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}But hear me, Hyo. I will not allow{r}you to die.{w}{c}",
+   "tl": "But hear me, Hyo. I will not allow you to die."
   },
   {
    "id": "SC_S/212/14/21",
    "jp": "【九角】{r}たとえ目的を果す事ができなくとも{r}必ず生きてここへ戻れ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Even if you cannot achieve your{r}goal, you must come back here alive.{w}{c}",
+   "tl": "Even if you cannot achieve your goal, you must come back here alive."
   },
   {
    "id": "SC_S/212/14/22",
    "jp": "【九角】{r}良いな―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Understood—.{w}{c}",
+   "tl": "Understood—."
   },
   {
    "id": "SC_S/212/14/23",
    "jp": "【雹】{r}はッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Yes...{w}{c}",
+   "tl": "Yes..."
   },
   {
    "id": "SC_S/212/14/24",
@@ -458,7 +484,8 @@
   {
    "id": "SC_S/212/15/3",
    "jp": "【雹】{r}御屋形様・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Master...{w}{c}",
+   "tl": "Master..."
   },
   {
    "id": "SC_S/212/15/4",
@@ -547,7 +574,8 @@
   {
    "id": "SC_S/212/16/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}それで、御屋形様。{r}あの女が幕臣を相手にしてる間―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}So, Master. While that woman's{r}dealin' with the retainers—,{w}{c}",
+   "tl": "So, Master. While that woman's dealin' with the retainers—,"
   },
   {
    "id": "SC_S/212/16/10",
@@ -557,7 +585,8 @@
   {
    "id": "SC_S/212/16/11",
    "jp": "【九角】{r}無論、雹の援護だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Back up Hyo, of course.{w}{c}",
+   "tl": "Back up Hyo, of course."
   },
   {
    "id": "SC_S/212/16/12",
@@ -948,7 +977,8 @@
   {
    "id": "SC_S/212/37/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}は・・・？{r}儂が父の跡を継いだのは確か―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}Eh...? I believe it was when I{r}succeeded my father—,{w}{c}",
+   "tl": "Eh...? I believe it was when I succeeded my father—,"
   },
   {
    "id": "SC_S/212/37/3",
@@ -959,12 +989,14 @@
   {
    "id": "SC_S/212/37/4",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}いえ・・・、{r}{l}慶長{(}けいちょう{)}の頃よりですので―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}No... it has been since the Keicho{r}era, so—,{w}{c}",
+   "tl": "No... it has been since the Keicho era, so—,"
   },
   {
    "id": "SC_S/212/37/5",
    "jp": "【嵐王】{r}二百八十・・・余年かと。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}two hundred and eighty... odd years,{r}I would say.{w}{c}",
+   "tl": "two hundred and eighty... odd years, I would say."
   },
   {
    "id": "SC_S/212/37/6",
@@ -975,47 +1007,56 @@
   {
    "id": "SC_S/212/37/7",
    "jp": "【九角】{r}徳川が栄えてきたのと同じだけの刻を{r}九角と嵐王は共に過ごしてきたはずだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The Kozunu and the Ran'o have spent{r}as long together as the Tokugawa{w}{c}【Kozunu】{r}have prospered.{w}{c}",
+   "tl": "The Kozunu and the Ran'o have spent as long together as the Tokugawa have prospered."
   },
   {
    "id": "SC_S/212/37/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}《嵐王》というひとつの名の中に{r}記された記憶とともに、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Along with the memories written into{r}the single name \"Ran'o,\"{w}{c}",
+   "tl": "Along with the memories written into the single name \"Ran'o,\""
   },
   {
    "id": "SC_S/212/37/9",
    "jp": "【九角】{r}お前が当家の栄枯盛衰を、俺以上に{r}語り継がれてきた事は知っている。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I know the rise and fall of our{r}house has been handed down to you{w}{c}【Kozunu】{r}more than to me.{w}{c}",
+   "tl": "I know the rise and fall of our house has been handed down to you more than to me."
   },
   {
    "id": "SC_S/212/37/10",
    "jp": "【九角】{r}それ故に、俺以上に復讐を焦る{r}その気持ちもな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}And so I know how you burn for{r}revenge more than I do...{w}{c}",
+   "tl": "And so I know how you burn for revenge more than I do..."
   },
   {
    "id": "SC_S/212/37/11",
    "jp": "【嵐王】{r}若・・・。{w}{c}",
-   "en": ""
+   "en": "【Ran'o】{r}Young lord...{w}{c}",
+   "tl": "Young lord..."
   },
   {
    "id": "SC_S/212/37/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}俺の意思が復讐である事に{r}変わりはない。だがな、嵐王・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}My will is still revenge; that has{r}not changed. But listen, Ran'o...{w}{c}",
+   "tl": "My will is still revenge; that has not changed. But listen, Ran'o..."
   },
   {
    "id": "SC_S/212/37/13",
    "jp": "【九角】{r}お前も俺のいった言葉の意味を{r}しばし考えてみる事だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Think for a while on the meaning of{r}what I said.{w}{c}",
+   "tl": "Think for a while on the meaning of what I said."
   },
   {
    "id": "SC_S/212/37/14",
    "jp": "【九角】{r}未来という言葉の意味を、な・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}On the meaning of the word{r}\"future\"...{w}{c}",
+   "tl": "On the meaning of the word \"future\"..."
   },
   {
    "id": "SC_S/212/37/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九角】{r}行くぞ、{pr17}。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Let's go, {pr17}.{w}{c}",
+   "tl": "Let's go, {pr17}."
   },
   {
    "id": "SC_S/212/37/16",
@@ -1179,7 +1220,8 @@
   {
    "id": "SC_S/212/45/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}正直だな、お前は。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}You're honest.{w}{c}",
+   "tl": "You're honest."
   },
   {
    "id": "SC_S/212/45/1",
@@ -1206,22 +1248,26 @@
   {
    "id": "SC_S/212/47/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}今の俺のやり方では{r}徳川の世を{l}覆{(}くつがえ{)}せぬと嵐王はいう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Ran'o says my way as it stands can't{r}overthrow the Tokugawa age.{w}{c}",
+   "tl": "Ran'o says my way as it stands can't overthrow the Tokugawa age."
   },
   {
    "id": "SC_S/212/47/1",
    "jp": "【九角】{r}ところ構わず火をかけ、人を殺し{r}江戸中を混乱に{l}陥{(}おとしい{)}れれば―――、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Set fires wherever we please, kill{r}people, throw all of Edo into{w}{c}【Kozunu】{r}chaos—,{w}{c}",
+   "tl": "Set fires wherever we please, kill people, throw all of Edo into chaos—,"
   },
   {
    "id": "SC_S/212/47/2",
    "jp": "【九角】{r}それだけでも十分に、幕府という体制を{r}弱体化させる事は可能だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}that alone would be enough to weaken{r}the shogunate as a regime.{w}{c}",
+   "tl": "that alone would be enough to weaken the shogunate as a regime."
   },
   {
    "id": "SC_S/212/47/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【九角】{r}だがそれでは、俺たちの憎む徳川と{r}同じではないのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【Kozunu】{r}But then wouldn't we be the same as{r}the Tokugawa we hate?{w}{c}",
+   "tl": "But then wouldn't we be the same as the Tokugawa we hate?"
   },
   {
    "id": "SC_S/212/47/4",
@@ -1231,7 +1277,8 @@
   {
    "id": "SC_S/212/47/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}俺たちの敵は、徳川とその権力に{r}{l}媚{(}こ{)}びへつらう者たちのみ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Our enemies are only the Tokugawa{r}and those who fawn on their power—.{w}{c}",
+   "tl": "Our enemies are only the Tokugawa and those who fawn on their power—."
   },
   {
    "id": "SC_S/212/47/6",
@@ -1611,7 +1658,8 @@
   {
    "id": "SC_S/212/59/21",
    "jp": "【九桐】{r}風祭・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Kazamatsuri...{w}{c}",
+   "tl": "Kazamatsuri..."
   },
   {
    "id": "SC_S/212/59/22",
@@ -3608,12 +3656,14 @@
   {
    "id": "SC_S/212/140/10",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Hyo—.{w}{c}",
+   "tl": "Hyo—."
   },
   {
    "id": "SC_S/212/140/11",
    "jp": "【雹】{r}は・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Ah...{w}{c}",
+   "tl": "Ah..."
   },
   {
    "id": "SC_S/212/140/12",
@@ -5047,7 +5097,8 @@
   {
    "id": "SC_S/212/207/7",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何ッ！？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What!?{w}{c}",
+   "tl": "Wh-What!?"
   },
   {
    "id": "SC_S/212/207/8",
@@ -8092,7 +8143,8 @@
   {
    "id": "SC_S/212/320/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}正直だな、お前は。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}You're honest.{w}{c}",
+   "tl": "You're honest."
   },
   {
    "id": "SC_S/212/320/1",
@@ -8133,7 +8185,8 @@
   {
    "id": "SC_S/212/322/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}正直だな、お前は。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}You're honest.{w}{c}",
+   "tl": "You're honest."
   },
   {
    "id": "SC_S/212/322/1",
