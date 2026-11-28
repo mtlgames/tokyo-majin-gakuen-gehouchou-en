@@ -98,6 +98,9 @@ def parse_page(jp):
         out["speaker"] = m[1]
         body = body[m.end():]
     view = RUBY_VIEW.sub(lambda r: f"{r[1]}《{r[2]}》", body)
+    # the source also has broken ruby (SC_S/21 4/2 `{l}{)}`, 9/1 `{(}..{)}` with no `{l}`): drop it like ruby,
+    # since the English replaces the whole span
+    view = re.sub(r"\{\(\}(.*?)\{\)\}", r"《\1》", view).replace("{l}", "")
     view = re.sub(r"^(\{r\})+|(\{r\})+$", "", view).replace("{r}", " / ")
     out.update(span=(a, b), view=view)
     return out

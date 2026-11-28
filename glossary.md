@@ -226,4 +226,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 大坂城城代・大久保一翁 | Osaka Castellan Ichio Okubo |
 | 十四代将軍・{l}徳川家茂{(}とくがわいえもち{)} | Shogun Iemochi Tokugawa |
 | {l}高野山阿闍梨{(}こうやさんあじゃり{)}・{l}円空{(}えんくう{)} | Enku, Koya Abbot |
+| 軽そうな若い男の声 | Flippant Young Man's Voice |
+| 軽そうな若い男 | Flippant Young Man |
+| 十手をさした男 | Man with a Jitte |
+| 蕎麦屋の親父 | Soba Shop Owner |
 
