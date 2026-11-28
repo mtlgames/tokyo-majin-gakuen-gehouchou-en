@@ -7,52 +7,62 @@
   {
    "id": "SC_S/123/0/0",
    "jp": "{sbr0}{se62}{sbr1}{se211}{sbr3}{se021}{mi3}{mu41}{fz}{ef01x+000y+000w+000h+006s0bi3}{bg4009}{w20}【京都守護職・松平容保】{r}ば・・・馬鹿なッ。{r}我が鬼兵隊がッ！！無敵の軍がッ！！{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se62}{sbr1}{se211}{sbr3}{se021}{mi3}{mu41}{fz}{ef01x+000y+000w+000h+006s0bi3}{bg4009}{w20}【Lord Katamori Matsudaira】{r}Im... Impossible! My Oni Corps!! My{r}invincible army!!{w}{c}",
+   "tl": "Im... Impossible! My Oni Corps!! My invincible army!!"
   },
   {
    "id": "SC_S/123/0/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}何故、お主らが敗れたか判るか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Do you know why you were defeated?{w}{c}",
+   "tl": "Do you know why you were defeated?"
   },
   {
    "id": "SC_S/123/0/2",
    "jp": "【雄慶】{r}俺たち龍閃組は、多くの人の{r}心と共に歩んで来た。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We of the Ryusengumi have walked{r}together with the hearts of many{w}{c}【Yukei】{r}people.{w}{c}",
+   "tl": "We of the Ryusengumi have walked together with the hearts of many people."
   },
   {
    "id": "SC_S/123/0/3",
    "jp": "【雄慶】{r}心の眼によって、真理を見極め、{r}その真理の{l}刃{(}やいば{)}を以って闘って来た。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We discerned the truth with the eye{r}of the heart, and fought with the{w}{c}【Yukei】{r}blade of that truth.{w}{c}",
+   "tl": "We discerned the truth with the eye of the heart, and fought with the blade of that truth."
   },
   {
    "id": "SC_S/123/0/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}{l}自心{(}じしん{)}もし正しければ、{r}{l}万境{(}ばんきょう{)}ことごとく{l}帰{(}き{)}す。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}If one's own heart is right, all the{r}world returns to it.{w}{c}",
+   "tl": "If one's own heart is right, all the world returns to it."
   },
   {
    "id": "SC_S/123/0/5",
    "jp": "【雄慶】{r}自心もし{l}邪{(}じゃ{)}なれば、{r}{l}諸塵{(}しょじん{)}に{l}滞{(}とどこお{)}りあり。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}If one's own heart is wicked, one is{r}mired in the dust of the world.{w}{c}",
+   "tl": "If one's own heart is wicked, one is mired in the dust of the world."
   },
   {
    "id": "SC_S/123/0/6",
    "jp": "【雄慶】{r}歪んだ心を宿し、人の心を忘れた{r}お主らに俺たちが斃されよう筈もない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}You, who harbor twisted hearts and{r}have forgotten the hearts of men,{w}{c}【Yukei】{r}could never defeat us.{w}{c}",
+   "tl": "You, who harbor twisted hearts and have forgotten the hearts of men, could never defeat us."
   },
   {
    "id": "SC_S/123/0/7",
    "jp": "【京都守護職・松平容保】{r}くッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Kh...{w}{c}",
+   "tl": "Kh..."
   },
   {
    "id": "SC_S/123/0/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}これ以上、闘っても無意味な事。{r}大人しく{l}退{(}ひ{)}くが賢明というものだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Fighting further is pointless. It{r}would be wise to withdraw quietly.{w}{c}",
+   "tl": "Fighting further is pointless. It would be wise to withdraw quietly."
   },
   {
    "id": "SC_S/123/0/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}くッ、貴様、{r}儂に命令するかッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}Kh, you dare give me orders!!{w}{c}",
+   "tl": "Kh, you dare give me orders!!"
   },
   {
    "id": "SC_S/123/0/10",
@@ -63,12 +73,14 @@
   {
    "id": "SC_S/123/0/11",
    "jp": "【京都守護職・松平容保】{r}儂に逆らうという事は、{r}幕府に逆らうという事だッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}To defy me is to defy the{r}shogunate!!{w}{c}",
+   "tl": "To defy me is to defy the shogunate!!"
   },
   {
    "id": "SC_S/123/0/12",
    "jp": "【京都守護職・松平容保】{r}幕府に逆らって、{r}生きていけると思っておるのかッ？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Do you think you can defy the{r}shogunate and live!?{w}{c}",
+   "tl": "Do you think you can defy the shogunate and live!?"
   },
   {
    "id": "SC_S/123/0/13",
@@ -78,7 +90,8 @@
   {
    "id": "SC_S/123/1/0",
    "jp": "【京都守護職・松平容保】{r}ぬ、ぬううッ！？{r}き、貴様ァァッ―――。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-Whaaat!? Y-You wretch—{w}{c}",
+   "tl": "Wh-Whaaat!? Y-You wretch—"
   },
   {
    "id": "SC_S/123/1/1",
@@ -88,7 +101,8 @@
   {
    "id": "SC_S/123/2/0",
    "jp": "【京都守護職・松平容保】{r}ば、馬鹿なッ！！{r}あり得ぬ事をッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Im-Impossible!! This cannot be—!!{w}{c}",
+   "tl": "Im-Impossible!! This cannot be—!!"
   },
   {
    "id": "SC_S/123/2/1",
@@ -98,7 +112,8 @@
   {
    "id": "SC_S/123/3/0",
    "jp": "【京都守護職・松平容保】{r}ば、馬鹿なッ！！{r}あり得ぬ事をッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Im-Impossible!! This cannot be—!!{w}{c}",
+   "tl": "Im-Impossible!! This cannot be—!!"
   },
   {
    "id": "SC_S/123/3/1",
@@ -108,7 +123,8 @@
   {
    "id": "SC_S/123/4/0",
    "jp": "【京都守護職・松平容保】{r}ぬ、ぬううッ！？{r}き、貴様ァァッ―――。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-Whaaat!? Y-You wretch—{w}{c}",
+   "tl": "Wh-Whaaat!? Y-You wretch—"
   },
   {
    "id": "SC_S/123/4/1",
@@ -118,12 +134,14 @@
   {
    "id": "SC_S/123/5/0",
    "jp": "【京都守護職・松平容保】{r}ば、馬鹿な事をッ！！{r}二百六十年続いてきた徳川幕府に、{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-What foolishness!! You mean to{r}stand against the Tokugawa{w}{c}【Lord Katamori Matsudaira】{r}shogunate,{w}{c}",
+   "tl": "Wh-What foolishness!! You mean to stand against the Tokugawa shogunate,"
   },
   {
    "id": "SC_S/123/5/1",
    "jp": "【京都守護職・松平容保】{r}あくまでたてついて{r}生きていくというのかッ！？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}which has endured for two hundred{r}sixty years, and live!?{w}{c}",
+   "tl": "which has endured for two hundred sixty years, and live!?"
   },
   {
    "id": "SC_S/123/5/2",
@@ -133,17 +151,20 @@
   {
    "id": "SC_S/123/6/0",
    "jp": "{si0}{se4}【京都守護職・松平容保】{r}は、ははは、そうだッ。{r}二百六十年続いてきた徳川幕府に、{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Lord Katamori Matsudaira】{r}Ha, ha ha ha, that is right. To{r}think you can stand against the{w}{c}【Lord Katamori Matsudaira】{r}Tokugawa shogunate,{w}{c}",
+   "tl": "Ha, ha ha ha, that is right. To think you can stand against the Tokugawa shogunate,"
   },
   {
    "id": "SC_S/123/6/1",
    "jp": "【京都守護職・松平容保】{r}立てついて生きていこうなど{r}愚の骨頂！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}which has endured for two hundred{r}sixty years, and live—the height of{w}{c}【Lord Katamori Matsudaira】{r}folly!!{w}{c}",
+   "tl": "which has endured for two hundred sixty years, and live—the height of folly!!"
   },
   {
    "id": "SC_S/123/6/2",
    "jp": "【京都守護職・松平容保】{r}できようはずもない事ッ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}It cannot be done.{w}{c}",
+   "tl": "It cannot be done."
   },
   {
    "id": "SC_S/123/6/3",
@@ -153,12 +174,14 @@
   {
    "id": "SC_S/123/7/0",
    "jp": "【京都守護職・松平容保】{r}ば、馬鹿な事をッ！！{r}二百六十年続いてきた徳川幕府に、{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-What foolishness!! You mean to{r}stand against the Tokugawa{w}{c}【Lord Katamori Matsudaira】{r}shogunate,{w}{c}",
+   "tl": "Wh-What foolishness!! You mean to stand against the Tokugawa shogunate,"
   },
   {
    "id": "SC_S/123/7/1",
    "jp": "【京都守護職・松平容保】{r}あくまでたてついて{r}生きていくというのかッ！？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}which has endured for two hundred{r}sixty years, and live!?{w}{c}",
+   "tl": "which has endured for two hundred sixty years, and live!?"
   },
   {
    "id": "SC_S/123/7/2",
@@ -168,17 +191,20 @@
   {
    "id": "SC_S/123/8/0",
    "jp": "{si0}{se4}【京都守護職・松平容保】{r}は、ははは、そうだッ。{r}二百六十年続いてきた徳川幕府に、{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Lord Katamori Matsudaira】{r}Ha, ha ha ha, that is right. To{r}think you can stand against the{w}{c}【Lord Katamori Matsudaira】{r}Tokugawa shogunate,{w}{c}",
+   "tl": "Ha, ha ha ha, that is right. To think you can stand against the Tokugawa shogunate,"
   },
   {
    "id": "SC_S/123/8/1",
    "jp": "【京都守護職・松平容保】{r}立てついて生きていこうなど{r}愚の骨頂！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}which has endured for two hundred{r}sixty years, and live—the height of{w}{c}【Lord Katamori Matsudaira】{r}folly!!{w}{c}",
+   "tl": "which has endured for two hundred sixty years, and live—the height of folly!!"
   },
   {
    "id": "SC_S/123/8/2",
    "jp": "【京都守護職・松平容保】{r}できようはずもない事ッ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}It cannot be done.{w}{c}",
+   "tl": "It cannot be done."
   },
   {
    "id": "SC_S/123/8/3",
@@ -188,7 +214,8 @@
   {
    "id": "SC_S/123/9/0",
    "jp": "【京都守護職・松平容保】{r}ぬ、ぬううッ！？{r}き、貴様ァァッ―――。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-Whaaat!? Y-You wretch—{w}{c}",
+   "tl": "Wh-Whaaat!? Y-You wretch—"
   },
   {
    "id": "SC_S/123/9/1",
@@ -204,17 +231,20 @@
   {
    "id": "SC_S/123/10/1",
    "jp": "【京都守護職・松平容保】{r}おいッ、何を見ておるッ！！{r}この者共を斬り殺さんかッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Hey, what are you gawking at!! Cut{r}these people down!!{w}{c}",
+   "tl": "Hey, what are you gawking at!! Cut these people down!!"
   },
   {
    "id": "SC_S/123/10/2",
    "jp": "【火盗改たち】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Patrol Officers】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/10/3",
    "jp": "{mo3}【男の声】{r}火盗改の使命は、{r}この江戸を護る事だ。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Man's Voice】{r}The duty of the Arson and Theft{r}Patrol is to protect this Edo.{w}{c}",
+   "tl": "The duty of the Arson and Theft Patrol is to protect this Edo."
   },
   {
    "id": "SC_S/123/10/4",
@@ -225,97 +255,116 @@
   {
    "id": "SC_S/123/10/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{mi0}{mu51}{ef14x+000y+000w+000h+000s3ci3}{ch04903}【御厨】{r}{l}邪{(}よこしま{)}なる者を裁き、{r}正しき世を創る事だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{mi0}{mu51}{ef14x+000y+000w+000h+000s3ci3}{ch04903}【Mikuriya】{r}To judge the wicked and build a{r}righteous world.{w}{c}",
+   "tl": "To judge the wicked and build a righteous world."
   },
   {
    "id": "SC_S/123/10/6",
    "jp": "【京梧】{r}八丁堀ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hatchobori!!{w}{c}",
+   "tl": "Hatchobori!!"
   },
   {
    "id": "SC_S/123/10/7",
    "jp": "【京都守護職・松平容保】{r}貴様・・・{r}どうやって牢を抜け出したッ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}You... How did you get out of the{r}jail?{w}{c}",
+   "tl": "You... How did you get out of the jail?"
   },
   {
    "id": "SC_S/123/10/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}思い出せ。我らは、{r}殺戮の為の組織ではない筈だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Remember. We are not an organization{r}made for slaughter.{w}{c}",
+   "tl": "Remember. We are not an organization made for slaughter."
   },
   {
    "id": "SC_S/123/10/9",
    "jp": "【火盗改たち】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Patrol Officers】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/10/10",
    "jp": "【御厨】{r}いつから、我らは、{r}その様な組織に成り下がった？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Since when have we sunk to being{r}such an organization?{w}{c}",
+   "tl": "Since when have we sunk to being such an organization?"
   },
   {
    "id": "SC_S/123/10/11",
    "jp": "【御厨】{r}いつから、意志を持たぬ狗に{r}成り下がったのだ？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Since when have we sunk to being{r}dogs with no will of their own?{w}{c}",
+   "tl": "Since when have we sunk to being dogs with no will of their own?"
   },
   {
    "id": "SC_S/123/10/12",
    "jp": "【京都守護職・松平容保】{r}狗がッ。偉そうな口を効くなッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}You dog! Don't you talk big to me!!{w}{c}",
+   "tl": "You dog! Don't you talk big to me!!"
   },
   {
    "id": "SC_S/123/10/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}そう―――我らは、幕府の狗だ。{r}だが、ただの狗ではない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}Yes—we are the shogunate's dogs. But{r}not mere dogs.{w}{c}",
+   "tl": "Yes—we are the shogunate's dogs. But not mere dogs."
   },
   {
    "id": "SC_S/123/10/14",
    "jp": "【火盗改たち】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Patrol Officers】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/10/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04901}【御厨】{r}高き志を持った猛き狗の群だッ。{r}何者も、その道を塞ぐ事はできぬ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04901}【Mikuriya】{r}We are a pack of fierce dogs with{r}lofty ideals! No one can block our{w}{c}【Mikuriya】{r}path.{w}{c}",
+   "tl": "We are a pack of fierce dogs with lofty ideals! No one can block our path."
   },
   {
    "id": "SC_S/123/10/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}たとえ、それが、{r}将軍その人だとしても―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Even if it should be the shogun{r}himself—{w}{c}",
+   "tl": "Even if it should be the shogun himself—"
   },
   {
    "id": "SC_S/123/10/17",
    "jp": "【京都守護職・松平容保】{r}何をォ？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}What?{w}{c}",
+   "tl": "What?"
   },
   {
    "id": "SC_S/123/10/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11200}【榊】{r}そうよ。それが、あたしたちの正義。{r}火盗改が、火盗改たる理由よ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11200}【Sakaki】{r}That's right. That is our justice.{r}The reason the Arson and Theft{w}{c}【Sakaki】{r}Patrol is the Arson and Theft{r}Patrol.{w}{c}",
+   "tl": "That's right. That is our justice. The reason the Arson and Theft Patrol is the Arson and Theft Patrol."
   },
   {
    "id": "SC_S/123/10/19",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06801}【与助】{r}やいやいやいッ！！{r}{l}容保{(}かたもり{)}だか、{l}片栗{(}かたくり{)}だか知らねェが、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06801}【Yosuke】{r}Hey, hey, hey!! Katamori or Katakuri{r}or whatever ya are,{w}{c}",
+   "tl": "Hey, hey, hey!! Katamori or Katakuri or whatever ya are,"
   },
   {
    "id": "SC_S/123/10/20",
    "jp": "【与助】{r}女に{l}刀{(}かたな{)}を向けるなんて、{r}男の風上にも置けねェぜ！！{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}pointin' a sword at a woman? That{r}ain't fit for a man!!{w}{c}",
+   "tl": "pointin' a sword at a woman? That ain't fit for a man!!"
   },
   {
    "id": "SC_S/123/10/21",
    "jp": "【京都守護職・松平容保】{r}貴様らァ・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}You people...{w}{c}",
+   "tl": "You people..."
   },
   {
    "id": "SC_S/123/10/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}この寺の者たちと我ら―――、{r}その想いに違いはない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}The people of this temple and{r}we—there is no difference in what we{w}{c}【Mikuriya】{r}feel.{w}{c}",
+   "tl": "The people of this temple and we—there is no difference in what we feel."
   },
   {
    "id": "SC_S/123/10/23",
    "jp": "【御厨】{r}そうだな？{pr49}。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Isn't that right, {pr49}?{w}{c}",
+   "tl": "Isn't that right, {pr49}?"
   },
   {
    "id": "SC_S/123/10/24",
@@ -325,12 +374,14 @@
   {
    "id": "SC_S/123/11/0",
    "jp": "【御厨】{r}うむ、俺たちとお前たち―――、{r}見つめる先は同じだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Yes. We and you—we are looking{r}toward the same place.{w}{c}",
+   "tl": "Yes. We and you—we are looking toward the same place."
   },
   {
    "id": "SC_S/123/11/1",
    "jp": "【御厨】{r}今ははっきりそうだと{r}信じる事ができる。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Now I can believe that clearly.{w}{c}",
+   "tl": "Now I can believe that clearly."
   },
   {
    "id": "SC_S/123/11/2",
@@ -340,7 +391,8 @@
   {
    "id": "SC_S/123/12/0",
    "jp": "【御厨】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Mm.{w}{c}",
+   "tl": "Mm."
   },
   {
    "id": "SC_S/123/12/1",
@@ -350,7 +402,8 @@
   {
    "id": "SC_S/123/13/0",
    "jp": "【御厨】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Mm.{w}{c}",
+   "tl": "Mm."
   },
   {
    "id": "SC_S/123/13/1",
@@ -360,7 +413,8 @@
   {
    "id": "SC_S/123/14/0",
    "jp": "【御厨】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Mm.{w}{c}",
+   "tl": "Mm."
   },
   {
    "id": "SC_S/123/14/1",
@@ -370,17 +424,20 @@
   {
    "id": "SC_S/123/15/0",
    "jp": "【御厨】{r}鎮まれ、{pr49}。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Calm down, {pr49}.{w}{c}",
+   "tl": "Calm down, {pr49}."
   },
   {
    "id": "SC_S/123/15/1",
    "jp": "【御厨】{r}この男ひとり斃したところで、{r}誰が喜ぶ訳でもない・・・。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Striking down this one man would{r}make no one happy...{w}{c}",
+   "tl": "Striking down this one man would make no one happy..."
   },
   {
    "id": "SC_S/123/15/2",
    "jp": "【御厨】{r}それはお前が一番よく{r}理解しているはずだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}You should understand that better{r}than anyone.{w}{c}",
+   "tl": "You should understand that better than anyone."
   },
   {
    "id": "SC_S/123/15/3",
@@ -390,17 +447,20 @@
   {
    "id": "SC_S/123/16/0",
    "jp": "【御厨】{r}臆する事はない。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}There's nothing to fear.{w}{c}",
+   "tl": "There's nothing to fear."
   },
   {
    "id": "SC_S/123/16/1",
    "jp": "【御厨】{r}自分たちの《力》を、{r}信じる事ができるはずだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}You should be able to believe in{r}your own \"power.\"{w}{c}",
+   "tl": "You should be able to believe in your own \"power.\""
   },
   {
    "id": "SC_S/123/16/2",
    "jp": "【御厨】{r}俺たちも、お前たちも―――。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Both us and you—{w}{c}",
+   "tl": "Both us and you—"
   },
   {
    "id": "SC_S/123/16/3",
@@ -410,12 +470,14 @@
   {
    "id": "SC_S/123/17/0",
    "jp": "【御厨】{r}そうだ。俺たちの見つめる先は{r}同じはずだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}That's right. We should be looking{r}toward the same place.{w}{c}",
+   "tl": "That's right. We should be looking toward the same place."
   },
   {
    "id": "SC_S/123/17/1",
    "jp": "【御厨】{r}今の俺にはそうとはっきり{r}信じる事ができる。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Now I can clearly believe that.{w}{c}",
+   "tl": "Now I can clearly believe that."
   },
   {
    "id": "SC_S/123/17/2",
@@ -425,17 +487,20 @@
   {
    "id": "SC_S/123/18/0",
    "jp": "【御厨】{r}迷う事はない。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}There's no need to hesitate.{w}{c}",
+   "tl": "There's no need to hesitate."
   },
   {
    "id": "SC_S/123/18/1",
    "jp": "【御厨】{r}自分たちの《力》を、{r}信じる事ができるはずだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}You should be able to believe in{r}your own \"power.\"{w}{c}",
+   "tl": "You should be able to believe in your own \"power.\""
   },
   {
    "id": "SC_S/123/18/2",
    "jp": "【御厨】{r}俺たちも、お前たちも―――。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Both us and you—{w}{c}",
+   "tl": "Both us and you—"
   },
   {
    "id": "SC_S/123/18/3",
@@ -445,17 +510,20 @@
   {
    "id": "SC_S/123/19/0",
    "jp": "【御厨】{r}迷う事はない。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}There's no need to hesitate.{w}{c}",
+   "tl": "There's no need to hesitate."
   },
   {
    "id": "SC_S/123/19/1",
    "jp": "【御厨】{r}自分たちの《力》を、{r}信じる事ができるはずだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}You should be able to believe in{r}your own \"power.\"{w}{c}",
+   "tl": "You should be able to believe in your own \"power.\""
   },
   {
    "id": "SC_S/123/19/2",
    "jp": "【御厨】{r}俺たちも、お前たちも―――。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Both us and you—{w}{c}",
+   "tl": "Both us and you—"
   },
   {
    "id": "SC_S/123/19/3",
@@ -465,12 +533,14 @@
   {
    "id": "SC_S/123/20/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}そうか。{r}揃いも揃って馬鹿な奴らよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}I see. Fools, every last one of you.{w}{c}",
+   "tl": "I see. Fools, every last one of you."
   },
   {
    "id": "SC_S/123/20/1",
    "jp": "【京都守護職・松平容保】{r}徳川幕府を相手に{r}勝てると思っておるのか？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Do you think you can win against the{r}Tokugawa shogunate?{w}{c}",
+   "tl": "Do you think you can win against the Tokugawa shogunate?"
   },
   {
    "id": "SC_S/123/20/2",
@@ -481,47 +551,56 @@
   {
    "id": "SC_S/123/20/3",
    "jp": "【京都守護職・松平容保】{r}この愚か者共がッ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}You fools.{w}{c}",
+   "tl": "You fools."
   },
   {
    "id": "SC_S/123/20/4",
    "jp": "【男の大声】{r}愚かなのは、お前さんの方だよ。{w}{c}",
-   "en": ""
+   "en": "【Man's Loud Voice】{r}The fool here is you, my friend.{w}{c}",
+   "tl": "The fool here is you, my friend."
   },
   {
    "id": "SC_S/123/20/5",
    "jp": "【京都守護職・松平容保】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/123/20/6",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{mi0}{mu15}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}久しぶりだな、容保殿。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{mi0}{mu15}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Long time no see, Katamori-dono.{w}{c}",
+   "tl": "Long time no see, Katamori-dono."
   },
   {
    "id": "SC_S/123/20/7",
    "jp": "【京都守護職・松平容保】{r}おッ、お主はッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Y-You!!{w}{c}",
+   "tl": "Y-You!!"
   },
   {
    "id": "SC_S/123/20/8",
    "jp": "【京梧】{r}おっさんッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Old man!!{w}{c}",
+   "tl": "Old man!!"
   },
   {
    "id": "SC_S/123/20/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}この古寺も随分と{r}賑やかになったものじゃな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}This old temple has become quite{r}lively.{w}{c}",
+   "tl": "This old temple has become quite lively."
   },
   {
    "id": "SC_S/123/20/10",
    "jp": "【雄慶】{r}円空先生ッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Enku-sensei!{w}{c}",
+   "tl": "Enku-sensei!"
   },
   {
    "id": "SC_S/123/20/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}お前さんたち、{r}無事だったかい？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}You folks all right?{w}{c}",
+   "tl": "You folks all right?"
   },
   {
    "id": "SC_S/123/20/12",
@@ -531,12 +610,14 @@
   {
    "id": "SC_S/123/21/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【風々斎】{r}はははッ。相変わらず{r}元気そうで良かったよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Fufusai】{r}Ha ha! Glad to see you're as lively{r}as ever.{w}{c}",
+   "tl": "Ha ha! Glad to see you're as lively as ever."
   },
   {
    "id": "SC_S/123/21/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}死んじまってたら、{r}俺の苦労が元も子もねえ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}If you'd gone and died, all my{r}trouble would've been for nothing.{w}{c}",
+   "tl": "If you'd gone and died, all my trouble would've been for nothing."
   },
   {
    "id": "SC_S/123/21/2",
@@ -547,7 +628,8 @@
   {
    "id": "SC_S/123/21/3",
    "jp": "【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/21/4",
@@ -557,7 +639,8 @@
   {
    "id": "SC_S/123/22/0",
    "jp": "【風々斎】{r}それは良かった。死んじまってたら、{r}俺の苦労が元も子もねえ。{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}Good to hear. If you'd gone and{r}died, all my trouble would've been{w}{c}【Fufusai】{r}for nothing.{w}{c}",
+   "tl": "Good to hear. If you'd gone and died, all my trouble would've been for nothing."
   },
   {
    "id": "SC_S/123/22/1",
@@ -568,7 +651,8 @@
   {
    "id": "SC_S/123/22/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/22/3",
@@ -578,7 +662,8 @@
   {
    "id": "SC_S/123/23/0",
    "jp": "【風々斎】{r}それは良かった。死んじまってたら、{r}俺の苦労が元も子もねえ。{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}Good to hear. If you'd gone and{r}died, all my trouble would've been{w}{c}【Fufusai】{r}for nothing.{w}{c}",
+   "tl": "Good to hear. If you'd gone and died, all my trouble would've been for nothing."
   },
   {
    "id": "SC_S/123/23/1",
@@ -589,7 +674,8 @@
   {
    "id": "SC_S/123/23/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/23/3",
@@ -599,7 +685,8 @@
   {
    "id": "SC_S/123/24/0",
    "jp": "【風々斎】{r}それは良かった。死んじまってたら、{r}俺の苦労が元も子もねえ。{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}Good to hear. If you'd gone and{r}died, all my trouble would've been{w}{c}【Fufusai】{r}for nothing.{w}{c}",
+   "tl": "Good to hear. If you'd gone and died, all my trouble would've been for nothing."
   },
   {
    "id": "SC_S/123/24/1",
@@ -610,7 +697,8 @@
   {
    "id": "SC_S/123/24/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/24/3",
@@ -620,12 +708,14 @@
   {
    "id": "SC_S/123/25/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【風々斎】{r}はははッ、{r}そんな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Fufusai】{r}Ha ha, don't make that face.{w}{c}",
+   "tl": "Ha ha, don't make that face."
   },
   {
    "id": "SC_S/123/25/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/25/2",
@@ -641,12 +731,14 @@
   {
    "id": "SC_S/123/26/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【風々斎】{r}はははッ、{r}そんな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Fufusai】{r}Ha ha, don't make that face.{w}{c}",
+   "tl": "Ha ha, don't make that face."
   },
   {
    "id": "SC_S/123/26/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/26/2",
@@ -662,12 +754,14 @@
   {
    "id": "SC_S/123/27/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【風々斎】{r}はははッ、{r}そんな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Fufusai】{r}Ha ha, don't make that face.{w}{c}",
+   "tl": "Ha ha, don't make that face."
   },
   {
    "id": "SC_S/123/27/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/27/2",
@@ -683,12 +777,14 @@
   {
    "id": "SC_S/123/28/0",
    "jp": "【風々斎】{r}何だい？{r}どっかやられたのかい？{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}What's wrong? You get hurt{r}somewhere?{w}{c}",
+   "tl": "What's wrong? You get hurt somewhere?"
   },
   {
    "id": "SC_S/123/28/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/28/2",
@@ -704,12 +800,14 @@
   {
    "id": "SC_S/123/29/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【風々斎】{r}はははッ、{r}そんな顔すんなよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Fufusai】{r}Ha ha, don't make that face.{w}{c}",
+   "tl": "Ha ha, don't make that face."
   },
   {
    "id": "SC_S/123/29/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【風々斎】{r}波が高くてな。大坂から江戸に船で{r}連れて来んのに手間取っちまった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Fufusai】{r}The waves were high. Took me a while{r}to bring 'em by boat from Osaka to{w}{c}【Fufusai】{r}Edo.{w}{c}",
+   "tl": "The waves were high. Took me a while to bring 'em by boat from Osaka to Edo."
   },
   {
    "id": "SC_S/123/29/2",
@@ -725,32 +823,38 @@
   {
    "id": "SC_S/123/30/0",
    "jp": "【京都守護職・松平容保】{r}貴様ら・・・、{r}何故、ここに・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}You... Why are you here...{w}{c}",
+   "tl": "You... Why are you here..."
   },
   {
    "id": "SC_S/123/30/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}人を使って、あれこれ探ってるのは{r}何もお前さんだけじゃねえって事さ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Means you ain't the only one who{r}uses people to go snooping around.{w}{c}",
+   "tl": "Means you ain't the only one who uses people to go snooping around."
   },
   {
    "id": "SC_S/123/30/2",
    "jp": "【風々斎】{r}お前さんが、鬼兵隊を開発してたのを{r}家茂様が知らないとでも思ったのか？{w}{c}",
-   "en": ""
+   "en": "【Fufusai】{r}Did you think Iemochi-sama didn't{r}know you were developing the Oni{w}{c}【Fufusai】{r}Corps?{w}{c}",
+   "tl": "Did you think Iemochi-sama didn't know you were developing the Oni Corps?"
   },
   {
    "id": "SC_S/123/30/3",
    "jp": "【京都守護職・松平容保】{r}何ィ・・・？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_S/123/30/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+006s0bi3}{bg4009}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}おいッ、あのおっさん、{r}将軍の知り合いなのかよ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+006s0bi3}{bg4009}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Hey, is that old man pals with the{r}shogun or somethin'?{w}{c}",
+   "tl": "Hey, is that old man pals with the shogun or somethin'?"
   },
   {
    "id": "SC_S/123/30/5",
    "jp": "【御厨】{r}ばッ、馬鹿者ッ！！{r}あの御方が、誰だか知らぬのか？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}F-Fool!! Do you not know who that{r}is?{w}{c}",
+   "tl": "F-Fool!! Do you not know who that is?"
   },
   {
    "id": "SC_S/123/30/6",
@@ -761,37 +865,44 @@
   {
    "id": "SC_S/123/30/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}あの御方は、{l}軍艦奉行{(}ぐんかんぶぎょう{)}の{r}{l}勝{(}かつ{)}{l}安房守{(}あわのかみ{)}様なるぞ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}That is the Navy Magistrate, Katsu{r}Awa-no-kami-sama!{w}{c}",
+   "tl": "That is the Navy Magistrate, Katsu Awa-no-kami-sama!"
   },
   {
    "id": "SC_S/123/30/8",
    "jp": "【京梧】{r}勝安房守？勝っていや、{r}開国派で有名なあの勝か？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Katsu Awa-no-kami? Katsu, as in the{r}famous Katsu who wants to open up{w}{c}【Kyogo】{r}the country?{w}{c}",
+   "tl": "Katsu Awa-no-kami? Katsu, as in the famous Katsu who wants to open up the country?"
   },
   {
    "id": "SC_S/123/30/9",
    "jp": "【軍艦奉行・勝{l}麟太郎{(}りんたろう{)}】{r}何だい。バラしちまって。{r}内緒にしとこうと思ったのによ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Aw, what'd you go and spill it for?{r}I was gonna keep that a secret.{w}{c}",
+   "tl": "Aw, what'd you go and spill it for? I was gonna keep that a secret."
   },
   {
    "id": "SC_S/123/30/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04905}【御厨】{r}こッ、これは申し訳ありませんッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04905}【Mikuriya】{r}I-I beg your pardon, sir!!{w}{c}",
+   "tl": "I-I beg your pardon, sir!!"
   },
   {
    "id": "SC_S/123/30/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr2}{se01}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05602}【軍艦奉行・勝麟太郎】{r}はははッ。冗談だよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr2}{se01}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Navy Magistrate Rintaro Katsu】{r}Ha ha! Just kidding.{w}{c}",
+   "tl": "Ha ha! Just kidding."
   },
   {
    "id": "SC_S/123/30/12",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}あの時は、家茂様に、内密に{r}大坂へ呼ばれた時だったからな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}Back then, Iemochi-sama had called{r}me to Osaka in secret.{w}{c}",
+   "tl": "Back then, Iemochi-sama had called me to Osaka in secret."
   },
   {
    "id": "SC_S/123/30/13",
    "jp": "【軍艦奉行・勝麟太郎】{r}本名を明かす訳にゃいかなくてね。{r}勘弁してくれや。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}So I couldn't go telling folks my{r}real name. Go easy on me.{w}{c}",
+   "tl": "So I couldn't go telling folks my real name. Go easy on me."
   },
   {
    "id": "SC_S/123/30/14",
@@ -801,7 +912,8 @@
   {
    "id": "SC_S/123/31/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}おいおい、よしてくれよ。{r}今まで通り、気さくに頼むぜ。な？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Hey now, cut that out. Keep treating{r}me friendly like before, huh?{w}{c}",
+   "tl": "Hey now, cut that out. Keep treating me friendly like before, huh?"
   },
   {
    "id": "SC_S/123/31/1",
@@ -811,12 +923,14 @@
   {
    "id": "SC_S/123/32/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}おう、ありがとよ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Hey, thanks.{w}{c}",
+   "tl": "Hey, thanks."
   },
   {
    "id": "SC_S/123/32/1",
    "jp": "【軍艦奉行・勝麟太郎】{r}実は俺もちょいとした隠密気分を{r}味わえて悪い気はしなかったんだがね。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Truth is, I kinda enjoyed feeling{r}like a bit of a secret agent.{w}{c}",
+   "tl": "Truth is, I kinda enjoyed feeling like a bit of a secret agent."
   },
   {
    "id": "SC_S/123/32/2",
@@ -826,12 +940,14 @@
   {
    "id": "SC_S/123/33/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}おう、ありがとよ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Hey, thanks.{w}{c}",
+   "tl": "Hey, thanks."
   },
   {
    "id": "SC_S/123/33/1",
    "jp": "【軍艦奉行・勝麟太郎】{r}実は俺もちょいとした隠密気分を{r}味わえて悪い気はしなかったんだがね。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Truth is, I kinda enjoyed feeling{r}like a bit of a secret agent.{w}{c}",
+   "tl": "Truth is, I kinda enjoyed feeling like a bit of a secret agent."
   },
   {
    "id": "SC_S/123/33/2",
@@ -841,7 +957,8 @@
   {
    "id": "SC_S/123/34/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}はははッ。おう、これからも{r}気さくに頼むぜ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Ha ha! Yeah, keep treating me{r}friendly from now on.{w}{c}",
+   "tl": "Ha ha! Yeah, keep treating me friendly from now on."
   },
   {
    "id": "SC_S/123/34/1",
@@ -851,7 +968,8 @@
   {
    "id": "SC_S/123/35/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}悪気があった訳じゃねェさ。{r}これからも気さくに頼むぜ。な？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}I didn't mean any harm by it. Keep{r}treating me friendly from now on,{w}{c}【Navy Magistrate Rintaro Katsu】{r}huh?{w}{c}",
+   "tl": "I didn't mean any harm by it. Keep treating me friendly from now on, huh?"
   },
   {
    "id": "SC_S/123/35/1",
@@ -861,12 +979,14 @@
   {
    "id": "SC_S/123/36/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}こいつはすまねェ事をしたかな。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Guess I did you wrong there.{w}{c}",
+   "tl": "Guess I did you wrong there."
   },
   {
    "id": "SC_S/123/36/1",
    "jp": "【軍艦奉行・勝麟太郎】{r}俺としちゃ、ちょいとした隠密気分で{r}悪い気はしなかったんだがね。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}For my part, I kinda enjoyed feeling{r}like a bit of a secret agent.{w}{c}",
+   "tl": "For my part, I kinda enjoyed feeling like a bit of a secret agent."
   },
   {
    "id": "SC_S/123/36/2",
@@ -876,7 +996,8 @@
   {
    "id": "SC_S/123/37/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}悪気があった訳じゃねェさ。{r}これからも気さくに頼むぜ。な？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}I didn't mean any harm by it. Keep{r}treating me friendly from now on,{w}{c}【Navy Magistrate Rintaro Katsu】{r}huh?{w}{c}",
+   "tl": "I didn't mean any harm by it. Keep treating me friendly from now on, huh?"
   },
   {
    "id": "SC_S/123/37/1",
@@ -886,7 +1007,8 @@
   {
    "id": "SC_S/123/38/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}おいおい、よしてくれよ。{r}今まで通り、気さくに頼むぜ。な？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Hey now, cut that out. Keep treating{r}me friendly like before, huh?{w}{c}",
+   "tl": "Hey now, cut that out. Keep treating me friendly like before, huh?"
   },
   {
    "id": "SC_S/123/38/1",
@@ -896,7 +1018,8 @@
   {
    "id": "SC_S/123/39/0",
    "jp": "【軍艦奉行・勝麟太郎】{r}悪気があった訳じゃねェさ。{r}これからも気さくに頼むぜ。な？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}I didn't mean any harm by it. Keep{r}treating me friendly from now on,{w}{c}【Navy Magistrate Rintaro Katsu】{r}huh?{w}{c}",
+   "tl": "I didn't mean any harm by it. Keep treating me friendly from now on, huh?"
   },
   {
    "id": "SC_S/123/39/1",
@@ -906,112 +1029,134 @@
   {
    "id": "SC_S/123/40/0",
    "jp": "【雄慶】{r}やはり、勝先生でしたか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}So it was you, Katsu-sensei.{w}{c}",
+   "tl": "So it was you, Katsu-sensei."
   },
   {
    "id": "SC_S/123/40/1",
    "jp": "【京梧】{r}何だよ、雄慶。{r}知ってたのかよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What, Yukei? You knew?{w}{c}",
+   "tl": "What, Yukei? You knew?"
   },
   {
    "id": "SC_S/123/40/2",
    "jp": "【雄慶】{r}薄々とな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I had my suspicions.{w}{c}",
+   "tl": "I had my suspicions."
   },
   {
    "id": "SC_S/123/40/3",
    "jp": "【京都守護職・松平容保】{r}勝殿、何用ですかな？{r}{l}斯様{(}かよう{)}な場所に。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Katsu-dono, what business brings you{r}to such a place?{w}{c}",
+   "tl": "Katsu-dono, what business brings you to such a place?"
   },
   {
    "id": "SC_S/123/40/4",
    "jp": "【軍艦奉行・勝麟太郎】{r}何用ですかな―――じゃねえよ。{r}こいつは一体、何の騒ぎだい？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}\"What business brings you\"—don't{r}give me that. What's all this ruckus{w}{c}【Navy Magistrate Rintaro Katsu】{r}about?{w}{c}",
+   "tl": "\"What business brings you\"—don't give me that. What's all this ruckus about?"
   },
   {
    "id": "SC_S/123/40/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【軍艦奉行・勝麟太郎】{r}女子供を大の大人がこんなに{r}{l}雁首{(}がんくび{)}揃えて、囲みやがって。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Navy Magistrate Rintaro Katsu】{r}A pack of grown men all lined up,{r}surrounding women and kids.{w}{c}",
+   "tl": "A pack of grown men all lined up, surrounding women and kids."
   },
   {
    "id": "SC_S/123/40/6",
    "jp": "【京都守護職・松平容保】{r}この者たちは、幕府に反する{r}思想を持つ逆賊共だ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}These people are traitors who hold{r}views opposed to the shogunate.{w}{c}",
+   "tl": "These people are traitors who hold views opposed to the shogunate."
   },
   {
    "id": "SC_S/123/40/7",
    "jp": "【京都守護職・松平容保】{r}捕えようとしたが、抵抗しおったので、{r}止む無く、斬り捨てる処よ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}We tried to seize them, but they{r}resisted, so we had no choice but to{w}{c}【Lord Katamori Matsudaira】{r}cut them down.{w}{c}",
+   "tl": "We tried to seize them, but they resisted, so we had no choice but to cut them down."
   },
   {
    "id": "SC_S/123/40/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【軍艦奉行・勝麟太郎】{r}こいつらが逆賊？{r}馬鹿いっちゃいけねえよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05602}【Navy Magistrate Rintaro Katsu】{r}These folks, traitors? Don't talk{r}nonsense.{w}{c}",
+   "tl": "These folks, traitors? Don't talk nonsense."
   },
   {
    "id": "SC_S/123/40/9",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}こいつらは、家茂様が直々に{r}結成の令を出した公儀隠密だぜ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}They're the shogunate secret agents{r}Iemochi-sama himself ordered formed,{w}{c}【Navy Magistrate Rintaro Katsu】{r}you know.{w}{c}",
+   "tl": "They're the shogunate secret agents Iemochi-sama himself ordered formed, you know."
   },
   {
    "id": "SC_S/123/40/10",
    "jp": "【軍艦奉行・勝麟太郎】{r}逆賊な訳ねえだろうよ。{r}この連中とは、俺も話をした事がある。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}No way they're traitors. I've talked{r}with this bunch myself.{w}{c}",
+   "tl": "No way they're traitors. I've talked with this bunch myself."
   },
   {
    "id": "SC_S/123/40/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【軍艦奉行・勝麟太郎】{r}いや、中々、{r}肝が据わった奴らだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Navy Magistrate Rintaro Katsu】{r}Yeah, they've got plenty of guts.{w}{c}",
+   "tl": "Yeah, they've got plenty of guts."
   },
   {
    "id": "SC_S/123/40/12",
    "jp": "【軍艦奉行・勝麟太郎】{r}幕臣共にも、その爪の{l}垢{(}あか{)}を{l}煎{(}せん{)}じて{r}飲ませてえぐれえだ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}I'd like to make the shogunate's{r}retainers learn a thing or two from{w}{c}【Navy Magistrate Rintaro Katsu】{r}'em.{w}{c}",
+   "tl": "I'd like to make the shogunate's retainers learn a thing or two from 'em."
   },
   {
    "id": "SC_S/123/40/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}{mo3}【京都守護職・松平容保】{r}勝殿が、どう思われたか{r}知らぬが―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}{mo3}【Lord Katamori Matsudaira】{r}I know not what Katsu-dono thought{r}of them, but—{w}{c}",
+   "tl": "I know not what Katsu-dono thought of them, but—"
   },
   {
    "id": "SC_S/123/40/14",
    "jp": "{mi3}{mu27}【京都守護職・松平容保】{r}この者共は、{l}紛{(}まご{)}う事無き{r}幕府という巨人に出来た腫れ物。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}【Lord Katamori Matsudaira】{r}these people are, without a doubt, a{r}boil grown on the giant that is the{w}{c}【Lord Katamori Matsudaira】{r}shogunate.{w}{c}",
+   "tl": "these people are, without a doubt, a boil grown on the giant that is the shogunate."
   },
   {
    "id": "SC_S/123/40/15",
    "jp": "【京都守護職・松平容保】{r}今を置かずして、{r}取り除く事は困難となる。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}If not removed now, it will become{r}hard to remove at all.{w}{c}",
+   "tl": "If not removed now, it will become hard to remove at all."
   },
   {
    "id": "SC_S/123/40/16",
    "jp": "【軍艦奉行・勝麟太郎】{r}そいつは、誰の判断だい。{r}お前さんの独断じゃねえのかい？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}And whose call was that? Weren't it{r}your own?{w}{c}",
+   "tl": "And whose call was that? Weren't it your own?"
   },
   {
    "id": "SC_S/123/40/17",
    "jp": "【京都守護職・松平容保】{r}これは、幕府の意思だ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}This is the will of the shogunate.{w}{c}",
+   "tl": "This is the will of the shogunate."
   },
   {
    "id": "SC_S/123/40/18",
    "jp": "【軍艦奉行・勝麟太郎】{r}幕府の意思ねえ・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}The will of the shogunate, huh...{w}{c}",
+   "tl": "The will of the shogunate, huh..."
   },
   {
    "id": "SC_S/123/40/19",
    "jp": "【軍艦奉行・勝麟太郎】{r}それじゃ聞くが、幕府ってのは{r}徳川幕府の事かい？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Then let me ask, by \"shogunate,\" you{r}mean the Tokugawa shogunate?{w}{c}",
+   "tl": "Then let me ask, by \"shogunate,\" you mean the Tokugawa shogunate?"
   },
   {
    "id": "SC_S/123/40/20",
    "jp": "【京都守護職・松平容保】{r}他にあるかッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}What else is there!!{w}{c}",
+   "tl": "What else is there!!"
   },
   {
    "id": "SC_S/123/40/21",
    "jp": "【軍艦奉行・勝麟太郎】{r}って事は、お前さんは、幕府の命に{r}より{l}龍閃組{(}こいつら{)}を斬ろうってんだ？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}So you're saying you'll cut down the{r}Ryusengumi on the shogunate's{w}{c}【Navy Magistrate Rintaro Katsu】{r}orders?{w}{c}",
+   "tl": "So you're saying you'll cut down the Ryusengumi on the shogunate's orders?"
   },
   {
    "id": "SC_S/123/40/22",
@@ -1022,252 +1167,302 @@
   {
    "id": "SC_S/123/40/23",
    "jp": "【軍艦奉行・勝麟太郎】{r}それは、{l}家茂{(}いえもち{)}様の御意志かい？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Is that Iemochi-sama's will?{w}{c}",
+   "tl": "Is that Iemochi-sama's will?"
   },
   {
    "id": "SC_S/123/40/24",
    "jp": "【京都守護職・松平容保】{r}無論。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Of course.{w}{c}",
+   "tl": "Of course."
   },
   {
    "id": "SC_S/123/40/25",
    "jp": "【軍艦奉行・勝麟太郎】{r}それじゃ、その指示書を{r}見せて貰おうじゃねえか。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Then let's see the written order.{w}{c}",
+   "tl": "Then let's see the written order."
   },
   {
    "id": "SC_S/123/40/26",
    "jp": "【軍艦奉行・勝麟太郎】{r}家茂様の命であるなら、{r}それを書いた{l}書簡{(}しょかん{)}がある筈だ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}If it's Iemochi-sama's command,{r}there oughta be a letter with it in{w}{c}【Navy Magistrate Rintaro Katsu】{r}writing.{w}{c}",
+   "tl": "If it's Iemochi-sama's command, there oughta be a letter with it in writing."
   },
   {
    "id": "SC_S/123/40/27",
    "jp": "【京都守護職・松平容保】{r}見せる必要はない。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}There is no need to show it.{w}{c}",
+   "tl": "There is no need to show it."
   },
   {
    "id": "SC_S/123/40/28",
    "jp": "【京都守護職・松平容保】{r}家茂様が、内密に{r}儂に命を出されたのだ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Iemochi-sama gave the order to me in{r}secret.{w}{c}",
+   "tl": "Iemochi-sama gave the order to me in secret."
   },
   {
    "id": "SC_S/123/40/29",
    "jp": "【軍艦奉行・勝麟太郎】{r}しかし、あの家茂様が、{r}そんな命を出すかねえ？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Still, would Iemochi-sama really{r}give an order like that?{w}{c}",
+   "tl": "Still, would Iemochi-sama really give an order like that?"
   },
   {
    "id": "SC_S/123/40/30",
    "jp": "【京都守護職・松平容保】{r}ほう・・・今の発言、{r}聞き捨てならぬな。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Oh... I cannot let that remark pass.{w}{c}",
+   "tl": "Oh... I cannot let that remark pass."
   },
   {
    "id": "SC_S/123/40/31",
    "jp": "【京都守護職・松平容保】{r}そなたは、儂が{l}狂言{(}きょうげん{)}を{r}いっているとでもいうのか？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Are you saying that I am telling{r}lies?{w}{c}",
+   "tl": "Are you saying that I am telling lies?"
   },
   {
    "id": "SC_S/123/40/32",
    "jp": "【軍艦奉行・勝麟太郎】{r}そう聞こえたかい？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}That how it sounded?{w}{c}",
+   "tl": "That how it sounded?"
   },
   {
    "id": "SC_S/123/40/33",
    "jp": "【京都守護職・松平容保】{r}儂を疑うという事は、{r}家茂様を疑うという事。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}To doubt me is to doubt{r}Iemochi-sama.{w}{c}",
+   "tl": "To doubt me is to doubt Iemochi-sama."
   },
   {
    "id": "SC_S/123/40/34",
    "jp": "【軍艦奉行・勝麟太郎】{r}俺は、ただ本当に家茂様が、そんな{r}命を出したのかっていってるだけさ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}I'm only asking whether Iemochi-sama{r}really gave an order like that.{w}{c}",
+   "tl": "I'm only asking whether Iemochi-sama really gave an order like that."
   },
   {
    "id": "SC_S/123/40/35",
    "jp": "【京都守護職・松平容保】{r}ふんッ。{r}貴様に、幕府の何が判る？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Hmph. What would you know of the{r}shogunate?{w}{c}",
+   "tl": "Hmph. What would you know of the shogunate?"
   },
   {
    "id": "SC_S/123/40/36",
    "jp": "【軍艦奉行・勝麟太郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/40/37",
    "jp": "【京都守護職・松平容保】{r}それよりも、勝殿。お主こそ、{r}{l}売国奴{(}ばいこくど{)}の疑いがかかっておるそうだな。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}More to the point, Katsu-dono. I{r}hear you yourself are suspected of{w}{c}【Lord Katamori Matsudaira】{r}being a traitor to the country.{w}{c}",
+   "tl": "More to the point, Katsu-dono. I hear you yourself are suspected of being a traitor to the country."
   },
   {
    "id": "SC_S/123/40/38",
    "jp": "【京都守護職・松平容保】{r}貴様、幕府の人間でありながら、{r}{l}薩長{(}さっちょう{)}と通じておるという噂も聞く。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}I also hear rumors that you, a man{r}of the shogunate, are in league with{w}{c}【Lord Katamori Matsudaira】{r}Satsuma and Choshu.{w}{c}",
+   "tl": "I also hear rumors that you, a man of the shogunate, are in league with Satsuma and Choshu."
   },
   {
    "id": "SC_S/123/40/39",
    "jp": "【京都守護職・松平容保】{r}返答{l}如何{(}いかん{)}によっては、貴様も{r}{l}謀反人{(}むほんにん{)}として、此処で死んで貰う。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Depending on your answer, you too{r}shall die here as a rebel.{w}{c}",
+   "tl": "Depending on your answer, you too shall die here as a rebel."
   },
   {
    "id": "SC_S/123/40/40",
    "jp": "【軍艦奉行・勝麟太郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/40/41",
    "jp": "【京都守護職・松平容保】{r}それでも、まだ、儂の言動に{r}意義を唱えるつもりか？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Do you still mean to object to what{r}I say and do?{w}{c}",
+   "tl": "Do you still mean to object to what I say and do?"
   },
   {
    "id": "SC_S/123/40/42",
    "jp": "【軍艦奉行・勝麟太郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/40/43",
    "jp": "【京都守護職・松平容保】{r}答えよッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Answer me!!{w}{c}",
+   "tl": "Answer me!!"
   },
   {
    "id": "SC_S/123/40/44",
    "jp": "【軍艦奉行・勝麟太郎】{r}下らねえ・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}How petty...{w}{c}",
+   "tl": "How petty..."
   },
   {
    "id": "SC_S/123/40/45",
    "jp": "【京都守護職・松平容保】{r}何だと・・・？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}What did you say...?{w}{c}",
+   "tl": "What did you say...?"
   },
   {
    "id": "SC_S/123/40/46",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05606}【軍艦奉行・勝麟太郎】{r}謀反だの何だの、{r}そんな小せえ事いってるから、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Navy Magistrate Rintaro Katsu】{r}It's 'cause you go on about rebels{r}this and that, petty stuff like{w}{c}【Navy Magistrate Rintaro Katsu】{r}that,{w}{c}",
+   "tl": "It's 'cause you go on about rebels this and that, petty stuff like that,"
   },
   {
    "id": "SC_S/123/40/47",
    "jp": "【軍艦奉行・勝麟太郎】{r}反幕派の連中にいいように{r}やられんのさ。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}that the anti-shogunate crowd gets{r}the better of you.{w}{c}",
+   "tl": "that the anti-shogunate crowd gets the better of you."
   },
   {
    "id": "SC_S/123/40/48",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}そんなんだから、幕府が{r}腐ってるって噂されんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}It's 'cause of that folks say the{r}shogunate's rotten.{w}{c}",
+   "tl": "It's 'cause of that folks say the shogunate's rotten."
   },
   {
    "id": "SC_S/123/40/49",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}・・・決まりだな。{r}今の言葉、反幕の意志ありと見た。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}...That settles it. I take those{r}words as intent to rebel against the{w}{c}【Lord Katamori Matsudaira】{r}shogunate.{w}{c}",
+   "tl": "...That settles it. I take those words as intent to rebel against the shogunate."
   },
   {
    "id": "SC_S/123/40/50",
    "jp": "【軍艦奉行・勝麟太郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/123/40/51",
    "jp": "【京都守護職・松平容保】{r}勝麟太郎・・・いや、勝{l}海舟{(}かいしゅう{)}ッ！！{r}幕府に仇なす妖怪め。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Rintaro Katsu... no, Kaishu Katsu!!{r}You monster who brings harm to the{w}{c}【Lord Katamori Matsudaira】{r}shogunate.{w}{c}",
+   "tl": "Rintaro Katsu... no, Kaishu Katsu!! You monster who brings harm to the shogunate."
   },
   {
    "id": "SC_S/123/40/52",
    "jp": "【京都守護職・松平容保】{r}今、この場で、その{l}素{(}そ{)}っ{l}首{(}くび{)}、{r}{l}掻{(}か{)}き斬ってやるわ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}I shall cut off that worthless head{r}of yours right here and now.{w}{c}",
+   "tl": "I shall cut off that worthless head of yours right here and now."
   },
   {
    "id": "SC_S/123/40/53",
    "jp": "【軍艦奉行・勝麟太郎】{r}やれやれ、困った人だね。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Good grief, you're a troublesome{r}one.{w}{c}",
+   "tl": "Good grief, you're a troublesome one."
   },
   {
    "id": "SC_S/123/40/54",
    "jp": "【京都守護職・松平容保】{r}大人しくその首を差し出せば良し、{r}さもなくば、この儂の―――、{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Offer up your head quietly and all{r}is well; otherwise, my—{w}{c}",
+   "tl": "Offer up your head quietly and all is well; otherwise, my—"
   },
   {
    "id": "SC_S/123/40/55",
    "jp": "【軍艦奉行・勝麟太郎】{r}松平容保ッ！！{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Katamori Matsudaira!!{w}{c}",
+   "tl": "Katamori Matsudaira!!"
   },
   {
    "id": "SC_S/123/40/56",
    "jp": "{mo3}【京都守護職・松平容保】{r}む・・・ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}【Lord Katamori Matsudaira】{r}Mm...!?{w}{c}",
+   "tl": "Mm...!?"
   },
   {
    "id": "SC_S/123/40/57",
    "jp": "{mi0}{mu55}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}大人しく聞いてりゃ{r}いい気になりやがって。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu55}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}I listen quietly and you get all{r}full of yourself.{w}{c}",
+   "tl": "I listen quietly and you get all full of yourself."
   },
   {
    "id": "SC_S/123/40/58",
    "jp": "【軍艦奉行・勝麟太郎】{r}幕府だ？謀反だ？{r}ふざけんじゃねえよッ！！{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}The shogunate? Rebellion? Don't make{r}me laugh!!{w}{c}",
+   "tl": "The shogunate? Rebellion? Don't make me laugh!!"
   },
   {
    "id": "SC_S/123/40/59",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【軍艦奉行・勝麟太郎】{r}挙句の果てに、俺を叩き斬るだあ？{r}馬鹿も休み休みいえってんだッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Navy Magistrate Rintaro Katsu】{r}And on top of that, you'll cut me{r}down? Talk sense, you fool!!{w}{c}",
+   "tl": "And on top of that, you'll cut me down? Talk sense, you fool!!"
   },
   {
    "id": "SC_S/123/40/60",
    "jp": "【京都守護職・松平容保】{r}なッ、貴様―――、{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Wh-! You wretch—{w}{c}",
+   "tl": "Wh-! You wretch—"
   },
   {
    "id": "SC_S/123/40/61",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}やれるもんなら{r}やってもらおうじゃねえかッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}Go on and try it, if you can!!{w}{c}",
+   "tl": "Go on and try it, if you can!!"
   },
   {
    "id": "SC_S/123/40/62",
    "jp": "【軍艦奉行・勝麟太郎】{r}だがな。その前に、その目ん玉、{r}{l}引{(}ひ{)}ん{l}剥{(}む{)}いてよーく見やがれッ！！{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}But first, open those eyeballs of{r}yours wide and take a good look!!{w}{c}",
+   "tl": "But first, open those eyeballs of yours wide and take a good look!!"
   },
   {
    "id": "SC_S/123/40/63",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk2}{w100}【京都守護職・松平容保】{r}ば・・・馬鹿な・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk2}{w100}【Lord Katamori Matsudaira】{r}Im... Impossible...{w}{c}",
+   "tl": "Im... Impossible..."
   },
   {
    "id": "SC_S/123/40/64",
    "jp": "{sbo0}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg6523}【若い男】{r}容保よ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg6523}【Young Man】{r}Katamori...{w}{c}",
+   "tl": "Katamori..."
   },
   {
    "id": "SC_S/123/40/65",
    "jp": "【京都守護職・松平容保】{r}そッ、そんな・・・、{r}そんな馬鹿なッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}N-No... This is impossible!!{w}{c}",
+   "tl": "N-No... This is impossible!!"
   },
   {
    "id": "SC_S/123/40/66",
    "jp": "【京都守護職・松平容保】{r}この御方が、江戸に・・・、{r}江戸にいる訳は・・・ッ。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}There is no reason this person{r}should be in Edo... in Edo...{w}{c}",
+   "tl": "There is no reason this person should be in Edo... in Edo..."
   },
   {
    "id": "SC_S/123/40/67",
    "jp": "【美里】{r}いっ、家茂様ッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I-Iemochi-sama!!{w}{c}",
+   "tl": "I-Iemochi-sama!!"
   },
   {
    "id": "SC_S/123/40/68",
    "jp": "【京梧】{r}本物かよ？まさか、また人形って事は{r}ねェだろうな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The real one? It ain't another{r}puppet, is it?{w}{c}",
+   "tl": "The real one? It ain't another puppet, is it?"
   },
   {
    "id": "SC_S/123/40/69",
    "jp": "【十四代将軍・徳川家茂】{r}はっはっはっ、その方らが龍閃組か。{r}初めて会うな？{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Ha ha ha, so you are the Ryusengumi.{r}This is our first meeting, is it{w}{c}【Shogun Iemochi Tokugawa】{r}not?{w}{c}",
+   "tl": "Ha ha ha, so you are the Ryusengumi. This is our first meeting, is it not?"
   },
   {
    "id": "SC_S/123/40/70",
    "jp": "【十四代将軍・徳川家茂】{r}そして、その方が{pm}　{pn}だな？{r}噂は、円空より聞いておる。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}And you must be {pm} {pn}? I{r}have heard much of you from Enku.{w}{c}",
+   "tl": "And you must be {pm} {pn}? I have heard much of you from Enku."
   },
   {
    "id": "SC_S/123/40/71",
    "jp": "【十四代将軍・徳川家茂】{r}この江戸に住む者を護る為に{r}よくぞ、{l}今日{(}こんにち{)}まで働いてくれた。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}You have worked well to this day to{r}protect the people who live in this{w}{c}【Shogun Iemochi Tokugawa】{r}Edo.{w}{c}",
+   "tl": "You have worked well to this day to protect the people who live in this Edo."
   },
   {
    "id": "SC_S/123/40/72",
    "jp": "【十四代将軍・徳川家茂】{r}礼をいうぞ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}You have my thanks.{w}{c}",
+   "tl": "You have my thanks."
   },
   {
    "id": "SC_S/123/40/73",
@@ -1277,7 +1472,8 @@
   {
    "id": "SC_S/123/41/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}うむ、感謝しておるぞ。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}Yes, I am grateful.{w}{c}",
+   "tl": "Yes, I am grateful."
   },
   {
    "id": "SC_S/123/41/1",
@@ -1287,7 +1483,8 @@
   {
    "id": "SC_S/123/42/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}うむ、感謝しておるぞ。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}Yes, I am grateful.{w}{c}",
+   "tl": "Yes, I am grateful."
   },
   {
    "id": "SC_S/123/42/1",
@@ -1297,7 +1494,8 @@
   {
    "id": "SC_S/123/43/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}うむ、感謝しておるぞ。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}Yes, I am grateful.{w}{c}",
+   "tl": "Yes, I am grateful."
   },
   {
    "id": "SC_S/123/43/1",
@@ -1307,7 +1505,8 @@
   {
    "id": "SC_S/123/44/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}うむ、感謝しておるぞ。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}Yes, I am grateful.{w}{c}",
+   "tl": "Yes, I am grateful."
   },
   {
    "id": "SC_S/123/44/1",
@@ -1317,7 +1516,8 @@
   {
    "id": "SC_S/123/45/0",
    "jp": "【十四代将軍・徳川家茂】{r}そう堅くならないでもよい。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}There is no need to be so stiff.{w}{c}",
+   "tl": "There is no need to be so stiff."
   },
   {
    "id": "SC_S/123/45/1",
@@ -1327,7 +1527,8 @@
   {
    "id": "SC_S/123/46/0",
    "jp": "【十四代将軍・徳川家茂】{r}そう堅くならないでもよい。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}There is no need to be so stiff.{w}{c}",
+   "tl": "There is no need to be so stiff."
   },
   {
    "id": "SC_S/123/46/1",
@@ -1337,7 +1538,8 @@
   {
    "id": "SC_S/123/47/0",
    "jp": "【十四代将軍・徳川家茂】{r}そう堅くならないでもよい。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}There is no need to be so stiff.{w}{c}",
+   "tl": "There is no need to be so stiff."
   },
   {
    "id": "SC_S/123/47/1",
@@ -1347,7 +1549,8 @@
   {
    "id": "SC_S/123/48/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}余が本物かと疑っているのか？{r}ははは、面白いな、その方は。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}You doubt that I am the real one? Ha{r}ha ha, you are an amusing one.{w}{c}",
+   "tl": "You doubt that I am the real one? Ha ha ha, you are an amusing one."
   },
   {
    "id": "SC_S/123/48/1",
@@ -1357,7 +1560,8 @@
   {
    "id": "SC_S/123/49/0",
    "jp": "{si0}{se4}【十四代将軍・徳川家茂】{r}余が本物かと疑っているのか？{r}ははは、面白いな、その方は。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Shogun Iemochi Tokugawa】{r}You doubt that I am the real one? Ha{r}ha ha, you are an amusing one.{w}{c}",
+   "tl": "You doubt that I am the real one? Ha ha ha, you are an amusing one."
   },
   {
    "id": "SC_S/123/49/1",
@@ -1367,27 +1571,32 @@
   {
    "id": "SC_S/123/50/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}容保殿。お前さん、先刻、今回の一件が{r}誰の命によるものだといっていた？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}Katamori-dono. A while ago, whose{r}orders did you say this whole{w}{c}【Navy Magistrate Rintaro Katsu】{r}business was on?{w}{c}",
+   "tl": "Katamori-dono. A while ago, whose orders did you say this whole business was on?"
   },
   {
    "id": "SC_S/123/50/1",
    "jp": "【軍艦奉行・勝麟太郎】{r}もう一度、聞かせて{r}貰おうじゃねえか。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Let's hear it one more time.{w}{c}",
+   "tl": "Let's hear it one more time."
   },
   {
    "id": "SC_S/123/50/2",
    "jp": "【京都守護職・松平容保】{r}うッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/123/50/3",
    "jp": "【軍艦奉行・勝麟太郎】{r}誰よりも争いを好まず、誰よりも{r}現状を憂いている家茂様が、{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Iemochi-sama, who hates strife more{r}than anyone and grieves over the{w}{c}【Navy Magistrate Rintaro Katsu】{r}state of things more than anyone—{w}{c}",
+   "tl": "Iemochi-sama, who hates strife more than anyone and grieves over the state of things more than anyone—"
   },
   {
    "id": "SC_S/123/50/4",
    "jp": "【軍艦奉行・勝麟太郎】{r}そんな命令をする訳はねえだろッ。{r}え？容保ッ！！{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}there's no way he'd give an order{r}like that. Eh? Katamori!!{w}{c}",
+   "tl": "there's no way he'd give an order like that. Eh? Katamori!!"
   },
   {
    "id": "SC_S/123/50/5",
@@ -1398,17 +1607,20 @@
   {
    "id": "SC_S/123/50/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【軍艦奉行・勝麟太郎】{r}お前さん、いつから、{r}そんな風になっちまったんだい？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05606}【Navy Magistrate Rintaro Katsu】{r}Since when did you turn out like{r}this?{w}{c}",
+   "tl": "Since when did you turn out like this?"
   },
   {
    "id": "SC_S/123/50/7",
    "jp": "【軍艦奉行・勝麟太郎】{r}昔はもっと、幕府の未来の為に{r}働く骨のある男だっただろう？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}You used to be a man with backbone{r}who worked for the shogunate's{w}{c}【Navy Magistrate Rintaro Katsu】{r}future, didn't you?{w}{c}",
+   "tl": "You used to be a man with backbone who worked for the shogunate's future, didn't you?"
   },
   {
    "id": "SC_S/123/50/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【軍艦奉行・勝麟太郎】{r}何が、お前さんを変えた？{r}何が、お前さんを凶行に走らせた？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch05600}【Navy Magistrate Rintaro Katsu】{r}What changed you? What drove you to{r}such madness?{w}{c}",
+   "tl": "What changed you? What drove you to such madness?"
   },
   {
    "id": "SC_S/123/50/9",
@@ -1419,77 +1631,92 @@
   {
    "id": "SC_S/123/50/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6523}【十四代将軍・徳川家茂】{r}容保よ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6523}【Shogun Iemochi Tokugawa】{r}Katamori—{w}{c}",
+   "tl": "Katamori—"
   },
   {
    "id": "SC_S/123/50/11",
    "jp": "【十四代将軍・徳川家茂】{r}今、我々が生きている{r}この時代は病んでいる。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}The age we live in now is sick.{w}{c}",
+   "tl": "The age we live in now is sick."
   },
   {
    "id": "SC_S/123/50/12",
    "jp": "【十四代将軍・徳川家茂】{r}同じ国の人間が争い、殺戮が{r}思想の様に{l}邁進{(}まいしん{)}している。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}People of the same country fight{r}each other, and slaughter marches on{w}{c}【Shogun Iemochi Tokugawa】{r}as if it were a creed.{w}{c}",
+   "tl": "People of the same country fight each other, and slaughter marches on as if it were a creed."
   },
   {
    "id": "SC_S/123/50/13",
    "jp": "【十四代将軍・徳川家茂】{r}幕府や薩長だけではない。{r}病んだ時代が、病んだ者を生み、{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Not only the shogunate and Satsuma{r}and Choshu. A sick age breeds sick{w}{c}【Shogun Iemochi Tokugawa】{r}people,{w}{c}",
+   "tl": "Not only the shogunate and Satsuma and Choshu. A sick age breeds sick people,"
   },
   {
    "id": "SC_S/123/50/14",
    "jp": "【十四代将軍・徳川家茂】{r}こうしている今でさえ、{r}尊い命が失われているのだ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}and even as we stand here, precious{r}lives are being lost.{w}{c}",
+   "tl": "and even as we stand here, precious lives are being lost."
   },
   {
    "id": "SC_S/123/50/15",
    "jp": "【十四代将軍・徳川家茂】{r}我々は、一刻も早く、この混沌とした{r}世を鎮めなければならない。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}We must calm this chaotic world as{r}quickly as we can.{w}{c}",
+   "tl": "We must calm this chaotic world as quickly as we can."
   },
   {
    "id": "SC_S/123/50/16",
    "jp": "【十四代将軍・徳川家茂】{r}人が人を信じられる時代。{r}正しい事が正しく行われる時代。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}An age when people can trust people.{r}An age when right things are done{w}{c}【Shogun Iemochi Tokugawa】{r}rightly.{w}{c}",
+   "tl": "An age when people can trust people. An age when right things are done rightly."
   },
   {
    "id": "SC_S/123/50/17",
    "jp": "【十四代将軍・徳川家茂】{r}そういう時代を創る為に、{r}我々は尽力しなければならない。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}We must strive to build such an age.{w}{c}",
+   "tl": "We must strive to build such an age."
   },
   {
    "id": "SC_S/123/50/18",
    "jp": "【十四代将軍・徳川家茂】{r}何故なら、この動乱の世を終わらせる{r}事ができるのは徳川幕府だけだからだ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}For it is the Tokugawa shogunate{r}alone that can end this age of{w}{c}【Shogun Iemochi Tokugawa】{r}turmoil.{w}{c}",
+   "tl": "For it is the Tokugawa shogunate alone that can end this age of turmoil."
   },
   {
    "id": "SC_S/123/50/19",
    "jp": "【十四代将軍・徳川家茂】{r}ここにいる若者たちが{r}闘っているように、{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Just as these young people here{r}fight,{w}{c}",
+   "tl": "Just as these young people here fight,"
   },
   {
    "id": "SC_S/123/50/20",
    "jp": "【十四代将軍・徳川家茂】{r}徳川幕府も、大切なものを護る為に{r}闘わなければならない。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}the Tokugawa shogunate, too, must{r}fight to protect what is precious.{w}{c}",
+   "tl": "the Tokugawa shogunate, too, must fight to protect what is precious."
   },
   {
    "id": "SC_S/123/50/21",
    "jp": "【十四代将軍・徳川家茂】{r}人を殺める為ではない。{r}人を護る―――その為の剣であれ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Not to kill people. To protect{r}people—be a sword for that.{w}{c}",
+   "tl": "Not to kill people. To protect people—be a sword for that."
   },
   {
    "id": "SC_S/123/50/22",
    "jp": "【十四代将軍・徳川家茂】{r}それが、余が望む徳川幕府の姿だ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}That is the Tokugawa shogunate I{r}wish for.{w}{c}",
+   "tl": "That is the Tokugawa shogunate I wish for."
   },
   {
    "id": "SC_S/123/50/23",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se79}{sbr3}{se89}{ef01x+000y+000w+000h+000s3bi3}{bg5204}【軍艦奉行・勝麟太郎】{r}うんうん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se79}{sbr3}{se89}{ef01x+000y+000w+000h+000s3bi3}{bg5204}【Navy Magistrate Rintaro Katsu】{r}Yep, yep.{w}{c}",
+   "tl": "Yep, yep."
   },
   {
    "id": "SC_S/123/50/24",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}家茂様の御考え、知らぬ筈は{r}なかろう？のお、{l}容{(}・{)}{l}保{(}・{)}{l}殿{(}・{)}。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}You cannot have been unaware of{r}Iemochi-sama's thinking, eh,{w}{c}【Enku, Koya Abbot】{r}Katamori-dono?{w}{c}",
+   "tl": "You cannot have been unaware of Iemochi-sama's thinking, eh, Katamori-dono?"
   },
   {
    "id": "SC_S/123/50/25",
@@ -1500,22 +1727,26 @@
   {
    "id": "SC_S/123/50/26",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04806}【高野山阿闍梨・円空】{r}人というものは、{l}身{(}み{)}ずからを忘れて{r}他を知るを{l}実道{(}じつどう{)}とは申し{l}侍{(}はべ{)}るなり。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04806}【Enku, Koya Abbot】{r}To forget oneself and come to know{r}others—that is called the true Way.{w}{c}",
+   "tl": "To forget oneself and come to know others—that is called the true Way."
   },
   {
    "id": "SC_S/123/50/27",
    "jp": "【高野山阿闍梨・円空】{r}{l}一切{(}いっさい{)}の法は、ただ{l}道理{(}どうり{)}という{r}二文字が持つなり。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}All the laws come down to two words{r}alone: reason and right.{w}{c}",
+   "tl": "All the laws come down to two words alone: reason and right."
   },
   {
    "id": "SC_S/123/50/28",
    "jp": "【高野山阿闍梨・円空】{r}人が人として存在するのは、他者を{r}理解し、その中に在るからよ。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}A person exists as a person because{r}he understands others and dwells{w}{c}【Enku, Koya Abbot】{r}among them.{w}{c}",
+   "tl": "A person exists as a person because he understands others and dwells among them."
   },
   {
    "id": "SC_S/123/50/29",
    "jp": "【高野山阿闍梨・円空】{r}己の{l}保身{(}ほしん{)}を忘れ、敵の心を知る{r}―――それこそ、人の道に他ならぬ。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}To forget one's own safety and know{r}the heart of one's foe—that is the{w}{c}【Enku, Koya Abbot】{r}very path of man.{w}{c}",
+   "tl": "To forget one's own safety and know the heart of one's foe—that is the very path of man."
   },
   {
    "id": "SC_S/123/50/30",
@@ -1526,12 +1757,14 @@
   {
    "id": "SC_S/123/50/31",
    "jp": "【十四代将軍・徳川家茂】{r}円空のいう通りだ。{r}それが、正しき道というものだ。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}It is as Enku says. That is the{r}righteous path.{w}{c}",
+   "tl": "It is as Enku says. That is the righteous path."
   },
   {
    "id": "SC_S/123/50/32",
    "jp": "【京都守護職・松平容保】{r}うるせェ・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Shut up...{w}{c}",
+   "tl": "Shut up..."
   },
   {
    "id": "SC_S/123/50/33",
@@ -1542,97 +1775,116 @@
   {
    "id": "SC_S/123/50/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}{mi0}{mu12}【京都守護職・松平容保】{r}うるせェんだよッ、{r}この糞野郎がッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch05810}{mi0}{mu12}【Lord Katamori Matsudaira】{r}Shut the hell up, you piece of{r}crap!!{w}{c}",
+   "tl": "Shut the hell up, you piece of crap!!"
   },
   {
    "id": "SC_S/123/50/35",
    "jp": "【軍艦奉行・勝麟太郎】{r}松平殿ッ！！{r}上様にそのような口を―――、{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Matsudaira-dono!! Talking that way{r}to His Highness—{w}{c}",
+   "tl": "Matsudaira-dono!! Talking that way to His Highness—"
   },
   {
    "id": "SC_S/123/50/36",
    "jp": "{sbi0}{bk3}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}はッ、{l}腰巾着{(}こしぎんちゃく{)}が。家茂に気に入られて{r}いると思っていい気になるなよ？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}Ha, you lapdog. Don't get cocky just{r}'cause you think Iemochi likes you.{w}{c}",
+   "tl": "Ha, you lapdog. Don't get cocky just 'cause you think Iemochi likes you."
   },
   {
    "id": "SC_S/123/50/37",
    "jp": "【軍艦奉行・勝麟太郎】{r}何だと？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}What'd you say?{w}{c}",
+   "tl": "What'd you say?"
   },
   {
    "id": "SC_S/123/50/38",
    "jp": "【京都守護職・松平容保】{r}今の幕府を支えてるのは、誰だッ！！{r}儂だッ！！儂が支えてやってんだッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Who's holdin' up the shogunate now!!{r}Me!! I'm the one holdin' it up!!{w}{c}",
+   "tl": "Who's holdin' up the shogunate now!! Me!! I'm the one holdin' it up!!"
   },
   {
    "id": "SC_S/123/50/39",
    "jp": "【京都守護職・松平容保】{r}儂の力がなければ、幕府など{r}とうの昔に滅びておるわッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Without my power, the shogunate{r}would've fallen long ago!!{w}{c}",
+   "tl": "Without my power, the shogunate would've fallen long ago!!"
   },
   {
    "id": "SC_S/123/50/40",
    "jp": "【軍艦奉行・勝麟太郎】{r}何を馬鹿な事を・・・。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}What nonsense is this...{w}{c}",
+   "tl": "What nonsense is this..."
   },
   {
    "id": "SC_S/123/50/41",
    "jp": "【京都守護職・松平容保】{r}ん？お主ら、見ない顔だな？{r}何処の藩の者だ？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Hm? I don't know your faces. Which{r}domain are you from?{w}{c}",
+   "tl": "Hm? I don't know your faces. Which domain are you from?"
   },
   {
    "id": "SC_S/123/50/42",
    "jp": "【軍艦奉行・勝麟太郎】{r}松平殿、何をいっているのだ？{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Matsudaira-dono, what are you{r}saying?{w}{c}",
+   "tl": "Matsudaira-dono, what are you saying?"
   },
   {
    "id": "SC_S/123/50/43",
    "jp": "【京都守護職・松平容保】{r}ははァ、さては、薩長の密偵だな？{r}そうかそうか。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Ha ha, I get it, you're spies from{r}Satsuma and Choshu! I see, I see.{w}{c}",
+   "tl": "Ha ha, I get it, you're spies from Satsuma and Choshu! I see, I see."
   },
   {
    "id": "SC_S/123/50/44",
    "jp": "【京都守護職・松平容保】{r}それでは、{r}儂が成敗せねばならぬな。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Then I'll just have to punish you.{w}{c}",
+   "tl": "Then I'll just have to punish you."
   },
   {
    "id": "SC_S/123/50/45",
    "jp": "【京都守護職・松平容保】{r}成敗成敗成敗成敗ィィィ～ッ！！{r}うひゃはははははッ！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Punish, punish, punish,{r}punish-iiiiiiing!! Uhyaa ha ha ha{w}{c}【Lord Katamori Matsudaira】{r}ha!!{w}{c}",
+   "tl": "Punish, punish, punish, punish-iiiiiiing!! Uhyaa ha ha ha ha!!"
   },
   {
    "id": "SC_S/123/50/46",
    "jp": "【十四代将軍・徳川家茂】{r}こ・・・これは、何とした事だ。{r}かッ、容保ッ？{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Wh... What has come over him?{r}K-Katamori?{w}{c}",
+   "tl": "Wh... What has come over him? K-Katamori?"
   },
   {
    "id": "SC_S/123/50/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}家茂様、勝殿、御退がりを。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}Iemochi-sama, Katsu-dono, please{r}stand back.{w}{c}",
+   "tl": "Iemochi-sama, Katsu-dono, please stand back."
   },
   {
    "id": "SC_S/123/50/48",
    "jp": "【軍艦奉行・勝麟太郎】{r}円空殿。{w}{c}",
-   "en": ""
+   "en": "【Navy Magistrate Rintaro Katsu】{r}Enku-dono.{w}{c}",
+   "tl": "Enku-dono."
   },
   {
    "id": "SC_S/123/50/49",
    "jp": "【高野山阿闍梨・円空】{r}この場は、私めに御任せを。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}Leave this to me.{w}{c}",
+   "tl": "Leave this to me."
   },
   {
    "id": "SC_S/123/50/50",
    "jp": "【十四代将軍・徳川家茂】{r}円空、これは・・・。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Enku, what is this...{w}{c}",
+   "tl": "Enku, what is this..."
   },
   {
    "id": "SC_S/123/50/51",
    "jp": "【高野山阿闍梨・円空】{r}容保殿に御会いした時から{r}微かな氣の乱れを感じていたのですが、{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}From the moment I met Katamori-dono,{r}I sensed a faint disturbance in his{w}{c}【Enku, Koya Abbot】{r}ki,{w}{c}",
+   "tl": "From the moment I met Katamori-dono, I sensed a faint disturbance in his ki,"
   },
   {
    "id": "SC_S/123/50/52",
    "jp": "【高野山阿闍梨・円空】{r}どうやら、その勘が{r}当たったようですな。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}and it seems my hunch was right.{w}{c}",
+   "tl": "and it seems my hunch was right."
   },
   {
    "id": "SC_S/123/50/53",
@@ -1643,32 +1895,38 @@
   {
    "id": "SC_S/123/50/54",
    "jp": "【高野山阿闍梨・円空】{r}容保殿は、何者かに{r}取り憑かれております。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}Katamori-dono is possessed by{r}something.{w}{c}",
+   "tl": "Katamori-dono is possessed by something."
   },
   {
    "id": "SC_S/123/50/55",
    "jp": "【十四代将軍・徳川家茂】{r}何だとッ！？{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}What!?{w}{c}",
+   "tl": "What!?"
   },
   {
    "id": "SC_S/123/50/56",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}クックックッ、よくぞ見破ったな。{r}この老いぼれが。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}Heh heh heh, so you saw through it,{r}you old fogey.{w}{c}",
+   "tl": "Heh heh heh, so you saw through it, you old fogey."
   },
   {
    "id": "SC_S/123/50/57",
    "jp": "【京都守護職・松平容保】{r}だが、儂をこの身体から{r}引き離す事はできん・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}But you cannot tear me from this{r}body...{w}{c}",
+   "tl": "But you cannot tear me from this body..."
   },
   {
    "id": "SC_S/123/50/58",
    "jp": "【京都守護職・松平容保】{r}クックックッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Heh heh heh...{w}{c}",
+   "tl": "Heh heh heh..."
   },
   {
    "id": "SC_S/123/50/59",
    "jp": "【高野山阿闍梨・円空】{r}それはどうかの？{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}Is that so?{w}{c}",
+   "tl": "Is that so?"
   },
   {
    "id": "SC_S/123/50/60",
@@ -1679,17 +1937,20 @@
   {
    "id": "SC_S/123/50/61",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}小鈴よ。{r}弓弦を打ち鳴らすのじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}Kosuzu. Strike your bowstring.{w}{c}",
+   "tl": "Kosuzu. Strike your bowstring."
   },
   {
    "id": "SC_S/123/50/62",
    "jp": "【小鈴】{r}あッ、はい。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Ah, yes!{w}{c}",
+   "tl": "Ah, yes!"
   },
   {
    "id": "SC_S/123/50/63",
    "jp": "{sbi0}{bk0}【高野山阿闍梨・円空】{r}雄慶よ。{r}経文を唱えよ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Enku, Koya Abbot】{r}Yukei. Chant the sutra.{w}{c}",
+   "tl": "Yukei. Chant the sutra."
   },
   {
    "id": "SC_S/123/50/64",
@@ -1706,147 +1967,176 @@
   {
    "id": "SC_S/123/50/66",
    "jp": "{sbi0}{bk0}{ef52x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}どうやら、松平殿の身体に{r}取り憑いておる者は、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef52x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}It seems that whatever has possessed{r}Matsudaira-dono's body...{w}{c}",
+   "tl": "It seems that whatever has possessed Matsudaira-dono's body..."
   },
   {
    "id": "SC_S/123/50/67",
    "jp": "【高野山阿闍梨・円空】{r}この{l}日{(}ひ{)}の{l}本{(}もと{)}の{l}妖{(}あや{)}かしとは{r}違う氣の波動を感ずる。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}I sense a wave of ki unlike that of{r}the spirits of this land of Japan.{w}{c}",
+   "tl": "I sense a wave of ki unlike that of the spirits of this land of Japan."
   },
   {
    "id": "SC_S/123/50/68",
    "jp": "【高野山阿闍梨・円空】{r}何者かは知らぬが、{r}そこから出て行くが良い。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}I know not what you are, but you had{r}best come out of there.{w}{c}",
+   "tl": "I know not what you are, but you had best come out of there."
   },
   {
    "id": "SC_S/123/50/69",
    "jp": "【京都守護職・松平容保】{r}何だとォ？{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}What?{w}{c}",
+   "tl": "What?"
   },
   {
    "id": "SC_S/123/50/70",
    "jp": "{sbi0}{bk0}【高野山阿闍梨・円空】{r}『{l}桑{(}くわ{)}の弓、{l}蓬{(}よもぎ{)}の矢を以て{r}　天地四方へ{l}射祓{(}いはら{)}えば、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Enku, Koya Abbot】{r}\"With mulberry bow and mugwort{r}arrow, shoot to purify heaven, earth{w}{c}【Enku, Koya Abbot】{r}and the four quarters,{w}{c}",
+   "tl": "\"With mulberry bow and mugwort arrow, shoot to purify heaven, earth and the four quarters,"
   },
   {
    "id": "SC_S/123/50/71",
    "jp": "【高野山阿闍梨・円空】{r}　諸魔、{l}障碍神{(}しょうげじん{)}は、{r}　大海、大地の底へ射落とさん』{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}and every demon and hindering god{r}shall be shot down to the bottom of{w}{c}【Enku, Koya Abbot】{r}the sea and the earth.\"{w}{c}",
+   "tl": "and every demon and hindering god shall be shot down to the bottom of the sea and the earth.\""
   },
   {
    "id": "SC_S/123/50/72",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【京都守護職・松平容保】{r}ほう、{l}神道{(}しんとう{)}の{l}荒神祭文{(}こうじんさいもん{)}か。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef52x+001y+000w+000h+000s3ci3}{ch05810}【Lord Katamori Matsudaira】{r}Oh, the Shinto Kojin invocation.{w}{c}",
+   "tl": "Oh, the Shinto Kojin invocation."
   },
   {
    "id": "SC_S/123/50/73",
    "jp": "【高野山阿闍梨・円空】{r}{l}念彼観音力{(}ねんぴかんのんりき{)}　{l}衆怨悉退散{(}しゅおんしつたいさん{)}、{r}念彼観音力　衆怨悉退散―――、{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}By the power of Kannon, all enmity{r}scatters. By the power of Kannon,{w}{c}【Enku, Koya Abbot】{r}all enmity scatters—{w}{c}",
+   "tl": "By the power of Kannon, all enmity scatters. By the power of Kannon, all enmity scatters—"
   },
   {
    "id": "SC_S/123/50/74",
    "jp": "【高野山阿闍梨・円空】{r}念彼観音力　衆怨悉退散ッ！！{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}By the power of Kannon, all enmity{r}scatters!!{w}{c}",
+   "tl": "By the power of Kannon, all enmity scatters!!"
   },
   {
    "id": "SC_S/123/50/75",
    "jp": "{esc306}{sbi0}{bk1}【京都守護職・松平容保】{r}うぬ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{esc306}{sbi0}{bk1}【Lord Katamori Matsudaira】{r}Nngh—!!{w}{c}",
+   "tl": "Nngh—!!"
   },
   {
    "id": "SC_S/123/50/76",
    "jp": "{w30}{escstop}【高野山阿闍梨・円空】{r}{l}天魔外道皆仏性{(}てんまげどうかいぶっしょう{)}{r}{l}四魔三障成道来{(}しまさんしょうじょうどうらい{)}―――、{w}{c}",
-   "en": ""
+   "en": "{w30}{escstop}【Enku, Koya Abbot】{r}Heavenly demons and heretics all{r}have the Buddha-nature; the four{w}{c}【Enku, Koya Abbot】{r}maras and three hindrances attain{r}the Way—{w}{c}",
+   "tl": "Heavenly demons and heretics all have the Buddha-nature; the four maras and three hindrances attain the Way—"
   },
   {
    "id": "SC_S/123/50/77",
    "jp": "【高野山阿闍梨・円空】{r}{l}魔界仏界同如理{(}まかいぶっかいどうにょり{)}、{r}一相平等無差別{(}いっそうびょうどうむしゃべつ{)}―――、{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}The demon realm and the Buddha realm{r}share one truth; one form, equal,{w}{c}【Enku, Koya Abbot】{r}without distinction—{w}{c}",
+   "tl": "The demon realm and the Buddha realm share one truth; one form, equal, without distinction—"
   },
   {
    "id": "SC_S/123/50/78",
    "jp": "{esc306}{sbi0}{bk1}【京都守護職・松平容保】{r}くッ・・・苦しい・・・。{r}その{l}読経{(}どきょう{)}を{l}止{(}や{)}めろ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc306}{sbi0}{bk1}【Lord Katamori Matsudaira】{r}Kh... it hurts... Stop that{r}chanting...{w}{c}",
+   "tl": "Kh... it hurts... Stop that chanting..."
   },
   {
    "id": "SC_S/123/50/79",
    "jp": "{w30}{escstop}【高野山阿闍梨・円空】{r}『{l}諸{(}もろもろ{)}の{l}荒魁{(}あらみさき{)}、{l}飛行{(}にぎょう{)}、{l}疫神{(}えきじん{)}、{l}呪詛神{(}しゅそじん{)}、{r}　{l}八大金神{(}はちだいこんじん{)}、{l}指神{(}さすかみ{)}、{l}聞神{(}きくかみ{)}、{l}友引{(}ともびき{)}、{w}{c}",
-   "en": ""
+   "en": "{w30}{escstop}【Enku, Koya Abbot】{r}\"Ye wild spirits, flying spirits,{r}plague and curse gods, Eight Metal{w}{c}【Enku, Koya Abbot】{r}Gods, pointing and hearing gods,{r}Tomobiki,{w}{c}",
+   "tl": "\"Ye wild spirits, flying spirits, plague and curse gods, Eight Metal Gods, pointing and hearing gods, Tomobiki,"
   },
   {
    "id": "SC_S/123/50/80",
    "jp": "{esc306}{sbi0}{bk1}【京都守護職・松平容保】{r}うッ・・・うおォ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc306}{sbi0}{bk1}【Lord Katamori Matsudaira】{r}Ugh... uoooh...{w}{c}",
+   "tl": "Ugh... uoooh..."
   },
   {
    "id": "SC_S/123/50/81",
    "jp": "{w30}{escstop}【高野山阿闍梨・円空】{r}　{l}悪霊悪鬼三界外道{(}あくりょうあっきさんがいげどう{)}の{l}輩{(}ともがら{)}は、{r}　{l}神法不思議{(}じんぽうふしぎ{)}の{l}加持力{(}かじりき{)}を{l}納受{(}のうじゅ{)}して、{w}{c}",
-   "en": ""
+   "en": "{w30}{escstop}【Enku, Koya Abbot】{r}evil spirits, evil oni and heretics{r}of the three realms—receive the{w}{c}【Enku, Koya Abbot】{r}wondrous power of this divine rite,{w}{c}",
+   "tl": "evil spirits, evil oni and heretics of the three realms—receive the wondrous power of this divine rite,"
   },
   {
    "id": "SC_S/123/50/82",
    "jp": "{esc306}{sbi0}{bk1}【京都守護職・松平容保】{r}止めろッ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc306}{sbi0}{bk1}【Lord Katamori Matsudaira】{r}Stop it...{w}{c}",
+   "tl": "Stop it..."
   },
   {
    "id": "SC_S/123/50/83",
    "jp": "{w30}{escstop}【高野山阿闍梨・円空】{r}　{l}慳Ф邪見{(}けんどんじゃけん{)}の心を開き、{r}　{l}各々{(}おのおの{)}その根源へと退去し、{w}{c}",
-   "en": ""
+   "en": "{w30}{escstop}【Enku, Koya Abbot】{r}open your hearts of greed and false{r}views, withdraw each of you to your{w}{c}【Enku, Koya Abbot】{r}source,{w}{c}",
+   "tl": "open your hearts of greed and false views, withdraw each of you to your source,"
   },
   {
    "id": "SC_S/123/50/84",
    "jp": "【高野山阿闍梨・円空】{r}　{l}宜{(}よろ{)}しく{l}神誓{(}しんせい{)}を守るべし、{r}　重ねて{l}句那戸{(}く　な　ど{)}を破る事なかれ』{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}keep well your divine oath, and{r}never again break through the Kunado{w}{c}【Enku, Koya Abbot】{r}gate.\"{w}{c}",
+   "tl": "keep well your divine oath, and never again break through the Kunado gate.\""
   },
   {
    "id": "SC_S/123/50/85",
    "jp": "{esc306}{sbi0}{bk1}【京都守護職・松平容保】{r}止メロ・・・、{r}止・・・メロ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc306}{sbi0}{bk1}【Lord Katamori Matsudaira】{r}Stop... it... Stop... it...{w}{c}",
+   "tl": "Stop... it... Stop... it..."
   },
   {
    "id": "SC_S/123/50/86",
    "jp": "{w30}{escstop}【高野山阿闍梨・円空】{r}破ァァァァッ！！{w}{c}",
-   "en": ""
+   "en": "{w30}{escstop}【Enku, Koya Abbot】{r}Haaaaaah!!{w}{c}",
+   "tl": "Haaaaaah!!"
   },
   {
    "id": "SC_S/123/50/87",
    "jp": "【京都守護職・松平容保】{r}ウォォォォォォッッッ！！！！{w}{c}",
-   "en": ""
+   "en": "【Lord Katamori Matsudaira】{r}Uwoooooooh!!!!{w}{c}",
+   "tl": "Uwoooooooh!!!!"
   },
   {
    "id": "SC_S/123/50/88",
    "jp": "{mo3}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}{mi3}{mu27}{xa30560}【{l}漆黒{(}しっこく{)}の影】{r}クックックッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}{mi3}{mu27}{xa30560}【Jet-Black Shadow】{r}Heh heh heh...{w}{c}",
+   "tl": "Heh heh heh..."
   },
   {
    "id": "SC_S/123/50/89",
    "jp": "【小鈴】{r}なッ、何、あの影ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Wh-What's that shadow!!{w}{c}",
+   "tl": "Wh-What's that shadow!!"
   },
   {
    "id": "SC_S/123/50/90",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04005}{xa30558}【漆黒の影】{r}{l}漆黒{(}しっこく{)}ノ闇、訪レル{l}刻{(}とき{)}、{r}コノ世ハ滅ビル―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04005}{xa30558}【Jet-Black Shadow】{r}When the jet-black darkness comes,{r}this world shall perish—{w}{c}",
+   "tl": "When the jet-black darkness comes, this world shall perish—"
   },
   {
    "id": "SC_S/123/50/91",
    "jp": "【漆黒の影】{r}{l}因果{(}いんが{)}ノ輪ト{l}宿星{(}しゅくせい{)}ノ導キニヨリ{r}大イナル刻ハ来タレリ―――。{w}{c}",
-   "en": ""
+   "en": "【Jet-Black Shadow】{r}By the wheel of karma and the{r}guidance of the destiny stars, the{w}{c}【Jet-Black Shadow】{r}great hour has come—{w}{c}",
+   "tl": "By the wheel of karma and the guidance of the destiny stars, the great hour has come—"
   },
   {
    "id": "SC_S/123/50/92",
    "jp": "【京梧】{r}何だ、てめェッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What the hell are you!!{w}{c}",
+   "tl": "What the hell are you!!"
   },
   {
    "id": "SC_S/123/50/93",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【高野山阿闍梨・円空】{r}気をつけるが良い。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04800}【Enku, Koya Abbot】{r}Be careful.{w}{c}",
+   "tl": "Be careful."
   },
   {
    "id": "SC_S/123/50/94",
    "jp": "【高野山阿闍梨・円空】{r}あやつが、容保殿に{r}取り憑いておったモノじゃ。{w}{c}",
-   "en": ""
+   "en": "【Enku, Koya Abbot】{r}That is the thing that possessed{r}Katamori-dono.{w}{c}",
+   "tl": "That is the thing that possessed Katamori-dono."
   },
   {
    "id": "SC_S/123/50/95",
@@ -1857,27 +2147,32 @@
   {
    "id": "SC_S/123/50/96",
    "jp": "【漆黒の影】{r}クックックッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Jet-Black Shadow】{r}Heh heh heh...{w}{c}",
+   "tl": "Heh heh heh..."
   },
   {
    "id": "SC_S/123/50/97",
    "jp": "【十四代将軍・徳川家茂】{r}円空よ、容保は・・・？{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}Enku, is Katamori...?{w}{c}",
+   "tl": "Enku, is Katamori...?"
   },
   {
    "id": "SC_S/123/50/98",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04806}【高野山阿闍梨・円空】{r}御安心を。憑依が解けて、{r}気を失っているだけで御座います。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04806}【Enku, Koya Abbot】{r}Be at ease. The possession has{r}lifted; he has only fainted.{w}{c}",
+   "tl": "Be at ease. The possession has lifted; he has only fainted."
   },
   {
    "id": "SC_S/123/50/99",
    "jp": "【十四代将軍・徳川家茂】{r}そうか、良かった。{w}{c}",
-   "en": ""
+   "en": "【Shogun Iemochi Tokugawa】{r}I see. Good.{w}{c}",
+   "tl": "I see. Good."
   },
   {
    "id": "SC_S/123/50/100",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}{xa30560}【漆黒の影】{r}ニンゲンヨ、ヨク聞クガ良イ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4253}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04000}{xa30560}【Jet-Black Shadow】{r}Humans, listen well.{w}{c}",
+   "tl": "Humans, listen well."
   },
   {
    "id": "SC_S/123/50/101",
@@ -1888,87 +2183,104 @@
   {
    "id": "SC_S/123/50/102",
    "jp": "【漆黒の影】{r}コレヨリ半年ノ{l}後{(}のち{)}、{r}コノ国ハ闇ニ包マレル。{w}{c}",
-   "en": ""
+   "en": "【Jet-Black Shadow】{r}Half a year from now, this country{r}shall be wrapped in darkness.{w}{c}",
+   "tl": "Half a year from now, this country shall be wrapped in darkness."
   },
   {
    "id": "SC_S/123/50/103",
    "jp": "【雄慶】{r}闇に？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}In darkness?{w}{c}",
+   "tl": "In darkness?"
   },
   {
    "id": "SC_S/123/50/104",
    "jp": "【漆黒の影】{r}ソノ刻コソ、龍ガ{l}目醒{(}め　ざ{)}メ、{r}{l}大{(}おお{)}イナル時代ガ始マルデアロウ。{w}{c}",
-   "en": ""
+   "en": "【Jet-Black Shadow】{r}At that hour the dragon shall{r}awaken, and a great age shall begin.{w}{c}",
+   "tl": "At that hour the dragon shall awaken, and a great age shall begin."
   },
   {
    "id": "SC_S/123/50/105",
    "jp": "【美里】{r}龍が目醒める・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The dragon shall awaken...?{w}{c}",
+   "tl": "The dragon shall awaken...?"
   },
   {
    "id": "SC_S/123/50/106",
    "jp": "【漆黒の影】{r}クックックッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Jet-Black Shadow】{r}Heh heh heh...{w}{c}",
+   "tl": "Heh heh heh..."
   },
   {
    "id": "SC_S/123/50/107",
    "jp": "【雄慶】{r}お主は、何者だ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What are you?{w}{c}",
+   "tl": "What are you?"
   },
   {
    "id": "SC_S/123/50/108",
    "jp": "{ed}{esc212}{mo3}【漆黒の影】{r}我ガ名ハ、{l}黒蝿翁{(}こくじょうおう{)}。{w100}{c}",
-   "en": ""
+   "en": "{ed}{esc212}{mo3}【Jet-Black Shadow】{r}My name is Kokujo-o.{w100}{c}",
+   "tl": "My name is Kokujo-o."
   },
   {
    "id": "SC_S/123/50/109",
    "jp": "【雄慶】{r}こくじょうおう？{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Kokujo-o?{w100}{c}",
+   "tl": "Kokujo-o?"
   },
   {
    "id": "SC_S/123/50/110",
    "jp": "【黒蝿翁】{r}間モナク、闇ガ来ル。{r}永キ冬ガ訪レルデアロウ―――。{w100}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Soon the darkness comes. A long{r}winter shall arrive—{w100}{c}",
+   "tl": "Soon the darkness comes. A long winter shall arrive—"
   },
   {
    "id": "SC_S/123/50/111",
    "jp": "【雄慶】{r}黒蝿翁とやら。{r}お主の目的は何だ？{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Kokujo-o, is it? What is your aim?{w100}{c}",
+   "tl": "Kokujo-o, is it? What is your aim?"
   },
   {
    "id": "SC_S/123/50/112",
    "jp": "【黒蝿翁】{r}我ガ主ガ、コノ世ノ王ト{r}ナル事―――。{w100}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}That my master become king of this{r}world—{w100}{c}",
+   "tl": "That my master become king of this world—"
   },
   {
    "id": "SC_S/123/50/113",
    "jp": "【雄慶】{r}我が主だと？{r}それは・・・？{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Your master? Who is...?{w100}{c}",
+   "tl": "Your master? Who is...?"
   },
   {
    "id": "SC_S/123/50/114",
    "jp": "【黒蝿翁】{r}{l}混沌{(}こんとん{)}ヨ来タレリ―――。{w100}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Come, chaos—{w100}{c}",
+   "tl": "Come, chaos—"
   },
   {
    "id": "SC_S/123/50/115",
    "jp": "【黒蝿翁】{r}滅亡ヨ来タレリ―――。{w100}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Come, ruin—{w100}{c}",
+   "tl": "Come, ruin—"
   },
   {
    "id": "SC_S/123/50/116",
    "jp": "{ef01x+000y+000w+000h+000s3co5}【小鈴】{r}あッ、消えていくよッ！！{w100}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co5}【Kosuzu】{r}Ah, it's fading away!!{w100}{c}",
+   "tl": "Ah, it's fading away!!"
   },
   {
    "id": "SC_S/123/50/117",
    "jp": "【雄慶】{r}待てッ！！{r}この悪霊めッ！！{w100}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Wait!! You evil spirit!!{w100}{c}",
+   "tl": "Wait!! You evil spirit!!"
   },
   {
    "id": "SC_S/123/50/118",
    "jp": "【黒蝿翁】{r}クックックッ。{r}マタ会オウゾ・・・。{w100}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Heh heh heh. We shall meet again...{w100}{c}",
+   "tl": "Heh heh heh. We shall meet again..."
   },
   {
    "id": "SC_S/123/50/119",

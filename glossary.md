@@ -607,4 +607,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 火盗改たちの声 | Patrol Officers' Voices |
 | 火盗改の声 | Patrol Officer's Voice |
 | 鬼兵隊 | Oni Corps |
+| 火盗改たち | Patrol Officers |
+| 軍艦奉行・勝{l}麟太郎{(}りんたろう{)} | Navy Magistrate Rintaro Katsu |
+| {l}漆黒{(}しっこく{)}の影 | Jet-Black Shadow |
+| 漆黒の影 | Jet-Black Shadow |
 
