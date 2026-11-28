@@ -48,6 +48,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 支奴 / 洒門 | Shido / Shamon | | Shamon Shido | |
 | 桧神 / 美冬 | Hinokami / Mifuyu | | Mifuyu Hinokami | |
 | 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!") | |
+| 是怨 | Zenon | | Shido's name as Munetaka's servant (SC_S/132); 霊珠 -> spirit orb | |
 | 童В | Tanki | | Ryu's monkey (garbled glyph, ruby タンキー) | |
 | 仙道 | xiandao | | Ryu's art; 仙道士 -> xiandao adept; 神仙道 -> the immortals' way; 仙境 -> land of immortals | |
 | 九角 / 天戒 | Kozunu / Tenkai | | Tenkai Kozunu (reading こづぬ) | Kuzumi |

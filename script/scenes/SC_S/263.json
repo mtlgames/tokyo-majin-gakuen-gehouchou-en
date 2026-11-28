@@ -619,7 +619,8 @@
   {
    "id": "SC_S/263/13/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4529}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}ふん、愚かな奴らよ。{r}俺に勝てるとでも思っているのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4529}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Hmph, fools. Do you think you can{r}beat me?{w}{c}",
+   "tl": "Hmph, fools. Do you think you can beat me?"
   },
   {
    "id": "SC_S/263/13/1",
@@ -1212,27 +1213,32 @@
   {
    "id": "SC_S/263/43/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr2}{se062}{ef01x+000y+000w+000h+000s3bi3}{bg4529}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ふんッ、面白い。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr2}{se062}{ef01x+000y+000w+000h+000s3bi3}{bg4529}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Hmph, interesting.{w}{c}",
+   "tl": "Hmph, interesting."
   },
   {
    "id": "SC_S/263/43/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}俺を斃す事は、誰にもできぬ。{r}たとえそれが、神であろうともな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}No one can defeat me. Not even a{r}god.{w}{c}",
+   "tl": "No one can defeat me. Not even a god."
   },
   {
    "id": "SC_S/263/43/4",
    "jp": "【柳生　宗祟】{r}俺は《力》を手にする。{r}強大な《力》だ―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}I shall take hold of \"power.\" A{r}mighty \"power\"—{w}{c}",
+   "tl": "I shall take hold of \"power.\" A mighty \"power\"—"
   },
   {
    "id": "SC_S/263/43/5",
    "jp": "【柳生　宗祟】{r}それを前に貴様らの仲間が{r}死んでいく様を―――、{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Before it, watch your comrades die—{w}{c}",
+   "tl": "Before it, watch your comrades die—"
   },
   {
    "id": "SC_S/263/43/6",
    "jp": "【柳生　宗祟】{r}貴様らの愛した江戸が{r}滅びていく様を見届けるが良い。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}watch the Edo you loved perish.{w}{c}",
+   "tl": "watch the Edo you loved perish."
   },
   {
    "id": "SC_S/263/43/7",
@@ -1242,17 +1248,20 @@
   {
    "id": "SC_S/263/44/0",
    "jp": "【柳生　宗祟】{r}無駄だ・・・。{r}我が手にする《力》は絶対。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}It is useless... The \"power\" I shall{r}wield is absolute.{w}{c}",
+   "tl": "It is useless... The \"power\" I shall wield is absolute."
   },
   {
    "id": "SC_S/263/44/1",
    "jp": "【柳生　宗祟】{r}絶対には、{l}躊躇{(}ちゅうちょ{)}もなければ、{r}{l}懐柔{(}かいじゅう{)}もありはせん。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}The absolute knows neither{r}hesitation nor compromise.{w}{c}",
+   "tl": "The absolute knows neither hesitation nor compromise."
   },
   {
    "id": "SC_S/263/44/2",
    "jp": "【柳生　宗祟】{r}そして、それにこだわるお前には、{r}死出の道しか選べはせんのだ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}And you, who cling to it, can only{r}choose the road to death.{w}{c}",
+   "tl": "And you, who cling to it, can only choose the road to death."
   },
   {
    "id": "SC_S/263/44/3",
@@ -1262,12 +1271,14 @@
   {
    "id": "SC_S/263/45/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ほう、覚悟ができたとみえる。{r}それもよかろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh, it seems you are resolved. Very{r}well.{w}{c}",
+   "tl": "Oh, it seems you are resolved. Very well."
   },
   {
    "id": "SC_S/263/45/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}お前の命、望み通り一撃で{r}奪い去ってくれようッ―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}As you wish, I shall take your life{r}in a single blow—{w}{c}",
+   "tl": "As you wish, I shall take your life in a single blow—"
   },
   {
    "id": "SC_S/263/45/2",
@@ -1277,12 +1288,14 @@
   {
    "id": "SC_S/263/46/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ほう、覚悟ができたとみえる。{r}それもよかろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh, it seems you are resolved. Very{r}well.{w}{c}",
+   "tl": "Oh, it seems you are resolved. Very well."
   },
   {
    "id": "SC_S/263/46/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}お前の命、望み通り一撃で{r}奪い去ってくれようッ―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}As you wish, I shall take your life{r}in a single blow—{w}{c}",
+   "tl": "As you wish, I shall take your life in a single blow—"
   },
   {
    "id": "SC_S/263/46/2",
@@ -1292,12 +1305,14 @@
   {
    "id": "SC_S/263/47/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ほう、仲間の虚勢も{r}役には立たなかったようだな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh, it seems your comrades' bravado{r}was of no use.{w}{c}",
+   "tl": "Oh, it seems your comrades' bravado was of no use."
   },
   {
    "id": "SC_S/263/47/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}お前の命、望み通り一撃で{r}奪い去ってくれようッ―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}As you wish, I shall take your life{r}in a single blow—{w}{c}",
+   "tl": "As you wish, I shall take your life in a single blow—"
   },
   {
    "id": "SC_S/263/47/2",
@@ -1307,17 +1322,20 @@
   {
    "id": "SC_S/263/48/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}・・・満足か？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}...Satisfied?{w}{c}",
+   "tl": "...Satisfied?"
   },
   {
    "id": "SC_S/263/48/1",
    "jp": "【柳生　宗祟】{r}そろそろこの馬鹿げた問答に{r}幕を引くとしようか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}It is time to bring down the curtain{r}on this foolish exchange.{w}{c}",
+   "tl": "It is time to bring down the curtain on this foolish exchange."
   },
   {
    "id": "SC_S/263/48/2",
    "jp": "【柳生　宗祟】{r}たった、一撃のもとになッ―――{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}With but a single blow—{w}{c}",
+   "tl": "With but a single blow—"
   },
   {
    "id": "SC_S/263/48/3",
@@ -1327,22 +1345,26 @@
   {
    "id": "SC_S/263/49/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}{xa30547}【柳生　宗祟】{r}はーはっはっはっ。{r}臨んで死の恐ろしさに打ち震えるか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}{xa30547}【Munetaka Yagyu】{r}Ha ha ha ha. Do you tremble at the{r}terror of death now that it is here?{w}{c}",
+   "tl": "Ha ha ha ha. Do you tremble at the terror of death now that it is here?"
   },
   {
    "id": "SC_S/263/49/1",
    "jp": "【柳生　宗祟】{r}お前のその顔を見れただけで、{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Just seeing that face of yours{w}{c}",
+   "tl": "Just seeing that face of yours"
   },
   {
    "id": "SC_S/263/49/2",
    "jp": "【柳生　宗祟】{r}生き延びさせた価値が{r}あったというものよ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}made it worth letting you live.{w}{c}",
+   "tl": "made it worth letting you live."
   },
   {
    "id": "SC_S/263/49/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}だが、それももう終いだ。{r}さらばだ、{pm}ッ―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}But that, too, ends now. Farewell,{r}{pm}—{w}{c}",
+   "tl": "But that, too, ends now. Farewell, {pm}—"
   },
   {
    "id": "SC_S/263/49/4",
@@ -1352,12 +1374,14 @@
   {
    "id": "SC_S/263/50/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ほう、覚悟ができたとみえる。{r}それもよかろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh, it seems you are resolved. Very{r}well.{w}{c}",
+   "tl": "Oh, it seems you are resolved. Very well."
   },
   {
    "id": "SC_S/263/50/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗祟】{r}お前の命、望み通り一撃で{r}奪い去ってくれようッ―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}As you wish, I shall take your life{r}in a single blow—{w}{c}",
+   "tl": "As you wish, I shall take your life in a single blow—"
   },
   {
    "id": "SC_S/263/50/2",
@@ -1367,12 +1391,14 @@
   {
    "id": "SC_S/263/51/0",
    "jp": "【柳生　宗祟】{r}無駄だ。お前のすべき事は{r}何ひとつとして残ってはおらん。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}It is useless. There is nothing left{r}for you to do.{w}{c}",
+   "tl": "It is useless. There is nothing left for you to do."
   },
   {
    "id": "SC_S/263/51/1",
    "jp": "【柳生　宗祟】{r}お前に選べるのは、ただひとつ、{r}死出の道だけよ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}All you can choose is one thing: the{r}road to death.{w}{c}",
+   "tl": "All you can choose is one thing: the road to death."
   },
   {
    "id": "SC_S/263/51/2",
@@ -1382,12 +1408,14 @@
   {
    "id": "SC_S/263/52/0",
    "jp": "【柳生　宗祟】{r}お前のすべき事は{r}何ひとつとして残ってはおらん。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}There is nothing left for you to do.{w}{c}",
+   "tl": "There is nothing left for you to do."
   },
   {
    "id": "SC_S/263/52/1",
    "jp": "【柳生　宗祟】{r}お前に選べるのは、ただひとつ、{r}死出の道だけよ。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}All you can choose is one thing: the{r}road to death.{w}{c}",
+   "tl": "All you can choose is one thing: the road to death."
   },
   {
    "id": "SC_S/263/52/2",
@@ -1433,47 +1461,56 @@
   {
    "id": "SC_S/263/53/7",
    "jp": "【黒蝿翁】{r}ココハ、ヒトマズ{l}御退{(}お　ひ{)}キ下サイ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Please withdraw for now.{w}{c}",
+   "tl": "Please withdraw for now."
   },
   {
    "id": "SC_S/263/53/8",
    "jp": "【柳生　宗祟】{r}何だと？{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}What?{w}{c}",
+   "tl": "What?"
   },
   {
    "id": "SC_S/263/53/9",
    "jp": "【黒蝿翁】{r}少々、気ニカカル事ガ{r}御座イマス。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}There is a matter that concerns me{r}somewhat.{w}{c}",
+   "tl": "There is a matter that concerns me somewhat."
   },
   {
    "id": "SC_S/263/53/10",
    "jp": "【柳生　宗祟】{r}気にかかる事？{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}A matter that concerns you?{w}{c}",
+   "tl": "A matter that concerns you?"
   },
   {
    "id": "SC_S/263/53/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04005}【黒蝿翁】{r}アノ者―――、{r}{pm}　{pn}トイウ男ノ氣ガ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04005}【Kokujo-o】{r}That one—the ki of the man called{r}{pm} {pn}.{w}{c}",
+   "tl": "That one—the ki of the man called {pm} {pn}."
   },
   {
    "id": "SC_S/263/53/12",
    "jp": "【黒蝿翁】{r}我ガ《力》ヲ持チマシテモ、{r}アノ者ノ{l}器{(}うつわ{)}ガ{l}量{(}はか{)}レマセヌ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Even with my \"power,\" I cannot{r}measure that one's capacity.{w}{c}",
+   "tl": "Even with my \"power,\" I cannot measure that one's capacity."
   },
   {
    "id": "SC_S/263/53/13",
    "jp": "【柳生　宗祟】{r}ほう・・・、{r}お前の《力》でも{l}視{(}み{)}えぬか。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Oh... even your \"power\" cannot see{r}it?{w}{c}",
+   "tl": "Oh... even your \"power\" cannot see it?"
   },
   {
    "id": "SC_S/263/53/14",
    "jp": "【黒蝿翁】{r}アノ氣・・・モシカスルト、我ラノ{r}大イナル妨ゲニナルヤモシレマセヌ。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}That ki... it may become a great{r}obstacle to us.{w}{c}",
+   "tl": "That ki... it may become a great obstacle to us."
   },
   {
    "id": "SC_S/263/53/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04000}【黒蝿翁】{r}ココハ、御退キニナリ、{r}更ナル計略ヲ立テルガ得策カト。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04000}【Kokujo-o】{r}I believe it wise to withdraw for{r}now and make further plans.{w}{c}",
+   "tl": "I believe it wise to withdraw for now and make further plans."
   },
   {
    "id": "SC_S/263/53/16",
@@ -1484,12 +1521,14 @@
   {
    "id": "SC_S/263/53/17",
    "jp": "【黒蝿翁】{r}宗崇様―――。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}Munetaka-sama—{w}{c}",
+   "tl": "Munetaka-sama—"
   },
   {
    "id": "SC_S/263/53/18",
    "jp": "【柳生　宗祟】{r}・・・わかった。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}...Very well.{w}{c}",
+   "tl": "...Very well."
   },
   {
    "id": "SC_S/263/53/19",
@@ -1500,37 +1539,44 @@
   {
    "id": "SC_S/263/53/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}ニンゲン共よ。{r}今日の所は見逃してやる。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Humans. I shall let you go for{r}today.{w}{c}",
+   "tl": "Humans. I shall let you go for today."
   },
   {
    "id": "SC_S/263/53/21",
    "jp": "【柳生　宗祟】{r}この世が滅びるその日まで、{r}{l}束{(}つか{)}の{l}間{(}ま{)}の{l}生{(}せい{)}を楽しむが良い。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Enjoy your fleeting lives until the{r}day this world perishes.{w}{c}",
+   "tl": "Enjoy your fleeting lives until the day this world perishes."
   },
   {
    "id": "SC_S/263/53/22",
    "jp": "【京梧】{r}待ちやがれッ！！{r}逃がすかよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wait!! Like hell I'll let ya get{r}away!!{w}{c}",
+   "tl": "Wait!! Like hell I'll let ya get away!!"
   },
   {
    "id": "SC_S/263/53/23",
    "jp": "【柳生　宗祟】{r}俺に会いたくば、{r}{l}崑崙山{(}こんろんさん{)}を探すが良い。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}If you wish to meet me, seek Mount{r}Konron.{w}{c}",
+   "tl": "If you wish to meet me, seek Mount Konron."
   },
   {
    "id": "SC_S/263/53/24",
    "jp": "【京梧】{r}崑崙山だと？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Mount Konron?{w}{c}",
+   "tl": "Mount Konron?"
   },
   {
    "id": "SC_S/263/53/25",
    "jp": "【柳生　宗祟】{r}俺は、そこで待っている。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}I shall be waiting there.{w}{c}",
+   "tl": "I shall be waiting there."
   },
   {
    "id": "SC_S/263/53/26",
    "jp": "【柳生　宗祟】{r}では、さらばだ―――。{w}{c}",
-   "en": ""
+   "en": "【Munetaka Yagyu】{r}Then, farewell—{w}{c}",
+   "tl": "Then, farewell—"
   },
   {
    "id": "SC_S/263/53/27",
@@ -1620,17 +1666,20 @@
   {
    "id": "SC_S/263/53/43",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5111}【九角】{r}ふッ。{r}これも{l}天命{(}てんめい{)}か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5111}【Kozunu】{r}Heh. Is this too the will of{r}heaven...{w}{c}",
+   "tl": "Heh. Is this too the will of heaven..."
   },
   {
    "id": "SC_S/263/53/44",
    "jp": "【京梧】{r}九角・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Kozunu...{w}{c}",
+   "tl": "Kozunu..."
   },
   {
    "id": "SC_S/263/53/45",
    "jp": "【九角】{r}{l}因果{(}いんが{)}とは不思議なものよ。{r}そして、{l}宿星{(}しゅくせい{)}の導きも―――な。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Karma is a strange thing. And so is{r}the guidance of the destiny stars.{w}{c}",
+   "tl": "Karma is a strange thing. And so is the guidance of the destiny stars."
   },
   {
    "id": "SC_S/263/53/46",
@@ -1641,7 +1690,8 @@
   {
    "id": "SC_S/263/53/47",
    "jp": "【九角】{r}龍閃組―――。{r}勝負は、ひと{l}先{(}ま{)}ず預けておく。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Ryusengumi—our contest is set aside{r}for now.{w}{c}",
+   "tl": "Ryusengumi—our contest is set aside for now."
   },
   {
    "id": "SC_S/263/53/48",
@@ -1692,62 +1742,74 @@
   {
    "id": "SC_S/263/55/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4528}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}餓鬼は引っ込んでな。{r}これは、遊びじゃねェんだぜ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4528}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Butt out, kid. This ain't a game,{r}y'know?{w}{c}",
+   "tl": "Butt out, kid. This ain't a game, y'know?"
   },
   {
    "id": "SC_S/263/55/6",
    "jp": "【劉】{r}ふんッ、{r}お前こそ子供じゃないか。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Hmph, you're a kid yourself.{w}{c}",
+   "tl": "Hmph, you're a kid yourself."
   },
   {
    "id": "SC_S/263/55/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}俺は子供じゃねェ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}I ain't a kid!!{w}{c}",
+   "tl": "I ain't a kid!!"
   },
   {
    "id": "SC_S/263/55/8",
    "jp": "【劉】{r}背だって、俺の方が高い。{r}なァ？{l}童В{(}タンキー{)}。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I'm even taller than you. Right,{r}Tanki?{w}{c}",
+   "tl": "I'm even taller than you. Right, Tanki?"
   },
   {
    "id": "SC_S/263/55/9",
    "jp": "【童В】{r}ウキャッキャ。{w}{c}",
-   "en": ""
+   "en": "【Tanki】{r}Ukya kya.{w}{c}",
+   "tl": "Ukya kya."
   },
   {
    "id": "SC_S/263/55/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}くッ、猿の分際で、{r}人間様を馬鹿にしやがってッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}Kh, a lousy monkey makin' fun of a{r}human!!{w}{c}",
+   "tl": "Kh, a lousy monkey makin' fun of a human!!"
   },
   {
    "id": "SC_S/263/55/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}俺の技を見せてやるッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}I'll show you my moves!!{w}{c}",
+   "tl": "I'll show you my moves!!"
   },
   {
    "id": "SC_S/263/55/12",
    "jp": "【九角】{r}止めろ、{l}澳継{(}おきつぐ{)}。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Stop it, Okitsugu.{w}{c}",
+   "tl": "Stop it, Okitsugu."
   },
   {
    "id": "SC_S/263/55/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}だって、{l}御屋形様{(}おやかたさま{)}ァ～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}But, Masterrr...{w}{c}",
+   "tl": "But, Masterrr..."
   },
   {
    "id": "SC_S/263/55/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}あんたねえ、猿と張り合って{r}どうしようってんだい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Really now, what do you think you're{r}doing, competing with a monkey?{w}{c}",
+   "tl": "Really now, what do you think you're doing, competing with a monkey?"
   },
   {
    "id": "SC_S/263/55/15",
    "jp": "【風祭】{r}くッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Kh...{w}{c}",
+   "tl": "Kh..."
   },
   {
    "id": "SC_S/263/55/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}まったく。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Honestly.{w}{c}",
+   "tl": "Honestly."
   },
   {
    "id": "SC_S/263/55/17",
@@ -1777,22 +1839,26 @@
   {
    "id": "SC_S/263/56/4",
    "jp": "【劉】{r}それじゃ、俺は{r}ここでお別れだ。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Well then, this is where we part.{w}{c}",
+   "tl": "Well then, this is where we part."
   },
   {
    "id": "SC_S/263/56/5",
    "jp": "【小鈴】{r}えッ？行っちゃうの？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Huh? You're leaving?{w}{c}",
+   "tl": "Huh? You're leaving?"
   },
   {
    "id": "SC_S/263/56/6",
    "jp": "【劉】{r}俺は、崑崙という男を追って、{r}この国に渡って来たんだ。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I crossed over to this country{r}chasing a man called Konron.{w}{c}",
+   "tl": "I crossed over to this country chasing a man called Konron."
   },
   {
    "id": "SC_S/263/56/7",
    "jp": "【劉】{r}この国にも、この町にも{r}興味はない。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I have no interest in this country{r}or this town.{w}{c}",
+   "tl": "I have no interest in this country or this town."
   },
   {
    "id": "SC_S/263/56/8",
@@ -1803,12 +1869,14 @@
   {
    "id": "SC_S/263/56/9",
    "jp": "【劉】{r}それじゃ。縁があれば、{r}また会う事もあるだろう。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}See you. If fate allows, we'll meet{r}again.{w}{c}",
+   "tl": "See you. If fate allows, we'll meet again."
   },
   {
    "id": "SC_S/263/56/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【雄慶】{r}気をつけてな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Yukei】{r}Take care.{w}{c}",
+   "tl": "Take care."
   },
   {
    "id": "SC_S/263/56/11",
@@ -1819,7 +1887,8 @@
   {
    "id": "SC_S/263/56/12",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4528}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}まァ、人数は少ない方が動き易い。{r}それに、あの子供が味方とは限らん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4528}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Well, fewer people makes it easier{r}to move. And that child is not{w}{c}【Kozunu】{r}necessarily on our side.{w}{c}",
+   "tl": "Well, fewer people makes it easier to move. And that child is not necessarily on our side."
   },
   {
    "id": "SC_S/263/56/13",
@@ -1835,7 +1904,8 @@
   {
    "id": "SC_S/263/57/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6576}【京梧】{r}礼は、いわねェぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6576}【Kyogo】{r}I ain't gonna thank you.{w}{c}",
+   "tl": "I ain't gonna thank you."
   },
   {
    "id": "SC_S/263/57/1",
@@ -1846,57 +1916,68 @@
   {
    "id": "SC_S/263/57/2",
    "jp": "{ed}{mo3}{esc226}【京梧】{r}{l}鬼道衆{(}おまえら{)}と手を組もうが組むまいが、{r}俺たちは今までと同じ様に闘うだけだ。{w100}{c}",
-   "en": ""
+   "en": "{ed}{mo3}{esc226}【Kyogo】{r}Kido Clan or no Kido Clan, we'll{r}just fight the same as always.{w100}{c}",
+   "tl": "Kido Clan or no Kido Clan, we'll just fight the same as always."
   },
   {
    "id": "SC_S/263/57/3",
    "jp": "【京梧】{r}俺たちは、{r}この江戸を護るために闘う。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We fight to protect this Edo.{w100}{c}",
+   "tl": "We fight to protect this Edo."
   },
   {
    "id": "SC_S/263/57/4",
    "jp": "【京梧】{r}お前たちは、{r}村の人間を護るために闘う。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You fight to protect your village's{r}people.{w100}{c}",
+   "tl": "You fight to protect your village's people."
   },
   {
    "id": "SC_S/263/57/5",
    "jp": "【京梧】{r}闘う理由なんて、それで十分だろ？{r}違うかい？鬼道衆の大将。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That's reason enough to fight, ain't{r}it? Or am I wrong, Kido Clan boss?{w100}{c}",
+   "tl": "That's reason enough to fight, ain't it? Or am I wrong, Kido Clan boss?"
   },
   {
    "id": "SC_S/263/57/6",
    "jp": "【九角】{r}ふッ・・・確かにそうだな。{w100}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Heh... That is true.{w100}{c}",
+   "tl": "Heh... That is true."
   },
   {
    "id": "SC_S/263/57/7",
    "jp": "【京梧】{r}あいつらのいう様に、{r}人間が、大人しく滅びてやるこたねェ。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Like they said, humans ain't gonna{r}just quietly perish.{w100}{c}",
+   "tl": "Like they said, humans ain't gonna just quietly perish."
   },
   {
    "id": "SC_S/263/57/8",
    "jp": "【京梧】{r}精一杯、{l}足掻{(}あ　が{)}こうじゃねェか。{r}この命の続く限りよ。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Let's struggle with all we've got.{r}As long as these lives last.{w100}{c}",
+   "tl": "Let's struggle with all we've got. As long as these lives last."
   },
   {
    "id": "SC_S/263/57/9",
    "jp": "【九角】{r}望む所だ。{w90}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Just what I want.{w90}{c}",
+   "tl": "Just what I want."
   },
   {
    "id": "SC_S/263/57/10",
    "jp": "【京梧】{r}待ってろよ・・・柳生　宗崇。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You just wait... Munetaka Yagyu.{w100}{c}",
+   "tl": "You just wait... Munetaka Yagyu."
   },
   {
    "id": "SC_S/263/57/11",
    "jp": "【京梧】{r}てめェのいう愚かな人間の{r}力ってのを見せてやるぜ。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I'll show ya the power of these{r}foolish humans you talk about.{w100}{c}",
+   "tl": "I'll show ya the power of these foolish humans you talk about."
   },
   {
    "id": "SC_S/263/57/12",
    "jp": "【京梧】{r}人間の《力》って奴をな―――。{w100}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The \"power\" of humans—{w100}{c}",
+   "tl": "The \"power\" of humans—"
   },
   {
    "id": "SC_S/263/57/13",
