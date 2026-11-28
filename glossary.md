@@ -757,4 +757,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 下忍・弐 | Lesser Ninja 2 |
 | 無表情な少女 | Expressionless Girl |
 | 嵐王の声 | Ran'o's Voice |
+| 下忍・弍 | Lesser Ninja 2 |
 

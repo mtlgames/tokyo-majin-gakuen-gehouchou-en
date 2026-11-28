@@ -2,11 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ap: b199-b209 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193
-  done, 201 part). Progress: `python -X utf8 tools/batches.py progress` (~40.8k / 109.9k units, 0 problems).
-- **Next (session aq):** b210-b212 are split and unstarted (rest of SC_S/201: Kyoka's broadsheet, Hanazono Inari,
-  Koishikawa clinic); then `split --only SC_S/202/`, 203, 211 ... (`ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session aq: b210-b222 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
+  201-203, 211 done, 212 part). Progress: `python -X utf8 tools/batches.py progress` (~43.1k / 109.9k units, 0 problems).
+- **Next (session ar):** b223-b227 are split and unstarted (rest of SC_S/212: after the lesser-ninja sparring,
+  Kazamatsuri storms off; River Opening eve); then `split --only SC_S/213/`, 221, 222 ... (`ls script/scenes/SC_S`).
+  Session aq story (Kido route): SC_S/201 end: Kyoka on the Great Cosmos Squad's masks; Koishikawa Clinic (caption
+  time dropped), Kazamatsuri fakes a leg injury (plates Helper Girl, Rough-Looking Doctor: "malignant tumor, cut it
+  open"); Hanazono Inari—2 p.m.: Kanon (= Ohana, plate Girl in an Apron, rustic; calls Misato "Aoi-san") hands out
+  porridge from 3 ryo left by "The Great Cosmos Squad was here"; Man 1/2, Child, Father; Misato cornered (plates Man
+  with a Jitte, Okappiki Man, Town Constable: "Following Lantern" spiritings). SC_S/202: Misato to Kikoku Village,
+  "The Detached Manor" / "Detached Manor—Inside", Kikoku Village—1 a.m.; Kozunu on siblings / blood ties (Kishu);
+  children's counting rhyme; Mount Futara carcasses, katakana beast (Title Case: "Fouuund Youuu", "Heaven's
+  Judgment"); Kudo at the night falls ("I know of no one as lonely as the young lord", "a hall short of pillars",
+  "don't betray the young lord"). SC_S/203: armored warriors (seen on the Osaka ship) raid the village; Wounded Young
+  Lesser Ninja, Misato heals him; "Kozunu Manor—4 a.m."; Kozunu's Bodhisattva Eye legend (the man who saved her died
+  in flames; the child vanished); Kudo hints Misato is the young lord's sister; Misato sent home. SC_S/211: "Behind
+  the Manor—4 a.m.", River Opening plan: Iemochi's body double is a puppet worked by Hyo, decoy for retainers;
+  "Village Edge—11 a.m." (Outskirts did not fit 24), Hyo's Expressionless Girl puppet ("Hyo-sama, is, within,
+  here."), Great Hall, Ganryu; Ran'o's Voice challenges Kozunu (Ran'o line since Keicho, 280-odd years). SC_S/212
+  start: "Hyo's Manor—Courtyard", Kozunu tests Hyo, Ran'o begs to be finished off, frog-in-a-well proverb, Kazamatsuri
+  hates being compared to the hero. Fix: `has_term` skips 勇んで ("raring") for 勇 Isami/Kondo.
   SC_S/201 so far: Tenkai orders Misato captured (Bodhisattva Eye reads ki channels, breaks Tenkai's Edo spell);
   Naito-Shinjuku, party split (Kikyo + hero to the teahouse, "Teahouse—11 a.m.", caption "Kozunu Manor—9 a.m."; Kudo +
   Kazamatsuri to Koishikawa); Shop Owner says Ohana went to Hanazono Inari with a girlfriend (= Misato); Kikyo passes
