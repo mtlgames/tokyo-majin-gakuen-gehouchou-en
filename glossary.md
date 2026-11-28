@@ -577,4 +577,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}市女笠{(}いちめがさ{)}を{l}被{(}かぶ{)}った女 | Woman in a Broad Hat |
 | 市女笠を被った女 | Woman in a Broad Hat |
 | 大柄な老人 | Large Old Man |
+| 藍 | Aoi |
+| 太い女の声 | Husky Woman's Voice |
+| 威勢のいい女の声 | Brash Woman's Voice |
+| 老女 | Old Woman |
 
