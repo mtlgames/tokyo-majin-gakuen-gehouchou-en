@@ -809,4 +809,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}下卑{(}げ　ひ{)}た男の声 | Vulgar Man's Voice |
 | お政の悲鳴 | Omasa's Scream |
 | 下卑た男の声 | Vulgar Man's Voice |
+| 呉服問屋・{l}備前屋{(}びぜんや{)}　{l}彦三郎{(}ひこざぶろう{)} | Draper Hikosaburo of Bizenya |
+| {l}勘定奉行勝手方{(}かんじょうぶぎょうかってがた{)}・{l}倉前{(}くらまえ{)}　{l}佐衛門{(}さえもん{)} | Finance Magistrate Saemon Kuramae |
+| 勘定奉行勝手方・倉前　佐衛門 | Finance Magistrate Saemon Kuramae |
+| 呉服問屋・備前屋　彦三郎 | Draper Hikosaburo of Bizenya |
 
