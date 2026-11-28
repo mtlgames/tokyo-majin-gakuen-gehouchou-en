@@ -145,6 +145,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 切支丹 | Christian | | Misato's hidden faith (SC_S/22) | Kirishitan |
 | 妖氣 | evil aura | | | |
 | 心毒 | heart-poison | | "the dark ki that builds up in a heart"; 氣 alone -> ki (not a check term) | |
+| 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
+| 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
 ## Speakers
 Speaker plates (the window's first line). One English plate per JP tag; `spk:` batch rows add to this table.
@@ -285,4 +287,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 町人・参 | Townsfolk 3 |
 | 陰気な男の声 | Gloomy Man's Voice |
 | 怪しげな若い男 | Suspicious Young Man |
+| 髪の短い若い女 | Short-Haired Young Woman |
+| 手伝いの若者 | Young Helper |
+| 眠っている老人 | Sleeping Old Man |
 
