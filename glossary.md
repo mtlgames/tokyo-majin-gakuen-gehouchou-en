@@ -623,4 +623,20 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 黒蝿翁の影 | Kokujo-o's Shadow |
 | {l}威圧的{(}いあつてき{)}な男の声 | Imposing Man's Voice |
 | {l}紅蓮{(}ぐれん{)}の髪の男 | Crimson-Haired Man |
+| {l}馬上{(}ばじょう{)}の男 | Man on Horseback |
+| 馬上の男 | Man on Horseback |
+| {l}初老{(}しょろう{)}の男 | Aging Man |
+| {l}家臣{(}かしん{)}の声 | Retainer's Voice |
+| 家臣 | Retainer |
+| 初老の男 | Aging Man |
+| {l}鳥面{(}ちょうめん{)}の男 | Bird-Masked Man |
+| {l}朱{(}しゅ{)}の着物の若い女 | Young Woman in a Red Kimono |
+| 朱の着物の若い女 | Young Woman in a Red Kimono |
+| 寝転がっている{l}僧侶{(}そうりょ{)} | Monk Lying Down |
+| 寝転がっている僧侶 | Monk Lying Down |
+| 獣のような{l}哭{(}な{)}き声 | Beastly Howl |
+| {l}妖{(}あや{)}しく光る眼 | Eerily Glowing Eyes |
+| 妖しく光る眼 | Eerily Glowing Eyes |
+| 桔梗の声 | Kikyo's Voice |
+| {l}大柄{(}おおがら{)}な僧侶 | Burly Monk |
 
