@@ -4,7 +4,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 6. Translate in progress (session ar: b223-b231 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211-213 done, 221 part). Progress: `python -X utf8 tools/batches.py progress` (~44.3k / 109.9k units, 0 problems).
+  201-203, 211-213 done, 221 part). Progress: `python -X utf8 tools/batches.py progress` (~44.6k / 109.9k units, 0 problems).
 - **Next (session as):** b232 is split and unstarted (rest of SC_S/221: Okita on Mount Futara, Taizan); then
   `split --only SC_S/222/`, 223, 231 ... (`ls script/scenes/SC_S`).
   Session ar story (Kido route): SC_S/212 end: "Kozunu Manor—4 p.m.", River Opening plan (shogun watches from a
