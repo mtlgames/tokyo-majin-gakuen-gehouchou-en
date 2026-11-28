@@ -160,6 +160,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 日本橋 | Nihonbashi | | | |
 | 薩摩 / 長州 | Satsuma / Choshu | | 長州征伐 -> the Choshu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
 | 米国 / アメリカ | America / US | | "US" in 米国東インド艦隊 -> US East India Squadron | |
+| 両国 | Ryogoku | | by the Okawa (大川); 両国花火 -> the Ryogoku fireworks; caption "Along the Okawa—6 p.m." (SC_S/71) | |
+| 本所 | Honjo | | 本所七不思議 -> the Seven Wonders of Honjo (SC_S/71/308: Leave-It-Behind Canal, One-Sided Reeds, Tanuki Music, the foot that asks to be washed, Following Clappers 送り拍子木, Unquenchable Lantern, Following Lantern); 本所三笠町 -> Honjo Mikasa-cho | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -199,6 +201,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 天海 | Tenkai | | historical monk, 天海僧正 -> High Priest Tenkai (not Tenkai Kozunu 天戒) | |
 | 飛水流 | Hisui School | | Suzuri's ninja line, guarded by the Black Tortoise; 苦無 -> kunai | |
 | 木魂 | kodama | | tree spirit (Yukei's tale) | |
+| 大宇宙党 | Great Cosmos Squad | | the noble-thief trio in red / black / pink ninja garb (read おおぞらとう; SC_S/71); "the Great Cosmos Squad"; 義賊 -> noble thieves | |
+| 送り提灯 | Following Lantern | | capitalised, the Honjo wonder (SC_S/71); Shido: ball lightning (雷球) | |
+| 川開き | River Opening | | the Okawa festival with fireworks; the shogun is to watch (SC_S/71) | |
+| 鼠小僧 | Nezumi Kozo | | 鼠小僧次郎吉 -> Nezumi Kozo Jirokichi, the famous thief | |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
 ## Speakers
