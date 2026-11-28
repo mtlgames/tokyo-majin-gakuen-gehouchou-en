@@ -94,7 +94,7 @@ def _parts(t, base, minc):
     """Split a decoded run at chars outside the game's fonts; keep the stretches made only of font chars."""
     start, out = 0, []
     for i, ch in enumerate(t + "\0"):
-        if ch in FONT:
+        if ch in FONT or ch in "゛゜":  # separate dakuten (814A/814B) in furigana readings: ひ゛ゃっこ = びゃっこ
             continue
         part = t[start:i]
         if len(part) >= minc and KANA_KANJI.search(part):

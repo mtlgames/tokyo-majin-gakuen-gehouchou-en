@@ -37,8 +37,6 @@ quote.misc	none	9		UNMEASURED: JP max 9 cells
 rei_enem.6	none	6		UNMEASURED: JP max 6 cells
 rei_enem.mscd	none	26		UNMEASURED: JP max 26 cells
 saveload.misc	none	36	docs/boxes/save_menu_fill.png	save menu dialog: full-slot fills of 30 letters fit; JP up to 36 cells
-scene_list	stored	1989		UNMEASURED: JP max 1989 cells
-scroll	self	6211		UNMEASURED: JP max 6211 cells. The ep-10 end (ep10_end_save, s103 until=7) drew its credits from EFCADV.MFP, never the scene page SC_S/103/28/0 (出演..): the scene `scroll` pages may be dead copies; confirm with a textcover read log over that run, then mark them noise
 siki_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 skill.10	none	10		UNMEASURED: JP max 10 cells
 skill.14	none	14		UNMEASURED: JP max 14 cells

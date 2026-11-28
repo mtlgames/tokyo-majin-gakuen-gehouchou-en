@@ -35,6 +35,10 @@ EXE_SPLIT = {
 }
 # character-picker pages, not lines (decision D10: they stay Japanese): name entry kana/kanji/英数 grid rows
 PICKER = {"DATS/ADV/NAME.MFP": (0x34, 0x43BB)}
+# decision D12: every `scroll` page and `{_}` list is a dead copy (cast lists = EFCADV credits, provinces = NAME.MFP,
+# epilogue = EFCADV ending, lone `Ψ` stubs): marker tours drew the other file, never these. They stay Japanese.
+# shortcut: drops the whole groups, re-split if a live scroll page ever turns up
+DEAD = {"scroll", "scene_list"}
 
 
 def picker(i):
@@ -72,6 +76,8 @@ def rows():
     for d in load_docs("scenes/*/*.json"):
         for e in d["entries"]:
             for k, (group, jp) in enumerate(scene_rows(e)):
+                if group in DEAD:
+                    continue
                 out.append((e["id"] + (f"#{k}" if k else ""), group, jp, e["en"]))
     data = [e for d in load_docs("data/*.json") for e in d["entries"] if e["kind"] != "noise" and not picker(e["id"])]
     width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
