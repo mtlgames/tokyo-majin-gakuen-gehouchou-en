@@ -706,4 +706,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 花魁 | Oiran |
 | 遊女 | Courtesan |
 | 隻腕の男 | One-Armed Man |
+| 番頭 | Head Clerk |
+| 女の悲鳴 | Woman's Scream |
 
