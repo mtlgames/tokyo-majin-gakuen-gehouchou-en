@@ -8655,12 +8655,14 @@
   {
    "id": "SC_S/111/326/6",
    "jp": "【葛乃】{r}そこに不動を{l}祀{(}まつ{)}って霊場としたのは、{r}何を隠そう、かの{l}役小角{(}えんのおづぬ{)}なんだよ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}and the one who enshrined Fudo there{r}and{w}{c}【Katsuno】{r}made it holy ground was none other{r}than En no Ozunu.{w}{c}",
+   "tl": "and the one who enshrined Fudo there and / made it holy ground was none other than En no Ozunu."
   },
   {
    "id": "SC_S/111/326/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}こんな処にあったのね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}So this is where it was...{w}{c}",
+   "tl": "So this is where it was..."
   },
   {
    "id": "SC_S/111/326/8",
@@ -8671,7 +8673,8 @@
   {
    "id": "SC_S/111/326/9",
    "jp": "【美里】{r}九角家が、かつて、幕府の手によって{r}滅びた場所―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The place where the Kozunu family{r}was once destroyed by the shogunate—{w}{c}",
+   "tl": "The place where the Kozunu family / was once destroyed by the shogunate—"
   },
   {
    "id": "SC_S/111/326/10",
@@ -8682,7 +8685,8 @@
   {
    "id": "SC_S/111/326/11",
    "jp": "{sbo3}{bk3}【葛乃】{r}待ちなッ。{r}動くんじゃないよッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}【Katsuno】{r}Hold it!{r}Don't move!!{w}{c}",
+   "tl": "Hold it! / Don't move!!"
   },
   {
    "id": "SC_S/111/326/12",
@@ -8693,112 +8697,134 @@
   {
    "id": "SC_S/111/326/13",
    "jp": "【小鈴】{r}どうしたのッ？葛乃。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}What's wrong? Katsuno.{w}{c}",
+   "tl": "What's wrong? Katsuno."
   },
   {
    "id": "SC_S/111/326/14",
    "jp": "{mi0}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【葛乃】{r}{l}臭{(}にお{)}わないかい？{r}この、きな{l}臭{(}くさ{)}さは・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【Katsuno】{r}Don't you smell it?{r}This whiff of smoke...{w}{c}",
+   "tl": "Don't you smell it? / This whiff of smoke..."
   },
   {
    "id": "SC_S/111/326/15",
    "jp": "【雄慶】{r}そういえば・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Now that you mention it...{w}{c}",
+   "tl": "Now that you mention it..."
   },
   {
    "id": "SC_S/111/326/16",
    "jp": "{xa30435}【柄の悪い男の声】{r}はッはッはッは！！{w}{c}",
-   "en": ""
+   "en": "{xa30435}【Thug's Voice】{r}Ha ha ha ha!!{w}{c}",
+   "tl": "Ha ha ha ha!!"
   },
   {
    "id": "SC_S/111/326/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【葛乃】{r}{l}何奴{(}なにやつ{)}ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Katsuno】{r}Who's there!!{w}{c}",
+   "tl": "Who's there!!"
   },
   {
    "id": "SC_S/111/326/18",
    "jp": "【柄の悪い男の声】{r}流石は、幕府の狗だな。{r}鼻だけは、よく{l}利{(}き{)}きやがる。{w}{c}",
-   "en": ""
+   "en": "【Thug's Voice】{r}Just what you'd expect from{r}shogunate dogs.{w}{c}【Thug's Voice】{r}Your noses, at least, work fine.{w}{c}",
+   "tl": "Just what you'd expect from shogunate dogs. / Your noses, at least, work fine."
   },
   {
    "id": "SC_S/111/326/19",
    "jp": "{mo3}{mi3}{mu12}{sbr0}{se215}{esc318}{w15}{ef01x+000y+000w+000h+000s3ci4}{ch02800}{w40}{sbo3}{bk0}{w20}{escstop}【火邑】{r}なァ、龍閃組よォッ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{mi3}{mu12}{sbr0}{se215}{esc318}{w15}{ef01x+000y+000w+000h+000s3ci4}{ch02800}{w40}{sbo3}{bk0}{w20}{escstop}【Homura】{r}Ain't that right, Ryusengumi!{w}{c}",
+   "tl": "Ain't that right, Ryusengumi!"
   },
   {
    "id": "SC_S/111/326/20",
    "jp": "【火邑】{r}あと三歩進めば、俺様自慢の{l}連発砲{(}う　　で{)}で{r}粉々にしてやろうと思ってたのによッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Three more steps, and I'd have blown{r}you{w}{c}【Homura】{r}to bits with my prized repeating{r}cannon.{w}{c}",
+   "tl": "Three more steps, and I'd have blown you / to bits with my prized repeating cannon."
   },
   {
    "id": "SC_S/111/326/21",
    "jp": "【雄慶】{r}おッ、お主は・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Y-You are...{w}{c}",
+   "tl": "Y-You are..."
   },
   {
    "id": "SC_S/111/326/22",
    "jp": "【京梧】{r}火邑ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Homura!!{w}{c}",
+   "tl": "Homura!!"
   },
   {
    "id": "SC_S/111/326/23",
    "jp": "【火邑】{r}約束通り、また会いに来たぜェェ。{r}え？龍閃組よォ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Came back to see ya, just like{r}I promised. Eh? Ryusengumi.{w}{c}",
+   "tl": "Came back to see ya, just like / I promised. Eh? Ryusengumi."
   },
   {
    "id": "SC_S/111/326/24",
    "jp": "【火邑】{r}げはははははッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Geh ha ha ha ha!!{w}{c}",
+   "tl": "Geh ha ha ha ha!!"
   },
   {
    "id": "SC_S/111/326/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01204}【葛乃】{r}こいつが、今回の相手って訳かい？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01204}【Katsuno】{r}So this guy's who we're up against?{w}{c}",
+   "tl": "So this guy's who we're up against?"
   },
   {
    "id": "SC_S/111/326/26",
    "jp": "【雄慶】{r}火邑―――鬼道衆だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Homura—of the Kido Clan.{w}{c}",
+   "tl": "Homura—of the Kido Clan."
   },
   {
    "id": "SC_S/111/326/27",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}へェ、随分といい{l}腕{(}エモノ{)}を{r}持ってるじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Huh, that's a mighty fine arm{r}you've got there.{w}{c}",
+   "tl": "Huh, that's a mighty fine arm / you've got there."
   },
   {
    "id": "SC_S/111/326/28",
    "jp": "【葛乃】{r}文字通り、腕と一体とは、{r}これ以上理に{l}適{(}かな{)}ったもんはない。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Your weapon one with your arm,{r}literally.{w}{c}【Katsuno】{r}Nothin' could make more sense.{w}{c}",
+   "tl": "Your weapon one with your arm, literally. / Nothin' could make more sense."
   },
   {
    "id": "SC_S/111/326/29",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02802}{xa30435}【火邑】{r}ははははははッ！！{r}こいつは面白ェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02802}{xa30435}【Homura】{r}Ha ha ha ha ha!!{r}Now this is a laugh.{w}{c}",
+   "tl": "Ha ha ha ha ha!! / Now this is a laugh."
   },
   {
    "id": "SC_S/111/326/30",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}俺様の腕を見て怖がらねェばかりか、{r}褒めたような口を利く。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Not only ain't she scared of my arm,{r}she talks like she's praisin' it.{w}{c}",
+   "tl": "Not only ain't she scared of my arm, / she talks like she's praisin' it."
   },
   {
    "id": "SC_S/111/326/31",
    "jp": "【火邑】{r}こいつは一体、どこの{l}虎御前{(}とらごぜん{)}だ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Just who the hell is this tigress?{w}{c}",
+   "tl": "Just who the hell is this tigress?"
   },
   {
    "id": "SC_S/111/326/32",
    "jp": "【葛乃】{r}織部　葛乃―――、{r}織部神社の巫女さ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Katsuno Oribe—,{r}shrine maiden of Oribe Shrine.{w}{c}",
+   "tl": "Katsuno Oribe—, / shrine maiden of Oribe Shrine."
   },
   {
    "id": "SC_S/111/326/33",
    "jp": "【火邑】{r}ふんッ、巫女か・・・。{r}こいつはいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Hmph, a shrine maiden...{r}Now that's just fine.{w}{c}",
+   "tl": "Hmph, a shrine maiden... / Now that's just fine."
   },
   {
    "id": "SC_S/111/326/34",
    "jp": "【火邑】{r}さぞかし、俺様を{r}楽しませてくれんだろうな？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I bet you'll give me{r}plenty of fun, won't ya?{w}{c}",
+   "tl": "I bet you'll give me / plenty of fun, won't ya?"
   },
   {
    "id": "SC_S/111/326/35",
@@ -8809,12 +8835,14 @@
   {
    "id": "SC_S/111/326/36",
    "jp": "【火邑】{r}まァ、そうカッカすんなって。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Now, don't get so hot under the{r}collar.{w}{c}",
+   "tl": "Now, don't get so hot under the collar."
   },
   {
    "id": "SC_S/111/326/37",
    "jp": "【火邑】{r}役者は揃った―――。{r}少し楽しんでいったらどうだ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}The players are all here—.{r}Why not stay and have a little fun?{w}{c}",
+   "tl": "The players are all here—. / Why not stay and have a little fun?"
   },
   {
    "id": "SC_S/111/326/38",
@@ -8824,7 +8852,8 @@
   {
    "id": "SC_S/111/327/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}てめェ、意味分かって{r}いってやがんのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You, do you even know{r}what you're sayin'?{w}{c}",
+   "tl": "You, do you even know / what you're sayin'?"
   },
   {
    "id": "SC_S/111/327/1",
@@ -8834,12 +8863,14 @@
   {
    "id": "SC_S/111/328/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/328/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/328/2",
@@ -8849,12 +8880,14 @@
   {
    "id": "SC_S/111/329/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/329/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/329/2",
@@ -8864,12 +8897,14 @@
   {
    "id": "SC_S/111/330/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/330/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/330/2",
@@ -8879,12 +8914,14 @@
   {
    "id": "SC_S/111/331/0",
    "jp": "【火邑】{r}へッ、そう来なくちゃな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Heh, that's more like it.{w}{c}",
+   "tl": "Heh, that's more like it."
   },
   {
    "id": "SC_S/111/331/1",
    "jp": "【火邑】{r}俺様の炎で一方的に黒焦げにされる{r}だけじゃ、俺様もお前もつまらねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If I just burn you black with my{r}flames, it's no fun for me or you.{w}{c}",
+   "tl": "If I just burn you black with my flames, / it's no fun for me or you."
   },
   {
    "id": "SC_S/111/331/2",
@@ -8894,17 +8931,20 @@
   {
    "id": "SC_S/111/332/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}馬鹿か、てめェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You an idiot?{w}{c}",
+   "tl": "You an idiot?"
   },
   {
    "id": "SC_S/111/332/1",
    "jp": "【火邑】{r}龍閃組の名前をぶらさげといて、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Walkin' around with the Ryusengumi{r}name,{w}{c}",
+   "tl": "Walkin' around with the Ryusengumi name,"
   },
   {
    "id": "SC_S/111/332/2",
    "jp": "【火邑】{r}泣いて詫びりゃすむってもんじゃ{r}ねェだろがッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}you think cryin' and beggin'{r}is gonna cut it!?{w}{c}",
+   "tl": "you think cryin' and beggin' / is gonna cut it!?"
   },
   {
    "id": "SC_S/111/332/3",
@@ -8914,12 +8954,14 @@
   {
    "id": "SC_S/111/333/0",
    "jp": "【火邑】{r}へッ、そう来なくちゃな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Heh, that's more like it.{w}{c}",
+   "tl": "Heh, that's more like it."
   },
   {
    "id": "SC_S/111/333/1",
    "jp": "【火邑】{r}俺様の炎で一方的に黒焦げにされる{r}だけじゃ、俺様もお前もつまらねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If I just burn you black with my{r}flames, it's no fun for me or you.{w}{c}",
+   "tl": "If I just burn you black with my flames, / it's no fun for me or you."
   },
   {
    "id": "SC_S/111/333/2",
@@ -8929,12 +8971,14 @@
   {
    "id": "SC_S/111/334/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}悩んでる恰好のまま、{r}黒焼きにしちまうぞ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Keep standin' there broodin',{r}and I'll roast ya black.{w}{c}",
+   "tl": "Keep standin' there broodin', / and I'll roast ya black."
   },
   {
    "id": "SC_S/111/334/1",
    "jp": "【火邑】{r}俺様は気が短ェんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I ain't a patient man.{w}{c}",
+   "tl": "I ain't a patient man."
   },
   {
    "id": "SC_S/111/334/2",
@@ -8944,7 +8988,8 @@
   {
    "id": "SC_S/111/335/0",
    "jp": "【火邑】{r}遺書なら早く書く事だ。{r}俺様は気が短ェんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If you've got a will, write it{r}quick. I ain't a patient man.{w}{c}",
+   "tl": "If you've got a will, write it quick. / I ain't a patient man."
   },
   {
    "id": "SC_S/111/335/1",
@@ -8954,22 +8999,26 @@
   {
    "id": "SC_S/111/336/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}ふざけるなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Don't toy with us!!{w}{c}",
+   "tl": "Don't toy with us!!"
   },
   {
    "id": "SC_S/111/336/1",
    "jp": "【雄慶】{r}美冬殿を攫ったのは、お主か？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Was it you who abducted Mifuyu-dono?{w}{c}",
+   "tl": "Was it you who abducted Mifuyu-dono?"
   },
   {
    "id": "SC_S/111/336/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}美冬？{r}あァ、あの剣士の女か。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Mifuyu?{r}Oh, that swordswoman.{w}{c}",
+   "tl": "Mifuyu? / Oh, that swordswoman."
   },
   {
    "id": "SC_S/111/336/3",
    "jp": "【火邑】{r}あいつは、この先で{r}御屋形様の儀式に参加してるぜェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}She's up ahead, takin' part{r}in our Master's ritual.{w}{c}",
+   "tl": "She's up ahead, takin' part / in our Master's ritual."
   },
   {
    "id": "SC_S/111/336/4",
@@ -8980,22 +9029,26 @@
   {
    "id": "SC_S/111/336/5",
    "jp": "【火邑】{r}俺様は、てめェらを皆殺しにするために{r}ここで待ってたのよ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I've been waitin' here{r}to kill every last one of you.{w}{c}",
+   "tl": "I've been waitin' here / to kill every last one of you."
   },
   {
    "id": "SC_S/111/336/6",
    "jp": "【雄慶】{r}そこをどけ、火邑。俺たちは、{r}お主と闘っている場合ではないのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Stand aside, Homura. We have{r}no time to be fighting you.{w}{c}",
+   "tl": "Stand aside, Homura. We have / no time to be fighting you."
   },
   {
    "id": "SC_S/111/336/7",
    "jp": "【火邑】{r}闘っている場合では、ないィ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}No time to be fightin'?{w}{c}",
+   "tl": "No time to be fightin'?"
   },
   {
    "id": "SC_S/111/336/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}{xa30435}【火邑】{r}ははははははッ！！{r}そいつはいいぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}{xa30435}【Homura】{r}Ha ha ha ha ha!!{r}Now that's rich!{w}{c}",
+   "tl": "Ha ha ha ha ha!! / Now that's rich!"
   },
   {
    "id": "SC_S/111/336/9",
@@ -9006,17 +9059,20 @@
   {
    "id": "SC_S/111/336/10",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}随分、もっともらしい事に聞こえるが、{r}果たしてそいつはどうかな―――？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Sounds awful reasonable,{r}but is that really so—?{w}{c}",
+   "tl": "Sounds awful reasonable, / but is that really so—?"
   },
   {
    "id": "SC_S/111/336/11",
    "jp": "【小鈴】{r}な、何をッ―――、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Wh-What do you—,{w}{c}",
+   "tl": "Wh-What do you—,"
   },
   {
    "id": "SC_S/111/336/12",
    "jp": "【火邑】{r}織部とやらよ、てめェもそうだぜ。{r}いつまでもいい子にしてる必要はねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}You too, Oribe or whatever.{r}No need to keep playin' the good{w}{c}【Homura】{r}girl forever.{w}{c}",
+   "tl": "You too, Oribe or whatever. / No need to keep playin' the good girl forever."
   },
   {
    "id": "SC_S/111/336/13",
@@ -9027,17 +9083,20 @@
   {
    "id": "SC_S/111/336/14",
    "jp": "【火邑】{r}もっと自分に正直になれよッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Be more honest with yourself!!{w}{c}",
+   "tl": "Be more honest with yourself!!"
   },
   {
    "id": "SC_S/111/336/15",
    "jp": "【火邑】{r}一線を跳び越えて、{r}頭ン中真っ白になって―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Leap across the line,{r}let your head go blank—,{w}{c}",
+   "tl": "Leap across the line, / let your head go blank—,"
   },
   {
    "id": "SC_S/111/336/16",
    "jp": "【火邑】{r}そんな瞬間のために、{r}てめェらも闘ってんじゃねェのか！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}ain't that the moment{r}you all fight for too!?{w}{c}",
+   "tl": "ain't that the moment / you all fight for too!?"
   },
   {
    "id": "SC_S/111/336/17",
@@ -9047,7 +9106,8 @@
   {
    "id": "SC_S/111/337/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだ―――、思い出せ。{r}愛しい戦闘の{l}昂揚{(}こうよう{)}をよ―――！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right—, remember.{r}That sweet rush of battle—!!{w}{c}",
+   "tl": "That's right—, remember. / That sweet rush of battle—!!"
   },
   {
    "id": "SC_S/111/337/1",
@@ -9057,7 +9117,8 @@
   {
    "id": "SC_S/111/338/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/338/1",
@@ -9067,7 +9128,8 @@
   {
    "id": "SC_S/111/339/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/339/1",
@@ -9077,7 +9139,8 @@
   {
    "id": "SC_S/111/340/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/340/1",
@@ -9087,12 +9150,14 @@
   {
    "id": "SC_S/111/341/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}てめェ―――、その怒りは、{r}戦闘に向けての昂揚じゃねェな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You—, that anger ain't{r}the rush of battle.{w}{c}",
+   "tl": "You—, that anger ain't / the rush of battle."
   },
   {
    "id": "SC_S/111/341/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}てめェは、俺様を{r}そういう目で見やがるかよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You'd look at me{r}with eyes like that!?{w}{c}",
+   "tl": "You'd look at me / with eyes like that!?"
   },
   {
    "id": "SC_S/111/341/2",
@@ -9102,12 +9167,14 @@
   {
    "id": "SC_S/111/342/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}て、てめェ―――、俺様を、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Y-You—, you'd look{r}at me like that,{w}{c}",
+   "tl": "Y-You—, you'd look / at me like that,"
   },
   {
    "id": "SC_S/111/342/1",
    "jp": "【火邑】{r}そういう目で見やがるかよ、{r}{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}with eyes like that,{r}{pm}!?{w}{c}",
+   "tl": "with eyes like that, / {pm}!?"
   },
   {
    "id": "SC_S/111/342/2",
@@ -9117,12 +9184,14 @@
   {
    "id": "SC_S/111/343/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}て、てめェ―――、俺様を、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Y-You—, you'd look{r}at me like that,{w}{c}",
+   "tl": "Y-You—, you'd look / at me like that,"
   },
   {
    "id": "SC_S/111/343/1",
    "jp": "【火邑】{r}そういう目で見やがるかよ、{r}{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}with eyes like that,{r}{pm}!?{w}{c}",
+   "tl": "with eyes like that, / {pm}!?"
   },
   {
    "id": "SC_S/111/343/2",
@@ -9132,7 +9201,8 @@
   {
    "id": "SC_S/111/344/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}くっくっくっ。くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Heh heh heh. I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "Heh heh heh. I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/344/1",
@@ -9142,7 +9212,8 @@
   {
    "id": "SC_S/111/345/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}てめェ、自分は違うってのかよ！？{r}{pm}ッ―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You sayin' you're different!?{r}{pm}—,{w}{c}",
+   "tl": "You sayin' you're different!? / {pm}—,"
   },
   {
    "id": "SC_S/111/345/1",
@@ -9152,37 +9223,44 @@
   {
    "id": "SC_S/111/346/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}違う・・・違うわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}No... that's not true.{w}{c}",
+   "tl": "No... that's not true."
   },
   {
    "id": "SC_S/111/346/1",
    "jp": "【火邑】{r}なんだとォ！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What was that!?{w}{c}",
+   "tl": "What was that!?"
   },
   {
    "id": "SC_S/111/346/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}私たちは、決して闘いを{r}楽しんでいる訳じゃない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}We don't fight{r}because we enjoy it.{w}{c}",
+   "tl": "We don't fight / because we enjoy it."
   },
   {
    "id": "SC_S/111/346/3",
    "jp": "【美里】{r}誰かが傷ついて、血を流すのを、{r}見たい人なんているはずない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}No one could ever want to see{r}someone get hurt and bleed...{w}{c}",
+   "tl": "No one could ever want to see / someone get hurt and bleed..."
   },
   {
    "id": "SC_S/111/346/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}このアマ、知った口をッ。{r}じゃァ訊いてやろうじゃねェか！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You know-it-all wench.{r}Then let me ask ya!!{w}{c}",
+   "tl": "You know-it-all wench. / Then let me ask ya!!"
   },
   {
    "id": "SC_S/111/346/5",
    "jp": "【火邑】{r}てめェらは、一体ェ、{r}何のために闘ってる！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What the hell{r}are you fightin' for!?{w}{c}",
+   "tl": "What the hell / are you fightin' for!?"
   },
   {
    "id": "SC_S/111/346/6",
    "jp": "【雄慶】{r}この日本の、{r}良き行く末を創るためだ―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}To create a good future{r}for this Japan—{w}{c}",
+   "tl": "To create a good future / for this Japan—"
   },
   {
    "id": "SC_S/111/346/7",
@@ -9193,117 +9271,140 @@
   {
    "id": "SC_S/111/346/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}へッ、こいつはまた{r}大きく出たもんだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh, now that's{r}a big one.{w}{c}",
+   "tl": "Heh, now that's / a big one."
   },
   {
    "id": "SC_S/111/346/9",
    "jp": "【火邑】{r}できもしねェ事を、{r}でけェ声でいうもんじゃねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Don't go shoutin' about{r}things you can't do.{w}{c}",
+   "tl": "Don't go shoutin' about / things you can't do."
   },
   {
    "id": "SC_S/111/346/10",
    "jp": "【京梧】{r}てめェにどうしてそれが分かる！？{r}どうして、無理だとッ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}How would you know that!?{r}How can you say it's impossible—,{w}{c}",
+   "tl": "How would you know that!? / How can you say it's impossible—,"
   },
   {
    "id": "SC_S/111/346/11",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}俺様自身、この日本を憂いる{r}長州の志士だったからだよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}'Cause I was a Choshu patriot{r}myself, grievin' for this Japan!!{w}{c}",
+   "tl": "'Cause I was a Choshu patriot myself, / grievin' for this Japan!!"
   },
   {
    "id": "SC_S/111/346/12",
    "jp": "【京梧】{r}な、何だと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-What...{w}{c}",
+   "tl": "Wh-What..."
   },
   {
    "id": "SC_S/111/346/13",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5067}{mi3}{mu46}【火邑】{r}二年前の{l}禁門{(}きんもん{)}の変―――。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5067}{mi3}{mu46}【Homura】{r}The Kinmon Incident, two years back—{w}{c}",
+   "tl": "The Kinmon Incident, two years back—"
   },
   {
    "id": "SC_S/111/346/14",
    "jp": "【火邑】{r}長州を筆頭とした{l}尊皇攘夷{(}そんのうじょうい{)}派が、{r}{l}薩賊会奸{(}さつぞくかいかん{)}を主張し、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}The Revere-the-Emperor faction, led{r}by Choshu,{w}{c}【Homura】{r}cried \"Satsuma traitors, Aizu{r}villains,\"{w}{c}",
+   "tl": "The Revere-the-Emperor faction, led by Choshu, / cried \"Satsuma traitors, Aizu villains,\""
   },
   {
    "id": "SC_S/111/346/15",
    "jp": "【火邑】{r}帝を薩摩や会津から取り戻そうと、{r}{l}禁裏{(}きんり{)}に押し入って起こった戦だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}stormed the Imperial Palace to take{r}back{w}{c}【Homura】{r}the Emperor from Satsuma and Aizu.{r}That war.{w}{c}",
+   "tl": "stormed the Imperial Palace to take back / the Emperor from Satsuma and Aizu. That war."
   },
   {
    "id": "SC_S/111/346/16",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg6237}【火邑】{r}俺様はそれに、{r}長州志士のひとりとして参戦し、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg6237}【Homura】{r}I fought in it{r}as one of the Choshu patriots,{w}{c}",
+   "tl": "I fought in it / as one of the Choshu patriots,"
   },
   {
    "id": "SC_S/111/346/17",
    "jp": "【火邑】{r}両腕と、多くの仲間を失った・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}and lost both arms{r}and a lot of comrades...{w}{c}",
+   "tl": "and lost both arms / and a lot of comrades..."
   },
   {
    "id": "SC_S/111/346/18",
    "jp": "【火邑】{r}俺様は知った。この濁流のような{r}歴史から見れば、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}And I learned. Next to the muddy{r}torrent of history,{w}{c}",
+   "tl": "And I learned. Next to the muddy / torrent of history,"
   },
   {
    "id": "SC_S/111/346/19",
    "jp": "【火邑】{r}俺様ひとりの存在なんざ、到底{r}一匹の蟻にも満たねェんだとな―――。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}the likes of me don't amount{r}to even a single ant—{w}{c}",
+   "tl": "the likes of me don't amount / to even a single ant—"
   },
   {
    "id": "SC_S/111/346/20",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5032}【火邑】{r}兵隊蟻に、闘う以上の何ができる！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5032}【Homura】{r}What can a soldier ant do but{r}fight!?{w}{c}",
+   "tl": "What can a soldier ant do but fight!?"
   },
   {
    "id": "SC_S/111/346/21",
    "jp": "【火邑】{r}手足をもぎあい、腹を破きあい、{r}死ぬまで噛みつきあって―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Rippin' off each other's legs,{r}tearin'{w}{c}【Homura】{r}bellies open, bitin' till they die—,{w}{c}",
+   "tl": "Rippin' off each other's legs, tearin' / bellies open, bitin' till they die—,"
   },
   {
    "id": "SC_S/111/346/22",
    "jp": "【火邑】{r}しかし、その結果はどうだ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}But what came of it?{w}{c}",
+   "tl": "But what came of it?"
   },
   {
    "id": "SC_S/111/346/23",
    "jp": "【火邑】{r}何も変わりやしねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Nothin' changed.{w}{c}",
+   "tl": "Nothin' changed."
   },
   {
    "id": "SC_S/111/346/24",
    "jp": "【火邑】{r}俺様たち一匹が生きようが死のうが、{r}何もな・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Whether one of us ants lives or{r}dies, nothin' changes...{w}{c}",
+   "tl": "Whether one of us ants lives or dies, / nothin' changes..."
   },
   {
    "id": "SC_S/111/346/25",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef13x+000y+000w+000h+000s3bi3}{bg4448}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}だから俺様は、一度終わったも同然の{r}命を、御屋形様に預けた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef13x+000y+000w+000h+000s3bi3}{bg4448}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}So I handed my life, as good{r}as over already, to our Master.{w}{c}",
+   "tl": "So I handed my life, as good / as over already, to our Master."
   },
   {
    "id": "SC_S/111/346/26",
    "jp": "【火邑】{r}何も変える事のできねェ{r}兵隊蟻にゃ変わりはねェが、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'm still a soldier ant{r}that can't change a thing,{w}{c}",
+   "tl": "I'm still a soldier ant / that can't change a thing,"
   },
   {
    "id": "SC_S/111/346/27",
    "jp": "【火邑】{r}一番強い兵隊蟻に{r}なってやろうと決めたのさッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}but I decided I'd become{r}the strongest soldier ant there is.{w}{c}",
+   "tl": "but I decided I'd become / the strongest soldier ant there is."
   },
   {
    "id": "SC_S/111/346/28",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}俺様も、てめェらも、{r}所詮は変わりやしねェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Me, you lot, none of us are any{r}different in the end.{w}{c}",
+   "tl": "Me, you lot, / none of us are any different in the end."
   },
   {
    "id": "SC_S/111/346/29",
    "jp": "【火邑】{r}何も変えられねェなら、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If we can't change a thing,{w}{c}",
+   "tl": "If we can't change a thing,"
   },
   {
    "id": "SC_S/111/346/30",
    "jp": "【火邑】{r}せめて持ち合わせた力で命のやり取りを{r}楽しんでやろうぜ？なァ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}then at least let's enjoy tradin'{r}lives{w}{c}【Homura】{r}with the strength we've got. Eh?{w}{c}",
+   "tl": "then at least let's enjoy tradin' lives / with the strength we've got. Eh?"
   },
   {
    "id": "SC_S/111/346/31",
@@ -9313,22 +9414,26 @@
   {
    "id": "SC_S/111/347/0",
    "jp": "【火邑】{r}そうさ、命にとって大切なのは、{r}それがどういうものかじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That's right, what matters about a{r}life ain't what kind of life it is.{w}{c}",
+   "tl": "That's right, what matters about a life / ain't what kind of life it is."
   },
   {
    "id": "SC_S/111/347/1",
    "jp": "【火邑】{r}どういう風に散るか、だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}It's how it goes out.{w}{c}",
+   "tl": "It's how it goes out."
   },
   {
    "id": "SC_S/111/347/2",
    "jp": "【火邑】{r}火花みてェに輝いて散るか、{r}埃みてェに地に散り落ちるか―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Shine and scatter like sparks,{r}or fall to the ground like dust—,{w}{c}",
+   "tl": "Shine and scatter like sparks, / or fall to the ground like dust—,"
   },
   {
    "id": "SC_S/111/347/3",
    "jp": "【火邑】{r}それが命の価値ってモンだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's what a life's worth.{w}{c}",
+   "tl": "that's what a life's worth."
   },
   {
    "id": "SC_S/111/347/4",
@@ -9338,17 +9443,20 @@
   {
    "id": "SC_S/111/348/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ。命を大切にするなんざ、{r}勿体ねェ事だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! Cherishin' your life{r}is a damn waste.{w}{c}",
+   "tl": "That's right! Cherishin' your life / is a damn waste."
   },
   {
    "id": "SC_S/111/348/1",
    "jp": "【火邑】{r}散るか散らねェかの瀬戸際にこそ、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Right on the edge of goin' out or{r}not,{w}{c}",
+   "tl": "Right on the edge of goin' out or not,"
   },
   {
    "id": "SC_S/111/348/2",
    "jp": "【火邑】{r}命って奴は一番眩しく輝く{r}モンだってのによォ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's when a life shines{r}its brightest!!{w}{c}",
+   "tl": "that's when a life shines / its brightest!!"
   },
   {
    "id": "SC_S/111/348/3",
@@ -9358,22 +9466,26 @@
   {
    "id": "SC_S/111/349/0",
    "jp": "【火邑】{r}そうさ、命にとって大切なのは、{r}それがどういうものかじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That's right, what matters about a{r}life ain't what kind of life it is.{w}{c}",
+   "tl": "That's right, what matters about a life / ain't what kind of life it is."
   },
   {
    "id": "SC_S/111/349/1",
    "jp": "【火邑】{r}どういう風に散るか、だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}It's how it goes out.{w}{c}",
+   "tl": "It's how it goes out."
   },
   {
    "id": "SC_S/111/349/2",
    "jp": "【火邑】{r}火花みてェに輝いて散るか、{r}埃みてェに地に散り落ちるか―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Shine and scatter like sparks,{r}or fall to the ground like dust—,{w}{c}",
+   "tl": "Shine and scatter like sparks, / or fall to the ground like dust—,"
   },
   {
    "id": "SC_S/111/349/3",
    "jp": "【火邑】{r}それが命の価値ってモンだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's what a life's worth.{w}{c}",
+   "tl": "that's what a life's worth."
   },
   {
    "id": "SC_S/111/349/4",
@@ -9383,17 +9495,20 @@
   {
    "id": "SC_S/111/350/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ。命を大切にするなんざ、{r}勿体ねェ事だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! Cherishin' your life{r}is a damn waste.{w}{c}",
+   "tl": "That's right! Cherishin' your life / is a damn waste."
   },
   {
    "id": "SC_S/111/350/1",
    "jp": "【火邑】{r}散るか散らねェかの瀬戸際にこそ、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Right on the edge of goin' out or{r}not,{w}{c}",
+   "tl": "Right on the edge of goin' out or not,"
   },
   {
    "id": "SC_S/111/350/2",
    "jp": "【火邑】{r}命って奴は一番眩しく輝く{r}モンだってのによォ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's when a life shines{r}its brightest!!{w}{c}",
+   "tl": "that's when a life shines / its brightest!!"
   },
   {
    "id": "SC_S/111/350/3",
@@ -9403,17 +9518,20 @@
   {
    "id": "SC_S/111/351/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/351/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/351/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/351/3",
@@ -9423,17 +9541,20 @@
   {
    "id": "SC_S/111/352/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}俺様が可哀相だってのかよ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You sayin' you pity me?{w}{c}",
+   "tl": "You sayin' you pity me?"
   },
   {
    "id": "SC_S/111/352/1",
    "jp": "【火邑】{r}馬鹿が、本当に哀れなのは、{r}てめェのほうさ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Idiot, the one who's really{r}pitiful is you.{w}{c}",
+   "tl": "Idiot, the one who's really / pitiful is you."
   },
   {
    "id": "SC_S/111/352/2",
    "jp": "【火邑】{r}てめェはいかに自分がちっぽけか{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}You don't get how puny{r}you are!!{w}{c}",
+   "tl": "You don't get how puny / you are!!"
   },
   {
    "id": "SC_S/111/352/3",
@@ -9443,17 +9564,20 @@
   {
    "id": "SC_S/111/353/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/353/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/353/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/353/3",
@@ -9463,17 +9587,20 @@
   {
    "id": "SC_S/111/354/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/354/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/354/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/354/3",
@@ -9483,17 +9610,20 @@
   {
    "id": "SC_S/111/355/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/355/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/355/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/355/3",
@@ -9503,12 +9633,14 @@
   {
    "id": "SC_S/111/356/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}何も変えられないだなんて、{r}そんな事いわないでッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Please don't say you can't change{r}anything...{w}{c}",
+   "tl": "Please don't say you can't change anything..."
   },
   {
    "id": "SC_S/111/356/1",
    "jp": "【火邑】{r}何ィ―――？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What—?{w}{c}",
+   "tl": "What—?"
   },
   {
    "id": "SC_S/111/356/2",
@@ -9519,42 +9651,50 @@
   {
    "id": "SC_S/111/356/3",
    "jp": "{mi3}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}思い出して、火邑さんッ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Remember, Homura-san.{w}{c}",
+   "tl": "Remember, Homura-san."
   },
   {
    "id": "SC_S/111/356/4",
    "jp": "【美里】{r}志士として、この国の行く末を{r}憂いていた頃のあなたを・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Remember who you were when you{r}grieved{w}{c}【Misato】{r}for this country's future as a{r}patriot...{w}{c}",
+   "tl": "Remember who you were when you grieved / for this country's future as a patriot..."
   },
   {
    "id": "SC_S/111/356/5",
    "jp": "【美里】{r}あなたは忘れているだけなのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}You've only forgotten.{w}{c}",
+   "tl": "You've only forgotten."
   },
   {
    "id": "SC_S/111/356/6",
    "jp": "【美里】{r}あなたが、一体何のために{r}闘っていたのかを・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What it was you were{r}fighting for...{w}{c}",
+   "tl": "What it was you were / fighting for..."
   },
   {
    "id": "SC_S/111/356/7",
    "jp": "【火邑】{r}思い出せ？そうしてどうなる？{r}俺様は俺様だ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Remember? And then what?{r}I am who I am!!{w}{c}",
+   "tl": "Remember? And then what? / I am who I am!!"
   },
   {
    "id": "SC_S/111/356/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}ええ、そうよ。{r}あなたはあなただわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Yes, that's right.{r}You are who you are.{w}{c}",
+   "tl": "Yes, that's right. / You are who you are."
   },
   {
    "id": "SC_S/111/356/9",
    "jp": "【美里】{r}あなたが、あなたである以上は、{r}まだ遅くはないの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}As long as you are still you,{r}it isn't too late.{w}{c}",
+   "tl": "As long as you are still you, / it isn't too late."
   },
   {
    "id": "SC_S/111/356/10",
    "jp": "【美里】{r}そうでしょ、{pr02}！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't that right, {pr02}!?{w}{c}",
+   "tl": "Isn't that right, {pr02}!?"
   },
   {
    "id": "SC_S/111/356/11",
@@ -9564,17 +9704,20 @@
   {
    "id": "SC_S/111/357/0",
    "jp": "【美里】{r}{pr02}のいう通りよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's just as {pr02} says...{w}{c}",
+   "tl": "It's just as {pr02} says..."
   },
   {
    "id": "SC_S/111/357/1",
    "jp": "【美里】{r}人を、国を愛する心―――、{r}例え奥深くに眠っているとしても、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}A heart that loves people and its{r}country—,{w}{c}【Misato】{r}even if it sleeps deep inside,{w}{c}",
+   "tl": "A heart that loves people and its country—, / even if it sleeps deep inside,"
   },
   {
    "id": "SC_S/111/357/2",
    "jp": "【美里】{r}それがそう簡単に{r}消えるはずがないものッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}it can't just disappear{r}so easily!!{w}{c}",
+   "tl": "it can't just disappear / so easily!!"
   },
   {
    "id": "SC_S/111/357/3",
@@ -9584,17 +9727,20 @@
   {
    "id": "SC_S/111/358/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/358/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/358/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/358/3",
@@ -9604,17 +9750,20 @@
   {
    "id": "SC_S/111/359/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/359/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/359/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/359/3",
@@ -9624,17 +9773,20 @@
   {
    "id": "SC_S/111/360/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/360/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/360/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/360/3",
@@ -9644,17 +9796,20 @@
   {
    "id": "SC_S/111/361/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/361/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/361/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/361/3",
@@ -9664,17 +9819,20 @@
   {
    "id": "SC_S/111/362/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/362/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/362/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/362/3",
@@ -9684,17 +9842,20 @@
   {
    "id": "SC_S/111/363/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/363/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/363/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/363/3",
@@ -9704,17 +9865,20 @@
   {
    "id": "SC_S/111/364/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}これは考える事ではないわ。{r}感じる事よ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}This isn't something to think about.{r}It's something to feel...{w}{c}",
+   "tl": "This isn't something to think about. / It's something to feel..."
   },
   {
    "id": "SC_S/111/364/1",
    "jp": "【美里】{r}心の奥底に眠っている{r}人や国への愛というものを、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The love for people and country{r}sleeping deep in your heart,{w}{c}",
+   "tl": "The love for people and country / sleeping deep in your heart,"
   },
   {
    "id": "SC_S/111/364/2",
    "jp": "【美里】{r}もう一度感じようとするの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}try to feel it once more...{w}{c}",
+   "tl": "try to feel it once more..."
   },
   {
    "id": "SC_S/111/364/3",
@@ -9724,17 +9888,20 @@
   {
    "id": "SC_S/111/365/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}これは考える事ではないわ。{r}感じる事よ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}This isn't something to think about.{r}It's something to feel...{w}{c}",
+   "tl": "This isn't something to think about. / It's something to feel..."
   },
   {
    "id": "SC_S/111/365/1",
    "jp": "【美里】{r}心の奥底に眠っている{r}人や国への愛というものを、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The love for people and country{r}sleeping deep in your heart,{w}{c}",
+   "tl": "The love for people and country / sleeping deep in your heart,"
   },
   {
    "id": "SC_S/111/365/2",
    "jp": "【美里】{r}もう一度感じようとするの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}try to feel it once more...{w}{c}",
+   "tl": "try to feel it once more..."
   },
   {
    "id": "SC_S/111/365/3",
@@ -9744,7 +9911,8 @@
   {
    "id": "SC_S/111/366/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}俺様が―――、この世を変える、{r}志士・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Me—, a patriot who{r}changes the world...{w}{c}",
+   "tl": "Me—, a patriot who / changes the world..."
   },
   {
    "id": "SC_S/111/366/1",
@@ -9755,97 +9923,116 @@
   {
    "id": "SC_S/111/366/2",
    "jp": "【雄慶】{r}火邑―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Homura—{w}{c}",
+   "tl": "Homura—"
   },
   {
    "id": "SC_S/111/366/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}何だか、悪ィ夢を{r}見てたような気分だぜ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Feels like I've been{r}havin' a bad dream...{w}{c}",
+   "tl": "Feels like I've been / havin' a bad dream..."
   },
   {
    "id": "SC_S/111/366/4",
    "jp": "【美里】{r}火邑さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Homura-san...{w}{c}",
+   "tl": "Homura-san..."
   },
   {
    "id": "SC_S/111/366/5",
    "jp": "【火邑】{r}俺様も、認めてもらえるだろうか？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Would they accept me too?{w}{c}",
+   "tl": "Would they accept me too?"
   },
   {
    "id": "SC_S/111/366/6",
    "jp": "【火邑】{r}もう一度、あの、熱い魂を宿した{r}志士の群れに帰る事を・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Comin' back once more among those{r}patriots with souls burnin' hot...{w}{c}",
+   "tl": "Comin' back once more among those / patriots with souls burnin' hot..."
   },
   {
    "id": "SC_S/111/366/7",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}ええ、勿論―――、{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes, of course—,{w}{c}",
+   "tl": "Yes, of course—,"
   },
   {
    "id": "SC_S/111/366/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa02846}【火邑】{r}うお―――ッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa02846}【Homura】{r}Whoa—!?{w}{c}",
+   "tl": "Whoa—!?"
   },
   {
    "id": "SC_S/111/366/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}えッ・・・！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}Huh...!?{w}{c}",
+   "tl": "Huh...!?"
   },
   {
    "id": "SC_S/111/366/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}な、何だッ―――、{r}この、凄まじい氣はッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}Wh-What—,{r}this tremendous ki!?{w}{c}",
+   "tl": "Wh-What—, / this tremendous ki!?"
   },
   {
    "id": "SC_S/111/366/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se79}{sbr2}{se207}{sbr3}{se62}{sbi0}{bk1}{w40}{mi0}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ぐううッ！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se79}{sbr2}{se207}{sbr3}{se62}{sbi0}{bk1}{w40}{mi0}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Gnnngh!?{w}{c}",
+   "tl": "Gnnngh!?"
   },
   {
    "id": "SC_S/111/366/12",
    "jp": "{esc114}{w96}{escstop}【火邑】{r}な・・・何なんだ、{r}こ、コイツは・・・！？{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}【Homura】{r}Wh... What the hell{r}i-is this...!?{w}{c}",
+   "tl": "Wh... What the hell / i-is this...!?"
   },
   {
    "id": "SC_S/111/366/13",
    "jp": "{esc114}{w96}{escstop}{xa30443}【火邑】{r}あ・・・頭がいてェェ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}{xa30443}【Homura】{r}M... My head's killin' me...{w}{c}",
+   "tl": "M... My head's killin' me..."
   },
   {
    "id": "SC_S/111/366/14",
    "jp": "【雄慶】{r}いかんッ、まさかあれはッ―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}No, could that be—{w}{c}",
+   "tl": "No, could that be—"
   },
   {
    "id": "SC_S/111/366/15",
    "jp": "{esc114}{w96}{escstop}【火邑】{r}や、やっぱり無理なのか・・・。{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}【Homura】{r}S-So it really is impossible...{w}{c}",
+   "tl": "S-So it really is impossible..."
   },
   {
    "id": "SC_S/111/366/16",
    "jp": "【火邑】{r}俺様なんぞ・・・、{r}やっぱり、こんなもんなのか―――！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Someone like me...,{r}this is all I'll ever be—!?{w}{c}",
+   "tl": "Someone like me..., / this is all I'll ever be—!?"
   },
   {
    "id": "SC_S/111/366/17",
    "jp": "【京梧】{r}火邑ッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Homura—!!{w}{c}",
+   "tl": "Homura—!!"
   },
   {
    "id": "SC_S/111/366/18",
    "jp": "{sbo3}{bk1}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}【火邑】{r}ぐォォォォッ―――！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk1}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}【Homura】{r}Grooooaah—!!{w}{c}",
+   "tl": "Grooooaah—!!"
   },
   {
    "id": "SC_S/111/366/19",
    "jp": "{sbr1}{se214}{fq}{esc116}{ef01x+000y+000w+000h-224s3bi3}{bg2006}{escf1}{w224}{escf1}{ef08x+000y+000w+000h+448s1bn}{w120}{sbo3}{bk1}{ef01x+000y+000w+000h+000s0bo0}{escf1}{w64}{escstop}{sbr1}{se209}{sbr2}{se207}{fq}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3ci3}{ch02801}{w10}{esc122}{w143}{ef01x+000y+000w+000h-224s3bi3}{bg2012}{ef01x+000y+000w+000h+000s0co3}{escf1}{w30}{xa05146}{sbo3}{bk2}{w60}{ef08x+000y+000w+000h+156s3bn}{w90}{sbo3}{bk1}{w150}{escstop}{fs}【京梧】{r}くッ―――、火邑・・・。{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se214}{fq}{esc116}{ef01x+000y+000w+000h-224s3bi3}{bg2006}{escf1}{w224}{escf1}{ef08x+000y+000w+000h+448s1bn}{w120}{sbo3}{bk1}{ef01x+000y+000w+000h+000s0bo0}{escf1}{w64}{escstop}{sbr1}{se209}{sbr2}{se207}{fq}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3ci3}{ch02801}{w10}{esc122}{w143}{ef01x+000y+000w+000h-224s3bi3}{bg2012}{ef01x+000y+000w+000h+000s0co3}{escf1}{w30}{xa05146}{sbo3}{bk2}{w60}{ef08x+000y+000w+000h+156s3bn}{w90}{sbo3}{bk1}{w150}{escstop}{fs}【Kyogo】{r}Ngh—, Homura...{w}{c}",
+   "tl": "Ngh—, Homura..."
   },
   {
    "id": "SC_S/111/366/20",
    "jp": "【美里】{r}待っていて、火邑さん・・・。{r}今、解き放ってあげるわ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Wait for me, Homura-san...{r}I'll set you free now...{w}{c}",
+   "tl": "Wait for me, Homura-san... / I'll set you free now..."
   },
   {
    "id": "SC_S/111/366/21",
@@ -9855,17 +10042,20 @@
   {
    "id": "SC_S/111/367/0",
    "jp": "【火邑】{r}最初に会った時から、{r}俺様にゃ分かってたんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}From the first time I met you,{r}I knew.{w}{c}",
+   "tl": "From the first time I met you, / I knew."
   },
   {
    "id": "SC_S/111/367/1",
    "jp": "【火邑】{r}お前は俺様と同じ―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}You're the same as me—,{w}{c}",
+   "tl": "You're the same as me—,"
   },
   {
    "id": "SC_S/111/367/2",
    "jp": "【火邑】{r}闘うために生まれてきた{r}ケダモノなんだってなァ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}a beast born to fight!!{w}{c}",
+   "tl": "a beast born to fight!!"
   },
   {
    "id": "SC_S/111/367/3",
@@ -9876,37 +10066,44 @@
   {
    "id": "SC_S/111/367/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}さァ、遠慮はいらねェ・・・。{r}目一杯、楽しもうじゃねェかよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Come on, don't hold back...{r}Let's have all the fun we can!!{w}{c}",
+   "tl": "Come on, don't hold back... / Let's have all the fun we can!!"
   },
   {
    "id": "SC_S/111/367/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}{pr03}を孤立させるなッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Don't leave {pr03} on their{r}own!{w}{c}",
+   "tl": "Don't leave {pr03} on their own!"
   },
   {
    "id": "SC_S/111/367/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【葛乃】{r}あたいも助太刀するよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【Katsuno】{r}I'll lend a hand too!{w}{c}",
+   "tl": "I'll lend a hand too!"
   },
   {
    "id": "SC_S/111/367/7",
    "jp": "【葛乃】{r}あいつを見てると―――、{r}無性に腹が立ってきてねェ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Lookin' at that guy—,{r}gets me mad as hell.{w}{c}",
+   "tl": "Lookin' at that guy—, / gets me mad as hell."
   },
   {
    "id": "SC_S/111/367/8",
    "jp": "【葛乃】{r}火邑とかいったかいッ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Homura, was it?{w}{c}",
+   "tl": "Homura, was it?"
   },
   {
    "id": "SC_S/111/367/9",
    "jp": "【葛乃】{r}あたいが、あんたに闘うってのが{r}どういう事か教えてあげるよッ！！{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}I'll teach you what it really{r}means to fight!!{w}{c}",
+   "tl": "I'll teach you what it really / means to fight!!"
   },
   {
    "id": "SC_S/111/367/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa01242}【葛乃】{r}行くよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa01242}【Katsuno】{r}Here I come!!{w}{c}",
+   "tl": "Here I come!!"
   },
   {
    "id": "SC_S/111/367/11",
@@ -9916,12 +10113,14 @@
   {
    "id": "SC_S/111/368/0",
    "jp": "{sbr0}{se05}{sbr1}{se06}【男の声・壱】{r}あッ、あれはッ！！{r}もしや、{pm}殿ではッ！？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se05}{sbr1}{se06}【Man's Voice 1】{r}Ah, that's...!!{r}Could that be {pm}-dono!?{w}{c}",
+   "tl": "Ah, that's...!! / Could that be {pm}-dono!?"
   },
   {
    "id": "SC_S/111/368/1",
    "jp": "【男の声・弐】{r}本当だッ、{r}それに蓬莱寺殿もッ！！{w}{c}",
-   "en": ""
+   "en": "【Man's Voice 2】{r}It's true!{r}And Horaiji-dono too!!{w}{c}",
+   "tl": "It's true! / And Horaiji-dono too!!"
   },
   {
    "id": "SC_S/111/368/2",
@@ -9932,42 +10131,50 @@
   {
    "id": "SC_S/111/368/3",
    "jp": "{sbo3}{bk3}{sbi0}{bk0}{w50}{sbo0}{bk0}{w30}{mi3}{mu30}【道着姿の男・壱】{r}{l}御免{(}ごめん{)}ッ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{sbi0}{bk0}{w50}{sbo0}{bk0}{w30}{mi3}{mu30}【Man in Training Garb 1】{r}Pardon us.{w}{c}",
+   "tl": "Pardon us."
   },
   {
    "id": "SC_S/111/368/4",
    "jp": "【小鈴】{r}あれ？キミたち、{r}美冬サンのトコの道場の―――、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Huh? You guys are{r}from Mifuyu-san's dojo—,{w}{c}",
+   "tl": "Huh? You guys are / from Mifuyu-san's dojo—,"
   },
   {
    "id": "SC_S/111/368/5",
    "jp": "【道着姿の男・弐】{r}{l}臥龍館{(}がりゅうかん{)}の{l}羽柴{(}はしば{)}と申します。{r}こっちは、{l}東藤{(}とうどう{)}。{w}{c}",
-   "en": ""
+   "en": "【Man in Training Garb 2】{r}I am Hashiba of the Garyukan.{r}This here is Todo.{w}{c}",
+   "tl": "I am Hashiba of the Garyukan. / This here is Todo."
   },
   {
    "id": "SC_S/111/368/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}何だ、おめェら。{r}花園稲荷で遭った奴らじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}What, you lot? You're the ones we{r}ran into at Hanazono Inari.{w}{c}",
+   "tl": "What, you lot? / You're the ones we ran into at Hanazono Inari."
   },
   {
    "id": "SC_S/111/368/7",
    "jp": "【京梧】{r}また、{l}伸{(}の{)}されてェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Want another beatin'?{w}{c}",
+   "tl": "Want another beatin'?"
   },
   {
    "id": "SC_S/111/368/8",
    "jp": "【臥龍館門下生・壱】{r}あッ、いや、{l}滅相{(}めっそう{)}もない。{r}あれほどの腕前を見せられては・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Ah, no, heaven forbid.{r}Not after seeing such skill...{w}{c}",
+   "tl": "Ah, no, heaven forbid. / Not after seeing such skill..."
   },
   {
    "id": "SC_S/111/368/9",
    "jp": "【京梧】{r}ほう。随分と{l}謙虚{(}けんきょ{)}になったじゃねェか。{r}{l}美冬{(}あいつ{)}んトコの{l}門下生{(}もんかせい{)}とは思えねェな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Huh. You've gotten real humble. Hard{r}to believe you're Mifuyu's students.{w}{c}",
+   "tl": "Huh. You've gotten real humble. / Hard to believe you're Mifuyu's students."
   },
   {
    "id": "SC_S/111/368/10",
    "jp": "【京梧】{r}稽古つけて欲しけりゃ、{r}いつでも、龍泉寺に来な。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you want trainin',{r}come by Ryusenji Temple anytime.{w}{c}",
+   "tl": "If you want trainin', / come by Ryusenji Temple anytime."
   },
   {
    "id": "SC_S/111/368/11",
@@ -9983,7 +10190,8 @@
   {
    "id": "SC_S/111/369/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}まッ、まァ、おかしな{r}意味じゃなく、相手してやるよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}W-Well, not in any weird{r}sense—I'll spar with ya.{w}{c}",
+   "tl": "W-Well, not in any weird / sense—I'll spar with ya."
   },
   {
    "id": "SC_S/111/369/1",
@@ -9993,12 +10201,14 @@
   {
    "id": "SC_S/111/370/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}そうそう。同じ剣の道を{r}志す同志だからな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Yeah, yeah. We're comrades walkin'{r}the same path of the sword, after{w}{c}【Kyogo】{r}all.{w}{c}",
+   "tl": "Yeah, yeah. We're comrades walkin' / the same path of the sword, after all."
   },
   {
    "id": "SC_S/111/370/1",
    "jp": "【臥龍館門下生・壱】{r}はッ、ありがとうございます。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Ah, thank you very much.{w}{c}",
+   "tl": "Ah, thank you very much."
   },
   {
    "id": "SC_S/111/370/2",
@@ -10008,12 +10218,14 @@
   {
    "id": "SC_S/111/371/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}そうそう。寺にいなきゃ、{r}掃除でもして待っててくれてもいいぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Yeah, yeah. If I ain't at the{r}temple,{w}{c}【Kyogo】{r}you can sweep up while you wait.{w}{c}",
+   "tl": "Yeah, yeah. If I ain't at the temple, / you can sweep up while you wait."
   },
   {
    "id": "SC_S/111/371/1",
    "jp": "【臥龍館門下生・壱】{r}はッ、ありがとうございます。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Ah, thank you very much.{w}{c}",
+   "tl": "Ah, thank you very much."
   },
   {
    "id": "SC_S/111/371/2",
@@ -10023,12 +10235,14 @@
   {
    "id": "SC_S/111/372/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}そうそう。寺にいなきゃ、{r}掃除でもして待っててくれてもいいぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Yeah, yeah. If I ain't at the{r}temple,{w}{c}【Kyogo】{r}you can sweep up while you wait.{w}{c}",
+   "tl": "Yeah, yeah. If I ain't at the temple, / you can sweep up while you wait."
   },
   {
    "id": "SC_S/111/372/1",
    "jp": "【臥龍館門下生・壱】{r}はッ、ありがとうございます。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Ah, thank you very much.{w}{c}",
+   "tl": "Ah, thank you very much."
   },
   {
    "id": "SC_S/111/372/2",
@@ -10038,12 +10252,14 @@
   {
    "id": "SC_S/111/373/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}いいじゃねェかよ。{r}稽古だよ、稽古。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What's wrong with it?{r}It's training, training.{w}{c}",
+   "tl": "What's wrong with it? / It's training, training."
   },
   {
    "id": "SC_S/111/373/1",
    "jp": "【京梧】{r}剣の道を極めるには、{r}場数を踏まねェとな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}To master the way of the sword,{r}ya gotta get the experience.{w}{c}",
+   "tl": "To master the way of the sword, / ya gotta get the experience."
   },
   {
    "id": "SC_S/111/373/2",
@@ -10053,7 +10269,8 @@
   {
    "id": "SC_S/111/374/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}お前が、相手すんの嫌なら、{r}俺が相手してやるだけさ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}If you don't wanna spar with 'em,{r}I'll just do it myself.{w}{c}",
+   "tl": "If you don't wanna spar with 'em, / I'll just do it myself."
   },
   {
    "id": "SC_S/111/374/1",
@@ -10063,7 +10280,8 @@
   {
    "id": "SC_S/111/375/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}何だよ、面白味のねェ奴だな。{r}いいじゃねェか、相手してやるぐらい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What, you're no fun. What's wrong{r}with sparrin' with 'em a bit?{w}{c}",
+   "tl": "What, you're no fun. / What's wrong with sparrin' with 'em a bit?"
   },
   {
    "id": "SC_S/111/375/1",
@@ -10073,12 +10291,14 @@
   {
    "id": "SC_S/111/376/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}いいじゃねェかよ。{r}稽古だよ、稽古。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What's wrong with it?{r}It's training, training.{w}{c}",
+   "tl": "What's wrong with it? / It's training, training."
   },
   {
    "id": "SC_S/111/376/1",
    "jp": "【京梧】{r}剣の道を極めるには、{r}場数を踏まねェとな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}To master the way of the sword,{r}ya gotta get the experience.{w}{c}",
+   "tl": "To master the way of the sword, / ya gotta get the experience."
   },
   {
    "id": "SC_S/111/376/2",
@@ -10088,7 +10308,8 @@
   {
    "id": "SC_S/111/377/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}いいじゃねェかよ、{r}ちょいと相手するぐらい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What's wrong with{r}sparrin' with 'em a bit?{w}{c}",
+   "tl": "What's wrong with / sparrin' with 'em a bit?"
   },
   {
    "id": "SC_S/111/377/1",
@@ -10098,17 +10319,20 @@
   {
    "id": "SC_S/111/378/0",
    "jp": "【京梧】{r}時に、{l}美冬{(}おやぶん{)}は元気かい？{r}俺に剣を弾かれてしょげてねェか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}By the way, is Mifuyu doin' well?{r}Still sulkin' after I knocked her{w}{c}【Kyogo】{r}sword away?{w}{c}",
+   "tl": "By the way, is Mifuyu doin' well? / Still sulkin' after I knocked her sword away?"
   },
   {
    "id": "SC_S/111/378/1",
    "jp": "【臥龍館門下生・壱】{r}そッ、そうであったッ！！{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Th-That's right!!{w}{c}",
+   "tl": "Th-That's right!!"
   },
   {
    "id": "SC_S/111/378/2",
    "jp": "【臥龍館門下生・壱】{r}そのお嬢さんが、{r}大変な事に―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Our young mistress is{r}in terrible trouble—!!{w}{c}",
+   "tl": "Our young mistress is / in terrible trouble—!!"
   },
   {
    "id": "SC_S/111/378/3",
@@ -10134,42 +10358,50 @@
   {
    "id": "SC_S/111/381/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【美里】{r}詳しく話を聞かせてッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Tell us everything.{w}{c}",
+   "tl": "Tell us everything."
   },
   {
    "id": "SC_S/111/381/1",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4455}【臥龍館門下生・弐】{r}実は、{l}然{(}さ{)}る道場に{r}行った帰りの事であります。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef12x+000y+000w+000h+000s3bi3}{bg4455}【Garyukan Disciple 2】{r}In truth, it was on our way back{r}from{w}{c}【Garyukan Disciple 2】{r}a sparring call at another dojo.{w}{c}",
+   "tl": "In truth, it was on our way back from / a sparring call at another dojo."
   },
   {
    "id": "SC_S/111/381/2",
    "jp": "【小鈴】{r}猿の道場なんてあるんだ？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}A sparrow call? Like for birds?{w}{c}",
+   "tl": "A sparrow call? Like for birds?"
   },
   {
    "id": "SC_S/111/381/3",
    "jp": "【臥龍館門下生・弐】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/111/381/4",
    "jp": "【臥龍館門下生・壱】{r}{l}等々力{(}とどろき{)}の辺りに差し掛かった頃で{r}ありましょうか。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}It was about when we were{r}passing near Todoroki.{w}{c}",
+   "tl": "It was about when we were / passing near Todoroki."
   },
   {
    "id": "SC_S/111/381/5",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5139}【臥龍館門下生・壱】{r}{l}何処{(}ど　こ{)}からともなく{r}鬼面の連中が現れて―――、{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5139}【Garyukan Disciple 1】{r}Out of nowhere, a band{r}in oni masks appeared—,{w}{c}",
+   "tl": "Out of nowhere, a band / in oni masks appeared—,"
   },
   {
    "id": "SC_S/111/381/6",
    "jp": "【雄慶】{r}鬼面だと？{r}そいつらは何と・・・？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Oni masks?{r}What did they call themselves...?{w}{c}",
+   "tl": "Oni masks? / What did they call themselves...?"
   },
   {
    "id": "SC_S/111/381/7",
    "jp": "【臥龍館門下生・壱】{r}・・・鬼道衆と。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}...The Kido Clan.{w}{c}",
+   "tl": "...The Kido Clan."
   },
   {
    "id": "SC_S/111/381/8",
@@ -10180,57 +10412,68 @@
   {
    "id": "SC_S/111/381/9",
    "jp": "【臥龍館門下生・壱】{r}そやつらは、妖しげな術を使い、{r}お嬢さんを{l}攫{(}さら{)}い・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}They used some uncanny art{r}and abducted our young mistress...{w}{c}",
+   "tl": "They used some uncanny art / and abducted our young mistress..."
   },
   {
    "id": "SC_S/111/381/10",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg0004}【臥龍館門下生・弐】{r}不甲斐なき事に、我らは、{r}一部始終を見ていながらも{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg0004}【Garyukan Disciple 2】{r}To our shame, though we{r}saw the whole thing,{w}{c}",
+   "tl": "To our shame, though we / saw the whole thing,"
   },
   {
    "id": "SC_S/111/381/11",
    "jp": "【臥龍館門下生・弐】{r}手も足も出せず、みすみす{r}お嬢さんを・・・ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}we could do nothing, and our young{r}mistress was simply... uuugh...{w}{c}",
+   "tl": "we could do nothing, and our young / mistress was simply... uuugh..."
   },
   {
    "id": "SC_S/111/381/12",
    "jp": "【臥龍館門下生・壱】{r}ばッ、馬鹿者ッ。なッ、泣くな、{r}羽柴・・・うぅッ、うおおォォ。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}F-Fool. D-Don't cry,{r}Hashiba... uugh, waaahhh.{w}{c}",
+   "tl": "F-Fool. D-Don't cry, / Hashiba... uugh, waaahhh."
   },
   {
    "id": "SC_S/111/381/13",
    "jp": "【臥龍館門下生・弐】{r}うおォ・・・うおォ・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}Waah... waah...{w}{c}",
+   "tl": "Waah... waah..."
   },
   {
    "id": "SC_S/111/381/14",
    "jp": "【臥龍館門下生・壱】{r}うゥッ・・・うううッ。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Uugh... uuuugh.{w}{c}",
+   "tl": "Uugh... uuuugh."
   },
   {
    "id": "SC_S/111/381/15",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}暑苦しいなァ。{l}往来{(}おうらい{)}で、{l}大{(}だい{)}の男が{r}泣くんじゃねェよ、みっともねェ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Damn, you're stifling. Grown men{r}bawlin' in the street. It's{w}{c}【Kyogo】{r}embarrassin'.{w}{c}",
+   "tl": "Damn, you're stifling. Grown men / bawlin' in the street. It's embarrassin'."
   },
   {
    "id": "SC_S/111/381/16",
    "jp": "【臥龍館門下生たち】{r}ううッ・・・じがじ・・・、{r}じがじィィィ・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciples】{r}Uugh... B-Bud...{r}buuuud...{w}{c}",
+   "tl": "Uugh... B-Bud... / buuuud..."
   },
   {
    "id": "SC_S/111/381/17",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}しかし、何だって、{l}鬼道衆{(}や　つ　ら{)}は{r}美冬を攫ったりしたんだ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}But why'd the Kido Clan{r}go and abduct Mifuyu?{w}{c}",
+   "tl": "But why'd the Kido Clan / go and abduct Mifuyu?"
   },
   {
    "id": "SC_S/111/381/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}美冬殿を欲しがる理由が{r}あったという事か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}It means they had some reason{r}to want Mifuyu-dono...{w}{c}",
+   "tl": "It means they had some reason / to want Mifuyu-dono..."
   },
   {
    "id": "SC_S/111/381/19",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}なァ？{pr03}。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Right? {pr03}.{w}{c}",
+   "tl": "Right? {pr03}."
   },
   {
    "id": "SC_S/111/381/20",
@@ -10240,7 +10483,8 @@
   {
    "id": "SC_S/111/382/0",
    "jp": "【雄慶】{r}うッ、うむ。そこまで{r}共感してくれると嬉しいが。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}U-Uh, yes. I am glad you sympathize{r}with me that much.{w}{c}",
+   "tl": "U-Uh, yes. I am glad you sympathize / with me that much."
   },
   {
    "id": "SC_S/111/382/1",
@@ -10250,7 +10494,8 @@
   {
    "id": "SC_S/111/383/0",
    "jp": "【雄慶】{r}お主も、そう思うか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}So you think so as well.{w}{c}",
+   "tl": "So you think so as well."
   },
   {
    "id": "SC_S/111/383/1",
@@ -10260,7 +10505,8 @@
   {
    "id": "SC_S/111/384/0",
    "jp": "【雄慶】{r}お主も、そう思うか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}So you think so as well.{w}{c}",
+   "tl": "So you think so as well."
   },
   {
    "id": "SC_S/111/384/1",
@@ -10270,7 +10516,8 @@
   {
    "id": "SC_S/111/385/0",
    "jp": "【雄慶】{r}美冬殿が攫われたというのに、{r}不謹慎だぞ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Mifuyu-dono has been abducted.{r}That is in poor taste.{w}{c}",
+   "tl": "Mifuyu-dono has been abducted. / That is in poor taste."
   },
   {
    "id": "SC_S/111/385/1",
@@ -10280,12 +10527,14 @@
   {
    "id": "SC_S/111/386/0",
    "jp": "【雄慶】{r}しかし、無意味に攫うような{r}真似はせんだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}But they would not abduct her{r}for no reason.{w}{c}",
+   "tl": "But they would not abduct her / for no reason."
   },
   {
    "id": "SC_S/111/386/1",
    "jp": "【雄慶】{r}何かしらの理由が{r}あったに違いない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}There must have been{r}some reason.{w}{c}",
+   "tl": "There must have been / some reason."
   },
   {
    "id": "SC_S/111/386/2",
@@ -10295,12 +10544,14 @@
   {
    "id": "SC_S/111/387/0",
    "jp": "【雄慶】{r}美冬殿が攫われて{r}悲しいのはわかるが、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I understand you are sad{r}that Mifuyu-dono was taken,{w}{c}",
+   "tl": "I understand you are sad / that Mifuyu-dono was taken,"
   },
   {
    "id": "SC_S/111/387/1",
    "jp": "【雄慶】{r}攫うだけの、何かしらの{r}理由があったに違いない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}but there must have been some{r}reason for taking her.{w}{c}",
+   "tl": "but there must have been some / reason for taking her."
   },
   {
    "id": "SC_S/111/387/2",
@@ -10310,12 +10561,14 @@
   {
    "id": "SC_S/111/388/0",
    "jp": "【雄慶】{r}鬼道衆とて、無意味に攫うような{r}真似はせんだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Even the Kido Clan would not{r}abduct someone for no reason.{w}{c}",
+   "tl": "Even the Kido Clan would not / abduct someone for no reason."
   },
   {
    "id": "SC_S/111/388/1",
    "jp": "【雄慶】{r}何かしらの理由が{r}あったに違いない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}There must have been{r}some reason.{w}{c}",
+   "tl": "There must have been / some reason."
   },
   {
    "id": "SC_S/111/388/2",
@@ -10325,12 +10578,14 @@
   {
    "id": "SC_S/111/389/0",
    "jp": "【雄慶】{r}鬼道衆とて、無意味に攫うような{r}真似はせんだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Even the Kido Clan would not{r}abduct someone for no reason.{w}{c}",
+   "tl": "Even the Kido Clan would not / abduct someone for no reason."
   },
   {
    "id": "SC_S/111/389/1",
    "jp": "【雄慶】{r}何かしらの理由が{r}あったに違いない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}There must have been{r}some reason.{w}{c}",
+   "tl": "There must have been / some reason."
   },
   {
    "id": "SC_S/111/389/2",
@@ -10340,12 +10595,14 @@
   {
    "id": "SC_S/111/390/0",
    "jp": "【雄慶】{r}鬼道衆とて、無意味に攫うような{r}真似はせんだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Even the Kido Clan would not{r}abduct someone for no reason.{w}{c}",
+   "tl": "Even the Kido Clan would not / abduct someone for no reason."
   },
   {
    "id": "SC_S/111/390/1",
    "jp": "【雄慶】{r}何かしらの理由が{r}あったに違いない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}There must have been{r}some reason.{w}{c}",
+   "tl": "There must have been / some reason."
   },
   {
    "id": "SC_S/111/390/2",
@@ -10355,37 +10612,44 @@
   {
    "id": "SC_S/111/391/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そいつらは、{r}何かいってなかったのかよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Didn't those guys{r}say anything?{w}{c}",
+   "tl": "Didn't those guys / say anything?"
   },
   {
    "id": "SC_S/111/391/1",
    "jp": "【臥龍館門下生・壱】{r}えぐッ・・・えぐッ、{l}彼奴{(}きゃつ{)}らは、{r}『この女は{l}器{(}うつわ{)}になるやもしれぬ』と。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Sniff... sniff, those fiends said,{r}\"This woman may serve as a vessel.\"{w}{c}",
+   "tl": "Sniff... sniff, those fiends said, / \"This woman may serve as a vessel.\""
   },
   {
    "id": "SC_S/111/391/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}器だと？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}A vessel?{w}{c}",
+   "tl": "A vessel?"
   },
   {
    "id": "SC_S/111/391/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}まさか《口寄せ》の{l}依代{(}うつわ{)}の事か？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Surely not a host for \"calling up\"{r}the dead?{w}{c}",
+   "tl": "Surely not a host for \"calling up\" the dead?"
   },
   {
    "id": "SC_S/111/391/4",
    "jp": "【美里】{r}でも、美冬さんは、{r}剣士じゃ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But Mifuyu-san{r}is a swordswoman...{w}{c}",
+   "tl": "But Mifuyu-san / is a swordswoman..."
   },
   {
    "id": "SC_S/111/391/5",
    "jp": "【雄慶】{r}その者の{l}本質{(}ほんしつ{)}というのは、{r}表向きでは分からぬものだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}A person's true nature cannot{r}be seen from the outside.{w}{c}",
+   "tl": "A person's true nature cannot / be seen from the outside."
   },
   {
    "id": "SC_S/111/391/6",
    "jp": "【雄慶】{r}もしかすると、美冬殿は、{l}依代{(}よりしろ{)}としての{r}素質を持っていたのかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Perhaps Mifuyu-dono had the{r}makings of a host.{w}{c}",
+   "tl": "Perhaps Mifuyu-dono had the / makings of a host."
   },
   {
    "id": "SC_S/111/391/7",
@@ -10396,17 +10660,20 @@
   {
    "id": "SC_S/111/391/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}とりあえず、美冬サンが消えた{r}等々力に行ってみようよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Anyway, let's go to Todoroki{r}where Mifuyu-san disappeared.{w}{c}",
+   "tl": "Anyway, let's go to Todoroki / where Mifuyu-san disappeared."
   },
   {
    "id": "SC_S/111/391/9",
    "jp": "【小鈴】{r}鬼道衆がいたなら、{r}金剛のお爺ちゃんがいってた、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}If the Kido Clan was there, then the{r}Kido{w}{c}【Kosuzu】{r}Grandpa Kongo was talking about—{w}{c}",
+   "tl": "If the Kido Clan was there, then the Kido / Grandpa Kongo was talking about—"
   },
   {
    "id": "SC_S/111/391/10",
    "jp": "【小鈴】{r}鬼道についても、{r}何か判るかもしれないよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}we might learn something{r}about that too.{w}{c}",
+   "tl": "we might learn something / about that too."
   },
   {
    "id": "SC_S/111/391/11",
@@ -10417,12 +10684,14 @@
   {
    "id": "SC_S/111/391/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}それじゃ、行こう―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Okay, let's go—{w}{c}",
+   "tl": "Okay, let's go—"
   },
   {
    "id": "SC_S/111/391/13",
    "jp": "【臥龍館門下生・壱】{r}御待ち下さいッ！！{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Please wait!!{w}{c}",
+   "tl": "Please wait!!"
   },
   {
    "id": "SC_S/111/391/14",
@@ -10433,57 +10702,68 @@
   {
    "id": "SC_S/111/391/15",
    "jp": "【臥龍館門下生・壱】{r}このまま引き下がっては、{r}臥龍館の名に泥を塗られたも同然。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}If we back down now, it is as good{r}as having mud thrown on the{w}{c}【Garyukan Disciple 1】{r}Garyukan's name.{w}{c}",
+   "tl": "If we back down now, it is as good / as having mud thrown on the Garyukan's name."
   },
   {
    "id": "SC_S/111/391/16",
    "jp": "【臥龍館門下生・壱】{r}是非、我らも一緒にッ！！{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Please, let us come with you!!{w}{c}",
+   "tl": "Please, let us come with you!!"
   },
   {
    "id": "SC_S/111/391/17",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}馬鹿野郎ッ。お前たちが来たって{r}足手纏いになるだけだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}You idiots. If you come along,{r}you'll just get in the way.{w}{c}",
+   "tl": "You idiots. If you come along, / you'll just get in the way."
   },
   {
    "id": "SC_S/111/391/18",
    "jp": "【臥龍館門下生・弐】{r}いいえッ、我らとて臥龍館の剣士。{r}鬼道衆如きに―――、{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}No! We, too, are swordsmen of the{r}Garyukan. Against the likes of the{w}{c}【Garyukan Disciple 2】{r}Kido Clan—,{w}{c}",
+   "tl": "No! We, too, are swordsmen of the / Garyukan. Against the likes of the Kido Clan—,"
   },
   {
    "id": "SC_S/111/391/19",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}いっとくがな、{r}相手を人だと思わねェ事だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Let me tell ya somethin'.{r}Don't think of 'em as human.{w}{c}",
+   "tl": "Let me tell ya somethin'. / Don't think of 'em as human."
   },
   {
    "id": "SC_S/111/391/20",
    "jp": "【臥龍館門下生・弐】{r}それは、どういう意味で{r}御座いますか？{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}What do you mean{r}by that?{w}{c}",
+   "tl": "What do you mean / by that?"
   },
   {
    "id": "SC_S/111/391/21",
    "jp": "【京梧】{r}『江戸にゃ、鬼が棲む』―――そいつは{r}伝説でも{l}御伽噺{(}おとぎばなし{)}でもねェってこった。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}\"Oni live in Edo\"—that ain't{r}a legend or a fairy tale.{w}{c}",
+   "tl": "\"Oni live in Edo\"—that ain't / a legend or a fairy tale."
   },
   {
    "id": "SC_S/111/391/22",
    "jp": "【臥龍館門下生・弐】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/111/391/23",
    "jp": "【京梧】{r}この世にゃ、俺たち人間様が{r}知らねェ世界が広がってる。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}There's a whole world out there{r}we humans don't know about.{w}{c}",
+   "tl": "There's a whole world out there / we humans don't know about."
   },
   {
    "id": "SC_S/111/391/24",
    "jp": "【京梧】{r}そこに踏み入ったら最後、{r}戻れなくなるぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Once you step into it,{r}there ain't no goin' back.{w}{c}",
+   "tl": "Once you step into it, / there ain't no goin' back."
   },
   {
    "id": "SC_S/111/391/25",
    "jp": "【京梧】{r}普通の暮らし―――ってヤツによ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Back to what they call{r}an ordinary life.{w}{c}",
+   "tl": "Back to what they call / an ordinary life."
   },
   {
    "id": "SC_S/111/391/26",
@@ -10499,7 +10779,8 @@
   {
    "id": "SC_S/111/392/0",
    "jp": "【京梧】{r}あァ、そうだ。{r}俺たちゃ、もう戻れねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, that's right.{r}There's no goin' back for us.{w}{c}",
+   "tl": "Yeah, that's right. / There's no goin' back for us."
   },
   {
    "id": "SC_S/111/392/1",
@@ -10509,12 +10790,14 @@
   {
    "id": "SC_S/111/393/0",
    "jp": "【京梧】{r}そこじゃ、真っ当な剣術なんて{r}役に立たねェんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Over there, proper swordsmanship{r}ain't worth a thing.{w}{c}",
+   "tl": "Over there, proper swordsmanship / ain't worth a thing."
   },
   {
    "id": "SC_S/111/393/1",
    "jp": "【京梧】{r}どんなに鋭くても、刀じゃ空気は{r}斬れねェだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}However sharp it is,{r}a sword can't cut the air, right?{w}{c}",
+   "tl": "However sharp it is, / a sword can't cut the air, right?"
   },
   {
    "id": "SC_S/111/393/2",
@@ -10524,12 +10807,14 @@
   {
    "id": "SC_S/111/394/0",
    "jp": "【京梧】{r}そこじゃ、真っ当な剣術なんて{r}役に立たねェんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Over there, proper swordsmanship{r}ain't worth a thing.{w}{c}",
+   "tl": "Over there, proper swordsmanship / ain't worth a thing."
   },
   {
    "id": "SC_S/111/394/1",
    "jp": "【京梧】{r}どんなに鋭くても、刀じゃ空気は{r}斬れねェだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}However sharp it is,{r}a sword can't cut the air, right?{w}{c}",
+   "tl": "However sharp it is, / a sword can't cut the air, right?"
   },
   {
    "id": "SC_S/111/394/2",
@@ -10539,7 +10824,8 @@
   {
    "id": "SC_S/111/395/0",
    "jp": "【京梧】{r}まッ、まァ、{l}{pr01}{(}こいつ{)}の事は{r}放って置くにしてもだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}W-Well, even if we leave{r}{pr01} out of it.{w}{c}",
+   "tl": "W-Well, even if we leave / {pr01} out of it."
   },
   {
    "id": "SC_S/111/395/1",
@@ -10549,7 +10835,8 @@
   {
    "id": "SC_S/111/396/0",
    "jp": "【京梧】{r}お前だって、そういう世界に{r}もう首まで漬かっちまってんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're already in that kinda world{r}up to your neck, ya know?{w}{c}",
+   "tl": "You're already in that kinda world / up to your neck, ya know?"
   },
   {
    "id": "SC_S/111/396/1",
@@ -10559,12 +10846,14 @@
   {
    "id": "SC_S/111/397/0",
    "jp": "【京梧】{r}{pr01}、そんな顔してもよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pr01}, even if you make that{r}face.{w}{c}",
+   "tl": "{pr01}, even if you make that face."
   },
   {
    "id": "SC_S/111/397/1",
    "jp": "【京梧】{r}お前だって、そういう世界に{r}もう首まで漬かっちまってんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're already in that kinda world{r}up to your neck, ya know?{w}{c}",
+   "tl": "You're already in that kinda world / up to your neck, ya know?"
   },
   {
    "id": "SC_S/111/397/2",
@@ -10574,12 +10863,14 @@
   {
    "id": "SC_S/111/398/0",
    "jp": "【京梧】{r}判ってんのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya get it?{w}{c}",
+   "tl": "Ya get it?"
   },
   {
    "id": "SC_S/111/398/1",
    "jp": "【京梧】{r}お前だって、そういう世界に{r}もう首まで漬かっちまってんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're already in that kinda world{r}up to your neck, ya know?{w}{c}",
+   "tl": "You're already in that kinda world / up to your neck, ya know?"
   },
   {
    "id": "SC_S/111/398/2",
@@ -10589,12 +10880,14 @@
   {
    "id": "SC_S/111/399/0",
    "jp": "【京梧】{r}判ってんのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya get it?{w}{c}",
+   "tl": "Ya get it?"
   },
   {
    "id": "SC_S/111/399/1",
    "jp": "【京梧】{r}お前だって、そういう世界に{r}もう首まで漬かっちまってんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're already in that kinda world{r}up to your neck, ya know?{w}{c}",
+   "tl": "You're already in that kinda world / up to your neck, ya know?"
   },
   {
    "id": "SC_S/111/399/2",
@@ -10604,12 +10897,14 @@
   {
    "id": "SC_S/111/400/0",
    "jp": "【京梧】{r}判ってんのかよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya get it?{w}{c}",
+   "tl": "Ya get it?"
   },
   {
    "id": "SC_S/111/400/1",
    "jp": "【京梧】{r}お前だって、そういう世界に{r}もう首まで漬かっちまってんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're already in that kinda world{r}up to your neck, ya know?{w}{c}",
+   "tl": "You're already in that kinda world / up to your neck, ya know?"
   },
   {
    "id": "SC_S/111/400/2",
@@ -10619,42 +10914,50 @@
   {
    "id": "SC_S/111/401/0",
    "jp": "【臥龍館門下生たち】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciples】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/111/401/1",
    "jp": "【京梧】{r}とにかく、死にたくなきゃ、{r}大人しく待ってるんだな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Anyway, if you don't wanna die,{r}just wait quietly, got it?{w}{c}",
+   "tl": "Anyway, if you don't wanna die, / just wait quietly, got it?"
   },
   {
    "id": "SC_S/111/401/2",
    "jp": "【臥龍館門下生・壱】{r}しかし―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}But—!!{w}{c}",
+   "tl": "But—!!"
   },
   {
    "id": "SC_S/111/401/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}しかしも{l}案山子{(}か　か　し{)}もねェ！！{r}判ったな？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}But me no buts!!{r}Got it?{w}{c}",
+   "tl": "But me no buts!! / Got it?"
   },
   {
    "id": "SC_S/111/401/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}俺たちに任せておけ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Leave it to us.{w}{c}",
+   "tl": "Leave it to us."
   },
   {
    "id": "SC_S/111/401/5",
    "jp": "【雄慶】{r}美冬殿は、きっと、{r}無事に連れ戻してみせる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I swear we will bring{r}Mifuyu-dono back safely.{w}{c}",
+   "tl": "I swear we will bring / Mifuyu-dono back safely."
   },
   {
    "id": "SC_S/111/401/6",
    "jp": "【臥龍館門下生・壱】{r}・・・すまぬ。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}...Forgive us.{w}{c}",
+   "tl": "...Forgive us."
   },
   {
    "id": "SC_S/111/401/7",
    "jp": "【臥龍館門下生・弐】{r}お嬢さんを、{r}よろしく御頼み申すッ。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 2】{r}Please take care{r}of our young mistress!{w}{c}",
+   "tl": "Please take care / of our young mistress!"
   },
   {
    "id": "SC_S/111/401/8",
@@ -10665,7 +10968,8 @@
   {
    "id": "SC_S/111/401/9",
    "jp": "【臥龍館門下生・壱】{r}では、御免―――。{w}{c}",
-   "en": ""
+   "en": "【Garyukan Disciple 1】{r}Then, we take our leave—{w}{c}",
+   "tl": "Then, we take our leave—"
   },
   {
    "id": "SC_S/111/401/10",
@@ -10680,22 +10984,26 @@
   {
    "id": "SC_S/111/403/0",
    "jp": "【京梧】{r}等々力か・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Todoroki, huh...{w}{c}",
+   "tl": "Todoroki, huh..."
   },
   {
    "id": "SC_S/111/403/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}確か、九角家があったのも{r}等々力だったな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Come to think of it, the Kozunu{r}family was in Todoroki too.{w}{c}",
+   "tl": "Come to think of it, the Kozunu / family was in Todoroki too."
   },
   {
    "id": "SC_S/111/403/2",
    "jp": "【雄慶】{r}これも因果かもしれんな。{r}よし、行ってみよう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}This may be fate as well.{r}Very well, let us go.{w}{c}",
+   "tl": "This may be fate as well. / Very well, let us go."
   },
   {
    "id": "SC_S/111/403/3",
    "jp": "【京梧】{r}あァ―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah—{w}{c}",
+   "tl": "Yeah—"
   },
   {
    "id": "SC_S/111/403/4",
@@ -10707,7 +11015,8 @@
   {
    "id": "SC_S/111/403/5",
    "jp": "【小鈴】{r}どしたの、雄慶クン。{r}さっきから黙りこくっちゃって。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}What's up, Yukei-kun?{r}You've been all quiet for a while.{w}{c}",
+   "tl": "What's up, Yukei-kun? / You've been all quiet for a while."
   },
   {
    "id": "SC_S/111/403/6",
@@ -10718,42 +11027,50 @@
   {
    "id": "SC_S/111/403/7",
    "jp": "【雄慶】{r}鬼道衆が美冬殿を攫ったという、{r}その理由については大体分かった。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I understand more or less why{r}the Kido Clan abducted Mifuyu-dono.{w}{c}",
+   "tl": "I understand more or less why / the Kido Clan abducted Mifuyu-dono."
   },
   {
    "id": "SC_S/111/403/8",
    "jp": "【雄慶】{r}だが、分かれば分かるほど、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}But the more I understand,{w}{c}",
+   "tl": "But the more I understand,"
   },
   {
    "id": "SC_S/111/403/9",
    "jp": "【雄慶】{r}それをあっさり成し遂げた{r}鬼道衆の力量に驚かされる・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}the more the Kido Clan's skill{r}at pulling it off so easily{w}{c}【Yukei】{r}astonishes me...{w}{c}",
+   "tl": "the more the Kido Clan's skill / at pulling it off so easily astonishes me..."
   },
   {
    "id": "SC_S/111/403/10",
    "jp": "【京梧】{r}あァ、それは俺も感じたとこだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, I felt that too.{w}{c}",
+   "tl": "Yeah, I felt that too."
   },
   {
    "id": "SC_S/111/403/11",
    "jp": "【京梧】{r}あの美冬が、そんなにあっさりと{r}攫われてくれるはずがねェんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}No way Mifuyu would let herself{r}get grabbed that easily.{w}{c}",
+   "tl": "No way Mifuyu would let herself / get grabbed that easily."
   },
   {
    "id": "SC_S/111/403/12",
    "jp": "【雄慶】{r}俺たちは、今まで幾人もの鬼道衆を{r}相手にし、そして斃してきた。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We have faced many of the Kido Clan{r}until now, and struck them down.{w}{c}",
+   "tl": "We have faced many of the Kido Clan / until now, and struck them down."
   },
   {
    "id": "SC_S/111/403/13",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}しかし、鬼道衆には、{r}まだ、これ程の力が残っている―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}And yet, the Kido Clan still{r}has this much strength left—{w}{c}",
+   "tl": "And yet, the Kido Clan still / has this much strength left—"
   },
   {
    "id": "SC_S/111/403/14",
    "jp": "【雄慶】{r}奴ら、実に油断ならん。{r}気をつけよう、{pr03}ッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}They are truly not to be{r}underestimated.{w}{c}【Yukei】{r}Let us be careful, {pr03}!{w}{c}",
+   "tl": "They are truly not to be underestimated. / Let us be careful, {pr03}!"
   },
   {
    "id": "SC_S/111/403/15",
@@ -10763,12 +11080,14 @@
   {
    "id": "SC_S/111/404/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}拙僧の事よりも、{r}自分の事を労るが良かろう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Rather than worrying about me,{r}you had best look after yourself.{w}{c}",
+   "tl": "Rather than worrying about me, / you had best look after yourself."
   },
   {
    "id": "SC_S/111/404/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【雄慶】{r}気を配ってくれるのは、{r}素直にありがたいがな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【Yukei】{r}Though I am honestly grateful{r}for your concern.{w}{c}",
+   "tl": "Though I am honestly grateful / for your concern."
   },
   {
    "id": "SC_S/111/404/2",
@@ -10778,17 +11097,20 @@
   {
    "id": "SC_S/111/405/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}そうだな。向こうが綿密な{r}筋書きの元に動く組織である以上は、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}True. As long as they are an{r}organization that moves on a careful{w}{c}【Yukei】{r}plan,{w}{c}",
+   "tl": "True. As long as they are an / organization that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/405/1",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/405/2",
    "jp": "【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/405/3",
@@ -10798,17 +11120,20 @@
   {
    "id": "SC_S/111/406/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}そうだな。向こうが綿密な{r}筋書きの元に動く組織である以上は、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}True. As long as they are an{r}organization that moves on a careful{w}{c}【Yukei】{r}plan,{w}{c}",
+   "tl": "True. As long as they are an / organization that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/406/1",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/406/2",
    "jp": "【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/406/3",
@@ -10818,12 +11143,14 @@
   {
    "id": "SC_S/111/407/0",
    "jp": "【雄慶】{r}浮ついた気分のまま{r}臨む事のないようにな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}See that you do not go into this{r}with your head in the clouds.{w}{c}",
+   "tl": "See that you do not go into this / with your head in the clouds."
   },
   {
    "id": "SC_S/111/407/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}とはいえ、お主のその笑顔が、{r}拙僧らを鼓舞するのも確かだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Still, it is true that smile of{r}yours does lift our spirits.{w}{c}",
+   "tl": "Still, it is true that smile of yours / does lift our spirits."
   },
   {
    "id": "SC_S/111/407/2",
@@ -10833,22 +11160,26 @@
   {
    "id": "SC_S/111/408/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}気持ちは分からんではないが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}I do understand how you feel, but{w}{c}",
+   "tl": "I do understand how you feel, but"
   },
   {
    "id": "SC_S/111/408/1",
    "jp": "【雄慶】{r}向こうが綿密な筋書きの元に動く{r}組織である以上は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}as long as they are an organization{r}that moves on a careful plan,{w}{c}",
+   "tl": "as long as they are an organization / that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/408/2",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/408/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/408/4",
@@ -10858,22 +11189,26 @@
   {
    "id": "SC_S/111/409/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}確かに、奴らの力は幕府にとっても{r}拙僧らにとっても脅威だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Indeed, their strength threatens{r}the shogunate and us alike.{w}{c}",
+   "tl": "Indeed, their strength threatens / the shogunate and us alike."
   },
   {
    "id": "SC_S/111/409/1",
    "jp": "【雄慶】{r}向こうが綿密な筋書きの元に動く{r}組織である以上は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}as long as they are an organization{r}that moves on a careful plan,{w}{c}",
+   "tl": "as long as they are an organization / that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/409/2",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/409/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/409/4",
@@ -10883,22 +11218,26 @@
   {
    "id": "SC_S/111/410/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}うむ、冷静さを損なう事のないように{r}気をつけよう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Mm, let us take care{r}not to lose our calm.{w}{c}",
+   "tl": "Mm, let us take care / not to lose our calm."
   },
   {
    "id": "SC_S/111/410/1",
    "jp": "【雄慶】{r}向こうが綿密な筋書きの元に動く{r}組織である以上は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}as long as they are an organization{r}that moves on a careful plan,{w}{c}",
+   "tl": "as long as they are an organization / that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/410/2",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/410/3",
    "jp": "【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/410/4",
@@ -10908,22 +11247,26 @@
   {
    "id": "SC_S/111/411/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}確かに、奴らの力は幕府にとっても{r}拙僧らにとっても脅威だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Indeed, their strength threatens{r}the shogunate and us alike.{w}{c}",
+   "tl": "Indeed, their strength threatens / the shogunate and us alike."
   },
   {
    "id": "SC_S/111/411/1",
    "jp": "【雄慶】{r}向こうが綿密な筋書きの元に動く{r}組織である以上は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}as long as they are an organization{r}that moves on a careful plan,{w}{c}",
+   "tl": "as long as they are an organization / that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/411/2",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/411/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/411/4",
@@ -10939,17 +11282,20 @@
   {
    "id": "SC_S/111/412/1",
    "jp": "【雄慶】{r}向こうが綿密な筋書きの元に動く{r}組織である以上は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}as long as they are an organization{r}that moves on a careful plan,{w}{c}",
+   "tl": "as long as they are an organization / that moves on a careful plan,"
   },
   {
    "id": "SC_S/111/412/2",
    "jp": "【雄慶】{r}拙僧らもひとり走りな{r}行動をとっては不利となる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}it will put us at a disadvantage{r}to act on our own.{w}{c}",
+   "tl": "it will put us at a disadvantage / to act on our own."
   },
   {
    "id": "SC_S/111/412/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}しっかり団結して行こうではないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Let us stand firmly united.{w}{c}",
+   "tl": "Let us stand firmly united."
   },
   {
    "id": "SC_S/111/412/4",
@@ -10959,87 +11305,104 @@
   {
    "id": "SC_S/111/413/0",
    "jp": "{mo3}{w20}{sbi0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}むッ―――？{w}{c}",
-   "en": ""
+   "en": "{mo3}{w20}{sbi0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Hm—?{w}{c}",
+   "tl": "Hm—?"
   },
   {
    "id": "SC_S/111/413/1",
    "jp": "{xa30435}【男の声】{r}はッはッはッは！！{w}{c}",
-   "en": ""
+   "en": "{xa30435}【Man's Voice】{r}Ha ha ha ha!!{w}{c}",
+   "tl": "Ha ha ha ha!!"
   },
   {
    "id": "SC_S/111/413/2",
    "jp": "【京梧】{r}誰だッ―――！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Who's there—!?{w}{c}",
+   "tl": "Who's there—!?"
   },
   {
    "id": "SC_S/111/413/3",
    "jp": "{sbo0}{bk3}{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu12}{sbr0}{se215}{esc318}{w15}{ef01x+000y+000w+000h+000s3ci4}{ch02800}{w40}{sbo3}{bk0}{w20}{escstop}【火邑】{r}結構結構、芋虫みてェにつながって、{r}一歩一歩慎重に進むがいいぜ。{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk3}{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu12}{sbr0}{se215}{esc318}{w15}{ef01x+000y+000w+000h+000s3ci4}{ch02800}{w40}{sbo3}{bk0}{w20}{escstop}【Homura】{r}Fine, fine, line up like{r}caterpillars{w}{c}【Homura】{r}and creep along one careful step at{r}a time.{w}{c}",
+   "tl": "Fine, fine, line up like caterpillars / and creep along one careful step at a time."
   },
   {
    "id": "SC_S/111/413/4",
    "jp": "【火邑】{r}そういうのがてめェらには{r}お似合いだぜ、龍閃組ィッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That kinda thing suits{r}you lot, Ryusengumi!{w}{c}",
+   "tl": "That kinda thing suits / you lot, Ryusengumi!"
   },
   {
    "id": "SC_S/111/413/5",
    "jp": "【雄慶】{r}お、お主はッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Y-You are—!!{w}{c}",
+   "tl": "Y-You are—!!"
   },
   {
    "id": "SC_S/111/413/6",
    "jp": "【京梧】{r}火邑ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Homura!!{w}{c}",
+   "tl": "Homura!!"
   },
   {
    "id": "SC_S/111/413/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}予告の通り、戻ってきたぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Came back, just like I said I would.{w}{c}",
+   "tl": "Came back, just like I said I would."
   },
   {
    "id": "SC_S/111/413/8",
    "jp": "【小鈴】{r}さては、美冬サンを攫ったのは、{r}キミだなッ―――！？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}So you're the one who{r}took Mifuyu-san—!?{w}{c}",
+   "tl": "So you're the one who / took Mifuyu-san—!?"
   },
   {
    "id": "SC_S/111/413/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}ふんッ！！{r}キミ―――と来たかよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Hmph!!{r}Ain't we polite!{w}{c}",
+   "tl": "Hmph!! / Ain't we polite!"
   },
   {
    "id": "SC_S/111/413/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ああッ、いかにもその通りだぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Yeah, that's exactly right.{w}{c}",
+   "tl": "Yeah, that's exactly right."
   },
   {
    "id": "SC_S/111/413/11",
    "jp": "【火邑】{r}あの女、なかなかできる{r}様子だったがな、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That woman looked like she{r}knew her stuff,{w}{c}",
+   "tl": "That woman looked like she / knew her stuff,"
   },
   {
    "id": "SC_S/111/413/12",
    "jp": "【火邑】{r}何だか物思いにふけってるうちに、{r}頂戴させてもらったァ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}but while she was lost in thought or{r}somethin', I helped myself to her!!{w}{c}",
+   "tl": "but while she was lost in thought / or somethin', I helped myself to her!!"
   },
   {
    "id": "SC_S/111/413/13",
    "jp": "【京梧】{r}無事なんだろうなッ！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}She'd better be safe!?{w}{c}",
+   "tl": "She'd better be safe!?"
   },
   {
    "id": "SC_S/111/413/14",
    "jp": "【火邑】{r}まァ、そう焦るもんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Now, don't be in such a hurry.{w}{c}",
+   "tl": "Now, don't be in such a hurry."
   },
   {
    "id": "SC_S/111/413/15",
    "jp": "【火邑】{r}せっかくこうして俺様が{r}舞い戻って来たんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I went to all the trouble{r}of comin' back here.{w}{c}",
+   "tl": "I went to all the trouble / of comin' back here."
   },
   {
    "id": "SC_S/111/413/16",
    "jp": "【火邑】{r}楽しんでいったらどうだよ？{r}なァ！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Why not stay and have some fun?{r}Eh!?{w}{c}",
+   "tl": "Why not stay and have some fun? / Eh!?"
   },
   {
    "id": "SC_S/111/413/17",
@@ -11049,7 +11412,8 @@
   {
    "id": "SC_S/111/414/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}てめェ、意味分かって{r}いってやがんのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You, do you even know{r}what you're sayin'?{w}{c}",
+   "tl": "You, do you even know / what you're sayin'?"
   },
   {
    "id": "SC_S/111/414/1",
@@ -11059,12 +11423,14 @@
   {
    "id": "SC_S/111/415/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/415/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/415/2",
@@ -11074,12 +11440,14 @@
   {
    "id": "SC_S/111/416/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/416/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/416/2",
@@ -11089,12 +11457,14 @@
   {
    "id": "SC_S/111/417/0",
    "jp": "【火邑】{r}あァ、そうするがいいぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, go right ahead.{w}{c}",
+   "tl": "Yeah, go right ahead."
   },
   {
    "id": "SC_S/111/417/1",
    "jp": "【火邑】{r}その命が尽きるまで、俺様が{r}とことん付き合ってやるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'll keep ya company all the way,{r}till your life runs out.{w}{c}",
+   "tl": "I'll keep ya company all the way, / till your life runs out."
   },
   {
    "id": "SC_S/111/417/2",
@@ -11104,12 +11474,14 @@
   {
    "id": "SC_S/111/418/0",
    "jp": "【火邑】{r}へッ、そう来なくちゃな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Heh, that's more like it.{w}{c}",
+   "tl": "Heh, that's more like it."
   },
   {
    "id": "SC_S/111/418/1",
    "jp": "【火邑】{r}俺様の炎で一方的に黒焦げにされる{r}だけじゃ、俺様もてめェもつまらねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If I just burn you black with my{r}flames, it's no fun for me or you.{w}{c}",
+   "tl": "If I just burn you black with my flames, / it's no fun for me or you."
   },
   {
    "id": "SC_S/111/418/2",
@@ -11119,17 +11491,20 @@
   {
    "id": "SC_S/111/419/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}馬鹿か、てめェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You an idiot?{w}{c}",
+   "tl": "You an idiot?"
   },
   {
    "id": "SC_S/111/419/1",
    "jp": "【火邑】{r}龍閃組の名前をぶらさげといて、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Walkin' around with the Ryusengumi{r}name,{w}{c}",
+   "tl": "Walkin' around with the Ryusengumi name,"
   },
   {
    "id": "SC_S/111/419/2",
    "jp": "【火邑】{r}泣いて詫びりゃすむってもんじゃ{r}ねェだろがッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}you think cryin' and beggin'{r}is gonna cut it!?{w}{c}",
+   "tl": "you think cryin' and beggin' / is gonna cut it!?"
   },
   {
    "id": "SC_S/111/419/3",
@@ -11139,12 +11514,14 @@
   {
    "id": "SC_S/111/420/0",
    "jp": "【火邑】{r}へッ、そう来なくちゃな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Heh, that's more like it.{w}{c}",
+   "tl": "Heh, that's more like it."
   },
   {
    "id": "SC_S/111/420/1",
    "jp": "【火邑】{r}俺様の炎で一方的に黒焦げにされる{r}だけじゃ、俺様もてめェもつまらねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If I just burn you black with my{r}flames, it's no fun for me or you.{w}{c}",
+   "tl": "If I just burn you black with my flames, / it's no fun for me or you."
   },
   {
    "id": "SC_S/111/420/2",
@@ -11154,12 +11531,14 @@
   {
    "id": "SC_S/111/421/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}悩んでる恰好のまま、{r}黒焼きにしちまうぞ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Keep standin' there broodin',{r}and I'll roast ya black.{w}{c}",
+   "tl": "Keep standin' there broodin', / and I'll roast ya black."
   },
   {
    "id": "SC_S/111/421/1",
    "jp": "【火邑】{r}俺様は気が短ェんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I ain't a patient man.{w}{c}",
+   "tl": "I ain't a patient man."
   },
   {
    "id": "SC_S/111/421/2",
@@ -11169,7 +11548,8 @@
   {
    "id": "SC_S/111/422/0",
    "jp": "【火邑】{r}黙ってねェで何とかいえッ。{r}俺様は気が短ェんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Don't just stand there, say{r}somethin'. I ain't a patient man.{w}{c}",
+   "tl": "Don't just stand there, say somethin'. / I ain't a patient man."
   },
   {
    "id": "SC_S/111/422/1",
@@ -11179,27 +11559,32 @@
   {
    "id": "SC_S/111/423/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}ふざけるなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Don't toy with us!!{w}{c}",
+   "tl": "Don't toy with us!!"
   },
   {
    "id": "SC_S/111/423/1",
    "jp": "【雄慶】{r}拙僧らは美冬殿を{r}助けにここへ来たのだッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We came here{r}to save Mifuyu-dono!{w}{c}",
+   "tl": "We came here / to save Mifuyu-dono!"
   },
   {
    "id": "SC_S/111/423/2",
    "jp": "【雄慶】{r}貴様のような{l}殺戮狂{(}さつりくきょう{)}の相手を{r}している暇はないッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We have no time to deal with a{r}slaughter-crazed madman like you!{w}{c}",
+   "tl": "We have no time to deal / with a slaughter-crazed madman like you!"
   },
   {
    "id": "SC_S/111/423/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}殺戮狂―――？{r}俺様が狂ってるってのか？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Slaughter-crazed—?{r}You sayin' I'm crazy?{w}{c}",
+   "tl": "Slaughter-crazed—? / You sayin' I'm crazy?"
   },
   {
    "id": "SC_S/111/423/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}ははははははッ！！{r}そいつはいいぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Ha ha ha ha ha!!{r}Now that's rich!{w}{c}",
+   "tl": "Ha ha ha ha ha!! / Now that's rich!"
   },
   {
    "id": "SC_S/111/423/5",
@@ -11210,27 +11595,32 @@
   {
    "id": "SC_S/111/423/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}随分、もっともらしい事に聞こえるが、{r}果たしてそいつはどうかな―――？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Sounds awful reasonable,{r}but is that really so—?{w}{c}",
+   "tl": "Sounds awful reasonable, / but is that really so—?"
   },
   {
    "id": "SC_S/111/423/7",
    "jp": "【小鈴】{r}な、何をッ―――、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Wh-What do you—,{w}{c}",
+   "tl": "Wh-What do you—,"
   },
   {
    "id": "SC_S/111/423/8",
    "jp": "【火邑】{r}もっと自分に正直になれよッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Be more honest with yourself!!{w}{c}",
+   "tl": "Be more honest with yourself!!"
   },
   {
    "id": "SC_S/111/423/9",
    "jp": "【火邑】{r}一線を跳び越えて、{r}頭ン中真っ白になって―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Leap across the line,{r}let your head go blank—,{w}{c}",
+   "tl": "Leap across the line, / let your head go blank—,"
   },
   {
    "id": "SC_S/111/423/10",
    "jp": "【火邑】{r}そんな瞬間のために、{r}てめェらも闘ってんじゃねェのか！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}ain't that the moment{r}you all fight for too!?{w}{c}",
+   "tl": "ain't that the moment / you all fight for too!?"
   },
   {
    "id": "SC_S/111/423/11",
@@ -11240,7 +11630,8 @@
   {
    "id": "SC_S/111/424/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだ―――、思い出せ。{r}愛しい戦闘の{l}昂揚{(}こうよう{)}をよ―――！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right—, remember.{r}That sweet rush of battle—!!{w}{c}",
+   "tl": "That's right—, remember. / That sweet rush of battle—!!"
   },
   {
    "id": "SC_S/111/424/1",
@@ -11250,7 +11641,8 @@
   {
    "id": "SC_S/111/425/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/425/1",
@@ -11260,7 +11652,8 @@
   {
    "id": "SC_S/111/426/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/426/1",
@@ -11270,7 +11663,8 @@
   {
    "id": "SC_S/111/427/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ、全くたまらねェぜ。{r}戦闘の{l}昂揚{(}こうよう{)}って奴はよォッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! I just can't get{r}enough. That rush of battle!!{w}{c}",
+   "tl": "That's right! I just can't get enough. / That rush of battle!!"
   },
   {
    "id": "SC_S/111/427/1",
@@ -11280,12 +11674,14 @@
   {
    "id": "SC_S/111/428/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}てめェ―――、その怒りは、{r}戦闘に向けての昂揚じゃねェな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You—, that anger ain't{r}the rush of battle.{w}{c}",
+   "tl": "You—, that anger ain't / the rush of battle."
   },
   {
    "id": "SC_S/111/428/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}てめェは、俺様を{r}そういう目で見やがるかよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You'd look at me{r}with eyes like that!?{w}{c}",
+   "tl": "You'd look at me / with eyes like that!?"
   },
   {
    "id": "SC_S/111/428/2",
@@ -11295,12 +11691,14 @@
   {
    "id": "SC_S/111/429/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}て、てめェ―――、俺様を、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Y-You—, you'd look{r}at me like that,{w}{c}",
+   "tl": "Y-You—, you'd look / at me like that,"
   },
   {
    "id": "SC_S/111/429/1",
    "jp": "【火邑】{r}そういう目で見やがるかよ、{r}{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}with eyes like that,{r}{pm}!?{w}{c}",
+   "tl": "with eyes like that, / {pm}!?"
   },
   {
    "id": "SC_S/111/429/2",
@@ -11310,12 +11708,14 @@
   {
    "id": "SC_S/111/430/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}て、てめェ―――、俺様を、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Y-You—, you'd look{r}at me like that,{w}{c}",
+   "tl": "Y-You—, you'd look / at me like that,"
   },
   {
    "id": "SC_S/111/430/1",
    "jp": "【火邑】{r}そういう目で見やがるかよ、{r}{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}with eyes like that,{r}{pm}!?{w}{c}",
+   "tl": "with eyes like that, / {pm}!?"
   },
   {
    "id": "SC_S/111/430/2",
@@ -11325,7 +11725,8 @@
   {
    "id": "SC_S/111/431/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}てめェ、自分は違うってのかよ！？{r}{pm}ッ―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You sayin' you're different!?{r}{pm}—,{w}{c}",
+   "tl": "You sayin' you're different!? / {pm}—,"
   },
   {
    "id": "SC_S/111/431/1",
@@ -11335,7 +11736,8 @@
   {
    "id": "SC_S/111/432/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}てめェ、自分は違うってのかよ！？{r}{pm}ッ―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You sayin' you're different!?{r}{pm}—,{w}{c}",
+   "tl": "You sayin' you're different!? / {pm}—,"
   },
   {
    "id": "SC_S/111/432/1",
@@ -11345,37 +11747,44 @@
   {
    "id": "SC_S/111/433/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}違う・・・違うわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}No... that's not true.{w}{c}",
+   "tl": "No... that's not true."
   },
   {
    "id": "SC_S/111/433/1",
    "jp": "【火邑】{r}なんだとォ！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What was that!?{w}{c}",
+   "tl": "What was that!?"
   },
   {
    "id": "SC_S/111/433/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}私たちは、決して闘いを{r}楽しんでいる訳じゃない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}We don't fight{r}because we enjoy it.{w}{c}",
+   "tl": "We don't fight / because we enjoy it."
   },
   {
    "id": "SC_S/111/433/3",
    "jp": "【美里】{r}誰かが傷ついて、血を流すのを、{r}見たい人なんているはずない・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}No one could ever want to see{r}someone get hurt and bleed...{w}{c}",
+   "tl": "No one could ever want to see / someone get hurt and bleed..."
   },
   {
    "id": "SC_S/111/433/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}このアマ、知った口をッ。{r}じゃァ訊いてやろうじゃねェか！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}You know-it-all wench.{r}Then let me ask ya!!{w}{c}",
+   "tl": "You know-it-all wench. / Then let me ask ya!!"
   },
   {
    "id": "SC_S/111/433/5",
    "jp": "【火邑】{r}てめェらは、一体ェ、{r}何のために闘ってる！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What the hell{r}are you fightin' for!?{w}{c}",
+   "tl": "What the hell / are you fightin' for!?"
   },
   {
    "id": "SC_S/111/433/6",
    "jp": "【雄慶】{r}この日本の、{r}良き行く末を創るためだ―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}To create a good future{r}for this Japan—{w}{c}",
+   "tl": "To create a good future / for this Japan—"
   },
   {
    "id": "SC_S/111/433/7",
@@ -11386,117 +11795,140 @@
   {
    "id": "SC_S/111/433/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}へッ、こいつはまた{r}大きく出たもんだぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh, now that's{r}a big one.{w}{c}",
+   "tl": "Heh, now that's / a big one."
   },
   {
    "id": "SC_S/111/433/9",
    "jp": "【火邑】{r}できもしねェ事を、{r}でけェ声でいうもんじゃねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Don't go shoutin' about{r}things you can't do.{w}{c}",
+   "tl": "Don't go shoutin' about / things you can't do."
   },
   {
    "id": "SC_S/111/433/10",
    "jp": "【京梧】{r}てめェにどうしてそれが分かる！？{r}どうして、無理だとッ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}How would you know that!?{r}How can you say it's impossible—,{w}{c}",
+   "tl": "How would you know that!? / How can you say it's impossible—,"
   },
   {
    "id": "SC_S/111/433/11",
    "jp": "{mo3}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}俺様自身、この日本を憂いる{r}長州の志士だったからだよッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}'Cause I was a Choshu patriot{r}myself, grievin' for this Japan!!{w}{c}",
+   "tl": "'Cause I was a Choshu patriot myself, / grievin' for this Japan!!"
   },
   {
    "id": "SC_S/111/433/12",
    "jp": "【京梧】{r}な、何だと・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wh-What...{w}{c}",
+   "tl": "Wh-What..."
   },
   {
    "id": "SC_S/111/433/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5067}{mi3}{mu46}【火邑】{r}二年前の禁門の変―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5067}{mi3}{mu46}【Homura】{r}The Kinmon Incident, two years back—{w}{c}",
+   "tl": "The Kinmon Incident, two years back—"
   },
   {
    "id": "SC_S/111/433/14",
    "jp": "【火邑】{r}長州を筆頭とした{l}尊皇攘夷{(}そんのうじょうい{)}派が、{r}{l}薩賊会奸{(}さつぞくかいかん{)}を主張し、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}The Revere-the-Emperor faction, led{r}by Choshu,{w}{c}【Homura】{r}cried \"Satsuma traitors, Aizu{r}villains,\"{w}{c}",
+   "tl": "The Revere-the-Emperor faction, led by Choshu, / cried \"Satsuma traitors, Aizu villains,\""
   },
   {
    "id": "SC_S/111/433/15",
    "jp": "【火邑】{r}帝を薩摩や会津から取り戻そうと、{r}{l}禁裏{(}きんり{)}に押し入って起こった戦だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}stormed the Imperial Palace to take{r}back{w}{c}【Homura】{r}the Emperor from Satsuma and Aizu.{r}That war.{w}{c}",
+   "tl": "stormed the Imperial Palace to take back / the Emperor from Satsuma and Aizu. That war."
   },
   {
    "id": "SC_S/111/433/16",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg6237}【火邑】{r}俺様はそれに、{r}長州志士のひとりとして参戦し、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg6237}【Homura】{r}I fought in it{r}as one of the Choshu patriots,{w}{c}",
+   "tl": "I fought in it / as one of the Choshu patriots,"
   },
   {
    "id": "SC_S/111/433/17",
    "jp": "【火邑】{r}両腕と、多くの仲間を失った・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}and lost both arms{r}and a lot of comrades...{w}{c}",
+   "tl": "and lost both arms / and a lot of comrades..."
   },
   {
    "id": "SC_S/111/433/18",
    "jp": "【火邑】{r}俺様は知った。この濁流のような{r}歴史から見れば、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}And I learned. Next to the muddy{r}torrent of history,{w}{c}",
+   "tl": "And I learned. Next to the muddy / torrent of history,"
   },
   {
    "id": "SC_S/111/433/19",
    "jp": "【火邑】{r}俺様ひとりの存在なんざ、到底{r}一匹の蟻にも満たねェんだとな―――。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}the likes of me don't amount{r}to even a single ant—{w}{c}",
+   "tl": "the likes of me don't amount / to even a single ant—"
   },
   {
    "id": "SC_S/111/433/20",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5032}【火邑】{r}兵隊蟻に、闘う以上の何ができる！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5032}【Homura】{r}What can a soldier ant do but{r}fight!?{w}{c}",
+   "tl": "What can a soldier ant do but fight!?"
   },
   {
    "id": "SC_S/111/433/21",
    "jp": "【火邑】{r}手足をもぎあい、腹を破きあい、{r}死ぬまで噛みつきあって―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Rippin' off each other's legs,{r}tearin'{w}{c}【Homura】{r}bellies open, bitin' till they die—,{w}{c}",
+   "tl": "Rippin' off each other's legs, tearin' / bellies open, bitin' till they die—,"
   },
   {
    "id": "SC_S/111/433/22",
    "jp": "【火邑】{r}しかし、その結果はどうだ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}But what came of it?{w}{c}",
+   "tl": "But what came of it?"
   },
   {
    "id": "SC_S/111/433/23",
    "jp": "【火邑】{r}何も変わりやしねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Nothin' changed.{w}{c}",
+   "tl": "Nothin' changed."
   },
   {
    "id": "SC_S/111/433/24",
    "jp": "【火邑】{r}俺様たち一匹が生きようが死のうが、{r}何もな・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Whether one of us ants lives or{r}dies, nothin' changes...{w}{c}",
+   "tl": "Whether one of us ants lives or dies, / nothin' changes..."
   },
   {
    "id": "SC_S/111/433/25",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef13x+000y+000w+000h+000s3bi3}{bg4448}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}だから俺様は、一度終わったも同然の{r}命を、御屋形様に預けた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef13x+000y+000w+000h+000s3bi3}{bg4448}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}So I handed my life, as good{r}as over already, to our Master.{w}{c}",
+   "tl": "So I handed my life, as good / as over already, to our Master."
   },
   {
    "id": "SC_S/111/433/26",
    "jp": "【火邑】{r}何も変える事のできねェ{r}兵隊蟻にゃ変わりはねェが、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I'm still a soldier ant{r}that can't change a thing,{w}{c}",
+   "tl": "I'm still a soldier ant / that can't change a thing,"
   },
   {
    "id": "SC_S/111/433/27",
    "jp": "【火邑】{r}一番強い兵隊蟻に{r}なってやろうと決めたのさッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}but I decided I'd become{r}the strongest soldier ant there is.{w}{c}",
+   "tl": "but I decided I'd become / the strongest soldier ant there is."
   },
   {
    "id": "SC_S/111/433/28",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}俺様も、てめェらも、{r}所詮は変わりやしねェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Me, you lot, none of us are any{r}different in the end.{w}{c}",
+   "tl": "Me, you lot, / none of us are any different in the end."
   },
   {
    "id": "SC_S/111/433/29",
    "jp": "【火邑】{r}何も変えられねェなら、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}If we can't change a thing,{w}{c}",
+   "tl": "If we can't change a thing,"
   },
   {
    "id": "SC_S/111/433/30",
    "jp": "【火邑】{r}せめて持ち合わせた力で命のやり取りを{r}楽しんでやろうぜ？なァ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}then at least let's enjoy tradin'{r}lives{w}{c}【Homura】{r}with the strength we've got. Eh?{w}{c}",
+   "tl": "then at least let's enjoy tradin' lives / with the strength we've got. Eh?"
   },
   {
    "id": "SC_S/111/433/31",
@@ -11506,22 +11938,26 @@
   {
    "id": "SC_S/111/434/0",
    "jp": "【火邑】{r}そうさ、命にとって大切なのは、{r}それがどういうものかじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That's right, what matters about a{r}life ain't what kind of life it is.{w}{c}",
+   "tl": "That's right, what matters about a life / ain't what kind of life it is."
   },
   {
    "id": "SC_S/111/434/1",
    "jp": "【火邑】{r}どういう風に散るか、だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}It's how it goes out.{w}{c}",
+   "tl": "It's how it goes out."
   },
   {
    "id": "SC_S/111/434/2",
    "jp": "【火邑】{r}火花みてェに輝いて散るか、{r}埃みてェに地に散り落ちるか―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Shine and scatter like sparks,{r}or fall to the ground like dust—,{w}{c}",
+   "tl": "Shine and scatter like sparks, / or fall to the ground like dust—,"
   },
   {
    "id": "SC_S/111/434/3",
    "jp": "【火邑】{r}それが命の価値ってモンだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's what a life's worth.{w}{c}",
+   "tl": "that's what a life's worth."
   },
   {
    "id": "SC_S/111/434/4",
@@ -11531,17 +11967,20 @@
   {
    "id": "SC_S/111/435/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ。命を大切にするなんざ、{r}勿体ねェ事だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! Cherishin' your life{r}is a damn waste.{w}{c}",
+   "tl": "That's right! Cherishin' your life / is a damn waste."
   },
   {
    "id": "SC_S/111/435/1",
    "jp": "【火邑】{r}散るか散らねェかの瀬戸際にこそ、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Right on the edge of goin' out or{r}not,{w}{c}",
+   "tl": "Right on the edge of goin' out or not,"
   },
   {
    "id": "SC_S/111/435/2",
    "jp": "【火邑】{r}命って奴は一番眩しく輝く{r}モンだってのによォ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's when a life shines{r}its brightest!!{w}{c}",
+   "tl": "that's when a life shines / its brightest!!"
   },
   {
    "id": "SC_S/111/435/3",
@@ -11551,22 +11990,26 @@
   {
    "id": "SC_S/111/436/0",
    "jp": "【火邑】{r}そうさ、命にとって大切なのは、{r}それがどういうものかじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}That's right, what matters about a{r}life ain't what kind of life it is.{w}{c}",
+   "tl": "That's right, what matters about a life / ain't what kind of life it is."
   },
   {
    "id": "SC_S/111/436/1",
    "jp": "【火邑】{r}どういう風に散るか、だ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}It's how it goes out.{w}{c}",
+   "tl": "It's how it goes out."
   },
   {
    "id": "SC_S/111/436/2",
    "jp": "【火邑】{r}火花みてェに輝いて散るか、{r}埃みてェに地に散り落ちるか―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Shine and scatter like sparks,{r}or fall to the ground like dust—,{w}{c}",
+   "tl": "Shine and scatter like sparks, / or fall to the ground like dust—,"
   },
   {
    "id": "SC_S/111/436/3",
    "jp": "【火邑】{r}それが命の価値ってモンだぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's what a life's worth.{w}{c}",
+   "tl": "that's what a life's worth."
   },
   {
    "id": "SC_S/111/436/4",
@@ -11576,17 +12019,20 @@
   {
    "id": "SC_S/111/437/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうだッ。命を大切にするなんざ、{r}勿体ねェ事だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}That's right! Cherishin' your life{r}is a damn waste.{w}{c}",
+   "tl": "That's right! Cherishin' your life / is a damn waste."
   },
   {
    "id": "SC_S/111/437/1",
    "jp": "【火邑】{r}散るか散らねェかの瀬戸際にこそ、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Right on the edge of goin' out or{r}not,{w}{c}",
+   "tl": "Right on the edge of goin' out or not,"
   },
   {
    "id": "SC_S/111/437/2",
    "jp": "【火邑】{r}命って奴は一番眩しく輝く{r}モンだってのによォ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}that's when a life shines{r}its brightest!!{w}{c}",
+   "tl": "that's when a life shines / its brightest!!"
   },
   {
    "id": "SC_S/111/437/3",
@@ -11596,17 +12042,20 @@
   {
    "id": "SC_S/111/438/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/438/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/438/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/438/3",
@@ -11616,17 +12065,20 @@
   {
    "id": "SC_S/111/439/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}俺様が可哀相だってのかよ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You sayin' you pity me?{w}{c}",
+   "tl": "You sayin' you pity me?"
   },
   {
    "id": "SC_S/111/439/1",
    "jp": "【火邑】{r}馬鹿が、本当に哀れなのは、{r}てめェのほうさ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Idiot, the one who's really{r}pitiful is you.{w}{c}",
+   "tl": "Idiot, the one who's really / pitiful is you."
   },
   {
    "id": "SC_S/111/439/2",
    "jp": "【火邑】{r}てめェはいかに自分がちっぽけか{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}You don't get how puny{r}you are!!{w}{c}",
+   "tl": "You don't get how puny / you are!!"
   },
   {
    "id": "SC_S/111/439/3",
@@ -11636,17 +12088,20 @@
   {
    "id": "SC_S/111/440/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/440/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/440/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/440/3",
@@ -11656,17 +12111,20 @@
   {
    "id": "SC_S/111/441/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/441/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/441/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/441/3",
@@ -11676,17 +12134,20 @@
   {
    "id": "SC_S/111/442/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}けッ、てめェは自分の位置ってモンが{r}分かっちゃいねェんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Tch, you don't know your place{r}in the world.{w}{c}",
+   "tl": "Tch, you don't know your place / in the world."
   },
   {
    "id": "SC_S/111/442/1",
    "jp": "【火邑】{r}一歩戦場へ踏み出して、{r}それを確かめてみろ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Take one step onto the battlefield{r}and see for yourself.{w}{c}",
+   "tl": "Take one step onto the battlefield / and see for yourself."
   },
   {
    "id": "SC_S/111/442/2",
    "jp": "【火邑】{r}自分がいかにちっぽけか知れば、{r}考えが変わるぜ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Once you see how puny you are,{r}you'll change your tune.{w}{c}",
+   "tl": "Once you see how puny you are, / you'll change your tune."
   },
   {
    "id": "SC_S/111/442/3",
@@ -11696,12 +12157,14 @@
   {
    "id": "SC_S/111/443/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}何も変えられないだなんて、{r}そんな事いわないでッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Please don't say you can't change{r}anything...{w}{c}",
+   "tl": "Please don't say you can't change anything..."
   },
   {
    "id": "SC_S/111/443/1",
    "jp": "【火邑】{r}何ィ―――？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}What—?{w}{c}",
+   "tl": "What—?"
   },
   {
    "id": "SC_S/111/443/2",
@@ -11712,42 +12175,50 @@
   {
    "id": "SC_S/111/443/3",
    "jp": "{mi3}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}思い出して、火邑さんッ。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Remember, Homura-san.{w}{c}",
+   "tl": "Remember, Homura-san."
   },
   {
    "id": "SC_S/111/443/4",
    "jp": "【美里】{r}志士として、この国の行く末を{r}憂いていた頃のあなたを・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Remember who you were when you{r}grieved{w}{c}【Misato】{r}for this country's future as a{r}patriot...{w}{c}",
+   "tl": "Remember who you were when you grieved / for this country's future as a patriot..."
   },
   {
    "id": "SC_S/111/443/5",
    "jp": "【美里】{r}あなたは忘れているだけなのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}You've only forgotten.{w}{c}",
+   "tl": "You've only forgotten."
   },
   {
    "id": "SC_S/111/443/6",
    "jp": "【美里】{r}あなたが、一体何のために{r}闘っていたのかを・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What it was you were{r}fighting for...{w}{c}",
+   "tl": "What it was you were / fighting for..."
   },
   {
    "id": "SC_S/111/443/7",
    "jp": "【火邑】{r}思い出せ？そうしてどうなる？{r}俺様は俺様だ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Remember? And then what?{r}I am who I am!!{w}{c}",
+   "tl": "Remember? And then what? / I am who I am!!"
   },
   {
    "id": "SC_S/111/443/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}ええ、そうよ。{r}あなたはあなただわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Yes, that's right.{r}You are who you are.{w}{c}",
+   "tl": "Yes, that's right. / You are who you are."
   },
   {
    "id": "SC_S/111/443/9",
    "jp": "【美里】{r}あなたが、あなたである以上は、{r}まだ遅くはないの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}As long as you are still you,{r}it isn't too late.{w}{c}",
+   "tl": "As long as you are still you, / it isn't too late."
   },
   {
    "id": "SC_S/111/443/10",
    "jp": "【美里】{r}そうでしょ、{pr02}！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't that right, {pr02}!?{w}{c}",
+   "tl": "Isn't that right, {pr02}!?"
   },
   {
    "id": "SC_S/111/443/11",
@@ -11757,17 +12228,20 @@
   {
    "id": "SC_S/111/444/0",
    "jp": "【美里】{r}{pr02}のいう通りよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's just as {pr02} says...{w}{c}",
+   "tl": "It's just as {pr02} says..."
   },
   {
    "id": "SC_S/111/444/1",
    "jp": "【美里】{r}人を、国を愛する心―――、{r}例え奥深くに眠っているとしても、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}A heart that loves people and its{r}country—,{w}{c}【Misato】{r}even if it sleeps deep inside,{w}{c}",
+   "tl": "A heart that loves people and its country—, / even if it sleeps deep inside,"
   },
   {
    "id": "SC_S/111/444/2",
    "jp": "【美里】{r}それがそう簡単に{r}消えるはずがないものッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}it can't just disappear{r}so easily!!{w}{c}",
+   "tl": "it can't just disappear / so easily!!"
   },
   {
    "id": "SC_S/111/444/3",
@@ -11777,17 +12251,20 @@
   {
    "id": "SC_S/111/445/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/445/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/445/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/445/3",
@@ -11797,17 +12274,20 @@
   {
    "id": "SC_S/111/446/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/446/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/446/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/446/3",
@@ -11817,17 +12297,20 @@
   {
    "id": "SC_S/111/447/0",
    "jp": "【美里】{r}ええ、仲間を失った苦しみや、{r}傷の痛みに負けなければ―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes, if you don't give in to the{r}pain of losing{w}{c}【Misato】{r}your comrades, or the pain of your{r}wounds—,{w}{c}",
+   "tl": "Yes, if you don't give in to the pain of losing / your comrades, or the pain of your wounds—,"
   },
   {
    "id": "SC_S/111/447/1",
    "jp": "【美里】{r}人や国を愛する心を呼び覚ませるなら、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}if you can reawaken the heart{r}that loves people and country,{w}{c}",
+   "tl": "if you can reawaken the heart / that loves people and country,"
   },
   {
    "id": "SC_S/111/447/2",
    "jp": "【美里】{r}あなたはまだ立派な志士に{r}戻れるはずよッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}you can surely become{r}a fine patriot again!{w}{c}",
+   "tl": "you can surely become / a fine patriot again!"
   },
   {
    "id": "SC_S/111/447/3",
@@ -11837,17 +12320,20 @@
   {
    "id": "SC_S/111/448/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/448/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/448/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/448/3",
@@ -11857,17 +12343,20 @@
   {
    "id": "SC_S/111/449/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/449/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/449/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/449/3",
@@ -11877,17 +12366,20 @@
   {
    "id": "SC_S/111/450/0",
    "jp": "【美里】{r}そんな事はないわッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's not true!{w}{c}",
+   "tl": "That's not true!"
   },
   {
    "id": "SC_S/111/450/1",
    "jp": "【美里】{r}この世に生まれてきた以上は、{r}無駄な魂など―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Anyone born into this world{r}has no wasted soul—{w}{c}",
+   "tl": "Anyone born into this world / has no wasted soul—"
   },
   {
    "id": "SC_S/111/450/2",
    "jp": "【美里】{r}何も変える事のできない魂など、{r}ある訳がないものッ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no such thing as a soul{r}that can't change anything!{w}{c}",
+   "tl": "there's no such thing as a soul / that can't change anything!"
   },
   {
    "id": "SC_S/111/450/3",
@@ -11897,17 +12389,20 @@
   {
    "id": "SC_S/111/451/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}これは考える事ではないわ。{r}感じる事よ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}This isn't something to think about.{r}It's something to feel...{w}{c}",
+   "tl": "This isn't something to think about. / It's something to feel..."
   },
   {
    "id": "SC_S/111/451/1",
    "jp": "【美里】{r}心の奥底に眠っている{r}人や国への愛というものを、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The love for people and country{r}sleeping deep in your heart,{w}{c}",
+   "tl": "The love for people and country / sleeping deep in your heart,"
   },
   {
    "id": "SC_S/111/451/2",
    "jp": "【美里】{r}もう一度感じようとするの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}try to feel it once more...{w}{c}",
+   "tl": "try to feel it once more..."
   },
   {
    "id": "SC_S/111/451/3",
@@ -11917,17 +12412,20 @@
   {
    "id": "SC_S/111/452/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}これは考える事ではないわ。{r}感じる事よ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}This isn't something to think about.{r}It's something to feel...{w}{c}",
+   "tl": "This isn't something to think about. / It's something to feel..."
   },
   {
    "id": "SC_S/111/452/1",
    "jp": "【美里】{r}心の奥底に眠っている{r}人や国への愛というものを、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}The love for people and country{r}sleeping deep in your heart,{w}{c}",
+   "tl": "The love for people and country / sleeping deep in your heart,"
   },
   {
    "id": "SC_S/111/452/2",
    "jp": "【美里】{r}もう一度感じようとするの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}try to feel it once more...{w}{c}",
+   "tl": "try to feel it once more..."
   },
   {
    "id": "SC_S/111/452/3",
@@ -11937,7 +12435,8 @@
   {
    "id": "SC_S/111/453/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}俺様が―――この世を変える、{r}志士・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Me—a patriot who{r}changes the world...{w}{c}",
+   "tl": "Me—a patriot who / changes the world..."
   },
   {
    "id": "SC_S/111/453/1",
@@ -11948,7 +12447,8 @@
   {
    "id": "SC_S/111/453/2",
    "jp": "【雄慶】{r}火邑。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Homura.{w}{c}",
+   "tl": "Homura."
   },
   {
    "id": "SC_S/111/453/3",
@@ -11959,77 +12459,92 @@
   {
    "id": "SC_S/111/453/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}まだ、戻れるっていうのか・・・。{r}あの日の俺様に・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}You sayin' I can still go back...?{r}To who I was that day...?{w}{c}",
+   "tl": "You sayin' I can still go back...? / To who I was that day...?"
   },
   {
    "id": "SC_S/111/453/5",
    "jp": "【火邑】{r}もう一度、あの熱い魂を宿した{r}志士の群れに・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Back among those patriots with{r}souls burnin' hot, once more...?{w}{c}",
+   "tl": "Back among those patriots with / souls burnin' hot, once more...?"
   },
   {
    "id": "SC_S/111/453/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}ええ、戻れるわ。{r}今からでも―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Yes, you can.{r}Even now—,{w}{c}",
+   "tl": "Yes, you can. / Even now—,"
   },
   {
    "id": "SC_S/111/453/7",
    "jp": "{mo3}{xa02846}【火邑】{r}うお―――ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}{xa02846}【Homura】{r}Whoa—!?{w}{c}",
+   "tl": "Whoa—!?"
   },
   {
    "id": "SC_S/111/453/8",
    "jp": "{ef13x+000y+000w+000h+000s3co3}【美里】{r}・・・・・・！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3co3}【Misato】{r}......!?{w}{c}",
+   "tl": "......!?"
   },
   {
    "id": "SC_S/111/453/9",
    "jp": "{sbr0}{se79}{sbr2}{se207}{sbr3}{se62}{sbi0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}ぐううッ！？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se79}{sbr2}{se207}{sbr3}{se62}{sbi0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}Gnnngh!?{w}{c}",
+   "tl": "Gnnngh!?"
   },
   {
    "id": "SC_S/111/453/10",
    "jp": "{esc114}{w96}{escstop}【火邑】{r}な・・・何なんだ、{r}こ、コイツは・・・！？{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}【Homura】{r}Wh... What the hell{r}i-is this...!?{w}{c}",
+   "tl": "Wh... What the hell / i-is this...!?"
   },
   {
    "id": "SC_S/111/453/11",
    "jp": "{esc114}{w96}{escstop}{xa30443}【火邑】{r}あ・・・頭がいてェェ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}{xa30443}【Homura】{r}M... My head's killin' me...{w}{c}",
+   "tl": "M... My head's killin' me..."
   },
   {
    "id": "SC_S/111/453/12",
    "jp": "【雄慶】{r}いかんッ、まさかあれはッ―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}No, could that be—{w}{c}",
+   "tl": "No, could that be—"
   },
   {
    "id": "SC_S/111/453/13",
    "jp": "{esc114}{w96}{escstop}【火邑】{r}ほ・・・ほら見ろよ―――、{r}や、やっぱり無理なんだ・・・。{w}{c}",
-   "en": ""
+   "en": "{esc114}{w96}{escstop}【Homura】{r}S... See—,{r}I-It really is impossible...{w}{c}",
+   "tl": "S... See—, / I-It really is impossible..."
   },
   {
    "id": "SC_S/111/453/14",
    "jp": "【火邑】{r}俺様なんぞ・・・、{r}やっぱり、こんなもんなのさ―――。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Someone like me...,{r}this is all I'll ever be—{w}{c}",
+   "tl": "Someone like me..., / this is all I'll ever be—"
   },
   {
    "id": "SC_S/111/453/15",
    "jp": "【京梧】{r}火邑ッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Homura—!!{w}{c}",
+   "tl": "Homura—!!"
   },
   {
    "id": "SC_S/111/453/16",
    "jp": "{sbo3}{bk1}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}【火邑】{r}ぐォォォォッ―――！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk1}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}【Homura】{r}Grooooaah—!!{w}{c}",
+   "tl": "Grooooaah—!!"
   },
   {
    "id": "SC_S/111/453/17",
    "jp": "{sbr1}{se214}{fq}{esc116}{ef01x+000y+000w+000h-224s3bi3}{bg2006}{escf1}{w224}{escf1}{ef08x+000y+000w+000h+448s1bn}{w120}{sbo3}{bk1}{ef01x+000y+000w+000h+000s0bo0}{escf1}{w64}{escstop}{sbr1}{se209}{sbr2}{se207}{fq}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3ci3}{ch02801}{w10}{esc122}{w143}{ef01x+000y+000w+000h-224s3bi3}{bg2012}{ef01x+000y+000w+000h+000s0co3}{escf1}{w30}{xa05146}{sbo3}{bk2}{w60}{ef08x+000y+000w+000h+156s3bn}{w90}{sbo3}{bk1}{w150}{escstop}{fs}【京梧】{r}火邑ッ！！{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se214}{fq}{esc116}{ef01x+000y+000w+000h-224s3bi3}{bg2006}{escf1}{w224}{escf1}{ef08x+000y+000w+000h+448s1bn}{w120}{sbo3}{bk1}{ef01x+000y+000w+000h+000s0bo0}{escf1}{w64}{escstop}{sbr1}{se209}{sbr2}{se207}{fq}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3ci3}{ch02801}{w10}{esc122}{w143}{ef01x+000y+000w+000h-224s3bi3}{bg2012}{ef01x+000y+000w+000h+000s0co3}{escf1}{w30}{xa05146}{sbo3}{bk2}{w60}{ef08x+000y+000w+000h+156s3bn}{w90}{sbo3}{bk1}{w150}{escstop}{fs}【Kyogo】{r}Homura!!{w}{c}",
+   "tl": "Homura!!"
   },
   {
    "id": "SC_S/111/453/18",
    "jp": "【美里】{r}火邑さんッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Homura-san!!{w}{c}",
+   "tl": "Homura-san!!"
   },
   {
    "id": "SC_S/111/453/19",
@@ -12039,17 +12554,20 @@
   {
    "id": "SC_S/111/454/0",
    "jp": "【火邑】{r}最初に会った時から、{r}俺様にゃ分かってたんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}From the first time I met you,{r}I knew.{w}{c}",
+   "tl": "From the first time I met you, / I knew."
   },
   {
    "id": "SC_S/111/454/1",
    "jp": "【火邑】{r}お前は俺様と同じ―――、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}You're the same as me—,{w}{c}",
+   "tl": "You're the same as me—,"
   },
   {
    "id": "SC_S/111/454/2",
    "jp": "【火邑】{r}闘うために生まれてきた{r}ケダモノなんだってなァ！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}a beast born to fight!!{w}{c}",
+   "tl": "a beast born to fight!!"
   },
   {
    "id": "SC_S/111/454/3",
@@ -12060,17 +12578,20 @@
   {
    "id": "SC_S/111/454/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}さァ、遠慮はいらねェ。{r}目一杯、楽しもうじゃねェかよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Come on, don't hold back.{r}Let's have all the fun we can!!{w}{c}",
+   "tl": "Come on, don't hold back. / Let's have all the fun we can!!"
   },
   {
    "id": "SC_S/111/454/5",
    "jp": "【雄慶】{r}{pr03}を孤立させるなッ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Don't leave {pr03} on their{r}own!{w}{c}",
+   "tl": "Don't leave {pr03} on their own!"
   },
   {
    "id": "SC_S/111/454/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}あァ、分かってる！！{r}行くぜッ―――！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Yeah, I know!!{r}Here we go—!!{w}{c}",
+   "tl": "Yeah, I know!! / Here we go—!!"
   },
   {
    "id": "SC_S/111/454/7",

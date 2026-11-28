@@ -581,4 +581,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 太い女の声 | Husky Woman's Voice |
 | 威勢のいい女の声 | Brash Woman's Voice |
 | 老女 | Old Woman |
+| 男の声・壱 | Man's Voice 1 |
+| 男の声・弐 | Man's Voice 2 |
+| 道着姿の男・壱 | Man in Training Garb 1 |
+| 道着姿の男・弐 | Man in Training Garb 2 |
+| 臥龍館門下生たち | Garyukan Disciples |
 
