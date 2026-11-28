@@ -447,4 +447,14 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 岩の様な体躯の男 | Man Built Like a Boulder |
 | 芹沢　鴨 | Kamo Serizawa |
 | 日本刀を背負った男 | Man with a Sword on His Back |
+| {l}恰幅{(}かっぷく{)}のいい男 | Portly Man |
+| 商人 | Merchant |
+| 恰幅のいい男 | Portly Man |
+| 謎の影の声 | Mysterious Shadow's Voice |
+| 紅い忍び装束の男 | Man in Red Ninja Garb |
+| 黒い忍び装束の男 | Man in Black Ninja Garb |
+| 桃色の忍び装束の女 | Woman in Pink Ninja Garb |
+| {l}威勢{(}いせい{)}のいい女の声 | Brash Woman's Voice |
+| 野太い男の声 | Deep Male Voice |
+| 元気な少女の声 | Cheerful Girl's Voice |
 
