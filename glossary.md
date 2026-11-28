@@ -590,4 +590,14 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 天海 | Tenkai |
 | ピュセル | Pucelle |
 | 不気味な声 | Eerie Voice |
+| 火附盗賊改長官 | Arson and Theft Patrol Chief |
+| 美里の声 | Misato's Voice |
+| 火盗改同心 | Arson and Theft Patrol Constable |
+| 岡っ引 | Okappiki |
+| 威圧的な男の声 | Imposing Man's Voice |
+| {l}牢番{(}ろうばん{)} | Jailer |
+| 牢番 | Jailer |
+| 甲高い声 | Shrill Voice |
+| 番衆たち | Guards |
+| 御厨たち | Mikuriya and the Others |
 
