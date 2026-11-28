@@ -2,11 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ao: b191-b198 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183 done, 191
-  part). Progress: `python -X utf8 tools/batches.py progress` (~39.2k / 109.9k units, 0 problems).
-- **Next (session ap):** b199-b200 are split and unstarted (rest of SC_S/191: shogunate ship hold, the tengu crows
-  on the Kyoto pass); then `split --only SC_S/192/`, 193, 201 ... (`ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session ap: b199-b207 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193
+  done). Progress: `python -X utf8 tools/batches.py progress` (~40.5k / 109.9k units, 0 problems).
+- **Next (session aq):** `split --only SC_S/201/`, then 202, 203, 211 ... (`ls script/scenes/SC_S`).
+  Session ap story (Kido route, Kyoto): SC_S/191 end: Fufusai in the ship's hold (Grinning Man plate; "my Oni friends",
+  "The sword is the man..." quote, Japan as an innocent maiden in the cradle of seclusion, a new age, "Good-bye" quoted),
+  the cargo = living armor. SC_S/192: Kudo spares the Crow Tengu (鴉天狗/烏天狗, plates Crow Tengu 1/2, Crow Tengu);
+  Soha Mibu (Man with a Sword on His Back) deserted the Shinsengumi, Muramasa (Kudo's lecture: Kuwana in Ise, Myoho /
+  Senzu / Seishu Muramasa, curses the Tokugawa); Montenmaru at the Ikedaya Inn (Kansai, "lass", "pal", calls
+  Kazamatsuri "little monkey", knows Taro-bo); Kamo Serizawa's ghost (鴨 = "Kamo? You mean, like, a duck?"; ghost speech
+  in katakana -> Title Case Words), Voice from Deep Below; Mibu has the "Soulless Affliction" (無魂症, NEW TERM); Misato
+  heals a Ronin-Like Man in Kawaramachi, Tenkai spots the Bodhisattva Eye; Okita (Cool-Looking Man's Voice) at the Gion
+  road. SC_S/193: Kudo spares the sick Okita; Mibu joins ("a new age ... its foundation"); Montenmaru (with Courtesan
+  1/2) joins. Captions: "Ikedaya Inn—4 p.m./11 p.m.", "Before the Ikedaya Inn", "Ikedaya Inn—Inside", "Sanjo
+  Bridge(—1 a.m.)", "Streets of Kyoto—4 p.m.", "Mibu Temple—4 p.m.", "Kawaramachi—6 p.m." (Street did not fit 24).
   Session ao story: SC_S/182: Kudo/hero sneak the children into Kodenmacho Jailhouse (Blacksmith plate, "Pa"), Ran'o
   wants the blacksmith's dying grudge as a "pawn", Kozunu rebukes him ("the Ran'o before you"), Nagare (the Antique
   Shop Owner in disguise, ex-Hisui) offers to be the decoy; Kikyo's revenge with Oyo's shamisen; Kozukappara: Great
