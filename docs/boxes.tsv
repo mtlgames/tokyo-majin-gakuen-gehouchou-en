@@ -1,6 +1,4 @@
 # group	wrap	line_max	shot	note  (docs/re/font.md; text export: python -X utf8 tools/groups.py)
-advsys.4	none	4		UNMEASURED: JP max 4 cells
-advsys.misc	none	18		UNMEASURED: JP max 18 cells
 battle.mscd	none	40	docs/boxes/battle_unit.png	MSCD, in place: each English string <= its own JP bytes = the JP's pixel width. Seen: terrain name bottom-right (#42045 地べた, full width), unit panel name top-right (4 letters drawn). Names + "(reading)" lines of enemy/skill panels not seen yet
 caption	none	24	docs/boxes/caption.png	VERTICAL at the top-right, one digraph cell (2 letters) per 16 px row: ruler (--qa SC_I/1610/0/0, i1610 f3900) shows 12 full rows above the dialogue wait cursor, row 13 under it, row 14 cut at the screen bottom; 24 letters, = JP max (12 kanji). English reads "Na/ch/i" vertically: consider horizontal captions (engine) before phase 6
 comp.14	none	14		UNMEASURED: JP max 14 cells
@@ -24,7 +22,7 @@ ov_dtl.exe	none	24	docs/boxes/shop_buy_items.png	EXE, in place (<= each JP's own
 ov_mem.exe	none	54	docs/boxes/file_card.png	@130 古い / @138 データ / @140 異常 are copied (OV_MEM +868/+880/+914) into the file record's surname (+0xC) / given name (+0x18) when a slot holds a bad or foreign file: they draw in the player-name column of the load/save file card (vertical, right column under the episode title; shot = load_menu circle, f6200, name #0 + 緋勇龍斗). In place, <= own JP bytes, so 2+3 digraph cells ("Old" / "Data", "Bad"). @58 is the memory card title (BIOS card manager, never drawn by the game): keep it full-width SJIS, <= 64 bytes, digits written by the game at fixed offsets
 ov_op.exe	none	8	docs/boxes/title_menu.png	title menu (#19854 / #19855, full 8-letter fills, cold boot f3300): free text left and right of the logo with room to spare; the 3 peripheral tty strings are noise
 ov_slg.exe	none	26	docs/boxes/battle_move.png	battle prompt box (b000 move prompt #54522/#54521, full fills): auto-sized and centred on the string, so each string's own byte width is its budget
-ov_talk.exe	none	8		UNMEASURED: JP max 8 cells
+ov_talk.exe	none	8	docs/boxes/town_plates.png	Town (mode 4) sign name plates: up to 6 per sign, fixed 48 px white plates = 6 letters (marker #06082 fills one exactly). OV_TALK 0x800EE0B4 draws the sign's slot ids (table *(0x800EE970+0x14) + (ep-1)*0x1B0 + page*0x90 + sign*8, 0xFF = none) that pass flag 100+id (EXE 0x8004599C); shot = town state + full-party flags + slot poke (session q). Names are 6-byte fields, in place. 切り替え (8, page flip, ep 27+) in place
 plan_dat.24	none	24		UNMEASURED: JP max 24 cells
 plan_dat.misc	none	44		UNMEASURED: JP max 44 cells
 quote.36	none	36		UNMEASURED: JP max 36 cells

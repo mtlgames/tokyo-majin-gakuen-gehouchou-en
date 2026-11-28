@@ -44,6 +44,10 @@ DEAD = {"scroll", "scene_list"}
 DEAD_FILES = {"DATY/FIVE_BG/WIN_WORD.MFP", "DATY/FONT/SKILL/Y_WAZA.MFP", "DATY/FONT/Y_WAZA.MFP", "DATY/SHOP/COMPOSE.MFP",
               "DATY/SHOP/EQUIP.MFP", "DATY/SHOP/E_ALL.MTP", "DAT/ITEM/E_ALL.MTP", "DATY/SHOP/SHOP_OT.MFP",
               "DATY/SHOP/Y_HEN.MFP"}
+# decision D15: lookup keys, never drawn. ADVSYS.MFP entry 0 = speaker-tag table (name NUL id): OV_ADV 0x800F9FD4 cuts
+# the page's 【name】 and strcmps it against each name to set the speaker id (+0x185E). Phase 7 rebuilds it from the
+# English tags (docs/re/text.md §Speaker table), so it has no box of its own.
+KEY_FILES = {"DATS/ADV/ADVSYS.MFP"}
 # shikigami records: the all-hiragana 28-byte field is the name's furigana bar (式神羅写, docs/boxes/siki_record.png)
 RUBY_FILES = ("DATY/SHOP/SIKI.MTP", "DATY/COMP/OMIT_SK.MTP", "DATY/FIVE_BG/HEN_DAT.MFP")
 HIRAGANA = re.compile(r"^[ぁ-ゖー゛゜]+$")
@@ -92,7 +96,7 @@ def rows():
                 if group in DEAD:
                     continue
                 out.append((e["id"] + (f"#{k}" if k else ""), group, jp, e["en"]))
-    data = [e for d in load_docs("data/*.json") if not set(d["files"]) <= DEAD_FILES
+    data = [e for d in load_docs("data/*.json") if not set(d["files"]) <= DEAD_FILES | KEY_FILES
             for e in d["entries"] if e["kind"] != "noise" and not picker(e["id"])]
     width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
     for e in data:

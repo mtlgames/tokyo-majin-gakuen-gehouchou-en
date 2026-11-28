@@ -78,6 +78,15 @@ Readings (furigana line shown in detail views) are separate fields: in English t
 
 Each family has its own glyph subset (`DAT/FONT/ALL_ITEM.FPK`, `DATY/FONT/*.FPK`, `*.RPK`) to regenerate.
 
+### Speaker table (verified 2026-11-28, D15)
+
+`DATS/ADV/ADVSYS.MFP` entry 0: header (u16 count?, then u32 offsets), a u32 length list from 0x78 (name + NUL + id,
+rounded to 2), records from 0x1D4: SJIS name, NUL, u8 character id, padding (`京梧\0\x01\0`). Never drawn: OV_ADV
+0x800F9F70.. scans the page text up to `】` (81 7A), then 0x800FA020.. strcmps (0x800D0970) the cut name against
+each record (count 0x80031ED0, nth 0x80031FBC) and stores the id byte after the match at +0x185E (speaker id). 83
+names = speaker tags (some only in tags of one bank). **Phase 7:** rebuild the table (lengths + records) with each
+JP tag's English, so `【Kyogo】` still finds id 1; a tag missing from the table loses its speaker id.
+
 ## MSCD bytecode (battle maps, tutorials, title cards; guess from reading, `docs/re/formats.md`)
 
 `DAT/MAP/BATTLE.MFP` (502 entries: map captions `【場所】甲州街道【勝利条件】全ての敵を倒せ！`), `DAT/MAP/REI_ENEM.MFP`
