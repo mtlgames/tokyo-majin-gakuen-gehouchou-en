@@ -588,4 +588,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 臥龍館門下生たち | Garyukan Disciples |
 | 紅蓮の髪の男 | Crimson-Haired Man |
 | 天海 | Tenkai |
+| ピュセル | Pucelle |
+| 不気味な声 | Eerie Voice |
 
