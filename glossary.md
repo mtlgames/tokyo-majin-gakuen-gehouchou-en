@@ -179,6 +179,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 薩摩 / 長州 | Satsuma / Choshu | | 長州征伐 -> the Choshu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
 | 米国 / アメリカ | America / US | | "US" in 米国東インド艦隊 -> US East India Squadron | |
 | 両国 | Ryogoku | | by the Okawa (大川); 両国花火 -> the Ryogoku fireworks; caption "Along the Okawa—6 p.m." (SC_S/71) | |
+| 蛤御門 | Hamaguri Gate | | Homura's Choshu past (SC_S/232); 御所 -> the palace, 朝敵 -> Enemies of the Court; 桂 / 久坂 -> Katsura / Kusaka | |
+| 桑名 | Kuwana | | | |
+| 鈴ヶ森 | Suzugamori | | execution ground on the Tokaido (caption "Suzugamori—7 p.m."); 首洗いの井戸 -> Head-Washing Well | |
+| 品川宿 | Shinagawa | | "Shinagawa Station" in dialogue (SC_S/232); caption "Shinagawa Outskirts" | |
 | 本所 | Honjo | | 本所七不思議 -> the Seven Wonders of Honjo (SC_S/71/308: Leave-It-Behind Canal, One-Sided Reeds, Tanuki Music, the foot that asks to be washed, Following Clappers 送り拍子木, Unquenchable Lantern, Following Lantern); 本所三笠町 -> Honjo Mikasa-cho | |
 
 ## Items / skills / terms
@@ -244,6 +248,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 鍵屋 | Kagiya | | Edo fireworks house ("the Kagiya"; cry "Kagiya!") | |
 | 玉手箱 | treasure box | | Shido's "treasure box for when you're in trouble" (holds Takeru's costume) | |
 | 鼠小僧 | Nezumi Kozo | | 鼠小僧次郎吉 -> Nezumi Kozo Jirokichi, the famous thief | |
+| 依代 | vessel | | Tenkai's spirit is to be brought down into a "vessel" that is a "person"; 器 -> "receptacle" (not a check term: 器 is in 武器 etc.) | |
+| 縮地の法 | Earth-Shrinking Art | | "a twisted form of the Earth-Shrinking Art" (SC_S/232) | |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
 ## Speakers
@@ -795,4 +801,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 銃兵たち | Riflemen |
 | クリスの声 | Chris's Voice |
 | ヴラドの声 | Vlad's Voice |
+| 鈴ヶ森の大怨霊 | Great Vengeful Spirit |
+| 柔和な老人 | Gentle Old Man |
 
