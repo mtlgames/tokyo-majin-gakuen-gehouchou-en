@@ -699,4 +699,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 侍・参 | Samurai 3 |
 | 怪しい笑い声 | Eerie Laughter |
 | 蛇柄目玉男 | Snakeskin Eyeball Man |
+| 見世物小屋の親父の声 | Freak Show Owner's Voice |
+| 派手な羽織の侍 | Samurai in a Flashy Haori |
+| 侍たち | Samurai |
+| 茶屋の主人 | Teahouse Proprietor |
+| 花魁 | Oiran |
+| 遊女 | Courtesan |
+| 隻腕の男 | One-Armed Man |
 
