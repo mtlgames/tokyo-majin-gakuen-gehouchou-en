@@ -844,4 +844,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 妙齢の女 | Comely Woman |
 | 女性の声 | Woman's Voice |
 | 宮本　武蔵 | Musashi Miyamoto |
+| 浪人風の男 | Ronin-Looking Man |
+| 番衆 | Guardsman |
+| 浪人の声 | Ronin's Voice |
+| 番衆の声 | Guardsman's Voice |
+| 大柄な番衆 | Burly Guardsman |
 
