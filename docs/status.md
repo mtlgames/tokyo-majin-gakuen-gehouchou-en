@@ -18,8 +18,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
     0x8009591C (also 0x80097534) <- 0x8004BB18 / 0x8004BB58 (state byte `*(0x800E3C88)+0xA985` == 2) <- OV_DTL
     sub-screen table 0x800D4F08 entries 1 and 6, and 0x800A20C0 <- OV 0x80104FB4 <- entry 2. Poking
     `3A8C=1, 3A8D=1/2/6` from the town runs those handlers but the town view stays (they need arguments); none of
-    these run on the hub / 予定入力 states, nor after circle (実行) on 予定入力. Next: find who writes 3A8D=1/2/6
-    (`ramgrep.py` for `0x3a8d(`) and its arguments, or a schedule with an activity set (tiles are empty on ep01).
+    these run on the hub / 予定入力 states, nor after circle (実行) on 予定入力. EXE writers of 3A8D:
+    0x8002D278 (= 6), 0x80045028 (= byte +0x130 of a struct), 0x8004528C (= +0x122), 0x800452BC (5), 0x8004538C (7):
+    next exec-watch those (`watch_exec.lua`) on scene / town / 予定入力 runs, or set an activity on a schedule tile.
   - New probes: `tools/lua/watch_read.lua` (LO/HI read watch), `tools/lua/watch_exec.lua` (EXECS first hits).
 - **Session 2026-11-28 p (shots `work/qa/{hp2,hp3,ss1}`):**
   - **Party join found:** unit i (32 units, RAM *0x800E3C88 + i*0x54C, +0x40 = available) joins when story flag
