@@ -218,4 +218,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 他の客 | Other Customers |
 | 浪人・参 | Ronin 3 |
 | 浪人たち | Ronin |
+| 若い僧侶 | Young Monk |
 

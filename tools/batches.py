@@ -113,7 +113,8 @@ def units():
             if p["cap"] and p["cap"][2].strip():
                 out.append(dict(id=e["id"] + "#cap", kind="caption", group="caption", speaker="",
                                 view=p["cap"][2], limit=f"{CAPTION_MAX}", path=path, eid=e["id"], field="tl_cap"))
-            if p["view"].strip(" /"):
+            # D12: `scroll` pages (province list, epilogue copy) are dead copies that stay Japanese
+            if p["view"].strip(" /") and "scroll" not in {g for g, _ in groups.scene_rows(e)}:
                 out.append(dict(id=e["id"], kind="dlg" if p["speaker"] else "narr", group="dialogue",
                                 speaker=p["speaker"], view=p["view"], limit=f"{LINE}x{LINES}", path=path,
                                 eid=e["id"], field="tl"))

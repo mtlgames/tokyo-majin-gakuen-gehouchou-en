@@ -2819,42 +2819,50 @@
   {
    "id": "SC_S/11/100/3",
    "jp": "【京梧】{r}それじゃ、勘定、ここに置いとくぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well then, I'll leave the bill here.{w}{c}",
+   "tl": "Well then, I'll leave the bill here."
   },
   {
    "id": "SC_S/11/100/4",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あんたも、また{l}縁{(}えん{)}があったら{r}会おうぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}If fate brings us together again,{r}let's meet up, pal.{w}{c}",
+   "tl": "If fate brings us together again, / let's meet up, pal."
   },
   {
    "id": "SC_S/11/100/5",
    "jp": "{xa30002}【京梧】{r}じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30002}【Kyogo】{r}See ya.{w}{c}",
+   "tl": "See ya."
   },
   {
    "id": "SC_S/11/100/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【店の親父】{r}やれやれ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Shop Owner】{r}Good grief...{w}{c}",
+   "tl": "Good grief..."
   },
   {
    "id": "SC_S/11/100/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【店の親父】{r}{l}威勢{(}いせい{)}がいいってんだか、{r}{l}無鉄砲{(}むてっぽう{)}ってんだか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch08400}【Shop Owner】{r}Can't tell if he's full of spirit{r}or just plain reckless, I say.{w}{c}",
+   "tl": "Can't tell if he's full of spirit / or just plain reckless, I say."
   },
   {
    "id": "SC_S/11/100/8",
    "jp": "【店の親父】{r}今の時代、ああいうのから、{r}死んでくんだ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}These days, it's his kind{r}that die first.{w}{c}",
+   "tl": "These days, it's his kind / that die first."
   },
   {
    "id": "SC_S/11/100/9",
    "jp": "【店の親父】{r}あんたも、{l}あ{(}・{)}{l}あ{(}・{)}は、{r}なりなさんなよ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}Don't you go turning out like him,{r}now.{w}{c}",
+   "tl": "Don't you go turning out like him, / now."
   },
   {
    "id": "SC_S/11/100/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【店の親父】{r}おら、お花ッ。{r}仕事に戻んぞ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Shop Owner】{r}Hey, Ohana!{r}Back to work.{w}{c}",
+   "tl": "Hey, Ohana! / Back to work."
   },
   {
    "id": "SC_S/11/100/11",
@@ -2865,22 +2873,26 @@
   {
    "id": "SC_S/11/100/12",
    "jp": "{w30}【美里】{r}{pm}さん。{w}{c}",
-   "en": ""
+   "en": "{w30}【Misato】{r}{pm}-san.{w}{c}",
+   "tl": "{pm}-san."
   },
   {
    "id": "SC_S/11/100/13",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}{xa30018}【美里】{r}ごめんなさい。{r}待たせてしまって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}{xa30018}【Misato】{r}I'm sorry.{r}I kept you waiting.{w}{c}",
+   "tl": "I'm sorry. / I kept you waiting."
   },
   {
    "id": "SC_S/11/100/14",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00206}【美里】{r}あそこの女の人が、気分がすぐれない{r}みたいだったので、診てあげてて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00206}【Misato】{r}The woman over there seemed to be{r}feeling unwell, so I was looking{w}{c}【Misato】{r}after her.{w}{c}",
+   "tl": "The woman over there seemed to be feeling unwell, so I was looking after her."
   },
   {
    "id": "SC_S/11/100/15",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【美里】{r}それじゃ、行きましょうか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【Misato】{r}Well then, shall we go?{w}{c}",
+   "tl": "Well then, shall we go?"
   },
   {
    "id": "SC_S/11/100/16",
@@ -2890,62 +2902,75 @@
   {
    "id": "SC_S/11/101/0",
    "jp": "{fy}{sbr0}{se022}{sbr1}{se045}{sbr2}{se005}{ef01x+0y+0w+0is}{mi3}{mu08}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}甲州街道{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{w30}【美里】{r}きれいな桜―――。{w}{c}",
-   "en": ""
+   "en": "{fy}{sbr0}{se022}{sbr1}{se045}{sbr2}{se005}{ef01x+0y+0w+0is}{mi3}{mu08}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}Koshu Road{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{w30}【Misato】{r}What lovely cherry blossoms—{w}{c}",
+   "tl_cap": "Koshu Road",
+   "tl": "What lovely cherry blossoms—"
   },
   {
    "id": "SC_S/11/101/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}この分なら、{l}陽{(}ひ{)}が落ちる前に{r}内藤新宿に着けそうだわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}At this rate, we should reach{r}Naito-Shinjuku before the sun sets.{w}{c}",
+   "tl": "At this rate, we should reach Naito-Shinjuku before the sun sets."
   },
   {
    "id": "SC_S/11/101/2",
    "jp": "【京梧】{r}そうだな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Guess so.{w}{c}",
+   "tl": "Guess so."
   },
   {
    "id": "SC_S/11/101/3",
    "jp": "【美里】{r}蓬莱寺さんは、何故、江戸に？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Horaiji-san, why are you going to{r}Edo?{w}{c}",
+   "tl": "Horaiji-san, why are you going to Edo?"
   },
   {
    "id": "SC_S/11/101/4",
    "jp": "【京梧】{r}こいつさ―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}This here—{w}{c}",
+   "tl": "This here—"
   },
   {
    "id": "SC_S/11/101/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se015}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5085}【美里】{r}刀？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se015}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5085}【Misato】{r}Your sword?{w}{c}",
+   "tl": "Your sword?"
   },
   {
    "id": "SC_S/11/101/6",
    "jp": "【京梧】{r}あァ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah.{w}{c}",
+   "tl": "Yeah."
   },
   {
    "id": "SC_S/11/101/7",
    "jp": "【京梧】{r}俺は、物心ついた時から、{r}{l}剣術{(}こいつ{)}一筋で生きてきた。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ever since I can remember, I've{r}lived for the sword and nothin'{w}{c}【Kyogo】{r}else.{w}{c}",
+   "tl": "Ever since I can remember, I've lived for the sword and nothin' else."
   },
   {
    "id": "SC_S/11/101/8",
    "jp": "【京梧】{r}どんな{l}窮地{(}きゅうち{)}も、{r}それで斬り抜けてきた。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Whatever the tight spot,{r}I've cut my way out of it.{w}{c}",
+   "tl": "Whatever the tight spot, / I've cut my way out of it."
   },
   {
    "id": "SC_S/11/101/9",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}それが、正しかったのか間違って{r}いたのか、確かめたくってな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I wanna find out if that was{r}right or wrong.{w}{c}",
+   "tl": "I wanna find out if that was / right or wrong."
   },
   {
    "id": "SC_S/11/101/10",
    "jp": "【京梧】{r}{l}北辰一刀流{(}ほくしんいっとうりゅう{)}の{l}千葉{(}ちば{)}、{l}神道無念流{(}しんどうむねんりゅう{)}の{l}斎藤{(}さいとう{)}、{r}{l}鏡新明智流{(}きょうしんめいちりゅう{)}の{l}桃井{(}もものい{)}―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Chiba of Hokushin Itto-ryu, Saito of{r}Shindo Munen-ryu, Momonoi of Kyoshin{w}{c}【Kyogo】{r}Meichi-ryu—{w}{c}",
+   "tl": "Chiba of Hokushin Itto-ryu, Saito of Shindo Munen-ryu, Momonoi of Kyoshin Meichi-ryu—"
   },
   {
    "id": "SC_S/11/101/11",
    "jp": "【京梧】{r}江戸には、腕の立つ奴がいるって{r}いうじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}They say Edo's full of guys{r}who really know how to fight.{w}{c}",
+   "tl": "They say Edo's full of guys / who really know how to fight."
   },
   {
    "id": "SC_S/11/101/12",
@@ -2956,7 +2981,8 @@
   {
    "id": "SC_S/11/101/13",
    "jp": "【京梧】{r}剣に生き、剣に死す―――。{r}そういう生き方も悪くねェだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Live by the sword, die by the{r}sword—.{w}{c}【Kyogo】{r}Ain't a bad way to live, right?{w}{c}",
+   "tl": "Live by the sword, die by the sword—. / Ain't a bad way to live, right?"
   },
   {
    "id": "SC_S/11/101/14",
@@ -2966,7 +2992,8 @@
   {
    "id": "SC_S/11/102/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}まァ、こういうのも{r}愛っていやァ、愛かもな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Well, I guess ya could call this{r}a kind of love, too.{w}{c}",
+   "tl": "Well, I guess ya could call this / a kind of love, too."
   },
   {
    "id": "SC_S/11/102/1",
@@ -2976,7 +3003,8 @@
   {
    "id": "SC_S/11/103/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}話がわかるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Now you're talkin'.{w}{c}",
+   "tl": "Now you're talkin'."
   },
   {
    "id": "SC_S/11/103/1",
@@ -2986,7 +3014,8 @@
   {
    "id": "SC_S/11/104/0",
    "jp": "【京梧】{r}だろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right?{w}{c}",
+   "tl": "Right?"
   },
   {
    "id": "SC_S/11/104/1",
@@ -2996,7 +3025,8 @@
   {
    "id": "SC_S/11/105/0",
    "jp": "【京梧】{r}へへへッ。{r}話がわかるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh heh heh.{r}Now you're talkin'.{w}{c}",
+   "tl": "Heh heh heh. / Now you're talkin'."
   },
   {
    "id": "SC_S/11/105/1",
@@ -3006,17 +3036,20 @@
   {
    "id": "SC_S/11/106/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}いいじゃねェかよ。{r}{l}俺{(}てめェ{)}の{l}命{(}タマ{)}を何処で張ろうとよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}So what? It's my own neck.{r}I'll stake it wherever I damn well{w}{c}【Kyogo】{r}please.{w}{c}",
+   "tl": "So what? It's my own neck. / I'll stake it wherever I damn well please."
   },
   {
    "id": "SC_S/11/106/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ただ、そう簡単に{l}斃{(}や{)}られるつもりも{r}ねェさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Not that I plan on gettin'{r}cut down that easy.{w}{c}",
+   "tl": "Not that I plan on gettin' / cut down that easy."
   },
   {
    "id": "SC_S/11/106/2",
    "jp": "【京梧】{r}打合わす剣の下に迷いなく、{r}身を捨ててこそ、生きる道あれってな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}\"Beneath crossed blades, no doubt;{r}cast yourself aside, and there's{w}{c}【Kyogo】{r}your road to live,\" as they say.{w}{c}",
+   "tl": "\"Beneath crossed blades, no doubt; / cast yourself aside, and there's your road to live,\" as they say."
   },
   {
    "id": "SC_S/11/106/3",
@@ -3026,12 +3059,14 @@
   {
    "id": "SC_S/11/107/0",
    "jp": "【京梧】{r}いってもわからねェかもしれねェが、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Maybe you won't get it if I tell ya,{w}{c}",
+   "tl": "Maybe you won't get it if I tell ya,"
   },
   {
    "id": "SC_S/11/107/1",
    "jp": "【京梧】{r}そういう風にしか生きられない人間も{r}世の中にはいるって事さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but there are folks in this world{r}who can't live any other way.{w}{c}",
+   "tl": "but there are folks in this world / who can't live any other way."
   },
   {
    "id": "SC_S/11/107/2",
@@ -3041,12 +3076,14 @@
   {
    "id": "SC_S/11/108/0",
    "jp": "【京梧】{r}いってもわからねェかもしれねェが、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Maybe you won't get it if I tell ya,{w}{c}",
+   "tl": "Maybe you won't get it if I tell ya,"
   },
   {
    "id": "SC_S/11/108/1",
    "jp": "【京梧】{r}そういう風にしか生きられない人間も{r}世の中にはいるって事さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but there are folks in this world{r}who can't live any other way.{w}{c}",
+   "tl": "but there are folks in this world / who can't live any other way."
   },
   {
    "id": "SC_S/11/108/2",
@@ -3056,12 +3093,14 @@
   {
    "id": "SC_S/11/109/0",
    "jp": "【京梧】{r}いってもわからねェかもしれねェが、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Maybe you won't get it if I tell ya,{w}{c}",
+   "tl": "Maybe you won't get it if I tell ya,"
   },
   {
    "id": "SC_S/11/109/1",
    "jp": "【京梧】{r}そういう風にしか生きられない人間も{r}世の中にはいるって事さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but there are folks in this world{r}who can't live any other way.{w}{c}",
+   "tl": "but there are folks in this world / who can't live any other way."
   },
   {
    "id": "SC_S/11/109/2",
@@ -3071,12 +3110,14 @@
   {
    "id": "SC_S/11/110/0",
    "jp": "【京梧】{r}いってもわからねェかもしれねェが、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Maybe you won't get it if I tell ya,{w}{c}",
+   "tl": "Maybe you won't get it if I tell ya,"
   },
   {
    "id": "SC_S/11/110/1",
    "jp": "【京梧】{r}そういう風にしか生きられない人間も{r}世の中にはいるって事さ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but there are folks in this world{r}who can't live any other way.{w}{c}",
+   "tl": "but there are folks in this world / who can't live any other way."
   },
   {
    "id": "SC_S/11/110/2",
@@ -3092,87 +3133,104 @@
   {
    "id": "SC_S/11/111/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}剣という道の果てには何があるか。{r}俺は、それを見てみたい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}What lies at the end of the way of{r}the sword?{w}{c}【Kyogo】{r}I wanna see it for myself.{w}{c}",
+   "tl": "What lies at the end of the way of the sword? / I wanna see it for myself."
   },
   {
    "id": "SC_S/11/111/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}―――っていっても、江戸に{r}当てがある訳でもないけどな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}—Not that I've got anywhere{r}to go in Edo, mind you.{w}{c}",
+   "tl": "—Not that I've got anywhere / to go in Edo, mind you."
   },
   {
    "id": "SC_S/11/111/3",
    "jp": "【京梧】{r}とりあえずは、{l}野宿{(}のじゅく{)}でもして{r}それから考えるさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}For now, I'll sleep under the stars{r}and figure it out from there.{w}{c}",
+   "tl": "For now, I'll sleep under the stars / and figure it out from there."
   },
   {
    "id": "SC_S/11/111/4",
    "jp": "【美里】{r}もし良かったら、ふたりとも{r}わたしの知り合いの{l}長屋{(}ながや{)}に―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}If you'd like, both of you could{r}stay at an acquaintance's row house—{w}{c}",
+   "tl": "If you'd like, both of you could stay at an acquaintance's row house—"
   },
   {
    "id": "SC_S/11/111/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あんた、誰かに狙われる心当たりは？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Hey, any idea why someone{r}would be after you?{w}{c}",
+   "tl": "Hey, any idea why someone / would be after you?"
   },
   {
    "id": "SC_S/11/111/6",
    "jp": "【美里】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_S/11/111/7",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}【京梧】{r}どうやら、ひと{l}目惚{(}め　ぼ{)}れで追ってきたって{r}訳でもねェみたいだぜ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Looks like they ain't chasin' you{r}'cause it was love at first sight.{w}{c}",
+   "tl": "Looks like they ain't chasin' you / 'cause it was love at first sight."
   },
   {
    "id": "SC_S/11/111/8",
    "jp": "【美里】{r}いったい、何を・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What on earth...?{w}{c}",
+   "tl": "What on earth...?"
   },
   {
    "id": "SC_S/11/111/9",
    "jp": "{sbi0}{bk2}{w30}{xa30744}【浪人・弐】{r}いたぞッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w30}{xa30744}【Ronin 2】{r}There she is!!{w}{c}",
+   "tl": "There she is!!"
   },
   {
    "id": "SC_S/11/111/10",
    "jp": "【美里】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/11/111/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6500}{mi0}{mu15}【浪人・壱】{r}そこな{l}女子{(}おなご{)}、一緒に来てもらおうか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6500}{mi0}{mu15}【Ronin 1】{r}You there, woman. You will come with{r}us.{w}{c}",
+   "tl": "You there, woman. You will come with us."
   },
   {
    "id": "SC_S/11/111/12",
    "jp": "{xa30801}【浪人・弐】{r}大人しくすれば、{r}痛い思いをしなくて済むぜ。{w}{c}",
-   "en": ""
+   "en": "{xa30801}【Ronin 2】{r}Keep quiet and come along,{r}and you won't get hurt.{w}{c}",
+   "tl": "Keep quiet and come along, / and you won't get hurt."
   },
   {
    "id": "SC_S/11/111/13",
    "jp": "【美里】{r}あなたたち、いったい・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Who on earth are you...?{w}{c}",
+   "tl": "Who on earth are you...?"
   },
   {
    "id": "SC_S/11/111/14",
    "jp": "【浪人・壱】{r}我らが誰であろうと、{l}詮索{(}せんさく{)}せぬ事だ。{r}付いて来れば、それでよい。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Who we are is no concern of yours.{r}Simply come with us.{w}{c}",
+   "tl": "Who we are is no concern of yours. / Simply come with us."
   },
   {
    "id": "SC_S/11/111/15",
    "jp": "【浪人・壱】{r}おいッ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hey!{w}{c}",
+   "tl": "Hey!"
   },
   {
    "id": "SC_S/11/111/16",
    "jp": "【浪人・参】{r}おうッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 3】{r}Right!!{w}{c}",
+   "tl": "Right!!"
   },
   {
    "id": "SC_S/11/111/17",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6009}{xa00245}【美里】{r}あッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6009}{xa00245}【Misato】{r}Ah!!{w}{c}",
+   "tl": "Ah!!"
   },
   {
    "id": "SC_S/11/111/18",
@@ -3182,22 +3240,26 @@
   {
    "id": "SC_S/11/112/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{sbi0}{bk0}{xa13645}【浪人・参】{r}ぐッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{sbi0}{bk0}{xa13645}【Ronin 3】{r}Gah!!{w}{c}",
+   "tl": "Gah!!"
   },
   {
    "id": "SC_S/11/112/1",
    "jp": "{sbi0}{bk1}【浪人・壱】{r}むッ―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}【Ronin 1】{r}Hmm—{w}{c}",
+   "tl": "Hmm—"
   },
   {
    "id": "SC_S/11/112/2",
    "jp": "【美里】{r}{pm}さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}{pm}-san...{w}{c}",
+   "tl": "{pm}-san..."
   },
   {
    "id": "SC_S/11/112/3",
    "jp": "【浪人・壱】{r}お主、邪魔立てすると、{r}タダでは済まぬぞ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}You there. Stand in our way,{r}and you will pay for it.{w}{c}",
+   "tl": "You there. Stand in our way, / and you will pay for it."
   },
   {
    "id": "SC_S/11/112/4",
@@ -3207,7 +3269,8 @@
   {
    "id": "SC_S/11/113/0",
    "jp": "【浪人・壱】{r}ふん。{l}痴{(}し{)}れ者が。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Fool.{w}{c}",
+   "tl": "Hmph. Fool."
   },
   {
    "id": "SC_S/11/113/1",
@@ -3217,7 +3280,8 @@
   {
    "id": "SC_S/11/114/0",
    "jp": "【浪人・壱】{r}ふん。{l}痴{(}し{)}れ者が。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Fool.{w}{c}",
+   "tl": "Hmph. Fool."
   },
   {
    "id": "SC_S/11/114/1",
@@ -3227,7 +3291,8 @@
   {
    "id": "SC_S/11/115/0",
    "jp": "【浪人・壱】{r}ふん。{l}痴{(}し{)}れ者が。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Fool.{w}{c}",
+   "tl": "Hmph. Fool."
   },
   {
    "id": "SC_S/11/115/1",
@@ -3237,7 +3302,8 @@
   {
    "id": "SC_S/11/116/0",
    "jp": "【浪人・壱】{r}ふん。{l}痴{(}し{)}れ者が。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Fool.{w}{c}",
+   "tl": "Hmph. Fool."
   },
   {
    "id": "SC_S/11/116/1",
@@ -3247,7 +3313,8 @@
   {
    "id": "SC_S/11/117/0",
    "jp": "【浪人・壱】{r}馬鹿め。我ら三人を、{r}素手で相手にするつもりか？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Idiot. You mean to take on{r}the three of us bare-handed?{w}{c}",
+   "tl": "Idiot. You mean to take on / the three of us bare-handed?"
   },
   {
    "id": "SC_S/11/117/1",
@@ -3257,7 +3324,8 @@
   {
    "id": "SC_S/11/118/0",
    "jp": "【浪人・壱】{r}ふん。情けない奴め。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Pathetic.{w}{c}",
+   "tl": "Hmph. Pathetic."
   },
   {
    "id": "SC_S/11/118/1",
@@ -3267,7 +3335,8 @@
   {
    "id": "SC_S/11/119/0",
    "jp": "【浪人・壱】{r}馬鹿め。我ら三人を、{r}素手で相手にするつもりか？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Idiot. You mean to take on{r}the three of us bare-handed?{w}{c}",
+   "tl": "Idiot. You mean to take on / the three of us bare-handed?"
   },
   {
    "id": "SC_S/11/119/1",
@@ -3277,7 +3346,8 @@
   {
    "id": "SC_S/11/120/0",
    "jp": "【浪人・壱】{r}ふん。{l}痴{(}し{)}れ者が。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Fool.{w}{c}",
+   "tl": "Hmph. Fool."
   },
   {
    "id": "SC_S/11/120/1",
@@ -3287,7 +3357,8 @@
   {
    "id": "SC_S/11/121/0",
    "jp": "【浪人・壱】{r}馬鹿め。我ら三人を、{r}素手で相手にするつもりか？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Idiot. You mean to take on{r}the three of us bare-handed?{w}{c}",
+   "tl": "Idiot. You mean to take on / the three of us bare-handed?"
   },
   {
    "id": "SC_S/11/121/1",
@@ -3297,117 +3368,140 @@
   {
    "id": "SC_S/11/122/0",
    "jp": "【京梧】{r}{pm}、俺も助太刀するぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}{pm}, I'm lendin' you a hand.{w}{c}",
+   "tl": "{pm}, I'm lendin' you a hand."
   },
   {
    "id": "SC_S/11/122/1",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{mi0}{mu55}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【浪人・弐】{r}あッ、お前は、茶屋にいた―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{mi0}{mu55}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【Ronin 2】{r}Ah! You're the one from the{r}teahouse—{w}{c}",
+   "tl": "Ah! You're the one from the teahouse—"
   },
   {
    "id": "SC_S/11/122/2",
    "jp": "【京梧】{r}よォ、覚えてたかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, you remember me.{w}{c}",
+   "tl": "Hey, you remember me."
   },
   {
    "id": "SC_S/11/122/3",
    "jp": "【浪人・弐】{r}なッ、何故、ここに・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Wh-Why are you here...?{w}{c}",
+   "tl": "Wh-Why are you here...?"
   },
   {
    "id": "SC_S/11/122/4",
    "jp": "【京梧】{r}てめェらが、店に入って来た時から、{r}この女に目を付けてたのは知ってんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I knew you lot had your eyes on this{r}girl from the moment you walked into{w}{c}【Kyogo】{r}the shop.{w}{c}",
+   "tl": "I knew you lot had your eyes on this girl from the moment you walked into the shop."
   },
   {
    "id": "SC_S/11/122/5",
    "jp": "【浪人・弐】{r}何だと・・・？{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_S/11/122/6",
    "jp": "【京梧】{r}あんだけ殺気立っていりゃ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All that bloodlust pourin' off ya—{w}{c}",
+   "tl": "All that bloodlust pourin' off ya—"
   },
   {
    "id": "SC_S/11/122/7",
    "jp": "【京梧】{r}嫌でも、怪しんで下さいって{r}いってるようなもんだがよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}might as well have been beggin'{r}folks to get suspicious.{w}{c}",
+   "tl": "might as well have been beggin' / folks to get suspicious."
   },
   {
    "id": "SC_S/11/122/8",
    "jp": "【浪人・壱】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/122/9",
    "jp": "【京梧】{r}何だい？この姉さんは、{l}埋蔵金{(}まいぞうきん{)}の{r}{l}在処{(}ありか{)}でも知ってるのか？え？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's the deal? This lady know{r}where{w}{c}【Kyogo】{r}some buried treasure is or{r}somethin'? Huh?{w}{c}",
+   "tl": "What's the deal? This lady know where / some buried treasure is or somethin'? Huh?"
   },
   {
    "id": "SC_S/11/122/10",
    "jp": "【浪人・壱】{r}お主には、関係ない事だ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}That is no concern of yours.{w}{c}",
+   "tl": "That is no concern of yours."
   },
   {
    "id": "SC_S/11/122/11",
    "jp": "【京梧】{r}まッ、理由なんざ、{r}どうでもいいんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Eh, the reason{r}don't matter much anyway.{w}{c}",
+   "tl": "Eh, the reason / don't matter much anyway."
   },
   {
    "id": "SC_S/11/122/12",
    "jp": "【浪人・壱】{r}何だと？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}What?{w}{c}",
+   "tl": "What?"
   },
   {
    "id": "SC_S/11/122/13",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}{pm}{(}こいつ{)}が、やる気になってんだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}{pm} here's itchin' for a fight.{w}{c}",
+   "tl": "{pm} here's itchin' for a fight."
   },
   {
    "id": "SC_S/11/122/14",
    "jp": "【京梧】{r}{l}団子{(}だんご{)}を食った仲としては、{r}見過ごす事はできねェのよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}And after we shared dumplings,{r}I can't just stand by and watch.{w}{c}",
+   "tl": "And after we shared dumplings, / I can't just stand by and watch."
   },
   {
    "id": "SC_S/11/122/15",
    "jp": "【浪人・壱】{r}だんご？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Dumplings?{w}{c}",
+   "tl": "Dumplings?"
   },
   {
    "id": "SC_S/11/122/16",
    "jp": "【京梧】{r}俺も、{l}剣{(}こいつ{)}の修行のために{r}江戸に向かってるんでね。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I'm headed to Edo to train{r}with this sword of mine, see.{w}{c}",
+   "tl": "I'm headed to Edo to train / with this sword of mine, see."
   },
   {
    "id": "SC_S/11/122/17",
    "jp": "【京梧】{r}その準備運動に付き合ってもらうぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You can be my warm-up.{w}{c}",
+   "tl": "You can be my warm-up."
   },
   {
    "id": "SC_S/11/122/18",
    "jp": "【浪人・弐】{r}何だとッ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}What?!{w}{c}",
+   "tl": "What?!"
   },
   {
    "id": "SC_S/11/122/19",
    "jp": "【京梧】{r}ここで敗れるようなら、{r}俺の剣術もそれだけのもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If I lose here, then my{r}swordsmanship{w}{c}【Kyogo】{r}ain't worth much anyway.{w}{c}",
+   "tl": "If I lose here, then my swordsmanship / ain't worth much anyway."
   },
   {
    "id": "SC_S/11/122/20",
    "jp": "【浪人・壱】{r}ふッ。愚かな奴だ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Heh. What a fool.{w}{c}",
+   "tl": "Heh. What a fool."
   },
   {
    "id": "SC_S/11/122/21",
    "jp": "【浪人・壱】{r}我らをただの浪人だと思うなよ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Do not take us for ordinary ronin.{w}{c}",
+   "tl": "Do not take us for ordinary ronin."
   },
   {
    "id": "SC_S/11/122/22",
    "jp": "【京梧】{r}ふんッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmph.{w}{c}",
+   "tl": "Hmph."
   },
   {
    "id": "SC_S/11/122/23",
@@ -3417,137 +3511,164 @@
   {
    "id": "SC_S/11/123/0",
    "jp": "【浪人・参】{r}そうだ。{r}それが、賢明というもの―――ッ！？{w}{c}",
-   "en": ""
+   "en": "【Ronin 3】{r}That's right.{r}That would be the wise thing to{w}{c}【Ronin 3】{r}do—?!{w}{c}",
+   "tl": "That's right. / That would be the wise thing to do—?!"
   },
   {
    "id": "SC_S/11/123/1",
    "jp": "{sbi0}{bk0}{xa13645}【浪人・参】{r}ぐッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{xa13645}【Ronin 3】{r}Gah!!{w}{c}",
+   "tl": "Gah!!"
   },
   {
    "id": "SC_S/11/123/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk1}【浪人・壱】{r}むッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk1}【Ronin 1】{r}Hmm—{w}{c}",
+   "tl": "Hmm—"
   },
   {
    "id": "SC_S/11/123/3",
    "jp": "【美里】{r}蓬莱寺さん。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Horaiji-san.{w}{c}",
+   "tl": "Horaiji-san."
   },
   {
    "id": "SC_S/11/123/4",
    "jp": "{mi0}{mu55}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【京梧】{r}嫌がってんだから、{r}そのぐらいにしとけよ。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu55}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【Kyogo】{r}She don't want to go,{r}so knock it off already.{w}{c}",
+   "tl": "She don't want to go, / so knock it off already."
   },
   {
    "id": "SC_S/11/123/5",
    "jp": "【浪人・参】{r}貴様ッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 3】{r}You bastard...{w}{c}",
+   "tl": "You bastard..."
   },
   {
    "id": "SC_S/11/123/6",
    "jp": "【浪人・弐】{r}あッ、お前は、茶屋にいた―――、{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Ah! You're the one from the{r}teahouse—{w}{c}",
+   "tl": "Ah! You're the one from the teahouse—"
   },
   {
    "id": "SC_S/11/123/7",
    "jp": "【京梧】{r}よォ、覚えてたかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, you remember me.{w}{c}",
+   "tl": "Hey, you remember me."
   },
   {
    "id": "SC_S/11/123/8",
    "jp": "【浪人・弐】{r}なッ、何故、ここに・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Wh-Why are you here...?{w}{c}",
+   "tl": "Wh-Why are you here...?"
   },
   {
    "id": "SC_S/11/123/9",
    "jp": "【京梧】{r}てめェらが、店に入って来た時から、{r}この女に目を付けてたのは知ってんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I knew you lot had your eyes on this{r}girl from the moment you walked into{w}{c}【Kyogo】{r}the shop.{w}{c}",
+   "tl": "I knew you lot had your eyes on this girl from the moment you walked into the shop."
   },
   {
    "id": "SC_S/11/123/10",
    "jp": "【浪人・弐】{r}何だと・・・？{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_S/11/123/11",
    "jp": "【京梧】{r}あんだけ殺気立っていりゃ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All that bloodlust pourin' off ya—{w}{c}",
+   "tl": "All that bloodlust pourin' off ya—"
   },
   {
    "id": "SC_S/11/123/12",
    "jp": "【京梧】{r}嫌でも、怪しんで下さいって{r}いってるようなもんだがよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}might as well have been beggin'{r}folks to get suspicious.{w}{c}",
+   "tl": "might as well have been beggin' / folks to get suspicious."
   },
   {
    "id": "SC_S/11/123/13",
    "jp": "【浪人・壱】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/123/14",
    "jp": "【京梧】{r}何だい？この姉さんは、{l}埋蔵金{(}まいぞうきん{)}の{r}{l}在処{(}ありか{)}でも知ってるのか？え？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's the deal? This lady know{r}where{w}{c}【Kyogo】{r}some buried treasure is or{r}somethin'? Huh?{w}{c}",
+   "tl": "What's the deal? This lady know where / some buried treasure is or somethin'? Huh?"
   },
   {
    "id": "SC_S/11/123/15",
    "jp": "【浪人・壱】{r}お主には、関係ない事だ。{r}邪魔立てすると、タダでは済まぬぞ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}That is no concern of yours.{r}Stand in our way, and you will pay{w}{c}【Ronin 1】{r}for it.{w}{c}",
+   "tl": "That is no concern of yours. / Stand in our way, and you will pay for it."
   },
   {
    "id": "SC_S/11/123/16",
    "jp": "【京梧】{r}別に邪魔立てなんてしねェさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I ain't standin' in anybody's way.{w}{c}",
+   "tl": "I ain't standin' in anybody's way."
   },
   {
    "id": "SC_S/11/123/17",
    "jp": "【浪人・壱】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/123/18",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ただ、俺は、{l}剣{(}こいつ{)}の修行のために{r}江戸に向かってるんでね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}It's just, I'm headed to Edo{r}to train with this sword of mine,{w}{c}【Kyogo】{r}see.{w}{c}",
+   "tl": "It's just, I'm headed to Edo / to train with this sword of mine, see."
   },
   {
    "id": "SC_S/11/123/19",
    "jp": "【京梧】{r}その準備運動に付き合ってもらうぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You can be my warm-up.{w}{c}",
+   "tl": "You can be my warm-up."
   },
   {
    "id": "SC_S/11/123/20",
    "jp": "【浪人・弐】{r}何だとッ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}What?!{w}{c}",
+   "tl": "What?!"
   },
   {
    "id": "SC_S/11/123/21",
    "jp": "【京梧】{r}ここで敗れるようなら、{r}俺の剣術もそれだけのもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If I lose here, then my{r}swordsmanship{w}{c}【Kyogo】{r}ain't worth much anyway.{w}{c}",
+   "tl": "If I lose here, then my swordsmanship / ain't worth much anyway."
   },
   {
    "id": "SC_S/11/123/22",
    "jp": "【浪人・壱】{r}ふッ。愚かな奴め。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Heh. What a fool you are.{w}{c}",
+   "tl": "Heh. What a fool you are."
   },
   {
    "id": "SC_S/11/123/23",
    "jp": "【浪人・壱】{r}我らをただの浪人だと思うなよ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Do not take us for ordinary ronin.{w}{c}",
+   "tl": "Do not take us for ordinary ronin."
   },
   {
    "id": "SC_S/11/123/24",
    "jp": "【京梧】{r}ふんッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmph.{w}{c}",
+   "tl": "Hmph."
   },
   {
    "id": "SC_S/11/123/25",
    "jp": "【京梧】{r}おい、{pm}。{r}お前はどうするよ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, {pm}.{r}What're you gonna do?{w}{c}",
+   "tl": "Hey, {pm}. / What're you gonna do?"
   },
   {
    "id": "SC_S/11/123/26",
    "jp": "【京梧】{r}一緒に{l}闘{(}や{)}るかい？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Wanna fight with me?{w}{c}",
+   "tl": "Wanna fight with me?"
   },
   {
    "id": "SC_S/11/123/27",
@@ -3563,7 +3684,8 @@
   {
    "id": "SC_S/11/124/1",
    "jp": "【京梧】{r}それじゃ、俺の背中は{r}お前に預けたぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then I'm trustin' you{r}to watch my back!{w}{c}",
+   "tl": "Then I'm trustin' you / to watch my back!"
   },
   {
    "id": "SC_S/11/124/2",
@@ -3573,7 +3695,8 @@
   {
    "id": "SC_S/11/125/0",
    "jp": "【京梧】{r}それじゃ、俺の背中は{r}お前に預けたぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then I'm trustin' you{r}to watch my back!{w}{c}",
+   "tl": "Then I'm trustin' you / to watch my back!"
   },
   {
    "id": "SC_S/11/125/1",
@@ -3583,7 +3706,8 @@
   {
    "id": "SC_S/11/126/0",
    "jp": "【京梧】{r}それじゃ、俺の背中は{r}お前に預けたぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then I'm trustin' you{r}to watch my back!{w}{c}",
+   "tl": "Then I'm trustin' you / to watch my back!"
   },
   {
    "id": "SC_S/11/126/1",
@@ -3599,7 +3723,8 @@
   {
    "id": "SC_S/11/127/1",
    "jp": "【京梧】{r}それじゃ、俺の背中は{r}お前に預けたぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then I'm trustin' you{r}to watch my back!{w}{c}",
+   "tl": "Then I'm trustin' you / to watch my back!"
   },
   {
    "id": "SC_S/11/127/2",
@@ -3615,7 +3740,8 @@
   {
    "id": "SC_S/11/128/1",
    "jp": "【京梧】{r}そんな顔すんなって。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't make that face.{w}{c}",
+   "tl": "Don't make that face."
   },
   {
    "id": "SC_S/11/128/2",
@@ -3631,7 +3757,8 @@
   {
    "id": "SC_S/11/129/1",
    "jp": "【京梧】{r}そんな顔すんなって。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't make that face.{w}{c}",
+   "tl": "Don't make that face."
   },
   {
    "id": "SC_S/11/129/2",
@@ -3641,7 +3768,8 @@
   {
    "id": "SC_S/11/130/0",
    "jp": "【京梧】{r}嫌なら、そこで見物でもしてな。{r}こいつらは、俺ひとりで十分だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you don't want to, just sit back{r}and watch.{w}{c}【Kyogo】{r}I can handle these guys alone.{w}{c}",
+   "tl": "If you don't want to, just sit back and watch. / I can handle these guys alone."
   },
   {
    "id": "SC_S/11/130/1",
@@ -3651,7 +3779,8 @@
   {
    "id": "SC_S/11/131/0",
    "jp": "【京梧】{r}嫌なら、そこで見物でもしてな。{r}こいつらは、俺ひとりで十分だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you don't want to, just sit back{r}and watch.{w}{c}【Kyogo】{r}I can handle these guys alone.{w}{c}",
+   "tl": "If you don't want to, just sit back and watch. / I can handle these guys alone."
   },
   {
    "id": "SC_S/11/131/1",
@@ -3661,7 +3790,8 @@
   {
    "id": "SC_S/11/132/0",
    "jp": "【京梧】{r}嫌なら、そこで見物でもしてな。{r}こいつらは、俺ひとりで十分だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If you don't want to, just sit back{r}and watch.{w}{c}【Kyogo】{r}I can handle these guys alone.{w}{c}",
+   "tl": "If you don't want to, just sit back and watch. / I can handle these guys alone."
   },
   {
    "id": "SC_S/11/132/1",
@@ -3671,37 +3801,44 @@
   {
    "id": "SC_S/11/133/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【浪人・弐】{r}馬鹿な奴らだぜ。{r}あの世で、己の{l}非力{(}ひりき{)}を悔やむがいい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Ronin 2】{r}Fools, the lot of you.{r}Regret your weakness in the next{w}{c}【Ronin 2】{r}world.{w}{c}",
+   "tl": "Fools, the lot of you. / Regret your weakness in the next world."
   },
   {
    "id": "SC_S/11/133/1",
    "jp": "【浪人・弐】{r}俺は、この{l}剣士{(}おとこ{)}を{l}殺{(}や{)}る。{r}お前らは、そっちの男と女を―――、{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}I'll kill the swordsman.{r}You two take that man and the woman—{w}{c}",
+   "tl": "I'll kill the swordsman. / You two take that man and the woman—"
   },
   {
    "id": "SC_S/11/133/2",
    "jp": "【若い男の声】{r}同時にかかった方がいいな。{w}{c}",
-   "en": ""
+   "en": "【Young Man's Voice】{r}Better to attack all at once.{w}{c}",
+   "tl": "Better to attack all at once."
   },
   {
    "id": "SC_S/11/133/3",
    "jp": "【浪人たち】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/11/133/4",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4005}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【若い僧侶】{r}数が多いからって、油断しない事だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4005}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Young Monk】{r}Don't let your guard down just{r}because you outnumber them.{w}{c}",
+   "tl": "Don't let your guard down just because you outnumber them."
   },
   {
    "id": "SC_S/11/133/5",
    "jp": "【若い僧侶】{r}その{l}無手{(}む　て{)}の{l}兄{(}にい{)}さんは{r}知らないが、{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I don't know about the bare-handed{r}fellow there,{w}{c}",
+   "tl": "I don't know about the bare-handed / fellow there,"
   },
   {
    "id": "SC_S/11/133/6",
    "jp": "【若い僧侶】{r}そっちの剣士の兄さん・・・、{r}結構な{l}遣{(}つか{)}い手だよ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}but the swordsman over there...{r}he's quite skilled.{w}{c}",
+   "tl": "but the swordsman over there... / he's quite skilled."
   },
   {
    "id": "SC_S/11/133/7",
@@ -3712,47 +3849,56 @@
   {
    "id": "SC_S/11/133/8",
    "jp": "【浪人・弐】{r}何だ、てめェッ！？{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Who the hell are you?!{w}{c}",
+   "tl": "Who the hell are you?!"
   },
   {
    "id": "SC_S/11/133/9",
    "jp": "【若い僧侶】{r}見ての通りの{l}破戒僧{(}はかいそう{)}さ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Just a fallen monk, as you can see.{w}{c}",
+   "tl": "Just a fallen monk, as you can see."
   },
   {
    "id": "SC_S/11/133/10",
    "jp": "【浪人・壱】{r}{l}坊主{(}ぼうず{)}だとォ？{r}んなの見りゃわかんだろがッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}A monk, huh?{r}Anyone can see that, damn it!!{w}{c}",
+   "tl": "A monk, huh? / Anyone can see that, damn it!!"
   },
   {
    "id": "SC_S/11/133/11",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【若い僧侶】{r}はははッ。{r}それは、そうだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Young Monk】{r}Ha ha ha!{r}Fair enough.{w}{c}",
+   "tl": "Ha ha ha! / Fair enough."
   },
   {
    "id": "SC_S/11/133/12",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【若い僧侶】{r}そこの木陰で昼寝をしていたら、{r}何やら、街道が騒がしい―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}I was napping in the shade of that{r}tree{w}{c}【Young Monk】{r}when the road got awfully noisy—{w}{c}",
+   "tl": "I was napping in the shade of that tree / when the road got awfully noisy—"
   },
   {
    "id": "SC_S/11/133/13",
    "jp": "【若い僧侶】{r}{l}覗{(}のぞ{)}いて見れば、数人の男たちが、{l}剣呑{(}けんのん{)}な{r}雰囲気で{l}睨{(}にら{)}み合っている。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I took a peek, and there were{r}several men{w}{c}【Young Monk】{r}glaring at each other, looking{r}dangerous.{w}{c}",
+   "tl": "I took a peek, and there were several men / glaring at each other, looking dangerous."
   },
   {
    "id": "SC_S/11/133/14",
    "jp": "【若い僧侶】{r}これは{l}何事{(}なにごと{)}かと、面白そうなんで、{r}{l}見物{(}けんぶつ{)}に来た{l}次第{(}しだい{)}さ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I wondered what was going on, and it{r}looked like fun, so I came to watch.{w}{c}",
+   "tl": "I wondered what was going on, and it looked like fun, so I came to watch."
   },
   {
    "id": "SC_S/11/133/15",
    "jp": "【浪人・弐】{r}ふざけやがって・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Damn you, mockin' us...{w}{c}",
+   "tl": "Damn you, mockin' us..."
   },
   {
    "id": "SC_S/11/133/16",
    "jp": "【若い僧侶】{r}{l}双方{(}そうほう{)}とも、俺の事は気にせずに{r}続けてくれて構わんよ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Don't mind me, either of you.{r}Feel free to carry on.{w}{c}",
+   "tl": "Don't mind me, either of you. / Feel free to carry on."
   },
   {
    "id": "SC_S/11/133/17",
@@ -3763,7 +3909,8 @@
   {
    "id": "SC_S/11/133/18",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【若い僧侶】{r}ん？どうした？{r}さァさ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Young Monk】{r}Hm? What's wrong?{r}Come on, now—{w}{c}",
+   "tl": "Hm? What's wrong? / Come on, now—"
   },
   {
    "id": "SC_S/11/133/19",
@@ -3774,62 +3921,74 @@
   {
    "id": "SC_S/11/133/20",
    "jp": "【浪人・弐】{r}野郎ォ・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}You bastard...{w}{c}",
+   "tl": "You bastard..."
   },
   {
    "id": "SC_S/11/133/21",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【若い僧侶】{r}ちょッ、ちょっと待ってくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Young Monk】{r}H-Hold on a second.{w}{c}",
+   "tl": "H-Hold on a second."
   },
   {
    "id": "SC_S/11/133/22",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【若い僧侶】{r}君たちの相手は、{r}そっちの兄さんたちだろ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}Your opponents are those{r}fellows over there, aren't they?{w}{c}",
+   "tl": "Your opponents are those / fellows over there, aren't they?"
   },
   {
    "id": "SC_S/11/133/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6003}【若い僧侶】{r}―――っしょっと。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6003}【Young Monk】{r}—Upsy-daisy.{w}{c}",
+   "tl": "—Upsy-daisy."
   },
   {
    "id": "SC_S/11/133/24",
    "jp": "【若い僧侶】{r}ここで見物させてもらうかな。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I think I'll watch from here.{w}{c}",
+   "tl": "I think I'll watch from here."
   },
   {
    "id": "SC_S/11/133/25",
    "jp": "【若い僧侶】{r}いやいや、いい{l}眺{(}なが{)}めだ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Yes, yes, what a fine view.{w}{c}",
+   "tl": "Yes, yes, what a fine view."
   },
   {
    "id": "SC_S/11/133/26",
    "jp": "【浪人・弐】{r}なッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Wha...{w}{c}",
+   "tl": "Wha..."
   },
   {
    "id": "SC_S/11/133/27",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ははははッ。{r}面白ェ坊主だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Ha ha ha ha!{r}What a funny monk.{w}{c}",
+   "tl": "Ha ha ha ha! / What a funny monk."
   },
   {
    "id": "SC_S/11/133/28",
    "jp": "【京梧】{r}そいつのいう通りだ。{r}てめェらの相手は、俺たちだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}He's right.{r}We're the ones you're fightin'.{w}{c}",
+   "tl": "He's right. / We're the ones you're fightin'."
   },
   {
    "id": "SC_S/11/133/29",
    "jp": "【浪人・弐】{r}む・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Mm...{w}{c}",
+   "tl": "Mm..."
   },
   {
    "id": "SC_S/11/133/30",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}売られた喧嘩だ。{r}遠慮なく買わせてもらうぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}You picked this fight.{r}Don't mind if I take you up on it!{w}{c}",
+   "tl": "You picked this fight. / Don't mind if I take you up on it!"
   },
   {
    "id": "SC_S/11/133/31",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}いくぞ、{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Let's go, {pm}!!{w}{c}",
+   "tl": "Let's go, {pm}!!"
   },
   {
    "id": "SC_S/11/133/32",
@@ -3839,17 +3998,21 @@
   {
    "id": "SC_S/11/134/0",
    "jp": "{sbr0}{se020}{sbr1}{se045}{sbr2}{se005}{sbr3}{se216}{fy}{ef01x+0y+0w+0is}{mi3}{mu08}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}甲州街道{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{w30}【美里】{r}きれいな桜―――。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se020}{sbr1}{se045}{sbr2}{se005}{sbr3}{se216}{fy}{ef01x+0y+0w+0is}{mi3}{mu08}{ef01x+000y+000w+000h+000s3bi5}{bg4003}{fi}Koshu Road{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{w30}【Misato】{r}What lovely cherry blossoms—{w}{c}",
+   "tl_cap": "Koshu Road",
+   "tl": "What lovely cherry blossoms—"
   },
   {
    "id": "SC_S/11/134/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}この分なら、陽が落ちる前に{r}内藤新宿に着けそうだわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}At this rate, we should reach{r}Naito-Shinjuku before sunset.{w}{c}",
+   "tl": "At this rate, we should reach / Naito-Shinjuku before sunset."
   },
   {
    "id": "SC_S/11/134/2",
    "jp": "【美里】{r}具合はどう？{r}少し休んでいきましょうか？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}How are you feeling?{r}Shall we rest for a bit?{w}{c}",
+   "tl": "How are you feeling? / Shall we rest for a bit?"
   },
   {
    "id": "SC_S/11/134/3",
@@ -3859,7 +4022,8 @@
   {
    "id": "SC_S/11/135/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}え・・・。{r}あの・・・そうじゃなくて・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}Oh...{r}Um... that's not what I meant...{w}{c}",
+   "tl": "Oh... / Um... that's not what I meant..."
   },
   {
    "id": "SC_S/11/135/1",
@@ -3881,7 +4045,8 @@
   {
    "id": "SC_S/11/136/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうね。{r}それじゃ、そこの木蔭で―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}You're right.{r}Then, in the shade over there—{w}{c}",
+   "tl": "You're right. / Then, in the shade over there—"
   },
   {
    "id": "SC_S/11/136/2",
@@ -3897,7 +4062,8 @@
   {
    "id": "SC_S/11/137/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうね。{r}それじゃ、そこの木蔭で―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}You're right.{r}Then, in the shade over there—{w}{c}",
+   "tl": "You're right. / Then, in the shade over there—"
   },
   {
    "id": "SC_S/11/137/2",
@@ -3913,7 +4079,8 @@
   {
    "id": "SC_S/11/138/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうね。{r}それじゃ、そこの木蔭で―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}You're right.{r}Then, in the shade over there—{w}{c}",
+   "tl": "You're right. / Then, in the shade over there—"
   },
   {
    "id": "SC_S/11/138/2",
@@ -3929,7 +4096,8 @@
   {
    "id": "SC_S/11/139/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}無理をして、また{r}具合でも悪くならないかと思って。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I just worried you might push{r}yourself{w}{c}【Misato】{r}and start feeling unwell again.{w}{c}",
+   "tl": "I just worried you might push yourself / and start feeling unwell again."
   },
   {
    "id": "SC_S/11/139/2",
@@ -3939,12 +4107,14 @@
   {
    "id": "SC_S/11/140/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}無理をすると、また、具合が{r}悪くなるかもしれないわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}If you push yourself, you might{r}start feeling unwell again.{w}{c}",
+   "tl": "If you push yourself, you might / start feeling unwell again."
   },
   {
    "id": "SC_S/11/140/1",
    "jp": "【美里】{r}そこの木蔭で休んでいきましょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Let's rest in the shade over there,{r}okay?{w}{c}",
+   "tl": "Let's rest in the shade over there, okay?"
   },
   {
    "id": "SC_S/11/140/2",
@@ -3960,7 +4130,8 @@
   {
    "id": "SC_S/11/141/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}無理をして、また{r}具合でも悪くならないかと思って。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I just worried you might push{r}yourself{w}{c}【Misato】{r}and start feeling unwell again.{w}{c}",
+   "tl": "I just worried you might push yourself / and start feeling unwell again."
   },
   {
    "id": "SC_S/11/141/2",
@@ -3970,12 +4141,14 @@
   {
    "id": "SC_S/11/142/0",
    "jp": "【美里】{r}無理をすると、また、具合が{r}悪くなるかもしれないわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}If you push yourself, you might{r}start feeling unwell again.{w}{c}",
+   "tl": "If you push yourself, you might / start feeling unwell again."
   },
   {
    "id": "SC_S/11/142/1",
    "jp": "【美里】{r}そこの木蔭で休んでいきましょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Let's rest in the shade over there,{r}okay?{w}{c}",
+   "tl": "Let's rest in the shade over there, okay?"
   },
   {
    "id": "SC_S/11/142/2",
@@ -3991,7 +4164,8 @@
   {
    "id": "SC_S/11/143/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}無理をして、また{r}具合でも悪くならないかと思って。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I just worried you might push{r}yourself{w}{c}【Misato】{r}and start feeling unwell again.{w}{c}",
+   "tl": "I just worried you might push yourself / and start feeling unwell again."
   },
   {
    "id": "SC_S/11/143/2",
@@ -4001,17 +4175,20 @@
   {
    "id": "SC_S/11/144/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}【美里】{r}ほら、ここに丁度いい切り株があるわ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Look, here's a perfect tree stump.{w}{c}",
+   "tl": "Look, here's a perfect tree stump."
   },
   {
    "id": "SC_S/11/144/1",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4482}{sbi3}{bk3}{w40}【美里】{r}見て。{r}きれいな桜。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4482}{sbi3}{bk3}{w40}【Misato】{r}Look.{r}What lovely cherry blossoms.{w}{c}",
+   "tl": "Look. / What lovely cherry blossoms."
   },
   {
    "id": "SC_S/11/144/2",
    "jp": "【美里】{r}限りあれば　吹かねど花は　散るものを{r}心みじかき　春の山風―――。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Though no wind should blow,{r}the blossoms fall in their time—{w}{c}【Misato】{r}why so impatient,{r}O mountain wind of spring?{w}{c}",
+   "tl": "Though no wind should blow, / the blossoms fall in their time— / why so impatient, / O mountain wind of spring?"
   },
   {
    "id": "SC_S/11/144/3",
@@ -4022,62 +4199,74 @@
   {
    "id": "SC_S/11/144/4",
    "jp": "{w30}{xa30800}【男の声】{r}よく見ておくといい。{w}{c}",
-   "en": ""
+   "en": "{w30}{xa30800}【Man's Voice】{r}Take a good look.{w}{c}",
+   "tl": "Take a good look."
   },
   {
    "id": "SC_S/11/144/5",
    "jp": "【男の声】{r}もう、桜を見る事も{r}ないかもしれないのだからな。{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}You may never see{r}the cherry blossoms again.{w}{c}",
+   "tl": "You may never see / the cherry blossoms again."
   },
   {
    "id": "SC_S/11/144/6",
    "jp": "【美里】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/11/144/7",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se083}{sbr3}{se019}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6500}{mi0}{mu15}【美里】{r}あなたたちは・・・。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{sbr1}{se083}{sbr3}{se019}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6500}{mi0}{mu15}【Misato】{r}You're...{w}{c}",
+   "tl": "You're..."
   },
   {
    "id": "SC_S/11/144/8",
    "jp": "【浪人・壱】{r}我らと一緒に来てもらおうか。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}You will come with us.{w}{c}",
+   "tl": "You will come with us."
   },
   {
    "id": "SC_S/11/144/9",
    "jp": "【浪人・弐】{r}大人しくすれば、{r}痛い思いをしなくて済むぜ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Keep quiet and come along,{r}and you won't get hurt.{w}{c}",
+   "tl": "Keep quiet and come along, / and you won't get hurt."
   },
   {
    "id": "SC_S/11/144/10",
    "jp": "【美里】{r}いったい、何を・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What on earth...?{w}{c}",
+   "tl": "What on earth...?"
   },
   {
    "id": "SC_S/11/144/11",
    "jp": "【浪人・壱】{r}我らが何者であろうと、{l}詮索{(}せんさく{)}せぬ事だ。{r}付いて来れば、それでよい。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Who we are is no concern of yours.{r}Simply come with us.{w}{c}",
+   "tl": "Who we are is no concern of yours. / Simply come with us."
   },
   {
    "id": "SC_S/11/144/12",
    "jp": "【浪人・壱】{r}おいッ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hey!{w}{c}",
+   "tl": "Hey!"
   },
   {
    "id": "SC_S/11/144/13",
    "jp": "【浪人・参】{r}おうッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 3】{r}Right!!{w}{c}",
+   "tl": "Right!!"
   },
   {
    "id": "SC_S/11/144/14",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6009}{xa00245}【美里】{r}あッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6009}{xa00245}【Misato】{r}Ah!!{w}{c}",
+   "tl": "Ah!!"
   },
   {
    "id": "SC_S/11/144/15",
    "jp": "【美里】{r}離して下さいッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Let go of me!!{w}{c}",
+   "tl": "Let go of me!!"
   },
   {
    "id": "SC_S/11/144/16",
@@ -4087,12 +4276,14 @@
   {
    "id": "SC_S/11/145/0",
    "jp": "【浪人・壱】{r}そこの男、動くなッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}You there, don't move!!{w}{c}",
+   "tl": "You there, don't move!!"
   },
   {
    "id": "SC_S/11/145/1",
    "jp": "【浪人・壱】{r}動けば、この女がどうなるか、{r}わかっているな？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Move, and you know{r}what happens to this woman?{w}{c}",
+   "tl": "Move, and you know / what happens to this woman?"
   },
   {
    "id": "SC_S/11/145/2",
@@ -4102,7 +4293,8 @@
   {
    "id": "SC_S/11/146/0",
    "jp": "【浪人・壱】{r}訳の判らぬ事を。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}What nonsense is this?{w}{c}",
+   "tl": "What nonsense is this?"
   },
   {
    "id": "SC_S/11/146/1",
@@ -4112,7 +4304,8 @@
   {
    "id": "SC_S/11/147/0",
    "jp": "【浪人・壱】{r}どうやら、状況が理解できて{r}いないようだな。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}It seems you do not grasp{r}the situation.{w}{c}",
+   "tl": "It seems you do not grasp / the situation."
   },
   {
    "id": "SC_S/11/147/1",
@@ -4122,7 +4315,8 @@
   {
    "id": "SC_S/11/148/0",
    "jp": "【浪人・壱】{r}だったら、大人しくしている事だ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Then stay quiet.{w}{c}",
+   "tl": "Then stay quiet."
   },
   {
    "id": "SC_S/11/148/1",
@@ -4132,7 +4326,8 @@
   {
    "id": "SC_S/11/149/0",
    "jp": "【浪人・壱】{r}ふん。だらしない顔だ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. What a slack-jawed face.{w}{c}",
+   "tl": "Hmph. What a slack-jawed face."
   },
   {
    "id": "SC_S/11/149/1",
@@ -4142,7 +4337,8 @@
   {
    "id": "SC_S/11/150/0",
    "jp": "【浪人・壱】{r}馬鹿め。我ら三人を、{r}相手にするつもりか？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Idiot. You mean to take on{r}the three of us?{w}{c}",
+   "tl": "Idiot. You mean to take on / the three of us?"
   },
   {
    "id": "SC_S/11/150/1",
@@ -4152,7 +4348,8 @@
   {
    "id": "SC_S/11/151/0",
    "jp": "【浪人・壱】{r}ふん。情けない奴め。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph. Pathetic.{w}{c}",
+   "tl": "Hmph. Pathetic."
   },
   {
    "id": "SC_S/11/151/1",
@@ -4162,7 +4359,8 @@
   {
    "id": "SC_S/11/152/0",
    "jp": "【浪人・壱】{r}馬鹿め。我ら三人を、{r}相手にするつもりか？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Idiot. You mean to take on{r}the three of us?{w}{c}",
+   "tl": "Idiot. You mean to take on / the three of us?"
   },
   {
    "id": "SC_S/11/152/1",
@@ -4172,7 +4370,8 @@
   {
    "id": "SC_S/11/153/0",
    "jp": "【浪人・壱】{r}どうやら、状況が理解できて{r}いないようだな。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}It seems you do not grasp{r}the situation.{w}{c}",
+   "tl": "It seems you do not grasp / the situation."
   },
   {
    "id": "SC_S/11/153/1",
@@ -4182,7 +4381,8 @@
   {
    "id": "SC_S/11/154/0",
    "jp": "【浪人・壱】{r}どうやら、状況が理解できて{r}いないようだな。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}It seems you do not grasp{r}the situation.{w}{c}",
+   "tl": "It seems you do not grasp / the situation."
   },
   {
    "id": "SC_S/11/154/1",
@@ -4192,17 +4392,20 @@
   {
    "id": "SC_S/11/155/0",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4004}【美里】{r}{pm}さん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4004}【Misato】{r}{pm}-san...{w}{c}",
+   "tl": "{pm}-san..."
   },
   {
    "id": "SC_S/11/155/1",
    "jp": "【浪人・壱】{r}{l}無手{(}む　て{)}で勝てるほど、{r}我らの剣技は甘くないぞ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Our swordsmanship is not so feeble{r}that you can win bare-handed.{w}{c}",
+   "tl": "Our swordsmanship is not so feeble / that you can win bare-handed."
   },
   {
    "id": "SC_S/11/155/2",
    "jp": "【浪人・弐】{r}くっくっくっ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/11/155/3",
@@ -4212,27 +4415,32 @@
   {
    "id": "SC_S/11/156/0",
    "jp": "【浪人・壱】{r}ふん。{r}頭がいいな。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Hmph.{r}Smart man.{w}{c}",
+   "tl": "Hmph. / Smart man."
   },
   {
    "id": "SC_S/11/156/1",
    "jp": "【浪人・壱】{r}どうせ、行きずりの女。{r}構わぬが賢明というものだ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}She is just a woman you met on the{r}road.{w}{c}【Ronin 1】{r}The wise thing is to leave her be.{w}{c}",
+   "tl": "She is just a woman you met on the road. / The wise thing is to leave her be."
   },
   {
    "id": "SC_S/11/156/2",
    "jp": "【浪人・壱】{r}見た所、{l}得物{(}えもの{)}ももってない様子。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}And by the look of it, you carry no{r}weapon.{w}{c}",
+   "tl": "And by the look of it, you carry no weapon."
   },
   {
    "id": "SC_S/11/156/3",
    "jp": "【浪人・壱】{r}{l}無手{(}む　て{)}で、我らに{r}立ち向かえようはずもない。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Bare-handed, you cannot possibly{r}stand against us.{w}{c}",
+   "tl": "Bare-handed, you cannot possibly / stand against us."
   },
   {
    "id": "SC_S/11/156/4",
    "jp": "【浪人・弐】{r}くっくっくっ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/11/156/5",
@@ -4242,177 +4450,212 @@
   {
    "id": "SC_S/11/157/0",
    "jp": "{mo0}{esc101}{ef01x+000y+000w+000h+000s3bo0}{w60}{xa13746}【浪人・弐】{r}ぐわッ！！{w}{c}",
-   "en": ""
+   "en": "{mo0}{esc101}{ef01x+000y+000w+000h+000s3bo0}{w60}{xa13746}【Ronin 2】{r}Gwah!!{w}{c}",
+   "tl": "Gwah!!"
   },
   {
    "id": "SC_S/11/157/1",
    "jp": "【浪人・壱】{r}な―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Wha—!!{w}{c}",
+   "tl": "Wha—!!"
   },
   {
    "id": "SC_S/11/157/2",
    "jp": "【浪人・壱】{r}こッ、これは、{r}だ・・・{l}団子{(}だんご{)}の{l}串{(}くし{)}ッ！？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Th-This is...{r}a d-dumpling skewer?!{w}{c}",
+   "tl": "Th-This is... / a d-dumpling skewer?!"
   },
   {
    "id": "SC_S/11/157/3",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4004}【若い男の声】{r}こんな{l}往来{(}おうらい{)}の真ん中で、あんまり{r}{l}物騒{(}ぶっそう{)}な{l}真似{(}ま　ね{)}するもんじゃねェぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4004}【Young Man's Voice】{r}Pullin' somethin' that dangerous in{r}the{w}{c}【Young Man's Voice】{r}middle of the road ain't a good{r}idea.{w}{c}",
+   "tl": "Pullin' somethin' that dangerous in the / middle of the road ain't a good idea."
   },
   {
    "id": "SC_S/11/157/4",
    "jp": "【浪人・壱】{r}だッ、誰だッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Wh-Who's there?!{w}{c}",
+   "tl": "Wh-Who's there?!"
   },
   {
    "id": "SC_S/11/157/5",
    "jp": "【若い男の声】{r}どこ見てんだよ。{r}ここだ、ここ―――。{w}{c}",
-   "en": ""
+   "en": "【Young Man's Voice】{r}Where're you lookin'?{r}Up here, up here—{w}{c}",
+   "tl": "Where're you lookin'? / Up here, up here—"
   },
   {
    "id": "SC_S/11/157/6",
    "jp": "【浪人たち】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/11/157/7",
    "jp": "{escstop}{ef01x+000y+000w+000h+000s3bo3}{fq}{ef01x+000y+000w+000h-224s3bi3}{bg2002}{mi0}{mu55}{w20}{ef08x+000y+000w+000h+224s3bn}{w200}{fs}【京梧】{r}こっからだと、桜がよく見えるぜ。{w}{c}",
-   "en": ""
+   "en": "{escstop}{ef01x+000y+000w+000h+000s3bo3}{fq}{ef01x+000y+000w+000h-224s3bi3}{bg2002}{mi0}{mu55}{w20}{ef08x+000y+000w+000h+224s3bn}{w200}{fs}【Kyogo】{r}Ya get a real good view of the{r}cherry blossoms from up here.{w}{c}",
+   "tl": "Ya get a real good view of the cherry blossoms from up here."
   },
   {
    "id": "SC_S/11/157/8",
    "jp": "【浪人・壱】{r}桜だと？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Cherry blossoms?{w}{c}",
+   "tl": "Cherry blossoms?"
   },
   {
    "id": "SC_S/11/157/9",
    "jp": "【京梧】{r}おッ、{l}四十雀{(}しじゅうから{)}が飛んでらァな。{r}{l}風流{(}ふうりゅう{)}だねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oh, a little tit just flew by.{r}How charming.{w}{c}",
+   "tl": "Oh, a little tit just flew by. / How charming."
   },
   {
    "id": "SC_S/11/157/10",
    "jp": "【浪人・壱】{r}貴様は、{l}茶屋{(}ちゃや{)}にいた―――、{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}You're the one from the teahouse—{w}{c}",
+   "tl": "You're the one from the teahouse—"
   },
   {
    "id": "SC_S/11/157/11",
    "jp": "【京梧】{r}よォ、覚えてたかい。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, you remember me.{w}{c}",
+   "tl": "Hey, you remember me."
   },
   {
    "id": "SC_S/11/157/12",
    "jp": "【浪人・壱】{r}何故、ここに・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Why are you here...?{w}{c}",
+   "tl": "Why are you here...?"
   },
   {
    "id": "SC_S/11/157/13",
    "jp": "【京梧】{r}てめェらが、店に入って来た時から、{r}その女に目を付けてたのは知ってんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I knew you lot had your eyes on that{r}girl from the moment you walked into{w}{c}【Kyogo】{r}the shop.{w}{c}",
+   "tl": "I knew you lot had your eyes on that girl from the moment you walked into the shop."
   },
   {
    "id": "SC_S/11/157/14",
    "jp": "【浪人・壱】{r}何だと・・・？{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_S/11/157/15",
    "jp": "【京梧】{r}あんだけ殺気立っていりゃ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All that bloodlust pourin' off ya—{w}{c}",
+   "tl": "All that bloodlust pourin' off ya—"
   },
   {
    "id": "SC_S/11/157/16",
    "jp": "【京梧】{r}嫌でも、怪しんで下さいって{r}いってるようなもんだがよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}might as well have been beggin'{r}folks to get suspicious.{w}{c}",
+   "tl": "might as well have been beggin' / folks to get suspicious."
   },
   {
    "id": "SC_S/11/157/17",
    "jp": "【京梧】{r}どうも、俺はそういうのを見過ごす事の{r}できねェ{l}性質{(}タ　チ{)}でな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Thing is, I'm just the type{r}who can't let stuff like that slide.{w}{c}",
+   "tl": "Thing is, I'm just the type / who can't let stuff like that slide."
   },
   {
    "id": "SC_S/11/157/18",
    "jp": "【京梧】{r}先回りして、お前らが来るのを{r}張ってたのさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}So I got ahead of ya and waited{r}for you to show up.{w}{c}",
+   "tl": "So I got ahead of ya and waited / for you to show up."
   },
   {
    "id": "SC_S/11/157/19",
    "jp": "【浪人・壱】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/11/157/20",
    "jp": "【京梧】{r}何だい？その姉さんは、{l}埋蔵金{(}まいぞうきん{)}の{r}{l}在処{(}ありか{)}でも知ってるのか？え？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What's the deal? That lady know{r}where{w}{c}【Kyogo】{r}some buried treasure is or{r}somethin'? Huh?{w}{c}",
+   "tl": "What's the deal? That lady know where / some buried treasure is or somethin'? Huh?"
   },
   {
    "id": "SC_S/11/157/21",
    "jp": "【浪人・壱】{r}お主には、関係ない事だ。{r}邪魔立てすると、タダでは済まぬぞ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}That is no concern of yours.{r}Stand in our way, and you will pay{w}{c}【Ronin 1】{r}for it.{w}{c}",
+   "tl": "That is no concern of yours. / Stand in our way, and you will pay for it."
   },
   {
    "id": "SC_S/11/157/22",
    "jp": "【京梧】{r}ふん。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmph.{w}{c}",
+   "tl": "Hmph."
   },
   {
    "id": "SC_S/11/157/23",
    "jp": "【京梧】{r}よっと。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hup.{w}{c}",
+   "tl": "Hup."
   },
   {
    "id": "SC_S/11/157/24",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk3}{w50}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【京梧】{r}江戸に入る前に、軽く準備運動でも{r}しておくとするか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk3}{w50}{ef01x+000y+000w+000h+000s3bi3}{bg6005}【Kyogo】{r}Guess I'll get a little warm-up in{r}before I hit Edo.{w}{c}",
+   "tl": "Guess I'll get a little warm-up in / before I hit Edo."
   },
   {
    "id": "SC_S/11/157/25",
    "jp": "【浪人・壱】{r}ふッ。愚かな奴だ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Heh. What a fool.{w}{c}",
+   "tl": "Heh. What a fool."
   },
   {
    "id": "SC_S/11/157/26",
    "jp": "【浪人・壱】{r}我らをただの浪人だと思うなよ。{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}Do not take us for ordinary ronin.{w}{c}",
+   "tl": "Do not take us for ordinary ronin."
   },
   {
    "id": "SC_S/11/157/27",
    "jp": "【京梧】{r}ふんッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmph.{w}{c}",
+   "tl": "Hmph."
   },
   {
    "id": "SC_S/11/157/28",
    "jp": "【浪人・弐】{r}あの世で、己の{l}非力{(}ひりき{)}を悔やむがいい。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Regret your weakness in the next{r}world.{w}{c}",
+   "tl": "Regret your weakness in the next world."
   },
   {
    "id": "SC_S/11/157/29",
    "jp": "【浪人・弐】{r}俺は、この{l}剣士{(}おとこ{)}を{l}殺{(}や{)}る。{r}お前らは、そっちの男と女を―――、{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}I'll kill the swordsman.{r}You two take that man and the woman—{w}{c}",
+   "tl": "I'll kill the swordsman. / You two take that man and the woman—"
   },
   {
    "id": "SC_S/11/157/30",
    "jp": "【若い男の声】{r}同時にかかった方がいいな。{w}{c}",
-   "en": ""
+   "en": "【Young Man's Voice】{r}Better to attack all at once.{w}{c}",
+   "tl": "Better to attack all at once."
   },
   {
    "id": "SC_S/11/157/31",
    "jp": "【浪人たち】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/11/157/32",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4005}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【若い僧侶】{r}数が多いからって、油断しない事だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4005}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Young Monk】{r}Don't let your guard down just{r}because you outnumber them.{w}{c}",
+   "tl": "Don't let your guard down just because you outnumber them."
   },
   {
    "id": "SC_S/11/157/33",
    "jp": "【若い僧侶】{r}その{l}無手{(}む　て{)}の{l}兄{(}にい{)}さんは{r}知らないが、{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I don't know about the bare-handed{r}fellow there,{w}{c}",
+   "tl": "I don't know about the bare-handed / fellow there,"
   },
   {
    "id": "SC_S/11/157/34",
    "jp": "【若い僧侶】{r}そっちの剣士の兄さん・・・、{r}結構な{l}遣{(}つか{)}い手だよ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}but the swordsman over there...{r}he's quite skilled.{w}{c}",
+   "tl": "but the swordsman over there... / he's quite skilled."
   },
   {
    "id": "SC_S/11/157/35",
@@ -4423,47 +4666,56 @@
   {
    "id": "SC_S/11/157/36",
    "jp": "【浪人・弐】{r}何だ、てめェッ！？{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Who the hell are you?!{w}{c}",
+   "tl": "Who the hell are you?!"
   },
   {
    "id": "SC_S/11/157/37",
    "jp": "【若い僧侶】{r}見ての通りの{l}破戒僧{(}はかいそう{)}さ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Just a fallen monk, as you can see.{w}{c}",
+   "tl": "Just a fallen monk, as you can see."
   },
   {
    "id": "SC_S/11/157/38",
    "jp": "【浪人・壱】{r}{l}坊主{(}ぼうず{)}だとォ？{r}んなの見りゃわかんだろがッ！！{w}{c}",
-   "en": ""
+   "en": "【Ronin 1】{r}A monk, huh?{r}Anyone can see that, damn it!!{w}{c}",
+   "tl": "A monk, huh? / Anyone can see that, damn it!!"
   },
   {
    "id": "SC_S/11/157/39",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【若い僧侶】{r}はははッ。{r}それは、そうだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Young Monk】{r}Ha ha ha!{r}Fair enough.{w}{c}",
+   "tl": "Ha ha ha! / Fair enough."
   },
   {
    "id": "SC_S/11/157/40",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【若い僧侶】{r}そこの木陰で昼寝をしていたら、{r}何やら、街道が{l}騒{(}さわ{)}がしい―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}I was napping in the shade of that{r}tree{w}{c}【Young Monk】{r}when the road got awfully noisy—{w}{c}",
+   "tl": "I was napping in the shade of that tree / when the road got awfully noisy—"
   },
   {
    "id": "SC_S/11/157/41",
    "jp": "【若い僧侶】{r}{l}覗{(}のぞ{)}いて見れば、数人の男たちが、{l}剣呑{(}けんのん{)}な{r}雰囲気で{l}睨{(}にら{)}み合っている。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I took a peek, and there were{r}several men{w}{c}【Young Monk】{r}glaring at each other, looking{r}dangerous.{w}{c}",
+   "tl": "I took a peek, and there were several men / glaring at each other, looking dangerous."
   },
   {
    "id": "SC_S/11/157/42",
    "jp": "【若い僧侶】{r}これは{l}何事{(}なにごと{)}かと、面白そうなんで、{r}{l}見物{(}けんぶつ{)}に来た{l}次第{(}しだい{)}さ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I wondered what was going on, and it{r}looked like fun, so I came to watch.{w}{c}",
+   "tl": "I wondered what was going on, and it looked like fun, so I came to watch."
   },
   {
    "id": "SC_S/11/157/43",
    "jp": "【浪人・弐】{r}ふざけやがって・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Damn you, mockin' us...{w}{c}",
+   "tl": "Damn you, mockin' us..."
   },
   {
    "id": "SC_S/11/157/44",
    "jp": "【若い僧侶】{r}{l}双方{(}そうほう{)}とも、俺の事は気にせずに{r}続けてくれて構わんよ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Don't mind me, either of you.{r}Feel free to carry on.{w}{c}",
+   "tl": "Don't mind me, either of you. / Feel free to carry on."
   },
   {
    "id": "SC_S/11/157/45",
@@ -4474,7 +4726,8 @@
   {
    "id": "SC_S/11/157/46",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【若い僧侶】{r}ん？どうした？{r}さァさ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Young Monk】{r}Hm? What's wrong?{r}Come on, now—{w}{c}",
+   "tl": "Hm? What's wrong? / Come on, now—"
   },
   {
    "id": "SC_S/11/157/47",
@@ -4485,62 +4738,74 @@
   {
    "id": "SC_S/11/157/48",
    "jp": "【浪人・弐】{r}野郎ォ・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}You bastard...{w}{c}",
+   "tl": "You bastard..."
   },
   {
    "id": "SC_S/11/157/49",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【若い僧侶】{r}ちょッ、ちょっと待ってくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Young Monk】{r}H-Hold on a second.{w}{c}",
+   "tl": "H-Hold on a second."
   },
   {
    "id": "SC_S/11/157/50",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【若い僧侶】{r}君たちの相手は、{r}そっちの兄さんたちだろ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}Your opponents are those{r}fellows over there, aren't they?{w}{c}",
+   "tl": "Your opponents are those / fellows over there, aren't they?"
   },
   {
    "id": "SC_S/11/157/51",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6003}【若い僧侶】{r}―――っしょっと。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg6003}【Young Monk】{r}—Upsy-daisy.{w}{c}",
+   "tl": "—Upsy-daisy."
   },
   {
    "id": "SC_S/11/157/52",
    "jp": "【若い僧侶】{r}ここで見物させてもらうかな。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}I think I'll watch from here.{w}{c}",
+   "tl": "I think I'll watch from here."
   },
   {
    "id": "SC_S/11/157/53",
    "jp": "【若い僧侶】{r}いやいや、いい{l}眺{(}なが{)}めだ。{w}{c}",
-   "en": ""
+   "en": "【Young Monk】{r}Yes, yes, what a fine view.{w}{c}",
+   "tl": "Yes, yes, what a fine view."
   },
   {
    "id": "SC_S/11/157/54",
    "jp": "【浪人・弐】{r}なッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Wha...{w}{c}",
+   "tl": "Wha..."
   },
   {
    "id": "SC_S/11/157/55",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ははははッ。{r}面白ェ坊主だぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr3}{se021}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Ha ha ha ha!{r}What a funny monk.{w}{c}",
+   "tl": "Ha ha ha ha! / What a funny monk."
   },
   {
    "id": "SC_S/11/157/56",
    "jp": "【京梧】{r}そいつのいう通りだ。{r}てめェらの相手は、俺たちだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}He's right.{r}We're the ones you're fightin'.{w}{c}",
+   "tl": "He's right. / We're the ones you're fightin'."
   },
   {
    "id": "SC_S/11/157/57",
    "jp": "【浪人・弐】{r}む・・・。{w}{c}",
-   "en": ""
+   "en": "【Ronin 2】{r}Mm...{w}{c}",
+   "tl": "Mm..."
   },
   {
    "id": "SC_S/11/157/58",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}売られた喧嘩だ。{r}遠慮なく買わせてもらうぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}You picked this fight.{r}Don't mind if I take you up on it!{w}{c}",
+   "tl": "You picked this fight. / Don't mind if I take you up on it!"
   },
   {
    "id": "SC_S/11/157/59",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}いくぞ、{pm}ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Let's go, {pm}!!{w}{c}",
+   "tl": "Let's go, {pm}!!"
   },
   {
    "id": "SC_S/11/157/60",
@@ -4550,12 +4815,14 @@
   {
    "id": "SC_S/11/158/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【美里】{r}{pm}　{pn}さん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00202}【Misato】{r}{pn} {pm}-san...{w}{c}",
+   "tl": "{pn} {pm}-san..."
   },
   {
    "id": "SC_S/11/158/1",
    "jp": "【美里】{r}ありがとう、{r}教えてくれて。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Thank you{r}for telling me.{w}{c}",
+   "tl": "Thank you / for telling me."
   },
   {
    "id": "SC_S/11/158/2",
@@ -4619,7 +4886,8 @@
   {
    "id": "SC_S/11/159/6",
    "jp": "【客の声】{r}ありゃ、{l}西郷隆盛{(}さつまのイモ{)}が、{l}征長軍{(}せいちょうぐん{)}を{r}{l}誑{(}たぶら{)}かしたって話だぜ。{w}{c}",
-   "en": ""
+   "en": "【Customer's Voice】{r}Word is, that Satsuma yam Saigo{r}sweet-talked the army sent against{w}{c}【Customer's Voice】{r}Choshu.{w}{c}",
+   "tl": "Word is, that Satsuma yam Saigo sweet-talked the army sent against Choshu."
   },
   {
    "id": "SC_S/11/159/7",
