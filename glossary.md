@@ -619,4 +619,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 円空の声 | Enku's Voice |
 | 猿の声 | Monkey's Voice |
 | 童В | Tanki |
+| 黒蝿翁の影 | Kokujo-o's Shadow |
+| {l}威圧的{(}いあつてき{)}な男の声 | Imposing Man's Voice |
+| {l}紅蓮{(}ぐれん{)}の髪の男 | Crimson-Haired Man |
 
