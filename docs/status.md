@@ -2,13 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session aa: b031-b041 merged; SC_S/11-13, 21-23, 31-33, 41-42 done).
-  Progress: `python -X utf8 tools/batches.py progress` (~165k / 1.63M JP chars incl. dedupe copies; 10.2k
-  units translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+- **Phase:** 6. Translate in progress (session ab: b042-b051 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51 done,
+  SC_S/52 through b051). Progress: `python -X utf8 tools/batches.py progress` (11.9k units translated, 0
+  problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ab):** `split --only SC_S/43/` (SC_S/42 ended mid-fight: Oyo's tsukumogami shamisen turns on
-  Kyogo, Kikyo of the Kido Clan behind it), then 51, 52 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
-  slash does not take 311). Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45
+- **Next (session ac):** b052, b053 are split and untranslated (rest of SC_S/52: the party heads for the Kozukappara
+  execution ground at sundown to see the swordsmith's crucifixion; the antique-shop old man has an old scar on his
+  hand = Suzuri's clue, keep it unremarked). Then `split --only SC_S/53/`, 61, 62 ... (numeric order of the 2-digit
+  SC_S scenes first; `--only SC_S/31/` with the slash does not take 311).
+- **Session ab terms:** Jokanji Temple ("Dumping Temple" 投込寺), Asukayama, Oji (Oji Inari Shrine, Oji Teahouse),
+  Itabashi (Station), Nakasendo Road, Kozukappara execution ground, Kisaragi Antiques, feng shui (dragon veins, ki
+  channels), Four Gods (Azure Dragon / Vermilion Bird / White Tiger / Black Tortoise), "Four Gods Accord", High Priest
+  Tenkai (天海, not Tenkai Kozunu), Hisui School (kunai), kodama, Mount Koya acharya (Enku). Voices added: Suzuri,
+  Mikuriya. Plates: Oyo's Voice, Black-Haired Man, Slender Girl (= Suzuri), Suzuri's Voice, Thug(s), Thugs' Voices,
+  Another Thug, Old Man's Voice (= Enku), Teahouse Woman, Townsfolk, Antique Shop Old Man. Captions: "Ryusenji
+  Temple—2 a.m." / "Ryusenji Temple Garden—" (the room / courtyard did not fit 24 with "Temple"). Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45
   rows per call stays under the 4 KB output trim). Session z fix: tlview used to drop every `《..》`, including
   emphasis brackets (`《大蛇の呪い》`, `《妖氣》`, `《鬼》` vanished from the text); it now drops only furigana after a
   kanji / `}` and `《・》` dots, so emphasis shows. ~10 batches fit one worker context. **Never run `split --help`**:
@@ -46,7 +54,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b041 (no reviewer run in sessions x, y, z, aa): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b051 (no reviewer run in sessions x, y, z, aa, ab): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is

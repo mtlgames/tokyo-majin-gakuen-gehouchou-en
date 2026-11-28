@@ -381,4 +381,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 柄の悪い男 | Thug |
 | 別の柄の悪い男 | Another Thug |
 | 老人の声 | Old Man's Voice |
+| 柄の悪い男たち | Thugs |
+| 茶屋の女 | Teahouse Woman |
+| 町人たち | Townsfolk |
+| 骨董品屋の老人 | Antique Shop Old Man |
 
