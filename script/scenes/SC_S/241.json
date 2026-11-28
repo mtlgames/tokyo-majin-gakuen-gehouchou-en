@@ -7,8 +7,9 @@
   {
    "id": "SC_S/241/0/0",
    "jp": "{sbr0}{se212}{sbr1}{se29}{sbr2}{se59}{sbi3}{bk0}{fy}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}九角屋敷内―――夕七ツ刻{focw30}{sbi0}{bk1}【下忍】{r}御屋形様、準備が{r}整いまして御座います。{w}{c}",
-   "en": "{sbr0}{se212}{sbr1}{se29}{sbr2}{se59}{sbi3}{bk0}{fy}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}Kozunu Manor—4 p.m.{focw30}{sbi0}{bk1}【下忍】{r}御屋形様、準備が{r}整いまして御座います。{w}{c}",
-   "tl_cap": "Kozunu Manor—4 p.m."
+   "en": "{sbr0}{se212}{sbr1}{se29}{sbr2}{se59}{sbi3}{bk0}{fy}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}Kozunu Manor—4 p.m.{focw30}{sbi0}{bk1}【Lesser Ninja】{r}Master, all is in readiness.{w}{c}",
+   "tl_cap": "Kozunu Manor—4 p.m.",
+   "tl": "Master, all is in readiness."
   },
   {
    "id": "SC_S/241/0/1",
@@ -19,72 +20,86 @@
   {
    "id": "SC_S/241/0/2",
    "jp": "{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5165}{mi3}{mu27}【九角】{r}それでは、俺は、{l}今宵{(}こよい{)}より三日の間、{r}{l}降霊之儀{(}こうれいのぎ{)}の為に{l}等々力{(}とどろき{)}に入る。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5165}{mi3}{mu27}【Kozunu】{r}Then from tonight, for three days, I{r}shall enter Todoroki for the Rite of{w}{c}【Kozunu】{r}Spirit Descent.{w}{c}",
+   "tl": "Then from tonight, for three days, I shall enter Todoroki for the Rite of Spirit Descent."
   },
   {
    "id": "SC_S/241/0/3",
    "jp": "【九角】{r}後は、よろしく頼むぞ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I leave the rest in your hands.{w}{c}",
+   "tl": "I leave the rest in your hands."
   },
   {
    "id": "SC_S/241/0/4",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}天戒様、どうか、{r}気をつけて下さいな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}Tenkai-sama, please, do take care.{w}{c}",
+   "tl": "Tenkai-sama, please, do take care."
   },
   {
    "id": "SC_S/241/0/5",
    "jp": "【桔梗】{r}徳川が、嗅ぎ付けているかも{r}しれないですからね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}The Tokugawa may have caught the{r}scent, you know.{w}{c}",
+   "tl": "The Tokugawa may have caught the scent, you know."
   },
   {
    "id": "SC_S/241/0/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}{l}若{(}わか{)}。やはり、俺たちも{r}同行した方がいいのでは？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Young lord. Wouldn't it be better if{r}we went with you after all?{w}{c}",
+   "tl": "Young lord. Wouldn't it be better if we went with you after all?"
   },
   {
    "id": "SC_S/241/0/7",
    "jp": "【九角】{r}いや―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}No—.{w}{c}",
+   "tl": "No—."
   },
   {
    "id": "SC_S/241/0/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6082}【九角】{r}{l}美冬{(}みふゆ{)}と呼ばれるこの女の身体に、{r}{l}天海{(}てんかい{)}を降ろす為には、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6082}【Kozunu】{r}To bring Tenkai down into the body{r}of this woman called Mifuyu,{w}{c}",
+   "tl": "To bring Tenkai down into the body of this woman called Mifuyu,"
   },
   {
    "id": "SC_S/241/0/9",
    "jp": "【九角】{r}他に強い氣を発する者が{r}いるのは都合が悪いのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}it would not do to have others{r}nearby giving off strong ki.{w}{c}",
+   "tl": "it would not do to have others nearby giving off strong ki."
   },
   {
    "id": "SC_S/241/0/10",
    "jp": "【九角】{r}儀式は、俺だけで{l}執{(}と{)}り行う。お前たちは{r}万が一に備えておけ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I shall perform the rite alone. You{r}must be ready in case anything{w}{c}【Kozunu】{r}happens.{w}{c}",
+   "tl": "I shall perform the rite alone. You must be ready in case anything happens."
   },
   {
    "id": "SC_S/241/0/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}{l}御意{(}ぎょい{)}。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}As you command.{w}{c}",
+   "tl": "As you command."
   },
   {
    "id": "SC_S/241/0/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}まァ、俺たちに{l}任{(}まか{)}して、どーんッと{r}景気良く、やっちゃって下さいよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}Well, leave things to us and go do{r}it up big, with a bang!{w}{c}",
+   "tl": "Well, leave things to us and go do it up big, with a bang!"
   },
   {
    "id": "SC_S/241/0/13",
    "jp": "【桔梗】{r}坊や・・・事の重大さが{r}判ってんのかねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Little boy... I wonder if he{r}understands how serious this is.{w}{c}",
+   "tl": "Little boy... I wonder if he understands how serious this is."
   },
   {
    "id": "SC_S/241/0/14",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}俺を坊やと―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Don't call me little boy—,{w}{c}",
+   "tl": "Don't call me little boy—,"
   },
   {
    "id": "SC_S/241/0/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}じゃ、天戒様。{r}とにかく、気をつけて。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well, Tenkai-sama. Anyway, take{r}care.{w}{c}",
+   "tl": "Well, Tenkai-sama. Anyway, take care."
   },
   {
    "id": "SC_S/241/0/16",
@@ -95,12 +110,14 @@
   {
    "id": "SC_S/241/0/17",
    "jp": "{sbi0}{bk2}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}それでは、行くとするか。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Then let us be off.{w}{c}",
+   "tl": "Then let us be off."
   },
   {
    "id": "SC_S/241/0/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九桐】{r}若、くれぐれも用心を。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kudo】{r}Young lord, please be on your guard.{w}{c}",
+   "tl": "Young lord, please be on your guard."
   },
   {
    "id": "SC_S/241/0/19",
@@ -129,7 +146,8 @@
   {
    "id": "SC_S/241/0/23",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}・・・{pr17}。{r}お前は、この儀を―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}...{pr17}. You see this rite{r}as—,{w}{c}",
+   "tl": "...{pr17}. You see this rite as—,"
   },
   {
    "id": "SC_S/241/0/24",
@@ -158,7 +176,8 @@
   {
    "id": "SC_S/241/0/28",
    "jp": "【九角】{r}それでは、皆の者、{r}後を頼んだぞ―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Then, everyone, I leave things to{r}you—.{w}{c}",
+   "tl": "Then, everyone, I leave things to you—."
   },
   {
    "id": "SC_S/241/0/29",
@@ -183,12 +202,15 @@
   {
    "id": "SC_S/241/4/0",
    "jp": "{sbr0}{se01}{sbr1}{se45}{sbr2}{se211}{sbr3}{se46}{fy}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4328}{fi}夜氏之杜―――夕七ツ半刻{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{sbi0}{bk0}{w100}{sbo0}{bk0}{w20}【九桐】{r}この辺りも、{r}特に異常はないようだな。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se01}{sbr1}{se45}{sbr2}{se211}{sbr3}{se46}{fy}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4328}{fi}Yoshi Grove—5 p.m.{focw90}{sbi0}{bk1}{w40}{sbi0}{bk1}{sbi0}{bk0}{w100}{sbo0}{bk0}{w20}【Kudo】{r}Nothing out of the ordinary around{r}here either, it seems.{w}{c}",
+   "tl_cap": "Yoshi Grove—5 p.m.",
+   "tl": "Nothing out of the ordinary around here either, it seems."
   },
   {
    "id": "SC_S/241/4/1",
    "jp": "{sbo3}{bk2}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}少し休んで、もうひと廻りしたら、{r}村に戻るとしよう。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk2}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Let's rest a bit, make one more{r}round, and head back to the village.{w}{c}",
+   "tl": "Let's rest a bit, make one more round, and head back to the village."
   },
   {
    "id": "SC_S/241/4/2",
@@ -205,17 +227,20 @@
   {
    "id": "SC_S/241/4/4",
    "jp": "【九桐】{r}お前と出遭ってから、日々が{r}あっという間に過ぎていく気がするよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Since I met you, it feels like the{r}days fly by in no time.{w}{c}",
+   "tl": "Since I met you, it feels like the days fly by in no time."
   },
   {
    "id": "SC_S/241/4/5",
    "jp": "【九桐】{r}今までは、そんな風に{r}感じた事はなかったのだがな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I never used to feel that way{r}before.{w}{c}",
+   "tl": "I never used to feel that way before."
   },
   {
    "id": "SC_S/241/4/6",
    "jp": "【九桐】{r}お前は、そうは思わないか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Don't you think so too?{w}{c}",
+   "tl": "Don't you think so too?"
   },
   {
    "id": "SC_S/241/4/7",
@@ -225,12 +250,14 @@
   {
    "id": "SC_S/241/5/0",
    "jp": "【九桐】{r}なるほど、お前は夜の長い季節の方が{r}好きだという訳だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I see, so you like the seasons when{r}the nights are long.{w}{c}",
+   "tl": "I see, so you like the seasons when the nights are long."
   },
   {
    "id": "SC_S/241/5/1",
    "jp": "【九桐】{r}意外に大人しい好みなんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Surprisingly quiet tastes you have.{w}{c}",
+   "tl": "Surprisingly quiet tastes you have."
   },
   {
    "id": "SC_S/241/5/2",
@@ -240,17 +267,20 @@
   {
    "id": "SC_S/241/6/0",
    "jp": "【九桐】{r}そうだな。米粒ひとつ分ずつ・・・、{r}なんていうから、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Right. \"One grain of rice at a{r}time,\" as they say,{w}{c}",
+   "tl": "Right. \"One grain of rice at a time,\" as they say,"
   },
   {
    "id": "SC_S/241/6/1",
    "jp": "【九桐】{r}そうそう毎日目立って{r}進むもんじゃないが、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}so it's not as if it moves along{r}noticeably every day, but{w}{c}",
+   "tl": "so it's not as if it moves along noticeably every day, but"
   },
   {
    "id": "SC_S/241/6/2",
    "jp": "【九桐】{r}それだけに思い返すと{r}はっとするよな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}that's exactly why it catches you{r}off guard when you look back.{w}{c}",
+   "tl": "that's exactly why it catches you off guard when you look back."
   },
   {
    "id": "SC_S/241/6/3",
@@ -260,17 +290,20 @@
   {
    "id": "SC_S/241/7/0",
    "jp": "【九桐】{r}そうだな。米粒ひとつ分ずつ・・・、{r}なんていうから、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Right. \"One grain of rice at a{r}time,\" as they say,{w}{c}",
+   "tl": "Right. \"One grain of rice at a time,\" as they say,"
   },
   {
    "id": "SC_S/241/7/1",
    "jp": "【九桐】{r}そうそう毎日目立って{r}進むもんじゃないが、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}so it's not as if it moves along{r}noticeably every day, but{w}{c}",
+   "tl": "so it's not as if it moves along noticeably every day, but"
   },
   {
    "id": "SC_S/241/7/2",
    "jp": "【九桐】{r}それだけに思い返すと{r}はっとするよな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}that's exactly why it catches you{r}off guard when you look back.{w}{c}",
+   "tl": "that's exactly why it catches you off guard when you look back."
   },
   {
    "id": "SC_S/241/7/3",
@@ -280,12 +313,14 @@
   {
    "id": "SC_S/241/8/0",
    "jp": "【九桐】{r}なるほど、お前は夜の長い季節の方が{r}好きだという訳だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I see, so you like the seasons when{r}the nights are long.{w}{c}",
+   "tl": "I see, so you like the seasons when the nights are long."
   },
   {
    "id": "SC_S/241/8/1",
    "jp": "【九桐】{r}意外に大人しい好みなんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Surprisingly quiet tastes you have.{w}{c}",
+   "tl": "Surprisingly quiet tastes you have."
   },
   {
    "id": "SC_S/241/8/2",
@@ -295,12 +330,14 @@
   {
    "id": "SC_S/241/9/0",
    "jp": "【九桐】{r}ほう、昼が短くなってしまうのが{r}気に入らないか。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Oh, so you don't like the days{r}getting shorter?{w}{c}",
+   "tl": "Oh, so you don't like the days getting shorter?"
   },
   {
    "id": "SC_S/241/9/1",
    "jp": "【九桐】{r}まァ、お天道様の決める事だ。{r}腹を立てても仕方ないな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Well, that's for the sun to decide.{r}No use getting angry about it.{w}{c}",
+   "tl": "Well, that's for the sun to decide. No use getting angry about it."
   },
   {
    "id": "SC_S/241/9/2",
@@ -310,12 +347,14 @@
   {
    "id": "SC_S/241/10/0",
    "jp": "【九桐】{r}ほう、昼が短くなってしまうのが{r}気に入らないか。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Oh, so you don't like the days{r}getting shorter?{w}{c}",
+   "tl": "Oh, so you don't like the days getting shorter?"
   },
   {
    "id": "SC_S/241/10/1",
    "jp": "【九桐】{r}まァ、お天道様の決める事だ。{r}不満をいっても仕方がないな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Well, that's for the sun to decide.{r}No use complaining about it.{w}{c}",
+   "tl": "Well, that's for the sun to decide. No use complaining about it."
   },
   {
    "id": "SC_S/241/10/2",
@@ -325,22 +364,26 @@
   {
    "id": "SC_S/241/11/0",
    "jp": "【九桐】{r}お前にはそう感じられなかったか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You didn't feel that way?{w}{c}",
+   "tl": "You didn't feel that way?"
   },
   {
    "id": "SC_S/241/11/1",
    "jp": "【九桐】{r}まァ、毎日米粒ひとつ分ずつだと{r}いうからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Well, \"one grain of rice a day,\" as{r}they say.{w}{c}",
+   "tl": "Well, \"one grain of rice a day,\" as they say."
   },
   {
    "id": "SC_S/241/11/2",
    "jp": "【九桐】{r}そう目立って毎日進むもんじゃない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}It doesn't move along noticeably{r}every day.{w}{c}",
+   "tl": "It doesn't move along noticeably every day."
   },
   {
    "id": "SC_S/241/11/3",
    "jp": "【九桐】{r}だが、それだけに、ある日振り返って{r}みると、はっとするよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But that's exactly why, when you{r}look back one day, it catches you{w}{c}【Kudo】{r}off guard.{w}{c}",
+   "tl": "But that's exactly why, when you look back one day, it catches you off guard."
   },
   {
    "id": "SC_S/241/11/4",
@@ -350,22 +393,26 @@
   {
    "id": "SC_S/241/12/0",
    "jp": "【九桐】{r}お前にはそう感じられなかったか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You didn't feel that way?{w}{c}",
+   "tl": "You didn't feel that way?"
   },
   {
    "id": "SC_S/241/12/1",
    "jp": "【九桐】{r}まァ、毎日米粒ひとつ分ずつだと{r}いうからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Well, \"one grain of rice a day,\" as{r}they say.{w}{c}",
+   "tl": "Well, \"one grain of rice a day,\" as they say."
   },
   {
    "id": "SC_S/241/12/2",
    "jp": "【九桐】{r}そう目立って毎日進むもんじゃない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}It doesn't move along noticeably{r}every day.{w}{c}",
+   "tl": "It doesn't move along noticeably every day."
   },
   {
    "id": "SC_S/241/12/3",
    "jp": "【九桐】{r}だが、それだけに、ある日振り返って{r}みると、はっとするよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But that's exactly why, when you{r}look back one day, it catches you{w}{c}【Kudo】{r}off guard.{w}{c}",
+   "tl": "But that's exactly why, when you look back one day, it catches you off guard."
   },
   {
    "id": "SC_S/241/12/4",
@@ -375,22 +422,26 @@
   {
    "id": "SC_S/241/13/0",
    "jp": "【九桐】{r}お前にはそう感じられなかったか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You didn't feel that way?{w}{c}",
+   "tl": "You didn't feel that way?"
   },
   {
    "id": "SC_S/241/13/1",
    "jp": "【九桐】{r}まァ、毎日米粒ひとつ分ずつだと{r}いうからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Well, \"one grain of rice a day,\" as{r}they say.{w}{c}",
+   "tl": "Well, \"one grain of rice a day,\" as they say."
   },
   {
    "id": "SC_S/241/13/2",
    "jp": "【九桐】{r}そう目立って毎日進むもんじゃない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}It doesn't move along noticeably{r}every day.{w}{c}",
+   "tl": "It doesn't move along noticeably every day."
   },
   {
    "id": "SC_S/241/13/3",
    "jp": "【九桐】{r}だが、それだけに、ある日振り返って{r}みると、はっとするよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But that's exactly why, when you{r}look back one day, it catches you{w}{c}【Kudo】{r}off guard.{w}{c}",
+   "tl": "But that's exactly why, when you look back one day, it catches you off guard."
   },
   {
    "id": "SC_S/241/13/4",
@@ -400,27 +451,32 @@
   {
    "id": "SC_S/241/14/0",
    "jp": "【九桐】{r}季節は、やがて、{r}秋になり、冬になる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Before long, the seasons will turn{r}to autumn, and to winter.{w}{c}",
+   "tl": "Before long, the seasons will turn to autumn, and to winter."
   },
   {
    "id": "SC_S/241/14/1",
    "jp": "【九桐】{r}その頃、俺たちは{r}どうなっているのだろうか。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What will have become of us by then,{r}I wonder.{w}{c}",
+   "tl": "What will have become of us by then, I wonder."
   },
   {
    "id": "SC_S/241/14/2",
    "jp": "【九桐】{r}江戸は―――、{r}鬼道衆は―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Edo—, the Kido Clan—,{w}{c}",
+   "tl": "Edo—, the Kido Clan—,"
   },
   {
    "id": "SC_S/241/14/3",
    "jp": "【九桐】{r}そして、俺たちの闘いは―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}and our fight—.{w}{c}",
+   "tl": "and our fight—."
   },
   {
    "id": "SC_S/241/14/4",
    "jp": "【九桐】{r}あの龍閃組とかいう奴らとの{r}決着はついているのだろうか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Will things be settled with those{r}Ryusengumi people by then?{w}{c}",
+   "tl": "Will things be settled with those Ryusengumi people by then?"
   },
   {
    "id": "SC_S/241/14/5",
@@ -431,12 +487,14 @@
   {
    "id": "SC_S/241/14/6",
    "jp": "{mo3}{sbi0}{bk3}{w30}【九桐】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk3}{w30}【Kudo】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/241/14/7",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se41}{sbr3}{se002}{ef01x+000y+000w+000h+000s3bi3}{bg4328}{mi0}{mu41}【九桐】{r}鳥が・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se41}{sbr3}{se002}{ef01x+000y+000w+000h+000s3bi3}{bg4328}{mi0}{mu41}【Kudo】{r}The birds...{w}{c}",
+   "tl": "The birds..."
   },
   {
    "id": "SC_S/241/14/8",
@@ -453,12 +511,14 @@
   {
    "id": "SC_S/241/14/10",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5244}{sbi0}{bk1}【九桐】{r}猫？{r}何故、こんな処に？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5244}{sbi0}{bk1}【Kudo】{r}A cat? What's it doing in a place{r}like this?{w}{c}",
+   "tl": "A cat? What's it doing in a place like this?"
   },
   {
    "id": "SC_S/241/14/11",
    "jp": "{sbi0}{bk1}【少女の声】{r}{l}花梨{(}かりん{)}―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}【Girl's Voice】{r}Karin—.{w}{c}",
+   "tl": "Karin—."
   },
   {
    "id": "SC_S/241/14/12",
@@ -469,117 +529,140 @@
   {
    "id": "SC_S/241/14/13",
    "jp": "【少女の声】{r}花梨―――。{w}{c}",
-   "en": ""
+   "en": "【Girl's Voice】{r}Karin—.{w}{c}",
+   "tl": "Karin—."
   },
   {
    "id": "SC_S/241/14/14",
    "jp": "{sbi0}{bk1}【少女の声】{r}あッ、そこにいたのね？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}【Girl's Voice】{r}Ah, there you are!{w}{c}",
+   "tl": "Ah, there you are!"
   },
   {
    "id": "SC_S/241/14/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4354}{sbi0}{bk0}{w60}{mo3}{w40}{sbo0}{bk0}{w10}{mi3}{mu15}{ef13x+000y+000w+000h+000s3ci3}{ch06105}{xa30680}【少女】{r}――――――ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4354}{sbi0}{bk0}{w60}{mo3}{w40}{sbo0}{bk0}{w10}{mi3}{mu15}{ef13x+000y+000w+000h+000s3ci3}{ch06105}{xa30680}【Girl】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/241/14/16",
    "jp": "【九桐】{r}何だ、君は？{r}何処から来た？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What's this, who are you? Where did{r}you come from?{w}{c}",
+   "tl": "What's this, who are you? Where did you come from?"
   },
   {
    "id": "SC_S/241/14/17",
    "jp": "【少女】{r}あ・・・あたし・・・、{r}あの・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Ah... I... um...{w}{c}",
+   "tl": "Ah... I... um..."
   },
   {
    "id": "SC_S/241/14/18",
    "jp": "【九桐】{r}ひとりか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Are you alone?{w}{c}",
+   "tl": "Are you alone?"
   },
   {
    "id": "SC_S/241/14/19",
    "jp": "【少女】{r}あ・・・わたッ、わたし・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Ah... I-I, I...{w}{c}",
+   "tl": "Ah... I-I, I..."
   },
   {
    "id": "SC_S/241/14/20",
    "jp": "【少年の声】{r}お{l}政{(}せい{)}ちゃんッ！！{w}{c}",
-   "en": ""
+   "en": "【Boy's Voice】{r}Omasa-chan!!{w}{c}",
+   "tl": "Omasa-chan!!"
   },
   {
    "id": "SC_S/241/14/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【お政】{r}{l}又一郎{(}またいちろう{)}さんッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Omasa】{r}Mataichiro-san!!{w}{c}",
+   "tl": "Mataichiro-san!!"
   },
   {
    "id": "SC_S/241/14/22",
    "jp": "{sbi0}{bk3}{w80}{sbo0}{bk3}{w10}{ef13x+000y+000w+000h+000s3ci3}{ch11600}【又一郎】{r}はァ、はァ、はァ―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{w80}{sbo0}{bk3}{w10}{ef13x+000y+000w+000h+000s3ci3}{ch11600}【Mataichiro】{r}Haah, haah, haah—.{w}{c}",
+   "tl": "Haah, haah, haah—."
   },
   {
    "id": "SC_S/241/14/23",
    "jp": "【又一郎】{r}駄目じゃないか、{r}ひとりで先に行っては。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}You mustn't run on ahead by{r}yourself.{w}{c}",
+   "tl": "You mustn't run on ahead by yourself."
   },
   {
    "id": "SC_S/241/14/24",
    "jp": "【お政】{r}ごめんなさい・・・、{r}花梨がいなくなったんで。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}I'm sorry... Karin had wandered off.{w}{c}",
+   "tl": "I'm sorry... Karin had wandered off."
   },
   {
    "id": "SC_S/241/14/25",
    "jp": "【又一郎】{r}何事もなくて良かった・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Thank goodness nothing happened...{w}{c}",
+   "tl": "Thank goodness nothing happened..."
   },
   {
    "id": "SC_S/241/14/26",
    "jp": "【又一郎】{r}お前ら・・・、{r}{l}備前屋{(}びぜんや{)}に雇われた奴らか？{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}You there... are you men hired by{r}Bizenya?{w}{c}",
+   "tl": "You there... are you men hired by Bizenya?"
   },
   {
    "id": "SC_S/241/14/27",
    "jp": "【九桐】{r}びぜんや？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Bizenya?{w}{c}",
+   "tl": "Bizenya?"
   },
   {
    "id": "SC_S/241/14/28",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch11601}【又一郎】{r}おッ、お政ちゃんには{r}指一本触れさせないぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch11601}【Mataichiro】{r}I-I won't let you lay a finger on{r}Omasa-chan!!{w}{c}",
+   "tl": "I-I won't let you lay a finger on Omasa-chan!!"
   },
   {
    "id": "SC_S/241/14/29",
    "jp": "【お政】{r}又一郎さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san...{w}{c}",
+   "tl": "Mataichiro-san..."
   },
   {
    "id": "SC_S/241/14/30",
    "jp": "【又一郎】{r}お政ちゃん、{r}早く逃げるんだッ！！{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Omasa-chan, run, quickly!!{w}{c}",
+   "tl": "Omasa-chan, run, quickly!!"
   },
   {
    "id": "SC_S/241/14/31",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr1}{se003}{ef01x+000y+000w+000h+000s3bi3}{bg4328}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}逃げるのは構わんが、{r}この山には鬼が出るぞ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbr1}{se003}{ef01x+000y+000w+000h+000s3bi3}{bg4328}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Run if you like, but oni come out on{r}this mountain.{w}{c}",
+   "tl": "Run if you like, but oni come out on this mountain."
   },
   {
    "id": "SC_S/241/14/32",
    "jp": "【又一郎】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_S/241/14/33",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}鬼は、人間の肉が好物だそうだ。{r}特に、生きた人間の肉がな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}They say oni love human flesh.{r}Especially the flesh of the living.{w}{c}",
+   "tl": "They say oni love human flesh. Especially the flesh of the living."
   },
   {
    "id": "SC_S/241/14/34",
    "jp": "【九桐】{r}せいぜい喰われんように{r}気をつける事だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Do your best not to get eaten.{w}{c}",
+   "tl": "Do your best not to get eaten."
   },
   {
    "id": "SC_S/241/14/35",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/14/36",
@@ -590,87 +673,104 @@
   {
    "id": "SC_S/241/14/37",
    "jp": "{mo3}{sbi3}{bk2}{sbi0}{bk1}{w40}【又一郎】{r}・・・{l}痛{(}つ{)}ッ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi3}{bk2}{sbi0}{bk1}{w40}【Mataichiro】{r}...Ow.{w}{c}",
+   "tl": "...Ow."
   },
   {
    "id": "SC_S/241/14/38",
    "jp": "{sbo0}{bk1}【お政】{r}又一郎さんッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk1}【Omasa】{r}Mataichiro-san!!{w}{c}",
+   "tl": "Mataichiro-san!!"
   },
   {
    "id": "SC_S/241/14/39",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4354}【又一郎】{r}ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4354}【Mataichiro】{r}Ugh...{w}{c}",
+   "tl": "Ugh..."
   },
   {
    "id": "SC_S/241/14/40",
    "jp": "【九桐】{r}やれやれ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Good grief.{w}{c}",
+   "tl": "Good grief."
   },
   {
    "id": "SC_S/241/14/41",
    "jp": "{sbi0}{bk0}{w100}{sbo0}{bk0}【九桐】{r}ふむ・・・{l}刀傷{(}かたなきず{)}か。{r}かなり、ばっさりと{l}斬{(}や{)}られたな。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w100}{sbo0}{bk0}【Kudo】{r}Hm... a sword wound. Someone cut him{r}down good and deep.{w}{c}",
+   "tl": "Hm... a sword wound. Someone cut him down good and deep."
   },
   {
    "id": "SC_S/241/14/42",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}よく今まで動けたものだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}It's a wonder he could move at all.{w}{c}",
+   "tl": "It's a wonder he could move at all."
   },
   {
    "id": "SC_S/241/14/43",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/14/44",
    "jp": "【九桐】{r}女。腰の帯を{l}解{(}ほど{)}いて、{r}傷の上を縛り、{l}止血{(}しけつ{)}しておけ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Woman. Untie your sash, bind it over{r}the wound, and stop the bleeding.{w}{c}",
+   "tl": "Woman. Untie your sash, bind it over the wound, and stop the bleeding."
   },
   {
    "id": "SC_S/241/14/45",
    "jp": "【九桐】{r}それで、{l}大分{(}だいぶ{)}違う筈だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}That should make a big difference.{w}{c}",
+   "tl": "That should make a big difference."
   },
   {
    "id": "SC_S/241/14/46",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九桐】{r}少し休んだら、この方角に{r}真っ直ぐ歩いて行くがいい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kudo】{r}Once you've rested a bit, walk{r}straight in this direction.{w}{c}",
+   "tl": "Once you've rested a bit, walk straight in this direction."
   },
   {
    "id": "SC_S/241/14/47",
    "jp": "【九桐】{r}そうすれば、{r}山から下りられる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}That way, you'll get down off the{r}mountain.{w}{c}",
+   "tl": "That way, you'll get down off the mountain."
   },
   {
    "id": "SC_S/241/14/48",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch06100}【お政】{r}あの―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch06100}【Omasa】{r}Um—,{w}{c}",
+   "tl": "Um—,"
   },
   {
    "id": "SC_S/241/14/49",
    "jp": "【九桐】{r}何だ？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What?{w}{c}",
+   "tl": "What?"
   },
   {
    "id": "SC_S/241/14/50",
    "jp": "{sbo3}{bk2}{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch06105}【お政】{r}あのッ。見ず知らずで{l}不躾{(}ぶしつけ{)}なのは{r}承知の上でお願いしますッ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk2}{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch06105}【Omasa】{r}Um! I know it's rude to ask a{r}stranger, but I beg you!{w}{c}",
+   "tl": "Um! I know it's rude to ask a stranger, but I beg you!"
   },
   {
    "id": "SC_S/241/14/51",
    "jp": "【お政】{r}私たちを―――、{r}又一郎さんを助けて下さいッ！！{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Please help us—, help{r}Mataichiro-san!!{w}{c}",
+   "tl": "Please help us—, help Mataichiro-san!!"
   },
   {
    "id": "SC_S/241/14/52",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【お政】{r}お願いしますッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Omasa】{r}Please!!{w}{c}",
+   "tl": "Please!!"
   },
   {
    "id": "SC_S/241/14/53",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4328}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}ふむ・・・。{r}どうする、{pr19}？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4328}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hm... What'll we do, {pr19}?{w}{c}",
+   "tl": "Hm... What'll we do, {pr19}?"
   },
   {
    "id": "SC_S/241/14/54",
@@ -686,7 +786,8 @@
   {
    "id": "SC_S/241/15/1",
    "jp": "【九桐】{r}お前は彼らに他意はないと{r}読んだんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So you read that they mean no harm.{w}{c}",
+   "tl": "So you read that they mean no harm."
   },
   {
    "id": "SC_S/241/15/2",
@@ -702,7 +803,8 @@
   {
    "id": "SC_S/241/16/1",
    "jp": "【九桐】{r}お前は彼らに他意はないと{r}読んだんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So you read that they mean no harm.{w}{c}",
+   "tl": "So you read that they mean no harm."
   },
   {
    "id": "SC_S/241/16/2",
@@ -718,7 +820,8 @@
   {
    "id": "SC_S/241/17/1",
    "jp": "【九桐】{r}お前は彼らに他意はないと{r}読んだんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So you read that they mean no harm.{w}{c}",
+   "tl": "So you read that they mean no harm."
   },
   {
    "id": "SC_S/241/17/2",
@@ -734,7 +837,8 @@
   {
    "id": "SC_S/241/18/1",
    "jp": "【九桐】{r}お前は彼らに他意はないと{r}読んだんだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So you read that they mean no harm.{w}{c}",
+   "tl": "So you read that they mean no harm."
   },
   {
    "id": "SC_S/241/18/2",
@@ -799,42 +903,50 @@
   {
    "id": "SC_S/241/24/0",
    "jp": "【お政】{r}お願いします・・・。{r}どうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Please... I beg you...{w}{c}",
+   "tl": "Please... I beg you..."
   },
   {
    "id": "SC_S/241/24/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}しかし、何故、俺たちが、{r}君たちを救けなければならない？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}But why should we have to save you?{w}{c}",
+   "tl": "But why should we have to save you?"
   },
   {
    "id": "SC_S/241/24/2",
    "jp": "【九桐】{r}君たちがどうなろうと、{r}俺たちには関係のない事だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Whatever becomes of you is no{r}concern of ours.{w}{c}",
+   "tl": "Whatever becomes of you is no concern of ours."
   },
   {
    "id": "SC_S/241/24/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}違うかね？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Am I wrong?{w}{c}",
+   "tl": "Am I wrong?"
   },
   {
    "id": "SC_S/241/24/4",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/24/5",
    "jp": "【又一郎】{r}お政ちゃん・・・いいんだ。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Omasa-chan... it's all right.{w}{c}",
+   "tl": "Omasa-chan... it's all right."
   },
   {
    "id": "SC_S/241/24/6",
    "jp": "【お政】{r}又一郎さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san...{w}{c}",
+   "tl": "Mataichiro-san..."
   },
   {
    "id": "SC_S/241/24/7",
    "jp": "【又一郎】{r}こんな時代に生まれなければ、{r}こんな事にはならなかった。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}If we hadn't been born in times like{r}these, this would never have{w}{c}【Mataichiro】{r}happened.{w}{c}",
+   "tl": "If we hadn't been born in times like these, this would never have happened."
   },
   {
    "id": "SC_S/241/24/8",
@@ -845,12 +957,14 @@
   {
    "id": "SC_S/241/24/9",
    "jp": "【又一郎】{r}好きな人とも{l}添{(}そ{)}い{l}遂{(}と{)}げられず、金と{r}権力を持つ者だけが願いを叶えられる。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}We can't even marry the one we love,{r}and only those with money and power{w}{c}【Mataichiro】{r}get their wishes granted.{w}{c}",
+   "tl": "We can't even marry the one we love, and only those with money and power get their wishes granted."
   },
   {
    "id": "SC_S/241/24/10",
    "jp": "【又一郎】{r}こんな時代・・・。{r}ううッ・・・幕府など{l}糞食{(}くそく{)}らえだ。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Times like these... Ugh... To hell{r}with the shogunate.{w}{c}",
+   "tl": "Times like these... Ugh... To hell with the shogunate."
   },
   {
    "id": "SC_S/241/24/11",
@@ -861,7 +975,8 @@
   {
    "id": "SC_S/241/24/12",
    "jp": "【又一郎】{r}こんな時代・・・、{r}滅びてしまえばいい。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Times like these... they can just go{r}to ruin.{w}{c}",
+   "tl": "Times like these... they can just go to ruin."
   },
   {
    "id": "SC_S/241/24/13",
@@ -872,73 +987,87 @@
   {
    "id": "SC_S/241/24/14",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}・・・面白い。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}...Interesting.{w}{c}",
+   "tl": "...Interesting."
   },
   {
    "id": "SC_S/241/24/15",
    "jp": "【又一郎】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/24/16",
    "jp": "【九桐】{r}実に、面白い。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Truly interesting.{w}{c}",
+   "tl": "Truly interesting."
   },
   {
    "id": "SC_S/241/24/17",
    "jp": "【お政】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/24/18",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}迷い込んだとはいえ、ここまで、{r}辿り着いた二人の{l}宿星{(}しゅくせい{)}。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}Lost though you were, the destiny{r}stars of the two of you who made it{w}{c}【Kudo】{r}this far—{w}{c}",
+   "tl": "Lost though you were, the destiny stars of the two of you who made it this far—"
   },
   {
    "id": "SC_S/241/24/19",
    "jp": "【九桐】{r}この九桐　尚雲―――、{r}しかと、見届けた。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I, Shoun Kudo, have seen them{r}clearly.{w}{c}",
+   "tl": "I, Shoun Kudo, have seen them clearly."
   },
   {
    "id": "SC_S/241/24/20",
    "jp": "【又一郎・お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro and Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/24/21",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}ついて来るがいい。{r}お前たちを案内しようじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Come along. I'll show you the way.{w}{c}",
+   "tl": "Come along. I'll show you the way."
   },
   {
    "id": "SC_S/241/24/22",
    "jp": "【九桐】{r}鬼たちの{l}慟哭{(}どうこく{)}の村へな―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}To the village where the oni wail—.{w}{c}",
+   "tl": "To the village where the oni wail—."
   },
   {
    "id": "SC_S/241/24/23",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se31}{sbr1}{se32}{sbr2}{se105}{sbr3}{se212}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi5}{bg4505}{w20}{fi}鬼哭村屋敷―――暮六ツ半刻{focw40}{sbi0}{bk0}{w60}{sbo0}{bk0}{xa30272}【桔梗】{r}おや？{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se31}{sbr1}{se32}{sbr2}{se105}{sbr3}{se212}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi5}{bg4505}{w20}{fi}鬼哭村屋敷―――暮六ツ半刻{focw40}{sbi0}{bk0}{w60}{sbo0}{bk0}{xa30272}【Kikyo】{r}Oh?{w}{c}",
-   "tl": "Oh?"
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se31}{sbr1}{se32}{sbr2}{se105}{sbr3}{se212}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi5}{bg4505}{w20}{fi}Kikoku Manor—7 p.m.{focw40}{sbi0}{bk0}{w60}{sbo0}{bk0}{xa30272}【Kikyo】{r}Oh?{w}{c}",
+   "tl": "Oh?",
+   "tl_cap": "Kikoku Manor—7 p.m."
   },
   {
    "id": "SC_S/241/24/24",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}【九桐】{r}今、戻った。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}【Kudo】{r}I'm back.{w}{c}",
+   "tl": "I'm back."
   },
   {
    "id": "SC_S/241/24/25",
    "jp": "{sbi0}{bk2}{w40}【桔梗】{r}{pr18}に九桐じゃないか。{r}随分と遅かったね。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w40}【Kikyo】{r}If it isn't {pr18} and Kudo.{r}You're awfully late.{w}{c}",
+   "tl": "If it isn't {pr18} and Kudo. You're awfully late."
   },
   {
    "id": "SC_S/241/24/26",
    "jp": "{sbo3}{bk3}{w60}{sbo0}{bk2}{w10}{mi3}{mu44}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}あァ、ちょいと{r}拾い物をしててな―――。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk3}{w60}{sbo0}{bk2}{w10}{mi3}{mu44}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Yeah, we picked something up along{r}the way—.{w}{c}",
+   "tl": "Yeah, we picked something up along the way—."
   },
   {
    "id": "SC_S/241/24/27",
    "jp": "{sbr0}{se41}【桔梗】{r}拾い物？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se41}【Kikyo】{r}Picked something up?{w}{c}",
+   "tl": "Picked something up?"
   },
   {
    "id": "SC_S/241/24/28",
@@ -949,52 +1078,62 @@
   {
    "id": "SC_S/241/24/29",
    "jp": "{sbi0}{bk0}【桔梗】{r}猫の声・・・？{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Kikyo】{r}A cat's voice...?{w}{c}",
+   "tl": "A cat's voice...?"
   },
   {
    "id": "SC_S/241/24/30",
    "jp": "{sbi0}{bk0}【又一郎・お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Mataichiro and Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/24/31",
    "jp": "【桔梗】{r}おや？どうしたんだい？{r}その子たちは？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Oh? What's this? Who are these kids?{w}{c}",
+   "tl": "Oh? What's this? Who are these kids?"
   },
   {
    "id": "SC_S/241/24/32",
    "jp": "【九桐】{r}森で拾ったんだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I picked them up in the forest.{w}{c}",
+   "tl": "I picked them up in the forest."
   },
   {
    "id": "SC_S/241/24/33",
    "jp": "【桔梗】{r}森で？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}In the forest?{w}{c}",
+   "tl": "In the forest?"
   },
   {
    "id": "SC_S/241/24/34",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}九桐、お前、{r}何でも拾ってくるなよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Kudo, quit bringin' home every{r}little thing ya find.{w}{c}",
+   "tl": "Kudo, quit bringin' home every little thing ya find."
   },
   {
    "id": "SC_S/241/24/35",
    "jp": "【風祭】{r}この間だって、お前が{l}墓地{(}ぼ　ち{)}で拾って来た{r}{l}墓石{(}はかいし{)}、俺が返しに行ったんだからな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Just the other day, I had to go{r}return that gravestone you picked up{w}{c}【Kazamatsuri】{r}at the cemetery.{w}{c}",
+   "tl": "Just the other day, I had to go return that gravestone you picked up at the cemetery."
   },
   {
    "id": "SC_S/241/24/36",
    "jp": "【九桐】{r}いいじゃないか、別に。あの墓石に{r}使われている石、中々の{l}上物{(}じょうもの{)}だったぞ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What's wrong with that? The stone in{r}that gravestone was quite fine{w}{c}【Kudo】{r}quality, you know.{w}{c}",
+   "tl": "What's wrong with that? The stone in that gravestone was quite fine quality, you know."
   },
   {
    "id": "SC_S/241/24/37",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}んなもん持って来て、{r}{l}祟{(}たた{)}られたら、どーすんだよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}If ya bring stuff like that home and{r}it curses us, whaddaya gonna do!!{w}{c}",
+   "tl": "If ya bring stuff like that home and it curses us, whaddaya gonna do!!"
   },
   {
    "id": "SC_S/241/24/38",
    "jp": "【九桐】{r}ふんッ、肝っ玉の小さい奴だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Hmph, what a coward.{w}{c}",
+   "tl": "Hmph, what a coward."
   },
   {
    "id": "SC_S/241/24/39",
@@ -1005,52 +1144,62 @@
   {
    "id": "SC_S/241/24/40",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そんな事より、{r}この子たちは何者だい？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Never mind that, who are these kids?{w}{c}",
+   "tl": "Never mind that, who are these kids?"
   },
   {
    "id": "SC_S/241/24/41",
    "jp": "【九桐】{r}山に迷い込んだらしくてな。男の方が{r}怪我をしているんで連れて来た。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}They seem to have wandered onto the{r}mountain. The boy's hurt, so I{w}{c}【Kudo】{r}brought them.{w}{c}",
+   "tl": "They seem to have wandered onto the mountain. The boy's hurt, so I brought them."
   },
   {
    "id": "SC_S/241/24/42",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}へえ、珍しいじゃないか。{r}あんたが人助けなんてさ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Well, that's unusual. You, helping{r}people.{w}{c}",
+   "tl": "Well, that's unusual. You, helping people."
   },
   {
    "id": "SC_S/241/24/43",
    "jp": "【九桐】{r}この者たちも、時代を{r}{l}憂{(}うれ{)}える者らしいんでな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}These two seem to be people who{r}grieve over the times, too.{w}{c}",
+   "tl": "These two seem to be people who grieve over the times, too."
   },
   {
    "id": "SC_S/241/24/44",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}・・・なるほどね。{r}そういう事かい。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}...I see. So that's how it is.{w}{c}",
+   "tl": "...I see. So that's how it is."
   },
   {
    "id": "SC_S/241/24/45",
    "jp": "【桔梗】{r}あんたたち名前は？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}What are your names?{w}{c}",
+   "tl": "What are your names?"
   },
   {
    "id": "SC_S/241/24/46",
    "jp": "【又一郎】{r}ぼッ、僕は、又一郎。{r}こっちが、お政。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}I-I'm Mataichiro. And this is Omasa.{w}{c}",
+   "tl": "I-I'm Mataichiro. And this is Omasa."
   },
   {
    "id": "SC_S/241/24/47",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/24/48",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}そう、びくつくんじゃないよ。{r}別に取って喰やしないからさ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Don't be so jumpy. Nobody's going to{r}eat you.{w}{c}",
+   "tl": "Don't be so jumpy. Nobody's going to eat you."
   },
   {
    "id": "SC_S/241/24/49",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}あたしらは、あんたたちの味方だよ。{r}ねえ？{pr18}。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}We're on your side. Right,{r}{pr18}?{w}{c}",
+   "tl": "We're on your side. Right, {pr18}?"
   },
   {
    "id": "SC_S/241/24/50",
@@ -1060,7 +1209,8 @@
   {
    "id": "SC_S/241/25/0",
    "jp": "【桔梗】{r}ふふふ、そうさね。{r}かわいがってあげるよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh heh, that's right. We'll{r}take good care of you.{w}{c}",
+   "tl": "Heh heh heh, that's right. We'll take good care of you."
   },
   {
    "id": "SC_S/241/25/1",
@@ -1070,7 +1220,8 @@
   {
    "id": "SC_S/241/26/0",
    "jp": "【桔梗】{r}ふふふ、そうさね。{r}あたしらを信用おし。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh heh, that's right. Go on and{r}trust us.{w}{c}",
+   "tl": "Heh heh heh, that's right. Go on and trust us."
   },
   {
    "id": "SC_S/241/26/1",
@@ -1080,7 +1231,8 @@
   {
    "id": "SC_S/241/27/0",
    "jp": "【桔梗】{r}ふふふ、そうさね。{r}あたしらを信用おし。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh heh, that's right. Go on and{r}trust us.{w}{c}",
+   "tl": "Heh heh heh, that's right. Go on and trust us."
   },
   {
    "id": "SC_S/241/27/1",
@@ -1090,7 +1242,8 @@
   {
    "id": "SC_S/241/28/0",
    "jp": "【桔梗】{r}ふふふ、そうさね。{r}あたしらを信用おし。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh heh, that's right. Go on and{r}trust us.{w}{c}",
+   "tl": "Heh heh heh, that's right. Go on and trust us."
   },
   {
    "id": "SC_S/241/28/1",
@@ -1100,7 +1253,8 @@
   {
    "id": "SC_S/241/29/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}馬鹿だねえ。そんな顔をしたら、{r}余計、怖がらせるだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Silly thing. Make a face like that{r}and you'll only scare them more,{w}{c}【Kikyo】{r}won't you?{w}{c}",
+   "tl": "Silly thing. Make a face like that and you'll only scare them more, won't you?"
   },
   {
    "id": "SC_S/241/29/1",
@@ -1110,7 +1264,8 @@
   {
    "id": "SC_S/241/30/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}馬鹿だねえ。そんな顔をしたら、{r}余計、怖がらせるだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Silly thing. Make a face like that{r}and you'll only scare them more,{w}{c}【Kikyo】{r}won't you?{w}{c}",
+   "tl": "Silly thing. Make a face like that and you'll only scare them more, won't you?"
   },
   {
    "id": "SC_S/241/30/1",
@@ -1120,7 +1275,8 @@
   {
    "id": "SC_S/241/31/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}馬鹿だねえ。そんな態度をしたら、{r}余計、怖がらせるだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Silly thing. Act like that and{r}you'll only scare them more, won't{w}{c}【Kikyo】{r}you?{w}{c}",
+   "tl": "Silly thing. Act like that and you'll only scare them more, won't you?"
   },
   {
    "id": "SC_S/241/31/1",
@@ -1130,7 +1286,8 @@
   {
    "id": "SC_S/241/32/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}馬鹿だねえ。そんな態度をしたら、{r}余計、怖がらせるだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Silly thing. Act like that and{r}you'll only scare them more, won't{w}{c}【Kikyo】{r}you?{w}{c}",
+   "tl": "Silly thing. Act like that and you'll only scare them more, won't you?"
   },
   {
    "id": "SC_S/241/32/1",
@@ -1140,7 +1297,8 @@
   {
    "id": "SC_S/241/33/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}馬鹿だねえ。そんな態度をしたら、{r}余計、怖がらせるだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Silly thing. Act like that and{r}you'll only scare them more, won't{w}{c}【Kikyo】{r}you?{w}{c}",
+   "tl": "Silly thing. Act like that and you'll only scare them more, won't you?"
   },
   {
    "id": "SC_S/241/33/1",
@@ -1150,72 +1308,86 @@
   {
    "id": "SC_S/241/34/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}そうだな。まずは、君たちの{r}素性を話してもらおうか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Right. First, let's have you tell us{r}who you are.{w}{c}",
+   "tl": "Right. First, let's have you tell us who you are."
   },
   {
    "id": "SC_S/241/34/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}ひとついっておくが、喋らなければ、{r}ここで死んでもらうまでだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}I'll say this once: if you don't{r}talk, you'll simply die here.{w}{c}",
+   "tl": "I'll say this once: if you don't talk, you'll simply die here."
   },
   {
    "id": "SC_S/241/34/2",
    "jp": "【九桐】{r}この村の存在を、{l}余人{(}よじん{)}に{r}知られる訳にはいかないのでな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}We can't have outsiders learning{r}this village exists.{w}{c}",
+   "tl": "We can't have outsiders learning this village exists."
   },
   {
    "id": "SC_S/241/34/3",
    "jp": "{mo3}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/34/4",
    "jp": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4506}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06100}【お政】{r}私たちは・・・逃げて来たんです。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg4506}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06100}【Omasa】{r}We... ran away.{w}{c}",
+   "tl": "We... ran away."
   },
   {
    "id": "SC_S/241/34/5",
    "jp": "【桔梗】{r}逃げて来た？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Ran away?{w}{c}",
+   "tl": "Ran away?"
   },
   {
    "id": "SC_S/241/34/6",
    "jp": "【お政】{r}又一郎さんは、新川の{l}酒問屋{(}さかどんや{)}で{l}丁稚{(}でっち{)}を{r}私は吉原で遊女をしていました。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san was an apprentice at{r}a sake wholesaler in Shinkawa, and I{w}{c}【Omasa】{r}was a courtesan in Yoshiwara.{w}{c}",
+   "tl": "Mataichiro-san was an apprentice at a sake wholesaler in Shinkawa, and I was a courtesan in Yoshiwara."
   },
   {
    "id": "SC_S/241/34/7",
    "jp": "【お政】{r}ほんの数日前の話です。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}It was only a few days ago.{w}{c}",
+   "tl": "It was only a few days ago."
   },
   {
    "id": "SC_S/241/34/8",
    "jp": "【お政】{r}外国相手に{l}生糸{(}きいと{)}を売って{r}財を築いた豪商の旦那さんが、{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}A wealthy merchant who made his{r}fortune selling raw silk to{w}{c}【Omasa】{r}foreigners{w}{c}",
+   "tl": "A wealthy merchant who made his fortune selling raw silk to foreigners"
   },
   {
    "id": "SC_S/241/34/9",
    "jp": "【お政】{r}見世で私を見掛け、是非{r}{l}落籍{(}お　と{)}したいといってくれたんです。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}saw me at the house and said he{r}simply had to buy out my contract.{w}{c}",
+   "tl": "saw me at the house and said he simply had to buy out my contract."
   },
   {
    "id": "SC_S/241/34/10",
    "jp": "【桔梗】{r}へえ、いい話じゃないか。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well, sounds like a good deal to me.{w}{c}",
+   "tl": "Well, sounds like a good deal to me."
   },
   {
    "id": "SC_S/241/34/11",
    "jp": "【お政】{r}でも、私・・・、{r}{l}又一郎{(}このひと{)}と約束したんです。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}But I... I made a promise to him, to{r}Mataichiro.{w}{c}",
+   "tl": "But I... I made a promise to him, to Mataichiro."
   },
   {
    "id": "SC_S/241/34/12",
    "jp": "【お政】{r}吉原の十年のお勤めが終わったら、{r}一緒になろう・・・って。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}That when my ten years of service in{r}Yoshiwara were over, we'd be{w}{c}【Omasa】{r}together...{w}{c}",
+   "tl": "That when my ten years of service in Yoshiwara were over, we'd be together..."
   },
   {
    "id": "SC_S/241/34/13",
    "jp": "【お政】{r}{l}夫婦{(}めおと{)}になろう・・・て。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}That we'd be husband and wife...{w}{c}",
+   "tl": "That we'd be husband and wife..."
   },
   {
    "id": "SC_S/241/34/14",
@@ -1226,27 +1398,32 @@
   {
    "id": "SC_S/241/34/15",
    "jp": "【お政】{r}それを知った豪商の旦那さんは、{r}{l}妓楼{(}ぎろう{)}に大金を払って、{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}When the merchant found out, he paid{r}the brothel a fortune,{w}{c}",
+   "tl": "When the merchant found out, he paid the brothel a fortune,"
   },
   {
    "id": "SC_S/241/34/16",
    "jp": "【お政】{r}又一郎さんが知らない内に、{r}私を無理矢理、{l}落籍{(}お　と{)}そうと・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}and behind Mataichiro-san's back,{r}tried to buy me out by force...{w}{c}",
+   "tl": "and behind Mataichiro-san's back, tried to buy me out by force..."
   },
   {
    "id": "SC_S/241/34/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11600}【又一郎】{r}だから、二人で逃げたんです。{r}吉原の大門をくぐり抜けて―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11600}【Mataichiro】{r}So the two of us ran away. Out{r}through the Great Gate of{w}{c}【Mataichiro】{r}Yoshiwara—.{w}{c}",
+   "tl": "So the two of us ran away. Out through the Great Gate of Yoshiwara—."
   },
   {
    "id": "SC_S/241/34/18",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch11601}【又一郎】{r}お政ちゃんは、物じゃない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch11601}【Mataichiro】{r}Omasa-chan isn't a thing.{w}{c}",
+   "tl": "Omasa-chan isn't a thing."
   },
   {
    "id": "SC_S/241/34/19",
    "jp": "【又一郎】{r}あの豪商が扱ってる品物{r}なんかとは違うんだッ。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}She's not like the goods that{r}merchant deals in!{w}{c}",
+   "tl": "She's not like the goods that merchant deals in!"
   },
   {
    "id": "SC_S/241/34/20",
@@ -1256,7 +1433,8 @@
   {
    "id": "SC_S/241/34/21",
    "jp": "【お政】{r}又一郎さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san...{w}{c}",
+   "tl": "Mataichiro-san..."
   },
   {
    "id": "SC_S/241/34/22",
@@ -1272,7 +1450,8 @@
   {
    "id": "SC_S/241/34/24",
    "jp": "【お政】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/34/25",
@@ -1337,7 +1516,8 @@
   {
    "id": "SC_S/241/34/37",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/34/38",
@@ -1468,7 +1648,8 @@
   {
    "id": "SC_S/241/44/3",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/4",
@@ -1488,7 +1669,8 @@
   {
    "id": "SC_S/241/44/7",
    "jp": "{mo3}{sbi3}{bk3}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi3}{bk3}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/8",
@@ -1531,7 +1713,8 @@
   {
    "id": "SC_S/241/44/15",
    "jp": "【お政】{r}又一郎さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san...{w}{c}",
+   "tl": "Mataichiro-san..."
   },
   {
    "id": "SC_S/241/44/16",
@@ -1623,7 +1806,8 @@
   {
    "id": "SC_S/241/44/33",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/34",
@@ -1633,12 +1817,14 @@
   {
    "id": "SC_S/241/44/35",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06105}【お政】{r}又一郎さんッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06105}【Omasa】{r}Mataichiro-san!!{w}{c}",
+   "tl": "Mataichiro-san!!"
   },
   {
    "id": "SC_S/241/44/36",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/37",
@@ -1684,7 +1870,8 @@
   {
    "id": "SC_S/241/44/45",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/46",
@@ -1694,7 +1881,8 @@
   {
    "id": "SC_S/241/44/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4506}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11600}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4506}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch11600}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/48",
@@ -1704,12 +1892,14 @@
   {
    "id": "SC_S/241/44/49",
    "jp": "{mo3}{esc103}{w80}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3co1}{w10}{escstop}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4506}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{esc103}{w80}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3co1}{w10}{escstop}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4506}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/44/50",
    "jp": "【又一郎】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/44/51",
@@ -1719,7 +1909,8 @@
   {
    "id": "SC_S/241/44/52",
    "jp": "【お政】{r}又一郎さんッ！！{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}Mataichiro-san!!{w}{c}",
+   "tl": "Mataichiro-san!!"
   },
   {
    "id": "SC_S/241/44/53",
@@ -1729,7 +1920,8 @@
   {
    "id": "SC_S/241/44/54",
    "jp": "【又一郎】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_S/241/44/55",
@@ -1935,7 +2127,8 @@
   {
    "id": "SC_S/241/56/0",
    "jp": "{si0}{se4}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/56/1",
@@ -1945,7 +2138,8 @@
   {
    "id": "SC_S/241/57/0",
    "jp": "{si0}{se4}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/57/1",
@@ -1955,7 +2149,8 @@
   {
    "id": "SC_S/241/58/0",
    "jp": "{si0}{se4}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{si0}{se4}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/58/1",
@@ -1975,7 +2170,8 @@
   {
    "id": "SC_S/241/60/0",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/60/1",
@@ -1995,7 +2191,8 @@
   {
    "id": "SC_S/241/62/0",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/62/1",
@@ -2005,7 +2202,8 @@
   {
    "id": "SC_S/241/63/0",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/63/1",
@@ -2177,7 +2375,8 @@
   {
    "id": "SC_S/241/67/5",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/67/6",
@@ -3308,7 +3507,8 @@
   {
    "id": "SC_S/241/127/0",
    "jp": "{sbr0}{se41}{sbr1}{se211}{sbr2}{se05}{sbr3}{se21}{sbi3}{bk1}{fy}{ef10x+000y+000w+000h+000s3bi3}{bg4328}{fi}夜氏之杜―――夕七ツ半刻{focw30}{sbi0}{bk2}{w100}{sbo0}{bk2}【又一郎】{r}大丈夫、お政ちゃん？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se41}{sbr1}{se211}{sbr2}{se05}{sbr3}{se21}{sbi3}{bk1}{fy}{ef10x+000y+000w+000h+000s3bi3}{bg4328}{fi}Yoshi Grove—5 p.m.{focw30}{sbi0}{bk2}{w100}{sbo0}{bk2}【又一郎】{r}大丈夫、お政ちゃん？{w}{c}",
+   "tl_cap": "Yoshi Grove—5 p.m."
   },
   {
    "id": "SC_S/241/127/1",
@@ -3328,7 +3528,8 @@
   {
    "id": "SC_S/241/127/4",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/127/5",
@@ -3348,7 +3549,8 @@
   {
    "id": "SC_S/241/127/8",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/127/9",
@@ -3368,7 +3570,8 @@
   {
    "id": "SC_S/241/127/12",
    "jp": "{mo3}{sbi0}{bk0}【お政】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk0}【Omasa】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/127/13",
@@ -3378,7 +3581,8 @@
   {
    "id": "SC_S/241/127/14",
    "jp": "{sbi0}{bk0}【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/127/15",
@@ -3413,7 +3617,8 @@
   {
    "id": "SC_S/241/127/21",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/127/22",
@@ -3423,7 +3628,8 @@
   {
    "id": "SC_S/241/127/23",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/127/24",
@@ -3453,7 +3659,8 @@
   {
    "id": "SC_S/241/127/29",
    "jp": "【お政】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/241/127/30",
@@ -3648,7 +3855,8 @@
   {
    "id": "SC_S/241/129/20",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/129/21",
@@ -3658,12 +3866,14 @@
   {
    "id": "SC_S/241/129/22",
    "jp": "【お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/129/23",
    "jp": "【又一郎】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/129/24",
@@ -3673,7 +3883,8 @@
   {
    "id": "SC_S/241/129/25",
    "jp": "【又一郎・お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro and Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/129/26",
@@ -3683,7 +3894,8 @@
   {
    "id": "SC_S/241/129/27",
    "jp": "【又一郎・お政】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Mataichiro and Omasa】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/241/129/28",

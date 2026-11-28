@@ -5,8 +5,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 6. Translate in progress (session at: b245-b252 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
   201-203, 211-213, 221-223, 231-233 done). Progress: `python -X utf8 tools/batches.py progress` (~47.8k / 109.9k units, 0 problems).
-- **Next (session au):** `split --only SC_S/241/` (or the next unstarted `work/tl/bNNN.tsv` if one exists), then 242,
-  243, 251 ... (`ls script/scenes/SC_S`).
+- **Next (session au):** b254-b256 are split and unstarted (rest of SC_S/241: Mataichiro and Omasa's story); then
+  `split --only SC_S/242/`, 243, 251 ... (`ls script/scenes/SC_S`). b253 (SC_S/241 start) merged: Kozunu enters
+  Todoroki for the "Rite of Spirit Descent" (降霊之儀) on Mifuyu; "Yoshi Grove—5 p.m."; Kudo finds runaway lovers
+  Mataichiro (sake-wholesaler apprentice, Shinkawa) and Omasa (Yoshiwara courtesan, cat Karin), chased by men of
+  Bizenya (silk merchant buying her out); plate "Mataichiro and Omasa"; caption "Kikoku Manor—7 p.m." (鬼哭村屋敷).
   Session at story (Kido route): SC_S/232: Chris kills Jeff with his ki "R.I.P. shot", faints; caption "Vlad's
   Mansion—10 p.m."; Vlad (plates Chris's Voice, Vlad's Voice) claims Honoka/Michael went to a hidden-Christian
   meeting, "La revedere— until then—"; Homura plans to use Vlad as bait for the Ryusengumi; night talk: Homura was a
