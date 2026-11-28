@@ -2,11 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 11 problems
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 11 problems (session r: leads only)
   (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys D15); torture line done. Last build:
   2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
   regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party / town on this build; others
   predate it (stale states can lack glyph-pack fixes: town plates drew blank white until `regen.py town`).
+- **Session 2026-11-28 r (play sessions `work/play/{sp2,sp3,sp4,sp5,hk,hk2,hk3,jsc}`; no group measured, still 11):**
+  - **OV_DTL file list** EXE 0x80011FD8.. (strings, walked by 0x8006E70C through 0x80031318): OV_DTL, PLAN.FPK,
+    SK_PIC, **COMP.MFP**, OMIT_COMP, Y_BG, WEAPON, ACCESARY, BARTER, SIKI.MTP, WAZA_Y, WAZA_IN, DETAILS, HENSEI,
+    **WINNER.MTP**, **BTL_END.MFP**, HEN_ANIM, .. So win quotes (quote.36) belong to the 霊場 battle-end screen
+    (BTL_END) in OV_DTL, comp.* to an OV_DTL 式神創成 sub-screen. No tour has loaded COMP / WINNER / SIKI_SCR yet
+    (`work/qa/tl/*/log.txt`). PLAN_DAT (= "where found" places + a few sword names) loads with the hub data
+    (eq_test, sched_square_open) but its screen is still unknown.
+  - **Hub grid (予定入力 = OV_DTL sub 2, 3A8C=1 3A8D=2):** `*(0x800E3C44)+0x13B` = selected unit (column-major grid:
+    index = col*4+row); poking it switches the stat panel / equip screen to that unit (even unjoined).
+    `*(0x800E3C3C)+0x6C` = unit-screen page (1 equip .. ; square/cross on a page subtract 4; **9 = portrait view**:
+    poking 9 shows the unit's portrait over the grid). EXE 0x80058CE8(unit) draws the page-9 key help: **unit 6 ->
+    作成** (only if `*(gp+0xA28)+0xE5 >= 5`), **unit 10 -> 詠む** (= haiku, skill.10/.14 lead). Called from
+    0x80097C24 / 0x80098FCC (grid, OV_DTL) when page == 9. Poking 13B=10 + 6C=9 drew the portrait but the key
+    help was not redrawn and triangle did nothing: reach page 9 for real (cursor on unit 10 = col 2 row 2, then
+    the key that opens the portrait, R1 姿見 or circle) on `sched_party`, then try each button.
+  - New entry `sched_party` (full-party card on 予定入力, regen ok). Grid taps drop often: `down*8` with 60-frame
+    gaps still lost presses (sp5); check the cursor with the stat panel numbers before acting.
+  - Unit 10 equip screen: L2/R2 = 4 tabs only; square on the grid = skill list (技 / 方陣 tabs), square there =
+    skill detail (key help □詳細 ×戻る, no 詠む). The original disc's 予定入力 tabs 休息..探索 also ignore R2 at ep 1.
 - **Session 2026-11-28 q (shots `work/qa/{talk3,hk_*}`):**
   - **ADVSYS names are lookup keys (D15):** OV_ADV 0x800F9F70 cuts `【name】` from the page, strcmps it against
     ADVSYS entry 0 (83 records name NUL id) and stores the id at +0x185E. Out of the gate (`groups.py` KEY_FILES);
@@ -323,7 +342,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   000. Remaining 11 (session q; advsys = D15 keys, ov_talk measured): skill.misc (炎剤 x16 SKILL/WAZA_Y 6-byte names: find their screen, maybe a
      high-level unit's 技 list on the full-party card; EQUIP2 装備/道具 tabs #23425/6; junk `6.mt..`, `!!!!..`,
      `..R` entries: mark noise if they never draw; `tools/lua/watch_read.lua` on the loaded table tells) and
-     skill.10/.14 (haiku 句詠み: session q lead above);
+     skill.10/.14 (haiku 句詠み: session r lead = unit 10's page-9 詠む on `sched_party`; session q lead above);
      siki_scr (battle with a shikigami); quote.36 (WINNER.MTP win quote: a reijou battle on the full-party card,
      level-28 units should win fast; or poke enemy HP); comp.* (式神創成 with a recorded shikigami: save 0xB7A..
      holds 銀影一.. records, maybe the shikigami list); plan_dat.* (寄り道設定 on 編成). ov_disc done (session n).
