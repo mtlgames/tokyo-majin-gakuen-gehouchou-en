@@ -27,6 +27,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 - Kanji furigana in the batch show as 漢字《かな》: translate the meaning; when the reading is a deliberate twist
   (力《ちから》, 主《あるじ》, 風祭《ぼうや》 = Kazamatsuri called "the brat"), the English carries the reading's sense.
 
+- Small coin 文 -> mon ("Fifty mon"); not a check term (文 is in too many words).
+
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
@@ -117,6 +119,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 甲州街道 | Koshu Road | | | |
 | 瓦版 | broadsheet | | | |
 | 岡っ引 | okappiki | | Yosuke's job | |
+| 長屋 | row house | | where Kyoka and Shido live | tenement |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -130,6 +133,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 菩薩眼 | Bodhisattva Eye | | | |
 | 黄龍 | Golden Dragon | | | |
 | 両 | ryo | | currency | |
+| お杏 | Okyo | | Kyoka's nickname (Misato: お杏さん -> Okyo-san) | |
 
 ## Speakers
 Speaker plates (the window's first line). One English plate per JP tag; `spk:` batch rows add to this table.
@@ -244,4 +248,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 町人の声 | Townsman's Voice |
 | 若い侍 | Young Samurai |
 | 白い着物の女 | Woman in a White Kimono |
+| {l}不精髭{(}ぶしょうひげ{)}を生やした男 | Unshaven Man |
+| 不精髭を生やした男 | Unshaven Man |
 

@@ -117,7 +117,8 @@ def units():
                 out.append(dict(id=e["id"] + "#cap", kind="caption", group="caption", speaker="",
                                 view=p["cap"][2], limit=f"{CAPTION_MAX}", path=path, eid=e["id"], field="tl_cap"))
             # D12: `scroll` pages (province list, epilogue copy) are dead copies that stay Japanese
-            if p["view"].strip(" /") and "scroll" not in {g for g, _ in groups.scene_rows(e)}:
+            # lone Ψ/σ choice-marker stubs (docs/re/text.md) stay as they are
+            if re.sub(r"\[[0-9A-Fa-f]{2}\]|[ /Ψσ　]", "", p["view"]) and "scroll" not in {g for g, _ in groups.scene_rows(e)}:
                 out.append(dict(id=e["id"], kind="dlg" if p["speaker"] else "narr", group="dialogue",
                                 speaker=p["speaker"], view=p["view"], limit=f"{LINE}x{LINES}", path=path,
                                 eid=e["id"], field="tl"))
@@ -160,9 +161,14 @@ def width(text):
 
 
 def wrap(en):
-    """English body -> lines of <= LINE letters; ` / ` forces a break."""
+    """English body -> lines of <= LINE letters; ` / ` breaks the line unless that costs an extra window."""
+    forced, free = fill(en.split(" / ")), fill([en.replace(" / ", " ")])
+    return forced if -(-len(forced) // LINES) <= -(-len(free) // LINES) else free
+
+
+def fill(parts):
     lines = []
-    for part in en.split(" / "):
+    for part in parts:
         cur = ""
         for word in part.split():
             if cur and width(cur + " " + word) > LINE:
@@ -439,6 +445,19 @@ def main(argv):
         for s, k in c.most_common():
             print(f"{s}\t{k}")
         return 0
+    if cmd == "render":  # after a wrap/render change: re-render every translated page
+        changed = set()
+        for u in by_id.values():
+            e = entry(u)
+            if u["kind"] in ("dlg", "narr", "caption") and current(u):
+                en = render_page(e["jp"], e.get("tl", ""), e.get("tl_cap", ""), gl[1])
+                if en != e["en"]:
+                    e["en"] = en
+                    changed.add(u["path"])
+        for path in changed:
+            path.write_text(json.dumps(doc(path), ensure_ascii=False, indent=1) + "\n", encoding="utf-8", newline="\n")
+        print(f"render: {len(changed)} files changed")
+        return 0
     overwrite = "--overwrite" in args
     names = [a for a in args if a != "--overwrite"]
     if cmd == "check" and not names:
@@ -476,6 +495,7 @@ def _selftest():
     assert parse_page(cap)["cap"][2] == "少女の部屋"
     assert render_page(cap, "Ah-!", "Girl's room", sp) == "{fi}Girl's room{focw30}【Girl】{r}Ah-!{w}{c}"
     assert wrap("a / b") == ["a", "b"] and width("{pm}-san") == 11
+    assert len(wrap("Not at all. Protecting Edo's peace and / its people's lives is our job.")) == 2
     assert data_bytes("Herb") == 4 and data_bytes("Herbs") == 6 and data_bytes("【Map】") == 8
     u = dict(kind="data", view="薬草", limit="4b", speaker="", group="item.14")
     assert problems(u, "Herb", ([], {}, [])) == [] and problems(u, "Herbs", ([], {}, []))

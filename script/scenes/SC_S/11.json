@@ -365,7 +365,7 @@
   {
    "id": "SC_S/11/4/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【少女】{r}あの・・・。{r}何だか具合が悪そうだったので。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Um...{r}You just looked like you weren't{w}{c}【Girl】{r}feeling well.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00200}【Girl】{r}Um... You just looked like you{r}weren't feeling well.{w}{c}",
    "tl": "Um... / You just looked like you weren't feeling well."
   },
   {
@@ -772,7 +772,7 @@
   {
    "id": "SC_S/11/29/1",
    "jp": "【少女】{r}ごめんなさい。{r}悪い事をきいてしまったみたいね。{w}{c}",
-   "en": "【Girl】{r}I'm sorry.{r}It seems I asked something I{w}{c}【Girl】{r}shouldn't have.{w}{c}",
+   "en": "【Girl】{r}I'm sorry. It seems I asked{r}something I shouldn't have.{w}{c}",
    "tl": "I'm sorry. / It seems I asked something I shouldn't have."
   },
   {
@@ -2060,7 +2060,7 @@
   {
    "id": "SC_S/11/79/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}なッ、何だよ。{r}おかしな{l}瞳{(}め{)}で見んじゃねェよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Wh-What?{r}Quit lookin' at me with those weird{w}{c}【Kyogo】{r}eyes.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Wh-What? Quit lookin' at me with{r}those weird eyes.{w}{c}",
    "tl": "Wh-What? / Quit lookin' at me with those weird eyes."
   },
   {
@@ -3511,7 +3511,7 @@
   {
    "id": "SC_S/11/123/0",
    "jp": "【浪人・参】{r}そうだ。{r}それが、賢明というもの―――ッ！？{w}{c}",
-   "en": "【Ronin 3】{r}That's right.{r}That would be the wise thing to{w}{c}【Ronin 3】{r}do—?!{w}{c}",
+   "en": "【Ronin 3】{r}That's right. That would be the wise{r}thing to do—?!{w}{c}",
    "tl": "That's right. / That would be the wise thing to do—?!"
   },
   {
@@ -3601,7 +3601,7 @@
   {
    "id": "SC_S/11/123/15",
    "jp": "【浪人・壱】{r}お主には、関係ない事だ。{r}邪魔立てすると、タダでは済まぬぞ。{w}{c}",
-   "en": "【Ronin 1】{r}That is no concern of yours.{r}Stand in our way, and you will pay{w}{c}【Ronin 1】{r}for it.{w}{c}",
+   "en": "【Ronin 1】{r}That is no concern of yours. Stand{r}in our way, and you will pay for it.{w}{c}",
    "tl": "That is no concern of yours. / Stand in our way, and you will pay for it."
   },
   {
@@ -3619,7 +3619,7 @@
   {
    "id": "SC_S/11/123/18",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ただ、俺は、{l}剣{(}こいつ{)}の修行のために{r}江戸に向かってるんでね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}It's just, I'm headed to Edo{r}to train with this sword of mine,{w}{c}【Kyogo】{r}see.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}It's just, I'm headed to Edo to{r}train with this sword of mine, see.{w}{c}",
    "tl": "It's just, I'm headed to Edo / to train with this sword of mine, see."
   },
   {
@@ -3801,7 +3801,7 @@
   {
    "id": "SC_S/11/133/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【浪人・弐】{r}馬鹿な奴らだぜ。{r}あの世で、己の{l}非力{(}ひりき{)}を悔やむがいい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Ronin 2】{r}Fools, the lot of you.{r}Regret your weakness in the next{w}{c}【Ronin 2】{r}world.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Ronin 2】{r}Fools, the lot of you. Regret your{r}weakness in the next world.{w}{c}",
    "tl": "Fools, the lot of you. / Regret your weakness in the next world."
   },
   {
@@ -4576,7 +4576,7 @@
   {
    "id": "SC_S/11/157/21",
    "jp": "【浪人・壱】{r}お主には、関係ない事だ。{r}邪魔立てすると、タダでは済まぬぞ。{w}{c}",
-   "en": "【Ronin 1】{r}That is no concern of yours.{r}Stand in our way, and you will pay{w}{c}【Ronin 1】{r}for it.{w}{c}",
+   "en": "【Ronin 1】{r}That is no concern of yours. Stand{r}in our way, and you will pay for it.{w}{c}",
    "tl": "That is no concern of yours. / Stand in our way, and you will pay for it."
   },
   {
