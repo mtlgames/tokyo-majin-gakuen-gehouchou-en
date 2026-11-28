@@ -14,6 +14,11 @@ characters appear: one row per voice with the JP markers and the English devices
 | Retainers (御付きの男) | はッ, ～ッ！！ | "Yes, my lord.", barked commands |
 | Edo shopkeepers (店の親父) | ～だよ, ～ねえ, ～ってんだ | gruff, chatty: "I say", "fella", "going to pot" |
 | Rustic girl (茶屋の娘) | だか, おら, だども, ～だなや | dropped g's, "ya", "y'know", "awful sorry" |
+| Yuri Tokisuza (時諏佐, woman in white) | あたし, ～かい, ～さ, ～だね, ふふふ | wry, worldly, "you know", "Heh heh."; contractions, no slang |
+| Kikyo (桔梗, alluring woman) | 兄さん方, ～さね, ～だねえ | sultry, teasing: "you fellas", "My, how bold." |
+| Kyoka Tono (杏花) | ～わよ, ～でしょッ, あ・た・り・ま・え | snappy, tsundere: "It's not like I like you or anything", "Of. Course. Not!!" |
+| Shamon Shido (支奴) | あちき, ～ですかい, ～ですねえ | fussy-polite tinkerer: "I'd wager", "my fellow", "A pleasure, I'm sure." |
+| Inugami (犬神) | 俺, ～だ, ふん, くっくっくっ | curt, contemptuous, no contractions much: "Pathetic.", "brats like you" |
 | Kido Clan masked men (鬼面の男) | ～ぞ, ～いわさぬ, ―――。 | cold, archaic-tinged menace: "Your life is ours to take—" |
 
 ## Approved pairs

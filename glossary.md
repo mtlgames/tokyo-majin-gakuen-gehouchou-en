@@ -130,6 +130,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
 | 公儀隠密 | shogunate secret agents | | what Tokisuza calls the Ryusengumi | |
 | 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
+| 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
+| 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
+| 吉原細見 | Yoshiwara Guide | | 吉原 = Yoshiwara | |
 | 祈祷衆 | Weirdo Clan | | Kyogo's mangling of 鬼道衆 (SC_S/31) | |
 | 外法 | Gehou | | the forbidden arts; title 外法帖 = Gehouchou | |
 | 式神 | shikigami | | | |
@@ -280,4 +283,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 町人・壱 | Townsfolk 1 |
 | 町人・弐 | Townsfolk 2 |
 | 町人・参 | Townsfolk 3 |
+| 陰気な男の声 | Gloomy Man's Voice |
+| 怪しげな若い男 | Suspicious Young Man |
 

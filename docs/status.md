@@ -2,21 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session x: b003-b010 merged; SC_S/11, 12, 13 done, SC_S/21 to seg 139).
-  Progress: `python -X utf8 tools/batches.py progress` (45.5k / 1.63M JP chars incl. dedupe copies; 3256 units
-  translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
+- **Phase:** 6. Translate in progress (session y: b011-b019 merged; SC_S/11, 12, 13, 21, 22, 23 done, SC_S/31 to
+  seg 227). Progress: `python -X utf8 tools/batches.py progress` (89.7k / 1.63M JP chars incl. dedupe copies; 6108
+  units translated, 0 problems). Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session y):** b011, b012 (rest of SC_S/21, already split in `work/tl/`), then `split --only SC_S/22/`, 23,
-  31 ... Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (40-50 rows per call stays under the 4 KB
-  output trim). ~8 batches fit one worker context. **Never run `split --help`**: it has no help, it splits everything
+- **Next (session z):** b020, b021, b022 (rest of SC_S/31, already split in `work/tl/`), then `split --only SC_S/32/`,
+  33, 41, 42 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the slash does not take 311).
+  Read a batch with `python -X utf8 tools/tlview.py bNNN FROM TO` (FROM is 1-based; 30-45 rows per call stays under
+  the 4 KB output trim; tlview mangles nested ruby `《力《ちから》》`: `sed -n 'Np' work/tl/bNNN.tsv | cut -f5` shows the
+  raw row). ~8-9 batches fit one worker context. **Never run `split --help`**: it has no help, it splits everything
   (session x did that once and deleted b005-b421 again).
+- **Session y fixes:** `batches.wrap()` ignores a translator ` / ` break when keeping it would cost an extra window
+  (64 pages spilled to a continuation page because a forced half was > 36 letters); `batches.py render` re-renders
+  every translated page after a wrap/render change (ran once). `units()` no longer batches lone `Ψ`/`σ` choice-marker
+  stubs (107 pages, docs/re/text.md; b012 was one). Glossary: row house (長屋; earlier "tenement" fixed), Okyo, mon,
+  Christian (切支丹), evil aura, heart-poison, ki, Yuri Tokisuza, Kyoka Tono, Koishikawa Clinic, Sokeiji Temple,
+  shogunate secret agents, Tales of Wonder, Weirdo Clan (Kyogo's 祈祷衆 pun), Shikigami Rasha, Onmyodo, Yoshiwara
+  Guide. Plates by merge: Unshaven Man (= Inugami), Burly Monk (= Yukei), Deep Voice, Oni, Stand-in Doctor, Giant
+  Serpent, Kyogo and Yukei, Alluring Woman (= Kikyo), Almond-Eyed Woman (= Kyoka), Townsman/Townsfolk 1-3, Gloomy
+  Man's Voice, Suspicious Young Man (= Shido). Captions use clock times ("Ruined Temple—8 p.m."). Voices met:
+  Tokisuza (wry, "you know", no slang), Kikyo (sultry, "fellas"), Kyoka (snappy tsundere), Shido (fussy-polite
+  あちき: "I daresay", "my fellow"), Inugami (curt, contemptuous): add rows to docs/style-reference.md if wanted.
+- **Waiting on the user (non-blocking):** none new. Defaults taken: 切支丹 -> "Christian" (not "Kirishitan"),
+  式神羅写 kept as the coined name "Shikigami Rasha".
 - **Session x fixes:** `batches.units()` skips D12 `scroll` pages (the SC_S/11 province list leaked into b004);
   `parse_page` view drops broken source ruby (orphan `{(}..{)}`, stray `{l}`: SC_S/21 4/2, 9/1), which the render
   drops with the span. Glossary: Soshu, Ryojin, Kogoro, Ohana, Thousand-Hands Shido, Kusuya, Renpeikan, Garyukan,
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b010 (no reviewer run this session): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b019 (no reviewer run in sessions x, y): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
