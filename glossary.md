@@ -139,7 +139,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 飛鳥山 | Asukayama | | cherry-blossom hill; caption "Asukayama—Noon" | |
 | 王子 | Oji | | north of Edo; 王子稲荷 -> Oji Inari Shrine | |
 | 板橋宿 | Itabashi | | post town on the 中山道 Nakasendo Road: "Itabashi Station" alone, "Itabashi" in a list of post towns | |
-| 小塚原刑場 | Kozukappara execution ground | | | |
+| 小塚原刑場 | Kozukappara execution ground / Kozukappara Grounds | | "Kozukappara Grounds" only in the 24-letter caption (SC_S/52/139/9) | |
 | 如月骨董品店 | Kisaragi Antiques | | the antique shop in Oji (SC_S/51); 如月 -> Kisaragi | |
 
 ## Items / skills / terms
@@ -385,4 +385,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 茶屋の女 | Teahouse Woman |
 | 町人たち | Townsfolk |
 | 骨董品屋の老人 | Antique Shop Old Man |
+| 吟味方同心 | Inquiry Constable |
+| 町奉行吟味方・森川　又兵衛 | Inquiry Officer Matabei Morikawa |
+| 役人 | Official |
+| 見物人たち | Onlookers |
+| 忍装束の男 | Man in Ninja Garb |
+| くノ一の少女・壱 | Kunoichi Girl 1 |
+| くノ一の少女・弐 | Kunoichi Girl 2 |
+| 門番 | Gatekeeper |
 

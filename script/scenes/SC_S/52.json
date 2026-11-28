@@ -4709,17 +4709,20 @@
   {
    "id": "SC_S/52/139/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}わかりました。{r}そこまでいわれるのなら参りましょう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}Very well.{r}If you insist so, I shall come.{w}{c}",
+   "tl": "Very well. / If you insist so, I shall come."
   },
   {
    "id": "SC_S/52/139/2",
    "jp": "【涼浬】{r}正しい裁きのもとに、一人の罪人が{r}刑に処される―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}A criminal is put to death{r}under rightful judgment—{w}{c}",
+   "tl": "A criminal is put to death / under rightful judgment—"
   },
   {
    "id": "SC_S/52/139/3",
    "jp": "【涼浬】{r}すべてはそれだけの事です。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}That is all there is to it.{w}{c}",
+   "tl": "That is all there is to it."
   },
   {
    "id": "SC_S/52/139/4",
@@ -4730,42 +4733,51 @@
   {
    "id": "SC_S/52/139/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}それじゃあ、{r}急いで向かいましょう。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}Then let's{r}hurry over there.{w}{c}",
+   "tl": "Then let's / hurry over there."
   },
   {
    "id": "SC_S/52/139/6",
    "jp": "【美里】{r}私たちに{r}何ができるかわからないけれど・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I don't know{r}what we can do, but...{w}{c}",
+   "tl": "I don't know / what we can do, but..."
   },
   {
    "id": "SC_S/52/139/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}ここでこうしてるよりは{r}ずっとマシだもんねッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}It's way better{r}than just standing around here!{w}{c}",
+   "tl": "It's way better / than just standing around here!"
   },
   {
    "id": "SC_S/52/139/8",
    "jp": "【小鈴】{r}行こうッ―――。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Let's go—!{w}{c}",
+   "tl": "Let's go—!"
   },
   {
    "id": "SC_S/52/139/9",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se079}{sbr1}{se206}{sbr2}{se078}{sbr3}{se021}{fy}{ef10x+000y+000w+000h+000s3bi3}{bg4209}{fi}小塚原刑場――{focw30}{mi0}{mu27}【美里】{r}あそこ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se079}{sbr1}{se206}{sbr2}{se078}{sbr3}{se021}{fy}{ef10x+000y+000w+000h+000s3bi3}{bg4209}{fi}Kozukappara Grounds—{focw30}{mi0}{mu27}【Misato】{r}Over there...{w}{c}",
+   "tl_cap": "Kozukappara Grounds—",
+   "tl": "Over there..."
   },
   {
    "id": "SC_S/52/139/10",
    "jp": "【美里】{r}あの二人は・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Those two...{w}{c}",
+   "tl": "Those two..."
   },
   {
    "id": "SC_S/52/139/11",
    "jp": "【京梧】{r}あァ、あの兄妹だな。{r}間違いねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah, it's that brother and sister.{r}No doubt about it.{w}{c}",
+   "tl": "Yeah, it's that brother and sister. / No doubt about it."
   },
   {
    "id": "SC_S/52/139/12",
    "jp": "【小鈴】{r}このままじゃ、{r}刑が始まっちゃうよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}At this rate,{r}the execution's gonna start!{w}{c}",
+   "tl": "At this rate, / the execution's gonna start!"
   },
   {
    "id": "SC_S/52/139/13",
@@ -4776,32 +4788,38 @@
   {
    "id": "SC_S/52/139/14",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg6065}【少女】{r}父ちゃん・・・、{r}父ちゃあん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg6065}【Girl】{r}Daddy...{r}Daddyyy...{w}{c}",
+   "tl": "Daddy... / Daddyyy..."
   },
   {
    "id": "SC_S/52/139/15",
    "jp": "【少年】{r}泣くなッ。{r}きっと・・・、{w}{c}",
-   "en": ""
+   "en": "【Boy】{r}Don't cry!{r}I'm sure...{w}{c}",
+   "tl": "Don't cry! / I'm sure..."
   },
   {
    "id": "SC_S/52/139/16",
    "jp": "【少年】{r}きっとお稲荷さんが{r}父ちゃんを助けてくれる。{w}{c}",
-   "en": ""
+   "en": "【Boy】{r}I'm sure the Inari god{r}will save Daddy.{w}{c}",
+   "tl": "I'm sure the Inari god / will save Daddy."
   },
   {
    "id": "SC_S/52/139/17",
    "jp": "【少年】{r}一生懸命、二人でお祈りしたろ？{r}父ちゃんは悪くないんだ。{w}{c}",
-   "en": ""
+   "en": "【Boy】{r}We prayed real hard together, didn't{r}we? Daddy didn't do anything wrong.{w}{c}",
+   "tl": "We prayed real hard together, didn't we? / Daddy didn't do anything wrong."
   },
   {
    "id": "SC_S/52/139/18",
    "jp": "【少年】{r}きっと・・・。{w}{c}",
-   "en": ""
+   "en": "【Boy】{r}I'm sure...{w}{c}",
+   "tl": "I'm sure..."
   },
   {
    "id": "SC_S/52/139/19",
    "jp": "【少女】{r}うん・・・。{w}{c}",
-   "en": ""
+   "en": "【Girl】{r}Uh-huh...{w}{c}",
+   "tl": "Uh-huh..."
   },
   {
    "id": "SC_S/52/139/20",
@@ -4817,47 +4835,56 @@
   {
    "id": "SC_S/52/140/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}・・・みましょう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}...let us try.{w}{c}",
+   "tl": "...let us try."
   },
   {
    "id": "SC_S/52/140/1",
    "jp": "【小鈴】{r}えッ？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Huh?{w}{c}",
+   "tl": "Huh?"
   },
   {
    "id": "SC_S/52/140/2",
    "jp": "【涼浬】{r}行ってみましょう。{r}あの老人のいっていた裏口へ。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Let us go and see. To the back gate{r}the old man spoke of.{w}{c}",
+   "tl": "Let us go and see. / To the back gate the old man spoke of."
   },
   {
    "id": "SC_S/52/140/3",
    "jp": "【涼浬】{r}ここでこうしていても、あなた方の{r}望むような事態にはならないでしょう？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Staying here like this will not{r}bring about{w}{c}【Suzuri】{r}what you hope for, will it?{w}{c}",
+   "tl": "Staying here like this will not bring about / what you hope for, will it?"
   },
   {
    "id": "SC_S/52/140/4",
    "jp": "【美里】{r}涼浬さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Suzuri-san...{w}{c}",
+   "tl": "Suzuri-san..."
   },
   {
    "id": "SC_S/52/140/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}よしッ、そうと決まったら{r}急ごうぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}All right! If that's settled,{r}let's hurry!{w}{c}",
+   "tl": "All right! If that's settled, / let's hurry!"
   },
   {
    "id": "SC_S/52/140/6",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se033}{sbr1}{se106}{sbr2}{se108}【京梧】{r}ここがどうやら{r}そうみてェだな・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se033}{sbr1}{se106}{sbr2}{se108}【Kyogo】{r}Looks like this{r}is the place...{w}{c}",
+   "tl": "Looks like this / is the place..."
   },
   {
    "id": "SC_S/52/140/7",
    "jp": "【京梧】{r}よッ・・・と。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hup... there.{w}{c}",
+   "tl": "Hup... there."
   },
   {
    "id": "SC_S/52/140/8",
    "jp": "{sbi0}{bk0}{w60}{ef10x+000y+000w+000h+000s3bi3}{bg4107}{w30}{sbo0}{bk0}【京梧】{r}誰もいねェな・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{ef10x+000y+000w+000h+000s3bi3}{bg4107}{w30}{sbo0}{bk0}【Kyogo】{r}Nobody's here...{w}{c}",
+   "tl": "Nobody's here..."
   },
   {
    "id": "SC_S/52/140/9",
@@ -4868,122 +4895,146 @@
   {
    "id": "SC_S/52/140/10",
    "jp": "【涼浬】{r}向こうから声が・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Voices, from over there...{w}{c}",
+   "tl": "Voices, from over there..."
   },
   {
    "id": "SC_S/52/140/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{mi0}{mu41}【吟味方同心】{r}いやァ、これで何とか事は{r}穏便に片付きそうですな、森川様。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{mi0}{mu41}【Inquiry Constable】{r}Well, well, it seems this matter{r}will be{w}{c}【Inquiry Constable】{r}settled quietly after all,{r}Morikawa-sama.{w}{c}",
+   "tl": "Well, well, it seems this matter will be / settled quietly after all, Morikawa-sama."
   },
   {
    "id": "SC_S/52/140/12",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch11100}{xa30641}【町奉行吟味方・森川　又兵衛】{r}あァ、刑を早めるよう{l}方々{(}ほうぼう{)}に{r}根回ししておいた甲斐があったわい。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch11100}{xa30641}【Inquiry Officer Matabei Morikawa】{r}Yes. Pulling strings everywhere to{r}hasten{w}{c}【Inquiry Officer Matabei Morikawa】{r}the execution was well worth it.{w}{c}",
+   "tl": "Yes. Pulling strings everywhere to hasten / the execution was well worth it."
   },
   {
    "id": "SC_S/52/140/13",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}一時はどうなる事かと思ったが、{r}あの{l}鍛冶屋{(}か　じ　や{)}め・・・。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}For a while I wondered how it would{r}end, but that smith...{w}{c}",
+   "tl": "For a while I wondered how it would end, / but that smith..."
   },
   {
    "id": "SC_S/52/140/14",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}一文無しになったのだから、{r}大人しく首でも{l}括{(}くく{)}ればよいものを、{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}Penniless as he was, he ought to{r}have{w}{c}【Inquiry Officer Matabei Morikawa】{r}quietly hanged himself, and yet—{w}{c}",
+   "tl": "Penniless as he was, he ought to have / quietly hanged himself, and yet—"
   },
   {
    "id": "SC_S/52/140/15",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}まさか逆上して{r}斬りかかってくるとは・・・。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}who would have thought he would fly{r}into a rage and come at me with a{w}{c}【Inquiry Officer Matabei Morikawa】{r}blade...{w}{c}",
+   "tl": "who would have thought he would fly / into a rage and come at me with a blade..."
   },
   {
    "id": "SC_S/52/140/16",
    "jp": "【吟味方同心】{r}まったく、もとはといえば、{r}{l}不遜{(}ふそん{)}にも鍛冶を引き受けなかった、{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}Truly. When you get down to it,{r}he insolently refused to forge it,{w}{c}",
+   "tl": "Truly. When you get down to it, / he insolently refused to forge it,"
   },
   {
    "id": "SC_S/52/140/17",
    "jp": "【吟味方同心】{r}己の{l}傲慢{(}ごうまん{)}が招いた事だというのに。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}and his own arrogance{r}brought this upon him.{w}{c}",
+   "tl": "and his own arrogance / brought this upon him."
   },
   {
    "id": "SC_S/52/140/18",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}ふん、何が―――{r}華美なだけの刀など作らん、だ。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}Hmph. What was it— \"I make no swords{r}that are mere show.\"{w}{c}",
+   "tl": "Hmph. What was it— / \"I make no swords that are mere show.\""
   },
   {
    "id": "SC_S/52/140/19",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}職人の分際でこの儂を馬鹿にするから{r}こんな目に遭うのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}That is what comes of a mere{r}craftsman making a fool of me.{w}{c}",
+   "tl": "That is what comes of a mere craftsman / making a fool of me."
   },
   {
    "id": "SC_S/52/140/20",
    "jp": "【吟味方同心】{r}しかし、そのお陰でこうして{r}堂々と始末できるのですから、{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}Still, thanks to that,{r}we can dispose of him openly,{w}{c}",
+   "tl": "Still, thanks to that, / we can dispose of him openly,"
   },
   {
    "id": "SC_S/52/140/21",
    "jp": "【吟味方同心】{r}まァ、怪我の巧妙と{r}いいましょうか・・・。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}so, shall we say,{r}a blessing in disguise...{w}{c}",
+   "tl": "so, shall we say, / a blessing in disguise..."
   },
   {
    "id": "SC_S/52/140/22",
    "jp": "【吟味方同心】{r}後の心残りは、{r}あの刀の事ですな。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}All that remains{r}is the matter of that sword.{w}{c}",
+   "tl": "All that remains / is the matter of that sword."
   },
   {
    "id": "SC_S/52/140/23",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}うむ。お上に献上すると偽って{r}私財を投げ打たせてまで作らせた刀だ。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}Indeed. I lied that it was a gift{r}for the shogun{w}{c}【Inquiry Officer Matabei Morikawa】{r}and made him pour out his fortune to{r}forge it.{w}{c}",
+   "tl": "Indeed. I lied that it was a gift for the shogun / and made him pour out his fortune to forge it."
   },
   {
    "id": "SC_S/52/140/24",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}何としても手に入れたいものよの。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}I must have it, whatever it takes.{w}{c}",
+   "tl": "I must have it, whatever it takes."
   },
   {
    "id": "SC_S/52/140/25",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}金を握らせた{l}破落戸{(}ごろつき{)}どもは{r}まったく、何をしておるのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}And those ruffians I paid off—{r}what in the world are they doing...{w}{c}",
+   "tl": "And those ruffians I paid off— / what in the world are they doing..."
   },
   {
    "id": "SC_S/52/140/26",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}観衆の中にはあの餓鬼どもの姿も{r}あったというではないか。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}I hear those brats were seen{r}among the crowd, too.{w}{c}",
+   "tl": "I hear those brats were seen / among the crowd, too."
   },
   {
    "id": "SC_S/52/140/27",
    "jp": "【吟味方同心】{r}はァ。余計な事をしゃべられては{r}色々と面倒ですな。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}Indeed. Should they say too much,{r}it would be all sorts of trouble.{w}{c}",
+   "tl": "Indeed. Should they say too much, / it would be all sorts of trouble."
   },
   {
    "id": "SC_S/52/140/28",
    "jp": "【吟味方同心】{r}新しい者を雇って、あの餓鬼ともども{r}始末させると致しましょう。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}We shall hire new men and have them{r}dispose of the brats as well.{w}{c}",
+   "tl": "We shall hire new men and have them / dispose of the brats as well."
   },
   {
    "id": "SC_S/52/140/29",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}ふふん、そうだな。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}Heh heh, yes, let us.{w}{c}",
+   "tl": "Heh heh, yes, let us."
   },
   {
    "id": "SC_S/52/140/30",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【町奉行吟味方・森川　又兵衛】{r}まァ、お上の名の下に{r}処刑が行われたとすれば、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Inquiry Officer Matabei Morikawa】{r}Well, so long as the execution is{r}carried{w}{c}【Inquiry Officer Matabei Morikawa】{r}out in the name of the shogunate,{w}{c}",
+   "tl": "Well, so long as the execution is carried / out in the name of the shogunate,"
   },
   {
    "id": "SC_S/52/140/31",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}誰も怪しむものなどおるまい。{r}儂には奴に襲われた傷もあるしのう。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}no one will suspect a thing.{r}And I do have the wound he gave me.{w}{c}",
+   "tl": "no one will suspect a thing. / And I do have the wound he gave me."
   },
   {
    "id": "SC_S/52/140/32",
    "jp": "【吟味方同心】{r}そのかすり傷ですか？{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}That scratch, you mean?{w}{c}",
+   "tl": "That scratch, you mean?"
   },
   {
    "id": "SC_S/52/140/33",
    "jp": "【町奉行吟味方・森川　又兵衛】{r}ははは、違いない―――。{w}{c}",
-   "en": ""
+   "en": "【Inquiry Officer Matabei Morikawa】{r}Ha ha ha, quite so—{w}{c}",
+   "tl": "Ha ha ha, quite so—"
   },
   {
    "id": "SC_S/52/140/34",
@@ -4994,32 +5045,38 @@
   {
    "id": "SC_S/52/140/35",
    "jp": "{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch00503}【涼浬】{r}何故・・・。{r}何故、あんな者たちがいるのです？{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{ef13x+000y+000w+000h+000s3ci3}{ch00503}【Suzuri】{r}Why...{r}Why do such men exist?{w}{c}",
+   "tl": "Why... / Why do such men exist?"
   },
   {
    "id": "SC_S/52/140/36",
    "jp": "【涼浬】{r}徳川家の世に、{r}間違いなどあるはずがない・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}In the world of the Tokugawa,{r}there cannot be any wrong...{w}{c}",
+   "tl": "In the world of the Tokugawa, / there cannot be any wrong..."
   },
   {
    "id": "SC_S/52/140/37",
    "jp": "【涼浬】{r}そうでなければッ、私は・・・、{r}私たちはッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Otherwise—I...{r}we...{w}{c}",
+   "tl": "Otherwise—I... / we..."
   },
   {
    "id": "SC_S/52/140/38",
    "jp": "【美里】{r}涼浬さん・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Suzuri-san...{w}{c}",
+   "tl": "Suzuri-san..."
   },
   {
    "id": "SC_S/52/140/39",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}あなた方とて、そうでしょう？{r}お上に仕える公儀隠密として・・・、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}It is the same for you, is it not?{r}As shogunate secret agents serving{w}{c}【Suzuri】{r}the shogun...{w}{c}",
+   "tl": "It is the same for you, is it not? / As shogunate secret agents serving the shogun..."
   },
   {
    "id": "SC_S/52/140/40",
    "jp": "【涼浬】{r}徳川の世に疑いを持つなど、{r}あってはならない事でしょう？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}to doubt the Tokugawa order{r}is something that must never be, is{w}{c}【Suzuri】{r}it not?{w}{c}",
+   "tl": "to doubt the Tokugawa order / is something that must never be, is it not?"
   },
   {
    "id": "SC_S/52/140/41",
@@ -5035,7 +5092,8 @@
   {
    "id": "SC_S/52/141/1",
    "jp": "【涼浬】{r}私には、わかりません。{r}あなた方が何を信じ、闘うのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I do not understand. What you{r}believe in, what you fight for...{w}{c}",
+   "tl": "I do not understand. / What you believe in, what you fight for..."
   },
   {
    "id": "SC_S/52/141/2",
@@ -5045,12 +5103,14 @@
   {
    "id": "SC_S/52/142/0",
    "jp": "【涼浬】{r}そう・・・、{r}その、はずです・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Yes...{r}That is how... it should be...{w}{c}",
+   "tl": "Yes... / That is how... it should be..."
   },
   {
    "id": "SC_S/52/142/1",
    "jp": "【涼浬】{r}それなのにッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}And yet...!{w}{c}",
+   "tl": "And yet...!"
   },
   {
    "id": "SC_S/52/142/2",
@@ -5060,12 +5120,14 @@
   {
    "id": "SC_S/52/143/0",
    "jp": "【涼浬】{r}そう・・・、{r}その、はずです・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Yes...{r}That is how... it should be...{w}{c}",
+   "tl": "Yes... / That is how... it should be..."
   },
   {
    "id": "SC_S/52/143/1",
    "jp": "【涼浬】{r}それなのにッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}And yet...!{w}{c}",
+   "tl": "And yet...!"
   },
   {
    "id": "SC_S/52/143/2",
@@ -5075,12 +5137,14 @@
   {
    "id": "SC_S/52/144/0",
    "jp": "【涼浬】{r}そう・・・、{r}その、はずです・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Yes...{r}That is how... it should be...{w}{c}",
+   "tl": "Yes... / That is how... it should be..."
   },
   {
    "id": "SC_S/52/144/1",
    "jp": "【涼浬】{r}それなのにッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}And yet...!{w}{c}",
+   "tl": "And yet...!"
   },
   {
    "id": "SC_S/52/144/2",
@@ -5090,7 +5154,8 @@
   {
    "id": "SC_S/52/145/0",
    "jp": "【涼浬】{r}そんなッ・・・。{r}ならば、あなた方は何故・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}No...!{r}Then why do you...{w}{c}",
+   "tl": "No...! / Then why do you..."
   },
   {
    "id": "SC_S/52/145/1",
@@ -5106,7 +5171,8 @@
   {
    "id": "SC_S/52/146/1",
    "jp": "【涼浬】{r}私には、わかりません。{r}あなた方が何を信じ、闘うのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I do not understand. What you{r}believe in, what you fight for...{w}{c}",
+   "tl": "I do not understand. / What you believe in, what you fight for..."
   },
   {
    "id": "SC_S/52/146/2",
@@ -5116,7 +5182,8 @@
   {
    "id": "SC_S/52/147/0",
    "jp": "【涼浬】{r}そんなッ・・・。{r}ならば、あなた方は何故・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}No...!{r}Then why do you...{w}{c}",
+   "tl": "No...! / Then why do you..."
   },
   {
    "id": "SC_S/52/147/1",
@@ -5126,7 +5193,8 @@
   {
    "id": "SC_S/52/148/0",
    "jp": "【涼浬】{r}あなたにも、{r}わからないというのですか・・・？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}You too{r}do not know...?{w}{c}",
+   "tl": "You too / do not know...?"
   },
   {
    "id": "SC_S/52/148/1",
@@ -5153,7 +5221,8 @@
   {
    "id": "SC_S/52/150/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}盲目的に何かを信じるってのは{r}そりゃ、楽でいいかもしれねェよな。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Believin' in somethin' blindly—{r}sure, maybe that's nice and easy.{w}{c}",
+   "tl": "Believin' in somethin' blindly— / sure, maybe that's nice and easy."
   },
   {
    "id": "SC_S/52/150/1",
@@ -5164,32 +5233,38 @@
   {
    "id": "SC_S/52/150/2",
    "jp": "【京梧】{r}辛い決断もなけりゃ苦悩もない。ただ、{r}いわれたままに動いてりゃいいからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}No hard choices, no agonizin'.{r}You just do what you're told.{w}{c}",
+   "tl": "No hard choices, no agonizin'. / You just do what you're told."
   },
   {
    "id": "SC_S/52/150/3",
    "jp": "{mi0}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}けどよ―――、{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu47}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}But y'know—{w}{c}",
+   "tl": "But y'know—"
   },
   {
    "id": "SC_S/52/150/4",
    "jp": "【京梧】{r}てめェの力で{r}掴んだものだからこそ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}it's 'cause you grabbed it{r}with your own strength—{w}{c}",
+   "tl": "it's 'cause you grabbed it / with your own strength—"
   },
   {
    "id": "SC_S/52/150/5",
    "jp": "【京梧】{r}命を張って信じる事が{r}できるんじゃねェのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}that you can stake your life{r}on believin' in it, ain't it?{w}{c}",
+   "tl": "that you can stake your life / on believin' in it, ain't it?"
   },
   {
    "id": "SC_S/52/150/6",
    "jp": "【涼浬】{r}――――――ッ。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}—!{w}{c}",
+   "tl": "—!"
   },
   {
    "id": "SC_S/52/150/7",
    "jp": "【小鈴】{r}涼浬サン・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Suzuri-san...{w}{c}",
+   "tl": "Suzuri-san..."
   },
   {
    "id": "SC_S/52/150/8",
@@ -5200,17 +5275,20 @@
   {
    "id": "SC_S/52/150/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}俺だって、世の中の全部が{r}腐ってるとは思ってねェさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Even I don't think everything{r}in this world's rotten.{w}{c}",
+   "tl": "Even I don't think everything / in this world's rotten."
   },
   {
    "id": "SC_S/52/150/10",
    "jp": "【京梧】{r}ただ、{r}{l}御輿{(}みこし{)}がでかけりゃでかいほど―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}It's just, the bigger the palanquin—{w}{c}",
+   "tl": "It's just, the bigger the palanquin—"
   },
   {
    "id": "SC_S/52/150/11",
    "jp": "【京梧】{r}その下で甘い汁を吸おうって外道が{r}{l}蔓延{(}はびこ{)}るもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}the more scum crawl underneath{r}to suck up the sweet stuff.{w}{c}",
+   "tl": "the more scum crawl underneath / to suck up the sweet stuff."
   },
   {
    "id": "SC_S/52/150/12",
@@ -5221,212 +5299,254 @@
   {
    "id": "SC_S/52/150/13",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}さァて、どうする？{r}とりあえずブチのめしとくか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}So, whaddaya say?{r}Beat 'em to a pulp for now?{w}{c}",
+   "tl": "So, whaddaya say? / Beat 'em to a pulp for now?"
   },
   {
    "id": "SC_S/52/150/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}うむ。さすがに見過ごす訳には{r}いかんからな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Mm. We certainly cannot{r}let this pass.{w}{c}",
+   "tl": "Mm. We certainly cannot / let this pass."
   },
   {
    "id": "SC_S/52/150/15",
    "jp": "【京梧】{r}へへへッ、{r}珍しく気が合うな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh heh!{r}We actually agree for once.{w}{c}",
+   "tl": "Heh heh! / We actually agree for once."
   },
   {
    "id": "SC_S/52/150/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【雄慶】{r}ふん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Yukei】{r}Hmph...{w}{c}",
+   "tl": "Hmph..."
   },
   {
    "id": "SC_S/52/150/17",
    "jp": "【雄慶】{r}む―――。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Hm—{w}{c}",
+   "tl": "Hm—"
   },
   {
    "id": "SC_S/52/150/18",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}【役人】{r}賊ですッ！！{r}刑場に賊がッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}【Official】{r}Intruders!!{r}Intruders at the execution ground!!{w}{c}",
+   "tl": "Intruders!! / Intruders at the execution ground!!"
   },
   {
    "id": "SC_S/52/150/19",
    "jp": "【吟味方同心】{r}何！？{r}さっさと引っ捕らえんか！！{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}What?!{r}Seize them at once!!{w}{c}",
+   "tl": "What?! / Seize them at once!!"
   },
   {
    "id": "SC_S/52/150/20",
    "jp": "【役人】{r}それが、妙な技を{r}使う者たちでして・・・。{w}{c}",
-   "en": ""
+   "en": "【Official】{r}Thing is, sir, they use{r}strange techniques...{w}{c}",
+   "tl": "Thing is, sir, they use / strange techniques..."
   },
   {
    "id": "SC_S/52/150/21",
    "jp": "【役人】{r}ひょっとすると、世を騒がせている{r}という鬼ではないかと・・・。{w}{c}",
-   "en": ""
+   "en": "【Official】{r}They might be the oni{r}all of Edo's been talking about...{w}{c}",
+   "tl": "They might be the oni / all of Edo's been talking about..."
   },
   {
    "id": "SC_S/52/150/22",
    "jp": "【吟味方同心】{r}な・・・何が鬼だッ！！{r}さっさと始末せいッ！！{w}{c}",
-   "en": ""
+   "en": "【Inquiry Constable】{r}Wh-What oni?!{r}Get rid of them, now!!{w}{c}",
+   "tl": "Wh-What oni?! / Get rid of them, now!!"
   },
   {
    "id": "SC_S/52/150/23",
    "jp": "【役人】{r}は・・・御意ッ！！{w}{c}",
-   "en": ""
+   "en": "【Official】{r}Y-Yes, sir!!{w}{c}",
+   "tl": "Y-Yes, sir!!"
   },
   {
    "id": "SC_S/52/150/24",
    "jp": "{sbi0}{bk2}{w60}{sbo0}{bk2}【小鈴】{r}まさか―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w60}{sbo0}{bk2}【Kosuzu】{r}No way—{w}{c}",
+   "tl": "No way—"
   },
   {
    "id": "SC_S/52/150/25",
    "jp": "【京梧】{r}くそッ、{r}俺たちも刑場へ戻ろうぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Damn! Let's get back to the{r}execution ground too!!{w}{c}",
+   "tl": "Damn! / Let's get back to the execution ground too!!"
   },
   {
    "id": "SC_S/52/150/26",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se079}{sbr1}{se219}{sbr2}{se078}{sbr3}{se021}{mo3}{sbi0}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4210}{fz}{w60}【涼浬】{r}―――ッ！？{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se079}{sbr1}{se219}{sbr2}{se078}{sbr3}{se021}{mo3}{sbi0}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4210}{fz}{w60}【Suzuri】{r}—?!{w}{c}",
+   "tl": "—?!"
   },
   {
    "id": "SC_S/52/150/27",
    "jp": "【見物人たち】{r}なんだッ！？{r}辺りが急に暗く・・・。{w}{c}",
-   "en": ""
+   "en": "【Onlookers】{r}What?!{r}It's suddenly gone dark...{w}{c}",
+   "tl": "What?! / It's suddenly gone dark..."
   },
   {
    "id": "SC_S/52/150/28",
    "jp": "{sbi0}{bk2}{w60}{sbo0}{bk2}【見物人たち】{r}う・・・うわッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w60}{sbo0}{bk2}【Onlookers】{r}Wh-Whoa!!{w}{c}",
+   "tl": "Wh-Whoa!!"
   },
   {
    "id": "SC_S/52/150/29",
    "jp": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【見物人たち】{r}きゃああァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【Onlookers】{r}Eeeeek!!{w}{c}",
+   "tl": "Eeeeek!!"
   },
   {
    "id": "SC_S/52/150/30",
    "jp": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}{ef00is}{sbi3}{bk1}【涼浬】{r}雨・・・。{w}{c}",
-   "en": ""
+   "en": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}{ef00is}{sbi3}{bk1}【Suzuri】{r}Rain...{w}{c}",
+   "tl": "Rain..."
   },
   {
    "id": "SC_S/52/150/31",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4213}{w30}【役人】{r}な・・・何だ、貴様はッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4213}{w30}【Official】{r}Wh-Who are you?!{w}{c}",
+   "tl": "Wh-Who are you?!"
   },
   {
    "id": "SC_S/52/150/32",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02320}{mi0}{mu12}{xa30350}【忍装束の男】{r}この身はただ、{r}闇よりいで―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02320}{mi0}{mu12}{xa30350}【Man in Ninja Garb】{r}I am but a thing{r}that comes forth from darkness—{w}{c}",
+   "tl": "I am but a thing / that comes forth from darkness—"
   },
   {
    "id": "SC_S/52/150/33",
    "jp": "【忍装束の男】{r}闇へと消えるだけのもの―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}and fades into darkness—{w}{c}",
+   "tl": "and fades into darkness—"
   },
   {
    "id": "SC_S/52/150/34",
    "jp": "【忍装束の男】{r}名乗る名すら持たぬ、{r}影―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}Holding not even a name to give—{r}a shadow—{w}{c}",
+   "tl": "Holding not even a name to give— / a shadow—"
   },
   {
    "id": "SC_S/52/150/35",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【役人】{r}何を{l}戯{(}たわ{)}けた事を・・・、{r}―――うわッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Official】{r}What nonsense is this...{r}—aaagh!!{w}{c}",
+   "tl": "What nonsense is this... / —aaagh!!"
   },
   {
    "id": "SC_S/52/150/36",
    "jp": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【役人】{r}うぎゃああああああッ！！{w}{c}",
-   "en": ""
+   "en": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【Official】{r}Gyaaaaaagh!!{w}{c}",
+   "tl": "Gyaaaaaagh!!"
   },
   {
    "id": "SC_S/52/150/37",
    "jp": "{xaw}{w10}{escstop}{ef00is}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg4213}{sbi0}{bk2}{w60}【美里】{r}あの人・・・。{w}{c}",
-   "en": ""
+   "en": "{xaw}{w10}{escstop}{ef00is}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg4213}{sbi0}{bk2}{w60}【Misato】{r}That man...{w}{c}",
+   "tl": "That man..."
   },
   {
    "id": "SC_S/52/150/38",
    "jp": "【雄慶】{r}忍びか―――！？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}A ninja—?!{w}{c}",
+   "tl": "A ninja—?!"
   },
   {
    "id": "SC_S/52/150/39",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}やはりあの手の傷は・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}So that wound on his hand was...{w}{c}",
+   "tl": "So that wound on his hand was..."
   },
   {
    "id": "SC_S/52/150/40",
    "jp": "【涼浬】{r}骨董品屋の老人、あれは―――、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}The old man at the antique shop,{r}that was—{w}{c}",
+   "tl": "The old man at the antique shop, that was—"
   },
   {
    "id": "SC_S/52/150/41",
    "jp": "【涼浬】{r}{l}奈涸{(}ながれ{)}・・・、{r}貴様の変装であろう。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Nagare...{r}you, in disguise.{w}{c}",
+   "tl": "Nagare... / you, in disguise."
   },
   {
    "id": "SC_S/52/150/42",
    "jp": "【小鈴】{r}へ、変装～！？{r}あのお爺チャンが、この人・・・？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}D-Disguise?!{r}That old grandpa was this guy...?{w}{c}",
+   "tl": "D-Disguise?! / That old grandpa was this guy...?"
   },
   {
    "id": "SC_S/52/150/43",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02322}{xa30350}【奈涸】{r}フッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02322}{xa30350}【Nagare】{r}Heh...{w}{c}",
+   "tl": "Heh..."
   },
   {
    "id": "SC_S/52/150/44",
    "jp": "【奈涸】{r}今更ではないか？{r}涼浬―――。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Is it not a little late for that?{r}Suzuri—{w}{c}",
+   "tl": "Is it not a little late for that? / Suzuri—"
   },
   {
    "id": "SC_S/52/150/45",
    "jp": "【奈涸】{r}そのように思っていたのなら、{r}あの場で俺を斬るべきだったのだ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}If you thought as much, you should{r}have cut me down then and there.{w}{c}",
+   "tl": "If you thought as much, / you should have cut me down then and there."
   },
   {
    "id": "SC_S/52/150/46",
    "jp": "【奈涸】{r}重要な任務を負った忍びたる者、{r}いかなる時でも{l}躊躇{(}ちゅうちょ{)}すべきではない。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}A ninja bearing an important mission{r}must never hesitate, at any time.{w}{c}",
+   "tl": "A ninja bearing an important mission / must never hesitate, at any time."
   },
   {
    "id": "SC_S/52/150/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}貴様がそれをいうのか・・・？{r}里長様を殺し―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}You dare say that...?{r}You, who killed our Elder—{w}{c}",
+   "tl": "You dare say that...? / You, who killed our Elder—"
   },
   {
    "id": "SC_S/52/150/48",
    "jp": "【涼浬】{r}里を捨て、掟を捨て、{r}私を捨て―――、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}who forsook the village, the law,{r}and me—{w}{c}",
+   "tl": "who forsook the village, the law, / and me—"
   },
   {
    "id": "SC_S/52/150/49",
    "jp": "【涼浬】{r}抜け忍となった貴様が、{r}それを口にするのか！？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}You, who became a renegade ninja—{r}you dare speak those words?!{w}{c}",
+   "tl": "You, who became a renegade ninja— / you dare speak those words?!"
   },
   {
    "id": "SC_S/52/150/50",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【奈涸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【Nagare】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/52/150/51",
    "jp": "【奈涸】{r}今の俺はもう忍びではない。{r}我が・・・妹よ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}I am no longer a ninja.{r}My... little sister.{w}{c}",
+   "tl": "I am no longer a ninja. / My... little sister."
   },
   {
    "id": "SC_S/52/150/52",
    "jp": "【涼浬】{r}私は最早、貴様を兄などとは{r}思っていないッ。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I no longer think of you{r}as my brother!{w}{c}",
+   "tl": "I no longer think of you / as my brother!"
   },
   {
    "id": "SC_S/52/150/53",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}この人が涼浬サンの・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}So this guy is Suzuri-san's...{w}{c}",
+   "tl": "So this guy is Suzuri-san's..."
   },
   {
    "id": "SC_S/52/150/54",
    "jp": "【小鈴】{r}じゃ、じゃあ、{r}涼浬サンが捜してたのって・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Th-Then, the one Suzuri-san was{r}looking for...{w}{c}",
+   "tl": "Th-Then, / the one Suzuri-san was looking for..."
   },
   {
    "id": "SC_S/52/150/55",
@@ -5437,62 +5557,74 @@
   {
    "id": "SC_S/52/150/56",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【奈涸】{r}涼浬に助力しているところを見ると、{r}君らもやはり{l}只者{(}ただもの{)}ではないようだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【Nagare】{r}Seeing that you aid Suzuri, you too{r}are no ordinary folk, it seems.{w}{c}",
+   "tl": "Seeing that you aid Suzuri, / you too are no ordinary folk, it seems."
   },
   {
    "id": "SC_S/52/150/57",
    "jp": "【京梧】{r}俺たちは龍閃組だ。{r}こいつと同じ・・・公儀隠密のな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We're the Ryusengumi. Shogunate{r}secret agents... same as her.{w}{c}",
+   "tl": "We're the Ryusengumi. / Shogunate secret agents... same as her."
   },
   {
    "id": "SC_S/52/150/58",
    "jp": "【奈涸】{r}ほう、そうか・・・。{r}君たちがあの―――。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Oh, is that so...{r}So you are the—{w}{c}",
+   "tl": "Oh, is that so... / So you are the—"
   },
   {
    "id": "SC_S/52/150/59",
    "jp": "【奈涸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/52/150/60",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02322}【奈涸】{r}ならば面白い事を教えてやろう。{r}俺は元公儀隠密飛水流の奈涸―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02322}【Nagare】{r}Then hear something amusing.{r}I am Nagare, once a Hisui School{w}{c}【Nagare】{r}secret agent—{w}{c}",
+   "tl": "Then hear something amusing. / I am Nagare, once a Hisui School secret agent—"
   },
   {
    "id": "SC_S/52/150/61",
    "jp": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s3cn}{w60}{sbo0}{bk0}【奈涸】{r}そして今は、{r}幕府に牙剥く鬼の一人―――、{w}{c}",
-   "en": ""
+   "en": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s3cn}{w60}{sbo0}{bk0}【Nagare】{r}and now one of the oni who bare{r}their fangs at the shogunate—{w}{c}",
+   "tl": "and now one of the oni / who bare their fangs at the shogunate—"
   },
   {
    "id": "SC_S/52/150/62",
    "jp": "【奈涸】{r}―――鬼道衆だ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}—of the Kido Clan.{w}{c}",
+   "tl": "—of the Kido Clan."
   },
   {
    "id": "SC_S/52/150/63",
    "jp": "【涼浬】{r}なッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Wha—!!{w}{c}",
+   "tl": "Wha—!!"
   },
   {
    "id": "SC_S/52/150/64",
    "jp": "【小鈴】{r}骨董品屋のお爺ちゃんが、{r}鬼道衆・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}The grandpa from the antique shop{r}is Kido Clan...{w}{c}",
+   "tl": "The grandpa from the antique shop / is Kido Clan..."
   },
   {
    "id": "SC_S/52/150/65",
    "jp": "【涼浬】{r}奈涸ッ・・・、{r}貴様、何故―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Nagare...!{r}Why, you—{w}{c}",
+   "tl": "Nagare...! / Why, you—"
   },
   {
    "id": "SC_S/52/150/66",
    "jp": "【奈涸】{r}その答えが知りたくば、{r}己の手で勝ち取ってみせよ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}If you wish to know the answer,{r}win it with your own hands.{w}{c}",
+   "tl": "If you wish to know the answer, / win it with your own hands."
   },
   {
    "id": "SC_S/52/150/67",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{mo3}{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s3cn}{w60}{sbo0}{bk0}【奈涸】{r}涼浬―――、{r}お前の信じるものの名に賭けてな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s3cn}{w60}{sbo0}{bk0}【Nagare】{r}Suzuri— stake it on the name of what{r}you believe in.{w}{c}",
+   "tl": "Suzuri— / stake it on the name of what you believe in."
   },
   {
    "id": "SC_S/52/150/68",
@@ -5502,27 +5634,32 @@
   {
    "id": "SC_S/52/151/0",
    "jp": "{sbr1}{se219}{w10}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4210}{fz}{w60}{mo3}【涼浬】{r}―――ッ！？{w}{c}",
-   "en": ""
+   "en": "{sbr1}{se219}{w10}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4210}{fz}{w60}{mo3}【Suzuri】{r}—?!{w}{c}",
+   "tl": "—?!"
   },
   {
    "id": "SC_S/52/151/1",
    "jp": "【見物人たち】{r}なんだッ！？{r}辺りが急に暗く・・・。{w}{c}",
-   "en": ""
+   "en": "【Onlookers】{r}What?!{r}It's suddenly gone dark...{w}{c}",
+   "tl": "What?! / It's suddenly gone dark..."
   },
   {
    "id": "SC_S/52/151/2",
    "jp": "{sbi0}{bk2}{w60}{sbo0}{bk2}【見物人たち】{r}う・・・うわッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w60}{sbo0}{bk2}【Onlookers】{r}Wh-Whoa!!{w}{c}",
+   "tl": "Wh-Whoa!!"
   },
   {
    "id": "SC_S/52/151/3",
    "jp": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【見物人たち】{r}きゃああァッ！！{w}{c}",
-   "en": ""
+   "en": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【Onlookers】{r}Eeeeek!!{w}{c}",
+   "tl": "Eeeeek!!"
   },
   {
    "id": "SC_S/52/151/4",
    "jp": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo3}{bk0}【役人】{r}静まれ・・・静まれッ！！{r}一体、何事だッ！！{w}{c}",
-   "en": ""
+   "en": "{ef11s3bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo3}{bk0}【Official】{r}Silence... silence!!{r}What is going on here?!{w}{c}",
+   "tl": "Silence... silence!! / What is going on here?!"
   },
   {
    "id": "SC_S/52/151/5",
@@ -5532,12 +5669,14 @@
   {
    "id": "SC_S/52/152/0",
    "jp": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo3}{bk0}{ef00is}{sbi3}{bk1}【涼浬】{r}雨・・・！？{w}{c}",
-   "en": ""
+   "en": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo3}{bk0}{ef00is}{sbi3}{bk1}【Suzuri】{r}Rain...?!{w}{c}",
+   "tl": "Rain...?!"
   },
   {
    "id": "SC_S/52/152/1",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4213}{w30}【役人】{r}な・・・何だ、貴様はッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4213}{w30}【Official】{r}Wh-Who are you?!{w}{c}",
+   "tl": "Wh-Who are you?!"
   },
   {
    "id": "SC_S/52/152/2",
@@ -5547,27 +5686,32 @@
   {
    "id": "SC_S/52/153/0",
    "jp": "{mi0}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch02320}{xa30350}【忍装束の男】{r}・・・この身はただ、{r}闇よりいで―――、{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch02320}{xa30350}【Man in Ninja Garb】{r}...I am but a thing{r}that comes forth from darkness—{w}{c}",
+   "tl": "...I am but a thing / that comes forth from darkness—"
   },
   {
    "id": "SC_S/52/153/1",
    "jp": "【忍装束の男】{r}闇へと消えるだけのもの―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}and fades into darkness—{w}{c}",
+   "tl": "and fades into darkness—"
   },
   {
    "id": "SC_S/52/153/2",
    "jp": "【忍装束の男】{r}名乗る名すらもたぬ、{r}影―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}Holding not even a name to give—{r}a shadow—{w}{c}",
+   "tl": "Holding not even a name to give— / a shadow—"
   },
   {
    "id": "SC_S/52/153/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【役人】{r}何を{l}戯{(}たわ{)}けた事を・・・、{r}―――うわッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Official】{r}What nonsense is this...{r}—aaagh!!{w}{c}",
+   "tl": "What nonsense is this... / —aaagh!!"
   },
   {
    "id": "SC_S/52/153/4",
    "jp": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【役人】{r}うぎゃああああああッ！！{w}{c}",
-   "en": ""
+   "en": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【Official】{r}Gyaaaaaagh!!{w}{c}",
+   "tl": "Gyaaaaaagh!!"
   },
   {
    "id": "SC_S/52/153/5",
@@ -5578,27 +5722,32 @@
   {
    "id": "SC_S/52/153/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}{l}奈涸{(}ながれ{)}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}Nagare......{w}{c}",
+   "tl": "Nagare......"
   },
   {
    "id": "SC_S/52/153/7",
    "jp": "【美里】{r}えッ！？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Huh?!{w}{c}",
+   "tl": "Huh?!"
   },
   {
    "id": "SC_S/52/153/8",
    "jp": "【涼浬】{r}あれこそが、我が敵！！{r}いざ―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}That is my enemy!!{r}Now—{w}{c}",
+   "tl": "That is my enemy!! / Now—"
   },
   {
    "id": "SC_S/52/153/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}ちょ、ちょっと待てって！！{r}あー、クソッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}H-Hey, hold on!!{r}Agh, dammit!!{w}{c}",
+   "tl": "H-Hey, hold on!! / Agh, dammit!!"
   },
   {
    "id": "SC_S/52/153/10",
    "jp": "{sbo3}{bk0}{mo3}{ef01x+000y+000w+000h+000s3co3}【京梧】{r}こうなりゃ、俺たちも行くぜッ！！{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk0}{mo3}{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Fine, we're goin' in too!!{w}{c}",
+   "tl": "Fine, we're goin' in too!!"
   },
   {
    "id": "SC_S/52/153/11",
@@ -5608,152 +5757,182 @@
   {
    "id": "SC_S/52/154/0",
    "jp": "{mi0}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch02320}{xa30350}【忍装束の男】{r}・・・この身はただ、{r}闇よりいで―――、{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch02320}{xa30350}【Man in Ninja Garb】{r}...I am but a thing{r}that comes forth from darkness—{w}{c}",
+   "tl": "...I am but a thing / that comes forth from darkness—"
   },
   {
    "id": "SC_S/52/154/1",
    "jp": "【忍装束の男】{r}闇へと消えるだけのもの―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}and fades into darkness—{w}{c}",
+   "tl": "and fades into darkness—"
   },
   {
    "id": "SC_S/52/154/2",
    "jp": "【忍装束の男】{r}名乗る名すらもたぬ、{r}影―――。{w}{c}",
-   "en": ""
+   "en": "【Man in Ninja Garb】{r}Holding not even a name to give—{r}a shadow—{w}{c}",
+   "tl": "Holding not even a name to give— / a shadow—"
   },
   {
    "id": "SC_S/52/154/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【役人】{r}何を{l}戯{(}たわ{)}けた事を・・・、{r}―――うわッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Official】{r}What nonsense is this...{r}—aaagh!!{w}{c}",
+   "tl": "What nonsense is this... / —aaagh!!"
   },
   {
    "id": "SC_S/52/154/4",
    "jp": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【役人】{r}うぎゃああああああッ！！{w}{c}",
-   "en": ""
+   "en": "{ef00ie}{sbo3}{bk1}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w40}{xa30743}【Official】{r}Gyaaaaaagh!!{w}{c}",
+   "tl": "Gyaaaaaagh!!"
   },
   {
    "id": "SC_S/52/154/5",
    "jp": "{xaw}{w10}{escstop}{ef00is}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg4213}{sbi0}{bk2}{w60}{sbo0}{bk2}【美里】{r}あの人・・・。{w}{c}",
-   "en": ""
+   "en": "{xaw}{w10}{escstop}{ef00is}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg4213}{sbi0}{bk2}{w60}{sbo0}{bk2}【Misato】{r}That man...{w}{c}",
+   "tl": "That man..."
   },
   {
    "id": "SC_S/52/154/6",
    "jp": "【雄慶】{r}忍びか―――！？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}A ninja—?!{w}{c}",
+   "tl": "A ninja—?!"
   },
   {
    "id": "SC_S/52/154/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}奈涸、貴様ッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}Nagare, you—{w}{c}",
+   "tl": "Nagare, you—"
   },
   {
    "id": "SC_S/52/154/8",
    "jp": "【涼浬】{r}やはりあの手の傷は・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}So that wound on his hand was...{w}{c}",
+   "tl": "So that wound on his hand was..."
   },
   {
    "id": "SC_S/52/154/9",
    "jp": "【涼浬】{r}骨董品屋の老人、あれは―――、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}The old man at the antique shop,{r}that was—{w}{c}",
+   "tl": "The old man at the antique shop, that was—"
   },
   {
    "id": "SC_S/52/154/10",
    "jp": "【涼浬】{r}{l}奈涸{(}ながれ{)}・・・、{r}貴様の変装であろう。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Nagare...{r}you, in disguise.{w}{c}",
+   "tl": "Nagare... / you, in disguise."
   },
   {
    "id": "SC_S/52/154/11",
    "jp": "【小鈴】{r}へ、変装～！？{r}あのお爺チャンが、この人・・・？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}D-Disguise?!{r}That old grandpa was this guy...?{w}{c}",
+   "tl": "D-Disguise?! / That old grandpa was this guy...?"
   },
   {
    "id": "SC_S/52/154/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02322}{xa30350}【奈涸】{r}フッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02322}{xa30350}【Nagare】{r}Heh...{w}{c}",
+   "tl": "Heh..."
   },
   {
    "id": "SC_S/52/154/13",
    "jp": "【奈涸】{r}今更ではないか？{r}涼浬―――。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Is it not a little late for that?{r}Suzuri—{w}{c}",
+   "tl": "Is it not a little late for that? / Suzuri—"
   },
   {
    "id": "SC_S/52/154/14",
    "jp": "【奈涸】{r}そのように思っていたのなら、{r}あの場で俺を斬るべきだったのだ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}If you thought as much, you should{r}have cut me down then and there.{w}{c}",
+   "tl": "If you thought as much, / you should have cut me down then and there."
   },
   {
    "id": "SC_S/52/154/15",
    "jp": "【奈涸】{r}重要な任務を負った忍びたる者、{r}いかなる時でも{l}躊躇{(}ちゅうちょ{)}すべきではない。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}A ninja bearing an important mission{r}must never hesitate, at any time.{w}{c}",
+   "tl": "A ninja bearing an important mission / must never hesitate, at any time."
   },
   {
    "id": "SC_S/52/154/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02320}【奈涸】{r}涼浬・・・お前にはまだ{r}真実が見えていないようだな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02320}【Nagare】{r}Suzuri... it seems you still{r}cannot see the truth.{w}{c}",
+   "tl": "Suzuri... it seems you still / cannot see the truth."
   },
   {
    "id": "SC_S/52/154/17",
    "jp": "【奈涸】{r}情けないぞ、{r}我が―――妹よ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}How pitiful,{r}my—little sister.{w}{c}",
+   "tl": "How pitiful, / my—little sister."
   },
   {
    "id": "SC_S/52/154/18",
    "jp": "【美里】{r}えッ・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Eh...?{w}{c}",
+   "tl": "Eh...?"
   },
   {
    "id": "SC_S/52/154/19",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}私はッ・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}I...{w}{c}",
+   "tl": "I..."
   },
   {
    "id": "SC_S/52/154/20",
    "jp": "【涼浬】{r}私は最早、貴様を兄などとは{r}思っていないッ！！{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I no longer think of you{r}as my brother!!{w}{c}",
+   "tl": "I no longer think of you / as my brother!!"
   },
   {
    "id": "SC_S/52/154/21",
    "jp": "【涼浬】{r}あの日から・・・、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Since that day...{w}{c}",
+   "tl": "Since that day..."
   },
   {
    "id": "SC_S/52/154/22",
    "jp": "【涼浬】{r}お前が里長様を殺め、{r}飛水を抜けたあの日から、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Since the day you murdered our Elder{r}and deserted the Hisui School,{w}{c}",
+   "tl": "Since the day you murdered our Elder / and deserted the Hisui School,"
   },
   {
    "id": "SC_S/52/154/23",
    "jp": "【涼浬】{r}残された私たちがどれほどの{r}屈辱に耐えてきたか・・・、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}how much humiliation those of us{r}left behind have endured...{w}{c}",
+   "tl": "how much humiliation those of us / left behind have endured..."
   },
   {
    "id": "SC_S/52/154/24",
    "jp": "【涼浬】{r}貴様にわかろうはずがない。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}you could never understand.{w}{c}",
+   "tl": "you could never understand."
   },
   {
    "id": "SC_S/52/154/25",
    "jp": "【奈涸】{r}・・・だから、{r}この俺を殺すと？{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}...And so{r}you will kill me?{w}{c}",
+   "tl": "...And so / you will kill me?"
   },
   {
    "id": "SC_S/52/154/26",
    "jp": "【涼浬】{r}この命に代えようともッ。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Even if it costs me my life!{w}{c}",
+   "tl": "Even if it costs me my life!"
   },
   {
    "id": "SC_S/52/154/27",
    "jp": "【奈涸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/52/154/28",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}この人が涼浬サンの・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}So this guy is Suzuri-san's...{w}{c}",
+   "tl": "So this guy is Suzuri-san's..."
   },
   {
    "id": "SC_S/52/154/29",
    "jp": "【小鈴】{r}じゃ、じゃあ、{r}涼浬サンが捜してたのって・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Th-Then, the one Suzuri-san was{r}looking for...{w}{c}",
+   "tl": "Th-Then, / the one Suzuri-san was looking for..."
   },
   {
    "id": "SC_S/52/154/30",
@@ -5764,62 +5943,74 @@
   {
    "id": "SC_S/52/154/31",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【奈涸】{r}涼浬に助力しているところを見ると、{r}君らもやはり{l}只者{(}ただもの{)}ではないようだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02320}【Nagare】{r}Seeing that you aid Suzuri, you too{r}are no ordinary folk, it seems.{w}{c}",
+   "tl": "Seeing that you aid Suzuri, / you too are no ordinary folk, it seems."
   },
   {
    "id": "SC_S/52/154/32",
    "jp": "【京梧】{r}俺たちは龍閃組だ。{r}こいつと同じ・・・公儀隠密のな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We're the Ryusengumi. Shogunate{r}secret agents... same as her.{w}{c}",
+   "tl": "We're the Ryusengumi. / Shogunate secret agents... same as her."
   },
   {
    "id": "SC_S/52/154/33",
    "jp": "【奈涸】{r}ほう、そうか・・・。{r}君たちがあの―――。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Oh, is that so...{r}So you are the—{w}{c}",
+   "tl": "Oh, is that so... / So you are the—"
   },
   {
    "id": "SC_S/52/154/34",
    "jp": "【奈涸】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/52/154/35",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02322}【奈涸】{r}ならば面白い事を教えてやろう。{r}俺は元公儀隠密飛水流の奈涸―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02322}【Nagare】{r}Then hear something amusing.{r}I am Nagare, once a Hisui School{w}{c}【Nagare】{r}secret agent—{w}{c}",
+   "tl": "Then hear something amusing. / I am Nagare, once a Hisui School secret agent—"
   },
   {
    "id": "SC_S/52/154/36",
    "jp": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s4cn}{w60}{sbo0}{bk0}【奈涸】{r}そして今は、{r}幕府に牙剥く鬼の一人―――、{w}{c}",
-   "en": ""
+   "en": "{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{ef14s4cn}{w60}{sbo0}{bk0}【Nagare】{r}and now one of the oni who bare{r}their fangs at the shogunate—{w}{c}",
+   "tl": "and now one of the oni / who bare their fangs at the shogunate—"
   },
   {
    "id": "SC_S/52/154/37",
    "jp": "【奈涸】{r}―――鬼道衆だ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}—of the Kido Clan.{w}{c}",
+   "tl": "—of the Kido Clan."
   },
   {
    "id": "SC_S/52/154/38",
    "jp": "【涼浬】{r}なッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Wha—!!{w}{c}",
+   "tl": "Wha—!!"
   },
   {
    "id": "SC_S/52/154/39",
    "jp": "【小鈴】{r}骨董品屋のお爺ちゃんが、{r}鬼道衆・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}The grandpa from the antique shop{r}is Kido Clan...{w}{c}",
+   "tl": "The grandpa from the antique shop / is Kido Clan..."
   },
   {
    "id": "SC_S/52/154/40",
    "jp": "【涼浬】{r}奈涸ッ・・・、{r}貴様、何故―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Nagare...!{r}Why, you—{w}{c}",
+   "tl": "Nagare...! / Why, you—"
   },
   {
    "id": "SC_S/52/154/41",
    "jp": "【奈涸】{r}その答えが知りたくば、{r}己の手で勝ち取ってみせよ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}If you wish to know the answer,{r}win it with your own hands.{w}{c}",
+   "tl": "If you wish to know the answer, / win it with your own hands."
   },
   {
    "id": "SC_S/52/154/42",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{mo3}{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【奈涸】{r}涼浬―――、{r}お前の信じるものの名に賭けてな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{ef11s1bn}{sbi0}{bk0}{w5}{ef10s4bn}{w60}{sbo0}{bk0}【Nagare】{r}Suzuri— stake it on the name of what{r}you believe in.{w}{c}",
+   "tl": "Suzuri— / stake it on the name of what you believe in."
   },
   {
    "id": "SC_S/52/154/43",
@@ -5840,52 +6031,62 @@
   {
    "id": "SC_S/52/156/1",
    "jp": "{sbr0}{se003}{sbr1}{se001}{ef01x+000y+000w+000h+000s3co3}【雄慶】{r}ん？{r}どうかしたのか、蓬莱寺。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se003}{sbr1}{se001}{ef01x+000y+000w+000h+000s3co3}【Yukei】{r}Hm?{r}What is it, Horaiji?{w}{c}",
+   "tl": "Hm? / What is it, Horaiji?"
   },
   {
    "id": "SC_S/52/156/2",
    "jp": "{mo3}{sbi0}{bk1}{w30}【京梧】{r}あいつは―――。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk1}{w30}【Kyogo】{r}That guy—{w}{c}",
+   "tl": "That guy—"
   },
   {
    "id": "SC_S/52/156/3",
    "jp": "{sbo0}{bk1}{mi3}{mu27}{w10}{xa30288}【若い男の声】{r}こんなところで再会するとは、まさに{r}稲荷神のお導きといったところかな。{w}{c}",
-   "en": ""
+   "en": "{sbo0}{bk1}{mi3}{mu27}{w10}{xa30288}【Young Man's Voice】{r}To meet again in a place like this—{r}truly the guidance of the Inari god.{w}{c}",
+   "tl": "To meet again in a place like this— / truly the guidance of the Inari god."
   },
   {
    "id": "SC_S/52/156/4",
    "jp": "【京梧】{r}{l}九桐{(}くどう{)}ッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Kudo...!{w}{c}",
+   "tl": "Kudo...!"
   },
   {
    "id": "SC_S/52/156/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}そう怖い顔をするなよ。{r}親の仇と遭ったわけでもあるまいし。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Don't make such a scary face.{r}It's not as if you've met your{w}{c}【Kudo】{r}parents' killer.{w}{c}",
+   "tl": "Don't make such a scary face. / It's not as if you've met your parents' killer."
   },
   {
    "id": "SC_S/52/156/6",
    "jp": "【京梧】{r}俺にとっちゃ、{r}それよりも質が悪いぜ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}To me,{r}you're worse than that!!{w}{c}",
+   "tl": "To me, / you're worse than that!!"
   },
   {
    "id": "SC_S/52/156/7",
    "jp": "【京梧】{r}てめェから受けた屈辱、忘れようたって{r}そうそう忘れられるもんじゃねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The humiliation I got from you— that{r}ain't somethin' I can just forget.{w}{c}",
+   "tl": "The humiliation I got from you— / that ain't somethin' I can just forget."
   },
   {
    "id": "SC_S/52/156/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}それをいうなら俺も同じさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}The same goes for me, then.{w}{c}",
+   "tl": "The same goes for me, then."
   },
   {
    "id": "SC_S/52/156/9",
    "jp": "【九桐】{r}あんなに楽しい闘いは{r}久しぶりだったからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}It had been a long time since{r}I'd had a fight that much fun.{w}{c}",
+   "tl": "It had been a long time since / I'd had a fight that much fun."
   },
   {
    "id": "SC_S/52/156/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}確か、{pm}―――だったな。{r}君もそう思わなかったか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}{pm}—wasn't it?{r}Didn't you think so too?{w}{c}",
+   "tl": "{pm}—wasn't it? / Didn't you think so too?"
   },
   {
    "id": "SC_S/52/156/11",
@@ -5895,12 +6096,14 @@
   {
    "id": "SC_S/52/157/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}ははは、{r}そいつは面白い！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha,{r}now that's interesting!!{w}{c}",
+   "tl": "Ha ha ha, / now that's interesting!!"
   },
   {
    "id": "SC_S/52/157/1",
    "jp": "【九桐】{r}{pm}　{pn}・・・。{r}まったく面白い奴と出会えたものだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}{pn} {pm}...{r}What an interesting fellow I've met.{w}{c}",
+   "tl": "{pn} {pm}... / What an interesting fellow I've met."
   },
   {
    "id": "SC_S/52/157/2",
@@ -5910,7 +6113,8 @@
   {
    "id": "SC_S/52/158/0",
    "jp": "【九桐】{r}やはりな。{r}そうじゃないかと思っていたよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I knew it.{r}I thought as much.{w}{c}",
+   "tl": "I knew it. / I thought as much."
   },
   {
    "id": "SC_S/52/158/1",
@@ -5920,7 +6124,8 @@
   {
    "id": "SC_S/52/159/0",
    "jp": "【九桐】{r}やはりな。{r}そうじゃないかと思っていたよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I knew it.{r}I thought as much.{w}{c}",
+   "tl": "I knew it. / I thought as much."
   },
   {
    "id": "SC_S/52/159/1",
@@ -5930,12 +6135,14 @@
   {
    "id": "SC_S/52/160/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}ははは、やはりそうか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha, I knew it.{w}{c}",
+   "tl": "Ha ha ha, I knew it."
   },
   {
    "id": "SC_S/52/160/1",
    "jp": "【九桐】{r}{pm}　{pn}・・・。{r}まったく面白い奴と出会えたものだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}{pn} {pm}...{r}What an interesting fellow I've met.{w}{c}",
+   "tl": "{pn} {pm}... / What an interesting fellow I've met."
   },
   {
    "id": "SC_S/52/160/2",
@@ -5945,7 +6152,8 @@
   {
    "id": "SC_S/52/161/0",
    "jp": "【九桐】{r}・・・ふむ。{r}俺の見当違いだったかな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}...Hmm.{r}Perhaps I misjudged you.{w}{c}",
+   "tl": "...Hmm. / Perhaps I misjudged you."
   },
   {
    "id": "SC_S/52/161/1",
@@ -5955,12 +6163,14 @@
   {
    "id": "SC_S/52/162/0",
    "jp": "【九桐】{r}闘うのは嫌いか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You don't like fighting?{w}{c}",
+   "tl": "You don't like fighting?"
   },
   {
    "id": "SC_S/52/162/1",
    "jp": "【九桐】{r}それほどの腕を持ちながら{r}・・・惜しいな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}With skill like that...{r}what a waste.{w}{c}",
+   "tl": "With skill like that... / what a waste."
   },
   {
    "id": "SC_S/52/162/2",
@@ -5970,7 +6180,8 @@
   {
    "id": "SC_S/52/163/0",
    "jp": "【九桐】{r}・・・ふむ。{r}俺の見当違いだったかな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}...Hmm.{r}Perhaps I misjudged you.{w}{c}",
+   "tl": "...Hmm. / Perhaps I misjudged you."
   },
   {
    "id": "SC_S/52/163/1",
@@ -5980,12 +6191,14 @@
   {
    "id": "SC_S/52/164/0",
    "jp": "【九桐】{r}闘うのは嫌いか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You don't like fighting?{w}{c}",
+   "tl": "You don't like fighting?"
   },
   {
    "id": "SC_S/52/164/1",
    "jp": "【九桐】{r}それほどの腕を持ちながら{r}・・・惜しいな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}With skill like that...{r}what a waste.{w}{c}",
+   "tl": "With skill like that... / what a waste."
   },
   {
    "id": "SC_S/52/164/2",
@@ -5995,7 +6208,8 @@
   {
    "id": "SC_S/52/165/0",
    "jp": "【九桐】{r}・・・ふむ。{r}俺の見当違いだったかな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}...Hmm.{r}Perhaps I misjudged you.{w}{c}",
+   "tl": "...Hmm. / Perhaps I misjudged you."
   },
   {
    "id": "SC_S/52/165/1",
@@ -6005,22 +6219,26 @@
   {
    "id": "SC_S/52/166/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}くそッ、相変わらず{r}ふざけた野郎だぜ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Damn, he's the same{r}smart-mouthed bastard as ever...{w}{c}",
+   "tl": "Damn, he's the same / smart-mouthed bastard as ever..."
   },
   {
    "id": "SC_S/52/166/1",
    "jp": "【雄慶】{r}ふむ、知り合いと遭ったにしては{r}ずいぶんと{l}剣呑{(}けんのん{)}な雰囲気だな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Hmm, for meeting an acquaintance,{r}that was a rather tense air.{w}{c}",
+   "tl": "Hmm, for meeting an acquaintance, / that was a rather tense air."
   },
   {
    "id": "SC_S/52/166/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}え、えェ、前に甲州街道で、{r}喧嘩というか、その・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}Y-Yes, back on the Koshu Road we{r}had... a fight, sort of...{w}{c}",
+   "tl": "Y-Yes, back on the Koshu Road we had... / a fight, sort of..."
   },
   {
    "id": "SC_S/52/166/3",
    "jp": "【小鈴】{r}ふ～ん、そうなんだ。{r}雄慶クンとは違う宗派の人みたいだね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hmm, I see. Looks like he's from a{r}different sect than Yukei-kun.{w}{c}",
+   "tl": "Hmm, I see. / Looks like he's from a different sect than Yukei-kun."
   },
   {
    "id": "SC_S/52/166/4",
@@ -6031,12 +6249,14 @@
   {
    "id": "SC_S/52/166/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}おい、九桐。{r}てめェ・・・一体何者だ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Hey, Kudo.{r}Just what the hell are you?{w}{c}",
+   "tl": "Hey, Kudo. / Just what the hell are you?"
   },
   {
    "id": "SC_S/52/166/6",
    "jp": "【九桐】{r}いっただろう？{r}ただの破戒僧だよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Didn't I tell you?{r}Just a corrupt monk.{w}{c}",
+   "tl": "Didn't I tell you? / Just a corrupt monk."
   },
   {
    "id": "SC_S/52/166/7",
@@ -6047,57 +6267,68 @@
   {
    "id": "SC_S/52/166/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}さてと、それじゃ俺はそろそろ行くよ。{r}これでも結構、忙しい身なんでな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Well then, I'll be on my way. I'm a{r}fairly busy man, believe it or not.{w}{c}",
+   "tl": "Well then, I'll be on my way. / I'm a fairly busy man, believe it or not."
   },
   {
    "id": "SC_S/52/166/9",
    "jp": "【京梧】{r}待てよッ！！{r}俺との勝負はどうする！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hold it!!{r}What about our fight?!{w}{c}",
+   "tl": "Hold it!! / What about our fight?!"
   },
   {
    "id": "SC_S/52/166/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}そいつは後の楽しみにとっておくさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}I'll save that for later.{w}{c}",
+   "tl": "I'll save that for later."
   },
   {
    "id": "SC_S/52/166/11",
    "jp": "【九桐】{r}それに仮にも僧侶が二人いて、{r}{l}社寺仏閣{(}こんなところ{)}で私闘もないもんだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Besides, with two monks present,{r}brawling at a shrine just won't do.{w}{c}",
+   "tl": "Besides, with two monks present, / brawling at a shrine just won't do."
   },
   {
    "id": "SC_S/52/166/12",
    "jp": "【九桐】{r}そうは思われぬかな、雄慶殿とやら。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Don't you agree, Yukei-dono, was it?{w}{c}",
+   "tl": "Don't you agree, Yukei-dono, was it?"
   },
   {
    "id": "SC_S/52/166/13",
    "jp": "【雄慶】{r}う、うむ・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Y-Yes, well...{w}{c}",
+   "tl": "Y-Yes, well..."
   },
   {
    "id": "SC_S/52/166/14",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}そういう事だ。{r}それじゃ、俺は行くぞ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}That settles it.{r}Well then, I'm off.{w}{c}",
+   "tl": "That settles it. / Well then, I'm off."
   },
   {
    "id": "SC_S/52/166/15",
    "jp": "{xa30294}{w10}{ef01x+000y+000w+000h+000s3co3}{w10}{mo3}{sbi0}{bk0}{w40}{sbo0}{bk0}【美里】{r}九桐さん・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30294}{w10}{ef01x+000y+000w+000h+000s3co3}{w10}{mo3}{sbi0}{bk0}{w40}{sbo0}{bk0}【Misato】{r}Kudo-san...{w}{c}",
+   "tl": "Kudo-san..."
   },
   {
    "id": "SC_S/52/166/16",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}後の楽しみに、か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Save it for later, huh...{w}{c}",
+   "tl": "Save it for later, huh..."
   },
   {
    "id": "SC_S/52/166/17",
    "jp": "【京梧】{r}へッ、坊主のクセに{r}面白ェ事いいやがる。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh, for a monk,{r}he sure says some interestin' stuff.{w}{c}",
+   "tl": "Heh, for a monk, / he sure says some interestin' stuff."
   },
   {
    "id": "SC_S/52/166/18",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}さてと、んじゃ俺たちも{r}町へ戻るとすっか―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Well then, guess we'd better{r}head back to town too—{w}{c}",
+   "tl": "Well then, guess we'd better / head back to town too—"
   },
   {
    "id": "SC_S/52/166/19",
@@ -6112,13 +6343,15 @@
   {
    "id": "SC_S/52/168/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se203}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4023}{w30}{fi}如月骨董品店―――夕七ツ刻{focw40}【小鈴】{r}涼浬サンッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se203}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4023}{w30}{fi}Kisaragi Antiques—4 p.m.{focw40}【小鈴】{r}涼浬サンッ！！{w}{c}",
-   "tl_cap": "Kisaragi Antiques—4 p.m."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se203}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4023}{w30}{fi}Kisaragi Antiques—4 p.m.{focw40}【Kosuzu】{r}Suzuri-san!!{w}{c}",
+   "tl_cap": "Kisaragi Antiques—4 p.m.",
+   "tl": "Suzuri-san!!"
   },
   {
    "id": "SC_S/52/168/1",
    "jp": "【美里】{r}ごめんなさい、{r}少し遅れてしまって・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm sorry,{r}we're a little late...{w}{c}",
+   "tl": "I'm sorry, / we're a little late..."
   },
   {
    "id": "SC_S/52/168/2",
@@ -6129,17 +6362,20 @@
   {
    "id": "SC_S/52/168/3",
    "jp": "【涼浬】{r}店の主ならば、{r}先ほど戻ってきたようです。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}The shop's master,{r}it seems, has just returned.{w}{c}",
+   "tl": "The shop's master, / it seems, has just returned."
   },
   {
    "id": "SC_S/52/168/4",
    "jp": "【涼浬】{r}裏口から入ったものか、{r}今は店内に人の気配がしますから。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Whether he came in the back way or{r}not, I can sense someone inside now.{w}{c}",
+   "tl": "Whether he came in the back way or not, / I can sense someone inside now."
   },
   {
    "id": "SC_S/52/168/5",
    "jp": "【京梧】{r}そうか。{r}んじゃ、早速入るとしようぜ―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Right.{r}Then let's head on in—{w}{c}",
+   "tl": "Right. / Then let's head on in—"
   },
   {
    "id": "SC_S/52/168/6",
