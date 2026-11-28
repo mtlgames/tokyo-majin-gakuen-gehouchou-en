@@ -2,11 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ar: b223-b231 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+- **Phase:** 6. Translate in progress (session as: b232-b244 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211-213 done, 221 part). Progress: `python -X utf8 tools/batches.py progress` (~44.6k / 109.9k units, 0 problems).
-- **Next (session as):** b232 is split and unstarted (rest of SC_S/221: Okita on Mount Futara, Taizan); then
-  `split --only SC_S/222/`, 223, 231 ... (`ls script/scenes/SC_S`).
+  201-203, 211-213, 221-223, 231 done). Progress: `python -X utf8 tools/batches.py progress` (~46.5k / 109.9k units, 0 problems).
+- **Next (session at):** b245-b250 are split and unstarted (SC_S/232: Vlad mansion fight continues); then
+  `split --only SC_S/233/`, 241, 242 ... (`ls script/scenes/SC_S`).
+  Session as story (Kido route): SC_S/221 end: Okita's soul-parting art (離魂の法 -> "soul-parting art"), bargain with the
+  shogunate to kill the Kido Clan, Mibu duels him; Okita's soul returns to his body ("The oni of Edo"). SC_S/222:
+  Taizan (rustic voice: dropped g's, "ya", "ain't", "I reckon", "the Master", calls Kazamatsuri "kiddo"; plates Wolf,
+  Loud Voice), storehouse (郷蔵) rice raid, Taizan's orb (same as Hyo's, not from Tenkai); Kudo's High Priest Tenkai
+  lecture (Jigen Daishi, Four Gods Accord, kotodama); spirit calling (口寄せ: ikiguchi / shiniguchi; 依代 -> "vessel");
+  Kyoka's tips (Leave-It-Behind Moat = おいてけ堀, Honjo); Golden-Haired Girl opens the Land of the Dead (黄泉, glossary
+  form) at the Asakusa freak show (plate Misshapen Thing). SC_S/223: she names herself Hirasaka; Kudo carries her.
+  SC_S/231: Homura returns (俺様 -> "yours truly" sometimes, rough "ya", "ain't"; his 《腕》 cannon arm by Ran'o);
+  Choshu report: Shinsaku Takasugi and the Kiheitai (NEW TERMS); Ran'o's trap: Vlad (Count, Midian 夜魔族) in Omori;
+  Honoka (= "Michael" to Vlad), Chris (golden-haired American, オレ -> "I", formal, no contractions), the Oddly
+  Dressed Man (pidgin English), Jeff (Confederate gunman, now "of the Tokugawa"), Vlad's flashback "Europe—16th
+  Century" (Maid 1/2, Inquisitor 1/2, Midian Man/Woman, Elderly Butler; buna seara / buna ziua glossed "good
+  evening / good day"). Captions: "Mount Futara—6 p.m.", "Taizan's Cave—10 p.m.", "Theater District—6 p.m.", "Kozunu
+  Manor—9 p.m.", "Ran'o's Workshop—Morning", "Omori—5 p.m.", "Vlad's Mansion—Parlor/Hallway/9 p.m./Back Hill",
+  "Reception Room", "Guest Room". Possible fix later: b232 Kazamatsuri "Soji Okita of the Shinsengumi!?" uses !?
+  (rule says ?!; check does not enforce).
   Session ar story (Kido route): SC_S/212 end: "Kozunu Manor—4 p.m.", River Opening plan (shogun watches from a
   pleasure boat, Kido hide on an escort boat, our job "strictly behind the scenes"); "Hyo's Manor", Hyo (plate Hyo's
   Voice) talks to Ganryu (new gears by Ran'o), Kazamatsuri vs Hyo on puppets / blood (antifreeze) / the heart; Hyo's
