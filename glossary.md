@@ -172,6 +172,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
 | 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
 | 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
+| 太極 | Supreme Ultimate | | 陰陽相交わり太極となる -> "Yin and yang unite to become the Supreme Ultimate" (golden-haired girl, SC_S/81) | |
+| 花園稲荷 | Hanazono Inari | | Shinjuku's guardian shrine; caption "Hanazono Inari—Noon" | |
 | 吉原細見 | Yoshiwara Guide | | 吉原 = Yoshiwara | |
 | 祈祷衆 | Weirdo Clan | | Kyogo's mangling of 鬼道衆 (SC_S/31) | |
 | 外法 | Gehou | | the forbidden arts; title 外法帖 = Gehouchou | |
@@ -502,4 +504,14 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 臥龍館門下生・参 | Garyukan Disciple 3 |
 | 臥龍館門下生・四 | Garyukan Disciple 4 |
 | 門下生たち | Disciples |
+| 侍 | Samurai |
+| 人形に乗った女 | Woman Riding a Puppet |
+| 鬼面の男・壱 | Oni-Masked Man 1 |
+| 鬼面の男・弐 | Oni-Masked Man 2 |
+| 鬼面の男たち | Oni-Masked Men |
+| 鬼面の剣士 | Oni-Masked Swordsman |
+| 怪しげな男 | Shady Man |
+| 見世物屋主人 | Freak Show Owner |
+| 頭に響く女の声 | Woman's Voice in His Head |
+| 金髪の少女 | Golden-Haired Girl |
 

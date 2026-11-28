@@ -66,6 +66,8 @@ def has_term(jp, term):
     jp = jp.replace(" / ", "")
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
+        if term == "両" and re.match(r"(\(・\))?の", jp[b:]):  # 両の脚 / 両の眼 = "both", not the ryo coin
+            continue
         if (a == 0 or kind_of(jp[a - 1]) != kind_of(term[0])) and (b == len(jp) or kind_of(jp[b]) != kind_of(term[-1])):
             return True
     return False
