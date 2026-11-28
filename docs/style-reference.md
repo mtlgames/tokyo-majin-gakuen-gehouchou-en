@@ -29,6 +29,8 @@ characters appear: one row per voice with the JP markers and the English devices
 | Orin (お凛) / Kikyo as shamisen woman | あたし, ～さ, ～かい, ～ねえ | worldly, wry: "you fellas", "you know" |
 | Mohoemon Sakaki (榊) | 私, ～わよ, ～ですッ, おほほほ | effeminate, prissy: "Ohhh ho ho ho!", "How rude!!", "Well, I never—!!" |
 | Mifuyu Hinokami (美冬) | 私, そなた, 御坊, ～ではないか | samurai-stiff, no contractions: "I am a samurai.", "Monk—" |
+| Suzuri (涼浬, Hisui School ninja) | 私, ～です/ます, ～ませぬ, ～でしょう | cold, formal, no contractions: "I shall go alone.", "I am neither your comrade nor your friend." |
+| Soshu Mikuriya (御厨, Arson and Theft Patrol) | 俺, お前さん, ～だな, ～まいか | gruff official, plain and measured: "So it was true that you live here." |
 | Kido Clan masked men (鬼面の男) | ～ぞ, ～いわさぬ, ―――。 | cold, archaic-tinged menace: "Your life is ours to take—" |
 
 ## Approved pairs

@@ -134,6 +134,13 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 高田村 | Takada Village | | | |
 | 神田川 | Kanda River | | | |
 | 四谷見附 | Yotsuya-mitsuke | | | |
+| 浄閑寺 | Jokanji Temple | | courtesans' burial temple; caption "Jokanji Temple—6 a.m." (SC_S/43) | |
+| 投込寺 | Dumping Temple | | Jokanji's other name, in quotes | |
+| 飛鳥山 | Asukayama | | cherry-blossom hill; caption "Asukayama—Noon" | |
+| 王子 | Oji | | north of Edo; 王子稲荷 -> Oji Inari Shrine | |
+| 板橋宿 | Itabashi | | post town on the 中山道 Nakasendo Road: "Itabashi Station" alone, "Itabashi" in a list of post towns | |
+| 小塚原刑場 | Kozukappara execution ground | | | |
+| 如月骨董品店 | Kisaragi Antiques | | the antique shop in Oji (SC_S/51); 如月 -> Kisaragi | |
 
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
@@ -167,6 +174,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 忘八 | brothel master | | 忘八屋 too | |
 | 仲の町 | Nakanocho | | Yoshiwara main street; caption "Nakanocho—6 p.m." | |
 | 女衒 | procurer | | buys poor girls and sells them to the quarters (SC_S/41) | zegen |
+| 風水 | feng shui | | Tokisuza's lecture (SC_S/51); 龍脈 -> dragon veins, 氣脈 -> ki channels | |
+| 四神 | Four Gods | | 青龍 Azure Dragon (E), 朱雀 Vermilion Bird (S), 白虎 White Tiger (W), 玄武 Black Tortoise (N) | |
+| 四神相応 | Four Gods Accord | | in quotes: the "Four Gods Accord" | |
+| 天海 | Tenkai | | historical monk, 天海僧正 -> High Priest Tenkai (not Tenkai Kozunu 天戒) | |
+| 飛水流 | Hisui School | | Suzuri's ninja line, guarded by the Black Tortoise; 苦無 -> kunai | |
+| 木魂 | kodama | | tree spirit (Yukei's tale) | |
 | 大蛇の呪い | serpent's curse | | the Koishikawa legend (SC_S/31); 大蛇 -> giant serpent; 奇病 -> strange disease (not a check term) | |
 
 ## Speakers
@@ -357,4 +370,14 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 時諏佐の声 | Tokisuza's Voice |
 | 女衒の男の霊 | Procurer's Ghost |
 | 与助の声 | Yosuke's Voice |
+| お葉の声 | Oyo's Voice |
+| 黒髪の男 | Black-Haired Man |
+| {l}細身{(}ほそみ{)}の少女 | Slender Girl |
+| 細身の少女 | Slender Girl |
+| 涼浬の声 | Suzuri's Voice |
+| {l}柄{(}がら{)}の悪い男たちの声 | Thugs' Voices |
+| 柄の悪い男たちの声 | Thugs' Voices |
+| 柄の悪い男の声 | Thug's Voice |
+| 柄の悪い男 | Thug |
+| 別の柄の悪い男 | Another Thug |
 

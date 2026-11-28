@@ -9,22 +9,26 @@
   {
    "id": "SC_S/43/0/0",
    "jp": "{fy}{sbr1}{se89}{mi0}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01803}【桔梗】{r}なるほどねえ・・・。{w}{c}",
-   "en": ""
+   "en": "{fy}{sbr1}{se89}{mi0}{mu41}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}I see now...{w}{c}",
+   "tl": "I see now..."
   },
   {
    "id": "SC_S/43/0/1",
    "jp": "【桔梗】{r}{l}御神槌{(}みかづち{)}が敗れたのも、{r}偶然という訳じゃなかったって事かい。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}So Mikazuchi losing wasn't just dumb{r}luck after all, was it.{w}{c}",
+   "tl": "So Mikazuchi losing wasn't just dumb luck after all, was it."
   },
   {
    "id": "SC_S/43/0/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}今日の闘いに敬意を表して、{r}ひとつだけ教えてあげるよ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Out of respect for today's fight,{r}I'll tell you fellas just one thing.{w}{c}",
+   "tl": "Out of respect for today's fight, I'll tell you fellas just one thing."
   },
   {
    "id": "SC_S/43/0/3",
    "jp": "【桔梗】{r}あんたたちがどれだけ力を尽くそうと{r}やがて、この江戸は滅びる。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}No matter how hard you try, this Edo{r}is going to fall in the end.{w}{c}",
+   "tl": "No matter how hard you try, this Edo is going to fall in the end."
   },
   {
    "id": "SC_S/43/0/4",
@@ -35,17 +39,20 @@
   {
    "id": "SC_S/43/0/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}だけどそれは、あたしたちの{r}せいだけじゃない。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}But it won't be our doing alone.{w}{c}",
+   "tl": "But it won't be our doing alone."
   },
   {
    "id": "SC_S/43/0/6",
    "jp": "【桔梗】{r}この江戸が数百年かけて積み上げ、{r}踏みにじってきたものこそが、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}All that this Edo has piled up and{r}trampled underfoot over hundreds of{w}{c}【Kikyo】{r}years—{w}{c}",
+   "tl": "All that this Edo has piled up and trampled underfoot over hundreds of years—"
   },
   {
    "id": "SC_S/43/0/7",
    "jp": "【桔梗】{r}この江戸という矛盾そのものを{r}打ち砕くのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}that's what will shatter the great{r}contradiction that is Edo itself.{w}{c}",
+   "tl": "that's what will shatter the great contradiction that is Edo itself."
   },
   {
    "id": "SC_S/43/0/8",
@@ -56,12 +63,14 @@
   {
    "id": "SC_S/43/0/9",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}いずれ、この借りは返させてもらうよ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}I'll be paying you back for this{r}someday, you know.{w}{c}",
+   "tl": "I'll be paying you back for this someday, you know."
   },
   {
    "id": "SC_S/43/0/10",
    "jp": "【桔梗】{r}それじゃ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well then...{w}{c}",
+   "tl": "Well then..."
   },
   {
    "id": "SC_S/43/0/11",
@@ -72,7 +81,8 @@
   {
    "id": "SC_S/43/0/12",
    "jp": "{esc315}{w35}{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}あッ！？{w40}{c}",
-   "en": ""
+   "en": "{esc315}{w35}{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Ah!?{w40}{c}",
+   "tl": "Ah!?"
   },
   {
    "id": "SC_S/43/0/13",
@@ -83,27 +93,32 @@
   {
    "id": "SC_S/43/0/14",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se062}{ef01x+000y+000w+000h+000s3bi3}{bg5252}【雄慶】{r}見ろ、{l}人形{(}ひとかた{)}だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr1}{se062}{ef01x+000y+000w+000h+000s3bi3}{bg5252}【Yukei】{r}Look, a doll.{w}{c}",
+   "tl": "Look, a doll."
   },
   {
    "id": "SC_S/43/0/15",
    "jp": "【京梧】{r}式神かよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}A shikigami, huh...{w}{c}",
+   "tl": "A shikigami, huh..."
   },
   {
    "id": "SC_S/43/0/16",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr0}{se089}{ef01x+000y+000w+000h+000s3bi3}{bg4388}【雄慶】{r}どうやら、{r}逃げられてしまったようだな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr0}{se089}{ef01x+000y+000w+000h+000s3bi3}{bg4388}【Yukei】{r}It seems she has escaped us.{w}{c}",
+   "tl": "It seems she has escaped us."
   },
   {
    "id": "SC_S/43/0/17",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}クソッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Dammit!!{w}{c}",
+   "tl": "Dammit!!"
   },
   {
    "id": "SC_S/43/0/18",
    "jp": "【お葉の声】{r}みなさん・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo's Voice】{r}Everyone...{w}{c}",
+   "tl": "Everyone..."
   },
   {
    "id": "SC_S/43/0/19",
@@ -130,7 +145,8 @@
   {
    "id": "SC_S/43/2/1",
    "jp": "【お葉】{r}私・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I...{w}{c}",
+   "tl": "I..."
   },
   {
    "id": "SC_S/43/2/2",
@@ -141,12 +157,14 @@
   {
    "id": "SC_S/43/2/3",
    "jp": "{mi0}{mu25}【お葉】{r}私、忘れていた・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu25}【Oyo】{r}I had forgotten...{w}{c}",
+   "tl": "I had forgotten..."
   },
   {
    "id": "SC_S/43/2/4",
    "jp": "【お葉】{r}この吉原で、{r}どうやって生きてきたかを・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}how I had lived all this time here{r}in the Yoshiwara...{w}{c}",
+   "tl": "how I had lived all this time here in the Yoshiwara..."
   },
   {
    "id": "SC_S/43/2/5",
@@ -157,32 +175,38 @@
   {
    "id": "SC_S/43/2/6",
    "jp": "【お葉】{r}吉原に売られたあの日、{r}父さんも母さんも泣いていた。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}The day I was sold to the Yoshiwara,{r}Father and Mother were both in{w}{c}【Oyo】{r}tears.{w}{c}",
+   "tl": "The day I was sold to the Yoshiwara, Father and Mother were both in tears."
   },
   {
    "id": "SC_S/43/2/7",
    "jp": "【お葉】{r}今でも、はっきりと想い出せる。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I can still remember it clearly.{w}{c}",
+   "tl": "I can still remember it clearly."
   },
   {
    "id": "SC_S/43/2/8",
    "jp": "【お葉】{r}厳しいけど、気のいい{l}忘八{(}くつわ{)}の旦那。{r}いつもみんなを笑わせていた番頭さん。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}The brothel master, strict but kind{r}at heart. The head clerk, who always{w}{c}【Oyo】{r}made everyone laugh.{w}{c}",
+   "tl": "The brothel master, strict but kind at heart. The head clerk, who always made everyone laugh."
   },
   {
    "id": "SC_S/43/2/9",
    "jp": "【お葉】{r}そして、世間知らずの私に{r}吉原を教えてくれた{l}姐{(}ねえ{)}さんたち。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}And my elder sisters, who taught a{r}naive girl like me the ways of the{w}{c}【Oyo】{r}Yoshiwara.{w}{c}",
+   "tl": "And my elder sisters, who taught a naive girl like me the ways of the Yoshiwara."
   },
   {
    "id": "SC_S/43/2/10",
    "jp": "【お葉】{r}そういう人たちがいたから、{r}私は{l}吉原{(}こ　こ{)}で生きてこられた。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}It was because of people like them{r}that I could live on in the{w}{c}【Oyo】{r}Yoshiwara.{w}{c}",
+   "tl": "It was because of people like them that I could live on in the Yoshiwara."
   },
   {
    "id": "SC_S/43/2/11",
    "jp": "【お葉】{r}そういう吉原だから、私は、{r}自分の一生を捧げようと思った。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}It was because the Yoshiwara was{r}like that that I meant to give my{w}{c}【Oyo】{r}whole life to it.{w}{c}",
+   "tl": "It was because the Yoshiwara was like that that I meant to give my whole life to it."
   },
   {
    "id": "SC_S/43/2/12",
@@ -193,27 +217,32 @@
   {
    "id": "SC_S/43/2/13",
    "jp": "【お葉】{r}でも、この命を失って、私はその想い{r}さえも{l}失{(}な{)}くしてしまっていた・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}But when I lost my life, I lost even{r}those feelings...{w}{c}",
+   "tl": "But when I lost my life, I lost even those feelings..."
   },
   {
    "id": "SC_S/43/2/14",
    "jp": "【お葉】{r}身体を壊して、誰もが私の事を{r}邪魔者扱いして―――、{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}My health failed, and everyone{r}treated me as a burden—{w}{c}",
+   "tl": "My health failed, and everyone treated me as a burden—"
   },
   {
    "id": "SC_S/43/2/15",
    "jp": "【お葉】{r}想い出せるのは、そんな事ばかり。{r}辛く苦しい想い出ばかり・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}That was all I could remember.{r}Nothing but painful, bitter{w}{c}【Oyo】{r}memories...{w}{c}",
+   "tl": "That was all I could remember. Nothing but painful, bitter memories..."
   },
   {
    "id": "SC_S/43/2/16",
    "jp": "【お葉】{r}だから、どんどん吉原が憎くなって、{r}自分を止められなくなっていた。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}So I hated the Yoshiwara more and{r}more, until I could no longer stop{w}{c}【Oyo】{r}myself.{w}{c}",
+   "tl": "So I hated the Yoshiwara more and more, until I could no longer stop myself."
   },
   {
    "id": "SC_S/43/2/17",
    "jp": "【お葉】{r}ごめんなさい・・・迷惑をかけて。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I'm sorry... for all the trouble I{r}caused you.{w}{c}",
+   "tl": "I'm sorry... for all the trouble I caused you."
   },
   {
    "id": "SC_S/43/2/18",
@@ -223,7 +252,8 @@
   {
    "id": "SC_S/43/3/0",
    "jp": "{xa30650}【お葉】{r}あァ、暖かい・・・。{r}これがあなたの想い・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30650}【Oyo】{r}Ahh, so warm...{r}So this is what you feel...{w}{c}",
+   "tl": "Ahh, so warm... / So this is what you feel..."
   },
   {
    "id": "SC_S/43/3/1",
@@ -321,52 +351,62 @@
   {
    "id": "SC_S/43/12/0",
    "jp": "【お葉】{r}{pr43}、京さん・・・。{r}{l}綺麗{(}きれい{)}な{l}瞳{(}め{)}をした人たち。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}{pr43}, Kyo-san...{r}You have such beautiful eyes.{w}{c}",
+   "tl": "{pr43}, Kyo-san... / You have such beautiful eyes."
   },
   {
    "id": "SC_S/43/12/1",
    "jp": "【お葉】{r}あの―――初めて会った晩と{r}変わらない綺麗な瞳・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}The same beautiful eyes as that—that{r}first night we met...{w}{c}",
+   "tl": "The same beautiful eyes as that—that first night we met..."
   },
   {
    "id": "SC_S/43/12/2",
    "jp": "【お葉】{r}あなたたちがいなければ、私はもっと{r}取り返しのつかない事をしていた。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}If not for you, I would have done{r}something that could never be{w}{c}【Oyo】{r}undone.{w}{c}",
+   "tl": "If not for you, I would have done something that could never be undone."
   },
   {
    "id": "SC_S/43/12/3",
    "jp": "【お葉】{r}この吉原を怨み、江戸を怨み、{r}全てを呪っていたかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I might have cursed the Yoshiwara,{r}cursed Edo, cursed everything.{w}{c}",
+   "tl": "I might have cursed the Yoshiwara, cursed Edo, cursed everything."
   },
   {
    "id": "SC_S/43/12/4",
    "jp": "【お葉】{r}そう考えると、とても怖い・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}When I think of it, it frightens me{r}so...{w}{c}",
+   "tl": "When I think of it, it frightens me so..."
   },
   {
    "id": "SC_S/43/12/5",
    "jp": "【京梧】{r}俺たちが、もっと早く気付いてやりゃ、{r}こんな事にならなかったのによ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}If only we'd caught on sooner, it{r}never woulda come to this.{w}{c}",
+   "tl": "If only we'd caught on sooner, it never woulda come to this."
   },
   {
    "id": "SC_S/43/12/6",
    "jp": "【京梧】{r}つらい思いをさせちまって、{r}すまなかったな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sorry we put ya through so much{r}pain...{w}{c}",
+   "tl": "Sorry we put ya through so much pain..."
   },
   {
    "id": "SC_S/43/12/7",
    "jp": "【お葉】{r}ううん・・・。{r}そんな事をいわないで。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}No...{r}Please don't say that.{w}{c}",
+   "tl": "No... / Please don't say that."
   },
   {
    "id": "SC_S/43/12/8",
    "jp": "【お葉】{r}{pr43}も京さんも、そして、{r}みなさんも私を救ってくれたわ。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}{pr43}, Kyo-san, and all of{r}you, too... you saved me.{w}{c}",
+   "tl": "{pr43}, Kyo-san, and all of you, too... you saved me."
   },
   {
    "id": "SC_S/43/12/9",
    "jp": "【お葉】{r}あなたたちのお蔭で、私は{r}吉原の遊女のまま{l}逝{(}い{)}く事ができる。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}Thanks to you, I can pass on as a{r}courtesan of the Yoshiwara.{w}{c}",
+   "tl": "Thanks to you, I can pass on as a courtesan of the Yoshiwara."
   },
   {
    "id": "SC_S/43/12/10",
@@ -383,17 +423,20 @@
   {
    "id": "SC_S/43/12/12",
    "jp": "【お葉】{r}私・・・、{r}そろそろ逝かないと・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I...{r}I must be going soon...{w}{c}",
+   "tl": "I... / I must be going soon..."
   },
   {
    "id": "SC_S/43/12/13",
    "jp": "【京梧】{r}ちょッ、ちょっと待ってくれよ。{r}まだ、いいじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}H-Hey, hold on a sec.{r}What's the rush?{w}{c}",
+   "tl": "H-Hey, hold on a sec. / What's the rush?"
   },
   {
    "id": "SC_S/43/12/14",
    "jp": "【京梧】{r}吉原の夜は、長ェんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yoshiwara nights are long, ain't{r}they?{w}{c}",
+   "tl": "Yoshiwara nights are long, ain't they?"
   },
   {
    "id": "SC_S/43/12/15",
@@ -410,7 +453,8 @@
   {
    "id": "SC_S/43/12/17",
    "jp": "{xa30651}【お葉】{r}さようなら・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30651}【Oyo】{r}Farewell...{w}{c}",
+   "tl": "Farewell..."
   },
   {
    "id": "SC_S/43/12/18",
@@ -427,7 +471,8 @@
   {
    "id": "SC_S/43/12/20",
    "jp": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg6509}{w40}{ef10x+000y+000w+000h+000s3bi5}{bg6510}【京梧】{r}お葉ちゃん―――ッ！！{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{ef47x+000y+000w+000h+000s3bi3}{bg6509}{w40}{ef10x+000y+000w+000h+000s3bi5}{bg6510}【Kyogo】{r}Oyo-chan—!!{w}{c}",
+   "tl": "Oyo-chan—!!"
   },
   {
    "id": "SC_S/43/12/21",
@@ -438,7 +483,8 @@
   {
    "id": "SC_S/43/12/22",
    "jp": "【雄慶】{r}・・・外法から解放されたのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}...She has been freed from the{r}Gehou.{w}{c}",
+   "tl": "...She has been freed from the Gehou."
   },
   {
    "id": "SC_S/43/12/23",
@@ -449,12 +495,14 @@
   {
    "id": "SC_S/43/12/24",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}死者の魂さえも利用する鬼道衆―――、{r}その{l}所行{(}しょぎょう{)}、許す事はできぬ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}The Kido Clan, who exploit even the{r}souls of the dead— their deeds{w}{c}【Yukei】{r}cannot be forgiven.{w}{c}",
+   "tl": "The Kido Clan, who exploit even the souls of the dead— their deeds cannot be forgiven."
   },
   {
    "id": "SC_S/43/12/25",
    "jp": "【雄慶】{r}お葉殿の様な者を出さぬ為にも{r}俺たちは闘わねばならん。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We must fight, so that there are no{r}more like Oyo-dono.{w}{c}",
+   "tl": "We must fight, so that there are no more like Oyo-dono."
   },
   {
    "id": "SC_S/43/12/26",
@@ -465,12 +513,14 @@
   {
    "id": "SC_S/43/12/27",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}鬼道衆・・・てめェらの野望は、{r}俺が、必ず潰してやる。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Kido Clan... whatever you bastards{r}are plottin', I'm gonna crush it.{w}{c}",
+   "tl": "Kido Clan... whatever you bastards are plottin', I'm gonna crush it."
   },
   {
    "id": "SC_S/43/12/28",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}【京梧】{r}この{l}愛刀{(}かたな{)}に賭けてな・・・。{r}せいぜい首を洗って待ってるがいいぜ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}【Kyogo】{r}I swear it on this sword of mine...{r}So sit tight and get your necks{w}{c}【Kyogo】{r}ready.{w}{c}",
+   "tl": "I swear it on this sword of mine... / So sit tight and get your necks ready."
   },
   {
    "id": "SC_S/43/12/29",
@@ -486,37 +536,44 @@
   {
    "id": "SC_S/43/13/1",
    "jp": "【お葉】{r}私・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I...{w}{c}",
+   "tl": "I..."
   },
   {
    "id": "SC_S/43/13/2",
    "jp": "{mi0}{mu25}【お葉】{r}こんな事をするつもりは{r}なかった・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu25}【Oyo】{r}I never meant{r}to do this...{w}{c}",
+   "tl": "I never meant / to do this..."
   },
   {
    "id": "SC_S/43/13/3",
    "jp": "【お葉】{r}この吉原を、{r}愛していたはずなのに・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I thought I loved{r}this Yoshiwara...{w}{c}",
+   "tl": "I thought I loved / this Yoshiwara..."
   },
   {
    "id": "SC_S/43/13/4",
    "jp": "【京梧】{r}お葉ちゃんは、あの女に{r}操られてただけなんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Oyo-chan, that woman was just{r}pullin' your strings.{w}{c}",
+   "tl": "Oyo-chan, that woman was just / pullin' your strings."
   },
   {
    "id": "SC_S/43/13/5",
    "jp": "【お葉】{r}私は・・・もう、{l}吉原{(}こ　こ{)}に{r}留まる訳にはいかない。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I... can't stay{r}in the Yoshiwara any longer.{w}{c}",
+   "tl": "I... can't stay / in the Yoshiwara any longer."
   },
   {
    "id": "SC_S/43/13/6",
    "jp": "【お葉】{r}{pr43}、京さん。{r}ごめんなさい・・・。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}{pr43}, Kyo-san.{r}I'm sorry...{w}{c}",
+   "tl": "{pr43}, Kyo-san. / I'm sorry..."
   },
   {
    "id": "SC_S/43/13/7",
    "jp": "【お葉】{r}私・・・。{r}私―――ッ。{w}{c}",
-   "en": ""
+   "en": "【Oyo】{r}I...{r}I—{w}{c}",
+   "tl": "I... / I—"
   },
   {
    "id": "SC_S/43/13/8",
@@ -527,7 +584,8 @@
   {
    "id": "SC_S/43/13/9",
    "jp": "【雄慶】{r}・・・外法から解放されたのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}...She has been freed from the{r}Gehou.{w}{c}",
+   "tl": "...She has been freed from the Gehou."
   },
   {
    "id": "SC_S/43/13/10",
@@ -538,17 +596,20 @@
   {
    "id": "SC_S/43/13/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4388}【美里】{r}あの{l}女{(}ひと{)}・・・とても、{r}哀しそうな{l}瞳{(}め{)}をしていたわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4388}【Misato】{r}She... had such sorrowful eyes.{w}{c}",
+   "tl": "She... had such sorrowful eyes."
   },
   {
    "id": "SC_S/43/13/12",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00103}【京梧】{r}・・・何で会った時に{r}気付かなかったんだ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00103}【Kyogo】{r}...Why didn't I see it{r}when we met?{w}{c}",
+   "tl": "...Why didn't I see it / when we met?"
   },
   {
    "id": "SC_S/43/13/13",
    "jp": "【京梧】{r}何で、気付いて{r}やれなかったんだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Why couldn't I{r}see it for her...{w}{c}",
+   "tl": "Why couldn't I / see it for her..."
   },
   {
    "id": "SC_S/43/13/14",
@@ -559,7 +620,8 @@
   {
    "id": "SC_S/43/13/15",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}【京梧】{r}何で・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}【Kyogo】{r}Why...{w}{c}",
+   "tl": "Why..."
   },
   {
    "id": "SC_S/43/13/16",
@@ -569,52 +631,63 @@
   {
    "id": "SC_S/43/14/0",
    "jp": "{sbr0}{se001}{sbr1}{se216}{sbr2}{se002}{sbi3}{bk1}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg4390}{fi}浄閑寺―――明六ツ刻{focw30}{sbi0}{bk0}{w90}{sbo0}{bk0}【美里】{r}ここが、{l}浄閑寺{(}じょうかんじ{)}よ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbr1}{se216}{sbr2}{se002}{sbi3}{bk1}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg4390}{fi}Jokanji Temple—6 a.m.{focw30}{sbi0}{bk0}{w90}{sbo0}{bk0}【Misato】{r}This is Jokanji Temple.{w}{c}",
+   "tl_cap": "Jokanji Temple—6 a.m.",
+   "tl": "This is Jokanji Temple."
   },
   {
    "id": "SC_S/43/14/1",
    "jp": "{sbo3}{bk1}{mi3}{mu30}{ef10x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}{l}投込寺{(}なげこみでら{)}―――それが{r}このお寺のもうひとつの名前。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk1}{mi3}{mu30}{ef10x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}The \"Dumping Temple\"—that is this{r}temple's other name.{w}{c}",
+   "tl": "The \"Dumping Temple\"—that is this temple's other name."
   },
   {
    "id": "SC_S/43/14/2",
    "jp": "【美里】{r}安政二年の大地震の時以来、{r}行く先のない新吉原の遊女たちの遺骸が{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Ever since the great earthquake of{r}Ansei 2, the bodies of New Yoshiwara{w}{c}【Misato】{r}courtesans with nowhere else to go{w}{c}",
+   "tl": "Ever since the great earthquake of Ansei 2, the bodies of New Yoshiwara courtesans with nowhere else to go"
   },
   {
    "id": "SC_S/43/14/3",
    "jp": "【美里】{r}投げ込まれる様に{l}無縁仏{(}むえんぼとけ{)}として{r}葬られた事から付いた名前なの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}were all but thrown in here and{r}buried as unclaimed dead. That's how{w}{c}【Misato】{r}it got the name.{w}{c}",
+   "tl": "were all but thrown in here and buried as unclaimed dead. That's how it got the name."
   },
   {
    "id": "SC_S/43/14/4",
    "jp": "【雄慶】{r}『生まれては苦界　死しては浄閑寺』{r}と江戸川柳にも詠われている。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}'Born into a world of pain, dead{r}into Jokanji Temple,' as the Edo{w}{c}【Yukei】{r}verse puts it.{w}{c}",
+   "tl": "'Born into a world of pain, dead into Jokanji Temple,' as the Edo verse puts it."
   },
   {
    "id": "SC_S/43/14/5",
    "jp": "【雄慶】{r}それ程、この寺には遊女の霊が{r}眠っているという事だな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}That is how many courtesans' spirits{r}rest in this temple.{w}{c}",
+   "tl": "That is how many courtesans' spirits rest in this temple."
   },
   {
    "id": "SC_S/43/14/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}私、思うの。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}I think...{w}{c}",
+   "tl": "I think..."
   },
   {
    "id": "SC_S/43/14/7",
    "jp": "【美里】{r}そんな風に埋葬される人を、{r}増やしてはいけない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}we mustn't let more people be laid{r}to rest that way.{w}{c}",
+   "tl": "we mustn't let more people be laid to rest that way."
   },
   {
    "id": "SC_S/43/14/8",
    "jp": "【美里】{r}それは、今、この時代を{r}生きている私たちが、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}And that it's up to us, the ones{r}living in this age now,{w}{c}",
+   "tl": "And that it's up to us, the ones living in this age now,"
   },
   {
    "id": "SC_S/43/14/9",
    "jp": "【美里】{r}何とかしなければ{r}ならない・・・って。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}to do something about it...{w}{c}",
+   "tl": "to do something about it..."
   },
   {
    "id": "SC_S/43/14/10",
@@ -625,12 +698,14 @@
   {
    "id": "SC_S/43/14/11",
    "jp": "【雄慶】{r}誰もが死して{l}尚{(}なお{)}、{l}不遇{(}ふぐう{)}な扱いを{r}受けぬ世を創る必要がある。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We must build a world where no one{r}is treated so cruelly, even in{w}{c}【Yukei】{r}death.{w}{c}",
+   "tl": "We must build a world where no one is treated so cruelly, even in death."
   },
   {
    "id": "SC_S/43/14/12",
    "jp": "【雄慶】{r}その為にできる事を、{r}俺たちはやっていかねばならぬ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}And we must do whatever we can{r}toward that end.{w}{c}",
+   "tl": "And we must do whatever we can toward that end."
   },
   {
    "id": "SC_S/43/14/13",
@@ -641,22 +716,26 @@
   {
    "id": "SC_S/43/14/14",
    "jp": "【小鈴】{r}お～いッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Heeey!!{w}{c}",
+   "tl": "Heeey!!"
   },
   {
    "id": "SC_S/43/14/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}【雄慶】{r}小鈴殿が戻って来た様だ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}【Yukei】{r}It seems Kosuzu-dono has returned.{w}{c}",
+   "tl": "It seems Kosuzu-dono has returned."
   },
   {
    "id": "SC_S/43/14/16",
    "jp": "{sbi0}{bk2}{w90}{sbo0}{bk2}{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch00402}【小鈴】{r}住職さんと、話ついたよ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk2}{w90}{sbo0}{bk2}{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch00402}【Kosuzu】{r}We worked it all out with the head{r}priest!{w}{c}",
+   "tl": "We worked it all out with the head priest!"
   },
   {
    "id": "SC_S/43/14/17",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}妓楼の方でも、協力して、{r}ちゃんとやってくれるってよ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}The brothels say they'll pitch in{r}and do it proper, too.{w}{c}",
+   "tl": "The brothels say they'll pitch in and do it proper, too."
   },
   {
    "id": "SC_S/43/14/18",
@@ -667,17 +746,20 @@
   {
    "id": "SC_S/43/14/19",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}住職さんが、無縁仏も加えて{r}改めて{l}供養{(}くよう{)}を行ってくれるんだって。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}The head priest's gonna hold a new{r}memorial service, and the unclaimed{w}{c}【Kosuzu】{r}dead are included too!{w}{c}",
+   "tl": "The head priest's gonna hold a new memorial service, and the unclaimed dead are included too!"
   },
   {
    "id": "SC_S/43/14/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}それでは後で、拙僧も{r}経を上げさせて貰うとするか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}Then later, I too shall offer a{r}sutra.{w}{c}",
+   "tl": "Then later, I too shall offer a sutra."
   },
   {
    "id": "SC_S/43/14/21",
    "jp": "【小鈴】{r}きっとお葉サンも喜ぶよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I bet Oyo-san'll be happy.{w}{c}",
+   "tl": "I bet Oyo-san'll be happy."
   },
   {
    "id": "SC_S/43/14/22",
@@ -688,32 +770,38 @@
   {
    "id": "SC_S/43/14/23",
    "jp": "【雄慶】{r}藍殿・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Aoi-dono...{w}{c}",
+   "tl": "Aoi-dono..."
   },
   {
    "id": "SC_S/43/14/24",
    "jp": "{mo3}{ed}{esc204}【美里】{r}例え肉体が滅んだとしても、{r}その魂は滅びずに在り続ける。{w100}{c}",
-   "en": ""
+   "en": "{mo3}{ed}{esc204}【Misato】{r}Even if the body perishes, the soul{r}goes on without perishing.{w100}{c}",
+   "tl": "Even if the body perishes, the soul goes on without perishing."
   },
   {
    "id": "SC_S/43/14/25",
    "jp": "【美里】{r}それは、吉原だけではなく、この現世に{r}生きる全ての存在にいえる事だわ。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}And that holds not only for the{r}Yoshiwara, but for every being{w}{c}【Misato】{r}living in this world.{w100}{c}",
+   "tl": "And that holds not only for the Yoshiwara, but for every being living in this world."
   },
   {
    "id": "SC_S/43/14/26",
    "jp": "【美里】{r}あの{l}女{(}ひと{)}がいったように、{r}誰もが、心に{l}陰{(}かげ{)}をもっている。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}As that woman said, everyone has{r}darkness in their heart.{w100}{c}",
+   "tl": "As that woman said, everyone has darkness in their heart."
   },
   {
    "id": "SC_S/43/14/27",
    "jp": "【美里】{r}ふとした時に現れた{r}その陰に目を付けられ、{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}If that darkness shows itself in an{r}unguarded moment and someone takes{w}{c}【Misato】{r}notice of it,{w100}{c}",
+   "tl": "If that darkness shows itself in an unguarded moment and someone takes notice of it,"
   },
   {
    "id": "SC_S/43/14/28",
    "jp": "【美里】{r}利用される人が、{r}これからも出ないとは限らない。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}there's no saying more people won't{r}be used that way.{w100}{c}",
+   "tl": "there's no saying more people won't be used that way."
   },
   {
    "id": "SC_S/43/14/29",
@@ -724,12 +812,14 @@
   {
    "id": "SC_S/43/14/30",
    "jp": "【美里】{r}そうした魂を救ってあげられるのは{r}私たち{l}生者{(}せいじゃ{)}じゃないかしら。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Isn't it we, the living, who can{r}save such souls?{w100}{c}",
+   "tl": "Isn't it we, the living, who can save such souls?"
   },
   {
    "id": "SC_S/43/14/31",
    "jp": "【美里】{r}お葉さんは、その事を{r}私たちに教えてくれた。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}Oyo-san taught us that.{w100}{c}",
+   "tl": "Oyo-san taught us that."
   },
   {
    "id": "SC_S/43/14/32",
@@ -740,17 +830,20 @@
   {
    "id": "SC_S/43/14/33",
    "jp": "【美里】{r}私たちに、そういう不幸な人たちを{r}救う《力》があるというのなら、{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}If we truly have the power to save{r}such unhappy people,{w100}{c}",
+   "tl": "If we truly have the power to save such unhappy people,"
   },
   {
    "id": "SC_S/43/14/34",
    "jp": "【美里】{r}その《力》を使っていきたい。{w80}{c}",
-   "en": ""
+   "en": "【Misato】{r}then I want to use that power.{w80}{c}",
+   "tl": "then I want to use that power."
   },
   {
    "id": "SC_S/43/14/35",
    "jp": "【美里】{r}誰もが笑って暮らせる世の中を{r}創るために―――。{w100}{c}",
-   "en": ""
+   "en": "【Misato】{r}To build a world where everyone can{r}live with a smile—{w100}{c}",
+   "tl": "To build a world where everyone can live with a smile—"
   },
   {
    "id": "SC_S/43/14/36",
