@@ -131,6 +131,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 織部神社 | Oribe Shrine | | Katsuno's shrine, toward Umeda Village (梅田村); 爺様 there = "Grandpa" | |
 | 郷蔵 | storehouse | | "the village storehouse" in dialogue (rice-tax store); caption "Storehouse—6 p.m." (24 limit) | |
 | 青雲寺 | Seiunji Temple | | 《ひぐらしの里》 -> "the Village Where Day Slips Away"; 長屋通り caption -> "Row House Lane" | |
+| 長命寺 | Chomeiji Temple | | sakura mochi; 長命水 -> the Chomei Water ("long-life water"); 寺島村 -> Terajima Village; 竹町河原 -> Takecho Riverbank; 本所石原町 -> Honjo Ishiwara-cho | |
+| 秋月 | Akizuki | | star-reading family (星詠み -> star-reading); 御門 -> Mikado (family) | |
 | 九角 / 鬼修 | Kozunu / Kishu | | Kishu Kozunu; 静姫 -> Princess Shizu, 家慶公 -> Lord Ieyoshi, 等々力 -> Todoroki, 鬼道 -> Kido (the demonic art) | |
 | 岡っ引 | okappiki | | Yosuke's job | |
 | 長屋 | row house | | where Kyoka and Shido live | tenement |
@@ -537,4 +539,17 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 獣のうなり声 | Beast's Growl |
 | 謎の声 | Mysterious Voice |
 | 百姓たち | Farmers |
+| 百姓？ | Farmer? |
+| 偽百姓 | Fake Farmer |
+| {l}神夷{(}かむい{)}　{l}京士浪{(}きょうしろう{)} | Kyoshiro Kamui |
+| 道着姿の少年 | Boy in Training Garb |
+| 河原の無宿人たち | Riverbank Drifters |
+| 病弱な少女 | Sickly Girl |
+| 獣のような声 | Beastly Voice |
+| 獣のような男 | Beastly Man |
+| 町娘 | Town Girl |
+| 町人 | Townsman |
+| 少年らしい声 | Boyish Voice |
+| 真那の声 | Mana's Voice |
+| 下忍 | Lesser Ninja |
 

@@ -2,12 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session af: b084-b093 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83 done). Progress: `python -X utf8 tools/batches.py progress` (~354k / 1.63M JP chars, 0 problems).
+- **Phase:** 6. Translate in progress (session ag: b094-b105 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-92 done). Progress: `python -X utf8 tools/batches.py progress` (~401k / 1.63M JP chars, 0 problems).
   Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ag):** `split --only SC_S/91/` (then 92, 93, 101 ... numeric order of the 2-digit SC_S scenes
-  first; `--only SC_S/31/` with the slash does not take 311). Episode 8 (SC_S/81-83) story: River Opening; the
+- **Next (session ah):** `split --only SC_S/93/` (then 101, 102 ... numeric order of the 2-digit SC_S scenes
+  first; `--only SC_S/31/` with the slash does not take 311). Episode 9 (SC_S/91-92) story: Mana (Kansai thief
+  girl, ウチ/や/へん -> "ya", "ain't", "weren't", "Nya ha ha") feeds her sick sister Mayu and the Takecho riverbank
+  drifters; Taizan (amnesiac Kido Clan giant, baby talk: "I's", "fwiends", "Mashter" for おやがだざま) turns oni at
+  the end of 92; Okitsugu Kazamatsuri (Kido Clan boy, hates "kid"); Baigetsu Kasumi (haiku poet and fortune teller,
+  僕, cool, no contractions; disdains ties); Katsuno Oribe (shrine girl, あたい, brassy: "ain't", "you lot");
+  Katsuno tells the Kozunu legend (Princess Shizu, Kishu Kozunu); Tokisuza: find the Akizuki heir (star-reading).
+  Plates: Fishmonger, Bold Woman('s Voice), Young Haiku Poet, Women, Beast's Growl, Mysterious Voice, Farmers,
+  Farmer?, Fake Farmer, Boy in Training Garb, Riverbank Drifters, Sickly Girl, Beastly Voice / Man, Town Girl,
+  Townsman, Boyish Voice, Mana's Voice, Lesser Ninja (下忍). 俳諧 -> haiku. Captions "Storehouse—6 p.m." (郷蔵,
+  24 limit), "Ryusenji Temple—Midnight", "Mana's Home—8 p.m.". Episode 8 (SC_S/81-83) story: River Opening; the
   shogun at the fireworks is Hyo's puppet double; Kyoshiro Kamui (oni-masked swordsman) duels Kyogo; western-domain
   assassins pose as the Kido Clan; the golden-haired "mermaid" girl from the freak show prophesies ("Yin and yang
   unite to become the Supreme Ultimate", "the wheel of time is closed"); Hyo (Kido Clan, survivor of the puppeteer
