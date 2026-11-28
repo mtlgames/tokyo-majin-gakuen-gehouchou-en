@@ -12,7 +12,8 @@
   {
    "id": "SC_S/93/1/0",
    "jp": "{mi3}{mu27}{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fq}{esc117}{ef01x+000y+000w+000h-224s3bi3}{bg2011}{ef08x+000y+000w+000h+224s3bn}{w100}{xa05447}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3bo4}{w60}{sbr2}{se211}{sbr3}{se83}{escstop}{fq}{ef01x+000y+000w+000h+000s3bo3}{esc133}{ef01x+000y+448w+000h-000s3bi3}{bg2006}【雄慶】{r}{l}陰氣{(}いんき{)}が{l}珠{(}たま{)}に吸い込まれる・・・。{w90}{c}",
-   "en": ""
+   "en": "{mi3}{mu27}{sbr0}{se79}{sbr1}{se62}{sbr2}{se220}{sbr3}{se70}{fq}{esc117}{ef01x+000y+000w+000h-224s3bi3}{bg2011}{ef08x+000y+000w+000h+224s3bn}{w100}{xa05447}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3bo4}{w60}{sbr2}{se211}{sbr3}{se83}{escstop}{fq}{ef01x+000y+000w+000h+000s3bo3}{esc133}{ef01x+000y+448w+000h-000s3bi3}{bg2006}【Yukei】{r}The dark ki is being drawn into the{r}orb...{w90}{c}",
+   "tl": "The dark ki is being drawn into the orb..."
   },
   {
    "id": "SC_S/93/1/1",
@@ -23,8 +24,9 @@
   {
    "id": "SC_S/93/1/2",
    "jp": "{escstop}{fz}{sbr0}{se015}{sbr1}{se022}{sbr2}{se006}{sbr3}{se003}{w10}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{fi}竹町河原―――夜四ツ刻{foc}{fz}{w30}【泰山】{r}・・・・・・。{w}{c}",
-   "en": "{escstop}{fz}{sbr0}{se015}{sbr1}{se022}{sbr2}{se006}{sbr3}{se003}{w10}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{fi}竹町河原―――夜四ツ刻{foc}{fz}{w30}【Taizan】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{escstop}{fz}{sbr0}{se015}{sbr1}{se022}{sbr2}{se006}{sbr3}{se003}{w10}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{fi}Takecho Riverbank—Night{foc}{fz}{w30}【Taizan】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Takecho Riverbank—Night"
   },
   {
    "id": "SC_S/93/1/3",
@@ -35,32 +37,38 @@
   {
    "id": "SC_S/93/1/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}何だよ、これ・・・、{r}一体何が・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}What the hell is this...{r}What's goin' on...?{w}{c}",
+   "tl": "What the hell is this... / What's goin' on...?"
   },
   {
    "id": "SC_S/93/1/5",
    "jp": "【京梧】{r}ちッ、とぼけたって無駄だぜ。{r}お前らの仕業だろうがッ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Tch, playin' dumb won't do ya any{r}good.{w}{c}【Kyogo】{r}This was your doing, wasn't it!?{w}{c}",
+   "tl": "Tch, playin' dumb won't do ya any good. / This was your doing, wasn't it!?"
   },
   {
    "id": "SC_S/93/1/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}冗談じゃねェッ！！{r}こんな事・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Like hell it was!!{r}Somethin' like this...{w}{c}",
+   "tl": "Like hell it was!! / Somethin' like this..."
   },
   {
    "id": "SC_S/93/1/7",
    "jp": "【風祭】{r}こんな事、俺たちが・・・、{r}{l}御屋形{(}おやかた{)}様がするはずねェッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Somethin' like this... we'd never...{r}The Master would never do it!!{w}{c}",
+   "tl": "Somethin' like this... we'd never... / The Master would never do it!!"
   },
   {
    "id": "SC_S/93/1/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}何だと・・・？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}What did you say...?{w}{c}",
+   "tl": "What did you say...?"
   },
   {
    "id": "SC_S/93/1/9",
    "jp": "【雄慶】{r}では、俺たちが{r}今まで見てきたものは一体・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Then what in the world have we been{r}seeing all this time...?{w}{c}",
+   "tl": "Then what in the world / have we been seeing all this time...?"
   },
   {
    "id": "SC_S/93/1/10",
@@ -71,37 +79,44 @@
   {
    "id": "SC_S/93/1/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【泰山】{r}う・・ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Taizan】{r}Ngh... Nnngh...{w}{c}",
+   "tl": "Ngh... Nnngh..."
   },
   {
    "id": "SC_S/93/1/12",
    "jp": "【真那】{r}泰山！！{r}気がついたんか！？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Taizan!!{r}Ya came to!?{w}{c}",
+   "tl": "Taizan!! / Ya came to!?"
   },
   {
    "id": "SC_S/93/1/13",
    "jp": "【真那】{r}大丈夫か！？{r}痛いとこ、ないか！？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Are ya okay!?{r}Does it hurt anywhere!?{w}{c}",
+   "tl": "Are ya okay!? / Does it hurt anywhere!?"
   },
   {
    "id": "SC_S/93/1/14",
    "jp": "【泰山】{r}う・・・、{r}真・・・那・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ngh...{r}Ma... na...{w}{c}",
+   "tl": "Ngh... / Ma... na..."
   },
   {
    "id": "SC_S/93/1/15",
    "jp": "【泰山】{r}おでは・・・、{r}おでは、一体・・・？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I's...{r}What's... what's happened to me...?{w}{c}",
+   "tl": "I's... / What's... what's happened to me...?"
   },
   {
    "id": "SC_S/93/1/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}―――さァて、それじゃあちょいと{r}話を聞かせてもらおうか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}—Well, now, why don't you tell us{r}a little story?{w}{c}",
+   "tl": "—Well, now, why don't you tell us / a little story?"
   },
   {
    "id": "SC_S/93/1/17",
    "jp": "【京梧】{r}てめェら、{r}鬼道衆について・・・な。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}About the Kido Clan...{r}you lot.{w}{c}",
+   "tl": "About the Kido Clan... / you lot."
   },
   {
    "id": "SC_S/93/1/18",
@@ -112,7 +127,8 @@
   {
    "id": "SC_S/93/1/19",
    "jp": "【風祭】{r}殺せ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Kill me.{w}{c}",
+   "tl": "Kill me."
   },
   {
    "id": "SC_S/93/1/20",
@@ -123,7 +139,8 @@
   {
    "id": "SC_S/93/1/21",
    "jp": "{mi0}{mu41}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}てめェらに喋る事なんて何もねェ。{r}ほら、さっさと殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu41}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}I ain't got nothin' to say to you.{r}Go on, hurry up and kill me!!{w}{c}",
+   "tl": "I ain't got nothin' to say to you. / Go on, hurry up and kill me!!"
   },
   {
    "id": "SC_S/93/1/22",
@@ -133,17 +150,20 @@
   {
    "id": "SC_S/93/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ・・・。{r}ふ、ふざけんなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wha...{r}D-Don't screw with me!!{w}{c}",
+   "tl": "Wha... / D-Don't screw with me!!"
   },
   {
    "id": "SC_S/93/2/1",
    "jp": "【風祭】{r}お前らに慈悲を受ける{r}覚えなんてねェぞッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I don't remember askin'{r}for mercy from the likes of you!!{w}{c}",
+   "tl": "I don't remember askin' / for mercy from the likes of you!!"
   },
   {
    "id": "SC_S/93/2/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/2/3",
@@ -153,17 +173,20 @@
   {
    "id": "SC_S/93/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ・・・。{r}ふ、ふざけんなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wha...{r}D-Don't screw with me!!{w}{c}",
+   "tl": "Wha... / D-Don't screw with me!!"
   },
   {
    "id": "SC_S/93/3/1",
    "jp": "【風祭】{r}お前らに慈悲を受ける{r}覚えなんてねェぞッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I don't remember askin'{r}for mercy from the likes of you!!{w}{c}",
+   "tl": "I don't remember askin' / for mercy from the likes of you!!"
   },
   {
    "id": "SC_S/93/3/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/3/3",
@@ -173,7 +196,8 @@
   {
    "id": "SC_S/93/4/0",
    "jp": "【風祭】{r}あァ、さっさと{l}殺{(}や{)}りなッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Yeah, go on and do it already!!{w}{c}",
+   "tl": "Yeah, go on and do it already!!"
   },
   {
    "id": "SC_S/93/4/1",
@@ -183,7 +207,8 @@
   {
    "id": "SC_S/93/5/0",
    "jp": "【風祭】{r}ちッ、気色悪い面しやがって・・・。{r}さァ、とっとと{l}殺{(}や{)}りなッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Tch, makin' that creepy face...{r}C'mon, do it and get it over with!!{w}{c}",
+   "tl": "Tch, makin' that creepy face... / C'mon, do it and get it over with!!"
   },
   {
    "id": "SC_S/93/5/1",
@@ -193,17 +218,20 @@
   {
    "id": "SC_S/93/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wha...{w}{c}",
+   "tl": "Wha..."
   },
   {
    "id": "SC_S/93/6/1",
    "jp": "【風祭】{r}て、手前に説教される{r}覚えなんてねェぞッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I-I don't remember askin'{r}for a lecture from you!!{w}{c}",
+   "tl": "I-I don't remember askin' / for a lecture from you!!"
   },
   {
    "id": "SC_S/93/6/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/6/3",
@@ -213,17 +241,20 @@
   {
    "id": "SC_S/93/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wha...{w}{c}",
+   "tl": "Wha..."
   },
   {
    "id": "SC_S/93/7/1",
    "jp": "【風祭】{r}お前らに慈悲を受ける{r}覚えなんてねェぞッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I don't remember askin'{r}for mercy from the likes of you!!{w}{c}",
+   "tl": "I don't remember askin' / for mercy from the likes of you!!"
   },
   {
    "id": "SC_S/93/7/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/7/3",
@@ -233,7 +264,8 @@
   {
    "id": "SC_S/93/8/0",
    "jp": "【風祭】{r}ふ・・・ふざけんなッ！！{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}D-Don't screw with me!!{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "D-Don't screw with me!! / I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/8/1",
@@ -243,7 +275,8 @@
   {
    "id": "SC_S/93/9/0",
    "jp": "【風祭】{r}ふ・・・ふざけんなッ！！{r}殺せったら、殺せよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}D-Don't screw with me!!{r}I said kill me, so kill me!!{w}{c}",
+   "tl": "D-Don't screw with me!! / I said kill me, so kill me!!"
   },
   {
    "id": "SC_S/93/9/1",
@@ -253,7 +286,8 @@
   {
    "id": "SC_S/93/10/0",
    "jp": "【風祭】{r}手前ッ、{r}殺せってのが聴こえねェのか！？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You...{r}Didn't ya hear me say kill me!?{w}{c}",
+   "tl": "You... / Didn't ya hear me say kill me!?"
   },
   {
    "id": "SC_S/93/10/1",
@@ -263,107 +297,128 @@
   {
    "id": "SC_S/93/11/0",
    "jp": "【京梧】{r}そうかいそうかい、{r}そんなに死にてェか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Is that so, is that so...{r}You want to die that bad, huh...?{w}{c}",
+   "tl": "Is that so, is that so... / You want to die that bad, huh...?"
   },
   {
    "id": "SC_S/93/11/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}あァ、敵を殺すのは当たり前だろッ！！{r}さっさとしやがれッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Yeah, killin' your enemy's only{r}natural!! Hurry up and do it!!{w}{c}",
+   "tl": "Yeah, killin' your enemy's only natural!! / Hurry up and do it!!"
   },
   {
    "id": "SC_S/93/11/2",
    "jp": "【京梧】{r}ほう、そうかい。{r}んじゃ、望み通りに―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Heh, is that so.{r}Then, just like you wanted—{w}{c}",
+   "tl": "Heh, is that so. / Then, just like you wanted—"
   },
   {
    "id": "SC_S/93/11/3",
    "jp": "【美里】{r}蓬莱寺さんッ！！{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Horaiji-san!!{w}{c}",
+   "tl": "Horaiji-san!!"
   },
   {
    "id": "SC_S/93/11/4",
    "jp": "{mo3}{sbi0}{bk1}{w10}{xa02046}【風祭】{r}うぐッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk1}{w10}{xa02046}【Kazamatsuri】{r}Ugh!!{w}{c}",
+   "tl": "Ugh!!"
   },
   {
    "id": "SC_S/93/11/5",
    "jp": "{sbi0}{bk0}{w30}【風祭】{r}う・・・{l}痛{(}つ{)}ッ・・・、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Kazamatsuri】{r}Ow... that hurts...{w}{c}",
+   "tl": "Ow... that hurts..."
   },
   {
    "id": "SC_S/93/11/6",
    "jp": "{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}なんだ、{r}この程度で悲鳴あげやがって。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}What, you're screamin'{r}over a little thing like that?{w}{c}",
+   "tl": "What, you're screamin' / over a little thing like that?"
   },
   {
    "id": "SC_S/93/11/7",
    "jp": "【京梧】{r}ま、良かったじゃねェか。{r}痛ェのは生きてる証だからなァ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, good for you, huh?{r}Pain's proof you're still alive.{w}{c}",
+   "tl": "Well, good for you, huh? / Pain's proof you're still alive."
   },
   {
    "id": "SC_S/93/11/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}死んじまったら・・・何もねェよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Once you're dead... there ain't{r}nothin'.{w}{c}",
+   "tl": "Once you're dead... there ain't nothin'."
   },
   {
    "id": "SC_S/93/11/9",
    "jp": "【風祭】{r}てめェッ・・・、{r}俺を馬鹿にしてんのかッ！？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You bastard...{r}Are you makin' fun of me!?{w}{c}",
+   "tl": "You bastard... / Are you makin' fun of me!?"
   },
   {
    "id": "SC_S/93/11/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}勘違いするな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Do not misunderstand.{w}{c}",
+   "tl": "Do not misunderstand."
   },
   {
    "id": "SC_S/93/11/11",
    "jp": "【風祭】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/93/11/12",
    "jp": "【雄慶】{r}{l}龍閃組{(}おれたち{)}の使命は、{r}この江戸を護る事だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}The Ryusengumi's duty{r}is to protect this Edo.{w}{c}",
+   "tl": "The Ryusengumi's duty / is to protect this Edo."
   },
   {
    "id": "SC_S/93/11/13",
    "jp": "【雄慶】{r}人を裁き、殺める事ではない。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Not to judge people and take their{r}lives.{w}{c}",
+   "tl": "Not to judge people and take their lives."
   },
   {
    "id": "SC_S/93/11/14",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}他人の{l}非違{(}ひ　い{)}に手をかくべからず。{r}憎む心にて人の非をみるべからず。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}\"Lay not your hand upon the wrongs{r}of others.{w}{c}【Yukei】{r}Look not upon another's faults with{r}a hateful heart.\"{w}{c}",
+   "tl": "\"Lay not your hand upon the wrongs of others. / Look not upon another's faults with a hateful heart.\""
   },
   {
    "id": "SC_S/93/11/15",
    "jp": "【雄慶】{r}憎しみの心で、人の{l}過{(}あやま{)}ちを見てはならぬ{r}―――という意味だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}It means you must not look upon a{r}person's{w}{c}【Yukei】{r}faults with a heart full of hatred.{w}{c}",
+   "tl": "It means you must not look upon a person's / faults with a heart full of hatred."
   },
   {
    "id": "SC_S/93/11/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}許し合う心があれば、きっと、人は{r}共に歩んでいけるのではないだろうか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}If we have hearts that can forgive{r}one another,{w}{c}【Yukei】{r}then surely people can walk on{r}together.{w}{c}",
+   "tl": "If we have hearts that can forgive one another, / then surely people can walk on together."
   },
   {
    "id": "SC_S/93/11/17",
    "jp": "【雄慶】{r}それが、例え、{r}今は敵同士だとしても・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Even if, for now,{r}we are enemies...{w}{c}",
+   "tl": "Even if, for now, / we are enemies..."
   },
   {
    "id": "SC_S/93/11/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ、何をいってんだよッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What are you talkin' about!?{w}{c}",
+   "tl": "Wh-What are you talkin' about!?"
   },
   {
    "id": "SC_S/93/11/19",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}そんなのは・・・綺麗事だッ！！{r}だって、俺たちは、鬼道衆―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}That's just... pretty words!!{r}I mean, we're the Kido Clan—{w}{c}",
+   "tl": "That's just... pretty words!! / I mean, we're the Kido Clan—"
   },
   {
    "id": "SC_S/93/11/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}確かに・・・、{r}綺麗事かもしれないわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}It's true...{r}they may only be pretty words.{w}{c}",
+   "tl": "It's true... / they may only be pretty words."
   },
   {
    "id": "SC_S/93/11/21",
@@ -374,22 +429,26 @@
   {
    "id": "SC_S/93/11/22",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}でも・・・それでも、私たちは、誰かを{r}殺める行為を{l}肯定{(}こうてい{)}してはいけない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}But... even so, we must never{r}approve of the act of killing{w}{c}【Misato】{r}someone.{w}{c}",
+   "tl": "But... even so, we must never / approve of the act of killing someone."
   },
   {
    "id": "SC_S/93/11/23",
    "jp": "【美里】{r}他人の命を奪う権利など、{r}誰にもありはしないのだから・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}For no one has the right{r}to take another person's life...{w}{c}",
+   "tl": "For no one has the right / to take another person's life..."
   },
   {
    "id": "SC_S/93/11/24",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}うん・・・そうだよね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Yeah... that's right.{w}{c}",
+   "tl": "Yeah... that's right."
   },
   {
    "id": "SC_S/93/11/25",
    "jp": "【小鈴】{r}キミも泰山クンもボクたちも、{r}同じ人間だもん。ねッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}You and Taizan-kun and us,{r}we're all human beings. Right!?{w}{c}",
+   "tl": "You and Taizan-kun and us, / we're all human beings. Right!?"
   },
   {
    "id": "SC_S/93/11/26",
@@ -400,32 +459,38 @@
   {
    "id": "SC_S/93/11/27",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02701}{mi3}{mu27}【泰山】{r}う・・・嘘だ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02701}{mi3}{mu27}【Taizan】{r}Th-That's a lie!!{w}{c}",
+   "tl": "Th-That's a lie!!"
   },
   {
    "id": "SC_S/93/11/28",
    "jp": "【真那】{r}泰山・・・？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Taizan...?{w}{c}",
+   "tl": "Taizan...?"
   },
   {
    "id": "SC_S/93/11/29",
    "jp": "【泰山】{r}徳川は、そうやっでまだ{r}おでをだまず気なんだ！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}The Tokugawa's twyin' to twick{r}me again, just like that!!{w}{c}",
+   "tl": "The Tokugawa's twyin' to twick / me again, just like that!!"
   },
   {
    "id": "SC_S/93/11/30",
    "jp": "【泰山】{r}おでをだまじで、おでの大事なものを{r}まだめちゃくちゃにする気だ！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}They's gonna twick me an' wreck{r}what's pwecious to me again!!{w}{c}",
+   "tl": "They's gonna twick me an' wreck / what's pwecious to me again!!"
   },
   {
    "id": "SC_S/93/11/31",
    "jp": "【泰山】{r}返ぜ・・・おでの村を・・・、{r}どもだぢを家族を、返ぜェッ！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Give back... my village...{r}my fwiends an' my famiwy, give 'em{w}{c}【Taizan】{r}back!!{w}{c}",
+   "tl": "Give back... my village... / my fwiends an' my famiwy, give 'em back!!"
   },
   {
    "id": "SC_S/93/11/32",
    "jp": "【泰山】{r}おめだぢは・・・、{r}徳川の手先なんだろォッ！？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}You guys...{r}You's Tokugawa's lackeys, ain'tcha!?{w}{c}",
+   "tl": "You guys... / You's Tokugawa's lackeys, ain'tcha!?"
   },
   {
    "id": "SC_S/93/11/33",
@@ -435,7 +500,8 @@
   {
    "id": "SC_S/93/12/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}お、おでは・・・、{r}おでは、だまざれねえどッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}I-I's...{r}I's not gettin' twicked!!{w}{c}",
+   "tl": "I-I's... / I's not gettin' twicked!!"
   },
   {
    "id": "SC_S/93/12/1",
@@ -445,7 +511,8 @@
   {
    "id": "SC_S/93/13/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}そ、そんな顔じだっで、{r}おではだまざれねえど！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Ev-Even if you makes a face like{r}that, I's not gettin' twicked!!{w}{c}",
+   "tl": "Ev-Even if you makes a face like that, / I's not gettin' twicked!!"
   },
   {
    "id": "SC_S/93/13/1",
@@ -455,12 +522,14 @@
   {
    "id": "SC_S/93/14/0",
    "jp": "【泰山】{r}やっぱりぞうだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I knewed it...{w}{c}",
+   "tl": "I knewed it..."
   },
   {
    "id": "SC_S/93/14/1",
    "jp": "【泰山】{r}お、おではもう徳川なんがに{r}だまざれねえど！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I-I's never gettin' twicked{r}by no Tokugawa again!!{w}{c}",
+   "tl": "I-I's never gettin' twicked / by no Tokugawa again!!"
   },
   {
    "id": "SC_S/93/14/2",
@@ -470,12 +539,14 @@
   {
    "id": "SC_S/93/15/0",
    "jp": "【泰山】{r}やっぱりぞうだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I knewed it...{w}{c}",
+   "tl": "I knewed it..."
   },
   {
    "id": "SC_S/93/15/1",
    "jp": "【泰山】{r}お、おではもう徳川なんがに{r}だまざれねえど！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I-I's never gettin' twicked{r}by no Tokugawa again!!{w}{c}",
+   "tl": "I-I's never gettin' twicked / by no Tokugawa again!!"
   },
   {
    "id": "SC_S/93/15/2",
@@ -485,12 +556,14 @@
   {
    "id": "SC_S/93/16/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ち、ちがうっでいうのが！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Y-You's sayin' it ain't so!?{w}{c}",
+   "tl": "Y-You's sayin' it ain't so!?"
   },
   {
    "id": "SC_S/93/16/1",
    "jp": "【泰山】{r}で、でも・・・、{r}でもおではッ―――。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}B-But...{r}But I's—{w}{c}",
+   "tl": "B-But... / But I's—"
   },
   {
    "id": "SC_S/93/16/2",
@@ -500,12 +573,14 @@
   {
    "id": "SC_S/93/17/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}なんで・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Why...{w}{c}",
+   "tl": "Why..."
   },
   {
    "id": "SC_S/93/17/1",
    "jp": "【泰山】{r}なんでぞんな目で{r}おでを見るんだ・・・？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Why's you lookin'{r}at me with eyes like that...?{w}{c}",
+   "tl": "Why's you lookin' / at me with eyes like that...?"
   },
   {
    "id": "SC_S/93/17/2",
@@ -521,12 +596,14 @@
   {
    "id": "SC_S/93/18/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ち、ちがうっでいうのが！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Y-You's sayin' it ain't so!?{w}{c}",
+   "tl": "Y-You's sayin' it ain't so!?"
   },
   {
    "id": "SC_S/93/18/1",
    "jp": "【泰山】{r}で、でも・・・、{r}でもおではッ―――。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}B-But...{r}But I's—{w}{c}",
+   "tl": "B-But... / But I's—"
   },
   {
    "id": "SC_S/93/18/2",
@@ -536,7 +613,8 @@
   {
    "id": "SC_S/93/19/0",
    "jp": "【泰山】{r}そ、そんな顔じだっで、{r}おではだまざれねえど！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ev-Even if you makes a face like{r}that, I's not gettin' twicked!!{w}{c}",
+   "tl": "Ev-Even if you makes a face like that, / I's not gettin' twicked!!"
   },
   {
    "id": "SC_S/93/19/1",
@@ -546,7 +624,8 @@
   {
    "id": "SC_S/93/20/0",
    "jp": "【泰山】{r}そ、そんな顔じだっで、{r}おではだまざれねえど！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ev-Even if you makes a face like{r}that, I's not gettin' twicked!!{w}{c}",
+   "tl": "Ev-Even if you makes a face like that, / I's not gettin' twicked!!"
   },
   {
    "id": "SC_S/93/20/1",
@@ -556,12 +635,14 @@
   {
    "id": "SC_S/93/21/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00903}【真那】{r}泰山・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00903}【Mana】{r}Taizan...{w}{c}",
+   "tl": "Taizan..."
   },
   {
    "id": "SC_S/93/21/1",
    "jp": "【真那】{r}だから・・・蔵を襲ったり、{r}人を・・・傷つけたりしたんか？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}So... that's why ya attacked the{r}storehouses ...and hurt people?{w}{c}",
+   "tl": "So... that's why ya attacked the storehouses / ...and hurt people?"
   },
   {
    "id": "SC_S/93/21/2",
@@ -572,62 +653,74 @@
   {
    "id": "SC_S/93/21/3",
    "jp": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch00901}{mi0}{mu25}【真那】{r}泰山の阿呆ッ！！{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch00901}{mi0}{mu25}【Mana】{r}Taizan, ya big dummy!!{w}{c}",
+   "tl": "Taizan, ya big dummy!!"
   },
   {
    "id": "SC_S/93/21/4",
    "jp": "【真那】{r}やられたらやり返せばいいんか！？{r}そうしたら無くしたモンは戻るんか！？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}So it's fine to hit back when ya get{r}hit!?{w}{c}【Mana】{r}Does that bring back what ya lost!?{w}{c}",
+   "tl": "So it's fine to hit back when ya get hit!? / Does that bring back what ya lost!?"
   },
   {
    "id": "SC_S/93/21/5",
    "jp": "【真那】{r}そんな事のために・・・、{r}人は生きてるんとちゃうやろ！？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Folks don't live{r}for stuff like that, do they!?{w}{c}",
+   "tl": "Folks don't live / for stuff like that, do they!?"
   },
   {
    "id": "SC_S/93/21/6",
    "jp": "【泰山】{r}真那・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Mana...{w}{c}",
+   "tl": "Mana..."
   },
   {
    "id": "SC_S/93/21/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00903}【真那】{r}大切な相手が自分のせいで{r}そんな生き方してるなんて聞いて、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00903}【Mana】{r}If ya heard someone precious to ya{r}was livin' like that 'cause of you,{w}{c}",
+   "tl": "If ya heard someone precious to ya / was livin' like that 'cause of you,"
   },
   {
    "id": "SC_S/93/21/8",
    "jp": "【真那】{r}喜ぶ奴がおるか？{r}―――ちゃうやろ？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}would that make 'em happy?{r}—It wouldn't, would it?{w}{c}",
+   "tl": "would that make 'em happy? / —It wouldn't, would it?"
   },
   {
    "id": "SC_S/93/21/9",
    "jp": "【真那】{r}少なくとも・・・、{r}ウチと真由はめっちゃ悲しいで・・・？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}At the very least... it'd make me{r}and Mayu real sad, ya know...?{w}{c}",
+   "tl": "At the very least... / it'd make me and Mayu real sad, ya know...?"
   },
   {
    "id": "SC_S/93/21/10",
    "jp": "【泰山】{r}真那・・・、{r}けど・・・けど、おでは・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Mana...{r}But... but I's...{w}{c}",
+   "tl": "Mana... / But... but I's..."
   },
   {
    "id": "SC_S/93/21/11",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【真那】{r}大切やからこそ、幸せになって欲しい。{r}普通はそう思うもんやッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【Mana】{r}It's 'cause they're precious that ya{r}want 'em happy.{w}{c}【Mana】{r}That's how anybody normal feels.{w}{c}",
+   "tl": "It's 'cause they're precious that ya want 'em happy. / That's how anybody normal feels."
   },
   {
    "id": "SC_S/93/21/12",
    "jp": "【真那】{r}それに―――、そういうんが{r}《家族》っちゅうもんや。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}And besides—that's{r}what a \"family\" is.{w}{c}",
+   "tl": "And besides—that's / what a \"family\" is."
   },
   {
    "id": "SC_S/93/21/13",
    "jp": "【真那】{r}泰山は、もう、{r}ウチの大事な家族なんやから・・・。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}'Cause Taizan, you're already{r}precious family to me...{w}{c}",
+   "tl": "'Cause Taizan, you're already / precious family to me..."
   },
   {
    "id": "SC_S/93/21/14",
    "jp": "【泰山】{r}真那・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Mana...{w}{c}",
+   "tl": "Mana..."
   },
   {
    "id": "SC_S/93/21/15",
@@ -638,27 +731,32 @@
   {
    "id": "SC_S/93/21/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}行きな―――。{r}もうこれ以上、闘う理由もねェだろ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Go on— There ain't any more reason{r}to fight, is there?{w}{c}",
+   "tl": "Go on— / There ain't any more reason to fight, is there?"
   },
   {
    "id": "SC_S/93/21/17",
    "jp": "【風祭】{r}なッ、何をいってんだッ{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Wh-What are you talkin' about{w}{c}",
+   "tl": "Wh-What are you talkin' about"
   },
   {
    "id": "SC_S/93/21/18",
    "jp": "【京梧】{r}いいからッ、{r}周りをちゃんと見てみろよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Just do it,{r}and take a good look around ya.{w}{c}",
+   "tl": "Just do it, / and take a good look around ya."
   },
   {
    "id": "SC_S/93/21/19",
    "jp": "【風祭】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/93/21/20",
    "jp": "【京梧】{r}こんな光景の中で闘うなんざ、{r}野暮ってもんだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Fightin' in the middle of a sight{r}like this{w}{c}【Kyogo】{r}would be plain tasteless, wouldn't{r}it?{w}{c}",
+   "tl": "Fightin' in the middle of a sight like this / would be plain tasteless, wouldn't it?"
   },
   {
    "id": "SC_S/93/21/21",
@@ -674,17 +772,20 @@
   {
    "id": "SC_S/93/22/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あァ・・・。{r}お前にもわかるか、{pr01}。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah... You get it too, don't ya,{r}{pr01}?{w}{c}",
+   "tl": "Yeah... / You get it too, don't ya, {pr01}?"
   },
   {
    "id": "SC_S/93/22/1",
    "jp": "【京梧】{r}こうして限られた小さな命を燃やして{r}懸命に舞う蛍の中に立ってるとよ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Standin' among these fireflies,{r}dancin' so hard{w}{c}【Kyogo】{r}and burnin' up their tiny, limited{r}lives,{w}{c}",
+   "tl": "Standin' among these fireflies, dancin' so hard / and burnin' up their tiny, limited lives,"
   },
   {
    "id": "SC_S/93/22/2",
    "jp": "【京梧】{r}何だか自分たちの姿が{r}ひどく小さく思えちまうんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}somehow it makes us look{r}awful small, ya know?{w}{c}",
+   "tl": "somehow it makes us look / awful small, ya know?"
   },
   {
    "id": "SC_S/93/22/3",
@@ -694,17 +795,20 @@
   {
    "id": "SC_S/93/23/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あァ、お前にもわかるだろ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah, you get it too, don't ya?{w}{c}",
+   "tl": "Yeah, you get it too, don't ya?"
   },
   {
    "id": "SC_S/93/23/1",
    "jp": "【京梧】{r}こうして限られた小さな命を燃やして{r}懸命に舞う蛍の中に立ってるとよ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Standin' among these fireflies,{r}dancin' so hard{w}{c}【Kyogo】{r}and burnin' up their tiny, limited{r}lives,{w}{c}",
+   "tl": "Standin' among these fireflies, dancin' so hard / and burnin' up their tiny, limited lives,"
   },
   {
    "id": "SC_S/93/23/2",
    "jp": "【京梧】{r}何だか自分たちの姿が{r}ひどく小さく思えちまうんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}somehow it makes us look{r}awful small, ya know?{w}{c}",
+   "tl": "somehow it makes us look / awful small, ya know?"
   },
   {
    "id": "SC_S/93/23/3",
@@ -714,17 +818,20 @@
   {
    "id": "SC_S/93/24/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}あァ、お前にもわかるだろ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah, you get it too, don't ya?{w}{c}",
+   "tl": "Yeah, you get it too, don't ya?"
   },
   {
    "id": "SC_S/93/24/1",
    "jp": "【京梧】{r}こうして限られた小さな命を燃やして{r}懸命に舞う蛍の中に立ってるとよ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Standin' among these fireflies,{r}dancin' so hard{w}{c}【Kyogo】{r}and burnin' up their tiny, limited{r}lives,{w}{c}",
+   "tl": "Standin' among these fireflies, dancin' so hard / and burnin' up their tiny, limited lives,"
   },
   {
    "id": "SC_S/93/24/2",
    "jp": "【京梧】{r}何だか自分たちの姿が{r}ひどく小さく思えちまうんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}somehow it makes us look{r}awful small, ya know?{w}{c}",
+   "tl": "somehow it makes us look / awful small, ya know?"
   },
   {
    "id": "SC_S/93/24/3",
@@ -734,17 +841,20 @@
   {
    "id": "SC_S/93/25/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}へへへ。{r}お前にもわかるか、{pr01}。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Heh heh heh. You get it too, don't{r}ya, {pr01}?{w}{c}",
+   "tl": "Heh heh heh. / You get it too, don't ya, {pr01}?"
   },
   {
    "id": "SC_S/93/25/1",
    "jp": "【京梧】{r}こうして限られた小さな命を燃やして{r}懸命に舞う蛍の中に立ってるとよ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Standin' among these fireflies,{r}dancin' so hard{w}{c}【Kyogo】{r}and burnin' up their tiny, limited{r}lives,{w}{c}",
+   "tl": "Standin' among these fireflies, dancin' so hard / and burnin' up their tiny, limited lives,"
   },
   {
    "id": "SC_S/93/25/2",
    "jp": "【京梧】{r}何だか自分たちの姿が{r}ひどく小さく思えちまうんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}somehow it makes us look{r}awful small, ya know?{w}{c}",
+   "tl": "somehow it makes us look / awful small, ya know?"
   },
   {
    "id": "SC_S/93/25/3",
@@ -754,17 +864,20 @@
   {
    "id": "SC_S/93/26/0",
    "jp": "【京梧】{r}まァ、そんなに{r}ぎすぎすすんなって。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Aw, come on,{r}don't be so prickly.{w}{c}",
+   "tl": "Aw, come on, / don't be so prickly."
   },
   {
    "id": "SC_S/93/26/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}お前もたまにはよ、{r}肩の力を抜いて周りを見てみな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Every once in a while, relax your{r}shoulders and take a look around.{w}{c}",
+   "tl": "Every once in a while, / relax your shoulders and take a look around."
   },
   {
    "id": "SC_S/93/26/2",
    "jp": "【京梧】{r}こんな光景の中でよ、これ以上闘う{r}気なんざとても起こらねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}In the middle of a sight like this,{r}I can't{w}{c}【Kyogo】{r}work up the urge to fight anymore.{w}{c}",
+   "tl": "In the middle of a sight like this, I can't / work up the urge to fight anymore."
   },
   {
    "id": "SC_S/93/26/3",
@@ -774,17 +887,20 @@
   {
    "id": "SC_S/93/27/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そう拗ねるなよ。{r}闘うばかりが能じゃねェだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Don't sulk like that.{r}Fightin' ain't the only thing you're{w}{c}【Kyogo】{r}good for, is it?{w}{c}",
+   "tl": "Don't sulk like that. / Fightin' ain't the only thing you're good for, is it?"
   },
   {
    "id": "SC_S/93/27/1",
    "jp": "【京梧】{r}お前もたまにはよ、{r}肩の力を抜いて周りを見てみな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Every once in a while, relax your{r}shoulders and take a look around.{w}{c}",
+   "tl": "Every once in a while, / relax your shoulders and take a look around."
   },
   {
    "id": "SC_S/93/27/2",
    "jp": "【京梧】{r}こんな光景の中でよ、これ以上闘う{r}気なんざとても起こらねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}In the middle of a sight like this,{r}I can't{w}{c}【Kyogo】{r}work up the urge to fight anymore.{w}{c}",
+   "tl": "In the middle of a sight like this, I can't / work up the urge to fight anymore."
   },
   {
    "id": "SC_S/93/27/3",
@@ -794,17 +910,20 @@
   {
    "id": "SC_S/93/28/0",
    "jp": "【京梧】{r}まァ、そんなに{r}ぎすぎすすんなって。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Aw, come on,{r}don't be so prickly.{w}{c}",
+   "tl": "Aw, come on, / don't be so prickly."
   },
   {
    "id": "SC_S/93/28/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}お前もたまにはよ、{r}肩の力を抜いて周りを見てみな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Every once in a while, relax your{r}shoulders and take a look around.{w}{c}",
+   "tl": "Every once in a while, / relax your shoulders and take a look around."
   },
   {
    "id": "SC_S/93/28/2",
    "jp": "【京梧】{r}こんな光景の中でよ、これ以上闘う{r}気なんざとても起こらねェぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}In the middle of a sight like this,{r}I can't{w}{c}【Kyogo】{r}work up the urge to fight anymore.{w}{c}",
+   "tl": "In the middle of a sight like this, I can't / work up the urge to fight anymore."
   },
   {
    "id": "SC_S/93/28/3",
@@ -814,17 +933,20 @@
   {
    "id": "SC_S/93/29/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}わかんねェか、{pr01}？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}You don't get it, {pr01}?{w}{c}",
+   "tl": "You don't get it, {pr01}?"
   },
   {
    "id": "SC_S/93/29/1",
    "jp": "【京梧】{r}こうしてよ、小さな命を懸命に燃やして{r}舞う蛍の中に立ってるとよ・・・、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Standin' here like this among the{r}fireflies{w}{c}【Kyogo】{r}dancin', burnin' their little lives{r}so hard...{w}{c}",
+   "tl": "Standin' here like this among the fireflies / dancin', burnin' their little lives so hard..."
   },
   {
    "id": "SC_S/93/29/2",
    "jp": "【京梧】{r}鬼だ徳川だといがみ合ってる自分たちの{r}姿が、えらく小さく見えちまうんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}the way we're at each other's{r}throats over oni and{w}{c}【Kyogo】{r}Tokugawa looks so damn small, ya{r}know.{w}{c}",
+   "tl": "the way we're at each other's throats over oni and / Tokugawa looks so damn small, ya know."
   },
   {
    "id": "SC_S/93/29/3",
@@ -834,7 +956,8 @@
   {
    "id": "SC_S/93/30/0",
    "jp": "【京梧】{r}そう拗ねるなよ。{r}闘うばかりが能じゃねェだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Don't sulk like that.{r}Fightin' ain't the only thing you're{w}{c}【Kyogo】{r}good for, is it?{w}{c}",
+   "tl": "Don't sulk like that. / Fightin' ain't the only thing you're good for, is it?"
   },
   {
    "id": "SC_S/93/30/1",
@@ -850,7 +973,8 @@
   {
    "id": "SC_S/93/31/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}・・・くそッ。{r}行くぞ、泰山！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}...Damn it.{r}Let's go, Taizan!!{w}{c}",
+   "tl": "...Damn it. / Let's go, Taizan!!"
   },
   {
    "id": "SC_S/93/31/2",
@@ -861,67 +985,80 @@
   {
    "id": "SC_S/93/31/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}泰山ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Taizan!!{w}{c}",
+   "tl": "Taizan!!"
   },
   {
    "id": "SC_S/93/31/4",
    "jp": "【泰山】{r}お、おう・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}O-Okay...{w}{c}",
+   "tl": "O-Okay..."
   },
   {
    "id": "SC_S/93/31/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}真那・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Mana...{w}{c}",
+   "tl": "Mana..."
   },
   {
    "id": "SC_S/93/31/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02703}【泰山】{r}お、おで、{r}楽しかった・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02703}【Taizan】{r}I-I...{r}had fun...{w}{c}",
+   "tl": "I-I... / had fun..."
   },
   {
    "id": "SC_S/93/31/7",
    "jp": "【泰山】{r}けど、おでにはまだ、{r}やらねばならねえ事がある・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}But there's still somethin'{r}I's gotta do...{w}{c}",
+   "tl": "But there's still somethin' / I's gotta do..."
   },
   {
    "id": "SC_S/93/31/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}うん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}Yeah...{w}{c}",
+   "tl": "Yeah..."
   },
   {
    "id": "SC_S/93/31/9",
    "jp": "【真那】{r}帰る場所があるんやったら、{r}・・・待ってる人がおるんやったら、{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}If ya got a place to go home to...{r}...if there's folks waitin' for ya,{w}{c}",
+   "tl": "If ya got a place to go home to... / ...if there's folks waitin' for ya,"
   },
   {
    "id": "SC_S/93/31/10",
    "jp": "【真那】{r}どんな事があっても{r}そこへ帰らなあかんで。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}then no matter what happens,{r}ya gotta go back there.{w}{c}",
+   "tl": "then no matter what happens, / ya gotta go back there."
   },
   {
    "id": "SC_S/93/31/11",
    "jp": "【真那】{r}だから・・・早よ行きや？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}So... hurry on now, okay?{w}{c}",
+   "tl": "So... hurry on now, okay?"
   },
   {
    "id": "SC_S/93/31/12",
    "jp": "【泰山】{r}真那・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Mana...{w}{c}",
+   "tl": "Mana..."
   },
   {
    "id": "SC_S/93/31/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}なァに、ウチと真由は{r}いつでもここにおるさかい、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Aw, Mayu and me{r}are always gonna be right here,{w}{c}",
+   "tl": "Aw, Mayu and me / are always gonna be right here,"
   },
   {
    "id": "SC_S/93/31/14",
    "jp": "【真由】{r}寂しくなったら、{r}いつでも遊びに来るんやで？{w}{c}",
-   "en": ""
+   "en": "【Mayu】{r}so if ya get lonely,{r}come play anytime, okay?{w}{c}",
+   "tl": "so if ya get lonely, / come play anytime, okay?"
   },
   {
    "id": "SC_S/93/31/15",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【泰山】{r}真那・・・、{r}ありがとう・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Taizan】{r}Mana...{r}Thank you...{w}{c}",
+   "tl": "Mana... / Thank you..."
   },
   {
    "id": "SC_S/93/31/16",
@@ -937,7 +1074,8 @@
   {
    "id": "SC_S/93/32/0",
    "jp": "{mo3}{sbi0}{bk2}{w40}{sbo0}{bk2}{w30}【真那】{r}泰山・・・。{r}元気でな・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk2}{w40}{sbo0}{bk2}{w30}【Mana】{r}Taizan...{r}Take care of yourself...{w}{c}",
+   "tl": "Taizan... / Take care of yourself..."
   },
   {
    "id": "SC_S/93/32/1",
@@ -948,17 +1086,20 @@
   {
    "id": "SC_S/93/32/2",
    "jp": "【京梧】{r}さてと、んじゃこれは俺たちが{r}持って帰るとするか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well then, I guess we'll{r}take this home with us.{w}{c}",
+   "tl": "Well then, I guess we'll / take this home with us."
   },
   {
    "id": "SC_S/93/32/3",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{ef06ie}{w10}{sbr2}{se062}{ef10x+000y+000w+000h+000s3bi3}{bg5192}{sbi0}{bk2}【雄慶】{r}また、珠か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef06ie}{w10}{sbr2}{se062}{ef10x+000y+000w+000h+000s3bi3}{bg5192}{sbi0}{bk2}【Yukei】{r}Another orb, huh...{w}{c}",
+   "tl": "Another orb, huh..."
   },
   {
    "id": "SC_S/93/32/4",
    "jp": "【京梧】{r}もうこれで三つ目だぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That makes three now, ya know?{w}{c}",
+   "tl": "That makes three now, ya know?"
   },
   {
    "id": "SC_S/93/32/5",
@@ -969,12 +1110,14 @@
   {
    "id": "SC_S/93/32/6",
    "jp": "【雄慶】{r}時諏佐先生とも相談して、一度、{r}円空先生に話を聞いてみるか。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Let us talk it over with{r}Tokisuza-sensei and{w}{c}【Yukei】{r}ask Enku-sensei about it once.{w}{c}",
+   "tl": "Let us talk it over with Tokisuza-sensei and / ask Enku-sensei about it once."
   },
   {
    "id": "SC_S/93/32/7",
    "jp": "【美里】{r}そうね、{r}それがいいかも知れないわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Yes,{r}that might be best.{w}{c}",
+   "tl": "Yes, / that might be best."
   },
   {
    "id": "SC_S/93/32/8",
@@ -985,7 +1128,8 @@
   {
    "id": "SC_S/93/32/9",
    "jp": "{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w10}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30150}【真那】{r}・・・へへへッ。{w}{c}",
-   "en": ""
+   "en": "{w20}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w10}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30150}【Mana】{r}...Heh heh heh.{w}{c}",
+   "tl": "...Heh heh heh."
   },
   {
    "id": "SC_S/93/32/10",
@@ -995,17 +1139,20 @@
   {
    "id": "SC_S/93/33/0",
    "jp": "【真那】{r}泰山も無事に帰った事やし、{r}ウチもそろそろ戻ろかな。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Now that Taizan's gone home safe,{r}I guess I oughta head back too.{w}{c}",
+   "tl": "Now that Taizan's gone home safe, / I guess I oughta head back too."
   },
   {
    "id": "SC_S/93/33/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}あんたらと一緒できて、{r}色々楽しかったけど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}I had a lotta fun bein'{r}with you guys, but...{w}{c}",
+   "tl": "I had a lotta fun bein' / with you guys, but..."
   },
   {
    "id": "SC_S/93/33/2",
    "jp": "【真那】{r}ウチはやっぱり{r}ここから離れられへんのや・・・。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I just can't leave{r}this place after all...{w}{c}",
+   "tl": "I just can't leave / this place after all..."
   },
   {
    "id": "SC_S/93/33/3",
@@ -1021,12 +1168,14 @@
   {
    "id": "SC_S/93/34/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【真那】{r}なァ、{pr09}。{r}その、龍閃組ちゅうの・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【Mana】{r}Hey, {pr09}.{r}That Ryusengumi thing...{w}{c}",
+   "tl": "Hey, {pr09}. / That Ryusengumi thing..."
   },
   {
    "id": "SC_S/93/34/1",
    "jp": "【真那】{r}ウチにもできるかな？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Ya think I could do it too?{w}{c}",
+   "tl": "Ya think I could do it too?"
   },
   {
    "id": "SC_S/93/34/2",
@@ -1036,17 +1185,20 @@
   {
    "id": "SC_S/93/35/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30144}{w20}【真那】{r}にゃーははははッ。{r}{pr09}は優しいなァ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30144}{w20}【Mana】{r}Nya ha ha ha ha.{r}You're so sweet, {pr09}.{w}{c}",
+   "tl": "Nya ha ha ha ha. / You're so sweet, {pr09}."
   },
   {
    "id": "SC_S/93/35/1",
    "jp": "【真那】{r}ウチ、なんや{r}めちゃめちゃ嬉しいわ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Gosh, I'm just{r}so super happy.{w}{c}",
+   "tl": "Gosh, I'm just / so super happy."
   },
   {
    "id": "SC_S/93/35/2",
    "jp": "【真那】{r}ウチ、一生懸命がんばるよって、{r}頼りにしてやッ！！{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I'm gonna do my very best,{r}so ya can count on me!!{w}{c}",
+   "tl": "I'm gonna do my very best, / so ya can count on me!!"
   },
   {
    "id": "SC_S/93/35/3",
@@ -1056,12 +1208,14 @@
   {
    "id": "SC_S/93/36/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30143}【真那】{r}おおきに、{pr09}！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{xa30143}【Mana】{r}Thanks a bunch, {pr09}!!{w}{c}",
+   "tl": "Thanks a bunch, {pr09}!!"
   },
   {
    "id": "SC_S/93/36/1",
    "jp": "【真那】{r}ウチ一生懸命がんばるよって、{r}頼りにしてやッ！！{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I'm gonna do my very best,{r}so ya can count on me!!{w}{c}",
+   "tl": "I'm gonna do my very best, / so ya can count on me!!"
   },
   {
    "id": "SC_S/93/36/2",
@@ -1071,12 +1225,14 @@
   {
    "id": "SC_S/93/37/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}そうこなくちゃッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}That's the spirit!!{w}{c}",
+   "tl": "That's the spirit!!"
   },
   {
    "id": "SC_S/93/37/1",
    "jp": "【真那】{r}ま、ウチにまかしときッ！！{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Well, just leave it to me!!{w}{c}",
+   "tl": "Well, just leave it to me!!"
   },
   {
    "id": "SC_S/93/37/2",
@@ -1086,17 +1242,20 @@
   {
    "id": "SC_S/93/38/0",
    "jp": "【真那】{r}ホンマか！？{r}ホンマそう思うか！？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Really!?{r}Ya really think so!?{w}{c}",
+   "tl": "Really!? / Ya really think so!?"
   },
   {
    "id": "SC_S/93/38/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}ウチ・・・なんや{r}めちゃめちゃ嬉しいわ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Gosh... I'm just{r}so super happy.{w}{c}",
+   "tl": "Gosh... I'm just / so super happy."
   },
   {
    "id": "SC_S/93/38/2",
    "jp": "【真那】{r}一生懸命がんばるよって、{r}頼りにしてやッ！！{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I'm gonna do my very best,{r}so ya can count on me!!{w}{c}",
+   "tl": "I'm gonna do my very best, / so ya can count on me!!"
   },
   {
    "id": "SC_S/93/38/3",
@@ -1106,12 +1265,14 @@
   {
    "id": "SC_S/93/39/0",
    "jp": "【真那】{r}なんや、{r}カンジ悪いなァ～。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Jeez,{r}that ain't very nice.{w}{c}",
+   "tl": "Jeez, / that ain't very nice."
   },
   {
    "id": "SC_S/93/39/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00901}【真那】{r}ウチかて、ちゃんと{r}役に立つんやでッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00901}【Mana】{r}I can be plenty{r}useful too, ya know!!{w}{c}",
+   "tl": "I can be plenty / useful too, ya know!!"
   },
   {
    "id": "SC_S/93/39/2",
@@ -1121,17 +1282,20 @@
   {
    "id": "SC_S/93/40/0",
    "jp": "【真那】{r}{pr09}、ひょっとして・・・、{r}ウチの事、心配してるんか？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}{pr09}, could it be...{r}you're worried about me?{w}{c}",
+   "tl": "{pr09}, could it be... / you're worried about me?"
   },
   {
    "id": "SC_S/93/40/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}えへへ・・・大丈夫。{r}ウチには山の神さんがついてるんや。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Hee hee... it's okay. I got the{r}mountain god watchin' over me.{w}{c}",
+   "tl": "Hee hee... it's okay. / I got the mountain god watchin' over me."
   },
   {
    "id": "SC_S/93/40/2",
    "jp": "{xa30143}【真那】{r}おおきに、{pr09}！！{w}{c}",
-   "en": ""
+   "en": "{xa30143}【Mana】{r}Thanks a bunch, {pr09}!!{w}{c}",
+   "tl": "Thanks a bunch, {pr09}!!"
   },
   {
    "id": "SC_S/93/40/3",
@@ -1141,12 +1305,14 @@
   {
    "id": "SC_S/93/41/0",
    "jp": "【真那】{r}なんや、{r}カンジ悪いなァ～。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Jeez,{r}that ain't very nice.{w}{c}",
+   "tl": "Jeez, / that ain't very nice."
   },
   {
    "id": "SC_S/93/41/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}まあ、見ててや。{r}ウチ、ちゃんと役に立つで！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}Well, you just watch.{r}I'll be plenty useful!!{w}{c}",
+   "tl": "Well, you just watch. / I'll be plenty useful!!"
   },
   {
    "id": "SC_S/93/41/2",
@@ -1156,12 +1322,14 @@
   {
    "id": "SC_S/93/42/0",
    "jp": "【真那】{r}なんや、{r}カンジ悪いなァ～。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Jeez,{r}that ain't very nice.{w}{c}",
+   "tl": "Jeez, / that ain't very nice."
   },
   {
    "id": "SC_S/93/42/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}まあ、見ててや。{r}ウチ、ちゃんと役に立つで！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}Well, you just watch.{r}I'll be plenty useful!!{w}{c}",
+   "tl": "Well, you just watch. / I'll be plenty useful!!"
   },
   {
    "id": "SC_S/93/42/2",
@@ -1171,12 +1339,14 @@
   {
    "id": "SC_S/93/43/0",
    "jp": "【真那】{r}なんや、{r}カンジ悪いなァ～。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Jeez,{r}that ain't very nice.{w}{c}",
+   "tl": "Jeez, / that ain't very nice."
   },
   {
    "id": "SC_S/93/43/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00901}【真那】{r}ウチかて、ちゃんと{r}役に立つんやでッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00901}【Mana】{r}I can be plenty{r}useful too, ya know!!{w}{c}",
+   "tl": "I can be plenty / useful too, ya know!!"
   },
   {
    "id": "SC_S/93/43/2",
@@ -1186,62 +1356,74 @@
   {
    "id": "SC_S/93/44/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}はァ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Haah...{w}{c}",
+   "tl": "Haah..."
   },
   {
    "id": "SC_S/93/44/1",
    "jp": "【京梧】{r}おいおい、公儀隠密が{r}こんなんでいいのか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, hey, is it really okay for{r}shogunate secret agents to be like{w}{c}【Kyogo】{r}this?{w}{c}",
+   "tl": "Hey, hey, is it really okay for / shogunate secret agents to be like this?"
   },
   {
    "id": "SC_S/93/44/2",
    "jp": "【京梧】{r}大体、百合ちゃんに{r}何ていうんだよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}And what are we even supposed{r}to tell Yuri-chan...{w}{c}",
+   "tl": "And what are we even supposed / to tell Yuri-chan..."
   },
   {
    "id": "SC_S/93/44/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【美里】{r}うふふ。{r}時諏佐先生なら、きっと―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【Misato】{r}Hee hee.{r}Tokisuza-sensei will surely—{w}{c}",
+   "tl": "Hee hee. / Tokisuza-sensei will surely—"
   },
   {
    "id": "SC_S/93/44/4",
    "jp": "【美里】{r}喜んで真那ちゃんを{r}迎えてくださると思うわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}welcome Mana-chan{r}with open arms, I think.{w}{c}",
+   "tl": "welcome Mana-chan / with open arms, I think."
   },
   {
    "id": "SC_S/93/44/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}私たちも、{r}この蛍と同じ・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}We, too, are{r}just like these fireflies...{w}{c}",
+   "tl": "We, too, are / just like these fireflies..."
   },
   {
    "id": "SC_S/93/44/6",
    "jp": "【美里】{r}懸命に、生きて輝こうとする{r}光なのだもの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Lights trying with all our might{r}to live and shine...{w}{c}",
+   "tl": "Lights trying with all our might / to live and shine..."
   },
   {
    "id": "SC_S/93/44/7",
    "jp": "【美里】{r}時諏佐先生が本当に集めようとしている{r}のは、闘いに勝つための戦力じゃない。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What Tokisuza-sensei truly wants to{r}gather{w}{c}【Misato】{r}isn't fighting strength to win{r}battles.{w}{c}",
+   "tl": "What Tokisuza-sensei truly wants to gather / isn't fighting strength to win battles."
   },
   {
    "id": "SC_S/93/44/8",
    "jp": "【美里】{r}そういう尊い光なのだと、{r}私、思うの・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's that kind of precious light,{r}I think...{w}{c}",
+   "tl": "It's that kind of precious light, / I think..."
   },
   {
    "id": "SC_S/93/44/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00404}【小鈴】{r}うん・・・。{r}きっと、そうだね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00404}【Kosuzu】{r}Yeah...{r}I'm sure that's it.{w}{c}",
+   "tl": "Yeah... / I'm sure that's it."
   },
   {
    "id": "SC_S/93/44/10",
    "jp": "【小鈴】{r}こんな時代だからこそ―――{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}It's because of times like these—{w}{c}",
+   "tl": "It's because of times like these—"
   },
   {
    "id": "SC_S/93/44/11",
    "jp": "【小鈴】{r}本当に必要なのは、人の心が生み出す{r}光の輝きなんだと、ボクも思うよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}that what we truly need is the{r}radiance of the light{w}{c}【Kosuzu】{r}people's hearts create. I think so{r}too.{w}{c}",
+   "tl": "that what we truly need is the radiance of the light / people's hearts create. I think so too."
   },
   {
    "id": "SC_S/93/44/12",
@@ -1262,52 +1444,62 @@
   {
    "id": "SC_S/93/46/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}君たちには初めから、{r}教えられてばかりだったな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}From the very start,{r}you have done nothing but teach me.{w}{c}",
+   "tl": "From the very start, / you have done nothing but teach me."
   },
   {
    "id": "SC_S/93/46/1",
    "jp": "【梅月】{r}人の強さを、そして―――、{r}暖かさというものを・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}About people's strength, and—{r}what is called warmth...{w}{c}",
+   "tl": "About people's strength, and— / what is called warmth..."
   },
   {
    "id": "SC_S/93/46/2",
    "jp": "{mo3}【美里】{r}梅月さん・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}【Misato】{r}Baigetsu-san...{w}{c}",
+   "tl": "Baigetsu-san..."
   },
   {
    "id": "SC_S/93/46/3",
    "jp": "{mi0}{mu33}{ef14x+000y+000w+000h+000s3ci3}{ch01006}【梅月】{r}やれやれ、上手く逃げおおせて{r}隠れてきたつもりだったのに・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu33}{ef14x+000y+000w+000h+000s3ci3}{ch01006}【Baigetsu】{r}Good grief, I thought I had escaped{r}so neatly and stayed in hiding...{w}{c}",
+   "tl": "Good grief, I thought I had escaped / so neatly and stayed in hiding..."
   },
   {
    "id": "SC_S/93/46/4",
    "jp": "【梅月】{r}人の目は{l}欺{(}あざむ{)}けても、{r}天の意思までは―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Though I could deceive the eyes of{r}men, the will of Heaven—{w}{c}",
+   "tl": "Though I could deceive the eyes of men, / the will of Heaven—"
   },
   {
    "id": "SC_S/93/46/5",
    "jp": "【梅月】{r}《{l}宿星{(}しゅくせい{)}》という名の星までは{r}欺く事はできなかったようだ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}it seems I could not deceive the{r}star that is called a destiny star.{w}{c}",
+   "tl": "it seems I could not deceive the star / that is called a destiny star."
   },
   {
    "id": "SC_S/93/46/6",
    "jp": "【美里】{r}《宿星》・・・？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Destiny star...?{w}{c}",
+   "tl": "Destiny star...?"
   },
   {
    "id": "SC_S/93/46/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}そう―――人は誰でもそれぞれ、{r}違う星のもとに生まれてくる。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Yes—every person is born{r}under a different star.{w}{c}",
+   "tl": "Yes—every person is born / under a different star."
   },
   {
    "id": "SC_S/93/46/8",
    "jp": "【梅月】{r}そして《宿星》というのは{l}遥{(}はる{)}か昔から、{r}集う事を定められた星たちの事だ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}And destiny stars are the stars{r}that, since{w}{c}【Baigetsu】{r}long, long ago, were fated to{r}gather.{w}{c}",
+   "tl": "And destiny stars are the stars that, since / long, long ago, were fated to gather."
   },
   {
    "id": "SC_S/93/46/9",
    "jp": "【梅月】{r}君にはその意味がわかるだろう？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}You understand what that means, I{r}think?{w}{c}",
+   "tl": "You understand what that means, I think?"
   },
   {
    "id": "SC_S/93/46/10",
@@ -1317,12 +1509,14 @@
   {
    "id": "SC_S/93/47/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30159}【梅月】{r}ははは、君でもそういう{r}台詞を口にするんだね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30159}【Baigetsu】{r}Ha ha ha, so even you{r}say lines like that.{w}{c}",
+   "tl": "Ha ha ha, so even you / say lines like that."
   },
   {
    "id": "SC_S/93/47/1",
    "jp": "【梅月】{r}正直、{r}少し、意外な気がするよ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Honestly, it strikes me as a little{r}surprising.{w}{c}",
+   "tl": "Honestly, / it strikes me as a little surprising."
   },
   {
    "id": "SC_S/93/47/2",
@@ -1332,17 +1526,20 @@
   {
    "id": "SC_S/93/48/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/93/48/1",
    "jp": "【梅月】{r}今はまだ、それでもいいさ。{r}いつか必ず―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}For now, that is fine.{r}But someday, without fail—{w}{c}",
+   "tl": "For now, that is fine. / But someday, without fail—"
   },
   {
    "id": "SC_S/93/48/2",
    "jp": "【梅月】{r}君にもわかる日が来るさ。{r}―――嫌でもね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}the day will come when you{r}understand too.{w}{c}【Baigetsu】{r}—Whether you like it or not.{w}{c}",
+   "tl": "the day will come when you understand too. / —Whether you like it or not."
   },
   {
    "id": "SC_S/93/48/3",
@@ -1352,17 +1549,20 @@
   {
    "id": "SC_S/93/49/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/93/49/1",
    "jp": "【梅月】{r}むしろ、君自身が{r}そう望んでいるんだね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}If anything, it is what{r}you yourself wish for.{w}{c}",
+   "tl": "If anything, it is what / you yourself wish for."
   },
   {
    "id": "SC_S/93/49/2",
    "jp": "【梅月】{r}やはり君は・・・、{r}すごい人だよ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}As I thought, you are...{r}a remarkable person.{w}{c}",
+   "tl": "As I thought, you are... / a remarkable person."
   },
   {
    "id": "SC_S/93/49/3",
@@ -1372,12 +1572,14 @@
   {
    "id": "SC_S/93/50/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}そうだね。何より君自身が{r}それを望むなら―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}That is right. Above all, if you{r}yourself wish for it—{w}{c}",
+   "tl": "That is right. Above all, if you yourself / wish for it—"
   },
   {
    "id": "SC_S/93/50/1",
    "jp": "【梅月】{r}それは何より強い、{r}君の《力》となり得るはずだ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}then surely it can become your{r}power, stronger than anything.{w}{c}",
+   "tl": "then surely it can become your / power, stronger than anything."
   },
   {
    "id": "SC_S/93/50/2",
@@ -1393,7 +1595,8 @@
   {
    "id": "SC_S/93/51/1",
    "jp": "【梅月】{r}そうやっていつでも、己の道を{r}真っ直ぐに見つめて来たんだね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}So you have always looked straight{r}down your own path like this.{w}{c}",
+   "tl": "So you have always looked straight / down your own path like this."
   },
   {
    "id": "SC_S/93/51/2",
@@ -1409,17 +1612,20 @@
   {
    "id": "SC_S/93/52/0",
    "jp": "【梅月】{r}そんなものには振り回されたく{r}ないという事かい？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}You mean you do not wish to be{r}swayed by such things?{w}{c}",
+   "tl": "You mean you do not wish to be / swayed by such things?"
   },
   {
    "id": "SC_S/93/52/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}フッ。{r}やはり君は・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}Heh.{r}As I thought, you are...{w}{c}",
+   "tl": "Heh. / As I thought, you are..."
   },
   {
    "id": "SC_S/93/52/2",
    "jp": "【梅月】{r}強い・・・人だな。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}a strong... person.{w}{c}",
+   "tl": "a strong... person."
   },
   {
    "id": "SC_S/93/52/3",
@@ -1429,17 +1635,20 @@
   {
    "id": "SC_S/93/53/0",
    "jp": "【梅月】{r}そんなものには振り回されたく{r}ないという事かい？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}You mean you do not wish to be{r}swayed by such things?{w}{c}",
+   "tl": "You mean you do not wish to be / swayed by such things?"
   },
   {
    "id": "SC_S/93/53/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}フッ。{r}やはり君は・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}Heh.{r}As I thought, you are...{w}{c}",
+   "tl": "Heh. / As I thought, you are..."
   },
   {
    "id": "SC_S/93/53/2",
    "jp": "【梅月】{r}強い・・・人だな。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}a strong... person.{w}{c}",
+   "tl": "a strong... person."
   },
   {
    "id": "SC_S/93/53/3",
@@ -1449,17 +1658,20 @@
   {
    "id": "SC_S/93/54/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/93/54/1",
    "jp": "【梅月】{r}今はまだ、それでもいいさ。{r}いつか必ず―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}For now, that is fine.{r}But someday, without fail—{w}{c}",
+   "tl": "For now, that is fine. / But someday, without fail—"
   },
   {
    "id": "SC_S/93/54/2",
    "jp": "【梅月】{r}君にもわかる日が来るさ。{r}―――嫌でもね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}the day will come when you{r}understand too.{w}{c}【Baigetsu】{r}—Whether you like it or not.{w}{c}",
+   "tl": "the day will come when you understand too. / —Whether you like it or not."
   },
   {
    "id": "SC_S/93/54/3",
@@ -1469,17 +1681,20 @@
   {
    "id": "SC_S/93/55/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}そうか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/93/55/1",
    "jp": "【梅月】{r}今はまだ、それでもいいさ。{r}いつか必ず―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}For now, that is fine.{r}But someday, without fail—{w}{c}",
+   "tl": "For now, that is fine. / But someday, without fail—"
   },
   {
    "id": "SC_S/93/55/2",
    "jp": "【梅月】{r}君にもわかる日が来るさ。{r}―――嫌でもね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}the day will come when you{r}understand too.{w}{c}【Baigetsu】{r}—Whether you like it or not.{w}{c}",
+   "tl": "the day will come when you understand too. / —Whether you like it or not."
   },
   {
    "id": "SC_S/93/55/3",
@@ -1489,77 +1704,92 @@
   {
    "id": "SC_S/93/56/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{xa30723}{w10}【真由】{r}お姉ちゃん・・・、{r}こん、こほんッ・・・。{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{xa30723}{w10}【Mayu】{r}Big Sister...{r}*cough, cough*...{w}{c}",
+   "tl": "Big Sister... / *cough, cough*..."
   },
   {
    "id": "SC_S/93/56/1",
    "jp": "{mi0}{mu46}【真那】{r}ま、真由ッ。どうしたんや？{r}寝とかなあかんやろ。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu46}【Mana】{r}M-Mayu. What's wrong?{r}You're s'posed to be in bed.{w}{c}",
+   "tl": "M-Mayu. What's wrong? / You're s'posed to be in bed."
   },
   {
    "id": "SC_S/93/56/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch06900}【真由】{r}で、でも・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch06900}【Mayu】{r}B-But...{w}{c}",
+   "tl": "B-But..."
   },
   {
    "id": "SC_S/93/56/3",
    "jp": "【真由】{r}でも、大きな音が聴こえて、{r}心配・・・だったから・・・。{w}{c}",
-   "en": ""
+   "en": "【Mayu】{r}But I heard a loud noise,{r}and I was... worried...{w}{c}",
+   "tl": "But I heard a loud noise, / and I was... worried..."
   },
   {
    "id": "SC_S/93/56/4",
    "jp": "【真那】{r}・・・大丈夫や。{r}何も心配する事なんてない。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}...It's okay.{r}There ain't nothin' to worry about.{w}{c}",
+   "tl": "...It's okay. / There ain't nothin' to worry about."
   },
   {
    "id": "SC_S/93/56/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}そうやッ、泰山の友達が{r}あいつ、迎えに来よったんやで？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}That's right, Taizan's friends{r}came to pick him up, ya know?{w}{c}",
+   "tl": "That's right, Taizan's friends / came to pick him up, ya know?"
   },
   {
    "id": "SC_S/93/56/6",
    "jp": "【真那】{r}あいつ、ようやく自分の家{r}思い出して帰っとったわ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}He finally remembered his own home{r}and went on back.{w}{c}",
+   "tl": "He finally remembered his own home / and went on back."
   },
   {
    "id": "SC_S/93/56/7",
    "jp": "【真那】{r}まったく、{r}間抜けな奴やったなァ～。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Honestly,{r}what a dope he was~.{w}{c}",
+   "tl": "Honestly, / what a dope he was~."
   },
   {
    "id": "SC_S/93/56/8",
    "jp": "【真由】{r}泰山さん・・・、{r}帰っちゃったの・・・？{w}{c}",
-   "en": ""
+   "en": "【Mayu】{r}Taizan-san...{r}went home...?{w}{c}",
+   "tl": "Taizan-san... / went home...?"
   },
   {
    "id": "SC_S/93/56/9",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00905}【真那】{r}あ、ああ、けどなッ、{r}また遊びに来るいうとったわ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00905}【Mana】{r}Y-Yeah, but hey,{r}he said he'll come play again.{w}{c}",
+   "tl": "Y-Yeah, but hey, / he said he'll come play again."
   },
   {
    "id": "SC_S/93/56/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}だからな、寂しがらんと{r}ちゃんと喜んだろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}So don't be lonely,{r}be happy for him, okay?{w}{c}",
+   "tl": "So don't be lonely, / be happy for him, okay?"
   },
   {
    "id": "SC_S/93/56/11",
    "jp": "【真那】{r}あいつが・・・、{r}ちゃんと帰れた事を。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}That he...{r}made it home all right.{w}{c}",
+   "tl": "That he... / made it home all right."
   },
   {
    "id": "SC_S/93/56/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06900}【真由】{r}うん・・・そうだね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch06900}【Mayu】{r}Okay... you're right.{w}{c}",
+   "tl": "Okay... you're right."
   },
   {
    "id": "SC_S/93/56/13",
    "jp": "【真那】{r}ほら、もう早く中に入り？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}C'mon, hurry back inside now.{w}{c}",
+   "tl": "C'mon, hurry back inside now."
   },
   {
    "id": "SC_S/93/56/14",
    "jp": "【真由】{r}うん・・・。{w}{c}",
-   "en": ""
+   "en": "【Mayu】{r}Okay...{w}{c}",
+   "tl": "Okay..."
   },
   {
    "id": "SC_S/93/56/15",
@@ -1570,47 +1800,56 @@
   {
    "id": "SC_S/93/56/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}真那くん。{r}君は・・・家族が好きか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Mana-kun.{r}Do you... love your family?{w}{c}",
+   "tl": "Mana-kun. / Do you... love your family?"
   },
   {
    "id": "SC_S/93/56/17",
    "jp": "【真那】{r}当たり前や。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}'Course I do.{w}{c}",
+   "tl": "'Course I do."
   },
   {
    "id": "SC_S/93/56/18",
    "jp": "【梅月】{r}逃げ出したいと思わないのか？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Do you never wish to run away?{w}{c}",
+   "tl": "Do you never wish to run away?"
   },
   {
    "id": "SC_S/93/56/19",
    "jp": "【真那】{r}何で逃げなあかんのや？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Why would I gotta run away?{w}{c}",
+   "tl": "Why would I gotta run away?"
   },
   {
    "id": "SC_S/93/56/20",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01006}【梅月】{r}そうすれば、もっと{r}いい暮らしができるかもしれない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01006}【Baigetsu】{r}If you did, you might be able{r}to live a better life.{w}{c}",
+   "tl": "If you did, you might be able / to live a better life."
   },
   {
    "id": "SC_S/93/56/21",
    "jp": "【真那】{r}別に、ええ暮らしがしたいとは{r}思わへん。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I don't really wanna live{r}a better life.{w}{c}",
+   "tl": "I don't really wanna live / a better life."
   },
   {
    "id": "SC_S/93/56/22",
    "jp": "【梅月】{r}何故だ？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Why not?{w}{c}",
+   "tl": "Why not?"
   },
   {
    "id": "SC_S/93/56/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00904}【真那】{r}だって、そしたら、{r}みんなと別れなあかん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00904}【Mana】{r}'Cause then{r}I'd hafta leave everybody.{w}{c}",
+   "tl": "'Cause then / I'd hafta leave everybody."
   },
   {
    "id": "SC_S/93/56/24",
    "jp": "【真那】{r}そしたら、うち哀しいわ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}And that'd make me sad.{w}{c}",
+   "tl": "And that'd make me sad."
   },
   {
    "id": "SC_S/93/56/25",
@@ -1621,22 +1860,26 @@
   {
    "id": "SC_S/93/56/26",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}それに、うちは、{r}{l}橋の下{(}こ　　こ{)}が好きなんや。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Besides,{r}I like it under the bridge.{w}{c}",
+   "tl": "Besides, / I like it under the bridge."
   },
   {
    "id": "SC_S/93/56/27",
    "jp": "【真那】{r}だって、ここが{r}うちの家なんやから。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}'Cause this is{r}my home.{w}{c}",
+   "tl": "'Cause this is / my home."
   },
   {
    "id": "SC_S/93/56/28",
    "jp": "【梅月】{r}そうか。{r}やはり君は、強いな・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I see.{r}You truly are strong...{w}{c}",
+   "tl": "I see. / You truly are strong..."
   },
   {
    "id": "SC_S/93/56/29",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00906}【真那】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00906}【Mana】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/93/56/30",
@@ -1646,17 +1889,20 @@
   {
    "id": "SC_S/93/57/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}僕は・・・、{r}君のように生きる事はできない。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}I...{r}cannot live the way you do.{w}{c}",
+   "tl": "I... / cannot live the way you do."
   },
   {
    "id": "SC_S/93/57/1",
    "jp": "【梅月】{r}君たちのようには・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Not the way you all do...{w}{c}",
+   "tl": "Not the way you all do..."
   },
   {
    "id": "SC_S/93/57/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}{w40}{sbo0}{bk3}【美里】{r}梅月さん―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk3}{w40}{sbo0}{bk3}【Misato】{r}Baigetsu-san—{w}{c}",
+   "tl": "Baigetsu-san—"
   },
   {
    "id": "SC_S/93/57/3",
@@ -1672,167 +1918,200 @@
   {
    "id": "SC_S/93/58/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【梅月】{r}こんな話がある。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Baigetsu】{r}There is a certain story.{w}{c}",
+   "tl": "There is a certain story."
   },
   {
    "id": "SC_S/93/58/1",
    "jp": "{ef06ie}{ef01x+000y+000w+000h+000s3bo3}【梅月】{r}昔・・・自分の運命から{r}逃げ出した男がいた。{w}{c}",
-   "en": ""
+   "en": "{ef06ie}{ef01x+000y+000w+000h+000s3bo3}【Baigetsu】{r}Long ago... there was a man{r}who ran away from his own fate.{w}{c}",
+   "tl": "Long ago... there was a man / who ran away from his own fate."
   },
   {
    "id": "SC_S/93/58/2",
    "jp": "{sbr0}{se075}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【梅月】{r}その家の血筋を引く者は、{r}代々、特殊な能力を授かっていてね。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se075}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Baigetsu】{r}Those who carried his family's blood{r}were each granted a special ability.{w}{c}",
+   "tl": "Those who carried his family's blood / were each granted a special ability."
   },
   {
    "id": "SC_S/93/58/3",
    "jp": "【梅月】{r}星を{l}詠{(}み{)}る―――つまり、天上の星の動き{r}を視て、様々なものを占う事ができた。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Star-reading—that is, watching the{r}motions of{w}{c}【Baigetsu】{r}the stars above to divine all manner{r}of things.{w}{c}",
+   "tl": "Star-reading—that is, watching the motions of / the stars above to divine all manner of things."
   },
   {
    "id": "SC_S/93/58/4",
    "jp": "【梅月】{r}天変地異、国の盛衰、{r}そして―――人の運命さえも。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Natural disasters, the rise and fall{r}of nations,{w}{c}【Baigetsu】{r}and—even the fates of men.{w}{c}",
+   "tl": "Natural disasters, the rise and fall of nations, / and—even the fates of men."
   },
   {
    "id": "SC_S/93/58/5",
    "jp": "【梅月】{r}人は、それぞれ星をもって{r}この世に生を受ける。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Each person receives life in this{r}world with a star of their own.{w}{c}",
+   "tl": "Each person receives life in this world / with a star of their own."
   },
   {
    "id": "SC_S/93/58/6",
    "jp": "【梅月】{r}生きるも死ぬも、{r}栄えるも衰えるも―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}To live or to die,{r}to prosper or to decline—{w}{c}",
+   "tl": "To live or to die, / to prosper or to decline—"
   },
   {
    "id": "SC_S/93/58/7",
    "jp": "【梅月】{r}全ては、《宿星》と呼ばれる{r}その星が決める事だ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}all of it is decided by that star,{r}which is called a destiny star.{w}{c}",
+   "tl": "all of it is decided by that star, / which is called a destiny star."
   },
   {
    "id": "SC_S/93/58/8",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg4497}【梅月】{r}人の運命は、わからないから面白い。{r}わからないからこそ、夢を抱ける。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg4497}【Baigetsu】{r}Fate is interesting because it is{r}unknown.{w}{c}【Baigetsu】{r}Because it is unknown, we can dream.{w}{c}",
+   "tl": "Fate is interesting because it is unknown. / Because it is unknown, we can dream."
   },
   {
    "id": "SC_S/93/58/9",
    "jp": "【梅月】{r}だが、もし―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}But what if—{w}{c}",
+   "tl": "But what if—"
   },
   {
    "id": "SC_S/93/58/10",
    "jp": "【梅月】{r}もし、その《宿星》を{r}視る事ができたら？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}What if one could{r}see that destiny star?{w}{c}",
+   "tl": "What if one could / see that destiny star?"
   },
   {
    "id": "SC_S/93/58/11",
    "jp": "【梅月】{r}その人間の運命を{r}知る事ができたら？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}What if one could{r}know that person's fate?{w}{c}",
+   "tl": "What if one could / know that person's fate?"
   },
   {
    "id": "SC_S/93/58/12",
    "jp": "{fq}{ef37s3bn}{sbi0}{bk0}{w20}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w60}【梅月】{r}そういう《力》を持っている人間は{r}平凡な生活を送る事はできないだろう。{w}{c}",
-   "en": ""
+   "en": "{fq}{ef37s3bn}{sbi0}{bk0}{w20}{sbo0}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w60}【Baigetsu】{r}A person with that kind of power{r}could never lead an ordinary life.{w}{c}",
+   "tl": "A person with that kind of power / could never lead an ordinary life."
   },
   {
    "id": "SC_S/93/58/13",
    "jp": "{fs}{fy}{ef12x+000y+000w+320h+000s3bi3}{bg2000}{ef08x+000y+000w-640h+000s4bn}【梅月】{r}私欲のために自分の未来を知りたい者。{r}地位のために相手の寿命を知りたい者。{w}{c}",
-   "en": ""
+   "en": "{fs}{fy}{ef12x+000y+000w+320h+000s3bi3}{bg2000}{ef08x+000y+000w-640h+000s4bn}【Baigetsu】{r}Those who would know their future{r}for selfish ends.{w}{c}【Baigetsu】{r}Those who would know a rival's{r}lifespan for rank.{w}{c}",
+   "tl": "Those who would know their future for selfish ends. / Those who would know a rival's lifespan for rank."
   },
   {
    "id": "SC_S/93/58/14",
    "jp": "【梅月】{r}金と権力に護られ、下らない占いを{r}続けなければならない日々。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Days of being shielded by money and{r}power,{w}{c}【Baigetsu】{r}forced to go on with worthless{r}divinations.{w}{c}",
+   "tl": "Days of being shielded by money and power, / forced to go on with worthless divinations."
   },
   {
    "id": "SC_S/93/58/15",
    "jp": "【梅月】{r}そしてその《力》故、決して長くは{r}生きる事の叶わない呪わしき定め。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}And because of that power, an{r}accursed fate{w}{c}【Baigetsu】{r}that never allows one to live long.{w}{c}",
+   "tl": "And because of that power, an accursed fate / that never allows one to live long."
   },
   {
    "id": "SC_S/93/58/16",
    "jp": "【梅月】{r}男は、そんな毎日に嫌気がさした。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}The man grew sick of those days.{w}{c}",
+   "tl": "The man grew sick of those days."
   },
   {
    "id": "SC_S/93/58/17",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}【梅月】{r}だから、逃げた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}【Baigetsu】{r}So he ran away.{w}{c}",
+   "tl": "So he ran away."
   },
   {
    "id": "SC_S/93/58/18",
    "jp": "【梅月】{r}自分の運命から―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}From his own fate—{w}{c}",
+   "tl": "From his own fate—"
   },
   {
    "id": "SC_S/93/58/19",
    "jp": "【梅月】{r}忌まわしきその血筋から―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}From that abhorrent bloodline—{w}{c}",
+   "tl": "From that abhorrent bloodline—"
   },
   {
    "id": "SC_S/93/58/20",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg4406}【梅月】{r}町に来た男は、名前を変え、{l}風貌{(}ふうぼう{)}を変え{r}別の人間として生きる事を誓った。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg4406}【Baigetsu】{r}Arriving in town, the man changed{r}his name and look,{w}{c}【Baigetsu】{r}and swore to live as a different{r}person.{w}{c}",
+   "tl": "Arriving in town, the man changed his name and look, / and swore to live as a different person."
   },
   {
    "id": "SC_S/93/58/21",
    "jp": "【梅月】{r}平凡に過ぎていく時、{r}同じ様に繰り返される日々。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Time passing by uneventfully, the{r}same days repeating over and over.{w}{c}",
+   "tl": "Time passing by uneventfully, / the same days repeating over and over."
   },
   {
    "id": "SC_S/93/58/22",
    "jp": "【梅月】{r}その{l}微睡{(}まどろ{)}みの中で、{r}男は、ひとりの少女に出遭った。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}In the midst of that drowsy slumber,{r}the man came upon a girl.{w}{c}",
+   "tl": "In the midst of that drowsy slumber, / the man came upon a girl."
   },
   {
    "id": "SC_S/93/58/23",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch00902}【梅月】{r}その少女は、{l}眩{(}まばゆ{)}いばかりの光を{r}放ちながら、{l}逞{(}たくま{)}しく生きていた。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch00902}【Baigetsu】{r}That girl was living strong,{r}shining with a dazzling light.{w}{c}",
+   "tl": "That girl was living strong, / shining with a dazzling light."
   },
   {
    "id": "SC_S/93/58/24",
    "jp": "【梅月】{r}貧しく、決して、{r}楽ではない生活だったが、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Her life was poor,{r}and never an easy one,{w}{c}",
+   "tl": "Her life was poor, / and never an easy one,"
   },
   {
    "id": "SC_S/93/58/25",
    "jp": "【梅月】{r}その少女は溢れんばかりの{r}仲間と希望を持っていた。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}but that girl had friends and hope{r}in overflowing measure.{w}{c}",
+   "tl": "but that girl had friends and hope / in overflowing measure."
   },
   {
    "id": "SC_S/93/58/26",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【梅月】{r}男は気付いた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Baigetsu】{r}The man realized.{w}{c}",
+   "tl": "The man realized."
   },
   {
    "id": "SC_S/93/58/27",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}{w60}【梅月】{r}自分が、何も持っていない事に。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}{w60}【Baigetsu】{r}That he himself had nothing.{w}{c}",
+   "tl": "That he himself had nothing."
   },
   {
    "id": "SC_S/93/58/28",
    "jp": "【梅月】{r}自分には、護るべきものが{r}何もない事に―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}That he had nothing{r}he needed to protect—{w}{c}",
+   "tl": "That he had nothing / he needed to protect—"
   },
   {
    "id": "SC_S/93/58/29",
    "jp": "{w60}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w20}【小鈴】{r}じゃあ・・・、{w}{c}",
-   "en": ""
+   "en": "{w60}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w20}【Kosuzu】{r}Then...{w}{c}",
+   "tl": "Then..."
   },
   {
    "id": "SC_S/93/58/30",
    "jp": "【小鈴】{r}それじゃあ、もしかしてキミが、{r}時諏佐先生のいってた―――、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Then, could it be that you're the{r}one Tokisuza-sensei talked about—{w}{c}",
+   "tl": "Then, could it be that you're / the one Tokisuza-sensei talked about—"
   },
   {
    "id": "SC_S/93/58/31",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}僕の本当の名は、{r}秋月　{l}真琴{(}まこと{)}という・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}My true name{r}is Makoto Akizuki...{w}{c}",
+   "tl": "My true name / is Makoto Akizuki..."
   },
   {
    "id": "SC_S/93/58/32",
    "jp": "【雄慶】{r}では・・・あなたが秋月家の{r}次期御当主か？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Then... are you the next{r}head of the Akizuki family?{w}{c}",
+   "tl": "Then... are you the next / head of the Akizuki family?"
   },
   {
    "id": "SC_S/93/58/33",
@@ -1843,17 +2122,20 @@
   {
    "id": "SC_S/93/58/34",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}僕にまだその資格が{r}あるのかどうかわからないがね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}Though I do not know whether I{r}still have the right to that.{w}{c}",
+   "tl": "Though I do not know whether I / still have the right to that."
   },
   {
    "id": "SC_S/93/58/35",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}ですが、幕府だけではなくご家族の方も{r}あなたの行方を捜しています。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}But not only the shogunate—your{r}family, too,{w}{c}【Misato】{r}is searching for your whereabouts.{w}{c}",
+   "tl": "But not only the shogunate—your family, too, / is searching for your whereabouts."
   },
   {
    "id": "SC_S/93/58/36",
    "jp": "【美里】{r}その中には心から、あなたの無事を{r}案じている方もいるのではないですか？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Among them, aren't there some{r}who truly worry for your safety?{w}{c}",
+   "tl": "Among them, aren't there some / who truly worry for your safety?"
   },
   {
    "id": "SC_S/93/58/37",
@@ -1864,42 +2146,50 @@
   {
    "id": "SC_S/93/58/38",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}そうだね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}Yes, perhaps so...{w}{c}",
+   "tl": "Yes, perhaps so..."
   },
   {
    "id": "SC_S/93/58/39",
    "jp": "【梅月】{r}今ならば僕も―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Now, I feel—{w}{c}",
+   "tl": "Now, I feel—"
   },
   {
    "id": "SC_S/93/58/40",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【梅月】{r}そう信じる事ができそうだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Baigetsu】{r}that even I could believe that.{w}{c}",
+   "tl": "that even I could believe that."
   },
   {
    "id": "SC_S/93/58/41",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fz}{ef10x+000y+000w+000h+000s3bi3}{bg6101}{ed}{mo3}{esc209}【梅月】{r}家族というのは、{r}いいものだな・・・。{w100}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fz}{ef10x+000y+000w+000h+000s3bi3}{bg6101}{ed}{mo3}{esc209}【Baigetsu】{r}Family is{r}a good thing...{w100}{c}",
+   "tl": "Family is / a good thing..."
   },
   {
    "id": "SC_S/93/58/42",
    "jp": "【梅月】{r}当たり前のように誰かを想い、{r}そして同じように想われている。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}To think of someone as a matter of{r}course,{w}{c}【Baigetsu】{r}and to be thought of in just the{r}same way.{w100}{c}",
+   "tl": "To think of someone as a matter of course, / and to be thought of in just the same way."
   },
   {
    "id": "SC_S/93/58/43",
    "jp": "【梅月】{r}僕は、今まで、{r}そんな風に思った事はなかった。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Until now, I had never{r}once felt that way.{w100}{c}",
+   "tl": "Until now, I had never / once felt that way."
   },
   {
    "id": "SC_S/93/58/44",
    "jp": "【梅月】{r}今まで・・・。{w90}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Until now...{w90}{c}",
+   "tl": "Until now..."
   },
   {
    "id": "SC_S/93/58/45",
    "jp": "【真那】{r}今からだって、{r}遅い事なんてあらへん。{w100}{c}",
-   "en": ""
+   "en": "【Mana】{r}It ain't too late{r}even from now on.{w100}{c}",
+   "tl": "It ain't too late / even from now on."
   },
   {
    "id": "SC_S/93/58/46",
@@ -1910,27 +2200,32 @@
   {
    "id": "SC_S/93/58/47",
    "jp": "【真那】{r}家族の間には遅いも早いもない。{r}そこにはただ―――、{w100}{c}",
-   "en": ""
+   "en": "【Mana】{r}There's no late or early between{r}family. All there is—{w100}{c}",
+   "tl": "There's no late or early between family. / All there is—"
   },
   {
    "id": "SC_S/93/58/48",
    "jp": "【真那】{r}いつでも{r}あったかいもんがあるだけや。{w100}{c}",
-   "en": ""
+   "en": "【Mana】{r}is somethin' warm,{r}there all the time.{w100}{c}",
+   "tl": "is somethin' warm, / there all the time."
   },
   {
    "id": "SC_S/93/58/49",
    "jp": "【梅月】{r}そうだな・・・。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Yes, that is so...{w100}{c}",
+   "tl": "Yes, that is so..."
   },
   {
    "id": "SC_S/93/58/50",
    "jp": "【梅月】{r}そう信じて、僕も前へと進もう。{r}君たちとともに―――、{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Believing that, I too shall go{r}forward. Together with you all—{w100}{c}",
+   "tl": "Believing that, I too shall go forward. / Together with you all—"
   },
   {
    "id": "SC_S/93/58/51",
    "jp": "【梅月】{r}今はただ、{r}この星の導くままに―――。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}For now, simply{r}as this star guides me—{w100}{c}",
+   "tl": "For now, simply / as this star guides me—"
   },
   {
    "id": "SC_S/93/58/52",
@@ -1945,22 +2240,27 @@
   {
    "id": "SC_S/93/60/0",
    "jp": "{sbr0}{se007}{sbr1}{se221}{sbr2}{se006}{sbr3}{se062}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{fi}竹町河原―――夜四ツ刻{focw30}{mi0}{mu27}【真那】{r}泰山・・・、{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se007}{sbr1}{se221}{sbr2}{se006}{sbr3}{se062}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{fi}Takecho Riverbank—Night{focw30}{mi0}{mu27}【Mana】{r}Taizan...{w}{c}",
+   "tl_cap": "Takecho Riverbank—Night",
+   "tl": "Taizan..."
   },
   {
    "id": "SC_S/93/60/1",
    "jp": "【泰山】{r}真・・・那・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ma... na...{w}{c}",
+   "tl": "Ma... na..."
   },
   {
    "id": "SC_S/93/60/2",
    "jp": "【泰山】{r}ずまねえ・・・、{r}けど、おで・・・、{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I's sowwy...{r}but I's...{w}{c}",
+   "tl": "I's sowwy... / but I's..."
   },
   {
    "id": "SC_S/93/60/3",
    "jp": "【泰山】{r}おでは・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I's...{w}{c}",
+   "tl": "I's..."
   },
   {
    "id": "SC_S/93/60/4",
@@ -1971,7 +2271,8 @@
   {
    "id": "SC_S/93/60/5",
    "jp": "【風祭】{r}くそッ・・・、{r}ここは退くぞ、泰山ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Damn it...{r}We're pullin' back, Taizan!!{w}{c}",
+   "tl": "Damn it... / We're pullin' back, Taizan!!"
   },
   {
    "id": "SC_S/93/60/6",
@@ -1988,22 +2289,26 @@
   {
    "id": "SC_S/93/60/8",
    "jp": "【小鈴】{r}あッ・・・、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Ah...{w}{c}",
+   "tl": "Ah..."
   },
   {
    "id": "SC_S/93/60/9",
    "jp": "【小鈴】{r}ねェ、これって―――。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hey, isn't this—{w}{c}",
+   "tl": "Hey, isn't this—"
   },
   {
    "id": "SC_S/93/60/10",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg5192}{sbi0}{bk3}{w20}【雄慶】{r}また、珠か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg5192}{sbi0}{bk3}{w20}【Yukei】{r}Another orb, huh...{w}{c}",
+   "tl": "Another orb, huh..."
   },
   {
    "id": "SC_S/93/60/11",
    "jp": "【京梧】{r}一体、何だってんだよッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What the hell is goin' on...{w}{c}",
+   "tl": "What the hell is goin' on..."
   },
   {
    "id": "SC_S/93/60/12",
@@ -2030,23 +2335,27 @@
   {
    "id": "SC_S/93/62/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se203}{sbr3}{se221}{sbi0}{bk0}{w30}【店の親父】{r}毎度―――。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se203}{sbr3}{se221}{sbi0}{bk0}{w30}【Shop Owner】{r}Thank you kindly—{w}{c}",
+   "tl": "Thank you kindly—"
   },
   {
    "id": "SC_S/93/62/1",
    "jp": "{sbi0}{bk1}{w30}{sbr0}{se003}{sbi0}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4087}{w30}{fi}両国―――翌日暮六ツ刻{focw60}【京梧】{r}・・・・・・。{w}{c}",
-   "en": "{sbi0}{bk1}{w30}{sbr0}{se003}{sbi0}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4087}{w30}{fi}両国―――翌日暮六ツ刻{focw60}【Kyogo】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{sbi0}{bk1}{w30}{sbr0}{se003}{sbi0}{bk2}{ef10x+000y+000w+000h+000s3bi5}{bg4087}{w30}{fi}Ryogoku—Next Day, 6 p.m.{focw60}【Kyogo】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Ryogoku—Next Day, 6 p.m."
   },
   {
    "id": "SC_S/93/62/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}ちッ、せっかくの蕎麦も{r}あんな事があったあとじゃ味気ねェな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Tch, even good soba tastes like{r}nothin'{w}{c}【Kyogo】{r}after somethin' like that happened.{w}{c}",
+   "tl": "Tch, even good soba tastes like nothin' / after somethin' like that happened."
   },
   {
    "id": "SC_S/93/62/3",
    "jp": "【京梧】{r}あの餓鬼・・・、{r}今日はいねェのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That brat...{r}ain't here today, huh...{w}{c}",
+   "tl": "That brat... / ain't here today, huh..."
   },
   {
    "id": "SC_S/93/62/4",
@@ -2057,7 +2366,8 @@
   {
    "id": "SC_S/93/62/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00103}【京梧】{r}なァ、{pr01}―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00103}【Kyogo】{r}Hey, {pr01}—{w}{c}",
+   "tl": "Hey, {pr01}—"
   },
   {
    "id": "SC_S/93/62/6",
@@ -2068,27 +2378,32 @@
   {
    "id": "SC_S/93/62/7",
    "jp": "{sbo3}{bk2}{ef13x+000y+000w+000h+000s3ci3}{ch01000}{xa30153}【梅月】{r}やァ、ここで遭えるだろうと{r}思っていたよ。{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk2}{ef13x+000y+000w+000h+000s3ci3}{ch01000}{xa30153}【Baigetsu】{r}Hello there, I thought I{r}might meet you here.{w}{c}",
+   "tl": "Hello there, I thought I / might meet you here."
   },
   {
    "id": "SC_S/93/62/8",
    "jp": "【京梧】{r}あんたは・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're...{w}{c}",
+   "tl": "You're..."
   },
   {
    "id": "SC_S/93/62/9",
    "jp": "【梅月】{r}{pr10}に蓬莱寺君だったね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}{pr10} and Horaiji-kun, was{r}it.{w}{c}",
+   "tl": "{pr10} and Horaiji-kun, was it."
   },
   {
    "id": "SC_S/93/62/10",
    "jp": "【梅月】{r}君たちともう少し{r}話がしたいと思っていたんだ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I was hoping to talk with you{r}both a little more.{w}{c}",
+   "tl": "I was hoping to talk with you / both a little more."
   },
   {
    "id": "SC_S/93/62/11",
    "jp": "【梅月】{r}よかったら、付き合ってくれ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}If you like, keep me company.{w}{c}",
+   "tl": "If you like, keep me company."
   },
   {
    "id": "SC_S/93/62/12",
@@ -2099,17 +2414,21 @@
   {
    "id": "SC_S/93/62/13",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{w40}{ef06is}{ef14x+000y+000w+000h+000s3bi5}{bg4248}{w30}{fi}川原―――{focw30}{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}あの時―――、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{w40}{ef06is}{ef14x+000y+000w+000h+000s3bi5}{bg4248}{w30}{fi}Riverbank—{focw30}{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Back then—{w}{c}",
+   "tl_cap": "Riverbank—",
+   "tl": "Back then—"
   },
   {
    "id": "SC_S/93/62/14",
    "jp": "【梅月】{r}君たちが{r}公儀隠密龍閃組だと聞いて、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}when I heard that you were{r}the shogunate's secret agents, the{w}{c}【Baigetsu】{r}Ryusengumi,{w}{c}",
+   "tl": "when I heard that you were / the shogunate's secret agents, the Ryusengumi,"
   },
   {
    "id": "SC_S/93/62/15",
    "jp": "【梅月】{r}話しておかなければならないと{r}思っていたんだ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I thought that I had{r}to tell you this.{w}{c}",
+   "tl": "I thought that I had / to tell you this."
   },
   {
    "id": "SC_S/93/62/16",
@@ -2125,12 +2444,14 @@
   {
    "id": "SC_S/93/63/0",
    "jp": "【京梧】{r}・・・あん？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}...Huh?{w}{c}",
+   "tl": "...Huh?"
   },
   {
    "id": "SC_S/93/63/1",
    "jp": "{w30}【京梧】{r}あァ、蛍か。{r}そろそろ季節も終わりだからな・・・。{w}{c}",
-   "en": ""
+   "en": "{w30}【Kyogo】{r}Ah, fireflies.{r}The season's about over, I guess...{w}{c}",
+   "tl": "Ah, fireflies. / The season's about over, I guess..."
   },
   {
    "id": "SC_S/93/63/2",
@@ -2347,22 +2668,26 @@
   {
    "id": "SC_S/93/73/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}あの時―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}Back then—{w}{c}",
+   "tl": "Back then—"
   },
   {
    "id": "SC_S/93/73/1",
    "jp": "【梅月】{r}僕にもっと力があれば、{r}彼を救えたかもしれない・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}If only I had more power,{r}perhaps I could have saved him...{w}{c}",
+   "tl": "If only I had more power, / perhaps I could have saved him..."
   },
   {
    "id": "SC_S/93/73/2",
    "jp": "【梅月】{r}彼女にあんな想いを{r}させなくて済んだのかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Perhaps I would not have made{r}her feel that way.{w}{c}",
+   "tl": "Perhaps I would not have made / her feel that way."
   },
   {
    "id": "SC_S/93/73/3",
    "jp": "【梅月】{r}僕がこの力を恐れさえしなければ、{r}あるいは・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}If only I had not feared this power,{r}then perhaps...{w}{c}",
+   "tl": "If only I had not feared this power, / then perhaps..."
   },
   {
    "id": "SC_S/93/73/4",
@@ -2385,177 +2710,212 @@
   {
    "id": "SC_S/93/73/7",
    "jp": "【梅月】{r}こんな話がある。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}There is a certain story.{w}{c}",
+   "tl": "There is a certain story."
   },
   {
    "id": "SC_S/93/73/8",
    "jp": "{ef06ie}{ef01x+000y+000w+000h+000s3bo3}{mi0}{mu25}【梅月】{r}昔・・・自分の運命から{r}逃げ出した男がいた。{w}{c}",
-   "en": ""
+   "en": "{ef06ie}{ef01x+000y+000w+000h+000s3bo3}{mi0}{mu25}【Baigetsu】{r}Long ago... there was a man{r}who ran away from his own fate.{w}{c}",
+   "tl": "Long ago... there was a man / who ran away from his own fate."
   },
   {
    "id": "SC_S/93/73/9",
    "jp": "{sbr0}{se075}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【梅月】{r}その家の血筋を引く者は、{r}代々、特殊な能力を授かっていてね。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se075}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Baigetsu】{r}Those who carried his family's blood{r}were each granted a special ability.{w}{c}",
+   "tl": "Those who carried his family's blood / were each granted a special ability."
   },
   {
    "id": "SC_S/93/73/10",
    "jp": "【梅月】{r}星を詠む―――つまり、天上の星の動き{r}を視て、様々なものを占う事ができた。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Star-reading—that is, watching the{r}motions of{w}{c}【Baigetsu】{r}the stars above to divine all manner{r}of things.{w}{c}",
+   "tl": "Star-reading—that is, watching the motions of / the stars above to divine all manner of things."
   },
   {
    "id": "SC_S/93/73/11",
    "jp": "【梅月】{r}天変地異、国の盛衰、{r}そして―――人の運命さえも。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Natural disasters, the rise and fall{r}of nations,{w}{c}【Baigetsu】{r}and—even the fates of men.{w}{c}",
+   "tl": "Natural disasters, the rise and fall of nations, / and—even the fates of men."
   },
   {
    "id": "SC_S/93/73/12",
    "jp": "【梅月】{r}人は、それぞれ星をもって{r}この世に生を受ける。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Each person receives life in this{r}world with a star of their own.{w}{c}",
+   "tl": "Each person receives life in this world / with a star of their own."
   },
   {
    "id": "SC_S/93/73/13",
    "jp": "【梅月】{r}生きるも死ぬも、{r}栄えるも衰えるも―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}To live or to die,{r}to prosper or to decline—{w}{c}",
+   "tl": "To live or to die, / to prosper or to decline—"
   },
   {
    "id": "SC_S/93/73/14",
    "jp": "【梅月】{r}全ては、《宿星》と呼ばれる{r}その星が決める事だ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}all of it is decided by that star,{r}which is called a destiny star.{w}{c}",
+   "tl": "all of it is decided by that star, / which is called a destiny star."
   },
   {
    "id": "SC_S/93/73/15",
    "jp": "{fq}{ef10x+000y+000w+000h+000s3bi5}{bg4497}{w30}【梅月】{r}人の運命は、わからないから面白い。{r}わからないからこそ、夢を抱ける。{w}{c}",
-   "en": ""
+   "en": "{fq}{ef10x+000y+000w+000h+000s3bi5}{bg4497}{w30}【Baigetsu】{r}Fate is interesting because it is{r}unknown.{w}{c}【Baigetsu】{r}Because it is unknown, we can dream.{w}{c}",
+   "tl": "Fate is interesting because it is unknown. / Because it is unknown, we can dream."
   },
   {
    "id": "SC_S/93/73/16",
    "jp": "【梅月】{r}だが、もし―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}But what if—{w}{c}",
+   "tl": "But what if—"
   },
   {
    "id": "SC_S/93/73/17",
    "jp": "【梅月】{r}もし、その《宿星》を{r}視る事ができたら？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}What if one could{r}see that destiny star?{w}{c}",
+   "tl": "What if one could / see that destiny star?"
   },
   {
    "id": "SC_S/93/73/18",
    "jp": "【梅月】{r}その人間の運命を{r}知る事ができたら？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}What if one could{r}know that person's fate?{w}{c}",
+   "tl": "What if one could / know that person's fate?"
   },
   {
    "id": "SC_S/93/73/19",
    "jp": "{fq}{ef37s3bn}{sbi0}{bk0}{w30}{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w60}【梅月】{r}そういう《力》を持っている人間は{r}平凡な生活を送る事はできないだろう。{w}{c}",
-   "en": ""
+   "en": "{fq}{ef37s3bn}{sbi0}{bk0}{w30}{sbo3}{bk0}{ef01x+000y+000w+000h+000s3bo4}{w60}【Baigetsu】{r}A person with that kind of power{r}could never lead an ordinary life.{w}{c}",
+   "tl": "A person with that kind of power / could never lead an ordinary life."
   },
   {
    "id": "SC_S/93/73/20",
    "jp": "{fs}{fy}{ef12x+000y+000w+320h+000s3bi3}{bg2000}{ef08x+000y+000w-640h+000s4bn}【梅月】{r}私欲のために自分の未来を知りたい者。{r}地位のために相手の寿命を知りたい者。{w}{c}",
-   "en": ""
+   "en": "{fs}{fy}{ef12x+000y+000w+320h+000s3bi3}{bg2000}{ef08x+000y+000w-640h+000s4bn}【Baigetsu】{r}Those who would know their future{r}for selfish ends.{w}{c}【Baigetsu】{r}Those who would know a rival's{r}lifespan for rank.{w}{c}",
+   "tl": "Those who would know their future for selfish ends. / Those who would know a rival's lifespan for rank."
   },
   {
    "id": "SC_S/93/73/21",
    "jp": "【梅月】{r}金と権力に護られ、下らない占いを{r}続けなければならない日々。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Days of being shielded by money and{r}power,{w}{c}【Baigetsu】{r}forced to go on with worthless{r}divinations.{w}{c}",
+   "tl": "Days of being shielded by money and power, / forced to go on with worthless divinations."
   },
   {
    "id": "SC_S/93/73/22",
    "jp": "【梅月】{r}そしてその《力》故、決して長くは{r}生きる事の叶わない呪わしき定め。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}And because of that power, an{r}accursed fate{w}{c}【Baigetsu】{r}that never allows one to live long.{w}{c}",
+   "tl": "And because of that power, an accursed fate / that never allows one to live long."
   },
   {
    "id": "SC_S/93/73/23",
    "jp": "【梅月】{r}男は、そんな毎日に嫌気がさした。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}The man grew sick of those days.{w}{c}",
+   "tl": "The man grew sick of those days."
   },
   {
    "id": "SC_S/93/73/24",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}{w60}【梅月】{r}だから、逃げた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}{w60}【Baigetsu】{r}So he ran away.{w}{c}",
+   "tl": "So he ran away."
   },
   {
    "id": "SC_S/93/73/25",
    "jp": "【梅月】{r}自分の運命から―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}From his own fate—{w}{c}",
+   "tl": "From his own fate—"
   },
   {
    "id": "SC_S/93/73/26",
    "jp": "【梅月】{r}忌まわしきその血筋から―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}From that abhorrent bloodline—{w}{c}",
+   "tl": "From that abhorrent bloodline—"
   },
   {
    "id": "SC_S/93/73/27",
    "jp": "{w60}{fz}{ef12x+000y+000w+000h+000s3bi3}{bg4406}【梅月】{r}町に出た男は、名前を変え、{l}風貌{(}ふうぼう{)}を変え{r}別の人間として生きる事を誓った。{w}{c}",
-   "en": ""
+   "en": "{w60}{fz}{ef12x+000y+000w+000h+000s3bi3}{bg4406}【Baigetsu】{r}Going out into town, the man changed{r}his name and look,{w}{c}【Baigetsu】{r}and swore to live as a different{r}person.{w}{c}",
+   "tl": "Going out into town, the man changed his name and look, / and swore to live as a different person."
   },
   {
    "id": "SC_S/93/73/28",
    "jp": "【梅月】{r}平凡に過ぎていく時、{r}同じ様に繰り返される日々。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Time passing by uneventfully, the{r}same days repeating over and over.{w}{c}",
+   "tl": "Time passing by uneventfully, / the same days repeating over and over."
   },
   {
    "id": "SC_S/93/73/29",
    "jp": "【梅月】{r}その{l}微睡{(}まどろ{)}みの中で、{r}男は、ひとりの少女に出遭った。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}In the midst of that drowsy slumber,{r}the man came upon a girl.{w}{c}",
+   "tl": "In the midst of that drowsy slumber, / the man came upon a girl."
   },
   {
    "id": "SC_S/93/73/30",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch00902}【梅月】{r}その少女は、{l}眩{(}まばゆ{)}いばかりの光を{r}放ちながら、{l}逞{(}たくま{)}しく生きていた。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch00902}【Baigetsu】{r}That girl was living strong,{r}shining with a dazzling light.{w}{c}",
+   "tl": "That girl was living strong, / shining with a dazzling light."
   },
   {
    "id": "SC_S/93/73/31",
    "jp": "【梅月】{r}貧しく、決して、{r}楽ではない生活だったが、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Her life was poor,{r}and never an easy one,{w}{c}",
+   "tl": "Her life was poor, / and never an easy one,"
   },
   {
    "id": "SC_S/93/73/32",
    "jp": "【梅月】{r}その少女は溢れんばかりの{r}仲間と希望を持っていた。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}but that girl had friends and hope{r}in overflowing measure.{w}{c}",
+   "tl": "but that girl had friends and hope / in overflowing measure."
   },
   {
    "id": "SC_S/93/73/33",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【梅月】{r}男は気付いた。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Baigetsu】{r}The man realized.{w}{c}",
+   "tl": "The man realized."
   },
   {
    "id": "SC_S/93/73/34",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}{w60}【梅月】{r}自分が、何も持っていない事に。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo5}{w60}【Baigetsu】{r}That he himself had nothing.{w}{c}",
+   "tl": "That he himself had nothing."
   },
   {
    "id": "SC_S/93/73/35",
    "jp": "【梅月】{r}自分には、護るべきものが{r}何もない事に―――。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}That he had nothing{r}he needed to protect—{w}{c}",
+   "tl": "That he had nothing / he needed to protect—"
   },
   {
    "id": "SC_S/93/73/36",
    "jp": "{w60}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w20}【京梧】{r}それじゃあ・・・、{w}{c}",
-   "en": ""
+   "en": "{w60}{ef06is}{ef10x+000y+000w+000h+000s3bi3}{bg4248}{w20}【Kyogo】{r}So then...{w}{c}",
+   "tl": "So then..."
   },
   {
    "id": "SC_S/93/73/37",
    "jp": "【京梧】{r}あんたが{r}百合ちゃんのいってた―――。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're the one{r}Yuri-chan talked about—{w}{c}",
+   "tl": "You're the one / Yuri-chan talked about—"
   },
   {
    "id": "SC_S/93/73/38",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}僕の本当の名は、{r}秋月　{l}真琴{(}まこと{)}というんだ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}My true name{r}is Makoto Akizuki...{w}{c}",
+   "tl": "My true name / is Makoto Akizuki..."
   },
   {
    "id": "SC_S/93/73/39",
    "jp": "【梅月】{r}真琴というのは、{r}{l}真{(}まこと{)}―――つまり、{l}偽{(}いつわ{)}りなき事。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}The name Makoto means truth—that is,{r}without falsehood.{w}{c}",
+   "tl": "The name Makoto / means truth—that is, without falsehood."
   },
   {
    "id": "SC_S/93/73/40",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}人の目は{l}欺{(}あざむ{)}けても、{r}天の意思までは―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}Though I could deceive the eyes of{r}men, the will of Heaven—{w}{c}",
+   "tl": "Though I could deceive the eyes of men, / the will of Heaven—"
   },
   {
    "id": "SC_S/93/73/41",
    "jp": "【梅月】{r}《{l}宿星{(}しゅくせい{)}》という名の星までは{r}{l}欺{(}あざむ{)}く事はできなかったようだ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}It seems I could not deceive the{r}star that is called a destiny star.{w}{c}",
+   "tl": "It seems I could not deceive the star / that is called a destiny star."
   },
   {
    "id": "SC_S/93/73/42",
@@ -2566,32 +2926,38 @@
   {
    "id": "SC_S/93/73/43",
    "jp": "【梅月】{r}これも、我が宿命か・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Is this, too, my destiny...{w}{c}",
+   "tl": "Is this, too, my destiny..."
   },
   {
    "id": "SC_S/93/73/44",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}・・・星だの宿命だの七面倒臭ェ事{r}ばっかりいってんじゃねェよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}...Quit goin' on about stars and{r}destiny{w}{c}【Kyogo】{r}and all that complicated crap.{w}{c}",
+   "tl": "...Quit goin' on about stars and destiny / and all that complicated crap."
   },
   {
    "id": "SC_S/93/73/45",
    "jp": "【梅月】{r}・・・・・・？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}......?{w}{c}",
+   "tl": "......?"
   },
   {
    "id": "SC_S/93/73/46",
    "jp": "【京梧】{r}人は手前の足で、手前の決めたように{r}歩いて行きゃあいいんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}People oughta just walk on their own{r}two feet,{w}{c}【Kyogo】{r}the way they decided for themselves.{w}{c}",
+   "tl": "People oughta just walk on their own two feet, / the way they decided for themselves."
   },
   {
    "id": "SC_S/93/73/47",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そうすりゃ、{r}たとえ、どこで野垂れ死のうが、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Do that, and even if ya end up dyin'{r}in a ditch somewhere,{w}{c}",
+   "tl": "Do that, / and even if ya end up dyin' in a ditch somewhere,"
   },
   {
    "id": "SC_S/93/73/48",
    "jp": "【京梧】{r}少なくとも、それが手前の選んだ{r}道だったと納得できるってもんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}at least you can be satisfied it was{r}the road you chose for yourself.{w}{c}",
+   "tl": "at least you can be satisfied it was / the road you chose for yourself."
   },
   {
    "id": "SC_S/93/73/49",
@@ -2613,17 +2979,20 @@
   {
    "id": "SC_S/93/74/1",
    "jp": "【京梧】{r}途中で野垂れ死ぬか、{r}生きて何かを成し遂げるか―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Whether I die in a ditch along the{r}way,{w}{c}【Kyogo】{r}or live and make somethin' of it—{w}{c}",
+   "tl": "Whether I die in a ditch along the way, / or live and make somethin' of it—"
   },
   {
    "id": "SC_S/93/74/2",
    "jp": "【京梧】{r}俺の人生は俺のもんだ。例え神や仏に{r}だって、勝手に変えさせやしねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}my life is mine. Not even gods or{r}Buddhas{w}{c}【Kyogo】{r}get to change it as they please.{w}{c}",
+   "tl": "my life is mine. Not even gods or Buddhas / get to change it as they please."
   },
   {
    "id": "SC_S/93/74/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}―――なァんてなッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}—Or somethin' like that.{w}{c}",
+   "tl": "—Or somethin' like that."
   },
   {
    "id": "SC_S/93/74/4",
@@ -2633,17 +3002,20 @@
   {
    "id": "SC_S/93/75/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}{xa30005}【京梧】{r}へへへ・・・お前なら、{r}そういうとおもってたぜ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00102}{xa30005}【Kyogo】{r}Heh heh... I figured you'd{r}say somethin' like that.{w}{c}",
+   "tl": "Heh heh... I figured you'd / say somethin' like that."
   },
   {
    "id": "SC_S/93/75/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}俺たちの人生は俺たち自身が{r}選び取る道の事だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Our lives are the roads{r}we choose for ourselves.{w}{c}",
+   "tl": "Our lives are the roads / we choose for ourselves."
   },
   {
    "id": "SC_S/93/75/2",
    "jp": "【京梧】{r}んな適当にこじつけられて{r}たまるかってんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Like hell I'm lettin' 'em be{r}twisted around any old way.{w}{c}",
+   "tl": "Like hell I'm lettin' 'em be / twisted around any old way."
   },
   {
    "id": "SC_S/93/75/3",
@@ -2653,12 +3025,14 @@
   {
    "id": "SC_S/93/76/0",
    "jp": "【京梧】{r}あァ。{r}俺たちの人生は―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah.{r}Our lives—{w}{c}",
+   "tl": "Yeah. / Our lives—"
   },
   {
    "id": "SC_S/93/76/1",
    "jp": "【京梧】{r}俺たち自身が{r}決めるもんだからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}are somethin' we{r}decide for ourselves.{w}{c}",
+   "tl": "are somethin' we / decide for ourselves."
   },
   {
    "id": "SC_S/93/76/2",
@@ -2668,17 +3042,20 @@
   {
    "id": "SC_S/93/77/0",
    "jp": "【京梧】{r}あァ。{r}その通りだぜッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah.{r}That's exactly right.{w}{c}",
+   "tl": "Yeah. / That's exactly right."
   },
   {
    "id": "SC_S/93/77/1",
    "jp": "【京梧】{r}俺たちの人生は俺たち自身が{r}選び取る道の事だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Our lives are the roads{r}we choose for ourselves.{w}{c}",
+   "tl": "Our lives are the roads / we choose for ourselves."
   },
   {
    "id": "SC_S/93/77/2",
    "jp": "【京梧】{r}んな適当にこじつけられて{r}たまるかってんだよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Like hell I'm lettin' 'em be{r}twisted around any old way, right?{w}{c}",
+   "tl": "Like hell I'm lettin' 'em be / twisted around any old way, right?"
   },
   {
    "id": "SC_S/93/77/3",
@@ -2688,12 +3065,14 @@
   {
    "id": "SC_S/93/78/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}あァ？お前までそんな事{r}信じるってのかよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Huh? You're gonna buy into{r}that stuff too?{w}{c}",
+   "tl": "Huh? You're gonna buy into / that stuff too?"
   },
   {
    "id": "SC_S/93/78/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}・・・ちェッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}...Tch.{w}{c}",
+   "tl": "...Tch."
   },
   {
    "id": "SC_S/93/78/2",
@@ -2703,12 +3082,14 @@
   {
    "id": "SC_S/93/79/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}あァ？お前までそんな事{r}信じるってのかよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Huh? You're gonna buy into{r}that stuff too?{w}{c}",
+   "tl": "Huh? You're gonna buy into / that stuff too?"
   },
   {
    "id": "SC_S/93/79/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}・・・ちェッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}...Tch.{w}{c}",
+   "tl": "...Tch."
   },
   {
    "id": "SC_S/93/79/2",
@@ -2718,7 +3099,8 @@
   {
    "id": "SC_S/93/80/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}そうかい。{r}んじゃ、勝手にしなッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Is that so.{r}Then suit yourself.{w}{c}",
+   "tl": "Is that so. / Then suit yourself."
   },
   {
    "id": "SC_S/93/80/1",
@@ -2728,7 +3110,8 @@
   {
    "id": "SC_S/93/81/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}馬鹿、お前はいちいち{r}深く考えすぎなんだよ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Idiot, you overthink{r}every little thing!!{w}{c}",
+   "tl": "Idiot, you overthink / every little thing!!"
   },
   {
    "id": "SC_S/93/81/1",
@@ -2738,7 +3121,8 @@
   {
    "id": "SC_S/93/82/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}そうかい。{r}んじゃ、勝手にしなッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Is that so.{r}Then suit yourself.{w}{c}",
+   "tl": "Is that so. / Then suit yourself."
   },
   {
    "id": "SC_S/93/82/1",
@@ -2748,22 +3132,26 @@
   {
    "id": "SC_S/93/83/0",
    "jp": "{xa30159}【梅月】{r}ふッ・・・、{r}あはははははッ。{w}{c}",
-   "en": ""
+   "en": "{xa30159}【Baigetsu】{r}Heh...{r}Ah ha ha ha ha ha.{w}{c}",
+   "tl": "Heh... / Ah ha ha ha ha ha."
   },
   {
    "id": "SC_S/93/83/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}なッ、何だよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Wh-What's so funny?{w}{c}",
+   "tl": "Wh-What's so funny?"
   },
   {
    "id": "SC_S/93/83/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}いや・・・、視えるものだけが{r}全てではない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}No... what can be seen{r}is not everything.{w}{c}",
+   "tl": "No... what can be seen / is not everything."
   },
   {
    "id": "SC_S/93/83/3",
    "jp": "【梅月】{r}父に、幼い頃、聞かされた話を{r}想い出してね。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I just remembered a story my father{r}told me when I was small.{w}{c}",
+   "tl": "I just remembered a story my father / told me when I was small."
   },
   {
    "id": "SC_S/93/83/4",
@@ -2774,17 +3162,20 @@
   {
    "id": "SC_S/93/83/5",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef14x+000y+000w+000h+000s3ci3}{bg6101}{w10}{ed}{mo3}{esc209}【梅月】{r}僕のこの《力》は、その人間に宿る{r}星の行方を視る事ができる―――。{w100}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef14x+000y+000w+000h+000s3ci3}{bg6101}{w10}{ed}{mo3}{esc209}【Baigetsu】{r}This power of mine can see the{r}course{w}{c}【Baigetsu】{r}of the star that dwells in a person—{w100}{c}",
+   "tl": "This power of mine can see the course / of the star that dwells in a person—"
   },
   {
    "id": "SC_S/93/83/6",
    "jp": "【梅月】{r}それは、日の昇り沈み、月の満ち欠けを{r}視るのに似ている。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}It is like watching the sun rise and{r}set, and the moon wax and wane.{w100}{c}",
+   "tl": "It is like watching the sun rise and set, / and the moon wax and wane."
   },
   {
    "id": "SC_S/93/83/7",
    "jp": "【梅月】{r}だから、雨が降れば煙り、棚引く雲に{r}覆われれば、容易く視えなくなる。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}So when rain falls it grows hazy,{r}and once trailing{w}{c}【Baigetsu】{r}clouds cover it, it is easily lost{r}from sight.{w100}{c}",
+   "tl": "So when rain falls it grows hazy, and once trailing / clouds cover it, it is easily lost from sight."
   },
   {
    "id": "SC_S/93/83/8",
@@ -2795,37 +3186,44 @@
   {
    "id": "SC_S/93/83/9",
    "jp": "【梅月】{r}人の運命というものも、{r}常に変化がない訳ではない。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}A person's fate, too, is not{r}something that never changes.{w100}{c}",
+   "tl": "A person's fate, too, is not something / that never changes."
   },
   {
    "id": "SC_S/93/83/10",
    "jp": "【梅月】{r}君たちのいう様に、運命というものは、{r}常に変わり続けるものだ。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Just as you say, fate is something{r}that keeps on changing.{w100}{c}",
+   "tl": "Just as you say, fate is something / that keeps on changing."
   },
   {
    "id": "SC_S/93/83/11",
    "jp": "【梅月】{r}何を{l}以{(}も{)}って、その人間の未来を決めるか{r}―――それは、誰にも判らないだろう。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}What decides a person's future—{r}no one can know that, I think.{w100}{c}",
+   "tl": "What decides a person's future— / no one can know that, I think."
   },
   {
    "id": "SC_S/93/83/12",
    "jp": "【梅月】{r}・・・あの少女と君たちが、{r}それを、僕に教えてくれた。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}...That girl and all of you{r}taught me that.{w100}{c}",
+   "tl": "...That girl and all of you / taught me that."
   },
   {
    "id": "SC_S/93/83/13",
    "jp": "【梅月】{r}僕の星がどこへ向かうのか、{r}それは判らない。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Where my star is headed,{r}I do not know.{w100}{c}",
+   "tl": "Where my star is headed, / I do not know."
   },
   {
    "id": "SC_S/93/83/14",
    "jp": "【梅月】{r}だが、今は、ただその流れに{r}身を任せるのもいいだろう。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}But for now, it may be good to{r}simply give myself over to its flow.{w100}{c}",
+   "tl": "But for now, it may be good to simply / give myself over to its flow."
   },
   {
    "id": "SC_S/93/83/15",
    "jp": "【梅月】{r}それもまた―――風流というものだ。{w100}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}That, too—is what one calls true{r}elegance.{w100}{c}",
+   "tl": "That, too—is what one calls true elegance."
   },
   {
    "id": "SC_S/93/83/16",
@@ -2835,13 +3233,15 @@
   {
    "id": "SC_S/93/84/0",
    "jp": "{sbr3}{se211}{fz}{sbi3}{bk3}{ef10x+000y+000w+000h+000s3bi5}{bg4009}{w30}{fi}龍泉寺―――夜九ツ刻{focw60}{xa30519}【時諏佐】{r}おや、{pr34}かい？{w}{c}",
-   "en": "{sbr3}{se211}{fz}{sbi3}{bk3}{ef10x+000y+000w+000h+000s3bi5}{bg4009}{w30}{fi}Ryusenji Temple—Midnight{focw60}{xa30519}【時諏佐】{r}おや、{pr34}かい？{w}{c}",
-   "tl_cap": "Ryusenji Temple—Midnight"
+   "en": "{sbr3}{se211}{fz}{sbi3}{bk3}{ef10x+000y+000w+000h+000s3bi5}{bg4009}{w30}{fi}Ryusenji Temple—Midnight{focw60}{xa30519}【Tokisuza】{r}Oh, is that you, {pr34}?{w}{c}",
+   "tl_cap": "Ryusenji Temple—Midnight",
+   "tl": "Oh, is that you, {pr34}?"
   },
   {
    "id": "SC_S/93/84/1",
    "jp": "【時諏佐】{r}どうした？{r}眠れないのかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}What's wrong?{r}Can't sleep?{w}{c}",
+   "tl": "What's wrong? / Can't sleep?"
   },
   {
    "id": "SC_S/93/84/2",
@@ -2852,12 +3252,14 @@
   {
    "id": "SC_S/93/84/3",
    "jp": "【時諏佐】{r}あァ―――。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Ahh—{w}{c}",
+   "tl": "Ahh—"
   },
   {
    "id": "SC_S/93/84/4",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbo3}{bk3}{ef06is}{ef01x+000y+000w+000h+000s3bi3}{bg4417}{w20}【時諏佐】{r}こんなところにも{r}蛍がきていたとはね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{sbo3}{bk3}{ef06is}{ef01x+000y+000w+000h+000s3bi3}{bg4417}{w20}【Tokisuza】{r}To think the fireflies{r}came all the way here...{w}{c}",
+   "tl": "To think the fireflies / came all the way here..."
   },
   {
    "id": "SC_S/93/84/5",
@@ -2868,12 +3270,14 @@
   {
    "id": "SC_S/93/84/6",
    "jp": "{mi0}{mu46}{ef14x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}{pr34}。蛍ってのはどうして{r}こんなに綺麗なのか・・・、{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu46}{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}{pr34}. Have you ever thought{r}about why fireflies...{w}{c}",
+   "tl": "{pr34}. Have you ever thought / about why fireflies..."
   },
   {
    "id": "SC_S/93/84/7",
    "jp": "【時諏佐】{r}考えてみた事はあるかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}are so beautiful?{w}{c}",
+   "tl": "are so beautiful?"
   },
   {
    "id": "SC_S/93/84/8",
@@ -2883,12 +3287,14 @@
   {
    "id": "SC_S/93/85/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【時諏佐】{r}あはははは。{r}一丁前にあたしを口説こうってのかい？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【Tokisuza】{r}Ah ha ha ha ha. Trying to sweet-talk{r}me like a grown man, are you?{w}{c}",
+   "tl": "Ah ha ha ha ha. / Trying to sweet-talk me like a grown man, are you?"
   },
   {
    "id": "SC_S/93/85/1",
    "jp": "【時諏佐】{r}まったく、{r}どこまでも能天気な子だねえ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Honestly,{r}what a happy-go-lucky child you are.{w}{c}",
+   "tl": "Honestly, / what a happy-go-lucky child you are."
   },
   {
    "id": "SC_S/93/85/2",
@@ -2920,12 +3326,14 @@
   {
    "id": "SC_S/93/88/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}おや、そんなに蛍が好きかい？{r}そうさね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}Oh, you like fireflies that much?{r}Well...{w}{c}",
+   "tl": "Oh, you like fireflies that much? / Well..."
   },
   {
    "id": "SC_S/93/88/1",
    "jp": "【時諏佐】{r}あたしも・・・、{r}嫌いじゃあないさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I don't...{r}dislike them either.{w}{c}",
+   "tl": "I don't... / dislike them either."
   },
   {
    "id": "SC_S/93/88/2",
@@ -2946,12 +3354,14 @@
   {
    "id": "SC_S/93/90/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【時諏佐】{r}ははは、{r}気にしなくていいんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【Tokisuza】{r}Ha ha ha,{r}you don't need to worry about it.{w}{c}",
+   "tl": "Ha ha ha, / you don't need to worry about it."
   },
   {
    "id": "SC_S/93/90/1",
    "jp": "【時諏佐】{r}そんな事、考えなくたって{r}別に恥ずかしい事でも何でもない。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Not having thought about such a{r}thing is nothing to be ashamed of.{w}{c}",
+   "tl": "Not having thought about such a thing / is nothing to be ashamed of."
   },
   {
    "id": "SC_S/93/90/2",
@@ -2972,12 +3382,14 @@
   {
    "id": "SC_S/93/92/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【時諏佐】{r}ははは、{r}無理しなくていいんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【Tokisuza】{r}Ha ha ha,{r}you don't need to force it.{w}{c}",
+   "tl": "Ha ha ha, / you don't need to force it."
   },
   {
    "id": "SC_S/93/92/1",
    "jp": "【時諏佐】{r}そんな事、考えなくたって{r}別に恥ずかしい事でも何でもない。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Not having thought about such a{r}thing is nothing to be ashamed of.{w}{c}",
+   "tl": "Not having thought about such a thing / is nothing to be ashamed of."
   },
   {
    "id": "SC_S/93/92/2",
@@ -3004,27 +3416,32 @@
   {
    "id": "SC_S/93/94/1",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fq}{ef10x+000y+000w+000h+000s3bi3}{bg4497}{ed}{mo3}{esc209}【時諏佐】{r}蛍ってのはね、{r}死ぬまでのほんの数日の間だけ、{w100}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fq}{ef10x+000y+000w+000h+000s3bi3}{bg4497}{ed}{mo3}{esc209}【Tokisuza】{r}Fireflies, you know, only for the{r}few short days before they die,{w100}{c}",
+   "tl": "Fireflies, you know, only for the / few short days before they die,"
   },
   {
    "id": "SC_S/93/94/2",
    "jp": "【時諏佐】{r}こうして空を舞い、{r}光を放つ事ができる・・・。{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}can dance through the sky like this{r}and give off light...{w100}{c}",
+   "tl": "can dance through the sky like this / and give off light..."
   },
   {
    "id": "SC_S/93/94/3",
    "jp": "【時諏佐】{r}ほんのわずかの間―――、{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}For just the briefest while—{w100}{c}",
+   "tl": "For just the briefest while—"
   },
   {
    "id": "SC_S/93/94/4",
    "jp": "【時諏佐】{r}力尽きて地に落ちる、{r}その最後の瞬間まで―――、{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}right until that last moment,{r}when they're spent and fall to the{w}{c}【Tokisuza】{r}ground—{w100}{c}",
+   "tl": "right until that last moment, / when they're spent and fall to the ground—"
   },
   {
    "id": "SC_S/93/94/5",
    "jp": "【時諏佐】{r}命を燃やしつづけるからこそ、{r}蛍の輝きは美しいのさ。{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}it's because they keep burning their{r}lives{w}{c}【Tokisuza】{r}that a firefly's glow is so{r}beautiful.{w100}{c}",
+   "tl": "it's because they keep burning their lives / that a firefly's glow is so beautiful."
   },
   {
    "id": "SC_S/93/94/6",
@@ -3035,27 +3452,32 @@
   {
    "id": "SC_S/93/94/7",
    "jp": "【時諏佐】{r}あんたたちはこれから、{r}どんな風に生きていくんだろうね。{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I wonder how you all{r}will live from here on.{w100}{c}",
+   "tl": "I wonder how you all / will live from here on."
   },
   {
    "id": "SC_S/93/94/8",
    "jp": "【時諏佐】{r}この動乱の時代の中で、{r}命を燃やし尽くす事ができるかい？{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}In this age of upheaval, can you{r}burn your lives to the very end?{w100}{c}",
+   "tl": "In this age of upheaval, / can you burn your lives to the very end?"
   },
   {
    "id": "SC_S/93/94/9",
    "jp": "【時諏佐】{r}この世の{l}陰{(}やみ{)}を明るく照らす{r}光になる事ができるかい？{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Can you become a light that brightly{r}shines on the shadows of this world?{w100}{c}",
+   "tl": "Can you become a light that brightly / shines on the shadows of this world?"
   },
   {
    "id": "SC_S/93/94/10",
    "jp": "【時諏佐】{r}あの蛍のように・・・。{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Just like those fireflies...{w100}{c}",
+   "tl": "Just like those fireflies..."
   },
   {
    "id": "SC_S/93/94/11",
    "jp": "【時諏佐】{r}ねえ、{pr34}―――。{w100}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Say, {pr34}—{w100}{c}",
+   "tl": "Say, {pr34}—"
   },
   {
    "id": "SC_S/93/94/12",
