@@ -2,11 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session am: b172-b179 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163 done, 171 started). Progress:
-  `python -X utf8 tools/batches.py progress` (~35.8k / 109.9k units, 0 problems).
-- **Next (session an):** b180, b181, b182 are split (rest of SC_S/171, already in work/tl/), translate them, then
-  `split --only SC_S/172/`, 173, 181 ... (there is no SC_S/124/134/144/154; `ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session an: b180-b190 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181 done). Progress:
+  `python -X utf8 tools/batches.py progress` (~37.7k / 109.9k units, 0 problems).
+- **Next (session ao):** nothing split is left: `split --only SC_S/182/`, then 183, 191 ... (there is no
+  SC_S/124/134/144/154/174/184; `ls script/scenes/SC_S`).
+  Session an story (Kido route): SC_S/171 end: freak-show peep ("It's a fish!!"), Kazamatsuri thrashes the Samurai in a
+  Flashy Haori; Kikyo + hero in Yoshiwara, Teahouse—Tomoeya (Teahouse Proprietor), Oiran Orin (Orin calls Kikyo
+  "Kikyo-nee-san" / "Nee-san", precedent "Orin-nee-san"), Oyo's consumption cough, the One-Armed Man = Bansai Miroku
+  (mask carver). SC_S/172: Kazamatsuri robs the samurai (father = "high shogunate official"), meets Miroku; Mikuriya in
+  Yoshiwara; Kozunu's report (Sensoji vs Kan'eiji demon gate, "ki-honing" for 練氣); Oyo dies at Hagiwaraya (Head
+  Clerk, Woman's Scream); Miroku's chisel. SC_S/173: Kikyo's shamisen and Miroku's masks kill the samurai; Miroku joins.
+  SC_S/181: Kozunu's fox talk (Abe no Seimei), Kudo's feng shui lecture (Five-Colored Fudo, Godai, meridians/ki
+  channels/dragon veins, Four Gods Accord: Hirakawa, Edo Bay, Tokaido, Kojimachi Heights), Ran'o's 天海/天戒 pun ("raised
+  by one Tenkai, shall fall by another Tenkai"); Kudo at Oji (Antique Shop Owner, the smith's Boy/Girl swindled by fake
+  officials, crucifixion at Kozukappara in three days), Oji Inari (Shozoku Enoki), Ansei Purge / Sakuradamon Incident;
+  Kodenmacho jailhouse, Sakaki ("old man"); Suzuri (Slender Girl, "{pm}-dono") with Kikyo's fortune-telling. Captions:
+  "Behind Sensoji—6 p.m.", "Yoshiwara—8 p.m./6 p.m.", "Yoshiwara—Next Day, Dusk" (24 max), "Kozunu Manor—Midnight/
+  8 a.m.", "Hagiwaraya—8 p.m.", "Behind the Manor—5 a.m.", "Yushima Tenjin—1 p.m.", "Oji—4 p.m.", "Oji Inari
+  Shrine—6 p.m.", "Kozukappara Grounds" (check demands the term; time dropped), "Kodenmacho—8 p.m.".
   Session am: `tools/tlview.py` used to drop 《..》 after a kanji as furigana even when it was emphasis
   (先頃《大蛇屋敷》); now strips kana-only readings. Swept all batches: SC_S/71/308/10 had lost "Foot-Washing
   Mansion" (fixed in script). Story SC_S/162-163: Sendai Canal thugs flee; Serpent Mansion (大蛇屋敷, glossary)
