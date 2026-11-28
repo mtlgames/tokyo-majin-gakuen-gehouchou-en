@@ -557,4 +557,6 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 黄金の髪の青年 | Golden-Haired Young Man |
 | 異国の紳士 | Foreign Gentleman |
 | ほのかの声 | Honoka's Voice |
+| 長屋の子供 | Row House Child |
+| 長屋のおばさん | Row House Woman |
 
