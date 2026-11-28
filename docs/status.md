@@ -2,14 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ah: b106-b115 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93 done, SC_S/101 through b115). Progress: `python -X utf8 tools/batches.py progress` (~445k / 1.63M
-  JP chars, 0 problems).
+- **Phase:** 6. Translate in progress (session ai: b116-b123 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104 done, SC_S/111 through b123). Progress: `python -X utf8 tools/batches.py progress`
+  (25.9k / 109.9k units, 0 problems).
   Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ai):** translate b116 (already split, last of SC_S/101: Vlad's mansion, group route), then
-  `split --only SC_S/102/`, 103, 111 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
-  slash does not take 311). Episode 10 (SC_S/101) story: Honoka (ほのか, orphan Christian girl, polite, "Vlad-sama";
+- **Next (session aj):** translate b124-b129 (already split, rest of SC_S/111), then `split --only SC_S/112/`, 113,
+  114, 121 ... (numeric order; `--only SC_S/31/` with the slash does not take 311). Episode 11 (SC_S/111) story so
+  far: oni-masked Kido men abduct Oshichi the medium (市子, azusa bow) at Yotsuya-mitsuke; Tokisuza thanks the hero
+  (half a year at Ryusenji), tells her dream of a school for all ranks (name kept secret), sends the group to Konno
+  Hachiman Shrine (Hanezawa Village, south of Naito-Shinjuku on the Shibukawa); priest Kongo (big, 60, 儂/お主,
+  "Gwa ha ha", calls Tokisuza "little Miss Yuri") lectures on feng shui (dragon veins, dragon point, Four Gods
+  Accord, Tenkai's Edo barrier = a sealed jar breakable from inside); Kido Clan targets = grudge-heavy places; their
+  next aim may be calling up (口寄せ) Tenkai's spirit; "look into the history of the Kido". Kyogo wants dumplings;
+  caption "Mountain Path—Noon". Episode 10 ending (SC_S/102-104): the maids crumble (not true Midian 夜魔族); Homura
+  (Kido Clan, plate Man with an Artificial Arm 義手の男) and Vlad's "Vessel" ritual; Honoka's holy flame; Ran'o (Bird-
+  Masked Man, Muffled Man's Voice) recalls Homura on the young lord's (若) orders; Honoka leaves alone. SC_S/104 =
+  Sengakuji aftermath: Misato heals Ran'o (mask breaks), Mibu's question on Tokugawa justice, Mikuriya thanks,
+  Mifuyu Hinokami jokes and stays; the Oni Corps (鬼兵隊) trial, Eerie Voice + Grave Voice ("all five Orbs have
+  fallen", "fools opening the Heavenly Rock Cave"). Episode 10 (SC_S/101) story: Honoka (ほのか, orphan Christian girl, polite, "Vlad-sama";
   dreams of flames; became Christian after a man in black gave her his coat with a Bible and died in the rain) lives
   in Vlad's Mansion in Omori ("Big Forest" pun, past Shinagawa); there she is called Michael. Vlad (ヴラド様 ->
   Vlad-sama, check enforces) = Foreign Gentleman plate; maids Samael (polite, ですわ) and Kemuel (cutesy stretched
@@ -113,7 +124,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b115 (no reviewer run in sessions x-af): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b123 (no reviewer run in sessions x-ai): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is

@@ -205,6 +205,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 龍穴 | dragon point | | where dragon veins gather (Kongo, SC_S/111) | |
 | 市子 | medium | | 市子のお七 -> Oshichi the medium; 口寄せ -> call up (the dead); 梓弓 -> azusa bow | |
 | 家光 | Iemitsu | | Lord Iemitsu, 3rd shogun; mother 春日局 -> Lady Kasuga | |
+| 卑弥呼 | Himiko | | of Yamatai (邪馬台国); her 鬼道 -> the Kido; 外法箱 -> gehou box; 『皇都午睡』 -> "Koto Gosui" (SC_S/111) | |
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
