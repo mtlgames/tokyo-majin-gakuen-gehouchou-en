@@ -819,4 +819,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 半妖の狐 | Half-Yokai Fox |
 | 紅い髪の少年 | Red-Haired Boy |
 | 九桐少年の声 | Young Kudo's Voice |
+| {l}比良坂{(}ひらさか{)} | Hirasaka |
+| {l}威丈高{(}いたけだか{)}な声 | Overbearing Voice |
+| 馬上の侍 | Mounted Samurai |
 
