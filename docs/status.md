@@ -17,8 +17,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   check.py now runs `batches.py --selftest` + `check` (all shipped English). `insert.py --no-en` (tests).
 - **Pilot evidence (work/qa/p6/s11, s11b):** English pages, plates `【..】` (drawn as [..]), vertical caption and a
   continuation page all draw in s11; a 3rd body line is NOT shown (`z3line.png`): LINES=2 is the budget.
-- **Batches so far:** b001 merged (SC_S/11 segs 0-51: prologue, Misato at the teahouse). b002-b004 split (rest of
-  SC_S/11), not translated. Split later stretches lazily (`split --only SC_S/12/` ...) so speaker columns and term
+- **Batches so far:** b001-b002 merged (SC_S/11 segs 0-100: prologue, Misato and Kyogo at the teahouse, the
+  ronin). b003-b004 split (rest of SC_S/11), not translated (`work/tl/` is gitignored: if it is gone, `split` just
+  re-numbers from what script/ still lacks). Split later stretches lazily (`split --only SC_S/12/` ...) so speaker columns and term
   files use the merged glossary.
 - **Phase 6 still to do:** translate every batch (SC_S, SC_Y, SC_I, then data groups; data `en` keeps leading ASCII
   record bytes automatically via `junk`); `docs/synopsis.md` (not written: build it from the script as episodes get

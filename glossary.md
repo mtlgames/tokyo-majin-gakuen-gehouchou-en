@@ -210,4 +210,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 茶屋の娘 | Teahouse Girl |
 | 客の声 | Customer's Voice |
 | 茶屋の娘の声 | Teahouse Girl's Voice |
+| 浪人・壱 | Ronin 1 |
+| 浪人・弐 | Ronin 2 |
+| 店の親父の声 | Shop Owner's Voice |
+| 若い男の声 | Young Man's Voice |
+| 若い剣士 | Young Swordsman |
+| 他の客 | Other Customers |
+| 浪人・参 | Ronin 3 |
+| 浪人たち | Ronin |
 
