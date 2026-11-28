@@ -29,8 +29,10 @@ def main():
     ap.add_argument("--mash", default="r1")
     ap.add_argument("--land", type=int, help="frame of the first shot (default by kind)")
     ap.add_argument("--mash-every", type=int, help="press --mash this often (default --every)")
+    ap.add_argument("--scenes", type=Path, default=SCENES, help="another scene list (probes)")
     a = ap.parse_args()
-    entry = next(line.split() for line in SCENES.read_text(encoding="utf-8").splitlines()
+    scenes = a.scenes
+    entry = next(line.split() for line in scenes.read_text(encoding="utf-8").splitlines()
                  if line.split()[:1] == [a.name])
     kind, args = entry[1], entry[2:]
     opt = dict(x.split("=", 1) for x in args if "=" in x and not x.startswith("0x"))
@@ -40,7 +42,7 @@ def main():
     shots = [land + k * a.every for k in range(a.pages)]
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), str(cue), "--out", str(out),
            "--script", str(ROOT / "tools/lua/redux_getlocl.lua"), "--script", str(ROOT / "tools/debug/warp.lua"),
-           "--var", f"SCENE='{a.name}'", "--var", f"SCENES=[[{SCENES.resolve().as_posix()}]]",
+           "--var", f"SCENE='{a.name}'", "--var", f"SCENES=[[{scenes.resolve().as_posix()}]]",
            "--frames", str(shots[-1]), "--shots", ",".join(map(str, shots)), "--sheet"]
     if a.mash:
         cmd += ["--mash", str(a.mash_every or a.every), "--mash-key", a.mash]

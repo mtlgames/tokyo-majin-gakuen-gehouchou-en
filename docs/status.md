@@ -2,10 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 33 problems
-  (scroll/scene_list out as dead copies, D12; item.25 gone after the dakuten fix); torture line done. Last build:
-  2026-11-28 session k `build.py --marker --fill` (disc 1 built after the dakuten re-extract; tags current),
-  b000 / reijou / shikigami states regenerated on the previous build (only shop/comp ids differ).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 25 problems
+  (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
+  2026-11-28 session k `build.py --marker --fill` (tags current); session l regenerated sched* / eq_test / shop* /
+  shikigami / reijou / kawaraban / hub states on it (reijou_battle FAILED regen this time: timing, rerun alone).
+- **Session 2026-11-28 l:**
+  - **D13 dead files:** Y_HEN, COMPOSE, EQUIP, SHOP_OT (DATY/SHOP), both E_ALL.MTP, WIN_WORD, both Y_WAZA: no code
+    names them, `trace_loads.lua` never reads them (runs `work/qa/tl/<entry>/log.txt`, script `work/tl_run.sh
+    ENTRY`). Out of the gate (`groups.py` DEAD_FILES); stale boxes.tsv rows removed. EQUIP2.MFP is in the HENSEI
+    (battle formation) path table (EXE 0x800E3644..64): skill.6/.28/.misc EQUIP2 strings draw on the 編成 screen.
+  - Shop options walked (`work/play/sp`): buy (measured groups), 3rd = slps_033.shop message, 4th = 交換 list
+    (item.14, ov_dtl `取り消し`, slps_033.shop `修羅之間`, `品物が足りません`); `大業物` rank label stays JP there: find
+    its source (graphics or another table). Skill screen square = skill detail (already measured).
+  - Poking the hub state byte (`hub=0x01..0x28`, `work/probe_hub.txt`) gives black screens except 0x10/0x11:
+    haiku (句詠み, OV_DTL@204) and notes need the real menu path, not a state poke.
+  - `shot.py --scenes FILE` (probe scene lists).
+  - item.28 still fails only on 18 shikigami readings (`だいいとくやしゃみょうおう`, 24-26 cells, SIKI.MTP / OMIT_SK /
+    HEN_DAT): furigana (D9: blank). Next: split all-kana 28-wide reading fields of those three files into their own
+    group (`item.ruby`) measured by the 式神羅写 furigana bar (re-shoot `docs/boxes/siki_record.png` on this build).
 - **Session 2026-11-28 k (play session `work/play/rk`):**
   - **Extractor:** separate dakuten 814A/814B (゛゜) count as text in `textscan._parts`: the `J`-prefixed readings
     are now `ひ゛ゃっこ` etc. (EQUIP, SHOP_OT, Y_HEN, COMP re-extracted; noise marks kept: NAME/OV_OP/SHOP/SIKI/SLPS
@@ -233,6 +247,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
+  000. Remaining 25 (session l): item.28 readings split (above); skill.6/.28/.misc (EQUIP2 = 編成 battle-prep
+     screen, reach via a story battle's prep grid) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path);
+     stat_scr / siki_scr / rei_enem.* / battle.6 / efcslg (battle: reijou_battle state, 4th plaque, enemy cursor);
+     comp.* (式神創成 with a recorded shikigami); plan_dat.* (寄り道設定 on 編成), quote.36 (WINNER.MTP, battle
+     win quote); item.misc (2 SIKI.MTP); advsys.*, ov_talk.exe, ov_disc.exe (lid).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the

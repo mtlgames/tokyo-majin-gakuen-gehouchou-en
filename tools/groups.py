@@ -39,6 +39,11 @@ PICKER = {"DATS/ADV/NAME.MFP": (0x34, 0x43BB)}
 # epilogue = EFCADV ending, lone `Ψ` stubs): marker tours drew the other file, never these. They stay Japanese.
 # shortcut: drops the whole groups, re-split if a live scroll page ever turns up
 DEAD = {"scroll", "scene_list"}
+# decision D13: data files no code names (no path string, plain or as a `\DATY\%s.MFP` stem, on any disc) and that
+# never loaded in trace_loads.lua runs of the hub, shop, equip, skill, 式神, 瓦版屋 and 霊場 screens. They stay Japanese.
+DEAD_FILES = {"DATY/FIVE_BG/WIN_WORD.MFP", "DATY/FONT/SKILL/Y_WAZA.MFP", "DATY/FONT/Y_WAZA.MFP", "DATY/SHOP/COMPOSE.MFP",
+              "DATY/SHOP/EQUIP.MFP", "DATY/SHOP/E_ALL.MTP", "DAT/ITEM/E_ALL.MTP", "DATY/SHOP/SHOP_OT.MFP",
+              "DATY/SHOP/Y_HEN.MFP"}
 
 
 def picker(i):
@@ -79,7 +84,8 @@ def rows():
                 if group in DEAD:
                     continue
                 out.append((e["id"] + (f"#{k}" if k else ""), group, jp, e["en"]))
-    data = [e for d in load_docs("data/*.json") for e in d["entries"] if e["kind"] != "noise" and not picker(e["id"])]
+    data = [e for d in load_docs("data/*.json") if not set(d["files"]) <= DEAD_FILES
+            for e in d["entries"] if e["kind"] != "noise" and not picker(e["id"])]
     width = Counter((family(e["id"]), e["max"]) for e in data if e["kind"] == "field")
     for e in data:
         fam = family(e["id"])
