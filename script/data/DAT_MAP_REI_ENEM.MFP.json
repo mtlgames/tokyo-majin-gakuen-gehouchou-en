@@ -4,12 +4,13 @@
  ],
  "entries": [
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1034",
+   "id": "DAT/MAP/REI_ENEM.MFP@1032",
    "path": "0",
-   "off": 4148,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 4146,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -43,12 +44,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1832",
    "path": "1",
-   "off": 6196,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 6194,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -82,12 +84,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@2034",
+   "id": "DAT/MAP/REI_ENEM.MFP@2032",
    "path": "2",
-   "off": 8244,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 8242,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -611,12 +614,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@9034",
+   "id": "DAT/MAP/REI_ENEM.MFP@9032",
    "path": "16",
-   "off": 36916,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 36914,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -670,12 +674,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@A034",
+   "id": "DAT/MAP/REI_ENEM.MFP@A032",
    "path": "17",
-   "off": 41012,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 41010,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -709,12 +714,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@A834",
+   "id": "DAT/MAP/REI_ENEM.MFP@A832",
    "path": "18",
-   "off": 43060,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 43058,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -748,12 +754,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@B034",
+   "id": "DAT/MAP/REI_ENEM.MFP@B032",
    "path": "19",
-   "off": 45108,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 45106,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1597,12 +1604,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@16034",
+   "id": "DAT/MAP/REI_ENEM.MFP@16032",
    "path": "40",
-   "off": 90164,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 90162,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1636,12 +1644,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@16834",
+   "id": "DAT/MAP/REI_ENEM.MFP@16832",
    "path": "41",
-   "off": 92212,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 92210,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1675,12 +1684,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@17034",
+   "id": "DAT/MAP/REI_ENEM.MFP@17032",
    "path": "42",
-   "off": 94260,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 94258,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1874,12 +1884,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@19834",
+   "id": "DAT/MAP/REI_ENEM.MFP@19832",
    "path": "47",
-   "off": 104500,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 104498,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1913,12 +1924,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1A034",
+   "id": "DAT/MAP/REI_ENEM.MFP@1A032",
    "path": "48",
-   "off": 106548,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 106546,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -1952,12 +1964,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1A834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1A832",
    "path": "49",
-   "off": 108596,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 108594,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -3791,12 +3804,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@32834",
+   "id": "DAT/MAP/REI_ENEM.MFP@32832",
    "path": "91",
-   "off": 206900,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 206898,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -3830,12 +3844,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@33034",
+   "id": "DAT/MAP/REI_ENEM.MFP@33032",
    "path": "92",
-   "off": 208948,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 208946,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -3869,12 +3884,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@33834",
+   "id": "DAT/MAP/REI_ENEM.MFP@33832",
    "path": "93",
-   "off": 210996,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 210994,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -8598,12 +8614,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@75834",
+   "id": "DAT/MAP/REI_ENEM.MFP@75832",
    "path": "213",
-   "off": 481332,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 481330,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -8637,12 +8654,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@76034",
+   "id": "DAT/MAP/REI_ENEM.MFP@76032",
    "path": "214",
-   "off": 483380,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 483378,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -8676,12 +8694,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@76834",
+   "id": "DAT/MAP/REI_ENEM.MFP@76832",
    "path": "215",
-   "off": 485428,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 485426,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -8715,12 +8734,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@77034",
+   "id": "DAT/MAP/REI_ENEM.MFP@77032",
    "path": "216",
-   "off": 487476,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 487474,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -9574,12 +9594,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@82034",
+   "id": "DAT/MAP/REI_ENEM.MFP@82032",
    "path": "231",
-   "off": 532532,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 532530,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -9603,12 +9624,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@82834",
+   "id": "DAT/MAP/REI_ENEM.MFP@82832",
    "path": "232",
-   "off": 534580,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 534578,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -9632,12 +9654,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@83034",
+   "id": "DAT/MAP/REI_ENEM.MFP@83032",
    "path": "233",
-   "off": 536628,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 536626,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -12521,12 +12544,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@AB034",
+   "id": "DAT/MAP/REI_ENEM.MFP@AB032",
    "path": "302",
-   "off": 700468,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 700466,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14070,12 +14094,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@BF834",
+   "id": "DAT/MAP/REI_ENEM.MFP@BF832",
    "path": "340",
-   "off": 784436,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 784434,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14109,12 +14134,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C0034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C0032",
    "path": "341",
-   "off": 786484,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 786482,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14148,12 +14174,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C0834",
+   "id": "DAT/MAP/REI_ENEM.MFP@C0832",
    "path": "342",
-   "off": 788532,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 788530,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14427,12 +14454,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C4034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C4032",
    "path": "349",
-   "off": 802868,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 802866,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14486,12 +14514,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C5034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C5032",
    "path": "350",
-   "off": 806964,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 806962,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14545,12 +14574,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C6034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C6032",
    "path": "351",
-   "off": 811060,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 811058,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14604,12 +14634,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C7034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C7032",
    "path": "352",
-   "off": 815156,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 815154,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14663,12 +14694,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C8034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C8032",
    "path": "353",
-   "off": 819252,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 819250,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -14722,12 +14754,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@C9034",
+   "id": "DAT/MAP/REI_ENEM.MFP@C9032",
    "path": "354",
-   "off": 823348,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 823346,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -17541,12 +17574,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@F2834",
+   "id": "DAT/MAP/REI_ENEM.MFP@F2832",
    "path": "420",
-   "off": 993332,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 993330,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -17580,12 +17614,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@F3034",
+   "id": "DAT/MAP/REI_ENEM.MFP@F3032",
    "path": "421",
-   "off": 995380,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 995378,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -17619,12 +17654,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@F3834",
+   "id": "DAT/MAP/REI_ENEM.MFP@F3832",
    "path": "422",
-   "off": 997428,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 997426,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -17658,12 +17694,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@F4034",
+   "id": "DAT/MAP/REI_ENEM.MFP@F4032",
    "path": "423",
-   "off": 999476,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 999474,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19417,12 +19454,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10C834",
+   "id": "DAT/MAP/REI_ENEM.MFP@10C832",
    "path": "462",
-   "off": 1099828,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1099826,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19456,12 +19494,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10D034",
+   "id": "DAT/MAP/REI_ENEM.MFP@10D032",
    "path": "463",
-   "off": 1101876,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1101874,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19495,12 +19534,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10D834",
+   "id": "DAT/MAP/REI_ENEM.MFP@10D832",
    "path": "464",
-   "off": 1103924,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1103922,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19534,12 +19574,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10E034",
+   "id": "DAT/MAP/REI_ENEM.MFP@10E032",
    "path": "465",
-   "off": 1105972,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1105970,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19573,12 +19614,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10E834",
+   "id": "DAT/MAP/REI_ENEM.MFP@10E832",
    "path": "466",
-   "off": 1108020,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1108018,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -19612,12 +19654,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@10F034",
+   "id": "DAT/MAP/REI_ENEM.MFP@10F032",
    "path": "467",
-   "off": 1110068,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1110066,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -20711,12 +20754,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@11D834",
+   "id": "DAT/MAP/REI_ENEM.MFP@11D832",
    "path": "495",
-   "off": 1169460,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1169458,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -21290,12 +21334,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@126834",
+   "id": "DAT/MAP/REI_ENEM.MFP@126832",
    "path": "509",
-   "off": 1206324,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1206322,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -21329,12 +21374,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@127034",
+   "id": "DAT/MAP/REI_ENEM.MFP@127032",
    "path": "510",
-   "off": 1208372,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1208370,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -21368,12 +21414,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@127834",
+   "id": "DAT/MAP/REI_ENEM.MFP@127832",
    "path": "511",
-   "off": 1210420,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1210418,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -24437,12 +24484,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@14F834",
+   "id": "DAT/MAP/REI_ENEM.MFP@14F832",
    "path": "580",
-   "off": 1374260,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1374258,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -26026,12 +26074,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@165834",
+   "id": "DAT/MAP/REI_ENEM.MFP@165832",
    "path": "618",
-   "off": 1464372,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1464370,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -26065,12 +26114,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@166034",
+   "id": "DAT/MAP/REI_ENEM.MFP@166032",
    "path": "619",
-   "off": 1466420,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1466418,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -26104,12 +26154,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@166834",
+   "id": "DAT/MAP/REI_ENEM.MFP@166832",
    "path": "620",
-   "off": 1468468,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1468466,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -26963,12 +27014,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@173034",
+   "id": "DAT/MAP/REI_ENEM.MFP@173032",
    "path": "641",
-   "off": 1519668,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1519666,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27002,12 +27054,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@173834",
+   "id": "DAT/MAP/REI_ENEM.MFP@173832",
    "path": "642",
-   "off": 1521716,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1521714,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27041,12 +27094,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@174034",
+   "id": "DAT/MAP/REI_ENEM.MFP@174032",
    "path": "643",
-   "off": 1523764,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1523762,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27080,12 +27134,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@174834",
+   "id": "DAT/MAP/REI_ENEM.MFP@174832",
    "path": "644",
-   "off": 1525812,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1525810,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27119,12 +27174,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@175034",
+   "id": "DAT/MAP/REI_ENEM.MFP@175032",
    "path": "645",
-   "off": 1527860,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1527858,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27158,12 +27214,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@175834",
+   "id": "DAT/MAP/REI_ENEM.MFP@175832",
    "path": "646",
-   "off": 1529908,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1529906,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27197,12 +27254,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@176034",
+   "id": "DAT/MAP/REI_ENEM.MFP@176032",
    "path": "647",
-   "off": 1531956,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1531954,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27646,12 +27704,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@17C034",
+   "id": "DAT/MAP/REI_ENEM.MFP@17C032",
    "path": "658",
-   "off": 1556532,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1556530,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27685,12 +27744,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@17C834",
+   "id": "DAT/MAP/REI_ENEM.MFP@17C832",
    "path": "659",
-   "off": 1558580,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1558578,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27724,12 +27784,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@17D034",
+   "id": "DAT/MAP/REI_ENEM.MFP@17D032",
    "path": "660",
-   "off": 1560628,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1560626,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -27763,12 +27824,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@17D834",
+   "id": "DAT/MAP/REI_ENEM.MFP@17D832",
    "path": "661",
-   "off": 1562676,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1562674,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -31422,12 +31484,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1AF834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1AF832",
    "path": "743",
-   "off": 1767476,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1767474,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -31461,12 +31524,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1B0034",
+   "id": "DAT/MAP/REI_ENEM.MFP@1B0032",
    "path": "744",
-   "off": 1769524,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1769522,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -31500,12 +31564,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1B0834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1B0832",
    "path": "745",
-   "off": 1771572,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 1771570,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -36219,12 +36284,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1F9034",
+   "id": "DAT/MAP/REI_ENEM.MFP@1F9032",
    "path": "847",
-   "off": 2068532,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2068530,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -36258,12 +36324,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1F9834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1F9832",
    "path": "848",
-   "off": 2070580,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2070578,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -36297,12 +36364,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1FA034",
+   "id": "DAT/MAP/REI_ENEM.MFP@1FA032",
    "path": "849",
-   "off": 2072628,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2072626,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -36336,12 +36404,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@1FA834",
+   "id": "DAT/MAP/REI_ENEM.MFP@1FA832",
    "path": "850",
-   "off": 2074676,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2074674,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -37015,12 +37084,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@204034",
+   "id": "DAT/MAP/REI_ENEM.MFP@204032",
    "path": "865",
-   "off": 2113588,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2113586,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38674,12 +38744,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@21E034",
+   "id": "DAT/MAP/REI_ENEM.MFP@21E032",
    "path": "899",
-   "off": 2220084,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2220082,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38733,12 +38804,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@21F034",
+   "id": "DAT/MAP/REI_ENEM.MFP@21F032",
    "path": "900",
-   "off": 2224180,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2224178,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38792,12 +38864,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@220034",
+   "id": "DAT/MAP/REI_ENEM.MFP@220032",
    "path": "901",
-   "off": 2228276,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2228274,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38851,12 +38924,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@221034",
+   "id": "DAT/MAP/REI_ENEM.MFP@221032",
    "path": "902",
-   "off": 2232372,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2232370,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38910,12 +38984,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@222034",
+   "id": "DAT/MAP/REI_ENEM.MFP@222032",
    "path": "903",
-   "off": 2236468,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2236466,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {
@@ -38969,12 +39044,13 @@
    "en": ""
   },
   {
-   "id": "DAT/MAP/REI_ENEM.MFP@223034",
+   "id": "DAT/MAP/REI_ENEM.MFP@223032",
    "path": "904",
-   "off": 2240564,
-   "max": 6,
-   "kind": "field",
-   "jp": "みつく",
+   "off": 2240562,
+   "max": 8,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "噛みつく",
    "en": ""
   },
   {

@@ -1,7 +1,6 @@
 # group	wrap	line_max	shot	note  (docs/re/font.md; text export: python -X utf8 tools/groups.py)
 advsys.4	none	4		UNMEASURED: JP max 4 cells
 advsys.misc	none	18		UNMEASURED: JP max 18 cells
-battle.6	none	6		UNMEASURED: JP max 6 cells
 battle.mscd	none	40	docs/boxes/battle_unit.png	MSCD, in place: each English string <= its own JP bytes = the JP's pixel width. Seen: terrain name bottom-right (#42045 地べた, full width), unit panel name top-right (4 letters drawn). Names + "(reading)" lines of enemy/skill panels not seen yet
 caption	none	24	docs/boxes/caption.png	VERTICAL at the top-right, one digraph cell (2 letters) per 16 px row: ruler (--qa SC_I/1610/0/0, i1610 f3900) shows 12 full rows above the dialogue wait cursor, row 13 under it, row 14 cut at the screen bottom; 24 letters, = JP max (12 kanji). English reads "Na/ch/i" vertically: consider horizontal captions (engine) before phase 6
 comp.14	none	14		UNMEASURED: JP max 14 cells
@@ -16,6 +15,7 @@ houjin.mscd	none	40	docs/boxes/houjin_help.png	MSCD, in place (<= each JP's own 
 item.14	none	14	docs/boxes/sched_fill.png	schedule screen equipped weapon (#28389 = DATY/SHOP/WEAPON.MFP 春日甲, full 14-letter fill; the Spleen 0 reads as 8 unzoomed, an earlier note said #20392); equip list rows (docs/boxes/equip_list.png #28412) also 14: last 2 letters touch the key-help icon, as 7-glyph JP names do
 item.25	none	13		UNMEASURED: JP max 13 cells
 item.28	none	22	docs/boxes/item_detail.png	item detail (equip list, square; eq_test card): description lines start x=86, the stat icons at x=262 = 22 letters (fill #28414..16 runs under the icons from letter 23); JP lines stop at 11 kanji. 15 JP strings run 24-28 (shikigami readings OMIT_SK, shop prompts EQUIP.MFP@AC.., E_ALL@55B2 reading): other screens, split them out of item.28 in tools/groups.py and measure there. 式神羅写 screen (docs/boxes/siki_record.png: entry shikigami, circle; SIKI.MTP #26366-71): description lines draw 28 letters with room (end x~225)
+item.ruby	none	28	docs/boxes/siki_record.png	shikigami name furigana (SIKI.MTP / OMIT_SK / HEN_DAT all-hiragana 28-byte field, tools/groups.py RUBY_FILES): the white bar above the name on 式神羅写 = the filled field, 14 tiny kana (JP max 26 cells). English: leave blank (all 　), decision D9
 item.30	none	30	docs/boxes/item_detail.png	the item's reading "(…)": tiny furigana above the name in the item detail (fill = a white bar). English: leave blank (all 　), decision in docs/decisions.md
 item.misc	none	32		UNMEASURED: JP max 32 cells
 name.4	none	7	docs/boxes/name_province.png	出身地 province picker (name entry {op}, s11 46/23; play session work/play/ne step 13): 4 columns x 6 rows, column pitch 64 px = 8 letters, so 7 fit with a gap. Field max is 4 bytes (extract) but the slots are 8 apart: widen max to 7+NUL after checking the reader stops at NUL, else names cut at 4 letters
@@ -30,8 +30,7 @@ ov_talk.exe	none	8		UNMEASURED: JP max 8 cells
 plan_dat.24	none	24		UNMEASURED: JP max 24 cells
 plan_dat.misc	none	44		UNMEASURED: JP max 44 cells
 quote.36	none	36		UNMEASURED: JP max 36 cells
-rei_enem.6	none	6		UNMEASURED: JP max 6 cells
-rei_enem.mscd	none	26		UNMEASURED: JP max 26 cells
+rei_enem.mscd	none	26	docs/boxes/rei_enem_status.png	MSCD, in place (English <= its own JP bytes). 霊場 battle (reijou_battle state, play session work/play/rb): enemy name in the unit panel (free cursor on an enemy: docs/boxes/rei_enem_panel.png #50498 死人鴉) and on the status screen (circle on the enemy, 4th plaque: rei_enem_status.png, reading = white bar above the name); enemy attack name centred at the top on the enemy turn (rei_enem_attack.png #50497 ついばむ)
 saveload.misc	none	36	docs/boxes/save_menu_fill.png	save menu dialog: full-slot fills of 30 letters fit; JP up to 36 cells
 siki_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 skill.10	none	10		UNMEASURED: JP max 10 cells

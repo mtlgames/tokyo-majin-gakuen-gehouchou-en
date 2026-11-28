@@ -44,6 +44,9 @@ DEAD = {"scroll", "scene_list"}
 DEAD_FILES = {"DATY/FIVE_BG/WIN_WORD.MFP", "DATY/FONT/SKILL/Y_WAZA.MFP", "DATY/FONT/Y_WAZA.MFP", "DATY/SHOP/COMPOSE.MFP",
               "DATY/SHOP/EQUIP.MFP", "DATY/SHOP/E_ALL.MTP", "DAT/ITEM/E_ALL.MTP", "DATY/SHOP/SHOP_OT.MFP",
               "DATY/SHOP/Y_HEN.MFP"}
+# shikigami records: the all-hiragana 28-byte field is the name's furigana bar (式神羅写, docs/boxes/siki_record.png)
+RUBY_FILES = ("DATY/SHOP/SIKI.MTP", "DATY/COMP/OMIT_SK.MTP", "DATY/FIVE_BG/HEN_DAT.MFP")
+HIRAGANA = re.compile(r"^[ぁ-ゖー゛゜]+$")
 
 
 def picker(i):
@@ -91,6 +94,8 @@ def rows():
         fam = family(e["id"])
         if e["kind"] == "field":  # a width shared by 20+ fields is one box (a column); rarer widths share .misc
             group = f"{fam}.{e['max']}" if width[fam, e["max"]] >= 20 else f"{fam}.misc"
+            if e["max"] == 28 and e["id"].startswith(RUBY_FILES) and HIRAGANA.match(e["jp"].rstrip("　")):
+                group = f"{fam}.ruby"
         elif fam in EXE_SPLIT:  # one EXE serves several screens: one group per screen's address range
             off = int(e["id"].split("@")[1], 16)
             group = f"{fam}.{next(name for lo, name in EXE_SPLIT[fam] if off >= lo)}"

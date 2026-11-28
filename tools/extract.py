@@ -168,6 +168,13 @@ def sites(d, rel):
                 e += 1
             else:
                 break
+        # an MSCD string whose first chars the font scan lacks (噛 in 噛みつく, REI_ENEM/BATTLE): grow back to its header
+        for k in range(2, 13, 2):
+            h = s - k
+            if (h - 6 >= done and d[h - 6:h - 4] == b"\x08\x00" and struct.unpack_from("<H", d, h - 2)[0] == e - h + 1
+                    and all(_sjis(d[i:i + 2]) and TBL.dec.get(bytes(d[i:i + 2])) for i in range(h, s, 2))):
+                s = h
+                break
         extra = {}
         if e < len(d) and d[e]:
             extra["term"] = f"{d[e]:02X}"  # a full fixed field runs into the next binary field with no NUL
