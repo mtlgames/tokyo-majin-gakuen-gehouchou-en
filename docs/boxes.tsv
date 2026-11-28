@@ -14,11 +14,9 @@ efcadv.mscd	none	36	docs/boxes/staff_roll.png	MSCD, in place (<= each JP's own b
 efcslg.mscd	none	68		UNMEASURED: JP max 68 cells
 houjin.mscd	none	40		UNMEASURED: JP max 40 cells
 item.14	none	14	docs/boxes/sched_fill.png	schedule screen equipped weapon (#28389 = DATY/SHOP/WEAPON.MFP 春日甲, full 14-letter fill; the Spleen 0 reads as 8 unzoomed, an earlier note said #20392); equip list rows (docs/boxes/equip_list.png #28412) also 14: last 2 letters touch the key-help icon, as 7-glyph JP names do
-item.15	none	15		UNMEASURED: JP max 15 cells
-item.16	none	14		UNMEASURED: JP max 14 cells
 item.25	none	13		UNMEASURED: JP max 13 cells
 item.26	none	24		UNMEASURED: JP max 24 cells
-item.28	none	22	docs/boxes/item_detail.png	item detail (equip list, square; eq_test card): description lines start x=86, the stat icons at x=262 = 22 letters (fill #28414..16 runs under the icons from letter 23); JP lines stop at 11 kanji. 15 JP strings run 24-28 (shikigami readings OMIT_SK, shop prompts EQUIP.MFP@AC.., E_ALL@55B2 reading): other screens, split them out of item.28 in tools/groups.py and measure there
+item.28	none	22	docs/boxes/item_detail.png	item detail (equip list, square; eq_test card): description lines start x=86, the stat icons at x=262 = 22 letters (fill #28414..16 runs under the icons from letter 23); JP lines stop at 11 kanji. 15 JP strings run 24-28 (shikigami readings OMIT_SK, shop prompts EQUIP.MFP@AC.., E_ALL@55B2 reading): other screens, split them out of item.28 in tools/groups.py and measure there. 式神羅写 screen (docs/boxes/siki_record.png: entry shikigami, circle; SIKI.MTP #26366-71): description lines draw 28 letters with room (end x~225)
 item.30	none	30	docs/boxes/item_detail.png	the item's reading "(…)": tiny furigana above the name in the item detail (fill = a white bar). English: leave blank (all 　), decision in docs/decisions.md
 item.4	none	4		UNMEASURED: JP max 4 cells
 item.6	none	6		UNMEASURED: JP max 6 cells
@@ -42,7 +40,6 @@ rei_enem.mscd	none	26		UNMEASURED: JP max 26 cells
 saveload.misc	none	36	docs/boxes/save_menu_fill.png	save menu dialog: full-slot fills of 30 letters fit; JP up to 36 cells
 scene_list	stored	1989		UNMEASURED: JP max 1989 cells
 scroll	self	6211		UNMEASURED: JP max 6211 cells. The ep-10 end (ep10_end_save, s103 until=7) drew its credits from EFCADV.MFP, never the scene page SC_S/103/28/0 (出演..): the scene `scroll` pages may be dead copies; confirm with a textcover read log over that run, then mark them noise
-shop.misc	none	6		UNMEASURED: JP max 6 cells
 siki_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 skill.10	none	10		UNMEASURED: JP max 10 cells
 skill.14	none	14		UNMEASURED: JP max 14 cells

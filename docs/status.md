@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 22 of 65 groups measured
-  (`boxes.py` 43 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` (disc 1 sha1
-  39bdedda), shop_sell warp on it ok.
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 22 of 62 groups measured
+  (`boxes.py` 40 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` (disc 1 sha1
+  766ff73c), shop_sell + shikigami warps on it ok (states regenerated).
+- **Session 2026-11-28 i (shots `work/qa/m5i/`, play session `work/play/sk`):**
+  - **Extractor fix:** item records are `owner b1 b2 name[14] NUL` (`docs/re/extract.md`); `extract.name14`
+    snaps glued-on record bytes and truncated rare-kanji names (338 entries moved, ids changed: no English yet).
+    item.15 / item.16 are gone (those names are item.14 now), item.misc 38 -> 22. shop.misc (4) and 4 SIKI.MTP
+    junk fields marked `noise`; shop.misc row removed from `docs/boxes.tsv`.
+  - 式神創成 -> circle opens 式神羅写 (SIKI.MTP, `docs/boxes/siki_record.png`): item.14 name, item.28 lines at 28
+    letters with room. Bottom key-help bar (選択 装備 能力 台詞 戻る) and the kana tab row are graphics: check
+    they are in the graphics survey. COMP.MFP (comp.*) needs a recorded shikigami: not reached yet.
+  - Still junk in item.misc / item.25 (`J`-prefixed readings `Jゃっこ` in EQUIP/SHOP_OT/COMP: probably a record
+    byte before a reading field, same family of bug as name14) and `er.mオリハルコン`, `　　　.R手甲` (SHOP_OT):
+    check their record layout and extend name14 rather than measuring them.
 - **Session 2026-11-28 h (shots `work/qa/m5h/`, play sessions `work/play/{shop,si,kawaraban,shikigami,rj}`):**
   - **OV_DTL unlocked:** the between-episode hub *is* OV_DTL (loaded at 0x800ECBC8; top-loop byte 0x3A8C=1,
     sub 2 = EXE 0x800550E4). Hub struct S = `*(u32 *)0x8010B8B8`: S+0 state byte, S+0x1CC screen (0 menu, 2 shop
