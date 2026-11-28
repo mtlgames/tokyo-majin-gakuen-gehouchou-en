@@ -2,12 +2,33 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 4 problems (session t)
-  (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys D15, EQUIP2 装備/道具 D16, COMP.MFP dead D17);
-  torture line done. Last build:
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 3 problems (session u:
+  plan_dat.24, plan_dat.misc, siki_scr.mscd) (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys
+  D15, EQUIP2 装備/道具 D16, COMP.MFP dead D17); torture line done. Last build:
   2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
   regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party / town on this build; others
   predate it (stale states can lack glyph-pack fixes: town plates drew blank white until `regen.py town`).
+- **Session 2026-11-28 u (play sessions `work/play/{sv,pb,pd}`; 4 -> 3):**
+  - **quote.36 measured** (`docs/boxes/winner_quote.png`): new entry `reijou_party_battle` (霊場 battle, 2 party
+    members deployed, help boxes dismissed; regen ok). From its state, `poke_at.lua` AT=10
+    `POKES={{0x80146F41,1},{0x80144284,7}}`: battle struct `*(0x800E3AB8)` +0xD = unit whose portrait + WINNER quote
+    the win screen shows (unit 0 = protagonist has none), `*(gp+0x928)` byte 0 = battle-end state (6 = battle
+    running, 7 = win screen: loads BTL_END/WINNER, results, quote line at y~210 from x=26, 36 letters to the edge).
+  - **plan_dat (探索) lead:** PLAN_DAT entry 0 = 33 records of 0x1A0 at entry+0x88 (file 0x888): 16 place strings x
+    25 bytes (+0x000..0x18F) + stat bytes (+0x190.., drawn on the grid by 0x80086B00); entry 1 = sword records.
+    `sched_party` -> `r2*10` x3 (tab 4 = 探索 for the selected unit 龍斗) -> **start** = 実行 (key help ▷実行): at
+    f80 the text renderer (0x800354AC) reads place rel 0x32 (井戸の中) and composes a message texture in VRAM
+    (x 640.., `tools/lua/vram_at.lua` + `tools/vram_png.py --gray`): `龍斗は#12123(place)…#29532(item desc?)…`.
+    That texture never showed on screen in 600 frames, nor after cross back to the hub. Next: find what displays it
+    (exec-watch the caller of the f80 render: watch_read pcs 0x800879E4 (<- 0x80087998) and 0x80099740; try several
+    days / units on 探索, 次の話へ, or the original disc to see where the result pops up).
+  - **siki_scr lead (not reached):** SIKI_SCR entry N = MSCD run once at battle init (0x80018608 load, 0x80018760 /
+    0x800186C4 run); pointer to the loaded entry at `*(*(gp+0x930))`-struct +0x28 (0x80146CDC on reijou_siki2);
+    slot +0x64 1 = loaded, 2 = triggered; trigger check 0x8002E794 -> 0x8002EDC0 (act_condition, 14 types at table
+    0x80010B94; type 0 = unit +4 >= value; poked type 0 on reijou_siki2) called only from OV_SLG 0x800F251C (a
+    state-machine case: needs `*(0x800E3B28)+1 == 1` and 0x800EFA80 returning 1). One player turn + enemy turn on
+    reijou_siki2 never ran 0x8002E794 or read slot +0x64. Next: find which battle state reaches 0x800F24C0 (exec-
+    watch the case table around 0x800F2440), or a battle where the shikigami's owner acts.
 - **Session 2026-11-28 t (play sessions `work/play/{cq,ss}`; 8 -> 4: plan_dat.24/.misc, quote.36, siki_scr.mscd left):**
   - **comp.* dead (D17):** COMP.MFP is only pre-searched (OV_DTL list) and stem 1 of the skill-MFP loader
     0x80073E18 (table 0x800D5300), whose 9 callers pass 0 or 2 only. New helpers `tools/ramxref.py` (lui-pair /
@@ -382,9 +403,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 4 (session t leads above): siki_scr (reijou_siki2 state: find the screen that reads the entry),
-     quote.36 (win a 霊場 battle: full-party card, or poke enemy HP; BTL_END), plan_dat.* (exec-watch the reader
-     functions on 予定入力 with 探索 set, then 実行). comp.* done (D17).
+  000. Remaining 3 (session u leads above): plan_dat.* (探索 result texture: find what displays it), siki_scr
+     (shikigami trigger state). quote.36 done (session u), comp.* done (D17).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the
