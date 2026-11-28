@@ -2,11 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session an: b180-b190 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181 done). Progress:
-  `python -X utf8 tools/batches.py progress` (~37.7k / 109.9k units, 0 problems).
-- **Next (session ao):** nothing split is left: `split --only SC_S/182/`, then 183, 191 ... (there is no
-  SC_S/124/134/144/154/174/184; `ls script/scenes/SC_S`).
+- **Phase:** 6. Translate in progress (session ao: b191-b198 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183 done, 191
+  part). Progress: `python -X utf8 tools/batches.py progress` (~39.2k / 109.9k units, 0 problems).
+- **Next (session ap):** b199-b200 are split and unstarted (rest of SC_S/191: shogunate ship hold, the tengu crows
+  on the Kyoto pass); then `split --only SC_S/192/`, 193, 201 ... (`ls script/scenes/SC_S`).
+  Session ao story: SC_S/182: Kudo/hero sneak the children into Kodenmacho Jailhouse (Blacksmith plate, "Pa"), Ran'o
+  wants the blacksmith's dying grudge as a "pawn", Kozunu rebukes him ("the Ran'o before you"), Nagare (the Antique
+  Shop Owner in disguise, ex-Hisui) offers to be the decoy; Kikyo's revenge with Oyo's shamisen; Kozukappara: Great
+  Ape in Ninja Garb = "Hanzo Hattori" (plate; 服部半蔵正成 -> Masanari "Hanzo" Hattori, NEW TERM not in glossary),
+  Official 1/2, Lesser Ninjas, Shrill Howl; Kozunu briefing (Kikyo names Aoi Misato, Bodhisattva Eye); Kudo meets the
+  Ryusengumi at Oji Inari (Long-Haired Girl = Misato plate). SC_S/183: Hanzo melts (pure dark ki), the blacksmith goes
+  back to stand trial, Nagare kills the Hisui Village Elder (Head of the Kisaragi House = his father?), Black Tortoise
+  = snake + turtle, Nagare joins. SC_S/191: Kikyo's nagauta song (codes kept after ` / `), cargo Edo -> Kyoto for
+  Katamori Matsudaira by land (Tokaido) and sea (shogunate ship Fukagawa -> Sakai), meet at the Ikedaya Inn;
+  Montenmaru (One-Eyed plate, "Mon-chan", tengu rumors), Kikyo teases Kazamatsuri in the ship's hold. Captions:
+  "Kodenmacho—9 p.m.", "Kodenmacho Jailhouse", "Kozukappara Grounds" (twice, time dropped), "Kozunu Manor—8 a.m./4
+  p.m./5 p.m.", "Near Oji Inari Shrine", "Tokaido—2 p.m.", "Roadside Teahouse—3 p.m.", "Shogunate Ship—Hold".
+  Jugon master (呪禁道師), Easygoing Man's Voice, Peddler-Looking Man, Voice from the Sky.
   Session an story (Kido route): SC_S/171 end: freak-show peep ("It's a fish!!"), Kazamatsuri thrashes the Samurai in a
   Flashy Haori; Kikyo + hero in Yoshiwara, Teahouse—Tomoeya (Teahouse Proprietor), Oiran Orin (Orin calls Kikyo
   "Kikyo-nee-san" / "Nee-san", precedent "Orin-nee-san"), Oyo's consumption cough, the One-Armed Man = Bansai Miroku

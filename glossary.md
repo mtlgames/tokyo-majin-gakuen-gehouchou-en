@@ -720,4 +720,9 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 役人たち | Officials |
 | 里長 | Village Elder |
 | 如月家当主 | Head of the Kisaragi House |
+| 桔梗・九桐・風祭 | Kikyo, Kudo & Kazamatsuri |
+| {l}飄々{(}ひょうひょう{)}とした男の声 | Easygoing Man's Voice |
+| 飄々とした男の声 | Easygoing Man's Voice |
+| 行商人風の男 | Peddler-Looking Man |
+| 上空から聞こえる声 | Voice from the Sky |
 
