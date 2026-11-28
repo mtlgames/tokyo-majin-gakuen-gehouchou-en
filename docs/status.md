@@ -2,12 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session ag: b094-b105 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
-  71-73, 81-83, 91-92 done). Progress: `python -X utf8 tools/batches.py progress` (~401k / 1.63M JP chars, 0 problems).
+- **Phase:** 6. Translate in progress (session ah: b106-b115 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+  71-73, 81-83, 91-93 done, SC_S/101 through b115). Progress: `python -X utf8 tools/batches.py progress` (~445k / 1.63M
+  JP chars, 0 problems).
   Last build: session w pilot (b001 + 3-line `--qa` test, SC_S/71.json held back,
   see bug below), not handed over; phase 5 marker build sha1 disc1 d2912b53 is the last smoke-tested one.
-- **Next (session ah):** `split --only SC_S/93/` (then 101, 102 ... numeric order of the 2-digit SC_S scenes
-  first; `--only SC_S/31/` with the slash does not take 311). Episode 9 (SC_S/91-92) story: Mana (Kansai thief
+- **Next (session ai):** translate b116 (already split, last of SC_S/101: Vlad's mansion, group route), then
+  `split --only SC_S/102/`, 103, 111 ... (numeric order of the 2-digit SC_S scenes first; `--only SC_S/31/` with the
+  slash does not take 311). Episode 10 (SC_S/101) story: Honoka (ほのか, orphan Christian girl, polite, "Vlad-sama";
+  dreams of flames; became Christian after a man in black gave her his coat with a Bible and died in the rain) lives
+  in Vlad's Mansion in Omori ("Big Forest" pun, past Shinagawa); there she is called Michael. Vlad (ヴラド様 ->
+  Vlad-sama, check enforces) = Foreign Gentleman plate; maids Samael (polite, ですわ) and Kemuel (cutesy stretched
+  "~", "jooob!!") are vampires; dried-up corpses Shinagawa to Omori. Golden-Haired Young Man (黄金の髪の青年, =
+  Chris?, English bits "Hi.", "Bye—", "Yes!!") watches over Honoka. Enku: the orbs are the Five-Colored Mani (五色の
+  摩尼), sealed in the Five-Colored Fudo (五色不動; 目赤不動 -> Meaka Fudo, 南谷寺 -> Nankokuji), kotodama (言霊),
+  Godai (五大) vs Five Phases; 紅毛人 -> "red-haired foreigner" (Honoka: means the Dutch). Kyoka teases a spiriting
+  away (神隠し) case. Plates: Demure Girl (清楚な少女 = Honoka), Other Girl's Voice, Honoka's Voice. Captions: "Girl's
+  Room—2 a.m.", "Enku's Home—", "Naito-Shinjuku—10 a.m.", "Vlad's Mansion(—Hallway/—Entrance)", "Underground Chapel",
+  "A Room in Vlad's Mansion", "Omori Mountain Path", "Outside Inugami's House" / "Outside Shido's House" (長屋前: "Row
+  House" did not fit 24), "Takecho Riverbank—Night" (10 p.m. did not fit 24), "Ryogoku—Next Day, 6 p.m.". Episode 9
+  ending (SC_S/93): Taizan spared, leaves; Baigetsu = Makoto Akizuki (真琴 = truth pun kept), joins; Mana joins.
+  Episode 9 (SC_S/91-92) story: Mana (Kansai thief
   girl, ウチ/や/へん -> "ya", "ain't", "weren't", "Nya ha ha") feeds her sick sister Mayu and the Takecho riverbank
   drifters; Taizan (amnesiac Kido Clan giant, baby talk: "I's", "fwiends", "Mashter" for おやがだざま) turns oni at
   the end of 92; Okitsugu Kazamatsuri (Kido Clan boy, hates "kid"); Baigetsu Kasumi (haiku poet and fortune teller,
@@ -98,7 +113,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   Koshu Road, broadsheet, okappiki. Plates added by merge: Young Monk (= Shoun Kudo before he names himself),
   Osaka Castellan Ichio Okubo, Flippant Young Man (= Yosuke), Man with a Jitte (= Mikuriya), Soba Shop Owner,
   Woman in a White Kimono, Young Samurai. Honorifics: 様 -> -sama, 殿 -> -dono even for the shogun (check enforces).
-- **Review still owed** for b003-b093 (no reviewer run in sessions x-af): per-batch `review_agent.py` pass before the
+- **Review still owed** for b003-b115 (no reviewer run in sessions x-af): per-batch `review_agent.py` pass before the
   story pass of SC_S/1x-2x.
 - **Phase 6 workflow (session w):** `docs/translator-brief.md` (Loop section: next unstarted `work/tl/bNNN.tsv`,
   translate, `batches.py check`, `merge`, commit; split the next story stretch with `--only <prefix>` when none is
