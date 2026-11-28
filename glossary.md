@@ -816,4 +816,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | お政の声 | Omasa's Voice |
 | {l}端正{(}たんせい{)}な{l}顔立{(}かおだ{)}ちの少年 | Fine-Featured Boy |
 | 端正な顔立ちの少年 | Fine-Featured Boy |
+| 半妖の狐 | Half-Yokai Fox |
+| 紅い髪の少年 | Red-Haired Boy |
+| 九桐少年の声 | Young Kudo's Voice |
 
