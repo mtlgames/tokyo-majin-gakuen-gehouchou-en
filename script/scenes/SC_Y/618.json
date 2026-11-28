@@ -7,93 +7,111 @@
   {
    "id": "SC_Y/618/0/0",
    "jp": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{focw30}{mi0}{mu27}【浪人の声】{r}んだと、こらァァッ！！{w}{c}",
-   "en": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu27}【浪人の声】{r}んだと、こらァァッ！！{w}{c}",
-   "tl_cap": "Teahouse"
+   "en": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu27}【Ronin's Voice】{r}Whaddya say, ya bastard?!{w}{c}",
+   "tl_cap": "Teahouse",
+   "tl": "Whaddya say, ya bastard?!"
   },
   {
    "id": "SC_Y/618/0/1",
    "jp": "【町人】{r}ひィィィィッ！！{w}{c}",
-   "en": ""
+   "en": "【Townsman】{r}Eeeeek!!{w}{c}",
+   "tl": "Eeeeek!!"
   },
   {
    "id": "SC_Y/618/0/2",
    "jp": "【浪人】{r}もう一度いってみろってんだ、{r}ぶった斬―――{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}Say that one more time, I'll hack ya{r}to pi—{w}{c}",
+   "tl": "Say that one more time, I'll hack ya to pi—"
   },
   {
    "id": "SC_Y/618/0/3",
    "jp": "【御厨の声】{r}ぶった―――、何だ？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya's Voice】{r}Hack to pi—what?{w}{c}",
+   "tl": "Hack to pi—what?"
   },
   {
    "id": "SC_Y/618/0/4",
    "jp": "【浪人】{r}うッ―――！？{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}Ugh—?!{w}{c}",
+   "tl": "Ugh—?!"
   },
   {
    "id": "SC_Y/618/0/5",
    "jp": "【浪人】{r}うううッ、{r}ぶった・・・ぶった―――、{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}Uuugh, pi... pi—{w}{c}",
+   "tl": "Uuugh, pi... pi—"
   },
   {
    "id": "SC_Y/618/0/6",
    "jp": "【浪人】{r}そ、そう！{l}猪豚{(}いのぶた{)}でさあ、{r}{l}八丁堀{(}はっちょうぼり{)}の{l}旦那{(}だんな{)}ッ。{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}P-Piggies! Little boar piggies,{r}that's all, Hatchobori sir!{w}{c}",
+   "tl": "P-Piggies! Little boar piggies, that's all, Hatchobori sir!"
   },
   {
    "id": "SC_Y/618/0/7",
    "jp": "【浪人】{r}ぶうぶう、{r}{l}瓜坊{(}うりぼう{)}可愛いな、とくらあ。{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}Oink oink, ain't the little piglets{r}cute, tra-la!{w}{c}",
+   "tl": "Oink oink, ain't the little piglets cute, tra-la!"
   },
   {
    "id": "SC_Y/618/0/8",
    "jp": "【浪人】{r}え、へへへ・・・。{r}さ、さいならッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Ronin】{r}Eh, heh heh heh... B-Bye now—!!{w}{c}",
+   "tl": "Eh, heh heh heh... B-Bye now—!!"
   },
   {
    "id": "SC_Y/618/0/9",
    "jp": "{mo3}{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu051}{ef16x+000y+000w+000h+000s3ci3}{ch04906}{xa30617}【御厨】{r}ふん・・・。{r}まったく仕様のない奴らだ。{w}{c}",
-   "en": ""
+   "en": "{mo3}{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu051}{ef16x+000y+000w+000h+000s3ci3}{ch04906}{xa30617}【Mikuriya】{r}Hmph... What a hopeless lot.{w}{c}",
+   "tl": "Hmph... What a hopeless lot."
   },
   {
    "id": "SC_Y/618/0/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch06800}【与助】{r}へッ、{r}おととい来やがれッてんだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch06800}【Yosuke】{r}Heh, and don't come back!{w}{c}",
+   "tl": "Heh, and don't come back!"
   },
   {
    "id": "SC_Y/618/0/11",
    "jp": "【与助】{r}ぺッ、ぺッ。{w}{c}",
-   "en": ""
+   "en": "【Yosuke】{r}Ptui, ptui.{w}{c}",
+   "tl": "Ptui, ptui."
   },
   {
    "id": "SC_Y/618/0/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04900}{xa30605}【御厨】{r}よォ。{r}まさかこんな場面で遭うとはな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04900}{xa30605}【Mikuriya】{r}Well. Didn't expect to run into you{r}at a scene like this.{w}{c}",
+   "tl": "Well. Didn't expect to run into you at a scene like this."
   },
   {
    "id": "SC_Y/618/0/13",
    "jp": "【御厨】{r}俺たちも今やっと{r}飯にありついたところだ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}We only just got around to eating{r}ourselves.{w}{c}",
+   "tl": "We only just got around to eating ourselves."
   },
   {
    "id": "SC_Y/618/0/14",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}お前も見ていただろう？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}You saw all that, didn't you?{w}{c}",
+   "tl": "You saw all that, didn't you?"
   },
   {
    "id": "SC_Y/618/0/15",
    "jp": "【御厨】{r}こんな店にまで入り込んで{r}ゆすりたかりを働くとは、{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}To come all the way into a shop like{r}this to shake people down...{w}{c}",
+   "tl": "To come all the way into a shop like this to shake people down..."
   },
   {
    "id": "SC_Y/618/0/16",
    "jp": "【御厨】{r}近頃の{l}破落戸{(}ごろつき{)}は仕事熱心だ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}the hoodlums these days are mighty{r}dedicated to their work.{w}{c}",
+   "tl": "the hoodlums these days are mighty dedicated to their work."
   },
   {
    "id": "SC_Y/618/0/17",
    "jp": "【御厨】{r}お前だったら、{r}ああいうのはどうやってあしらう？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}How would you deal with that sort?{w}{c}",
+   "tl": "How would you deal with that sort?"
   },
   {
    "id": "SC_Y/618/0/18",
@@ -108,32 +126,38 @@
   {
    "id": "SC_Y/618/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}ほう―――。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Oh—?{w}{c}",
+   "tl": "Oh—?"
   },
   {
    "id": "SC_Y/618/2/1",
    "jp": "【御厨】{r}お前は、腕っ節だけが{r}自慢という訳ではないんだな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}So you're not a man who only prides{r}himself on his fists.{w}{c}",
+   "tl": "So you're not a man who only prides himself on his fists."
   },
   {
    "id": "SC_Y/618/2/2",
    "jp": "【御厨】{r}だが、話してまるく収まれば、{r}それよりいい手はないが、{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Mind you, if a talk settles it{r}peacefully, there's no better way,{w}{c}",
+   "tl": "Mind you, if a talk settles it peacefully, there's no better way,"
   },
   {
    "id": "SC_Y/618/2/3",
    "jp": "【御厨】{r}何の戒めもなく終わってしまえば、{r}奴らは幾度でも同じ事を繰り返す。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}but if it ends with no lesson{r}learned, they'll do the same thing{w}{c}【Mikuriya】{r}again and again.{w}{c}",
+   "tl": "but if it ends with no lesson learned, they'll do the same thing again and again."
   },
   {
    "id": "SC_Y/618/2/4",
    "jp": "【御厨】{r}そういう時こそ同心の出番だ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}That's just when a constable is{r}needed.{w}{c}",
+   "tl": "That's just when a constable is needed."
   },
   {
    "id": "SC_Y/618/2/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}お前が苦い役を演じる事があれば{r}代わりに俺がたっぷり絞ってやろう。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}If you ever have to play the bad{r}guy, I'll give them a good wringing{w}{c}【Mikuriya】{r}in your stead.{w}{c}",
+   "tl": "If you ever have to play the bad guy, I'll give them a good wringing in your stead."
   },
   {
    "id": "SC_Y/618/2/6",
@@ -143,22 +167,26 @@
   {
    "id": "SC_Y/618/3/0",
    "jp": "【御厨】{r}確かにそれは正論だが―――、{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}True, that's a fair argument—{w}{c}",
+   "tl": "True, that's a fair argument—"
   },
   {
    "id": "SC_Y/618/3/1",
    "jp": "【御厨】{r}俺の立場からいわせてもらえば、{r}やはり聞き捨てならんな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}but speaking from my position, I{r}can't let it pass.{w}{c}",
+   "tl": "but speaking from my position, I can't let it pass."
   },
   {
    "id": "SC_Y/618/3/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}その{l}物騒{(}ぶっそう{)}な拳に、{r}ちゃんといい聞かせておけ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Keep a firm hand on those dangerous{r}fists of yours.{w}{c}",
+   "tl": "Keep a firm hand on those dangerous fists of yours."
   },
   {
    "id": "SC_Y/618/3/3",
    "jp": "【御厨】{r}{l}脆{(}もろ{)}いものを壊す事が正義とは、{r}誰も認めてはくれぬからな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}No one will ever call breaking{r}fragile things justice.{w}{c}",
+   "tl": "No one will ever call breaking fragile things justice."
   },
   {
    "id": "SC_Y/618/3/4",
@@ -168,32 +196,38 @@
   {
    "id": "SC_Y/618/4/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04905}【御厨】{r}何！？{r}そいつは意外だな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04905}【Mikuriya】{r}What?! Now that's a surprise.{w}{c}",
+   "tl": "What?! Now that's a surprise."
   },
   {
    "id": "SC_Y/618/4/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}お前が{r}どうか、こいつでまるく―――{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}You'd say, \"Please, let this smooth{r}things over—\"{w}{c}",
+   "tl": "You'd say, \"Please, let this smooth things over—\""
   },
   {
    "id": "SC_Y/618/4/2",
    "jp": "【御厨】{r}などといって、{r}{l}袖{(}そで{)}の下でも渡すのか？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}and slip them a bribe under the{r}sleeve?{w}{c}",
+   "tl": "and slip them a bribe under the sleeve?"
   },
   {
    "id": "SC_Y/618/4/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}それはある意味{r}{l}賢{(}かしこ{)}い選択のように見えるが、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}In a way that might look like a{r}clever choice,{w}{c}",
+   "tl": "In a way that might look like a clever choice,"
   },
   {
    "id": "SC_Y/618/4/4",
    "jp": "【御厨】{r}行く末は結局、{l}喧嘩{(}けんか{)}だろうよ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}but in the end it'll come to a fight{r}anyhow.{w}{c}",
+   "tl": "but in the end it'll come to a fight anyhow."
   },
   {
    "id": "SC_Y/618/4/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}どちらかといえば、その方が{r}お前向きのように思えるがな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}If anything, that seems more your{r}style.{w}{c}",
+   "tl": "If anything, that seems more your style."
   },
   {
    "id": "SC_Y/618/4/6",

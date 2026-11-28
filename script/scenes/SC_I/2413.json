@@ -7,7 +7,8 @@
   {
    "id": "SC_I/2413/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}見張り櫓{focw30}{mi0}{mu11}{_}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}Watchtower{focw30}{mi0}{mu11}{_}",
+   "tl_cap": "Watchtower"
   },
   {
    "id": "SC_I/2413/1/0",
@@ -18,42 +19,50 @@
   {
    "id": "SC_I/2413/1/1",
    "jp": "【們天丸】{r}・・・んあ？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}...Nnah?{w}{c}",
+   "tl": "...Nnah?"
   },
   {
    "id": "SC_I/2413/1/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30388}【們天丸】{r}こないなとこで奇遇やな～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30388}【Montenmaru】{r}Fancy meetin' ya in a place like{r}this~.{w}{c}",
+   "tl": "Fancy meetin' ya in a place like this~."
   },
   {
    "id": "SC_I/2413/1/3",
    "jp": "【們天丸】{r}わいは見てのとおり{r}お昼寝中や～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}As ya can see, I'm takin' a nap~.{w}{c}",
+   "tl": "As ya can see, I'm takin' a nap~."
   },
   {
    "id": "SC_I/2413/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}あんさんは、{r}どーせ修行とか鍛錬とかやろ～？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}And you, I bet it's trainin' or{r}drillin' or somethin', huh~?{w}{c}",
+   "tl": "And you, I bet it's trainin' or drillin' or somethin', huh~?"
   },
   {
    "id": "SC_I/2413/1/5",
    "jp": "【們天丸】{r}ホンマ、{r}飽きもせんとようやるわ～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Honestly, ya never get tired of it~.{w}{c}",
+   "tl": "Honestly, ya never get tired of it~."
   },
   {
    "id": "SC_I/2413/1/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}なあ。{r}たまにはわいと遊びに行こや？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Hey. Come have some fun with me for{r}once, huh?{w}{c}",
+   "tl": "Hey. Come have some fun with me for once, huh?"
   },
   {
    "id": "SC_I/2413/1/7",
    "jp": "【們天丸】{r}今からやったら、えー時間に{r}吉原に着けるでえ？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}If we head out now, we'll hit{r}Yoshiwara right at the good hour, ya{w}{c}【Montenmaru】{r}know?{w}{c}",
+   "tl": "If we head out now, we'll hit Yoshiwara right at the good hour, ya know?"
   },
   {
    "id": "SC_I/2413/1/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}へへへ、正直にいうてみい？{r}ズバリ、興味津々なのはどれや～？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}Heh heh heh, c'mon, be honest.{r}What's got ya most curious, eh~?{w}{c}",
+   "tl": "Heh heh heh, c'mon, be honest. What's got ya most curious, eh~?"
   },
   {
    "id": "SC_I/2413/1/9",
@@ -63,17 +72,20 @@
   {
    "id": "SC_I/2413/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}【們天丸】{r}わはははははッ、{r}この、一丁前に～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}【Montenmaru】{r}Wa ha ha ha ha ha! Look at you,{r}actin' all grown up~.{w}{c}",
+   "tl": "Wa ha ha ha ha ha! Look at you, actin' all grown up~."
   },
   {
    "id": "SC_I/2413/2/1",
    "jp": "【們天丸】{r}よしッ、決まりや！！{r}わいが連れてったるッ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}All right, it's settled!! I'll take{r}ya there!{w}{c}",
+   "tl": "All right, it's settled!! I'll take ya there!"
   },
   {
    "id": "SC_I/2413/2/2",
    "jp": "【們天丸】{r}そんでもって、{r}今夜は――――――、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}And then, tonight we'll——{w}{c}",
+   "tl": "And then, tonight we'll——"
   },
   {
    "id": "SC_I/2413/2/3",
@@ -83,17 +95,20 @@
   {
    "id": "SC_I/2413/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}おうおう、{r}生意気いいおって。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Oho, listen to the mouth on you.{w}{c}",
+   "tl": "Oho, listen to the mouth on you."
   },
   {
    "id": "SC_I/2413/3/1",
    "jp": "【們天丸】{r}とにかく、{r}あんたさえその気なら、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Anyway, as long as you're up for it,{w}{c}",
+   "tl": "Anyway, as long as you're up for it,"
   },
   {
    "id": "SC_I/2413/3/2",
    "jp": "【們天丸】{r}わいが連れてったるでえ～！！{r}そんでもって、今夜は―――、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}I'll take ya there~!! And then,{r}tonight we'll—{w}{c}",
+   "tl": "I'll take ya there~!! And then, tonight we'll—"
   },
   {
    "id": "SC_I/2413/3/3",
@@ -109,22 +124,26 @@
   {
    "id": "SC_I/2413/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02503}【們天丸】{r}あかん！！{r}あかんで～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02503}【Montenmaru】{r}No way!! No way, pal~.{w}{c}",
+   "tl": "No way!! No way, pal~."
   },
   {
    "id": "SC_I/2413/4/2",
    "jp": "【們天丸】{r}そんな事ばっかに、{r}貴重な時間を費やしてええんか！？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Ya really gonna spend your precious{r}time on nothin' but that!?{w}{c}",
+   "tl": "Ya really gonna spend your precious time on nothin' but that!?"
   },
   {
    "id": "SC_I/2413/4/3",
    "jp": "【們天丸】{r}世の中にはも～っと、{r}楽しい事、たくさんあるんやで！？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}There's way more fun stuff in the{r}world, ya know!?{w}{c}",
+   "tl": "There's way more fun stuff in the world, ya know!?"
   },
   {
    "id": "SC_I/2413/4/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02501}【們天丸】{r}あー、もー、あかんッ！！{r}こうなったら力尽くでも―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02501}【Montenmaru】{r}Argh, that's it, no good!! Now I'll{r}drag ya there by force if I—{w}{c}",
+   "tl": "Argh, that's it, no good!! Now I'll drag ya there by force if I—"
   },
   {
    "id": "SC_I/2413/4/5",
@@ -134,32 +153,38 @@
   {
    "id": "SC_I/2413/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【們天丸】{r}はッ―――！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【Montenmaru】{r}Huh—!?{w}{c}",
+   "tl": "Huh—!?"
   },
   {
    "id": "SC_I/2413/5/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}あ・・・あははははッ。{r}すまん。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Ah... ah ha ha ha ha. Sorry.{w}{c}",
+   "tl": "Ah... ah ha ha ha ha. Sorry."
   },
   {
    "id": "SC_I/2413/5/2",
    "jp": "【們天丸】{r}わい、{r}ちょっと用事、思いだしてん。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}I, uh, just remembered somethin' I{r}gotta do.{w}{c}",
+   "tl": "I, uh, just remembered somethin' I gotta do."
   },
   {
    "id": "SC_I/2413/5/3",
    "jp": "{xa30389}【們天丸】{r}ほな、これで～。{w}{c}",
-   "en": ""
+   "en": "{xa30389}【Montenmaru】{r}See ya, then~.{w}{c}",
+   "tl": "See ya, then~."
   },
   {
    "id": "SC_I/2413/5/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}・・・何も、俺の顔を見て{r}逃げる事はないだろうに。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}...No need to run off just from{r}seeing my face.{w}{c}",
+   "tl": "...No need to run off just from seeing my face."
   },
   {
    "id": "SC_I/2413/5/5",
    "jp": "【九桐】{r}俺は別に{r}保護者じゃないんだぞ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'm not his guardian or anything.{w}{c}",
+   "tl": "I'm not his guardian or anything."
   },
   {
    "id": "SC_I/2413/5/6",
@@ -170,7 +195,8 @@
   {
    "id": "SC_I/2413/5/7",
    "jp": "【九桐】{r}・・・まあいいか。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}...Ah, well.{w}{c}",
+   "tl": "...Ah, well."
   },
   {
    "id": "SC_I/2413/5/8",
@@ -180,17 +206,20 @@
   {
    "id": "SC_I/2413/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}よう、お前もここに登りに来たのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Yo, you came up here to climb too?{w}{c}",
+   "tl": "Yo, you came up here to climb too?"
   },
   {
    "id": "SC_I/2413/6/1",
    "jp": "【九桐】{r}ふむ・・・ちょうど良い機会だから{r}ひとつ訊かせてもらおう。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Hm... This is a good chance, so let{r}me ask you something.{w}{c}",
+   "tl": "Hm... This is a good chance, so let me ask you something."
   },
   {
    "id": "SC_I/2413/6/2",
    "jp": "【九桐】{r}お前には、武道以外に{r}好きな事があるか？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Do you like anything besides martial{r}arts?{w}{c}",
+   "tl": "Do you like anything besides martial arts?"
   },
   {
    "id": "SC_I/2413/6/3",
@@ -200,22 +229,26 @@
   {
    "id": "SC_I/2413/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}あははは、そうだろうな。{r}それが普通だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha, I thought so. That's{r}normal.{w}{c}",
+   "tl": "Ha ha ha, I thought so. That's normal."
   },
   {
    "id": "SC_I/2413/7/1",
    "jp": "【九桐】{r}たま～に、俺みたいな{r}武術馬鹿もいるが、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Once in a blue moon there's a{r}martial arts nut like me, but{w}{c}",
+   "tl": "Once in a blue moon there's a martial arts nut like me, but"
   },
   {
    "id": "SC_I/2413/7/2",
    "jp": "【九桐】{r}それ以外にも楽しみを{r}持っている奴はたくさんいる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}plenty of people have other{r}pleasures besides.{w}{c}",
+   "tl": "plenty of people have other pleasures besides."
   },
   {
    "id": "SC_I/2413/7/3",
    "jp": "【九桐】{r}どちらかといえばその方がいいと、{r}俺は思うんだがな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}If anything, I think that's the{r}better way.{w}{c}",
+   "tl": "If anything, I think that's the better way."
   },
   {
    "id": "SC_I/2413/7/4",
@@ -225,12 +258,14 @@
   {
    "id": "SC_I/2413/8/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}やれやれ、{r}お前も武道馬鹿のクチか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Well, well, so you're a martial arts{r}nut too.{w}{c}",
+   "tl": "Well, well, so you're a martial arts nut too."
   },
   {
    "id": "SC_I/2413/8/1",
    "jp": "【九桐】{r}なら、俺と一緒だ。{r}心置きなく、ともに鍛錬できるな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Then you're just like me. We can{r}train together to our hearts'{w}{c}【Kudo】{r}content.{w}{c}",
+   "tl": "Then you're just like me. We can train together to our hearts' content."
   },
   {
    "id": "SC_I/2413/8/2",
@@ -240,17 +275,20 @@
   {
    "id": "SC_I/2413/9/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}―――と、いうわけで、{r}俺には他に楽しみがなくてな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}—So, that's how it is. I don't have{r}any other pleasures.{w}{c}",
+   "tl": "—So, that's how it is. I don't have any other pleasures."
   },
   {
    "id": "SC_I/2413/9/1",
    "jp": "【九桐】{r}ここで会ったのも{r}何かの縁だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Meeting here must be fate.{w}{c}",
+   "tl": "Meeting here must be fate."
   },
   {
    "id": "SC_I/2413/9/2",
    "jp": "【九桐】{r}さ、手合わせといこうッ！！{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Come on, let's spar!!{w}{c}",
+   "tl": "Come on, let's spar!!"
   },
   {
    "id": "SC_I/2413/9/3",

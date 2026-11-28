@@ -7,12 +7,15 @@
   {
    "id": "SC_Y/416/0/0",
    "jp": "{sbr0}{se013}{sbr1}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}道場{focw30}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00402}{xa30044}【小鈴】{r}おっす！！{r}弓道の見学にでも来たの？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se013}{sbr1}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}Dojo{focw30}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00402}{xa30044}【Kosuzu】{r}Hiya!! Come to watch some archery?{w}{c}",
+   "tl_cap": "Dojo",
+   "tl": "Hiya!! Come to watch some archery?"
   },
   {
    "id": "SC_Y/416/0/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}そうだ、ちょっと見ててよ。{r}もう少しでボクの番なんだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Oh yeah, watch me for a bit. It's{r}almost my turn.{w}{c}",
+   "tl": "Oh yeah, watch me for a bit. It's almost my turn."
   },
   {
    "id": "SC_Y/416/0/2",
@@ -22,47 +25,56 @@
   {
    "id": "SC_Y/416/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}うん。そうこなくっちゃ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Yeah! That's the spirit!!{w}{c}",
+   "tl": "Yeah! That's the spirit!!"
   },
   {
    "id": "SC_Y/416/1/1",
    "jp": "【小鈴】{r}あ、ボクの番だ―――{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Oh, it's my turn—{w}{c}",
+   "tl": "Oh, it's my turn—"
   },
   {
    "id": "SC_Y/416/1/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}・・・外しても笑わないでよ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}...Don't laugh if I miss, okay?{w}{c}",
+   "tl": "...Don't laugh if I miss, okay?"
   },
   {
    "id": "SC_Y/416/1/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}よおおっっし、いくぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Alriiight, here goes!!{w}{c}",
+   "tl": "Alriiight, here goes!!"
   },
   {
    "id": "SC_Y/416/1/4",
    "jp": "{w30}{sbi0}{bk0}{w10}{sbi0}{bk1}{ef47s1bn}{w5}{ef10s3bn}{w30}【小鈴】{r}やったッ！！{r}大当たりッ、{l}金的{(}きんてき{)}だよッ！！{w}{c}",
-   "en": ""
+   "en": "{w30}{sbi0}{bk0}{w10}{sbi0}{bk1}{ef47s1bn}{w5}{ef10s3bn}{w30}【Kosuzu】{r}I did it!! Bull's-eye, dead center{r}on the gold!!{w}{c}",
+   "tl": "I did it!! Bull's-eye, dead center on the gold!!"
   },
   {
    "id": "SC_Y/416/1/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}{xa30050}【小鈴】{r}ね、ボクも結構やるモンでしょ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}{xa30050}【Kosuzu】{r}See, I'm pretty good, huh?{w}{c}",
+   "tl": "See, I'm pretty good, huh?"
   },
   {
    "id": "SC_Y/416/1/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}さてとッ、気分もいいし、{r}今日はこれでお終いッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Okay! I'm in a good mood, so that's{r}it for today.{w}{c}",
+   "tl": "Okay! I'm in a good mood, so that's it for today."
   },
   {
    "id": "SC_Y/416/1/7",
    "jp": "【小鈴】{r}ね、母屋の方へも寄ってよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hey, drop by the main house too.{w}{c}",
+   "tl": "Hey, drop by the main house too."
   },
   {
    "id": "SC_Y/416/1/8",
    "jp": "【小鈴】{r}もらい物の{l}羊羹{(}ようかん{)}があるんだ。{r}これが、甘くておいしいんだあ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Somebody gave us some yokan. It's so{r}sweet and yummy.{w}{c}",
+   "tl": "Somebody gave us some yokan. It's so sweet and yummy."
   },
   {
    "id": "SC_Y/416/1/9",
@@ -72,37 +84,44 @@
   {
    "id": "SC_Y/416/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}もうッ、ノリが悪いなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Jeez, you're no fun.{w}{c}",
+   "tl": "Jeez, you're no fun."
   },
   {
    "id": "SC_Y/416/2/1",
    "jp": "【小鈴】{r}そんなんじゃ、{r}女の子にもてないぞッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Act like that and girls won't like{r}you, y'know!{w}{c}",
+   "tl": "Act like that and girls won't like you, y'know!"
   },
   {
    "id": "SC_Y/416/2/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}あ、ボクの番だ―――{r}じゃ、ちょっと行って来る。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Oh, it's my turn— Be right back.{w}{c}",
+   "tl": "Oh, it's my turn— Be right back."
   },
   {
    "id": "SC_Y/416/2/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w5}{ef10s1bn}{w30}【小鈴】{r}あ～あ・・・。{r}外しちゃったよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w5}{ef10s1bn}{w30}【Kosuzu】{r}Aww... I missed.{w}{c}",
+   "tl": "Aww... I missed."
   },
   {
    "id": "SC_Y/416/2/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}う～ん。{r}・・・うまくいかないなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Hmmm... It's just not working...{w}{c}",
+   "tl": "Hmmm... It's just not working..."
   },
   {
    "id": "SC_Y/416/2/5",
    "jp": "【小鈴】{r}もう、今日はやめとこ。{r}ボク、帰るよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}That's it, I'm done for today. I'm{r}going home.{w}{c}",
+   "tl": "That's it, I'm done for today. I'm going home."
   },
   {
    "id": "SC_Y/416/2/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}{xa30047}【小鈴】{r}じゃあねッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}{xa30047}【Kosuzu】{r}See ya!{w}{c}",
+   "tl": "See ya!"
   },
   {
    "id": "SC_Y/416/2/7",
@@ -112,12 +131,14 @@
   {
    "id": "SC_Y/416/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}そっかあ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_Y/416/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}じゃあ、またね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Well, see you later.{w}{c}",
+   "tl": "Well, see you later."
   },
   {
    "id": "SC_Y/416/3/2",

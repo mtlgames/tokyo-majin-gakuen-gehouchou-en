@@ -7,28 +7,33 @@
   {
    "id": "SC_I/2611/0/0",
    "jp": "{sbr0}{se024}{sbr1}{se060}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}内藤新宿{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch01802}{xa30272}【桔梗】{r}おや、あんたも来てたのかい。{w}{c}",
-   "en": "{sbr0}{se024}{sbr1}{se060}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch01802}{xa30272}【桔梗】{r}おや、あんたも来てたのかい。{w}{c}",
-   "tl_cap": "Naito-Shinjuku"
+   "en": "{sbr0}{se024}{sbr1}{se060}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch01802}{xa30272}【Kikyo】{r}Well, so you came here too.{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Well, so you came here too."
   },
   {
    "id": "SC_I/2611/0/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ここもしょっちゅう来てるせいで、{r}随分と馴染みになっちまった。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}I come here so often, it's gotten to{r}feel quite familiar.{w}{c}",
+   "tl": "I come here so often, it's gotten to feel quite familiar."
   },
   {
    "id": "SC_I/2611/0/2",
    "jp": "【桔梗】{r}あんたは知ってるかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Do you know about it?{w}{c}",
+   "tl": "Do you know about it?"
   },
   {
    "id": "SC_I/2611/0/3",
    "jp": "【桔梗】{r}夕方、この時間、人の雑踏の{r}中で耳をすますと―――{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}At this hour, in the evening, if you{r}listen closely amid the bustling{w}{c}【Kikyo】{r}crowd—{w}{c}",
+   "tl": "At this hour, in the evening, if you listen closely amid the bustling crowd—"
   },
   {
    "id": "SC_I/2611/0/4",
    "jp": "【桔梗】{r}ほら、聞こえるだろう？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}there, you hear it, don't you?{w}{c}",
+   "tl": "there, you hear it, don't you?"
   },
   {
    "id": "SC_I/2611/0/5",
@@ -38,27 +43,32 @@
   {
    "id": "SC_I/2611/1/0",
    "jp": "【桔梗】{r}そうだろう？{r}聞こえる・・・{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}You do, don't you? You can hear{r}it...{w}{c}",
+   "tl": "You do, don't you? You can hear it..."
   },
   {
    "id": "SC_I/2611/1/1",
    "jp": "【桔梗】{r}誰だろうね？この雑踏のずっと{r}奥の方から笛の音が聞こえるんだ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Who could it be, I wonder? A flute{r}plays from somewhere far back in the{w}{c}【Kikyo】{r}crowd.{w}{c}",
+   "tl": "Who could it be, I wonder? A flute plays from somewhere far back in the crowd."
   },
   {
    "id": "SC_I/2611/1/2",
    "jp": "【桔梗】{r}悲しげだったり、{r}陽気だったり―――{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Sometimes mournful, sometimes{r}cheerful—{w}{c}",
+   "tl": "Sometimes mournful, sometimes cheerful—"
   },
   {
    "id": "SC_I/2611/1/3",
    "jp": "【桔梗】{r}何だかもう、他人のような気が{r}しなくてね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Somehow it doesn't feel like a{r}stranger anymore.{w}{c}",
+   "tl": "Somehow it doesn't feel like a stranger anymore."
   },
   {
    "id": "SC_I/2611/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}いいねえ、こういうのもさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}It's nice, this sort of thing, you{r}know.{w}{c}",
+   "tl": "It's nice, this sort of thing, you know."
   },
   {
    "id": "SC_I/2611/1/5",
@@ -68,32 +78,38 @@
   {
    "id": "SC_I/2611/2/0",
    "jp": "【桔梗】{r}そうかい。{r}あんたに聞こえないこれは―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Is that so. If you can't hear it,{r}then this—{w}{c}",
+   "tl": "Is that so. If you can't hear it, then this—"
   },
   {
    "id": "SC_I/2611/2/1",
    "jp": "【桔梗】{r}もしかすると、この世のものじゃ{r}ないのかも知れないねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}maybe it isn't something of this{r}world, you know.{w}{c}",
+   "tl": "maybe it isn't something of this world, you know."
   },
   {
    "id": "SC_I/2611/2/2",
    "jp": "【桔梗】{r}あたしに聞こえるのは笛の音さ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}What I hear is the sound of a flute.{w}{c}",
+   "tl": "What I hear is the sound of a flute."
   },
   {
    "id": "SC_I/2611/2/3",
    "jp": "【桔梗】{r}悲しげだったり、陽気だったり、{r}毎日―――人の心のように変わる、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Sometimes mournful, sometimes{r}cheerful, changing every day—like a{w}{c}【Kikyo】{r}person's heart.{w}{c}",
+   "tl": "Sometimes mournful, sometimes cheerful, changing every day—like a person's heart."
   },
   {
    "id": "SC_I/2611/2/4",
    "jp": "【桔梗】{r}そんな笛の音なんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's the kind of flute it is.{w}{c}",
+   "tl": "That's the kind of flute it is."
   },
   {
    "id": "SC_I/2611/2/5",
    "jp": "【桔梗】{r}もう一度、耳をすましてごらんな。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Try listening closely once more.{w}{c}",
+   "tl": "Try listening closely once more."
   },
   {
    "id": "SC_I/2611/2/6",
@@ -103,37 +119,44 @@
   {
    "id": "SC_I/2611/3/0",
    "jp": "【桔梗】{r}そうなのかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Is that so?{w}{c}",
+   "tl": "Is that so?"
   },
   {
    "id": "SC_I/2611/3/1",
    "jp": "【桔梗】{r}聞こえるような、{r}聞こえないような―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Like you can hear it, and yet you{r}can't—{w}{c}",
+   "tl": "Like you can hear it, and yet you can't—"
   },
   {
    "id": "SC_I/2611/3/2",
    "jp": "【桔梗】{r}そんな感じかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}that kind of feeling?{w}{c}",
+   "tl": "that kind of feeling?"
   },
   {
    "id": "SC_I/2611/3/3",
    "jp": "【桔梗】{r}あたしには笛の音が{r}聞こえるんだけど、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I can hear a flute, though,{w}{c}",
+   "tl": "I can hear a flute, though,"
   },
   {
    "id": "SC_I/2611/3/4",
    "jp": "【桔梗】{r}これはあたしの空耳なのかも{r}知れないねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}so maybe it's just my ears playing{r}tricks on me.{w}{c}",
+   "tl": "so maybe it's just my ears playing tricks on me."
   },
   {
    "id": "SC_I/2611/3/5",
    "jp": "【桔梗】{r}雑踏が生み出す偶然の音。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}A chance sound born of the crowd.{w}{c}",
+   "tl": "A chance sound born of the crowd."
   },
   {
    "id": "SC_I/2611/3/6",
    "jp": "【桔梗】{r}あたしの心の音がこの町に{r}響いているのかもしれないねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Perhaps it's the sound of my own{r}heart echoing through this town.{w}{c}",
+   "tl": "Perhaps it's the sound of my own heart echoing through this town."
   },
   {
    "id": "SC_I/2611/3/7",
@@ -143,17 +166,20 @@
   {
    "id": "SC_I/2611/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}あ～あ。{r}俺はこの町にゃもう飽きたぜ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Ugh. I'm sick of this town already.{w}{c}",
+   "tl": "Ugh. I'm sick of this town already."
   },
   {
    "id": "SC_I/2611/4/1",
    "jp": "【風祭】{r}だいたい、いつも桔梗に{r}つきあわされてよ、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I mean, I always get dragged along{r}by Kikyo,{w}{c}",
+   "tl": "I mean, I always get dragged along by Kikyo,"
   },
   {
    "id": "SC_I/2611/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}おい、たまにはお前、{r}俺と代われよ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Hey, you, trade places with me for{r}once!!{w}{c}",
+   "tl": "Hey, you, trade places with me for once!!"
   },
   {
    "id": "SC_I/2611/4/3",
@@ -163,42 +189,50 @@
   {
    "id": "SC_I/2611/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}あ、いや、やっぱいいや。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}Ah, no, never mind.{w}{c}",
+   "tl": "Ah, no, never mind."
   },
   {
    "id": "SC_I/2611/5/1",
    "jp": "【風祭】{r}これはこれで途中で{r}団子とか食えるしな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}This way I get to eat dumplin's and{r}stuff along the way.{w}{c}",
+   "tl": "This way I get to eat dumplin's and stuff along the way."
   },
   {
    "id": "SC_I/2611/5/2",
    "jp": "【風祭】{r}桔梗のヤツもそういうトコじゃ{r}ケチじゃないんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Kikyo ain't stingy about that kinda{r}thing, y'know.{w}{c}",
+   "tl": "Kikyo ain't stingy about that kinda thing, y'know."
   },
   {
    "id": "SC_I/2611/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}・・・ま、その分仕事はきついけどな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}...'Course, the work's that much{r}harder.{w}{c}",
+   "tl": "...'Course, the work's that much harder."
   },
   {
    "id": "SC_I/2611/5/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}さーてと、{r}んじゃ、さっさと行こうぜ、桔梗。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Aaalright, let's get a move on,{r}Kikyo.{w}{c}",
+   "tl": "Aaalright, let's get a move on, Kikyo."
   },
   {
    "id": "SC_I/2611/5/5",
    "jp": "【桔梗】{r}ふふふ、はいはい。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh, yes, yes.{w}{c}",
+   "tl": "Heh heh, yes, yes."
   },
   {
    "id": "SC_I/2611/5/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}それじゃ、次の機会には是非{r}あんたも手伝っとくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well then, next time you must lend{r}us a hand too.{w}{c}",
+   "tl": "Well then, next time you must lend us a hand too."
   },
   {
    "id": "SC_I/2611/5/7",
    "jp": "{xa30275}【桔梗】{r}じゃ、またね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you later.{w}{c}",
+   "tl": "See you later."
   },
   {
    "id": "SC_I/2611/5/8",
@@ -208,42 +242,50 @@
   {
    "id": "SC_I/2611/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なんだよケチくせえ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}What, you cheapskate!!{w}{c}",
+   "tl": "What, you cheapskate!!"
   },
   {
    "id": "SC_I/2611/6/1",
    "jp": "【風祭】{r}お前はいいよなあ、いつも一人で{r}好きな場所いってさ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Must be nice for you, always goin'{r}wherever you like on your own.{w}{c}",
+   "tl": "Must be nice for you, always goin' wherever you like on your own."
   },
   {
    "id": "SC_I/2611/6/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}そうだッ、御屋形様にいって{r}俺とお前の役目、変えてもらおう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}I know! I'll ask the Master to{r}switch our jobs, yours and mine.{w}{c}",
+   "tl": "I know! I'll ask the Master to switch our jobs, yours and mine."
   },
   {
    "id": "SC_I/2611/6/3",
    "jp": "【風祭】{r}覚悟しとけよなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You'd better be ready!{w}{c}",
+   "tl": "You'd better be ready!"
   },
   {
    "id": "SC_I/2611/6/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}さーてと、{r}んじゃ、さっさと行こうぜ、桔梗。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Aaalright, let's get a move on,{r}Kikyo.{w}{c}",
+   "tl": "Aaalright, let's get a move on, Kikyo."
   },
   {
    "id": "SC_I/2611/6/5",
    "jp": "【桔梗】{r}ふふふ、はいはい。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh, yes, yes.{w}{c}",
+   "tl": "Heh heh, yes, yes."
   },
   {
    "id": "SC_I/2611/6/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}それじゃ、次の機会には是非{r}あんたも手伝っとくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well then, next time you must lend{r}us a hand too.{w}{c}",
+   "tl": "Well then, next time you must lend us a hand too."
   },
   {
    "id": "SC_I/2611/6/7",
    "jp": "{xa30275}【桔梗】{r}じゃ、またね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you later.{w}{c}",
+   "tl": "See you later."
   },
   {
    "id": "SC_I/2611/6/8",
@@ -253,37 +295,44 @@
   {
    "id": "SC_I/2611/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}なッ、何だよッ、俺はそういうつもりで{r}いったんじゃねェぞッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What!? That ain't what I meant by{r}it!!{w}{c}",
+   "tl": "Wh-What!? That ain't what I meant by it!!"
   },
   {
    "id": "SC_I/2611/7/1",
    "jp": "【風祭】{r}お前と一緒に行きたいなんて・・・、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Like I'd wanna go with you...{w}{c}",
+   "tl": "Like I'd wanna go with you..."
   },
   {
    "id": "SC_I/2611/7/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}絶対、そんな意味じゃねェからなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}That's absolutely not what I meant,{r}got it!?{w}{c}",
+   "tl": "That's absolutely not what I meant, got it!?"
   },
   {
    "id": "SC_I/2611/7/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}さーてと、{r}んじゃ、さっさと行こうぜ、桔梗。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Aaalright, let's get a move on,{r}Kikyo.{w}{c}",
+   "tl": "Aaalright, let's get a move on, Kikyo."
   },
   {
    "id": "SC_I/2611/7/4",
    "jp": "【桔梗】{r}ふふふ、はいはい。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Heh heh, yes, yes.{w}{c}",
+   "tl": "Heh heh, yes, yes."
   },
   {
    "id": "SC_I/2611/7/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}それじゃ、次の機会には是非{r}あんたも手伝っとくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well then, next time you must lend{r}us a hand too.{w}{c}",
+   "tl": "Well then, next time you must lend us a hand too."
   },
   {
    "id": "SC_I/2611/7/6",
    "jp": "{xa30275}【桔梗】{r}じゃ、またね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you later.{w}{c}",
+   "tl": "See you later."
   },
   {
    "id": "SC_I/2611/7/7",
@@ -298,17 +347,20 @@
   {
    "id": "SC_I/2611/9/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02300}{xa30344}【奈涸】{r}やあ、君か。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02300}{xa30344}【Nagare】{r}Ah, it's you.{w}{c}",
+   "tl": "Ah, it's you."
   },
   {
    "id": "SC_I/2611/9/1",
    "jp": "【奈涸】{r}俺は今、{l}商{(}あきな{)}いが一つ終わって{r}店に戻る所なんだ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}I've just finished a bit of{r}business, and I'm on my way back to{w}{c}【Nagare】{r}the shop.{w}{c}",
+   "tl": "I've just finished a bit of business, and I'm on my way back to the shop."
   },
   {
    "id": "SC_I/2611/9/2",
    "jp": "【奈涸】{r}今日の商い―――、{r}どうだったと見える？{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Today's business—how do you think it{r}went?{w}{c}",
+   "tl": "Today's business—how do you think it went?"
   },
   {
    "id": "SC_I/2611/9/3",
@@ -318,22 +370,26 @@
   {
    "id": "SC_I/2611/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02302}【奈涸】{r}そうなんだ。商売人がこんな事を{r}いうのはいけないかもしれないが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02302}【Nagare】{r}That's right. A merchant probably{r}shouldn't say this, but{w}{c}",
+   "tl": "That's right. A merchant probably shouldn't say this, but"
   },
   {
    "id": "SC_I/2611/10/1",
    "jp": "【奈涸】{r}今日はやたら取引が{r}うまくいってな。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}my dealings went remarkably well{r}today.{w}{c}",
+   "tl": "my dealings went remarkably well today."
   },
   {
    "id": "SC_I/2611/10/2",
    "jp": "【奈涸】{r}ときに、君は今、暇なのか？{r}良かったら、店に寄っていくといい。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}By the way, are you free right now?{r}If you like, stop by the shop.{w}{c}",
+   "tl": "By the way, are you free right now? If you like, stop by the shop."
   },
   {
    "id": "SC_I/2611/10/3",
    "jp": "【奈涸】{r}懐が暖かいうちに、{r}一杯つけようと思ってるんでね。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}I'm thinking of having a drink while{r}my purse is still warm.{w}{c}",
+   "tl": "I'm thinking of having a drink while my purse is still warm."
   },
   {
    "id": "SC_I/2611/10/4",
@@ -343,17 +399,20 @@
   {
    "id": "SC_I/2611/11/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02306}【奈涸】{r}まあ、そんな所だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02306}【Nagare】{r}Well, something like that.{w}{c}",
+   "tl": "Well, something like that."
   },
   {
    "id": "SC_I/2611/11/1",
    "jp": "【奈涸】{r}商売というものは波のない、{r}ぼちぼちが一番ともいえるが・・・{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}In business, one might say steady{r}and modest, with no ups and downs,{w}{c}【Nagare】{r}is best...{w}{c}",
+   "tl": "In business, one might say steady and modest, with no ups and downs, is best..."
   },
   {
    "id": "SC_I/2611/11/2",
    "jp": "【奈涸】{r}明日はもう少し―――、{r}期待したいところだな。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}but tomorrow, I'd like to hope for a{r}little more.{w}{c}",
+   "tl": "but tomorrow, I'd like to hope for a little more."
   },
   {
    "id": "SC_I/2611/11/3",
@@ -363,22 +422,26 @@
   {
    "id": "SC_I/2611/12/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02306}【奈涸】{r}そうなんだ。{r}最近、どうも不景気でな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02306}【Nagare】{r}That's right. Business has been slow{r}lately.{w}{c}",
+   "tl": "That's right. Business has been slow lately."
   },
   {
    "id": "SC_I/2611/12/1",
    "jp": "【奈涸】{r}今日はもう、{r}あきらめて帰るしかなさそうだ。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Seems there's nothing for it today{r}but to give up and head home.{w}{c}",
+   "tl": "Seems there's nothing for it today but to give up and head home."
   },
   {
    "id": "SC_I/2611/12/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02302}【奈涸】{r}君も戻るところなら、{r}村まで一緒に帰るとしよう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02302}【Nagare】{r}If you're heading back too, let's{r}walk to the village together.{w}{c}",
+   "tl": "If you're heading back too, let's walk to the village together."
   },
   {
    "id": "SC_I/2611/12/3",
    "jp": "【奈涸】{r}ひょっとしたら君の幸運を{r}分けてもらえるかもしれないしな。{w}{c}",
-   "en": ""
+   "en": "【Nagare】{r}Perhaps you'll share a bit of your{r}good fortune with me.{w}{c}",
+   "tl": "Perhaps you'll share a bit of your good fortune with me."
   },
   {
    "id": "SC_I/2611/12/4",

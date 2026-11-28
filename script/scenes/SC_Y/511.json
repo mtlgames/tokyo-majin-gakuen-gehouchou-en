@@ -7,22 +7,27 @@
   {
    "id": "SC_Y/511/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}河原{focw30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よお。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}Riverbank{focw30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【Yukei】{r}Hello there.{w}{c}",
+   "tl_cap": "Riverbank",
+   "tl": "Hello there."
   },
   {
    "id": "SC_Y/511/0/1",
    "jp": "【雄慶】{r}お主も見回りだろう？{r}ご苦労さん。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}You're on patrol too, I take it?{r}Good work.{w}{c}",
+   "tl": "You're on patrol too, I take it? Good work."
   },
   {
    "id": "SC_Y/511/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}ところで{r}見回りといえば―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Speaking of patrols, by the way—{w}{c}",
+   "tl": "Speaking of patrols, by the way—"
   },
   {
    "id": "SC_Y/511/0/3",
    "jp": "【雄慶】{r}お主はいつも、{r}どの辺りに行くんだ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}where do you usually go?{w}{c}",
+   "tl": "where do you usually go?"
   },
   {
    "id": "SC_Y/511/0/4",
@@ -32,12 +37,14 @@
   {
    "id": "SC_Y/511/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}そうか。{r}確かに人の住むところだからな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}I see. That is where people live,{r}after all.{w}{c}",
+   "tl": "I see. That is where people live, after all."
   },
   {
    "id": "SC_Y/511/1/1",
    "jp": "【雄慶】{r}賊に狙われる事のないように{r}しっかり見回らないとな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}We must patrol it well, so thieves{r}never target it.{w}{c}",
+   "tl": "We must patrol it well, so thieves never target it."
   },
   {
    "id": "SC_Y/511/1/2",
@@ -47,27 +54,32 @@
   {
    "id": "SC_Y/511/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}ふむ、{r}ひょっとして小鈴殿の道場か？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Hmm, could it be Kosuzu-dono's dojo?{w}{c}",
+   "tl": "Hmm, could it be Kosuzu-dono's dojo?"
   },
   {
    "id": "SC_Y/511/2/1",
    "jp": "【雄慶】{r}あそこならば、俺もたまに{r}足を運ばせてもらっている。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I drop by there myself now and then.{w}{c}",
+   "tl": "I drop by there myself now and then."
   },
   {
    "id": "SC_Y/511/2/2",
    "jp": "【雄慶】{r}道場の雰囲気というのは{r}寺のそれにもよく似ていて、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}The feel of a dojo is much like that{r}of a temple,{w}{c}",
+   "tl": "The feel of a dojo is much like that of a temple,"
   },
   {
    "id": "SC_Y/511/2/3",
    "jp": "【雄慶】{r}なかなか居心地のいいものだからな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}so it is quite a comfortable place.{w}{c}",
+   "tl": "so it is quite a comfortable place."
   },
   {
    "id": "SC_Y/511/2/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}あ、いや―――、{r}もちろん、見回りのついでにだぞ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Ah, no— only while I'm on patrol, of{r}course.{w}{c}",
+   "tl": "Ah, no— only while I'm on patrol, of course."
   },
   {
    "id": "SC_Y/511/2/5",
@@ -77,17 +89,20 @@
   {
    "id": "SC_Y/511/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}お主・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}You...{w}{c}",
+   "tl": "You..."
   },
   {
    "id": "SC_Y/511/3/1",
    "jp": "【雄慶】{r}まあ、情報収集には{r}最適の場所だし―――{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Well, it is the best place for{r}gathering news—{w}{c}",
+   "tl": "Well, it is the best place for gathering news—"
   },
   {
    "id": "SC_Y/511/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00302}【雄慶】{r}すぐに行方をくらます{r}蓬莱寺を見張るにはいい場所かもな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00302}【Yukei】{r}and perhaps a good spot to keep{r}watch on Horaiji, who's forever{w}{c}【Yukei】{r}vanishing.{w}{c}",
+   "tl": "and perhaps a good spot to keep watch on Horaiji, who's forever vanishing."
   },
   {
    "id": "SC_Y/511/3/3",
@@ -97,12 +112,14 @@
   {
    "id": "SC_Y/511/4/0",
    "jp": "【雄慶】{r}まあ、お主も暗くなるまでには{r}龍泉寺へ戻れよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Well, be sure you're back at{r}Ryusenji Temple before dark.{w}{c}",
+   "tl": "Well, be sure you're back at Ryusenji Temple before dark."
   },
   {
    "id": "SC_Y/511/4/1",
    "jp": "{xa30032}【雄慶】{r}それじゃあな―――。{w}{c}",
-   "en": ""
+   "en": "{xa30032}【Yukei】{r}Take care, then—{w}{c}",
+   "tl": "Take care, then—"
   },
   {
    "id": "SC_Y/511/4/2",

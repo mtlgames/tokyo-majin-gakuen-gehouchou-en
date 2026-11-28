@@ -20,62 +20,74 @@
   {
    "id": "SC_I/1910/0/2",
    "jp": "{sbo3}{bk0}{w40}{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}ふむッ―――！？{w}{c}",
-   "en": ""
+   "en": "{sbo3}{bk0}{w40}{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}Hm—?!{w}{c}",
+   "tl": "Hm—?!"
   },
   {
    "id": "SC_I/1910/0/3",
    "jp": "{xa30288}【九桐】{r}お、おうッ。{w}{c}",
-   "en": ""
+   "en": "{xa30288}【Kudo】{r}O-Oh!{w}{c}",
+   "tl": "O-Oh!"
   },
   {
    "id": "SC_I/1910/0/4",
    "jp": "{w20}{mi0}{mu008}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}う～むッ、いかんいかん。{r}また居眠りしてしまったか。{w}{c}",
-   "en": ""
+   "en": "{w20}{mi0}{mu008}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hmmm, no good, no good. Dozed off{r}again, did I?{w}{c}",
+   "tl": "Hmmm, no good, no good. Dozed off again, did I?"
   },
   {
    "id": "SC_I/1910/0/5",
    "jp": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}{l}折角{(}せっかく{)}、法力の心得があるのに、{w}{c}",
-   "en": ""
+   "en": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Here I am with a grounding in holy{r}power,{w}{c}",
+   "tl": "Here I am with a grounding in holy power,"
   },
   {
    "id": "SC_I/1910/0/6",
    "jp": "【九桐】{r}武芸ばっかりに{l}偏{(}かたよ{)}って{r}修行をしないんじゃ、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}but if I train only in martial arts{r}and neglect the rest,{w}{c}",
+   "tl": "but if I train only in martial arts and neglect the rest,"
   },
   {
    "id": "SC_I/1910/0/7",
    "jp": "【九桐】{r}それが{l}衰{(}おとろ{)}えてしまいやしないかと{r}思ってな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I thought it might wither away.{w}{c}",
+   "tl": "I thought it might wither away."
   },
   {
    "id": "SC_I/1910/0/8",
    "jp": "【九桐】{r}久々にやってみたは、{r}みたんだが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So I gave it a try for the first{r}time in ages...{w}{c}",
+   "tl": "So I gave it a try for the first time in ages..."
   },
   {
    "id": "SC_I/1910/0/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}馴れない事はよした方が{r}いいのかもしれないな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}but maybe I'd better leave things{r}I'm not used to alone.{w}{c}",
+   "tl": "but maybe I'd better leave things I'm not used to alone."
   },
   {
    "id": "SC_I/1910/0/10",
    "jp": "【九桐】{r}真言だの何だの、小難しい事を{r}繰り返してると、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Repeating mantras and other such{r}fiddly things over and over,{w}{c}",
+   "tl": "Repeating mantras and other such fiddly things over and over,"
   },
   {
    "id": "SC_I/1910/0/11",
    "jp": "【九桐】{r}俺の場合、得られるのは{l}功徳{(}くどく{)}じゃなくて{r}安眠の方だからな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}in my case, what I gain isn't{r}merit—it's a sound night's sleep...{w}{c}",
+   "tl": "in my case, what I gain isn't merit—it's a sound night's sleep..."
   },
   {
    "id": "SC_I/1910/0/12",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}いっその事、面白い武芸の方{r}一辺倒にしてしまうという手もあるが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}I could just give myself over to{r}martial arts, which are more fun,{w}{c}【Kudo】{r}but{w}{c}",
+   "tl": "I could just give myself over to martial arts, which are more fun, but"
   },
   {
    "id": "SC_I/1910/0/13",
    "jp": "【九桐】{r}お前はどう思う？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}what do you think?{w}{c}",
+   "tl": "what do you think?"
   },
   {
    "id": "SC_I/1910/0/14",
@@ -90,22 +102,26 @@
   {
    "id": "SC_I/1910/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}なるほど。好きこそものの上手なれ、{r}という訳だな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}I see. \"What you love, you do well,\"{r}is it?{w}{c}",
+   "tl": "I see. \"What you love, you do well,\" is it?"
   },
   {
    "id": "SC_I/1910/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}実際、この腕で武器を握って{r}{l}闘{(}や{)}りあう事にかけては、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}In truth, when it comes to grabbing{r}a weapon and going at it,{w}{c}",
+   "tl": "In truth, when it comes to grabbing a weapon and going at it,"
   },
   {
    "id": "SC_I/1910/2/2",
    "jp": "【九桐】{r}俺ほど好き者は鬼道衆の中にも{r}そうそういないだろうからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}you won't find many in the Kido Clan{r}who love it as much as I do.{w}{c}",
+   "tl": "you won't find many in the Kido Clan who love it as much as I do."
   },
   {
    "id": "SC_I/1910/2/3",
    "jp": "【九桐】{r}すまんな、参考になった。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Thanks. That helped.{w}{c}",
+   "tl": "Thanks. That helped."
   },
   {
    "id": "SC_I/1910/2/4",
@@ -115,12 +131,14 @@
   {
    "id": "SC_I/1910/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}なるほど。{r}いかにも、お前のいう事が正論だな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}I see. What you say is right, of{r}course.{w}{c}",
+   "tl": "I see. What you say is right, of course."
   },
   {
    "id": "SC_I/1910/3/1",
    "jp": "【九桐】{r}手をつけたものを途中で投げ出すとは、{r}考えてみれば俺らしくもない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Tossing aside something I've started{r}halfway—come to think of it, that's{w}{c}【Kudo】{r}not like me.{w}{c}",
+   "tl": "Tossing aside something I've started halfway—come to think of it, that's not like me."
   },
   {
    "id": "SC_I/1910/3/2",
@@ -130,17 +148,20 @@
   {
    "id": "SC_I/1910/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}確かに敵である龍閃組も{r}武芸一辺倒という訳じゃない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}True, our enemies the Ryusengumi{r}don't rely on martial arts alone.{w}{c}",
+   "tl": "True, our enemies the Ryusengumi don't rely on martial arts alone."
   },
   {
    "id": "SC_I/1910/4/1",
    "jp": "【九桐】{r}法力を習得しておく事は{r}意味のある事なのかも知れないな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Maybe learning holy power does have{r}some meaning.{w}{c}",
+   "tl": "Maybe learning holy power does have some meaning."
   },
   {
    "id": "SC_I/1910/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}よしッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}All right!{w}{c}",
+   "tl": "All right!"
   },
   {
    "id": "SC_I/1910/4/3",
@@ -150,32 +171,38 @@
   {
    "id": "SC_I/1910/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}やっぱり武芸と法力と{r}どっちも磨く事としよう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}I'll polish both martial arts and{r}holy power after all.{w}{c}",
+   "tl": "I'll polish both martial arts and holy power after all."
   },
   {
    "id": "SC_I/1910/5/1",
    "jp": "【九桐】{r}操りにくいとはいえ、{r}法力も俺の武器のひとつだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Hard to handle as it is, holy power{r}is one of my weapons too.{w}{c}",
+   "tl": "Hard to handle as it is, holy power is one of my weapons too."
   },
   {
    "id": "SC_I/1910/5/2",
    "jp": "【九桐】{r}いずれ、使いこなして見せる。{r}この槍みたいに、自在にな―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'll master it someday. Wield it{r}freely, like this spear—{w}{c}",
+   "tl": "I'll master it someday. Wield it freely, like this spear—"
   },
   {
    "id": "SC_I/1910/5/3",
    "jp": "{w20}【九桐】{r}さて、じゃあ続きをするか。{w}{c}",
-   "en": ""
+   "en": "{w20}【Kudo】{r}Well, back to it, then.{w}{c}",
+   "tl": "Well, back to it, then."
   },
   {
    "id": "SC_I/1910/5/4",
    "jp": "【九桐】{r}その前に―――{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But first—{w}{c}",
+   "tl": "But first—"
   },
   {
    "id": "SC_I/1910/5/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}俺と手合わせしてかないか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}how about a sparring match with me?{w}{c}",
+   "tl": "how about a sparring match with me?"
   },
   {
    "id": "SC_I/1910/5/6",

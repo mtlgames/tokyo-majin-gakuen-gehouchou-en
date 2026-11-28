@@ -7,33 +7,39 @@
   {
    "id": "SC_Y/2924/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}長屋前{focw30}{mi0}{mu17}【梅月】{r}うーむ・・・。{w}{c}",
-   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu17}【梅月】{r}うーむ・・・。{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu17}【Baigetsu】{r}Hmmm...{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_Y/2924/0/1",
    "jp": "【梅月】{r}・・・ん？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}...Hm?{w}{c}",
+   "tl": "...Hm?"
   },
   {
    "id": "SC_Y/2924/0/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01010}{xa30153}【梅月】{r}やあ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01010}{xa30153}【Baigetsu】{r}Hello.{w}{c}",
+   "tl": "Hello."
   },
   {
    "id": "SC_Y/2924/0/3",
    "jp": "【梅月】{r}ちょうど良かった。{r}君の意見をきかせてくれ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Good timing. Let me hear your{r}opinion.{w}{c}",
+   "tl": "Good timing. Let me hear your opinion."
   },
   {
    "id": "SC_Y/2924/0/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01016}【梅月】{r}富士へ持っていく短冊の{r}柄の事なんだが・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01016}【Baigetsu】{r}It's about the pattern of the{r}tanzaku I'll take to Fuji...{w}{c}",
+   "tl": "It's about the pattern of the tanzaku I'll take to Fuji..."
   },
   {
    "id": "SC_Y/2924/0/5",
    "jp": "【梅月】{r}君はどれがいいと思う？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Which do you think is best?{w}{c}",
+   "tl": "Which do you think is best?"
   },
   {
    "id": "SC_Y/2924/0/6",
@@ -49,27 +55,32 @@
   {
    "id": "SC_Y/2924/1/1",
    "jp": "【梅月】{r}決戦の地は見渡す限りの白銀、{r}霊峰富士だ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}The site of the final battle is{r}sacred Mount Fuji, silver as far as{w}{c}【Baigetsu】{r}the eye can see.{w}{c}",
+   "tl": "The site of the final battle is sacred Mount Fuji, silver as far as the eye can see."
   },
   {
    "id": "SC_Y/2924/1/2",
    "jp": "【梅月】{r}余計な装飾など{r}無用なだけかもしれない。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Needless decoration may be of no use{r}there.{w}{c}",
+   "tl": "Needless decoration may be of no use there."
   },
   {
    "id": "SC_Y/2924/1/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01013}【梅月】{r}しかし雲模様は{r}一番使い慣れたものだからな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01013}【Baigetsu】{r}But the cloud pattern is the one I'm{r}most used to...{w}{c}",
+   "tl": "But the cloud pattern is the one I'm most used to..."
   },
   {
    "id": "SC_Y/2924/1/4",
    "jp": "【梅月】{r}ここは半々ずつ、{r}持っていく事にしよう。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I'll take half of each.{w}{c}",
+   "tl": "I'll take half of each."
   },
   {
    "id": "SC_Y/2924/1/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01012}【梅月】{r}ありがとう。{r}君に相談してよかったよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01012}【Baigetsu】{r}Thank you. I'm glad I asked you.{w}{c}",
+   "tl": "Thank you. I'm glad I asked you."
   },
   {
    "id": "SC_Y/2924/1/6",
@@ -79,22 +90,26 @@
   {
    "id": "SC_Y/2924/2/0",
    "jp": "【梅月】{r}ふむ、確かに持ってはいるが、{r}あまり使った事がないな。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Hm, I do have those, but I've hardly{r}ever used them.{w}{c}",
+   "tl": "Hm, I do have those, but I've hardly ever used them."
   },
   {
    "id": "SC_Y/2924/2/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01013}【梅月】{r}誰かにもらったきり、{r}しまいこんであるものだし、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01013}【Baigetsu】{r}They were a gift from someone, and{r}I've kept them tucked away,{w}{c}",
+   "tl": "They were a gift from someone, and I've kept them tucked away,"
   },
   {
    "id": "SC_Y/2924/2/2",
    "jp": "【梅月】{r}あまり華美なものは、{r}霊峰にそぐわない気がするな。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}and I feel something too showy{r}wouldn't suit the sacred mountain.{w}{c}",
+   "tl": "and I feel something too showy wouldn't suit the sacred mountain."
   },
   {
    "id": "SC_Y/2924/2/3",
    "jp": "【梅月】{r}すまない。{r}やはり僕は雲模様にするよ。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Sorry. I'll go with the cloud{r}pattern after all.{w}{c}",
+   "tl": "Sorry. I'll go with the cloud pattern after all."
   },
   {
    "id": "SC_Y/2924/2/4",
@@ -104,17 +119,20 @@
   {
    "id": "SC_Y/2924/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01012}【梅月】{r}そうだな。{r}やはり使い慣れたものがいい。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01012}【Baigetsu】{r}Yes. Something familiar is best{r}after all.{w}{c}",
+   "tl": "Yes. Something familiar is best after all."
   },
   {
    "id": "SC_Y/2924/3/1",
    "jp": "【梅月】{r}雲文様は一番ありきたりな短冊だが、{r}それだけに思い入れもある。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}The cloud pattern is the most{r}ordinary tanzaku, but that's why I'm{w}{c}【Baigetsu】{r}attached to it.{w}{c}",
+   "tl": "The cloud pattern is the most ordinary tanzaku, but that's why I'm attached to it."
   },
   {
    "id": "SC_Y/2924/3/2",
    "jp": "{xa30158}【梅月】{r}ありがとう。{r}君に相談してよかったよ。{w}{c}",
-   "en": ""
+   "en": "{xa30158}【Baigetsu】{r}Thank you. I'm glad I asked you.{w}{c}",
+   "tl": "Thank you. I'm glad I asked you."
   },
   {
    "id": "SC_Y/2924/3/3",
@@ -124,12 +142,14 @@
   {
    "id": "SC_Y/2924/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01010}【梅月】{r}では、{r}早速仕度にかかるとしよう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01010}【Baigetsu】{r}Well then, I'll get ready at once.{w}{c}",
+   "tl": "Well then, I'll get ready at once."
   },
   {
    "id": "SC_Y/2924/4/1",
    "jp": "{xa30156}【梅月】{r}それじゃ、失礼するよ―――。{w}{c}",
-   "en": ""
+   "en": "{xa30156}【Baigetsu】{r}Well, I'll be going—{w}{c}",
+   "tl": "Well, I'll be going—"
   },
   {
    "id": "SC_Y/2924/4/2",

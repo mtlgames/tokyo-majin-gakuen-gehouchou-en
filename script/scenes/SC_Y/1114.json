@@ -18,37 +18,44 @@
   {
    "id": "SC_Y/1114/2/0",
    "jp": "【ほのかの声】{r}{l}聖父{(}ち　ち{)}と{l}聖子{(}こ{)}と{l}聖霊{(}せいれい{)}の{r}{l}御名{(}み　な{)}によりて。{w}{c}",
-   "en": ""
+   "en": "【Honoka's Voice】{r}In the name of the Father, and of{r}the Son, and of the Holy Spirit.{w}{c}",
+   "tl": "In the name of the Father, and of the Son, and of the Holy Spirit."
   },
   {
    "id": "SC_Y/1114/2/1",
    "jp": "{xa30179}【ほのかの声】{r}アーメン―――。{w}{c}",
-   "en": ""
+   "en": "{xa30179}【Honoka's Voice】{r}Amen—{w}{c}",
+   "tl": "Amen—"
   },
   {
    "id": "SC_Y/1114/2/2",
    "jp": "{w40}{sbi0}{bk0}{w60}{mi0}{mu42}{ef13x+000y+000w+000h+000s3ci3}{ch01110}{xa30167}【ほのか】{r}あ、こんにちは。こんなところで{r}会うなんて、奇遇ですね。{w}{c}",
-   "en": ""
+   "en": "{w40}{sbi0}{bk0}{w60}{mi0}{mu42}{ef13x+000y+000w+000h+000s3ci3}{ch01110}{xa30167}【Honoka】{r}Oh, hello. What a coincidence,{r}meeting you in a place like this.{w}{c}",
+   "tl": "Oh, hello. What a coincidence, meeting you in a place like this."
   },
   {
    "id": "SC_Y/1114/2/3",
    "jp": "【ほのか】{r}今日はこの長屋にいる隠れ切支丹の{r}ご夫婦とお会いしたんですよ。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Today I met a married couple of{r}hidden Christians who live in this{w}{c}【Honoka】{r}row house.{w}{c}",
+   "tl": "Today I met a married couple of hidden Christians who live in this row house."
   },
   {
    "id": "SC_Y/1114/2/4",
    "jp": "【ほのか】{r}今から龍泉寺に帰るところなんですが、{r}裏道を通っていかなきゃいけません。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I'm heading back to Ryusenji Temple{r}now, but I have to take the back{w}{c}【Honoka】{r}streets.{w}{c}",
+   "tl": "I'm heading back to Ryusenji Temple now, but I have to take the back streets."
   },
   {
    "id": "SC_Y/1114/2/5",
    "jp": "【ほのか】{r}こんな格好ですから幕府や{l}攘夷{(}じょうい{)}の方に{r}見つかると大変なんです。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Dressed like this, it would be{r}terrible if the shogunate or the{w}{c}【Honoka】{r}barbarian-expellers found me.{w}{c}",
+   "tl": "Dressed like this, it would be terrible if the shogunate or the barbarian-expellers found me."
   },
   {
    "id": "SC_Y/1114/2/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01116}【ほのか】{r}あの・・・。{r}私、目立ちますか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01116}【Honoka】{r}Um... Do I stand out?{w}{c}",
+   "tl": "Um... Do I stand out?"
   },
   {
    "id": "SC_Y/1114/2/7",
@@ -63,17 +70,20 @@
   {
    "id": "SC_Y/1114/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【ほのか】{r}やっぱりそうですか・・・。{r}この江戸では、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【Honoka】{r}I thought so... Here in Edo,{w}{c}",
+   "tl": "I thought so... Here in Edo,"
   },
   {
    "id": "SC_Y/1114/4/1",
    "jp": "【ほのか】{r}渋い色の着物が《粋》とされる{r}風潮があると、{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}I've heard that kimono in subdued{r}colors are considered \"chic,\"{w}{c}",
+   "tl": "I've heard that kimono in subdued colors are considered \"chic,\""
   },
   {
    "id": "SC_Y/1114/4/2",
    "jp": "【ほのか】{r}私も聞いた事がありますから・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}so I suspected as much...{w}{c}",
+   "tl": "so I suspected as much..."
   },
   {
    "id": "SC_Y/1114/4/3",
@@ -83,7 +93,8 @@
   {
    "id": "SC_Y/1114/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01115}【ほのか】{r}えッ、そうですか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01115}【Honoka】{r}Oh, do you think so?{w}{c}",
+   "tl": "Oh, do you think so?"
   },
   {
    "id": "SC_Y/1114/5/1",
@@ -94,12 +105,14 @@
   {
    "id": "SC_Y/1114/5/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【ほのか】{r}それでもやはり洋服というのは{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【Honoka】{r}Even so, I think Western clothes{r}really are{w}{c}",
+   "tl": "Even so, I think Western clothes really are"
   },
   {
    "id": "SC_Y/1114/5/3",
    "jp": "【ほのか】{r}江戸という町にとって{r}異質だと自分でも思います。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}out of place in a town like Edo.{w}{c}",
+   "tl": "out of place in a town like Edo."
   },
   {
    "id": "SC_Y/1114/5/4",
@@ -109,17 +122,20 @@
   {
    "id": "SC_Y/1114/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01115}【ほのか】{r}えッ、本当ですか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01115}【Honoka】{r}Oh, really?{w}{c}",
+   "tl": "Oh, really?"
   },
   {
    "id": "SC_Y/1114/6/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【ほのか】{r}でも、異国の方に見えるからといって{r}安心はできませんね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01113}【Honoka】{r}But even if I look like a foreigner,{r}I can't feel at ease.{w}{c}",
+   "tl": "But even if I look like a foreigner, I can't feel at ease."
   },
   {
    "id": "SC_Y/1114/6/2",
    "jp": "【ほのか】{r}この江戸に{l}攘夷{(}じょうい{)}という名の恐ろしい風が{r}吹いている以上は・・・。{w}{c}",
-   "en": ""
+   "en": "【Honoka】{r}Not while that frightening wind{r}called \"expel the barbarians\" blows{w}{c}【Honoka】{r}through Edo...{w}{c}",
+   "tl": "Not while that frightening wind called \"expel the barbarians\" blows through Edo..."
   },
   {
    "id": "SC_Y/1114/6/3",
@@ -129,12 +145,14 @@
   {
    "id": "SC_Y/1114/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01110}【ほのか】{r}では、人目につかないうちに{r}私は帰りますね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01110}【Honoka】{r}Well, I'll head back before anyone{r}sees me.{w}{c}",
+   "tl": "Well, I'll head back before anyone sees me."
   },
   {
    "id": "SC_Y/1114/7/1",
    "jp": "{xa30170}【ほのか】{r}失礼します。{w}{c}",
-   "en": ""
+   "en": "{xa30170}【Honoka】{r}Excuse me.{w}{c}",
+   "tl": "Excuse me."
   },
   {
    "id": "SC_Y/1114/7/2",
@@ -144,27 +162,32 @@
   {
    "id": "SC_Y/1114/8/0",
    "jp": "{mi3}{mu051}{ef13x+000y+000w+000h+000s3ci3}{ch04900}{xa30605}【御厨】{r}よォ。{r}お前も巡回中のようだな。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu051}{ef13x+000y+000w+000h+000s3ci3}{ch04900}{xa30605}【Mikuriya】{r}Hey. Looks like you're on patrol{r}too.{w}{c}",
+   "tl": "Hey. Looks like you're on patrol too."
   },
   {
    "id": "SC_Y/1114/8/1",
    "jp": "【御厨】{r}俺たち同心はこうして{r}十手を身につける事で{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}We constables carry our jitte like{r}this,{w}{c}",
+   "tl": "We constables carry our jitte like this,"
   },
   {
    "id": "SC_Y/1114/8/2",
    "jp": "【御厨】{r}絶えず{l}六法者{(}ならずもの{)}に威圧を{r}与えてるんだが―――{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}which keeps the ruffians constantly{r}intimidated, but—{w}{c}",
+   "tl": "which keeps the ruffians constantly intimidated, but—"
   },
   {
    "id": "SC_Y/1114/8/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}そういえば、お前たちは何か{r}そういうものを持っていないのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}come to think of it, don't you folks{r}have something like that?{w}{c}",
+   "tl": "come to think of it, don't you folks have something like that?"
   },
   {
    "id": "SC_Y/1114/8/4",
    "jp": "【御厨】{r}例えばそうだな―――、拳とか、{r}格好とか、象徴的なものは何だ？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Say—your fists, your look... what's{r}your symbol?{w}{c}",
+   "tl": "Say—your fists, your look... what's your symbol?"
   },
   {
    "id": "SC_Y/1114/8/5",
@@ -179,22 +202,26 @@
   {
    "id": "SC_Y/1114/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04904}【御厨】{r}お前のその肉体こそが{r}お前の正義の象徴だというのか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04904}【Mikuriya】{r}So you're saying your own body is{r}the symbol of your justice.{w}{c}",
+   "tl": "So you're saying your own body is the symbol of your justice."
   },
   {
    "id": "SC_Y/1114/10/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}なるほど、{r}お前ほどの者になると、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}I see. For someone of your caliber,{w}{c}",
+   "tl": "I see. For someone of your caliber,"
   },
   {
    "id": "SC_Y/1114/10/2",
    "jp": "【御厨】{r}近寄るだけでその辺の浪人も{r}口をつぐむだろうな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}the ronin around here would probably{r}shut their mouths if you just came{w}{c}【Mikuriya】{r}near.{w}{c}",
+   "tl": "the ronin around here would probably shut their mouths if you just came near."
   },
   {
    "id": "SC_Y/1114/10/3",
    "jp": "【御厨】{r}だがな、あまりいい気になって{r}暴れるもんじゃないぞ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}But listen, don't get too full of{r}yourself and go on a rampage.{w}{c}",
+   "tl": "But listen, don't get too full of yourself and go on a rampage."
   },
   {
    "id": "SC_Y/1114/10/4",
@@ -204,27 +231,32 @@
   {
    "id": "SC_Y/1114/11/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}心、か―――。{r}外見に現れないものだけに{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}The heart, huh— Since it doesn't{r}show on the outside,{w}{c}",
+   "tl": "The heart, huh— Since it doesn't show on the outside,"
   },
   {
    "id": "SC_Y/1114/11/1",
    "jp": "【御厨】{r}それが{l}破落戸{(}ごろつき{)}共に伝わるかどうかは{r}いまいち判らないところだな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}I can't quite say whether the thugs{r}would pick up on it.{w}{c}",
+   "tl": "I can't quite say whether the thugs would pick up on it."
   },
   {
    "id": "SC_Y/1114/11/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}ま、気配のようなもの―――{r}というのなら分かる。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Well, if you mean something like a{r}presence—that I understand.{w}{c}",
+   "tl": "Well, if you mean something like a presence—that I understand."
   },
   {
    "id": "SC_Y/1114/11/3",
    "jp": "【御厨】{r}しかし、下手な{l}威嚇{(}いかく{)}は{r}無駄な争いを生む元だ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}But clumsy intimidation is what{r}breeds pointless fights.{w}{c}",
+   "tl": "But clumsy intimidation is what breeds pointless fights."
   },
   {
    "id": "SC_Y/1114/11/4",
    "jp": "【御厨】{r}しっかり肝に命じておけよ。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Take that to heart.{w}{c}",
+   "tl": "Take that to heart."
   },
   {
    "id": "SC_Y/1114/11/5",
@@ -234,37 +266,44 @@
   {
    "id": "SC_Y/1114/12/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04905}【御厨】{r}なに、頭髪で！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04905}【Mikuriya】{r}What, your hair!?{w}{c}",
+   "tl": "What, your hair!?"
   },
   {
    "id": "SC_Y/1114/12/1",
    "jp": "【御厨】{r}なるほどお前の仲間に{l}髷{(}まげ{)}を{r}{l}結{(}ゆ{)}っている奴はいないが、{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}True, none of your friends wear a{r}topknot,{w}{c}",
+   "tl": "True, none of your friends wear a topknot,"
   },
   {
    "id": "SC_Y/1114/12/2",
    "jp": "【御厨】{r}それはそういう意味が{r}あったのか・・・？{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}but did that have that kind of{r}meaning...?{w}{c}",
+   "tl": "but did that have that kind of meaning...?"
   },
   {
    "id": "SC_Y/1114/12/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【御厨】{r}さりとて、{r}そんなに特異な奴もおらんな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04906}【Mikuriya】{r}Even so, none of them are all that{r}outlandish.{w}{c}",
+   "tl": "Even so, none of them are all that outlandish."
   },
   {
    "id": "SC_Y/1114/12/4",
    "jp": "【御厨】{r}こう、どーんと{r}でッかい奴とかな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}Like, some huge, towering do, you{r}know.{w}{c}",
+   "tl": "Like, some huge, towering do, you know."
   },
   {
    "id": "SC_Y/1114/12/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}ま、そこまでやると、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}Well, if you went that far,{w}{c}",
+   "tl": "Well, if you went that far,"
   },
   {
    "id": "SC_Y/1114/12/6",
    "jp": "【御厨】{r}どっちが{l}傾{(}かぶ{)}いた{l}六法者{(}ならずもの{)}か―――{r}という{l}按配{(}あんばい{)}になってしまうだろうがな。{w}{c}",
-   "en": ""
+   "en": "【Mikuriya】{r}it'd come down to which of us is the{r}flamboyant ruffian, I suppose.{w}{c}",
+   "tl": "it'd come down to which of us is the flamboyant ruffian, I suppose."
   },
   {
    "id": "SC_Y/1114/12/7",
@@ -274,7 +313,8 @@
   {
    "id": "SC_Y/1114/13/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}では、俺はまだ{r}見回りの途中なんでな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Well, I'm still in the middle of my{r}rounds.{w}{c}",
+   "tl": "Well, I'm still in the middle of my rounds."
   },
   {
    "id": "SC_Y/1114/13/1",
@@ -290,22 +330,26 @@
   {
    "id": "SC_Y/1114/14/0",
    "jp": "{mi3}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00200}{xa30014}【美里】{r}こんにちは。{r}今日は嬉しい事があったの。{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00200}{xa30014}【Misato】{r}Hello. Something happy happened{r}today.{w}{c}",
+   "tl": "Hello. Something happy happened today."
   },
   {
    "id": "SC_Y/1114/14/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}【美里】{r}重い病で{r}臥せったままだった患者さんが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}【Misato】{r}A patient who had been bedridden{r}with a serious illness{w}{c}",
+   "tl": "A patient who had been bedridden with a serious illness"
   },
   {
    "id": "SC_Y/1114/14/2",
    "jp": "【美里】{r}起き上がって、ご飯を食べられるまでに{r}回復したの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}recovered enough to sit up and eat.{w}{c}",
+   "tl": "recovered enough to sit up and eat."
   },
   {
    "id": "SC_Y/1114/14/3",
    "jp": "【美里】{r}これもひとえに患者さんの{r}努力の{l}賜物{(}たまもの{)}ね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's all thanks to the patient's own{r}efforts.{w}{c}",
+   "tl": "It's all thanks to the patient's own efforts."
   },
   {
    "id": "SC_Y/1114/14/4",
@@ -320,12 +364,14 @@
   {
    "id": "SC_Y/1114/16/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00204}【美里】{r}ええ、本当に良かったわ。{r}これからまた寒くなるのだもの、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}Yes, it really is wonderful. It's{r}going to get cold again soon,{w}{c}",
+   "tl": "Yes, it really is wonderful. It's going to get cold again soon,"
   },
   {
    "id": "SC_Y/1114/16/1",
    "jp": "【美里】{r}それまでに、{r}元気になってもらわないとね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}so I want them to get well before{r}then.{w}{c}",
+   "tl": "so I want them to get well before then."
   },
   {
    "id": "SC_Y/1114/16/2",
@@ -335,17 +381,20 @@
   {
    "id": "SC_Y/1114/17/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}そうは思えないの・・・？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}You don't think so...?{w}{c}",
+   "tl": "You don't think so...?"
   },
   {
    "id": "SC_Y/1114/17/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}でもね、患者さんの治癒への願いと、{r}治ろうとする努力。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}But you know, the patient's wish to{r}heal and their effort to get{w}{c}【Misato】{r}better...{w}{c}",
+   "tl": "But you know, the patient's wish to heal and their effort to get better..."
   },
   {
    "id": "SC_Y/1114/17/2",
    "jp": "【美里】{r}本人の気持ちはとても大切なのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}their own feelings matter a great{r}deal.{w}{c}",
+   "tl": "their own feelings matter a great deal."
   },
   {
    "id": "SC_Y/1114/17/3",

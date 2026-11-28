@@ -7,28 +7,33 @@
   {
    "id": "SC_I/2612/0/0",
    "jp": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}広場{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【雹】{r}おお、そなたか。{w}{c}",
-   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【雹】{r}おお、そなたか。{w}{c}",
-   "tl_cap": "Village Square"
+   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【Hyo】{r}Oh, it is you.{w}{c}",
+   "tl_cap": "Village Square",
+   "tl": "Oh, it is you."
   },
   {
    "id": "SC_I/2612/0/1",
    "jp": "【雹】{r}―――わらわかえ？{r}散歩を、しておるのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}—Me? I am taking a stroll.{w}{c}",
+   "tl": "—Me? I am taking a stroll."
   },
   {
    "id": "SC_I/2612/0/2",
    "jp": "【雹】{r}・・・いつのまにか村の皆も{r}ガンリュウに慣れてくれた。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}...Before I knew it, everyone in the{r}village had grown used to Ganryu.{w}{c}",
+   "tl": "...Before I knew it, everyone in the village had grown used to Ganryu."
   },
   {
    "id": "SC_I/2612/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02606}【雹】{r}事もあろうに子供などはガンリュウに{r}登ろうとまでするのじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02606}【Hyo】{r}And of all things, the children even{r}try to climb on Ganryu.{w}{c}",
+   "tl": "And of all things, the children even try to climb on Ganryu."
   },
   {
    "id": "SC_I/2612/0/4",
    "jp": "【雹】{r}困ったものじゃとは思わんか？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Do you not think it troublesome?{w}{c}",
+   "tl": "Do you not think it troublesome?"
   },
   {
    "id": "SC_I/2612/0/5",
@@ -38,27 +43,32 @@
   {
    "id": "SC_I/2612/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}{xa30404}【雹】{r}ほほほ、そなたもそう思うかえ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}{xa30404}【Hyo】{r}Ho ho ho, so you think so too?{w}{c}",
+   "tl": "Ho ho ho, so you think so too?"
   },
   {
    "id": "SC_I/2612/1/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}じゃが、これが不思議と{r}嫌な気持ちはしないのじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}And yet, strangely, it does not{r}displease me.{w}{c}",
+   "tl": "And yet, strangely, it does not displease me."
   },
   {
    "id": "SC_I/2612/1/2",
    "jp": "【雹】{r}子供たちが無邪気にガンリュウと{r}{l}戯{(}たわむ{)}れておる姿を見ると、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}When I see the children playing{r}innocently with Ganryu,{w}{c}",
+   "tl": "When I see the children playing innocently with Ganryu,"
   },
   {
    "id": "SC_I/2612/1/3",
    "jp": "【雹】{r}わらわの胸にも何やら{r}心地の良いものがこみ上げてくる。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}something pleasant wells up within{r}my breast as well.{w}{c}",
+   "tl": "something pleasant wells up within my breast as well."
   },
   {
    "id": "SC_I/2612/1/4",
    "jp": "【雹】{r}これがきっと、{r}心というものなのじゃろうな・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}This, surely, is what they call a{r}heart...{w}{c}",
+   "tl": "This, surely, is what they call a heart..."
   },
   {
    "id": "SC_I/2612/1/5",
@@ -68,32 +78,38 @@
   {
    "id": "SC_I/2612/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}そなたはわらわの事も、ガンリュウの{r}事も理解してくれておるのじゃな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}You understand both me and Ganryu,{r}do you not?{w}{c}",
+   "tl": "You understand both me and Ganryu, do you not?"
   },
   {
    "id": "SC_I/2612/2/1",
    "jp": "【雹】{r}そうじゃ。わらわが困っておるのは{r}ガンリュウに登る子供たちが―――、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Yes. What troubles me is that the{r}children climbing on Ganryu—{w}{c}",
+   "tl": "Yes. What troubles me is that the children climbing on Ganryu—"
   },
   {
    "id": "SC_I/2612/2/2",
    "jp": "【雹】{r}落ちて怪我でもしたら{r}大変だからじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}might fall and hurt themselves. That{r}would be terrible.{w}{c}",
+   "tl": "might fall and hurt themselves. That would be terrible."
   },
   {
    "id": "SC_I/2612/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}子供たちが無邪気にガンリュウと{r}{l}戯{(}たわむ{)}れておる姿を見ると、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}When I see the children playing{r}innocently with Ganryu,{w}{c}",
+   "tl": "When I see the children playing innocently with Ganryu,"
   },
   {
    "id": "SC_I/2612/2/4",
    "jp": "【雹】{r}わらわの胸にも何やら{r}心地の良いものがこみ上げてくる。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}something pleasant wells up within{r}my breast as well.{w}{c}",
+   "tl": "something pleasant wells up within my breast as well."
   },
   {
    "id": "SC_I/2612/2/5",
    "jp": "【雹】{r}これがきっと、{r}心というものなのじゃろうな・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}This, surely, is what they call a{r}heart...{w}{c}",
+   "tl": "This, surely, is what they call a heart..."
   },
   {
    "id": "SC_I/2612/2/6",
@@ -103,37 +119,44 @@
   {
    "id": "SC_I/2612/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}{xa30404}【雹】{r}ほほほほほ、{r}そういきり立つでない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}{xa30404}【Hyo】{r}Ho ho ho ho ho, do not get so worked{r}up.{w}{c}",
+   "tl": "Ho ho ho ho ho, do not get so worked up."
   },
   {
    "id": "SC_I/2612/3/1",
    "jp": "【雹】{r}わらわが困っておるのは{r}そういう事ではないのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}That is not what troubles me.{w}{c}",
+   "tl": "That is not what troubles me."
   },
   {
    "id": "SC_I/2612/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}ガンリュウに登るのはよいが、{r}落ちて怪我でもしたら大変じゃろう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}Climbing Ganryu is fine, but if they{r}fell and were hurt, it would be{w}{c}【Hyo】{r}terrible.{w}{c}",
+   "tl": "Climbing Ganryu is fine, but if they fell and were hurt, it would be terrible."
   },
   {
    "id": "SC_I/2612/3/3",
    "jp": "【雹】{r}わらわは、ただそれを{r}案じておっただけなのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I was merely worried about that,{r}nothing more.{w}{c}",
+   "tl": "I was merely worried about that, nothing more."
   },
   {
    "id": "SC_I/2612/3/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}子供たちが無邪気にガンリュウと{r}{l}戯{(}たわむ{)}れておる姿を見ると、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}When I see the children playing{r}innocently with Ganryu,{w}{c}",
+   "tl": "When I see the children playing innocently with Ganryu,"
   },
   {
    "id": "SC_I/2612/3/5",
    "jp": "【雹】{r}わらわの胸にも何やら{r}心地の良いものがこみ上げてくる。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}something pleasant wells up within{r}my breast as well.{w}{c}",
+   "tl": "something pleasant wells up within my breast as well."
   },
   {
    "id": "SC_I/2612/3/6",
    "jp": "【雹】{r}これがきっと、{r}心というものなのじゃろうな・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}This, surely, is what they call a{r}heart...{w}{c}",
+   "tl": "This, surely, is what they call a heart..."
   },
   {
    "id": "SC_I/2612/3/7",

@@ -7,38 +7,45 @@
   {
    "id": "SC_Y/1318/0/0",
    "jp": "{sbr0}{se045}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{focw30}{mi0}{mu014}{ef16x+000y+000w+000h+000s3ci3}{ch00402}{xa30044}【小鈴】{r}そろそろ夕飯時だよッ。{r}キミもそろそろ龍泉寺へ帰るでしょ？{w}{c}",
-   "en": "{sbr0}{se045}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu014}{ef16x+000y+000w+000h+000s3ci3}{ch00402}{xa30044}【小鈴】{r}そろそろ夕飯時だよッ。{r}キミもそろそろ龍泉寺へ帰るでしょ？{w}{c}",
-   "tl_cap": "Teahouse"
+   "en": "{sbr0}{se045}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu014}{ef16x+000y+000w+000h+000s3ci3}{ch00402}{xa30044}【Kosuzu】{r}It's almost suppertime! You're{r}heading back to Ryusenji Temple soon{w}{c}【Kosuzu】{r}too, right?{w}{c}",
+   "tl_cap": "Teahouse",
+   "tl": "It's almost suppertime! You're heading back to Ryusenji Temple soon too, right?"
   },
   {
    "id": "SC_Y/1318/0/1",
    "jp": "【小鈴】{r}今日のご飯、{r}何か楽しみだよね～ッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I wonder what we're having today! I{r}can't wait!{w}{c}",
+   "tl": "I wonder what we're having today! I can't wait!"
   },
   {
    "id": "SC_Y/1318/0/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【美里】{r}うふふ、小鈴ちゃんは{r}本当にご飯が楽しみなのね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【Misato】{r}Hee hee, Kosuzu-chan, you really do{r}look forward to meals, don't you.{w}{c}",
+   "tl": "Hee hee, Kosuzu-chan, you really do look forward to meals, don't you."
   },
   {
    "id": "SC_Y/1318/0/3",
    "jp": "【小鈴】{r}うんッ、{r}ボク、ご飯食べるのって大好きッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Yeah! I love eating!{w}{c}",
+   "tl": "Yeah! I love eating!"
   },
   {
    "id": "SC_Y/1318/0/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}そうだッ、{r}―――ね？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Oh, right! —Hey?{w}{c}",
+   "tl": "Oh, right! —Hey?"
   },
   {
    "id": "SC_Y/1318/0/5",
    "jp": "【小鈴】{r}昨日のお味噌汁・・・、{r}どうだった？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Yesterday's miso soup... how was it?{w}{c}",
+   "tl": "Yesterday's miso soup... how was it?"
   },
   {
    "id": "SC_Y/1318/0/6",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}ボクはちょっと、辛かったかなァって{r}思うんだけど・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}I kinda think it was a little too{r}salty...{w}{c}",
+   "tl": "I kinda think it was a little too salty..."
   },
   {
    "id": "SC_Y/1318/0/7",
@@ -48,17 +55,20 @@
   {
    "id": "SC_Y/1318/1/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}ホントにッ！？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Really?!{w}{c}",
+   "tl": "Really?!"
   },
   {
    "id": "SC_Y/1318/1/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}う～ん、ちょっとお味噌の{r}入れすぎだったような気もするけど、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Hmm, I kinda feel like I put in a{r}bit too much miso, but{w}{c}",
+   "tl": "Hmm, I kinda feel like I put in a bit too much miso, but"
   },
   {
    "id": "SC_Y/1318/1/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}{xa30050}【小鈴】{r}えへへッ、キミが{r}いいっていうならいいやッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}{xa30050}【Kosuzu】{r}Hee hee! If you say it was good,{r}then that's good enough for me!{w}{c}",
+   "tl": "Hee hee! If you say it was good, then that's good enough for me!"
   },
   {
    "id": "SC_Y/1318/1/3",
@@ -68,27 +78,32 @@
   {
    "id": "SC_Y/1318/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}あ、やっぱり！？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Ah, I knew it?!{w}{c}",
+   "tl": "Ah, I knew it?!"
   },
   {
    "id": "SC_Y/1318/2/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}ちゃんと味見した{r}つもりだったんだけど、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}I thought I tasted it properly, but{w}{c}",
+   "tl": "I thought I tasted it properly, but"
   },
   {
    "id": "SC_Y/1318/2/2",
    "jp": "【小鈴】{r}やっぱりお味噌の{r}入れすぎだったんだね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I really did put in too much miso,{r}huh.{w}{c}",
+   "tl": "I really did put in too much miso, huh."
   },
   {
    "id": "SC_Y/1318/2/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}【小鈴】{r}う～ん、今日のはもうちょっと{r}気をつけるよッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}【Kosuzu】{r}Hmm, I'll be more careful with{r}today's!{w}{c}",
+   "tl": "Hmm, I'll be more careful with today's!"
   },
   {
    "id": "SC_Y/1318/2/4",
    "jp": "{xa30049}【小鈴】{r}ありがとッ。{r}参考になったよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30049}【Kosuzu】{r}Thanks! That really helps!{w}{c}",
+   "tl": "Thanks! That really helps!"
   },
   {
    "id": "SC_Y/1318/2/5",
@@ -98,17 +113,20 @@
   {
    "id": "SC_Y/1318/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}えッ、ホントッ！？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Huh, really?!{w}{c}",
+   "tl": "Huh, really?!"
   },
   {
    "id": "SC_Y/1318/3/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}{xa30050}【小鈴】{r}あのお味噌汁・・・、{r}実はねッ、ボクが作ったんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00404}{xa30050}【Kosuzu】{r}That miso soup... actually, I made{r}it!{w}{c}",
+   "tl": "That miso soup... actually, I made it!"
   },
   {
    "id": "SC_Y/1318/3/2",
    "jp": "【小鈴】{r}キミが美味しいっていってくれるなら{r}今日もはりきって作っちゃおうっと。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}If you say it's tasty, I'll go all{r}out making it today too!{w}{c}",
+   "tl": "If you say it's tasty, I'll go all out making it today too!"
   },
   {
    "id": "SC_Y/1318/3/3",
@@ -124,12 +142,14 @@
   {
    "id": "SC_Y/1318/4/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【小鈴】{r}さーってと―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kosuzu】{r}Okaaay then—{w}{c}",
+   "tl": "Okaaay then—"
   },
   {
    "id": "SC_Y/1318/4/1",
    "jp": "【小鈴】{r}藍、そろそろ帰ろっか。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Aoi, shall we head back?{w}{c}",
+   "tl": "Aoi, shall we head back?"
   },
   {
    "id": "SC_Y/1318/4/2",
@@ -140,12 +160,14 @@
   {
    "id": "SC_Y/1318/4/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}それじゃあ、{r}私たちはそろそろ行くけど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Well then, we'll be going now,{r}but...{w}{c}",
+   "tl": "Well then, we'll be going now, but..."
   },
   {
    "id": "SC_Y/1318/4/4",
    "jp": "【美里】{r}あなたは、{r}これからどうするの？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}What are you going to do now?{w}{c}",
+   "tl": "What are you going to do now?"
   },
   {
    "id": "SC_Y/1318/4/5",
@@ -155,27 +177,32 @@
   {
    "id": "SC_Y/1318/5/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}これから・・・？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}Now...?{w}{c}",
+   "tl": "Now...?"
   },
   {
    "id": "SC_Y/1318/5/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00202}【美里】{r}お疲れさま。{r}でも・・・気をつけてね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00202}【Misato】{r}Thank you for your hard work. But...{r}please be careful.{w}{c}",
+   "tl": "Thank you for your hard work. But... please be careful."
   },
   {
    "id": "SC_Y/1318/5/2",
    "jp": "【美里】{r}あなたが町を{r}心配するのと同じように、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Just as you worry about the town,{w}{c}",
+   "tl": "Just as you worry about the town,"
   },
   {
    "id": "SC_Y/1318/5/3",
    "jp": "【美里】{r}私たちもあなたの事を{r}心配してるのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}we worry about you, too.{w}{c}",
+   "tl": "we worry about you, too."
   },
   {
    "id": "SC_Y/1318/5/4",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00204}{xa30021}【美里】{r}頑張って・・・。{r}でも、無理はしないでね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00204}{xa30021}【Misato】{r}Do your best... But don't push{r}yourself too hard.{w}{c}",
+   "tl": "Do your best... But don't push yourself too hard."
   },
   {
    "id": "SC_Y/1318/5/5",
@@ -191,12 +218,14 @@
   {
    "id": "SC_Y/1318/6/1",
    "jp": "【美里】{r}あなたは{r}いつも、一生懸命なのね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}You always give everything you have,{r}don't you.{w}{c}",
+   "tl": "You always give everything you have, don't you."
   },
   {
    "id": "SC_Y/1318/6/2",
    "jp": "{xa30021}【美里】{r}頑張って・・・。{r}でも、無理はしないでね。{w}{c}",
-   "en": ""
+   "en": "{xa30021}【Misato】{r}Do your best... But don't push{r}yourself too hard.{w}{c}",
+   "tl": "Do your best... But don't push yourself too hard."
   },
   {
    "id": "SC_Y/1318/6/3",
@@ -206,12 +235,14 @@
   {
    "id": "SC_Y/1318/7/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}そうね、疲れているなら{r}無理はしない方がいいわ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Yes, if you're tired, you shouldn't{r}push yourself.{w}{c}",
+   "tl": "Yes, if you're tired, you shouldn't push yourself."
   },
   {
    "id": "SC_Y/1318/7/1",
    "jp": "【美里】{r}まだ何が起こるか{r}わからないのだし・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}We still don't know what might{r}happen...{w}{c}",
+   "tl": "We still don't know what might happen..."
   },
   {
    "id": "SC_Y/1318/7/2",
@@ -221,12 +252,14 @@
   {
    "id": "SC_Y/1318/8/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00200}{xa30017}【美里】{r}それじゃ、また後でね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00200}{xa30017}【Misato】{r}Well then, see you later.{w}{c}",
+   "tl": "Well then, see you later."
   },
   {
    "id": "SC_Y/1318/8/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00400}{xa30047}【小鈴】{r}じゃーねッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00400}{xa30047}【Kosuzu】{r}Bye-bye!!{w}{c}",
+   "tl": "Bye-bye!!"
   },
   {
    "id": "SC_Y/1318/8/2",
@@ -241,37 +274,44 @@
   {
    "id": "SC_Y/1318/10/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}{xa30121}【花音】{r}よぐ来たの～。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}{xa30121}【Kanon】{r}Welcome, welcome~{w}{c}",
+   "tl": "Welcome, welcome~"
   },
   {
    "id": "SC_Y/1318/10/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00801}【花音】{r}今日は何だか、{r}お客さんさ多くて・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00801}【Kanon】{r}Somethin' about today, there's so{r}many customers...{w}{c}",
+   "tl": "Somethin' about today, there's so many customers..."
   },
   {
    "id": "SC_Y/1318/10/2",
    "jp": "【花音】{r}お、おら、{r}{l}眩暈{(}めまい{)}が・・・、{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}I-I'm feelin' dizzy...{w}{c}",
+   "tl": "I-I'm feelin' dizzy..."
   },
   {
    "id": "SC_Y/1318/10/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}あ―――、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Ah—{w}{c}",
+   "tl": "Ah—"
   },
   {
    "id": "SC_Y/1318/10/4",
    "jp": "【花音】{r}おら、何か大事な事さ、{r}忘れてる気がする・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}I feel like I'm forgettin' somethin'{r}important...{w}{c}",
+   "tl": "I feel like I'm forgettin' somethin' important..."
   },
   {
    "id": "SC_Y/1318/10/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00803}【花音】{r}ど、どうすべえ・・・、{r}確か頼まれたのは・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00803}【Kanon】{r}Wh-What'll I do... What was it they{r}ordered...{w}{c}",
+   "tl": "Wh-What'll I do... What was it they ordered..."
   },
   {
    "id": "SC_Y/1318/10/6",
    "jp": "【花音】{r}どれだったか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Which one was it...{w}{c}",
+   "tl": "Which one was it..."
   },
   {
    "id": "SC_Y/1318/10/7",
@@ -281,42 +321,50 @@
   {
    "id": "SC_Y/1318/11/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}そ・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Th...{w}{c}",
+   "tl": "Th..."
   },
   {
    "id": "SC_Y/1318/11/1",
    "jp": "【花音】{r}そんなに甘いものさ、{r}頼まれてたっけか・・・？{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}They ordered somethin' that{r}sweet...?{w}{c}",
+   "tl": "They ordered somethin' that sweet...?"
   },
   {
    "id": "SC_Y/1318/11/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}【男の声】{r}おい、姉ちゃん！！{r}いつまで待たすんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Man's Voice】{r}Hey, miss!! How long ya gonna keep{r}me waitin'?{w}{c}",
+   "tl": "Hey, miss!! How long ya gonna keep me waitin'?"
   },
   {
    "id": "SC_Y/1318/11/3",
    "jp": "【男の声】{r}団子と茶だって、{r}いっただろうが！！{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}I said dumplin's and tea, didn't I!!{w}{c}",
+   "tl": "I said dumplin's and tea, didn't I!!"
   },
   {
    "id": "SC_Y/1318/11/4",
    "jp": "【花音】{r}へ、へい、ただいまあ～。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Y-Yes, comin' right up!{w}{c}",
+   "tl": "Y-Yes, comin' right up!"
   },
   {
    "id": "SC_Y/1318/11/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}ああ、{r}やっぱり違っただ～。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Aw, I got it wrong after all!{w}{c}",
+   "tl": "Aw, I got it wrong after all!"
   },
   {
    "id": "SC_Y/1318/11/6",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}それじゃおら、仕事だで。{r}ゆっくりしてってな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}Well, I gotta get to work. Take your{r}time, now.{w}{c}",
+   "tl": "Well, I gotta get to work. Take your time, now."
   },
   {
    "id": "SC_Y/1318/11/7",
    "jp": "{xa30122}【花音】{r}へば、さいなら～。{w}{c}",
-   "en": ""
+   "en": "{xa30122}【Kanon】{r}Well, bye-bye!{w}{c}",
+   "tl": "Well, bye-bye!"
   },
   {
    "id": "SC_Y/1318/11/8",
@@ -326,42 +374,50 @@
   {
    "id": "SC_Y/1318/12/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00801}【花音】{r}それもよくある注文だで、{r}そうだったかもしんね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00801}【Kanon】{r}That's a common order too, so maybe{r}that was it.{w}{c}",
+   "tl": "That's a common order too, so maybe that was it."
   },
   {
    "id": "SC_Y/1318/12/1",
    "jp": "【花音】{r}けんど、{r}何か違うような・・・、{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}But somethin' don't feel right...{w}{c}",
+   "tl": "But somethin' don't feel right..."
   },
   {
    "id": "SC_Y/1318/12/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}【男の声】{r}おい、姉ちゃん！！{r}いつまで待たすんだよッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Man's Voice】{r}Hey, miss!! How long ya gonna keep{r}me waitin'?{w}{c}",
+   "tl": "Hey, miss!! How long ya gonna keep me waitin'?"
   },
   {
    "id": "SC_Y/1318/12/3",
    "jp": "【男の声】{r}団子と茶だって、{r}いっただろうが！！{w}{c}",
-   "en": ""
+   "en": "【Man's Voice】{r}I said dumplin's and tea, didn't I!!{w}{c}",
+   "tl": "I said dumplin's and tea, didn't I!!"
   },
   {
    "id": "SC_Y/1318/12/4",
    "jp": "【花音】{r}へ、へい、ただいまあ～。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Y-Yes, comin' right up!{w}{c}",
+   "tl": "Y-Yes, comin' right up!"
   },
   {
    "id": "SC_Y/1318/12/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}ああ、{r}やっぱり違っただ～。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Aw, I got it wrong after all!{w}{c}",
+   "tl": "Aw, I got it wrong after all!"
   },
   {
    "id": "SC_Y/1318/12/6",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}それじゃおら、仕事だで。{r}ゆっくりしてってな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}Well, I gotta get to work. Take your{r}time, now.{w}{c}",
+   "tl": "Well, I gotta get to work. Take your time, now."
   },
   {
    "id": "SC_Y/1318/12/7",
    "jp": "{xa30122}【花音】{r}へば、さいなら～。{w}{c}",
-   "en": ""
+   "en": "{xa30122}【Kanon】{r}Well, bye-bye!{w}{c}",
+   "tl": "Well, bye-bye!"
   },
   {
    "id": "SC_Y/1318/12/8",
@@ -371,22 +427,26 @@
   {
    "id": "SC_Y/1318/13/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}そ・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Th...{w}{c}",
+   "tl": "Th..."
   },
   {
    "id": "SC_Y/1318/13/1",
    "jp": "【花音】{r}そんなような気が、{r}おらもするだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}I'm startin' to think so too...{w}{c}",
+   "tl": "I'm startin' to think so too..."
   },
   {
    "id": "SC_Y/1318/13/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}そうだ、そうに違いね！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}That's it, that's gotta be it!!{w}{c}",
+   "tl": "That's it, that's gotta be it!!"
   },
   {
    "id": "SC_Y/1318/13/3",
    "jp": "{xa30124}【花音】{r}{l}あるがっと{(}ありがとう{)}。{r}ゆっくりしてってな。{w}{c}",
-   "en": ""
+   "en": "{xa30124}【Kanon】{r}Thank ya kindly. Take your time,{r}now.{w}{c}",
+   "tl": "Thank ya kindly. Take your time, now."
   },
   {
    "id": "SC_Y/1318/13/4",

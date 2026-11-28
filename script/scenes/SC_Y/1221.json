@@ -7,32 +7,38 @@
   {
    "id": "SC_Y/1221/0/0",
    "jp": "{sbr0}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4094}{fi}河原{focw30}{mi0}{mu09}{_}",
-   "en": ""
+   "en": "{sbr0}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4094}{fi}Riverbank{focw30}{mi0}{mu09}{_}",
+   "tl_cap": "Riverbank"
   },
   {
    "id": "SC_Y/1221/1/0",
    "jp": "【武流】{r}あ・・・、{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}Ah...{w}{c}",
+   "tl": "Ah..."
   },
   {
    "id": "SC_Y/1221/1/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00601}{xa30085}【武流】{r}あ、あの・・・、{r}龍泉寺は・・・大丈夫ですか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00601}{xa30085}【Takeru】{r}U-Um... is Ryusenji Temple... all{r}right?{w}{c}",
+   "tl": "U-Um... is Ryusenji Temple... all right?"
   },
   {
    "id": "SC_Y/1221/1/2",
    "jp": "【武流】{r}おいら、こんな時に{r}何にもできないですけど・・・、{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}I can't do anything at a time like{r}this, but...{w}{c}",
+   "tl": "I can't do anything at a time like this, but..."
   },
   {
    "id": "SC_Y/1221/1/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00605}【武流】{r}でも、龍泉寺のみんなのために、{r}でっかい花火、作りますからッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00605}【Takeru】{r}I'll make huge fireworks for{r}everyone at Ryusenji Temple!{w}{c}",
+   "tl": "I'll make huge fireworks for everyone at Ryusenji Temple!"
   },
   {
    "id": "SC_Y/1221/1/4",
    "jp": "【武流】{r}あなたは、{r}何色の花火がいいですか！？{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}What color fireworks would you{r}like!?{w}{c}",
+   "tl": "What color fireworks would you like!?"
   },
   {
    "id": "SC_Y/1221/1/5",
@@ -42,7 +48,8 @@
   {
    "id": "SC_Y/1221/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【武流】{r}赤・・・、{r}燃える情熱の赤、ですね！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【Takeru】{r}Red... the red of burning passion,{r}right!!{w}{c}",
+   "tl": "Red... the red of burning passion, right!!"
   },
   {
    "id": "SC_Y/1221/2/1",
@@ -52,7 +59,8 @@
   {
    "id": "SC_Y/1221/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【武流】{r}青・・・、{r}鋭く冴え渡る青、ですねッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【Takeru】{r}Blue... a sharp, crystal-clear blue,{r}right!{w}{c}",
+   "tl": "Blue... a sharp, crystal-clear blue, right!"
   },
   {
    "id": "SC_Y/1221/3/1",
@@ -62,7 +70,8 @@
   {
    "id": "SC_Y/1221/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【武流】{r}黄・・・、{r}{l}目映{(}まばゆ{)}く輝く金色の光、ですねッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00604}【Takeru】{r}Yellow... a dazzling, shining golden{r}light, right!{w}{c}",
+   "tl": "Yellow... a dazzling, shining golden light, right!"
   },
   {
    "id": "SC_Y/1221/4/1",
@@ -72,17 +81,20 @@
   {
    "id": "SC_Y/1221/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00600}【武流】{r}わかりましたッ、{r}おいら、頑張りますから・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00600}【Takeru】{r}Got it! I'll do my best, so...{w}{c}",
+   "tl": "Got it! I'll do my best, so..."
   },
   {
    "id": "SC_Y/1221/5/1",
    "jp": "【武流】{r}あなたも―――、{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}you too—{w}{c}",
+   "tl": "you too—"
   },
   {
    "id": "SC_Y/1221/5/2",
    "jp": "{xa30091}{w20}【武流】{r}あの・・・、{r}頑張ってくださいッ。{w}{c}",
-   "en": ""
+   "en": "{xa30091}{w20}【Takeru】{r}um... please do your best!{w}{c}",
+   "tl": "um... please do your best!"
   },
   {
    "id": "SC_Y/1221/5/3",
@@ -97,7 +109,8 @@
   {
    "id": "SC_Y/1221/7/0",
    "jp": "【梅月】{r}ははは、{r}いつ見ても元気だね、彼は。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Ha ha ha, he is always so lively.{w}{c}",
+   "tl": "Ha ha ha, he is always so lively."
   },
   {
    "id": "SC_Y/1221/7/1",
@@ -107,7 +120,8 @@
   {
    "id": "SC_Y/1221/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30153}【梅月】{r}やあ。{r}どうやら無事だったようだね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30153}【Baigetsu】{r}Hello. It seems you came through{r}safely.{w}{c}",
+   "tl": "Hello. It seems you came through safely."
   },
   {
    "id": "SC_Y/1221/8/1",
@@ -118,12 +132,14 @@
   {
    "id": "SC_Y/1221/8/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01006}【梅月】{r}見てごらん、今夜はよく晴れていて{r}星空が綺麗だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01006}【Baigetsu】{r}Look, it is clear tonight and the{r}starry sky is beautiful.{w}{c}",
+   "tl": "Look, it is clear tonight and the starry sky is beautiful."
   },
   {
    "id": "SC_Y/1221/8/3",
    "jp": "【梅月】{r}たまには心を空にして、{r}天を見上げてみるのもいいだろう？{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Now and then, it is good to empty{r}your mind and look up at the{w}{c}【Baigetsu】{r}heavens, is it not?{w}{c}",
+   "tl": "Now and then, it is good to empty your mind and look up at the heavens, is it not?"
   },
   {
    "id": "SC_Y/1221/8/4",
@@ -133,17 +149,20 @@
   {
    "id": "SC_Y/1221/9/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【梅月】{r}そう―――、{r}こうして一面の星空を見上げていると、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}【Baigetsu】{r}Yes— gazing up at a whole sky of{r}stars like this,{w}{c}",
+   "tl": "Yes— gazing up at a whole sky of stars like this,"
   },
   {
    "id": "SC_Y/1221/9/1",
    "jp": "【梅月】{r}自分もまた、この地上にある{r}無数の星のひとつだと実感できる。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I can feel that I, too, am one of{r}countless stars upon this earth.{w}{c}",
+   "tl": "I can feel that I, too, am one of countless stars upon this earth."
   },
   {
    "id": "SC_Y/1221/9/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}この大地の上で、懸命に輝こうと{r}している星なのだと・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}A star trying with all its might to{r}shine on this land...{w}{c}",
+   "tl": "A star trying with all its might to shine on this land..."
   },
   {
    "id": "SC_Y/1221/9/3",
@@ -153,7 +172,8 @@
   {
    "id": "SC_Y/1221/10/0",
    "jp": "【梅月】{r}・・・ふむ。{r}それは残念だな。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}...Hm. That is a pity.{w}{c}",
+   "tl": "...Hm. That is a pity."
   },
   {
    "id": "SC_Y/1221/10/1",
@@ -163,27 +183,32 @@
   {
    "id": "SC_Y/1221/11/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30159}【梅月】{r}ははは、なにも難しく{r}考える事はない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01002}{xa30159}【Baigetsu】{r}Ha ha ha, there is no need to think{r}so hard about it.{w}{c}",
+   "tl": "Ha ha ha, there is no need to think so hard about it."
   },
   {
    "id": "SC_Y/1221/11/1",
    "jp": "【梅月】{r}もしも嫌でなければ、{r}少し見上げていてごらん。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}If you do not mind, look up for a{r}little while.{w}{c}",
+   "tl": "If you do not mind, look up for a little while."
   },
   {
    "id": "SC_Y/1221/11/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【梅月】{r}そう―――、{r}こうして一面の星空を見上げていると、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01003}【Baigetsu】{r}Yes— gazing up at a whole sky of{r}stars like this,{w}{c}",
+   "tl": "Yes— gazing up at a whole sky of stars like this,"
   },
   {
    "id": "SC_Y/1221/11/3",
    "jp": "【梅月】{r}自分もまた、この地上にある{r}無数の星のひとつだと実感できる。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}I can feel that I, too, am one of{r}countless stars upon this earth.{w}{c}",
+   "tl": "I can feel that I, too, am one of countless stars upon this earth."
   },
   {
    "id": "SC_Y/1221/11/4",
    "jp": "【梅月】{r}この大地の上で、懸命に輝こうと{r}している星なのだと・・・。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}A star trying with all its might to{r}shine on this land...{w}{c}",
+   "tl": "A star trying with all its might to shine on this land..."
   },
   {
    "id": "SC_Y/1221/11/5",
@@ -199,22 +224,26 @@
   {
    "id": "SC_Y/1221/12/1",
    "jp": "【梅月】{r}闘いは人心を貧しくする。{r}それでも人には―――、{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}Fighting impoverishes the human{r}heart. Even so, people—{w}{c}",
+   "tl": "Fighting impoverishes the human heart. Even so, people—"
   },
   {
    "id": "SC_Y/1221/12/2",
    "jp": "【梅月】{r}闘わねばならぬ時があるのだろう。{r}大切なものを・・・護るために。{w}{c}",
-   "en": ""
+   "en": "【Baigetsu】{r}must surely face times when they{r}have to fight. To protect what they{w}{c}【Baigetsu】{r}hold dear...{w}{c}",
+   "tl": "must surely face times when they have to fight. To protect what they hold dear..."
   },
   {
    "id": "SC_Y/1221/12/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【梅月】{r}くれぐれも、{r}無茶はしないように・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01000}【Baigetsu】{r}Whatever you do, do not be{r}reckless...{w}{c}",
+   "tl": "Whatever you do, do not be reckless..."
   },
   {
    "id": "SC_Y/1221/12/4",
    "jp": "{xa30160}【梅月】{r}頑張るんだよ―――。{w}{c}",
-   "en": ""
+   "en": "{xa30160}【Baigetsu】{r}Do your best—{w}{c}",
+   "tl": "Do your best—"
   },
   {
    "id": "SC_Y/1221/12/5",

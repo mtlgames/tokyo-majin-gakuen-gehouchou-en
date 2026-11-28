@@ -7,38 +7,45 @@
   {
    "id": "SC_Y/714/0/0",
    "jp": "{sbr0}{se045}{sbr1}{se003}{sbr2}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}長屋前{focw30}{mi0}{mu11}【時諏佐】{r}それじゃあ―――、{w}{c}",
-   "en": "{sbr0}{se045}{sbr1}{se003}{sbr2}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{focw30}{mi0}{mu11}【時諏佐】{r}それじゃあ―――、{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{sbr0}{se045}{sbr1}{se003}{sbr2}{se004}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{focw30}{mi0}{mu11}【Tokisuza】{r}Well then—{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "Well then—"
   },
   {
    "id": "SC_Y/714/0/1",
    "jp": "{xa30593}【円空】{r}おォ、またの。{w}{c}",
-   "en": ""
+   "en": "{xa30593}【Enku】{r}Ohh, until next time.{w}{c}",
+   "tl": "Ohh, until next time."
   },
   {
    "id": "SC_Y/714/0/2",
    "jp": "{xa30519}【時諏佐】{r}おや？{w}{c}",
-   "en": ""
+   "en": "{xa30519}【Tokisuza】{r}Oh?{w}{c}",
+   "tl": "Oh?"
   },
   {
    "id": "SC_Y/714/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}どうしたんだい？{r}こんなところで。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}What's the matter? What are you{r}doing here?{w}{c}",
+   "tl": "What's the matter? What are you doing here?"
   },
   {
    "id": "SC_Y/714/0/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch04802}{xa30596}{w1}【円空】{r}ほっほっほ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch04802}{xa30596}{w1}【Enku】{r}Ho ho ho.{w}{c}",
+   "tl": "Ho ho ho."
   },
   {
    "id": "SC_Y/714/0/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【円空】{r}大方、{l}百合{(}おまえさん{)}の事が心配で{r}迎えに来たのだろうよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【Enku】{r}Most likely he was worried about{r}you, Yuri, and came to fetch you.{w}{c}",
+   "tl": "Most likely he was worried about you, Yuri, and came to fetch you."
   },
   {
    "id": "SC_Y/714/0/6",
    "jp": "【円空】{r}のう、お主？{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Eh, my boy?{w}{c}",
+   "tl": "Eh, my boy?"
   },
   {
    "id": "SC_Y/714/0/7",
@@ -48,27 +55,32 @@
   {
    "id": "SC_Y/714/1/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}大人をからかうもんじゃないよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}You shouldn't tease a grown woman.{w}{c}",
+   "tl": "You shouldn't tease a grown woman."
   },
   {
    "id": "SC_Y/714/1/1",
    "jp": "【時諏佐】{r}用がないなら、ぶらぶらしてないで{r}先に帰りな。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}If you've no business here, quit{r}loafing around and head back ahead{w}{c}【Tokisuza】{r}of me.{w}{c}",
+   "tl": "If you've no business here, quit loafing around and head back ahead of me."
   },
   {
    "id": "SC_Y/714/1/2",
    "jp": "【円空】{r}これこれ、{r}そういうものではないぞ。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Now, now, that's no way to talk.{w}{c}",
+   "tl": "Now, now, that's no way to talk."
   },
   {
    "id": "SC_Y/714/1/3",
    "jp": "【円空】{r}かわいいではないか？{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Isn't it sweet of him?{w}{c}",
+   "tl": "Isn't it sweet of him?"
   },
   {
    "id": "SC_Y/714/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03406}【時諏佐】{r}そ、そりゃそうだけど・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03406}【Tokisuza】{r}W-Well, sure it is, but...{w}{c}",
+   "tl": "W-Well, sure it is, but..."
   },
   {
    "id": "SC_Y/714/1/5",
@@ -79,22 +91,26 @@
   {
    "id": "SC_Y/714/1/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}わかったよ、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}All right, then.{w}{c}",
+   "tl": "All right, then."
   },
   {
    "id": "SC_Y/714/1/7",
    "jp": "【時諏佐】{r}せっかく迎えにきてくれたんだ、{r}龍泉寺まで一緒に帰ろうかね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Since you came all this way to fetch{r}me, let's walk back to Ryusenji{w}{c}【Tokisuza】{r}Temple together.{w}{c}",
+   "tl": "Since you came all this way to fetch me, let's walk back to Ryusenji Temple together."
   },
   {
    "id": "SC_Y/714/1/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【時諏佐】{r}それじゃあ、爺さん、{r}また来るよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Tokisuza】{r}Well, old man, I'll come by again.{w}{c}",
+   "tl": "Well, old man, I'll come by again."
   },
   {
    "id": "SC_Y/714/1/9",
    "jp": "【円空】{r}うむ、気をつけてな。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Mm, take care now.{w}{c}",
+   "tl": "Mm, take care now."
   },
   {
    "id": "SC_Y/714/1/10",
@@ -104,32 +120,38 @@
   {
    "id": "SC_Y/714/2/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}そうかい。{r}それは本当に偶然だね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Is that so? What a coincidence that{r}is.{w}{c}",
+   "tl": "Is that so? What a coincidence that is."
   },
   {
    "id": "SC_Y/714/2/1",
    "jp": "【時諏佐】{r}それじゃあ、爺さん、{r}また来るよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Well, old man, I'll come by again.{w}{c}",
+   "tl": "Well, old man, I'll come by again."
   },
   {
    "id": "SC_Y/714/2/2",
    "jp": "【円空】{r}うむ、気をつけてな。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Mm, take care now.{w}{c}",
+   "tl": "Mm, take care now."
   },
   {
    "id": "SC_Y/714/2/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch04800}【円空】{r}さて、それじゃあお主は{r}上がって茶でも飲んでいくかね？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk1}{w60}{sbo0}{bk1}{ef13x+000y+000w+000h+000s3ci3}{ch04800}【Enku】{r}Well then, how about you come in and{r}have some tea?{w}{c}",
+   "tl": "Well then, how about you come in and have some tea?"
   },
   {
    "id": "SC_Y/714/2/4",
    "jp": "【円空】{r}せっかくの偶然を、{r}無駄にするのも惜しかろうて。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}It would be a shame to waste such a{r}lucky coincidence, eh?{w}{c}",
+   "tl": "It would be a shame to waste such a lucky coincidence, eh?"
   },
   {
    "id": "SC_Y/714/2/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【円空】{r}ふぉっふぉっふぉっ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【Enku】{r}Ho ho ho.{w}{c}",
+   "tl": "Ho ho ho."
   },
   {
    "id": "SC_Y/714/2/6",
@@ -139,27 +161,32 @@
   {
    "id": "SC_Y/714/3/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【時諏佐】{r}あっはははははッ！！{r}そうかい、そいつはいいねえ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【Tokisuza】{r}Ah ha ha ha ha ha!! Is that so? Now{r}isn't that grand.{w}{c}",
+   "tl": "Ah ha ha ha ha ha!! Is that so? Now isn't that grand."
   },
   {
    "id": "SC_Y/714/3/1",
    "jp": "【時諏佐】{r}風の向くまま、気の向くまま、{r}好きなところへ行くって訳かい。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Going wherever the wind blows and{r}the mood takes you, is that it?{w}{c}",
+   "tl": "Going wherever the wind blows and the mood takes you, is that it?"
   },
   {
    "id": "SC_Y/714/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03404}【時諏佐】{r}ふふ、まったく器が大きいんだか{r}単なる考え無しなんだか・・・、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03404}【Tokisuza】{r}Heh, I can't tell whether you've a{r}big heart or just no head on your{w}{c}【Tokisuza】{r}shoulders...{w}{c}",
+   "tl": "Heh, I can't tell whether you've a big heart or just no head on your shoulders..."
   },
   {
    "id": "SC_Y/714/3/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}それじゃあ、爺さん、{r}また来るよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Well, old man, I'll come by again.{w}{c}",
+   "tl": "Well, old man, I'll come by again."
   },
   {
    "id": "SC_Y/714/3/4",
    "jp": "【円空】{r}うむ、気をつけてな。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}Mm, take care now.{w}{c}",
+   "tl": "Mm, take care now."
   },
   {
    "id": "SC_Y/714/3/5",
@@ -170,17 +197,20 @@
   {
    "id": "SC_Y/714/3/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【円空】{r}風は右にも左にもそよぐもの。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04800}【Enku】{r}The wind blows to the right and to{r}the left, my boy.{w}{c}",
+   "tl": "The wind blows to the right and to the left, my boy."
   },
   {
    "id": "SC_Y/714/3/7",
    "jp": "【円空】{r}ほれ、今は{l}百合{(}むこう{)}の方へ{r}なびいておるわ。{w}{c}",
-   "en": ""
+   "en": "【Enku】{r}See now, it's bending toward Yuri{r}over there.{w}{c}",
+   "tl": "See now, it's bending toward Yuri over there."
   },
   {
    "id": "SC_Y/714/3/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04802}【円空】{r}お主も一緒に戻るがよいぞ。{r}あの寺へのう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04802}【Enku】{r}You go back with her too. Back to{r}that temple, eh?{w}{c}",
+   "tl": "You go back with her too. Back to that temple, eh?"
   },
   {
    "id": "SC_Y/714/3/9",

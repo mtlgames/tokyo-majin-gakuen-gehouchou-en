@@ -7,37 +7,44 @@
   {
    "id": "SC_I/2925/0/0",
    "jp": "{sbr0}{se045}{sbr3}{se216}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4329}{fi}双羅山{focw30}{mi0}{mu17}{_}",
-   "en": ""
+   "en": "{sbr0}{se045}{sbr3}{se216}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4329}{fi}Mount Futara{focw30}{mi0}{mu17}{_}",
+   "tl_cap": "Mount Futara"
   },
   {
    "id": "SC_I/2925/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}{xa30140}【真那】{r}こんにちはァ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}{xa30140}【Mana】{r}Helloooo.{w}{c}",
+   "tl": "Helloooo."
   },
   {
    "id": "SC_I/2925/1/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}へへへ、うちな、{r}今日はずっと考えてたんや。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Hee hee, y'know, I been thinkin' all{r}day today.{w}{c}",
+   "tl": "Hee hee, y'know, I been thinkin' all day today."
   },
   {
    "id": "SC_I/2925/1/2",
    "jp": "【真那】{r}全部終わって色々落ち着いたら、{r}真由とこの山に住むのもええかなって。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Once it's all over and things settle{r}down, maybe me and Mayu could live{w}{c}【Mana】{r}on this mountain.{w}{c}",
+   "tl": "Once it's all over and things settle down, maybe me and Mayu could live on this mountain."
   },
   {
    "id": "SC_I/2925/1/3",
    "jp": "【真那】{r}山は空気も綺麗やし、{r}食べ物かてぎょうさんある。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}The air up here's clean, and there's{r}loads to eat too.{w}{c}",
+   "tl": "The air up here's clean, and there's loads to eat too."
   },
   {
    "id": "SC_I/2925/1/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【真那】{r}ここなら真由の病気も、{r}{l}早{(}はよ{)}う治るかもしれへん。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【Mana】{r}Up here, maybe Mayu's sickness'd get{r}better quicker.{w}{c}",
+   "tl": "Up here, maybe Mayu's sickness'd get better quicker."
   },
   {
    "id": "SC_I/2925/1/5",
    "jp": "【真那】{r}ええ考えやと思うやろ？{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Good idea, don'tcha think?{w}{c}",
+   "tl": "Good idea, don'tcha think?"
   },
   {
    "id": "SC_I/2925/1/6",
@@ -47,27 +54,32 @@
   {
    "id": "SC_I/2925/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}そうか！！{r}やっぱりそう思うんか！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Yeah!! I knew ya'd think so!!{w}{c}",
+   "tl": "Yeah!! I knew ya'd think so!!"
   },
   {
    "id": "SC_I/2925/2/1",
    "jp": "【真那】{r}そら町も好きやで。{r}ええ人もぎょうさんおるし。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Sure, I like the town too. There's{r}loads of nice folks.{w}{c}",
+   "tl": "Sure, I like the town too. There's loads of nice folks."
   },
   {
    "id": "SC_I/2925/2/2",
    "jp": "【真那】{r}けど、やっぱり{r}山はええと思うんや。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}But still, I reckon the mountains{r}are great.{w}{c}",
+   "tl": "But still, I reckon the mountains are great."
   },
   {
    "id": "SC_I/2925/2/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【真那】{r}山がなんとなく{r}懐かしゅう感じられるのは、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00904}【Mana】{r}Maybe the reason the mountains feel{r}kinda nostalgic{w}{c}",
+   "tl": "Maybe the reason the mountains feel kinda nostalgic"
   },
   {
    "id": "SC_I/2925/2/4",
    "jp": "【真那】{r}やっぱりうちらが山に{r}捨てられとったからかもしれへんなあ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}is 'cause we were left out in the{r}mountains, huh.{w}{c}",
+   "tl": "is 'cause we were left out in the mountains, huh."
   },
   {
    "id": "SC_I/2925/2/5",
@@ -77,12 +89,14 @@
   {
    "id": "SC_I/2925/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00906}【真那】{r}そ、{r}そないに断言せんでも・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00906}【Mana】{r}Y-Ya don't gotta be so sure about{r}it...{w}{c}",
+   "tl": "Y-Ya don't gotta be so sure about it..."
   },
   {
    "id": "SC_I/2925/3/1",
    "jp": "【真那】{r}ウチはええ考えやと{r}思うたんやけどなァ・・・。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}I thought it was a real good idea...{w}{c}",
+   "tl": "I thought it was a real good idea..."
   },
   {
    "id": "SC_I/2925/3/2",
@@ -92,17 +106,20 @@
   {
    "id": "SC_I/2925/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【真那】{r}そら・・・、{r}心配事もいくつかあるで。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00900}【Mana】{r}Well... I got a few worries, sure.{w}{c}",
+   "tl": "Well... I got a few worries, sure."
   },
   {
    "id": "SC_I/2925/4/1",
    "jp": "【真那】{r}特にこんな{r}寒い季節はな・・・。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}'Specially in a cold season like{r}this...{w}{c}",
+   "tl": "'Specially in a cold season like this..."
   },
   {
    "id": "SC_I/2925/4/2",
    "jp": "【真那】{r}とにかく真由とも相談せんと{r}いかんしなッ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Anyway, I gotta talk it over with{r}Mayu!{w}{c}",
+   "tl": "Anyway, I gotta talk it over with Mayu!"
   },
   {
    "id": "SC_I/2925/4/3",
@@ -112,12 +129,14 @@
   {
    "id": "SC_I/2925/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【真那】{r}ほな、{r}うちはそろそろ帰らんと。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}【Mana】{r}Okay, I better get home now.{w}{c}",
+   "tl": "Okay, I better get home now."
   },
   {
    "id": "SC_I/2925/5/1",
    "jp": "【真那】{r}今日は真由とおいしいもん{r}食べよて約束してるんやッ。{w}{c}",
-   "en": ""
+   "en": "【Mana】{r}Me and Mayu promised to eat{r}somethin' tasty today!{w}{c}",
+   "tl": "Me and Mayu promised to eat somethin' tasty today!"
   },
   {
    "id": "SC_I/2925/5/2",
@@ -138,27 +157,32 @@
   {
    "id": "SC_I/2925/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【泰山】{r}よお～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【Taizan】{r}Heyyy~.{w}{c}",
+   "tl": "Heyyy~."
   },
   {
    "id": "SC_I/2925/7/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02706}【泰山】{r}あんれ、真那はもう{r}帰っぢまっだがあ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02706}【Taizan】{r}Huh, Mana went home already?{w}{c}",
+   "tl": "Huh, Mana went home already?"
   },
   {
    "id": "SC_I/2925/7/2",
    "jp": "【泰山】{r}せっかく菓子もらっで{r}来だのになあ・・・。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}An' here Ah went 'n' got some sweets{r}an' come all this way...{w}{c}",
+   "tl": "An' here Ah went 'n' got some sweets an' come all this way..."
   },
   {
    "id": "SC_I/2925/7/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}【泰山】{r}まあ、{r}今度渡じでやるがあ～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}Well, Ah'll give 'em to her next{r}time~.{w}{c}",
+   "tl": "Well, Ah'll give 'em to her next time~."
   },
   {
    "id": "SC_I/2925/7/4",
    "jp": "【泰山】{r}そうだ。{r}おめ、もう旅の支度はしだがあ？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Oh yeah. You done got ready fer the{r}trip yet?{w}{c}",
+   "tl": "Oh yeah. You done got ready fer the trip yet?"
   },
   {
    "id": "SC_I/2925/7/5",
@@ -168,7 +192,8 @@
   {
    "id": "SC_I/2925/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【泰山】{r}よお。{r}おめ、もう旅の支度はしだがあ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【Taizan】{r}Heyyy. You done got ready fer the{r}trip yet?{w}{c}",
+   "tl": "Heyyy. You done got ready fer the trip yet?"
   },
   {
    "id": "SC_I/2925/8/1",
@@ -178,17 +203,20 @@
   {
    "id": "SC_I/2925/9/0",
    "jp": "【泰山】{r}おでもそろそろしねえど{r}いげねんだ。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ah gotta get ready purty soon too.{w}{c}",
+   "tl": "Ah gotta get ready purty soon too."
   },
   {
    "id": "SC_I/2925/9/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02706}【泰山】{r}けど、旅なんでしだ事ねがら、{r}何持っで行げばいいが、わがんね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02706}【Taizan】{r}But Ah ain't never been on no trip,{r}so Ah dunno what to bring.{w}{c}",
+   "tl": "But Ah ain't never been on no trip, so Ah dunno what to bring."
   },
   {
    "id": "SC_I/2925/9/2",
    "jp": "【泰山】{r}なあ。{r}ごの中で、必要な物っであるがあ～？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Say. Is there anythin' in here Ah{r}need~?{w}{c}",
+   "tl": "Say. Is there anythin' in here Ah need~?"
   },
   {
    "id": "SC_I/2925/9/3",
@@ -198,17 +226,20 @@
   {
    "id": "SC_I/2925/10/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}おでのお気に入りの切り株だ～。{r}ごれは座り心地がええど～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}That's mah favorite stump~. It's{r}real comfy to sit on~.{w}{c}",
+   "tl": "That's mah favorite stump~. It's real comfy to sit on~."
   },
   {
    "id": "SC_I/2925/10/1",
    "jp": "【泰山】{r}これがあれば、{r}どこでも一休みでぎるじな～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}With this, Ah can take a rest{r}anywheres~.{w}{c}",
+   "tl": "With this, Ah can take a rest anywheres~."
   },
   {
    "id": "SC_I/2925/10/2",
    "jp": "【泰山】{r}やっばりごれは{r}必要があ～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}So Ah do need this after all~.{w}{c}",
+   "tl": "So Ah do need this after all~."
   },
   {
    "id": "SC_I/2925/10/3",
@@ -218,17 +249,20 @@
   {
    "id": "SC_I/2925/11/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}い、岩はやっばりいるな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Th-The rock, Ah need that fer sure.{w}{c}",
+   "tl": "Th-The rock, Ah need that fer sure."
   },
   {
    "id": "SC_I/2925/11/1",
    "jp": "【泰山】{r}ごれがあれば、{r}高いどごろにも登れるし、{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}With this, Ah can climb up high{r}places,{w}{c}",
+   "tl": "With this, Ah can climb up high places,"
   },
   {
    "id": "SC_I/2925/11/2",
    "jp": "【泰山】{r}悪い奴をやっづける事も{r}できるど～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}an' Ah can whup bad guys too~.{w}{c}",
+   "tl": "an' Ah can whup bad guys too~."
   },
   {
    "id": "SC_I/2925/11/3",
@@ -238,22 +272,26 @@
   {
    "id": "SC_I/2925/12/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ぞ、ぞうだな、{r}ごれは必要だあ～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}R-Right, Ah need this~.{w}{c}",
+   "tl": "R-Right, Ah need this~."
   },
   {
    "id": "SC_I/2925/12/1",
    "jp": "【泰山】{r}これがねえど、おで、{r}何にもでぎねえしなあ～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Without this, Ah can't do nothin'~.{w}{c}",
+   "tl": "Without this, Ah can't do nothin'~."
   },
   {
    "id": "SC_I/2925/12/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}うん、おめえの{r}いう通りだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}Yup, it's like ya say.{w}{c}",
+   "tl": "Yup, it's like ya say."
   },
   {
    "id": "SC_I/2925/12/3",
    "jp": "{xa30419}【泰山】{r}おめえ～、{r}いい奴だなあ～、{w}{c}",
-   "en": ""
+   "en": "{xa30419}【Taizan】{r}You~, yer a good fella~,{w}{c}",
+   "tl": "You~, yer a good fella~,"
   },
   {
    "id": "SC_I/2925/12/4",
@@ -263,17 +301,20 @@
   {
    "id": "SC_I/2925/13/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}【泰山】{r}やっばりおめえは{r}頼りになるなあ～。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}Ah knew Ah could count on ya~.{w}{c}",
+   "tl": "Ah knew Ah could count on ya~."
   },
   {
    "id": "SC_I/2925/13/1",
    "jp": "【泰山】{r}その調子でもうじょっど{r}手伝ってくれ～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Keep it up 'n' help me out a little{r}more~.{w}{c}",
+   "tl": "Keep it up 'n' help me out a little more~."
   },
   {
    "id": "SC_I/2925/13/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【泰山】{r}ええど・・・、{r}じゃあ次は―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Taizan】{r}Okay... so next is—{w}{c}",
+   "tl": "Okay... so next is—"
   },
   {
    "id": "SC_I/2925/13/3",

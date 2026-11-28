@@ -7,17 +7,21 @@
   {
    "id": "SC_Y/410/0/0",
    "jp": "{sbr0}{se060}{sbr1}{se108}{sbr2}{se105}{sbr3}{se107}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4011}{fi}龍泉寺奥の間{focw30}{ef16x+000y+000w+000h+000s3ci3}{ch03400}{xa30519}{w1}【時諏佐】{r}―――おや？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se060}{sbr1}{se108}{sbr2}{se105}{sbr3}{se107}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4011}{fi}Ryusenji Inner Room{focw30}{ef16x+000y+000w+000h+000s3ci3}{ch03400}{xa30519}{w1}【Tokisuza】{r}—Oh?{w}{c}",
+   "tl_cap": "Ryusenji Inner Room",
+   "tl": "—Oh?"
   },
   {
    "id": "SC_Y/410/0/1",
    "jp": "{mi3}{mu08}{w10}【時諏佐】{r}何だ、あんたかい。{r}いつからそこに居たんだい？{w}{c}",
-   "en": ""
+   "en": "{mi3}{mu08}{w10}【Tokisuza】{r}Why, it's you. How long have you{r}been there?{w}{c}",
+   "tl": "Why, it's you. How long have you been there?"
   },
   {
    "id": "SC_Y/410/0/2",
    "jp": "【時諏佐】{r}夢中になって{r}気がつかなかったよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I was so wrapped up I didn't notice.{w}{c}",
+   "tl": "I was so wrapped up I didn't notice."
   },
   {
    "id": "SC_Y/410/0/3",
@@ -28,42 +32,50 @@
   {
    "id": "SC_Y/410/0/4",
    "jp": "【時諏佐】{r}ちょっとね、{r}つまんない事をね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Oh, just some dull stuff, you know.{w}{c}",
+   "tl": "Oh, just some dull stuff, you know."
   },
   {
    "id": "SC_Y/410/0/5",
    "jp": "【時諏佐】{r}{l}龍泉寺{(}こ　こ{)}の片付けとか、{r}{l}幕府{(}う　え{)}からの書簡とか。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Putting Ryusenji Temple here in{r}order, letters from the shogunate up{w}{c}【Tokisuza】{r}top.{w}{c}",
+   "tl": "Putting Ryusenji Temple here in order, letters from the shogunate up top."
   },
   {
    "id": "SC_Y/410/0/6",
    "jp": "【時諏佐】{r}そんな事をやってたのさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That sort of thing.{w}{c}",
+   "tl": "That sort of thing."
   },
   {
    "id": "SC_Y/410/0/7",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03406}【時諏佐】{r}それでね、この帳簿付けが{r}やっかいなんだ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03406}【Tokisuza】{r}And this bookkeeping is a real{r}nuisance.{w}{c}",
+   "tl": "And this bookkeeping is a real nuisance."
   },
   {
    "id": "SC_Y/410/0/8",
    "jp": "【時諏佐】{r}入り組んでる上に量も多い。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}It's tangled up, and there's lots of{r}it.{w}{c}",
+   "tl": "It's tangled up, and there's lots of it."
   },
   {
    "id": "SC_Y/410/0/9",
    "jp": "【時諏佐】{r}でも{l}辻褄{(}つじつま{)}はしっかり{r}合わせなきゃいけないしねえ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}But the figures still have to add up{r}properly, you know.{w}{c}",
+   "tl": "But the figures still have to add up properly, you know."
   },
   {
    "id": "SC_Y/410/0/10",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}そうだ、あんた、{r}算術は得意かい？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Say, are you any good with numbers?{w}{c}",
+   "tl": "Say, are you any good with numbers?"
   },
   {
    "id": "SC_Y/410/0/11",
    "jp": "【時諏佐】{r}{l}算盤{(}そろばん{)}とか、暗算とかさ？{r}何か得意なものはないのかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}The abacus, or sums in your head?{r}Isn't there something you're good{w}{c}【Tokisuza】{r}at?{w}{c}",
+   "tl": "The abacus, or sums in your head? Isn't there something you're good at?"
   },
   {
    "id": "SC_Y/410/0/12",
@@ -73,32 +85,38 @@
   {
    "id": "SC_Y/410/1/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}【時諏佐】{r}お？{r}{l}算盤{(}そろばん{)}かい？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}【Tokisuza】{r}Oh? The abacus, is it?{w}{c}",
+   "tl": "Oh? The abacus, is it?"
   },
   {
    "id": "SC_Y/410/1/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}あんたにそんな才があるとはねえ。{r}それで充分。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Who knew you had a knack like that.{r}That'll do nicely.{w}{c}",
+   "tl": "Who knew you had a knack like that. That'll do nicely."
   },
   {
    "id": "SC_Y/410/1/2",
    "jp": "【時諏佐】{r}悪いけどさ、手伝っておくれよ。{r}まずは―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Sorry, but lend me a hand, would{r}you? First off—{w}{c}",
+   "tl": "Sorry, but lend me a hand, would you? First off—"
   },
   {
    "id": "SC_Y/410/1/3",
    "jp": "{sbi0}{bk0}{w30}【時諏佐】{r}この一覧を{r}片づけておくれ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Tokisuza】{r}clear this list for me.{w}{c}",
+   "tl": "clear this list for me."
   },
   {
    "id": "SC_Y/410/1/4",
    "jp": "{sbi0}{bk0}{w30}【時諏佐】{r}ざっと、百枚ほどあるから。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Tokisuza】{r}There's about a hundred sheets of{r}it.{w}{c}",
+   "tl": "There's about a hundred sheets of it."
   },
   {
    "id": "SC_Y/410/1/5",
    "jp": "{xa30532}{w1}【時諏佐】{r}ふふふ・・・。{r}頼んだよ。{w}{c}",
-   "en": ""
+   "en": "{xa30532}{w1}【Tokisuza】{r}Heh heh... I'm counting on you.{w}{c}",
+   "tl": "Heh heh... I'm counting on you."
   },
   {
    "id": "SC_Y/410/1/6",
@@ -108,32 +126,38 @@
   {
    "id": "SC_Y/410/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}【時諏佐】{r}へえ～ッ、暗算かい？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}【Tokisuza】{r}Well now, sums in your head?{w}{c}",
+   "tl": "Well now, sums in your head?"
   },
   {
    "id": "SC_Y/410/2/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}すごいじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Isn't that something.{w}{c}",
+   "tl": "Isn't that something."
   },
   {
    "id": "SC_Y/410/2/2",
    "jp": "【時諏佐】{r}頭ん中だけで{r}片付けちまえるのかい？{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}You can work it all out just in your{r}head?{w}{c}",
+   "tl": "You can work it all out just in your head?"
   },
   {
    "id": "SC_Y/410/2/3",
    "jp": "【時諏佐】{r}{l}龍閃組{(}　う　ち　{)}の連中ときたら、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}As for the Ryusengumi bunch of ours,{w}{c}",
+   "tl": "As for the Ryusengumi bunch of ours,"
   },
   {
    "id": "SC_Y/410/2/4",
    "jp": "【時諏佐】{r}とかく、算術なんて聞くと避けて{r}通るもんだとばかり思ってたよ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}I always figured they'd go out of{r}their way to avoid anything that{w}{c}【Tokisuza】{r}sounded like arithmetic.{w}{c}",
+   "tl": "I always figured they'd go out of their way to avoid anything that sounded like arithmetic."
   },
   {
    "id": "SC_Y/410/2/5",
    "jp": "【時諏佐】{r}嬉しいねえ・・・。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That makes me happy, you know...{w}{c}",
+   "tl": "That makes me happy, you know..."
   },
   {
    "id": "SC_Y/410/2/6",
@@ -144,27 +168,32 @@
   {
    "id": "SC_Y/410/2/7",
    "jp": "【時諏佐】{r}さて、そうとなれば{r}あんたにも手伝ってもらおうか。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Well then, in that case, I'll have{r}you help me out.{w}{c}",
+   "tl": "Well then, in that case, I'll have you help me out."
   },
   {
    "id": "SC_Y/410/2/8",
    "jp": "【時諏佐】{r}まずは―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}First off—{w}{c}",
+   "tl": "First off—"
   },
   {
    "id": "SC_Y/410/2/9",
    "jp": "{sbi0}{bk0}{w30}【時諏佐】{r}この一覧を{r}片づけておくれ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Tokisuza】{r}clear this list for me.{w}{c}",
+   "tl": "clear this list for me."
   },
   {
    "id": "SC_Y/410/2/10",
    "jp": "{sbi0}{bk0}{w30}【時諏佐】{r}ざっと、百枚ほどあるから。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Tokisuza】{r}There's about a hundred sheets of{r}it.{w}{c}",
+   "tl": "There's about a hundred sheets of it."
   },
   {
    "id": "SC_Y/410/2/11",
    "jp": "{xa30532}{w1}【時諏佐】{r}ふふふ・・・。{r}頼んだよ。{w}{c}",
-   "en": ""
+   "en": "{xa30532}{w1}【Tokisuza】{r}Heh heh... I'm counting on you.{w}{c}",
+   "tl": "Heh heh... I'm counting on you."
   },
   {
    "id": "SC_Y/410/2/12",
@@ -174,37 +203,44 @@
   {
    "id": "SC_Y/410/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}{w1}【時諏佐】{r}はははははッ！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}{w1}【Tokisuza】{r}Ha ha ha ha ha!!{w}{c}",
+   "tl": "Ha ha ha ha ha!!"
   },
   {
    "id": "SC_Y/410/3/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}そりゃそうだよねえ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Of course not, eh?{w}{c}",
+   "tl": "Of course not, eh?"
   },
   {
    "id": "SC_Y/410/3/2",
    "jp": "【時諏佐】{r}こんな小難しい算術を{r}いきなりは無理ってものさ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}Nobody can manage tricky sums like{r}these right off the bat.{w}{c}",
+   "tl": "Nobody can manage tricky sums like these right off the bat."
   },
   {
    "id": "SC_Y/410/3/3",
    "jp": "【時諏佐】{r}その為に、{r}あたしがいるんだから。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}That's what I'm here for, after all.{w}{c}",
+   "tl": "That's what I'm here for, after all."
   },
   {
    "id": "SC_Y/410/3/4",
    "jp": "【時諏佐】{r}あんたや京梧が、こういう計算を{r}ちょちょいのちょいと―――、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}If you or Kyogo ever got so you{r}could whip through sums like these,{w}{c}【Tokisuza】{r}just like that—{w}{c}",
+   "tl": "If you or Kyogo ever got so you could whip through sums like these, just like that—"
   },
   {
    "id": "SC_Y/410/3/5",
    "jp": "【時諏佐】{r}そうやってのけるようになったら、{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}if you could pull it off like that,{w}{c}",
+   "tl": "if you could pull it off like that,"
   },
   {
    "id": "SC_Y/410/3/6",
    "jp": "【時諏佐】{r}そうだねえ、あたしは{r}引退―――って事になるかねえ。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}well now, I suppose that'd be— time{r}for me to retire.{w}{c}",
+   "tl": "well now, I suppose that'd be— time for me to retire."
   },
   {
    "id": "SC_Y/410/3/7",
@@ -215,7 +251,8 @@
   {
    "id": "SC_Y/410/3/8",
    "jp": "【時諏佐】{r}ま、そんな時が来れば、だけどね。{w}{c}",
-   "en": ""
+   "en": "【Tokisuza】{r}If that day ever comes, mind you.{w}{c}",
+   "tl": "If that day ever comes, mind you."
   },
   {
    "id": "SC_Y/410/3/9",

@@ -7,18 +7,21 @@
   {
    "id": "SC_I/1716/0/0",
    "jp": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{w10}{fi}礼拝堂{focw30}{mi0}{mu42}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【御神槌】{r}どうしました、このようなところへ。{w}{c}",
-   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{w10}{fi}Chapel{focw30}{mi0}{mu42}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【御神槌】{r}どうしました、このようなところへ。{w}{c}",
-   "tl_cap": "Chapel"
+   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{w10}{fi}Chapel{focw30}{mi0}{mu42}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【Mikazuchi】{r}What is it? What brings you to a{r}place like this?{w}{c}",
+   "tl_cap": "Chapel",
+   "tl": "What is it? What brings you to a place like this?"
   },
   {
    "id": "SC_I/1716/0/1",
    "jp": "【御神槌】{r}散らかっているでしょう？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}It is a mess, is it not?{w}{c}",
+   "tl": "It is a mess, is it not?"
   },
   {
    "id": "SC_I/1716/0/2",
    "jp": "【御神槌】{r}長いこと掃除も整理も{r}してませんでしたからね、{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}I have not cleaned or tidied in a{r}long while, you see,{w}{c}",
+   "tl": "I have not cleaned or tidied in a long while, you see,"
   },
   {
    "id": "SC_I/1716/0/3",
@@ -29,17 +32,20 @@
   {
    "id": "SC_I/1716/0/4",
    "jp": "【御神槌】{r}でもなかなか{r}できないのです。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}but somehow I cannot bring myself to{r}do it.{w}{c}",
+   "tl": "but somehow I cannot bring myself to do it."
   },
   {
    "id": "SC_I/1716/0/5",
    "jp": "【御神槌】{r}それぞれに思い出の{r}あるものばかり・・・。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Each and every thing holds its own{r}memories...{w}{c}",
+   "tl": "Each and every thing holds its own memories..."
   },
   {
    "id": "SC_I/1716/0/6",
    "jp": "【御神槌】{r}捨てられずにたまってしまう。{r}そういう事ってありませんか？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}I cannot throw them away, and so{r}they pile up. Has that never{w}{c}【Mikazuchi】{r}happened to you?{w}{c}",
+   "tl": "I cannot throw them away, and so they pile up. Has that never happened to you?"
   },
   {
    "id": "SC_I/1716/0/7",
@@ -49,12 +55,14 @@
   {
    "id": "SC_I/1716/1/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w1}【御神槌】{r}ふふふ、そうですよね。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w1}【Mikazuchi】{r}Hee hee, of course it has.{w}{c}",
+   "tl": "Hee hee, of course it has."
   },
   {
    "id": "SC_I/1716/1/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}人は誰しも記憶を持つ―――{r}{l}胸{(}ここ{)}と、{l}物{(}ここ{)}とに。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}Everyone carries memories—here, in{r}the heart, and here, in things.{w}{c}",
+   "tl": "Everyone carries memories—here, in the heart, and here, in things."
   },
   {
    "id": "SC_I/1716/1/2",
@@ -70,7 +78,8 @@
   {
    "id": "SC_I/1716/2/1",
    "jp": "【御神槌】{r}貴方はとても強い人ですね。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}You are a very strong person.{w}{c}",
+   "tl": "You are a very strong person."
   },
   {
    "id": "SC_I/1716/2/2",
@@ -80,27 +89,32 @@
   {
    "id": "SC_I/1716/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w1}【御神槌】{r}ふふふッ、{r}そうですね、それが一番。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w1}【Mikazuchi】{r}Hee hee, yes, that is best of all.{w}{c}",
+   "tl": "Hee hee, yes, that is best of all."
   },
   {
    "id": "SC_I/1716/3/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}ですが、その決断をするにも{r}私では一晩かかってしまいそうです。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}But making that decision would{r}likely take me all night.{w}{c}",
+   "tl": "But making that decision would likely take me all night."
   },
   {
    "id": "SC_I/1716/3/2",
    "jp": "【御神槌】{r}・・・厳しい目で{r}見てくださる方が側にいれば、{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}...If someone who would look at it{r}all with a stern eye were beside me,{w}{c}",
+   "tl": "...If someone who would look at it all with a stern eye were beside me,"
   },
   {
    "id": "SC_I/1716/3/3",
    "jp": "【御神槌】{r}違ってくるかも知れません。{r}時間があれば、で良いのですが・・・。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}it might be different. Only if you{r}have the time, but...{w}{c}",
+   "tl": "it might be different. Only if you have the time, but..."
   },
   {
    "id": "SC_I/1716/3/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02103}【御神槌】{r}手伝っていただけませんか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02103}【Mikazuchi】{r}would you help me?{w}{c}",
+   "tl": "would you help me?"
   },
   {
    "id": "SC_I/1716/3/5",

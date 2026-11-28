@@ -7,27 +7,33 @@
   {
    "id": "SC_I/2728/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}九角屋敷{focw30}{mi0}{mu17}{ef15x+000y+000w+000h+000s3ci3}{ch00210}{xa30014}【美里】{r}あら、こんにちは。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}Kozunu Mansion{focw30}{mi0}{mu17}{ef15x+000y+000w+000h+000s3ci3}{ch00210}{xa30014}【Misato】{r}Oh, hello.{w}{c}",
+   "tl_cap": "Kozunu Mansion",
+   "tl": "Oh, hello."
   },
   {
    "id": "SC_I/2728/0/1",
    "jp": "【美里】{r}今ね、村の子供たちと{r}何をして遊んだらいいか相談してたの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I was just discussing with the{r}village children what games we{w}{c}【Misato】{r}should play.{w}{c}",
+   "tl": "I was just discussing with the village children what games we should play."
   },
   {
    "id": "SC_I/2728/0/2",
    "jp": "【美里】{r}衰弱の酷い方も多いから、{r}みんな不安だろうし・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Many people are badly weakened, so{r}everyone must be anxious...{w}{c}",
+   "tl": "Many people are badly weakened, so everyone must be anxious..."
   },
   {
    "id": "SC_I/2728/0/3",
    "jp": "【美里】{r}少しでも{r}力づけてあげられればと思って。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I thought we might lift their{r}spirits, even a little.{w}{c}",
+   "tl": "I thought we might lift their spirits, even a little."
   },
   {
    "id": "SC_I/2728/0/4",
    "jp": "【美里】{r}あなたは、{r}どれがいいと思う？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Which do you think would be best?{w}{c}",
+   "tl": "Which do you think would be best?"
   },
   {
    "id": "SC_I/2728/0/5",
@@ -37,17 +43,20 @@
   {
    "id": "SC_I/2728/1/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00214}【美里】{r}そうね、{l}童歌{(}わらべうた{)}なら{r}みんなも知っているでしょうし、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00214}【Misato】{r}That's right, the children all know{r}the nursery songs, I'm sure,{w}{c}",
+   "tl": "That's right, the children all know the nursery songs, I'm sure,"
   },
   {
    "id": "SC_I/2728/1/1",
    "jp": "【美里】{r}やっぱり外で身体を動かす方が{r}馴染みやすいかも知れないものね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}and moving around outside might be{r}easier for them to join in, too.{w}{c}",
+   "tl": "and moving around outside might be easier for them to join in, too."
   },
   {
    "id": "SC_I/2728/1/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00410}【小鈴】{r}うんッ、{r}ボクもそう思うよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00410}【Kosuzu】{r}Yeah, I think so too.{w}{c}",
+   "tl": "Yeah, I think so too."
   },
   {
    "id": "SC_I/2728/1/3",
@@ -57,17 +66,20 @@
   {
    "id": "SC_I/2728/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}そうね、{l}歌留多{(}か　る　た{)}は一応{r}私も持ってきたの。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}That's right, I did bring along some{r}karuta cards.{w}{c}",
+   "tl": "That's right, I did bring along some karuta cards."
   },
   {
    "id": "SC_I/2728/2/1",
    "jp": "【美里】{r}あれなら楽しく字の勉強ができるから{r}きっと楽しいと思うの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}With those, they can learn their{r}letters while having fun, so I'm{w}{c}【Misato】{r}sure they'll enjoy it.{w}{c}",
+   "tl": "With those, they can learn their letters while having fun, so I'm sure they'll enjoy it."
   },
   {
    "id": "SC_I/2728/2/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00416}【小鈴】{r}う～ん、けどボクは{r}やっぱり{l}童歌{(}わらべうた{)}の方がいいと思うな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}Hmm, but I still think nursery songs{r}would be better.{w}{c}",
+   "tl": "Hmm, but I still think nursery songs would be better."
   },
   {
    "id": "SC_I/2728/2/3",
@@ -77,22 +89,26 @@
   {
    "id": "SC_I/2728/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00216}【美里】{r}そうね、{r}お手玉も楽しいけれど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00216}【Misato】{r}That's right, beanbag juggling is{r}fun too, but...{w}{c}",
+   "tl": "That's right, beanbag juggling is fun too, but..."
   },
   {
    "id": "SC_I/2728/3/1",
    "jp": "【美里】{r}やっぱり男の子はすぐに{r}飽きちゃうんじゃないかしら。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I wonder if the boys wouldn't get{r}bored of it quickly.{w}{c}",
+   "tl": "I wonder if the boys wouldn't get bored of it quickly."
   },
   {
    "id": "SC_I/2728/3/2",
    "jp": "【美里】{r}それが心配なの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}That's what worries me.{w}{c}",
+   "tl": "That's what worries me."
   },
   {
    "id": "SC_I/2728/3/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00416}【小鈴】{r}藍、やっぱり{l}童歌{(}わらべうた{)}にしようよ。{r}ボクはその方がいいな～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}Aoi, let's go with nursery songs{r}after all. I like that better~.{w}{c}",
+   "tl": "Aoi, let's go with nursery songs after all. I like that better~."
   },
   {
    "id": "SC_I/2728/3/4",
@@ -102,17 +118,20 @@
   {
    "id": "SC_I/2728/4/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00414}{xa30050}【小鈴】{r}えへへッ、いや～キミは{r}ホントいいトコで来てくれたよ～。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00414}{xa30050}【Kosuzu】{r}Ehehe, wow, you came at just the{r}right time~.{w}{c}",
+   "tl": "Ehehe, wow, you came at just the right time~."
   },
   {
    "id": "SC_I/2728/4/1",
    "jp": "【小鈴】{r}さっきから座りっぱなしで、{r}ボク、足がしびれちゃった・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I've been sitting this whole time,{r}and my legs fell asleep...{w}{c}",
+   "tl": "I've been sitting this whole time, and my legs fell asleep..."
   },
   {
    "id": "SC_I/2728/4/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00416}【小鈴】{r}やっぱこれって・・・、{r}緊張してるからかなあ？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}I guess it's... 'cause I'm nervous?{w}{c}",
+   "tl": "I guess it's... 'cause I'm nervous?"
   },
   {
    "id": "SC_I/2728/4/3",
@@ -122,17 +141,20 @@
   {
    "id": "SC_I/2728/5/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00413}【小鈴】{r}うん・・・。何か、{r}雰囲気に慣れないっていうか・・・、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00413}【Kosuzu】{r}Yeah... I just can't get used to the{r}atmosphere, I guess...{w}{c}",
+   "tl": "Yeah... I just can't get used to the atmosphere, I guess..."
   },
   {
    "id": "SC_I/2728/5/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【小鈴】{r}いや、早く慣れなくちゃいけないとは{r}思ってるんだけど・・・、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【Kosuzu】{r}I mean, I know I've gotta get used{r}to it fast, but...{w}{c}",
+   "tl": "I mean, I know I've gotta get used to it fast, but..."
   },
   {
    "id": "SC_I/2728/5/2",
    "jp": "【小鈴】{r}うう～・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Uuu~...{w}{c}",
+   "tl": "Uuu~..."
   },
   {
    "id": "SC_I/2728/5/3",
@@ -142,17 +164,20 @@
   {
    "id": "SC_I/2728/6/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【小鈴】{r}そう？{r}・・・そうだよねッ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【Kosuzu】{r}Really? ...Yeah, you're right!{w}{c}",
+   "tl": "Really? ...Yeah, you're right!"
   },
   {
    "id": "SC_I/2728/6/1",
    "jp": "【小鈴】{r}これから一緒に闘う仲間なんだし、{r}いつまでも緊張してる場合じゃないね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}We're gonna be fighting together{r}from now on, so I can't stay nervous{w}{c}【Kosuzu】{r}forever.{w}{c}",
+   "tl": "We're gonna be fighting together from now on, so I can't stay nervous forever."
   },
   {
    "id": "SC_I/2728/6/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00416}【小鈴】{r}で、でも・・・、{r}ホントに、しびれた～。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}B-But... my legs are really asleep~.{w}{c}",
+   "tl": "B-But... my legs are really asleep~."
   },
   {
    "id": "SC_I/2728/6/3",
@@ -162,22 +187,26 @@
   {
    "id": "SC_I/2728/7/0",
    "jp": "【小鈴】{r}う～ん、まあねえ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hmm, well, yeah...{w}{c}",
+   "tl": "Hmm, well, yeah..."
   },
   {
    "id": "SC_I/2728/7/1",
    "jp": "【小鈴】{r}家の道場で正座してても、{r}しびれる時はしびれるし・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Even when I sit seiza in our family{r}dojo, sometimes my legs fall{w}{c}【Kosuzu】{r}asleep...{w}{c}",
+   "tl": "Even when I sit seiza in our family dojo, sometimes my legs fall asleep..."
   },
   {
    "id": "SC_I/2728/7/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【小鈴】{r}あ、いっとくけど別に、{r}正座が苦手ってわけじゃないからねッ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00415}【Kosuzu】{r}Oh, just so you know, it's not like{r}I'm bad at sitting seiza or{w}{c}【Kosuzu】{r}anything!{w}{c}",
+   "tl": "Oh, just so you know, it's not like I'm bad at sitting seiza or anything!"
   },
   {
    "id": "SC_I/2728/7/3",
    "jp": "【小鈴】{r}・・・ホントだよッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}...It's true!{w}{c}",
+   "tl": "...It's true!"
   },
   {
    "id": "SC_I/2728/7/4",
@@ -187,12 +216,14 @@
   {
    "id": "SC_I/2728/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00215}【美里】{r}小鈴ちゃんったら・・・大丈夫？{r}転ばないように気をつけてね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00215}【Misato】{r}Oh, Kosuzu-chan... Are you all{r}right? Be careful not to fall.{w}{c}",
+   "tl": "Oh, Kosuzu-chan... Are you all right? Be careful not to fall."
   },
   {
    "id": "SC_I/2728/8/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}それじゃ、さっそく外に行って{r}子供たちと遊ぶ事にしましょう？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}Well then, shall we go outside right{r}away and play with the children?{w}{c}",
+   "tl": "Well then, shall we go outside right away and play with the children?"
   },
   {
    "id": "SC_I/2728/8/2",
@@ -203,7 +234,8 @@
   {
    "id": "SC_I/2728/8/3",
    "jp": "{xa30047}【小鈴】{r}じゃーね、{r}また後でッ。{w}{c}",
-   "en": ""
+   "en": "{xa30047}【Kosuzu】{r}See ya later!{w}{c}",
+   "tl": "See ya later!"
   },
   {
    "id": "SC_I/2728/8/4",
@@ -214,32 +246,38 @@
   {
    "id": "SC_I/2728/8/5",
    "jp": "{mi0}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01710}{xa30255}【九角】{r}よう。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01710}{xa30255}【Kozunu】{r}Hey.{w}{c}",
+   "tl": "Hey."
   },
   {
    "id": "SC_I/2728/8/6",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}やれやれ、あの二人にはあまり余計な{r}事はするなといっておいたのだがな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}Good grief. I told those two not to{r}do anything unnecessary.{w}{c}",
+   "tl": "Good grief. I told those two not to do anything unnecessary."
   },
   {
    "id": "SC_I/2728/8/7",
    "jp": "【九角】{r}あの二人には絶対に、身分を{r}明かさぬようにはいい含めてあるが、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I have made very sure they will{r}never reveal who they are, but{w}{c}",
+   "tl": "I have made very sure they will never reveal who they are, but"
   },
   {
    "id": "SC_I/2728/8/8",
    "jp": "【九角】{r}まったく、お節介な女たちだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}honestly, what meddlesome women.{w}{c}",
+   "tl": "honestly, what meddlesome women."
   },
   {
    "id": "SC_I/2728/8/9",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01713}【九角】{r}この村の者は部外者には閉鎖的だ。{r}だが、それでも・・・、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01713}【Kozunu】{r}The people of this village are{r}closed to outsiders. Even so...{w}{c}",
+   "tl": "The people of this village are closed to outsiders. Even so..."
   },
   {
    "id": "SC_I/2728/8/10",
    "jp": "【九角】{r}この村のありのままの姿を{r}見てもらった方がいいと思わんか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}do you not think it better they see{r}this village as it truly is?{w}{c}",
+   "tl": "do you not think it better they see this village as it truly is?"
   },
   {
    "id": "SC_I/2728/8/11",
@@ -255,22 +293,26 @@
   {
    "id": "SC_I/2728/9/1",
    "jp": "【九角】{r}上辺だけを取り{l}繕{(}つくろ{)}って{r}客人として扱うのは簡単だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It is easy to put on a pleasant face{r}and treat them as guests.{w}{c}",
+   "tl": "It is easy to put on a pleasant face and treat them as guests."
   },
   {
    "id": "SC_I/2728/9/2",
    "jp": "【九角】{r}だがそれでは到底、互いに命を預けて{r}闘う事などできないだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But then we could never fight with{r}our lives in each other's hands.{w}{c}",
+   "tl": "But then we could never fight with our lives in each other's hands."
   },
   {
    "id": "SC_I/2728/9/3",
    "jp": "【九角】{r}同情などはいらぬ。{r}理解しろというつもりもない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I want no sympathy. Nor do I mean to{r}demand understanding.{w}{c}",
+   "tl": "I want no sympathy. Nor do I mean to demand understanding."
   },
   {
    "id": "SC_I/2728/9/4",
    "jp": "【九角】{r}俺はただ、あいつらに、{r}この村を知って欲しいだけだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I simply want them to know this{r}village.{w}{c}",
+   "tl": "I simply want them to know this village."
   },
   {
    "id": "SC_I/2728/9/5",
@@ -280,17 +322,20 @@
   {
    "id": "SC_I/2728/10/0",
    "jp": "【九角】{r}では、上辺だけを取り{l}繕{(}つくろ{)}って{r}客人として扱えと？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Then you would have me put on a{r}pleasant face and treat them as{w}{c}【Kozunu】{r}guests?{w}{c}",
+   "tl": "Then you would have me put on a pleasant face and treat them as guests?"
   },
   {
    "id": "SC_I/2728/10/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}・・・俺とてそれを{r}考えなかったわけではない。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}...It is not as though I did not{r}consider that.{w}{c}",
+   "tl": "...It is not as though I did not consider that."
   },
   {
    "id": "SC_I/2728/10/2",
    "jp": "【九角】{r}だがそれでは到底、互いに命を預けて{r}闘う事などできないだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But then we could never fight with{r}our lives in each other's hands.{w}{c}",
+   "tl": "But then we could never fight with our lives in each other's hands."
   },
   {
    "id": "SC_I/2728/10/3",
@@ -300,17 +345,20 @@
   {
    "id": "SC_I/2728/11/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}そうだな・・・。{r}俺も色々と悩んだ結果だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}Indeed... It is the result of much{r}deliberation on my part.{w}{c}",
+   "tl": "Indeed... It is the result of much deliberation on my part."
   },
   {
    "id": "SC_I/2728/11/1",
    "jp": "【九角】{r}上辺だけを取り{l}繕{(}つくろ{)}って{r}客人として扱うのは簡単だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}It is easy to put on a pleasant face{r}and treat them as guests.{w}{c}",
+   "tl": "It is easy to put on a pleasant face and treat them as guests."
   },
   {
    "id": "SC_I/2728/11/2",
    "jp": "【九角】{r}だがそれでは到底、互いに命を預けて{r}闘う事などできないだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But then we could never fight with{r}our lives in each other's hands.{w}{c}",
+   "tl": "But then we could never fight with our lives in each other's hands."
   },
   {
    "id": "SC_I/2728/11/3",
@@ -320,27 +368,32 @@
   {
    "id": "SC_I/2728/12/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}この村の閉鎖的な気質こそが、{r}徳川に対する戒めともいえる。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}This village's closed nature could{r}be called a warning against the{w}{c}【Kozunu】{r}Tokugawa.{w}{c}",
+   "tl": "This village's closed nature could be called a warning against the Tokugawa."
   },
   {
    "id": "SC_I/2728/12/1",
    "jp": "【九角】{r}冷酷とさえいえる疎外の裏に隠れた{r}我々の本当の想い・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Our true feelings, hidden behind an{r}exclusion that might even be called{w}{c}【Kozunu】{r}cruel...{w}{c}",
+   "tl": "Our true feelings, hidden behind an exclusion that might even be called cruel..."
   },
   {
    "id": "SC_I/2728/12/2",
    "jp": "【九角】{r}それが少しでも、{r}わかってもらえればいいのだがな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I only hope they come to understand{r}that, even a little.{w}{c}",
+   "tl": "I only hope they come to understand that, even a little."
   },
   {
    "id": "SC_I/2728/12/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01714}【九角】{r}さて、俺もそろそろ{r}あいつらの様子を見に行くとするか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Now, I suppose I should go and see{r}how they are doing.{w}{c}",
+   "tl": "Now, I suppose I should go and see how they are doing."
   },
   {
    "id": "SC_I/2728/12/4",
    "jp": "【九角】{r}当然お前も来るんだろう？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You will come too, of course?{w}{c}",
+   "tl": "You will come too, of course?"
   },
   {
    "id": "SC_I/2728/12/5",

@@ -7,23 +7,27 @@
   {
    "id": "SC_Y/2824/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}長屋前{focw30}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【犬神】{r}誰かと思えば{r}龍泉寺の餓鬼か・・・。{w}{c}",
-   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【犬神】{r}誰かと思えば{r}龍泉寺の餓鬼か・・・。{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【Inugami】{r}I wondered who it was. The brat from{r}Ryusenji Temple...{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "I wondered who it was. The brat from Ryusenji Temple..."
   },
   {
    "id": "SC_Y/2824/0/1",
    "jp": "【犬神】{r}細工物の仕事を押し付けられていてな、{r}たまにこうして品を納めにいく。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I've had craftwork jobs pushed on{r}me. Now and then I go deliver the{w}{c}【Inugami】{r}goods like this.{w}{c}",
+   "tl": "I've had craftwork jobs pushed on me. Now and then I go deliver the goods like this."
   },
   {
    "id": "SC_Y/2824/0/2",
    "jp": "【犬神】{r}ときに、お前は、{r}何かを生み出すのと、壊すのと―――{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Tell me, do you know which is{r}harder—{w}{c}",
+   "tl": "Tell me, do you know which is harder—"
   },
   {
    "id": "SC_Y/2824/0/3",
    "jp": "【犬神】{r}どちらが難しい事か、分かるか？{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}creating something, or destroying{r}it?{w}{c}",
+   "tl": "creating something, or destroying it?"
   },
   {
    "id": "SC_Y/2824/0/4",
@@ -38,17 +42,20 @@
   {
    "id": "SC_Y/2824/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03312}【犬神】{r}ほう・・・。{r}その答に簡単に行き着くとは、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03312}【Inugami】{r}Hoh... To arrive at that answer so{r}easily...{w}{c}",
+   "tl": "Hoh... To arrive at that answer so easily..."
   },
   {
    "id": "SC_Y/2824/2/1",
    "jp": "【犬神】{r}お前もこれまでの闘いの中で{r}いくらかは成長したようだな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}it seems you have grown at least{r}somewhat through your battles.{w}{c}",
+   "tl": "it seems you have grown at least somewhat through your battles."
   },
   {
    "id": "SC_Y/2824/2/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【犬神】{r}そうだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【Inugami】{r}That is right.{w}{c}",
+   "tl": "That is right."
   },
   {
    "id": "SC_Y/2824/2/3",
@@ -58,17 +65,20 @@
   {
    "id": "SC_Y/2824/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03312}【犬神】{r}壊す事が難しいと？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03312}【Inugami】{r}Destroying is harder, you say?{w}{c}",
+   "tl": "Destroying is harder, you say?"
   },
   {
    "id": "SC_Y/2824/3/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【犬神】{r}お前がそれを{r}本気でいっているのだとすれば、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【Inugami】{r}If you truly mean that,{w}{c}",
+   "tl": "If you truly mean that,"
   },
   {
    "id": "SC_Y/2824/3/2",
    "jp": "【犬神】{r}お前にこれまでに斃された者の{r}命は全て意味を失う事になるだろうな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}then the lives of everyone you have{r}struck down would lose all meaning.{w}{c}",
+   "tl": "then the lives of everyone you have struck down would lose all meaning."
   },
   {
    "id": "SC_Y/2824/3/3",
@@ -78,12 +88,14 @@
   {
    "id": "SC_Y/2824/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【犬神】{r}何事も、生むは壊すより成り難し。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03310}【Inugami】{r}In all things, creation is harder{r}than destruction.{w}{c}",
+   "tl": "In all things, creation is harder than destruction."
   },
   {
    "id": "SC_Y/2824/4/1",
    "jp": "【犬神】{r}この細工物も、この{l}江戸{(}ま　ち{)}も、{r}人というものも、な・・・。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}This craftwork, this city of Edo,{r}and people, too...{w}{c}",
+   "tl": "This craftwork, this city of Edo, and people, too..."
   },
   {
    "id": "SC_Y/2824/4/2",

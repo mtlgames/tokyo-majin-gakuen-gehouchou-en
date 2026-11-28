@@ -7,23 +7,27 @@
   {
    "id": "SC_I/2820/0/0",
    "jp": "{sbr0}{se004}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{fi}那智滝{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch01600}{xa30240}【劉】{r}{l}М好{(}こんちは{)}ッ。{r}こんなとこに、何か用か？{w}{c}",
-   "en": "{sbr0}{se004}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{fi}Nachi Falls{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch01600}{xa30240}【劉】{r}{l}М好{(}こんちは{)}ッ。{r}こんなとこに、何か用か？{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{sbr0}{se004}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{fi}Nachi Falls{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch01600}{xa30240}【Ryu】{r}Ni hao! You got some business out{r}here?{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "Ni hao! You got some business out here?"
   },
   {
    "id": "SC_I/2820/0/1",
    "jp": "【劉】{r}俺は―――滝を見てただけさ。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Me? I was—just watchin' the{r}waterfall.{w}{c}",
+   "tl": "Me? I was—just watchin' the waterfall."
   },
   {
    "id": "SC_I/2820/0/2",
    "jp": "【劉】{r}ここは少し・・・、{r}故郷の風景に似てるんだ。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}This place is a little... like the{r}scenery back home.{w}{c}",
+   "tl": "This place is a little... like the scenery back home."
   },
   {
    "id": "SC_I/2820/0/3",
    "jp": "【劉】{r}なあ・・・、俺もいつか、{r}故郷に帰れるかな？{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Hey... ya think I'll make it back{r}home someday too?{w}{c}",
+   "tl": "Hey... ya think I'll make it back home someday too?"
   },
   {
    "id": "SC_I/2820/0/4",
@@ -38,22 +42,26 @@
   {
    "id": "SC_I/2820/2/0",
    "jp": "{xa30245}【劉】{r}・・・{l}唔該{(}ありがとう{)}。{w}{c}",
-   "en": ""
+   "en": "{xa30245}【Ryu】{r}...M goi.{w}{c}",
+   "tl": "...M goi."
   },
   {
    "id": "SC_I/2820/2/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01602}【劉】{r}そうだよなッ。{r}帰れるに決まってる！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01602}【Ryu】{r}Yeah, that's right! Of course I'll{r}make it back!!{w}{c}",
+   "tl": "Yeah, that's right! Of course I'll make it back!!"
   },
   {
    "id": "SC_I/2820/2/2",
    "jp": "【劉】{r}帰るための故郷だもんな。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}A home's there for goin' back to,{r}right?{w}{c}",
+   "tl": "A home's there for goin' back to, right?"
   },
   {
    "id": "SC_I/2820/2/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}【劉】{r}何いってんだろな、{r}俺は・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}【Ryu】{r}What am I even sayin'...{w}{c}",
+   "tl": "What am I even sayin'..."
   },
   {
    "id": "SC_I/2820/2/4",
@@ -63,22 +71,26 @@
   {
    "id": "SC_I/2820/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【劉】{r}何ッ！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【Ryu】{r}What!?{w}{c}",
+   "tl": "What!?"
   },
   {
    "id": "SC_I/2820/3/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01601}【劉】{r}茶化してんのかよッ！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01601}【Ryu】{r}You makin' fun of me!?{w}{c}",
+   "tl": "You makin' fun of me!?"
   },
   {
    "id": "SC_I/2820/3/2",
    "jp": "【劉】{r}人がどんな気持ちかも{r}知らないでッ―――{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}You don't even know how I feel—{w}{c}",
+   "tl": "You don't even know how I feel—"
   },
   {
    "id": "SC_I/2820/3/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}{xa30244}【劉】{r}あ―――。{r}{l}唔好意思{(}す　ま　ん{)}・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}{xa30244}【Ryu】{r}Ah—M hou yi si...{w}{c}",
+   "tl": "Ah—M hou yi si..."
   },
   {
    "id": "SC_I/2820/3/4",
@@ -88,17 +100,20 @@
   {
    "id": "SC_I/2820/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}なんか、俺らしくない事{r}喋っちまったな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Guess I said some stuff that ain't{r}like me.{w}{c}",
+   "tl": "Guess I said some stuff that ain't like me."
   },
   {
    "id": "SC_I/2820/4/1",
    "jp": "【劉】{r}忘れてくれッ。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Forget it!{w}{c}",
+   "tl": "Forget it!"
   },
   {
    "id": "SC_I/2820/4/2",
    "jp": "{xa30243}{w10}【劉】{r}{l}再見{(}じゃあな{)}！！{w}{c}",
-   "en": ""
+   "en": "{xa30243}{w10}【Ryu】{r}Joigin!!{w}{c}",
+   "tl": "Joigin!!"
   },
   {
    "id": "SC_I/2820/4/3",

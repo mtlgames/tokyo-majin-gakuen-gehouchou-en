@@ -7,23 +7,27 @@
   {
    "id": "SC_Y/2920/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4146}{fi}龍泉寺{focw30}{mi0}{mu17}{ef15x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【犬神】{r}俺がどうしてこんなところにいるのか{r}気になっているようだな。{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4146}{fi}Ryusenji Temple{focw30}{mi0}{mu17}{ef15x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【犬神】{r}俺がどうしてこんなところにいるのか{r}気になっているようだな。{w}{c}",
-   "tl_cap": "Ryusenji Temple"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4146}{fi}Ryusenji Temple{focw30}{mi0}{mu17}{ef15x+000y+000w+000h+000s3ci3}{ch03310}{xa30510}【Inugami】{r}You seem to be wondering why I am in{r}a place like this.{w}{c}",
+   "tl_cap": "Ryusenji Temple",
+   "tl": "You seem to be wondering why I am in a place like this."
   },
   {
    "id": "SC_Y/2920/0/1",
    "jp": "【犬神】{r}だが、面食らうのはまだ早いぞ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}But it is too early to be taken{r}aback.{w}{c}",
+   "tl": "But it is too early to be taken aback."
   },
   {
    "id": "SC_Y/2920/0/2",
    "jp": "【犬神】{r}何せ、お前たちが戻ってきたら、{r}俺が手習いの指導をするんだからな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}After all, when you lot come back, I{r}will be the one teaching your{w}{c}【Inugami】{r}lessons.{w}{c}",
+   "tl": "After all, when you lot come back, I will be the one teaching your lessons."
   },
   {
    "id": "SC_Y/2920/0/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03312}【犬神】{r}どうだ、嬉しいだろう？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03312}【Inugami】{r}Well? Happy, aren't you?{w}{c}",
+   "tl": "Well? Happy, aren't you?"
   },
   {
    "id": "SC_Y/2920/0/4",
@@ -33,12 +37,14 @@
   {
    "id": "SC_Y/2920/1/0",
    "jp": "{xa30516}【犬神】{r}ふッ、それがお前の本心ならば、{r}望みどおりにしごいてやらんとな。{w}{c}",
-   "en": ""
+   "en": "{xa30516}【Inugami】{r}Heh. If that is truly how you feel,{r}I will have to drill you as you{w}{c}【Inugami】{r}wish.{w}{c}",
+   "tl": "Heh. If that is truly how you feel, I will have to drill you as you wish."
   },
   {
    "id": "SC_Y/2920/1/1",
    "jp": "【犬神】{r}覚悟しておけよ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Be ready.{w}{c}",
+   "tl": "Be ready."
   },
   {
    "id": "SC_Y/2920/1/2",
@@ -48,12 +54,14 @@
   {
    "id": "SC_Y/2920/2/0",
    "jp": "{xa30513}【犬神】{r}ははははは、そうまでいわれては{r}俺も容赦はできんな。{w}{c}",
-   "en": ""
+   "en": "{xa30513}【Inugami】{r}Ha ha ha ha ha, when you put it like{r}that, I cannot go easy on you{w}{c}【Inugami】{r}either.{w}{c}",
+   "tl": "Ha ha ha ha ha, when you put it like that, I cannot go easy on you either."
   },
   {
    "id": "SC_Y/2920/2/1",
    "jp": "【犬神】{r}覚悟しておけよ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Be ready.{w}{c}",
+   "tl": "Be ready."
   },
   {
    "id": "SC_Y/2920/2/2",
@@ -63,17 +71,20 @@
   {
    "id": "SC_Y/2920/3/0",
    "jp": "{xa30513}【犬神】{r}ははははは、{r}まったく正直な奴だな。{w}{c}",
-   "en": ""
+   "en": "{xa30513}【Inugami】{r}Ha ha ha ha ha, you are an honest{r}one, I'll give you that.{w}{c}",
+   "tl": "Ha ha ha ha ha, you are an honest one, I'll give you that."
   },
   {
    "id": "SC_Y/2920/3/1",
    "jp": "【犬神】{r}安心しろ。{r}俺は{l}時諏佐{(}あのおんな{)}より優しいからな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Relax. I am gentler than that woman{r}Tokisuza.{w}{c}",
+   "tl": "Relax. I am gentler than that woman Tokisuza."
   },
   {
    "id": "SC_Y/2920/3/2",
    "jp": "【犬神】{r}死なない程度にしごいてやる。{r}覚悟しておけよ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I will drill you just short of{r}killing you. Be ready.{w}{c}",
+   "tl": "I will drill you just short of killing you. Be ready."
   },
   {
    "id": "SC_Y/2920/3/3",
@@ -83,22 +94,26 @@
   {
    "id": "SC_Y/2920/4/0",
    "jp": "【犬神】{r}そういう訳だ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}That is how it is.{w}{c}",
+   "tl": "That is how it is."
   },
   {
    "id": "SC_Y/2920/4/1",
    "jp": "【犬神】{r}五体満足でとはいわんが、{r}とにかくは戻って来い。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I will not say in one piece, but{r}come back, at any rate.{w}{c}",
+   "tl": "I will not say in one piece, but come back, at any rate."
   },
   {
    "id": "SC_Y/2920/4/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03312}【犬神】{r}せっかく生まれた食い{l}扶持{(}ぶ　ち{)}に、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03312}【Inugami】{r}It would be a nuisance if you{r}vanished{w}{c}",
+   "tl": "It would be a nuisance if you vanished"
   },
   {
    "id": "SC_Y/2920/4/3",
    "jp": "【犬神】{r}ありつく前に{r}消えてもらっては困るのでな。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}before I got to enjoy this new{r}livelihood.{w}{c}",
+   "tl": "before I got to enjoy this new livelihood."
   },
   {
    "id": "SC_Y/2920/4/4",

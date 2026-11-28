@@ -7,33 +7,39 @@
   {
    "id": "SC_I/2217/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}雹の屋敷{focw30}{mi0}{mu11}【雹】{r}いったいどこが―――{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Hyo's Manor{focw30}{mi0}{mu11}【雹】{r}いったいどこが―――{w}{c}",
-   "tl_cap": "Hyo's Manor"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Hyo's Manor{focw30}{mi0}{mu11}【Hyo】{r}Where in the world—{w}{c}",
+   "tl_cap": "Hyo's Manor",
+   "tl": "Where in the world—"
   },
   {
    "id": "SC_I/2217/0/1",
    "jp": "【雹】{r}どこが悪いのかのう、{r}ガンリュウ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Where could the trouble be,{r}Ganryu...{w}{c}",
+   "tl": "Where could the trouble be, Ganryu..."
   },
   {
    "id": "SC_I/2217/0/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【雹】{r}おォ。実は少々ガンリュウの{r}調子が良くなくての。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【Hyo】{r}Oh. The truth is, Ganryu is not{r}quite himself.{w}{c}",
+   "tl": "Oh. The truth is, Ganryu is not quite himself."
   },
   {
    "id": "SC_I/2217/0/3",
    "jp": "【雹】{r}自分で診てやりたいのじゃが、{r}この脚のせいで思うように診てやれぬ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I would examine him myself, but this{r}leg of mine will not let me as I{w}{c}【Hyo】{r}wish.{w}{c}",
+   "tl": "I would examine him myself, but this leg of mine will not let me as I wish."
   },
   {
    "id": "SC_I/2217/0/4",
    "jp": "【雹】{r}そなたが手伝ってくれれば{r}ありがたいのじゃが・・・、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I would be grateful if you could{r}help...{w}{c}",
+   "tl": "I would be grateful if you could help..."
   },
   {
    "id": "SC_I/2217/0/5",
    "jp": "【雹】{r}そなたは{l}機械{(}からくり{)}の{r}心得はあるか？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Do you know anything of clockwork?{w}{c}",
+   "tl": "Do you know anything of clockwork?"
   },
   {
    "id": "SC_I/2217/0/6",
@@ -48,22 +54,26 @@
   {
    "id": "SC_I/2217/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}おお、そうか。{r}では頼もうかの。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}Oh, is that so. Then I shall ask{r}you.{w}{c}",
+   "tl": "Oh, is that so. Then I shall ask you."
   },
   {
    "id": "SC_I/2217/2/1",
    "jp": "【雹】{r}なに、触らんでもよいのじゃ。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Now, you need not touch anything.{w}{c}",
+   "tl": "Now, you need not touch anything."
   },
   {
    "id": "SC_I/2217/2/2",
    "jp": "【雹】{r}見たままをわらわに伝えてくれれば、{r}あとでわらわがやるからの。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Just tell me what you see, and I{r}shall do the rest later.{w}{c}",
+   "tl": "Just tell me what you see, and I shall do the rest later."
   },
   {
    "id": "SC_I/2217/2/3",
    "jp": "{xa30403}【雹】{r}ありがとう。{w}{c}",
-   "en": ""
+   "en": "{xa30403}【Hyo】{r}Thank you.{w}{c}",
+   "tl": "Thank you."
   },
   {
    "id": "SC_I/2217/2/4",
@@ -73,17 +83,20 @@
   {
    "id": "SC_I/2217/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}そうか・・・。{r}それでは仕方ないのう。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}I see... Then it cannot be helped.{w}{c}",
+   "tl": "I see... Then it cannot be helped."
   },
   {
    "id": "SC_I/2217/3/1",
    "jp": "【雹】{r}あとでわらわ自らが{r}念入りに診るとしよう。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I shall examine him carefully myself{r}later.{w}{c}",
+   "tl": "I shall examine him carefully myself later."
   },
   {
    "id": "SC_I/2217/3/2",
    "jp": "【雹】{r}引きとめてすまなんだな。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Forgive me for keeping you.{w}{c}",
+   "tl": "Forgive me for keeping you."
   },
   {
    "id": "SC_I/2217/3/3",

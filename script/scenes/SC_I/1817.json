@@ -7,8 +7,9 @@
   {
    "id": "SC_I/1817/0/0",
    "jp": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}弥勒の工房{focw60}{sbi0}{bk0}【弥勒】{r}・・・・・・。{w}{c}",
-   "en": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}弥勒の工房{focw60}{sbi0}{bk0}【Miroku】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Miroku's Workshop{focw60}{sbi0}{bk0}【Miroku】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Miroku's Workshop"
   },
   {
    "id": "SC_I/1817/0/1",
@@ -31,17 +32,20 @@
   {
    "id": "SC_I/1817/0/4",
    "jp": "{mi0}{mu08}{ef15x+000y+000w+000h+000s3ci3}{ch02200}{xa30333}【弥勒】{r}君か・・・。{r}こんなところに何の用だ？{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu08}{ef15x+000y+000w+000h+000s3ci3}{ch02200}{xa30333}【Miroku】{r}It is you... What business do you{r}have here?{w}{c}",
+   "tl": "It is you... What business do you have here?"
   },
   {
    "id": "SC_I/1817/0/5",
    "jp": "【弥勒】{r}ここには面と{r}面を彫る俺がいるだけだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}There is nothing here but masks and{r}me, carving them.{w}{c}",
+   "tl": "There is nothing here but masks and me, carving them."
   },
   {
    "id": "SC_I/1817/0/6",
    "jp": "【弥勒】{r}面白いものなど{r}何もないだろう？{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Nothing of interest to you, surely.{w}{c}",
+   "tl": "Nothing of interest to you, surely."
   },
   {
    "id": "SC_I/1817/0/7",
@@ -51,7 +55,8 @@
   {
    "id": "SC_I/1817/1/0",
    "jp": "【弥勒】{r}ならば帰れ。{r}俺は相手はしてやれん。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Then go home. I cannot keep you{r}company.{w}{c}",
+   "tl": "Then go home. I cannot keep you company."
   },
   {
    "id": "SC_I/1817/1/1",
@@ -67,12 +72,14 @@
   {
    "id": "SC_I/1817/2/1",
    "jp": "【弥勒】{r}ならば好きなだけ見ていくがいい。{r}ただし俺に話し掛けないで欲しい。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Then look as long as you like. But I{r}would ask you not to speak to me.{w}{c}",
+   "tl": "Then look as long as you like. But I would ask you not to speak to me."
   },
   {
    "id": "SC_I/1817/2/2",
    "jp": "【弥勒】{r}気が散るからな。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}It distracts me.{w}{c}",
+   "tl": "It distracts me."
   },
   {
    "id": "SC_I/1817/2/3",
@@ -82,12 +89,14 @@
   {
    "id": "SC_I/1817/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}・・・なら好きにしろ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}...Then do as you please.{w}{c}",
+   "tl": "...Then do as you please."
   },
   {
    "id": "SC_I/1817/3/1",
    "jp": "【弥勒】{r}ただし{r}俺の邪魔だけはするなよ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Just do not get in my way.{w}{c}",
+   "tl": "Just do not get in my way."
   },
   {
    "id": "SC_I/1817/3/2",

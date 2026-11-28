@@ -7,32 +7,39 @@
   {
    "id": "SC_I/1715/0/0",
    "jp": "{sbr0}{se001}{sbi0}{bk0}{w40}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}双羅山{focw20}{sbo0}{bk0}{w40}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう。{r}どうした、こんな所まで。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se001}{sbi0}{bk0}{w40}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}Mount Futara{focw20}{sbo0}{bk0}{w40}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey. What brings you all the way out{r}here?{w}{c}",
+   "tl_cap": "Mount Futara",
+   "tl": "Hey. What brings you all the way out here?"
   },
   {
    "id": "SC_I/1715/0/1",
    "jp": "【九角】{r}俺は、見回りの途中だ。{r}村の者達と顔を合わせるのが日課でな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am in the middle of my rounds.{r}Seeing the villagers' faces is a{w}{c}【Kozunu】{r}daily habit of mine.{w}{c}",
+   "tl": "I am in the middle of my rounds. Seeing the villagers' faces is a daily habit of mine."
   },
   {
    "id": "SC_I/1715/0/2",
    "jp": "【九角】{r}この時間にもなると、ここは{r}それほど{l}人気{(}ひとけ{)}があるわけでは無いが、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}At this hour, not many people come{r}by here,{w}{c}",
+   "tl": "At this hour, not many people come by here,"
   },
   {
    "id": "SC_I/1715/0/3",
    "jp": "【九角】{r}無駄な行為とは思わん。{r}静かで・・・いい場所だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}but I do not think it wasted. It is{r}quiet... a fine place.{w}{c}",
+   "tl": "but I do not think it wasted. It is quiet... a fine place."
   },
   {
    "id": "SC_I/1715/0/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}考え事がある時などは、{r}つい長居してしまう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}When I have something on my mind, I{r}tend to linger.{w}{c}",
+   "tl": "When I have something on my mind, I tend to linger."
   },
   {
    "id": "SC_I/1715/0/5",
    "jp": "【九角】{r}お前はどうだ？{r}一人の時間はやはり必要だと思うか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What of you? Do you think time alone{r}is necessary after all?{w}{c}",
+   "tl": "What of you? Do you think time alone is necessary after all?"
   },
   {
    "id": "SC_I/1715/0/6",
@@ -47,7 +54,8 @@
   {
    "id": "SC_I/1715/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30268}【九角】{r}ふッ・・・。{r}やはり、お前もそう思うのか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30268}【Kozunu】{r}Heh... So you think so too.{w}{c}",
+   "tl": "Heh... So you think so too."
   },
   {
    "id": "SC_I/1715/2/1",
@@ -57,12 +65,14 @@
   {
    "id": "SC_I/1715/3/0",
    "jp": "【九角】{r}お前はそうは思わぬか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}So you do not think so.{w}{c}",
+   "tl": "So you do not think so."
   },
   {
    "id": "SC_I/1715/3/1",
    "jp": "【九角】{r}考えとは、{r}人それぞれだからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Thinking differs from person to{r}person, after all.{w}{c}",
+   "tl": "Thinking differs from person to person, after all."
   },
   {
    "id": "SC_I/1715/3/2",
@@ -72,22 +82,26 @@
   {
    "id": "SC_I/1715/4/0",
    "jp": "【九角】{r}分からない、か。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You do not know, is it?{w}{c}",
+   "tl": "You do not know, is it?"
   },
   {
    "id": "SC_I/1715/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}今はまだ分からなくとも、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Even if you do not know yet,{w}{c}",
+   "tl": "Even if you do not know yet,"
   },
   {
    "id": "SC_I/1715/4/2",
    "jp": "【九角】{r}時が経つにつれ何かを感じる様に{r}なるかもしれん。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}as time passes, you may come to feel{r}something.{w}{c}",
+   "tl": "as time passes, you may come to feel something."
   },
   {
    "id": "SC_I/1715/4/3",
    "jp": "【九角】{r}その時、またここを・・・。{r}今度は、一人で訪れてみるといい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}When that time comes, visit this{r}place again... alone, next time.{w}{c}",
+   "tl": "When that time comes, visit this place again... alone, next time."
   },
   {
    "id": "SC_I/1715/4/4",
@@ -97,17 +111,20 @@
   {
    "id": "SC_I/1715/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}大勢の者達と共に行動している時は{r}自覚しない、己の内面・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}When you move with many others,{r}there is a self within that you do{w}{c}【Kozunu】{r}not notice...{w}{c}",
+   "tl": "When you move with many others, there is a self within that you do not notice..."
   },
   {
    "id": "SC_I/1715/5/1",
    "jp": "【九角】{r}それと向かいあう事も{r}大切なのだ、と―――{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Facing that, too, is important—{w}{c}",
+   "tl": "Facing that, too, is important—"
   },
   {
    "id": "SC_I/1715/5/2",
    "jp": "【九角】{r}俺はそう思っている。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}or so I believe.{w}{c}",
+   "tl": "or so I believe."
   },
   {
    "id": "SC_I/1715/5/3",

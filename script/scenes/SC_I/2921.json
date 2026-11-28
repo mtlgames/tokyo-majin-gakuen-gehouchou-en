@@ -7,33 +7,39 @@
   {
    "id": "SC_I/2921/0/0",
    "jp": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}内藤新宿{focw40}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【桔梗】{r}おや、あんたかい。{w}{c}",
-   "en": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku{focw40}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【桔梗】{r}おや、あんたかい。{w}{c}",
-   "tl_cap": "Naito-Shinjuku"
+   "en": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku{focw40}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【Kikyo】{r}Well, if it isn't you.{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Well, if it isn't you."
   },
   {
    "id": "SC_I/2921/0/1",
    "jp": "【桔梗】{r}買い出しに来たはいいけど、{r}すごい混雑でねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I came out to do the shopping, but{r}what a crowd, I tell you.{w}{c}",
+   "tl": "I came out to do the shopping, but what a crowd, I tell you."
   },
   {
    "id": "SC_I/2921/0/2",
    "jp": "【桔梗】{r}世の中が不安定だっていったって、{r}やっぱり人ってのは元気なもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Say what you like about the times{r}bein' unsettled, people are lively{w}{c}【Kikyo】{r}all the same.{w}{c}",
+   "tl": "Say what you like about the times bein' unsettled, people are lively all the same."
   },
   {
    "id": "SC_I/2921/0/3",
    "jp": "【桔梗】{r}とくにこんな年末にはね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Especially at year's end like this.{w}{c}",
+   "tl": "Especially at year's end like this."
   },
   {
    "id": "SC_I/2921/0/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}・・・ねえ。{r}あたしらの村もいつかは―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}...Say. Do you think our village{r}will someday—{w}{c}",
+   "tl": "...Say. Do you think our village will someday—"
   },
   {
    "id": "SC_I/2921/0/5",
    "jp": "【桔梗】{r}こんな風に屈託なく笑える{r}活気のある場所になると思うかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}become a lively place like this,{r}where folks can laugh without a{w}{c}【Kikyo】{r}care?{w}{c}",
+   "tl": "become a lively place like this, where folks can laugh without a care?"
   },
   {
    "id": "SC_I/2921/0/6",
@@ -43,17 +49,20 @@
   {
    "id": "SC_I/2921/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01814}{xa30277}【桔梗】{r}どうもありがとう。{r}あんたがそういってくれて嬉しいよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01814}{xa30277}【Kikyo】{r}Thank you kindly. I'm glad to hear{r}you say so.{w}{c}",
+   "tl": "Thank you kindly. I'm glad to hear you say so."
   },
   {
    "id": "SC_I/2921/1/1",
    "jp": "【桔梗】{r}いつかきっと、{r}そんな日が来ると―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That someday that day will surely{r}come—{w}{c}",
+   "tl": "That someday that day will surely come—"
   },
   {
    "id": "SC_I/2921/1/2",
    "jp": "【桔梗】{r}最近は、そんな事ばかり{r}考えるようになったよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}it's all I find myself thinkin'{r}about lately.{w}{c}",
+   "tl": "it's all I find myself thinkin' about lately."
   },
   {
    "id": "SC_I/2921/1/3",
@@ -63,17 +72,20 @@
   {
    "id": "SC_I/2921/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01813}【桔梗】{r}そうだね、傷跡はそんなに簡単に{r}消えるもんじゃない。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01813}【Kikyo】{r}That's right, scars don't fade so{r}easily.{w}{c}",
+   "tl": "That's right, scars don't fade so easily."
   },
   {
    "id": "SC_I/2921/2/1",
    "jp": "【桔梗】{r}だけどいつか{r}そんな日が来ればいいと―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But I'd like to think—{w}{c}",
+   "tl": "But I'd like to think—"
   },
   {
    "id": "SC_I/2921/2/2",
    "jp": "【桔梗】{r}あたしは思ってるのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}that day will come someday.{w}{c}",
+   "tl": "that day will come someday."
   },
   {
    "id": "SC_I/2921/2/3",
@@ -83,12 +95,14 @@
   {
    "id": "SC_I/2921/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01814}【桔梗】{r}そうだね・・・。はたしてこれから{r}どうなっていくかは―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01814}【Kikyo】{r}I suppose so... How things turn out{r}from here—{w}{c}",
+   "tl": "I suppose so... How things turn out from here—"
   },
   {
    "id": "SC_I/2921/3/1",
    "jp": "【桔梗】{r}結局のところ、あたしたち{r}次第なんだよね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}in the end, it's all up to us, isn't{r}it?{w}{c}",
+   "tl": "in the end, it's all up to us, isn't it?"
   },
   {
    "id": "SC_I/2921/3/2",
@@ -98,32 +112,38 @@
   {
    "id": "SC_I/2921/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【桔梗】{r}さて、と・・・、{r}どうやら別働隊が戻ってきたようだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【Kikyo】{r}Well, now... Looks like the other{r}party's back.{w}{c}",
+   "tl": "Well, now... Looks like the other party's back."
   },
   {
    "id": "SC_I/2921/4/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02015}【風祭】{r}ひっでえよ、桔梗。{r}俺ばっか重い物買いに行かせて―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02015}【Kazamatsuri】{r}That's cruel, Kikyo. Makin' me go{r}buy all the heavy stuff—{w}{c}",
+   "tl": "That's cruel, Kikyo. Makin' me go buy all the heavy stuff—"
   },
   {
    "id": "SC_I/2921/4/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02014}{xa30303}【風祭】{r}よう、{r}なんだ、いたのか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02014}{xa30303}【Kazamatsuri】{r}Yo. Oh, you're here.{w}{c}",
+   "tl": "Yo. Oh, you're here."
   },
   {
    "id": "SC_I/2921/4/3",
    "jp": "【風祭】{r}まったく、この寒いのに{r}どいつもこいつも―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Jeez, in this cold, every last one{r}of 'em—{w}{c}",
+   "tl": "Jeez, in this cold, every last one of 'em—"
   },
   {
    "id": "SC_I/2921/4/4",
    "jp": "【風祭】{r}よくあんなに薄着でいられるぜ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I can't believe they go around{r}dressed so light.{w}{c}",
+   "tl": "I can't believe they go around dressed so light."
   },
   {
    "id": "SC_I/2921/4/5",
    "jp": "【風祭】{r}着込まないのが粋とかいうけど、{r}そんなの何か変だよな？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}They say not bundlin' up is stylish,{r}but that's kinda weird, right?{w}{c}",
+   "tl": "They say not bundlin' up is stylish, but that's kinda weird, right?"
   },
   {
    "id": "SC_I/2921/4/6",
@@ -133,12 +153,14 @@
   {
    "id": "SC_I/2921/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02012}【風祭】{r}そうだよなあ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02012}【Kazamatsuri】{r}Yeah, right?{w}{c}",
+   "tl": "Yeah, right?"
   },
   {
    "id": "SC_I/2921/5/1",
    "jp": "【風祭】{r}そんな風に見栄張って風邪ひいたんじゃ{r}阿呆らしいよなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Showin' off like that and catchin' a{r}cold is just dumb!{w}{c}",
+   "tl": "Showin' off like that and catchin' a cold is just dumb!"
   },
   {
    "id": "SC_I/2921/5/2",
@@ -148,12 +170,14 @@
   {
    "id": "SC_I/2921/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【風祭】{r}けどさあ、{r}そんなのタダのやせ我慢だろ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【Kazamatsuri】{r}But c'mon, that's just puttin' on a{r}brave face, ain't it?{w}{c}",
+   "tl": "But c'mon, that's just puttin' on a brave face, ain't it?"
   },
   {
    "id": "SC_I/2921/6/1",
    "jp": "【風祭】{r}見栄張って風邪ひいたんじゃ{r}意味ないと思うけどな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Showin' off and catchin' a cold{r}seems pointless to me.{w}{c}",
+   "tl": "Showin' off and catchin' a cold seems pointless to me."
   },
   {
    "id": "SC_I/2921/6/2",
@@ -163,12 +187,14 @@
   {
    "id": "SC_I/2921/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【風祭】{r}何だよ、{r}はっきりしねェなあ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【Kazamatsuri】{r}What, make up your mind already.{w}{c}",
+   "tl": "What, make up your mind already."
   },
   {
    "id": "SC_I/2921/7/1",
    "jp": "【風祭】{r}大体、見栄張って風邪ひいたんじゃ{r}意味ないだろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Anyway, showin' off and catchin' a{r}cold is pointless, right?{w}{c}",
+   "tl": "Anyway, showin' off and catchin' a cold is pointless, right?"
   },
   {
    "id": "SC_I/2921/7/2",
@@ -178,42 +204,50 @@
   {
    "id": "SC_I/2921/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01812}{xa30278}【桔梗】{r}あははははッ、{r}あんたはホントに子供だねえ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01812}{xa30278}【Kikyo】{r}Ahahahaha! You really are just a{r}kid.{w}{c}",
+   "tl": "Ahahahaha! You really are just a kid."
   },
   {
    "id": "SC_I/2921/8/1",
    "jp": "【桔梗】{r}そうやって見栄を張るのが、{r}江戸っ子の心意気って奴なのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Showin' off like that is what they{r}call the spirit of an Edoite.{w}{c}",
+   "tl": "Showin' off like that is what they call the spirit of an Edoite."
   },
   {
    "id": "SC_I/2921/8/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}ふ～ん・・・、{r}なんだか面倒な話だな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}Hmm... Sounds like a pain.{w}{c}",
+   "tl": "Hmm... Sounds like a pain."
   },
   {
    "id": "SC_I/2921/8/3",
    "jp": "【風祭】{r}それより桔梗、{r}そろそろ帰ろうぜ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}More importantly, Kikyo, let's head{r}back already.{w}{c}",
+   "tl": "More importantly, Kikyo, let's head back already."
   },
   {
    "id": "SC_I/2921/8/4",
    "jp": "【風祭】{r}もうこれ以上は持てねェよッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I can't carry any more than this!{w}{c}",
+   "tl": "I can't carry any more than this!"
   },
   {
    "id": "SC_I/2921/8/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}そうだねえ・・・、{r}じゃ、そろそろ戻るとしようか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}I suppose so... Well then, let's be{r}gettin' back.{w}{c}",
+   "tl": "I suppose so... Well then, let's be gettin' back."
   },
   {
    "id": "SC_I/2921/8/6",
    "jp": "{xa30275}【桔梗】{r}それじゃ、{r}またね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you, then.{w}{c}",
+   "tl": "See you, then."
   },
   {
    "id": "SC_I/2921/8/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02010}{xa30306}【風祭】{r}じゃーなッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02010}{xa30306}【Kazamatsuri】{r}Later!{w}{c}",
+   "tl": "Later!"
   },
   {
    "id": "SC_I/2921/8/8",
@@ -228,27 +262,32 @@
   {
    "id": "SC_I/2921/10/0",
    "jp": "{xa30334}【弥勒】{r}ん―――？{w}{c}",
-   "en": ""
+   "en": "{xa30334}【Miroku】{r}Hm—?{w}{c}",
+   "tl": "Hm—?"
   },
   {
    "id": "SC_I/2921/10/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}君か。{r}こんなところで会うとはな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}You. To meet you in a place like{r}this.{w}{c}",
+   "tl": "You. To meet you in a place like this."
   },
   {
    "id": "SC_I/2921/10/2",
    "jp": "【弥勒】{r}今日は世話になっている{l}卸{(}おろ{)}し先に{r}しばらく休むといってきた。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Today I told the wholesaler I deal{r}with that I would be away for a{w}{c}【Miroku】{r}while.{w}{c}",
+   "tl": "Today I told the wholesaler I deal with that I would be away for a while."
   },
   {
    "id": "SC_I/2921/10/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}だが俺がいないと困ると{r}散々説得されてな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}But he pleaded with me at length{r}that he would be at a loss without{w}{c}【Miroku】{r}me...{w}{c}",
+   "tl": "But he pleaded with me at length that he would be at a loss without me..."
   },
   {
    "id": "SC_I/2921/10/4",
    "jp": "【弥勒】{r}君も俺がいないと困るか？{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Would you be at a loss without me as{r}well?{w}{c}",
+   "tl": "Would you be at a loss without me as well?"
   },
   {
    "id": "SC_I/2921/10/5",
@@ -258,17 +297,20 @@
   {
    "id": "SC_I/2921/11/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02202}【弥勒】{r}そうか・・・。ならばやはり、俺も{r}富士へ共に行かねばならんだろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02202}【Miroku】{r}I see... Then I must go to Fuji with{r}you after all.{w}{c}",
+   "tl": "I see... Then I must go to Fuji with you after all."
   },
   {
    "id": "SC_I/2921/11/1",
    "jp": "【弥勒】{r}何、面などどこでも彫れる。{r}それよりも今の俺には、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Bah, masks can be carved anywhere.{r}Right now, for me,{w}{c}",
+   "tl": "Bah, masks can be carved anywhere. Right now, for me,"
   },
   {
    "id": "SC_I/2921/11/2",
    "jp": "【弥勒】{r}君に手を貸してやる事の方が{r}大切だろう。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}lending you a hand is the more{r}important thing.{w}{c}",
+   "tl": "lending you a hand is the more important thing."
   },
   {
    "id": "SC_I/2921/11/3",
@@ -284,7 +326,8 @@
   {
    "id": "SC_I/2921/12/1",
    "jp": "【弥勒】{r}ならば俺は今までどおり、{r}小屋で面を彫るだけだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Then I will simply carve masks in my{r}hut as I always have.{w}{c}",
+   "tl": "Then I will simply carve masks in my hut as I always have."
   },
   {
    "id": "SC_I/2921/12/2",
@@ -294,17 +337,20 @@
   {
    "id": "SC_I/2921/13/0",
    "jp": "【弥勒】{r}こういう事は、はっきりいって{r}もらわなくてはわからん。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Matters such as this I cannot{r}understand unless you state them{w}{c}【Miroku】{r}plainly.{w}{c}",
+   "tl": "Matters such as this I cannot understand unless you state them plainly."
   },
   {
    "id": "SC_I/2921/13/1",
    "jp": "【弥勒】{r}まあ、君が俺を{r}必要としていないなら、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Well, if you have no need of me,{w}{c}",
+   "tl": "Well, if you have no need of me,"
   },
   {
    "id": "SC_I/2921/13/2",
    "jp": "【弥勒】{r}俺は俺を必要としている{r}他の場所へ行くだけだが。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}I will simply go elsewhere, where I{r}am needed.{w}{c}",
+   "tl": "I will simply go elsewhere, where I am needed."
   },
   {
    "id": "SC_I/2921/13/3",
@@ -314,12 +360,14 @@
   {
    "id": "SC_I/2921/14/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}では、{r}まだ他にも行く場所があるのでな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}Well then, there are other places I{r}must go.{w}{c}",
+   "tl": "Well then, there are other places I must go."
   },
   {
    "id": "SC_I/2921/14/1",
    "jp": "{xa30336}{w10}【弥勒】{r}じゃ、俺は行くぞ。{r}またな―――。{w}{c}",
-   "en": ""
+   "en": "{xa30336}{w10}【Miroku】{r}I am off. Until next time—{w}{c}",
+   "tl": "I am off. Until next time—"
   },
   {
    "id": "SC_I/2921/14/2",

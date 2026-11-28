@@ -7,27 +7,33 @@
   {
    "id": "SC_Y/311/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}河原{focw30}{mi0}{mu08}【老人】{r}ありがたや、ありがたやあ。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}Riverbank{focw30}{mi0}{mu08}【Old Man】{r}Oh, bless you, bless you.{w}{c}",
+   "tl_cap": "Riverbank",
+   "tl": "Oh, bless you, bless you."
   },
   {
    "id": "SC_Y/311/0/1",
    "jp": "【老人】{r}なまだぶ、なまだぶ・・・。{w}{c}",
-   "en": ""
+   "en": "【Old Man】{r}Namu Amida, namu Amida...{w}{c}",
+   "tl": "Namu Amida, namu Amida..."
   },
   {
    "id": "SC_Y/311/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}あ、いや、これは違うんだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Ah, no, this isn't what it looks{r}like.{w}{c}",
+   "tl": "Ah, no, this isn't what it looks like."
   },
   {
    "id": "SC_Y/311/0/3",
    "jp": "【雄慶】{r}拙僧はここに説法を聴かせに{r}来た訳ではなく―――、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I did not come here to preach a{r}sermon—{w}{c}",
+   "tl": "I did not come here to preach a sermon—"
   },
   {
    "id": "SC_Y/311/0/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}【老人】{r}なまだぶつ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Old Man】{r}Namu Amida Butsu...{w}{c}",
+   "tl": "Namu Amida Butsu..."
   },
   {
    "id": "SC_Y/311/0/5",
@@ -50,42 +56,50 @@
   {
    "id": "SC_Y/311/0/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}おう―――お主か。{r}見てたのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【Yukei】{r}Oh—it's you. Were you watching?{w}{c}",
+   "tl": "Oh—it's you. Were you watching?"
   },
   {
    "id": "SC_Y/311/0/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【雄慶】{r}いやはや、参ったよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【Yukei】{r}Well, well, I'm at a loss.{w}{c}",
+   "tl": "Well, well, I'm at a loss."
   },
   {
    "id": "SC_Y/311/0/10",
    "jp": "【雄慶】{r}市中の見廻りを行おうと{r}思ったのだがな、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I meant to patrol the town, you see,{w}{c}",
+   "tl": "I meant to patrol the town, you see,"
   },
   {
    "id": "SC_Y/311/0/11",
    "jp": "【雄慶】{r}この{l}僧形{(}そうぎょう{)}がいけないのか、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}but perhaps this monk's garb is to{r}blame,{w}{c}",
+   "tl": "but perhaps this monk's garb is to blame,"
   },
   {
    "id": "SC_Y/311/0/12",
    "jp": "【雄慶】{r}どこへいっても俺が{l}布施{(}ふ　せ{)}を{r}求めていると勘違いされる。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}for wherever I go, people think I'm{r}begging for alms.{w}{c}",
+   "tl": "for wherever I go, people think I'm begging for alms."
   },
   {
    "id": "SC_Y/311/0/13",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}どうしたものか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}What am I to do...{w}{c}",
+   "tl": "What am I to do..."
   },
   {
    "id": "SC_Y/311/0/14",
    "jp": "【雄慶】{r}見廻りの間だけでも、{r}なにかいいやり方はないものか・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Is there no better way to go about{r}it, at least while I'm on patrol...?{w}{c}",
+   "tl": "Is there no better way to go about it, at least while I'm on patrol...?"
   },
   {
    "id": "SC_Y/311/0/15",
    "jp": "【雄慶】{r}どこを変えるのが得策かな？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What do you think I should change?{w}{c}",
+   "tl": "What do you think I should change?"
   },
   {
    "id": "SC_Y/311/0/16",
@@ -100,17 +114,20 @@
   {
    "id": "SC_Y/311/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}な、なるほど、{r}その手か。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}I-I see, that's one way.{w}{c}",
+   "tl": "I-I see, that's one way."
   },
   {
    "id": "SC_Y/311/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}だがなあ―――{r}並の着物を着たら着たで、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}But then again— if I put on ordinary{r}clothes,{w}{c}",
+   "tl": "But then again— if I put on ordinary clothes,"
   },
   {
    "id": "SC_Y/311/2/2",
    "jp": "【雄慶】{r}今度はその辺の浪人が{r}喧嘩の布施を寄越してきそうでな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I fear some passing ronin would{r}offer me alms in the form of a{w}{c}【Yukei】{r}brawl.{w}{c}",
+   "tl": "I fear some passing ronin would offer me alms in the form of a brawl."
   },
   {
    "id": "SC_Y/311/2/3",
@@ -120,12 +137,14 @@
   {
    "id": "SC_Y/311/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}髪を―――か？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}My hair—you say?{w}{c}",
+   "tl": "My hair—you say?"
   },
   {
    "id": "SC_Y/311/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【雄慶】{r}ふむう―――いっそ、{r}蓬莱寺のようにしてみるか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【Yukei】{r}Hmm— why not go all the way and wear{r}it like Horaiji?{w}{c}",
+   "tl": "Hmm— why not go all the way and wear it like Horaiji?"
   },
   {
    "id": "SC_Y/311/3/2",
@@ -136,12 +155,14 @@
   {
    "id": "SC_Y/311/3/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}ううむ、それはそれで別の意味で{r}凄みが出そうだな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Mmm, then again, that might make me{r}look fearsome in a whole other{w}{c}【Yukei】{r}way...{w}{c}",
+   "tl": "Mmm, then again, that might make me look fearsome in a whole other way..."
   },
   {
    "id": "SC_Y/311/3/4",
    "jp": "【雄慶】{r}むむう・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_Y/311/3/5",
@@ -151,22 +172,26 @@
   {
    "id": "SC_Y/311/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}やはりそれか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}So it is that after all...{w}{c}",
+   "tl": "So it is that after all..."
   },
   {
    "id": "SC_Y/311/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}確かにいくら髪や着物を改めたところで{r}態度を変えねば僧は僧のままだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}True, however I change my hair or{r}clothes, unless I change my manner,{w}{c}【Yukei】{r}a monk remains a monk.{w}{c}",
+   "tl": "True, however I change my hair or clothes, unless I change my manner, a monk remains a monk."
   },
   {
    "id": "SC_Y/311/4/2",
    "jp": "【雄慶】{r}しかしだ。俺の根幹を{r}成しているものは、仏法なのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}And yet. What forms the very core of{r}me is the Buddha's Law.{w}{c}",
+   "tl": "And yet. What forms the very core of me is the Buddha's Law."
   },
   {
    "id": "SC_Y/311/4/3",
    "jp": "【雄慶】{r}それだけは、{r}曲げる訳にいかんぞ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}That alone I cannot bend.{w}{c}",
+   "tl": "That alone I cannot bend."
   },
   {
    "id": "SC_Y/311/4/4",
@@ -176,32 +201,38 @@
   {
    "id": "SC_Y/311/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}うむッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Mm...{w}{c}",
+   "tl": "Mm..."
   },
   {
    "id": "SC_Y/311/5/1",
    "jp": "【雄慶】{r}やはりこのまま僧形で{r}続ける事にするよ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I'll carry on in my monk's garb{r}after all.{w}{c}",
+   "tl": "I'll carry on in my monk's garb after all."
   },
   {
    "id": "SC_Y/311/5/2",
    "jp": "【雄慶】{r}早く町の人々に{l}馴{(}な{)}{l}染{(}じ{)}んで{r}貰えるように頑張るさ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I'll do my best so the townsfolk{r}warm to me soon.{w}{c}",
+   "tl": "I'll do my best so the townsfolk warm to me soon."
   },
   {
    "id": "SC_Y/311/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【雄慶】{r}悪かったな、お主も{r}忙しいだろうに。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00304}【Yukei】{r}Sorry about this. You must be busy{r}too.{w}{c}",
+   "tl": "Sorry about this. You must be busy too."
   },
   {
    "id": "SC_Y/311/5/4",
    "jp": "【雄慶】{r}また、どこかで埋め合わせは{r}させてもらおう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I'll make it up to you some time.{w}{c}",
+   "tl": "I'll make it up to you some time."
   },
   {
    "id": "SC_Y/311/5/5",
    "jp": "【雄慶】{r}―――すまん。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}—I appreciate it.{w}{c}",
+   "tl": "—I appreciate it."
   },
   {
    "id": "SC_Y/311/5/6",

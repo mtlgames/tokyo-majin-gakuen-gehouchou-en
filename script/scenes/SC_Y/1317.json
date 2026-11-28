@@ -7,23 +7,27 @@
   {
    "id": "SC_Y/1317/0/0",
    "jp": "{sbr0}{se087}{sbr3}{se216}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4252}{fi}織部神社{focw60}{sbo3}{bk3}{w10}{mi0}{mu13}【葛乃】{r}―――ッ！？{w}{c}",
-   "en": "{sbr0}{se087}{sbr3}{se216}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4252}{fi}Oribe Shrine{focw60}{sbo3}{bk3}{w10}{mi0}{mu13}【葛乃】{r}―――ッ！？{w}{c}",
-   "tl_cap": "Oribe Shrine"
+   "en": "{sbr0}{se087}{sbr3}{se216}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4252}{fi}Oribe Shrine{focw60}{sbo3}{bk3}{w10}{mi0}{mu13}【Katsuno】{r}—!?{w}{c}",
+   "tl_cap": "Oribe Shrine",
+   "tl": "—!?"
   },
   {
    "id": "SC_Y/1317/0/1",
    "jp": "{xa30194}【葛乃】{r}きゃああああァァァッ！？{w}{c}",
-   "en": ""
+   "en": "{xa30194}【Katsuno】{r}Eeeyaaaaaagh!?{w}{c}",
+   "tl": "Eeeyaaaaaagh!?"
   },
   {
    "id": "SC_Y/1317/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}・・・って、なんだ、{r}あんたかい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}...Huh, oh, it's just you.{w}{c}",
+   "tl": "...Huh, oh, it's just you."
   },
   {
    "id": "SC_Y/1317/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01204}【葛乃】{r}あー、びっくりした。{r}また落としちまうところだったよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01204}【Katsuno】{r}Phew, that scared me. I nearly{r}dropped it again.{w}{c}",
+   "tl": "Phew, that scared me. I nearly dropped it again."
   },
   {
    "id": "SC_Y/1317/0/4",
@@ -34,22 +38,26 @@
   {
    "id": "SC_Y/1317/0/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【葛乃】{r}実は大事な皿を割っちまって、こっそり{r}うわ継ぎ屋に直してもらったんだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【Katsuno】{r}Truth is, I broke a precious plate,{r}and I got a mender to fix it on the{w}{c}【Katsuno】{r}sly.{w}{c}",
+   "tl": "Truth is, I broke a precious plate, and I got a mender to fix it on the sly."
   },
   {
    "id": "SC_Y/1317/0/6",
    "jp": "【葛乃】{r}で、ばれないうちに、{r}蔵に戻しておこうと思ってさ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}So I figured I'd put it back in the{r}storehouse before anyone found out.{w}{c}",
+   "tl": "So I figured I'd put it back in the storehouse before anyone found out."
   },
   {
    "id": "SC_Y/1317/0/7",
    "jp": "【葛乃】{r}こうして、{r}こそこそしてたってわけ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}That's why I was sneakin' around{r}like this.{w}{c}",
+   "tl": "That's why I was sneakin' around like this."
   },
   {
    "id": "SC_Y/1317/0/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}ほら、どこを直したかなんて、{r}もうすっかりわからないだろう？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}See? Ya can't even tell where it was{r}fixed anymore, right?{w}{c}",
+   "tl": "See? Ya can't even tell where it was fixed anymore, right?"
   },
   {
    "id": "SC_Y/1317/0/9",
@@ -59,27 +67,32 @@
   {
    "id": "SC_Y/1317/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【葛乃】{r}よしよし、{r}これなら問題ないねッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【Katsuno】{r}Good, good. This'll be just fine!{w}{c}",
+   "tl": "Good, good. This'll be just fine!"
   },
   {
    "id": "SC_Y/1317/1/1",
    "jp": "【葛乃】{r}いや～、{r}ホントによかったよ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Man, what a relief.{w}{c}",
+   "tl": "Man, what a relief."
   },
   {
    "id": "SC_Y/1317/1/2",
    "jp": "【葛乃】{r}うちの爺さん、怒ると{r}滅茶苦茶怖いんだよな・・・。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}My grandpa's scary as heck when he's{r}mad...{w}{c}",
+   "tl": "My grandpa's scary as heck when he's mad..."
   },
   {
    "id": "SC_Y/1317/1/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}でも、この皿を元通りにしとけば{r}問題なしッと！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}But if I put this plate back good as{r}new, no problem!!{w}{c}",
+   "tl": "But if I put this plate back good as new, no problem!!"
   },
   {
    "id": "SC_Y/1317/1/4",
    "jp": "【葛乃】{r}よおっし―――、{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}All riiight—{w}{c}",
+   "tl": "All riiight—"
   },
   {
    "id": "SC_Y/1317/1/5",
@@ -89,17 +102,20 @@
   {
    "id": "SC_Y/1317/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}そ、そうか・・・？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}R-Really...?{w}{c}",
+   "tl": "R-Really...?"
   },
   {
    "id": "SC_Y/1317/2/1",
    "jp": "【葛乃】{r}ど、どの辺が見えるんだ？{r}あたいにはわかんないよ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Wh-Where can ya see it? I can't tell{r}at all.{w}{c}",
+   "tl": "Wh-Where can ya see it? I can't tell at all."
   },
   {
    "id": "SC_Y/1317/2/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【葛乃】{r}こ、ここか？{r}それとも・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Katsuno】{r}H-Here? Or maybe...{w}{c}",
+   "tl": "H-Here? Or maybe..."
   },
   {
    "id": "SC_Y/1317/2/3",
@@ -109,12 +125,14 @@
   {
    "id": "SC_Y/1317/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01201}【葛乃】{r}な、なんだよ、{r}よく見てみろよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01201}【Katsuno】{r}Wh-What're ya sayin'? Take a good{r}look.{w}{c}",
+   "tl": "Wh-What're ya sayin'? Take a good look."
   },
   {
    "id": "SC_Y/1317/3/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【葛乃】{r}ほらもう直した跡なんて{r}どこにも・・・、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Katsuno】{r}See, there ain't a single mark from{r}the fix anywhere...{w}{c}",
+   "tl": "See, there ain't a single mark from the fix anywhere..."
   },
   {
    "id": "SC_Y/1317/3/2",
@@ -124,52 +142,62 @@
   {
    "id": "SC_Y/1317/4/0",
    "jp": "【葛乃】{r}あ―――、{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Ah—{w}{c}",
+   "tl": "Ah—"
   },
   {
    "id": "SC_Y/1317/4/1",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}【葛乃】{r}あ・・・、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}【Katsuno】{r}Ah...{w}{c}",
+   "tl": "Ah..."
   },
   {
    "id": "SC_Y/1317/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【葛乃】{r}あ～あ・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【Katsuno】{r}Aw, man......{w}{c}",
+   "tl": "Aw, man......"
   },
   {
    "id": "SC_Y/1317/4/3",
    "jp": "【葛乃】{r}こりゃもう、どう転んでも{r}いい訳できそうにないよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}No matter how I spin it, there's no{r}excuse that's gonna work now...{w}{c}",
+   "tl": "No matter how I spin it, there's no excuse that's gonna work now..."
   },
   {
    "id": "SC_Y/1317/4/4",
    "jp": "【葛乃】{r}しょーがない、腹をくくって{r}叱られてくるか・・・。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Can't be helped. Guess I'll brace{r}myself and go get yelled at...{w}{c}",
+   "tl": "Can't be helped. Guess I'll brace myself and go get yelled at..."
   },
   {
    "id": "SC_Y/1317/4/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01204}【葛乃】{r}はあ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01204}【Katsuno】{r}Sigh...{w}{c}",
+   "tl": "Sigh..."
   },
   {
    "id": "SC_Y/1317/4/6",
    "jp": "【葛乃】{r}ま、やっちまったもんは{r}仕様がねえもんなッ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Well, what's done is done, right?{w}{c}",
+   "tl": "Well, what's done is done, right?"
   },
   {
    "id": "SC_Y/1317/4/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}よしッ、{r}潔く謝ろうッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Okay! I'll just own up and say{r}sorry!{w}{c}",
+   "tl": "Okay! I'll just own up and say sorry!"
   },
   {
    "id": "SC_Y/1317/4/8",
    "jp": "{xa30186}【葛乃】{r}悪かったな。{r}なんか変なとこ見せちまって。{w}{c}",
-   "en": ""
+   "en": "{xa30186}【Katsuno】{r}Sorry about that. Ya had to see me{r}actin' all weird.{w}{c}",
+   "tl": "Sorry about that. Ya had to see me actin' all weird."
   },
   {
    "id": "SC_Y/1317/4/9",
    "jp": "【葛乃】{r}んじゃ、あたいはもう行くよ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Well, I'm off.{w}{c}",
+   "tl": "Well, I'm off."
   },
   {
    "id": "SC_Y/1317/4/10",
@@ -186,7 +214,8 @@
   {
    "id": "SC_Y/1317/4/12",
    "jp": "【葛乃】{r}・・・・・・はあ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}......Sigh.{w}{c}",
+   "tl": "......Sigh."
   },
   {
    "id": "SC_Y/1317/4/13",

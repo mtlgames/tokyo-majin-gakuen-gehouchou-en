@@ -25,18 +25,21 @@
   {
    "id": "SC_Y/710/0/3",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}龍泉寺本堂{focw30}【京梧】{r}こんなもんか・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}Ryusenji Temple Hall{focw30}【京梧】{r}こんなもんか・・・。{w}{c}",
-   "tl_cap": "Ryusenji Temple Hall"
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4010}{fi}Ryusenji Temple Hall{focw30}【Kyogo】{r}That about does it...{w}{c}",
+   "tl_cap": "Ryusenji Temple Hall",
+   "tl": "That about does it..."
   },
   {
    "id": "SC_Y/710/0/4",
    "jp": "{mi0}{mu11}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}で、どうだい。{r}正面から見て、俺の剣筋は。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu11}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}So, how was it? My sword strokes,{r}seen from the front.{w}{c}",
+   "tl": "So, how was it? My sword strokes, seen from the front."
   },
   {
    "id": "SC_Y/710/0/5",
    "jp": "【京梧】{r}どこか問題があったか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Any problems?{w}{c}",
+   "tl": "Any problems?"
   },
   {
    "id": "SC_Y/710/0/6",
@@ -51,37 +54,44 @@
   {
    "id": "SC_Y/710/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}う～ん、そうか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Hmmm, I see.{w}{c}",
+   "tl": "Hmmm, I see."
   },
   {
    "id": "SC_Y/710/2/1",
    "jp": "【京梧】{r}やっぱり自分では{r}気づかねェもんだな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Guess ya really can't spot it{r}yourself...{w}{c}",
+   "tl": "Guess ya really can't spot it yourself..."
   },
   {
    "id": "SC_Y/710/2/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}これでいい、このままでいい{r}なんて思いこみが、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Thinkin' \"this is fine, keep it like{r}this\"{w}{c}",
+   "tl": "Thinkin' \"this is fine, keep it like this\""
   },
   {
    "id": "SC_Y/710/2/3",
    "jp": "【京梧】{r}剣筋を鈍らせる事もある。{r}気をつけてたつもりだったんだけどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}can dull your strokes, too. I{r}thought I was bein' careful, though.{w}{c}",
+   "tl": "can dull your strokes, too. I thought I was bein' careful, though."
   },
   {
    "id": "SC_Y/710/2/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}お前の武術の腕前は{r}相当なもんだし、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}You're one hell of a fighter,{w}{c}",
+   "tl": "You're one hell of a fighter,"
   },
   {
    "id": "SC_Y/710/2/5",
    "jp": "【京梧】{r}得物は違っても、{r}見る目は確かだと信じるぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}so even with a different weapon, I{r}trust your eye.{w}{c}",
+   "tl": "so even with a different weapon, I trust your eye."
   },
   {
    "id": "SC_Y/710/2/6",
    "jp": "【京梧】{r}ありがとよッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Thanks!{w}{c}",
+   "tl": "Thanks!"
   },
   {
    "id": "SC_Y/710/2/7",
@@ -91,27 +101,32 @@
   {
    "id": "SC_Y/710/3/0",
    "jp": "【京梧】{r}そうか。そいつは良かった。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yeah? Good to hear.{w}{c}",
+   "tl": "Yeah? Good to hear."
   },
   {
    "id": "SC_Y/710/3/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}何、自分の腕に{r}自信が無い訳じゃねェんだが、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}It ain't that I don't trust my own{r}skill,{w}{c}",
+   "tl": "It ain't that I don't trust my own skill,"
   },
   {
    "id": "SC_Y/710/3/2",
    "jp": "【京梧】{r}人に見て貰って初めて気づく{r}欠点ってのもあるかと思ってよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but I figured there's flaws ya only{r}notice once somebody else watches.{w}{c}",
+   "tl": "but I figured there's flaws ya only notice once somebody else watches."
   },
   {
    "id": "SC_Y/710/3/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}お前の武術の腕前は{r}相当なもんだしな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}You're one hell of a fighter, after{r}all.{w}{c}",
+   "tl": "You're one hell of a fighter, after all."
   },
   {
    "id": "SC_Y/710/3/4",
    "jp": "【京梧】{r}得物は違っても、{r}見る目は確かだと信じるぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}so even with a different weapon, I{r}trust your eye.{w}{c}",
+   "tl": "so even with a different weapon, I trust your eye."
   },
   {
    "id": "SC_Y/710/3/5",
@@ -121,27 +136,32 @@
   {
    "id": "SC_Y/710/4/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}そうか？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Yeah?{w}{c}",
+   "tl": "Yeah?"
   },
   {
    "id": "SC_Y/710/4/1",
    "jp": "【京梧】{r}やっぱり得物が違うと{r}判断つかねェもんなのか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Guess with a different weapon, ya{r}can't really judge, huh...{w}{c}",
+   "tl": "Guess with a different weapon, ya can't really judge, huh..."
   },
   {
    "id": "SC_Y/710/4/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}お前の腕前は相当だしな。感覚で、{r}何か掴めるかと思ったんだけどよ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}You're one hell of a fighter, so I{r}figured you'd pick somethin' up by{w}{c}【Kyogo】{r}feel.{w}{c}",
+   "tl": "You're one hell of a fighter, so I figured you'd pick somethin' up by feel."
   },
   {
    "id": "SC_Y/710/4/3",
    "jp": "【京梧】{r}まあ、お前が判らないってんなら{r}しょうがねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, if you can't tell, nothin' to{r}be done.{w}{c}",
+   "tl": "Well, if you can't tell, nothin' to be done."
   },
   {
    "id": "SC_Y/710/4/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}俺はもう暫くここにいる。{r}迷い無く振り抜けるようになるまでな。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}I'm stayin' here a while longer.{r}Till I can swing clean without a{w}{c}【Kyogo】{r}doubt.{w}{c}",
+   "tl": "I'm stayin' here a while longer. Till I can swing clean without a doubt."
   },
   {
    "id": "SC_Y/710/4/5",
@@ -151,17 +171,20 @@
   {
    "id": "SC_Y/710/5/0",
    "jp": "{xa30005}【京梧】{r}すまねえな、{r}こんな事につき合わせちまって。{w}{c}",
-   "en": ""
+   "en": "{xa30005}【Kyogo】{r}Sorry for draggin' ya into this.{w}{c}",
+   "tl": "Sorry for draggin' ya into this."
   },
   {
    "id": "SC_Y/710/5/1",
    "jp": "【京梧】{r}今日の夕飯はおごりだッ。{r}まあその―――当然蕎麦なんだけどよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Dinner's on me tonight! Well— soba,{r}naturally.{w}{c}",
+   "tl": "Dinner's on me tonight! Well— soba, naturally."
   },
   {
    "id": "SC_Y/710/5/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}構わねェだろ？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}That's fine with you, right?{w}{c}",
+   "tl": "That's fine with you, right?"
   },
   {
    "id": "SC_Y/710/5/3",

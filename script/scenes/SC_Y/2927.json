@@ -7,23 +7,27 @@
   {
    "id": "SC_Y/2927/0/0",
    "jp": "{sbr3}{se216}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}織部神社{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よお。{r}必勝祈願にでも来たか？{w}{c}",
-   "en": "{sbr3}{se216}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}Oribe Shrine{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よお。{r}必勝祈願にでも来たか？{w}{c}",
-   "tl_cap": "Oribe Shrine"
+   "en": "{sbr3}{se216}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}Oribe Shrine{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【Yukei】{r}Hey. Come to pray for victory?{w}{c}",
+   "tl_cap": "Oribe Shrine",
+   "tl": "Hey. Come to pray for victory?"
   },
   {
    "id": "SC_Y/2927/0/1",
    "jp": "【雄慶】{r}いよいよ富士行きだな・・・。{r}実は俺も登るのは初めてでな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}So it's finally off to Fuji... Truth{r}is, it'll be my first climb too.{w}{c}",
+   "tl": "So it's finally off to Fuji... Truth is, it'll be my first climb too."
   },
   {
    "id": "SC_Y/2927/0/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}だが霊峰と呼ばれるのは{r}決して富士だけではないぞ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}But Fuji's by no means the only{r}mountain called sacred, you know.{w}{c}",
+   "tl": "But Fuji's by no means the only mountain called sacred, you know."
   },
   {
    "id": "SC_Y/2927/0/3",
    "jp": "【雄慶】{r}他にも霊峰と呼ばれる山がある事を{r}お前は知っているか？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Do you know there are other{r}mountains called sacred peaks?{w}{c}",
+   "tl": "Do you know there are other mountains called sacred peaks?"
   },
   {
    "id": "SC_Y/2927/0/4",
@@ -33,22 +37,26 @@
   {
    "id": "SC_Y/2927/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}【雄慶】{r}ほう、さすがだな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}【Yukei】{r}Oh, impressive.{w}{c}",
+   "tl": "Oh, impressive."
   },
   {
    "id": "SC_Y/2927/1/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}神仏がおわし、道を求めるものが{r}{l}崇{(}あが{)}める山こそが霊峰―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}A mountain where gods and Buddhas{r}dwell, revered by seekers of the{w}{c}【Yukei】{r}Way—that's a sacred peak.{w}{c}",
+   "tl": "A mountain where gods and Buddhas dwell, revered by seekers of the Way—that's a sacred peak."
   },
   {
    "id": "SC_Y/2927/1/2",
    "jp": "【雄慶】{r}俺が修行を積んだ高野山や、{r}天台宗の{l}比叡山{(}ひえいざん{)}もまた、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Mount Koya, where I trained, and{r}Mount Hiei of the Tendai sect, too,{w}{c}",
+   "tl": "Mount Koya, where I trained, and Mount Hiei of the Tendai sect, too,"
   },
   {
    "id": "SC_Y/2927/1/3",
    "jp": "【雄慶】{r}霊峰と呼ばれる山だからな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}are mountains called sacred peaks.{w}{c}",
+   "tl": "are mountains called sacred peaks."
   },
   {
    "id": "SC_Y/2927/1/4",
@@ -58,17 +66,20 @@
   {
    "id": "SC_Y/2927/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}{xa30035}【雄慶】{r}ははは、{r}まあそれも仕方のない事か。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00302}{xa30035}【Yukei】{r}Ha ha ha, well, I suppose that can't{r}be helped.{w}{c}",
+   "tl": "Ha ha ha, well, I suppose that can't be helped."
   },
   {
    "id": "SC_Y/2927/2/1",
    "jp": "【雄慶】{r}俺が修行を積んだ高野山や、{r}天台宗の{l}比叡山{(}ひえいざん{)}も霊峰だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Mount Koya, where I trained, and{r}Mount Hiei of the Tendai sect are{w}{c}【Yukei】{r}sacred peaks too.{w}{c}",
+   "tl": "Mount Koya, where I trained, and Mount Hiei of the Tendai sect are sacred peaks too."
   },
   {
    "id": "SC_Y/2927/2/2",
    "jp": "【雄慶】{r}まあ、お前にはあまり{r}関係のない話だろうがな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Well, it's probably not much to do{r}with you.{w}{c}",
+   "tl": "Well, it's probably not much to do with you."
   },
   {
    "id": "SC_Y/2927/2/3",
@@ -78,17 +89,20 @@
   {
    "id": "SC_Y/2927/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}それじゃあ俺はここの神主殿と{r}少し話があるのでな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Well, I've got something to discuss{r}with the head priest here.{w}{c}",
+   "tl": "Well, I've got something to discuss with the head priest here."
   },
   {
    "id": "SC_Y/2927/3/1",
    "jp": "【雄慶】{r}お前もせっかく来たんだ。{r}神頼みの一つもして行くといい。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}You came all this way. You might as{r}well offer a prayer or two to the{w}{c}【Yukei】{r}gods.{w}{c}",
+   "tl": "You came all this way. You might as well offer a prayer or two to the gods."
   },
   {
    "id": "SC_Y/2927/3/2",
    "jp": "{xa30032}【雄慶】{r}それじゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30032}【Yukei】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_Y/2927/3/3",
@@ -103,37 +117,44 @@
   {
    "id": "SC_Y/2927/5/0",
    "jp": "【劉】{r}あッ―――、{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Ah—{w}{c}",
+   "tl": "Ah—"
   },
   {
    "id": "SC_Y/2927/5/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}{xa30240}【劉】{r}{l}М好{(}こんちは{)}ッ。{r}お前も神様にお参りか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}{xa30240}【Ryu】{r}Ni hao! You here to pray to the gods{r}too?{w}{c}",
+   "tl": "Ni hao! You here to pray to the gods too?"
   },
   {
    "id": "SC_Y/2927/5/2",
    "jp": "【劉】{r}俺、頑張ってこの国の神様全部に{r}挨拶して回ろうと思ってたんだけど、{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I was gonna work hard and go around{r}greeting every god in this country,{w}{c}",
+   "tl": "I was gonna work hard and go around greeting every god in this country,"
   },
   {
    "id": "SC_Y/2927/5/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01601}【劉】{r}数が多すぎて{l}吃驚{(}びっくり{)}だよ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01601}【Ryu】{r}but there's so many, I'm shocked!!{w}{c}",
+   "tl": "but there's so many, I'm shocked!!"
   },
   {
    "id": "SC_Y/2927/5/4",
    "jp": "【劉】{r}俺の国にも神様は{r}いっぱいいるけどさ、{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}There's lots of gods in my country{r}too, but{w}{c}",
+   "tl": "There's lots of gods in my country too, but"
   },
   {
    "id": "SC_Y/2927/5/5",
    "jp": "【劉】{r}もしかしたらもっとずっと{r}多いかもしれないな・・・。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}maybe there's way, way more here...{w}{c}",
+   "tl": "maybe there's way, way more here..."
   },
   {
    "id": "SC_Y/2927/5/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}お前はこの国に、どれくらい{r}神様がいるか知ってるか？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Do you know how many gods there are{r}in this country?{w}{c}",
+   "tl": "Do you know how many gods there are in this country?"
   },
   {
    "id": "SC_Y/2927/5/7",
@@ -143,27 +164,32 @@
   {
    "id": "SC_Y/2927/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【劉】{r}本当か！？{r}俺もさっき聞いたんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【Ryu】{r}Really?! I just heard it earlier,{r}too.{w}{c}",
+   "tl": "Really?! I just heard it earlier, too."
   },
   {
    "id": "SC_Y/2927/6/1",
    "jp": "【劉】{r}この国には{r}{l}八百万{(}ヤオロズ{)}の神様がいるって・・・。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}That this country has eight million{r}gods...{w}{c}",
+   "tl": "That this country has eight million gods..."
   },
   {
    "id": "SC_Y/2927/6/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}{xa30253}【劉】{r}{l}О呀{(}え～ッと{)}・・・、{r}一日、三十人に挨拶したとして、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}{xa30253}【Ryu】{r}Aiya... Say I greet thirty a day,{w}{c}",
+   "tl": "Aiya... Say I greet thirty a day,"
   },
   {
    "id": "SC_Y/2927/6/3",
    "jp": "【劉】{r}・・・一体、何日かかるんだ！？{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}...how many days would that even{r}take?!{w}{c}",
+   "tl": "...how many days would that even take?!"
   },
   {
    "id": "SC_Y/2927/6/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【劉】{r}あァ、頭が痛くなって来た・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01605}【Ryu】{r}Aah, my head's starting to hurt...{w}{c}",
+   "tl": "Aah, my head's starting to hurt..."
   },
   {
    "id": "SC_Y/2927/6/5",
@@ -173,22 +199,26 @@
   {
    "id": "SC_Y/2927/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01602}【劉】{r}やっぱりそうなのか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01602}【Ryu】{r}So it's true after all...{w}{c}",
+   "tl": "So it's true after all..."
   },
   {
    "id": "SC_Y/2927/7/1",
    "jp": "【劉】{r}そりゃ、こんなにいたら{r}覚えきれないよな。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}Well, with this many, no wonder you{r}can't remember 'em all.{w}{c}",
+   "tl": "Well, with this many, no wonder you can't remember 'em all."
   },
   {
    "id": "SC_Y/2927/7/2",
    "jp": "【劉】{r}確か、{l}八百万{(}ヤオロズ{)}とかって{r}聞いたけど・・・、{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I think I heard it was eight million{r}or something...{w}{c}",
+   "tl": "I think I heard it was eight million or something..."
   },
   {
    "id": "SC_Y/2927/7/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}【劉】{r}俺、本当に全部{r}挨拶できるかな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01603}【Ryu】{r}Can I really greet every one of{r}'em...?{w}{c}",
+   "tl": "Can I really greet every one of 'em...?"
   },
   {
    "id": "SC_Y/2927/7/4",
@@ -198,12 +228,14 @@
   {
    "id": "SC_Y/2927/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}おっと、こうしちゃいられない。{r}次に行かなくちゃな！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Whoops, can't just stand around.{r}Gotta go to the next one!!{w}{c}",
+   "tl": "Whoops, can't just stand around. Gotta go to the next one!!"
   },
   {
    "id": "SC_Y/2927/8/1",
    "jp": "{xa30252}【劉】{r}{l}一陣見{(}またあとでな{)}！！{w}{c}",
-   "en": ""
+   "en": "{xa30252}【Ryu】{r}Yat jan gin (see ya later)!!{w}{c}",
+   "tl": "Yat jan gin (see ya later)!!"
   },
   {
    "id": "SC_Y/2927/8/2",

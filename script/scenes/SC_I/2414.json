@@ -7,22 +7,27 @@
   {
    "id": "SC_I/2414/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4200}{fi}夜氏之杜{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう。{r}こんなところで会うとはな。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4200}{fi}Yoshi Grove{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey. Fancy meeting you here.{w}{c}",
+   "tl_cap": "Yoshi Grove",
+   "tl": "Hey. Fancy meeting you here."
   },
   {
    "id": "SC_I/2414/0/1",
    "jp": "【九角】{r}俺は―――見回りを兼ねた{r}散歩、といったところだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am— out on a walk that doubles as{r}a patrol, you might say.{w}{c}",
+   "tl": "I am— out on a walk that doubles as a patrol, you might say."
   },
   {
    "id": "SC_I/2414/0/2",
    "jp": "【九角】{r}こうして村を{r}歩いているときが一番落ち着く。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am most at ease when walking{r}through the village like this.{w}{c}",
+   "tl": "I am most at ease when walking through the village like this."
   },
   {
    "id": "SC_I/2414/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}お前はこうして歩きながら、{r}何を考えているのだ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}What do you think about as you walk{r}like this?{w}{c}",
+   "tl": "What do you think about as you walk like this?"
   },
   {
    "id": "SC_I/2414/0/4",
@@ -32,22 +37,26 @@
   {
    "id": "SC_I/2414/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30269}【九角】{r}どうした、{r}何か悩み事でもあるのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30269}【Kozunu】{r}What is it? Is something troubling{r}you?{w}{c}",
+   "tl": "What is it? Is something troubling you?"
   },
   {
    "id": "SC_I/2414/1/1",
    "jp": "【九角】{r}気が向いたら話してみろ。{r}俺でよければきいてやる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Tell me if you feel like it. I will{r}listen, if you will have me.{w}{c}",
+   "tl": "Tell me if you feel like it. I will listen, if you will have me."
   },
   {
    "id": "SC_I/2414/1/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}―――などと、偉そうにいったが{r}これはお前が来てから知った事だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}—I say that as if I know best, but{r}it is something I learned only after{w}{c}【Kozunu】{r}you came.{w}{c}",
+   "tl": "—I say that as if I know best, but it is something I learned only after you came."
   },
   {
    "id": "SC_I/2414/1/3",
    "jp": "【九角】{r}誰かに話して初めて、楽になる事も{r}あれば、解決する事もある、とな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That there are things that ease, or{r}even resolve, only once you tell{w}{c}【Kozunu】{r}someone.{w}{c}",
+   "tl": "That there are things that ease, or even resolve, only once you tell someone."
   },
   {
    "id": "SC_I/2414/1/4",
@@ -57,22 +66,26 @@
   {
    "id": "SC_I/2414/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}{xa30260}【九角】{r}すまんな、お前がそんなにこの村を{r}想ってくれていたとは。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}{xa30260}【Kozunu】{r}Forgive me. I did not know you cared{r}so much for this village.{w}{c}",
+   "tl": "Forgive me. I did not know you cared so much for this village."
   },
   {
    "id": "SC_I/2414/2/1",
    "jp": "【九角】{r}だが俺も―――同じだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}But I am— the same.{w}{c}",
+   "tl": "But I am— the same."
   },
   {
    "id": "SC_I/2414/2/2",
    "jp": "【九角】{r}この村はどうなっていくべきなのか、{r}そのために俺はどうするべきなのか、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}What should become of this village,{r}and what should I do for its sake...{w}{c}",
+   "tl": "What should become of this village, and what should I do for its sake..."
   },
   {
    "id": "SC_I/2414/2/3",
    "jp": "【九角】{r}・・・そんな事ばかり考えている。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}...that is all I ever think about.{w}{c}",
+   "tl": "...that is all I ever think about."
   },
   {
    "id": "SC_I/2414/2/4",
@@ -82,17 +95,20 @@
   {
    "id": "SC_I/2414/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01702}{xa30261}【九角】{r}はーっはっはっは。{r}そうか、何も考えていないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01702}{xa30261}【Kozunu】{r}Ha ha ha ha! I see, you are thinking{r}of nothing at all.{w}{c}",
+   "tl": "Ha ha ha ha! I see, you are thinking of nothing at all."
   },
   {
    "id": "SC_I/2414/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}そうだな・・・。{r}俺もたまには―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Indeed... Perhaps now and then, I{r}too—{w}{c}",
+   "tl": "Indeed... Perhaps now and then, I too—"
   },
   {
    "id": "SC_I/2414/3/2",
    "jp": "【九角】{r}そんな散歩をするのも{r}いいかもしれないな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}might do well to take a walk like{r}that.{w}{c}",
+   "tl": "might do well to take a walk like that."
   },
   {
    "id": "SC_I/2414/3/3",
@@ -102,22 +118,26 @@
   {
    "id": "SC_I/2414/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}さて、俺はそろそろ行くぞ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Well, I shall be going.{w}{c}",
+   "tl": "Well, I shall be going."
   },
   {
    "id": "SC_I/2414/4/1",
    "jp": "【九角】{r}日が暮れるまでにまだ{r}寄りたいところがあるからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}There are places I still wish to{r}stop by before the sun sets.{w}{c}",
+   "tl": "There are places I still wish to stop by before the sun sets."
   },
   {
    "id": "SC_I/2414/4/2",
    "jp": "【九角】{r}お前も他に用事がないなら{r}一緒に行くか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If you have nothing else to do, will{r}you come with me?{w}{c}",
+   "tl": "If you have nothing else to do, will you come with me?"
   },
   {
    "id": "SC_I/2414/4/3",
    "jp": "【九角】{r}始めにもいったが―――、{r}半分は散歩のようなものだからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}As I said at the start— it is half a{r}walk, after all.{w}{c}",
+   "tl": "As I said at the start— it is half a walk, after all."
   },
   {
    "id": "SC_I/2414/4/4",

@@ -7,22 +7,27 @@
   {
    "id": "SC_I/2213/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}見張り櫓{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}よう。俺は今から{l}櫓{(}やぐら{)}に登って{r}見張りを手伝おうと思うんだが、{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}Watchtower{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Hey. I'm about to climb the{r}watchtower and help keep lookout,{w}{c}【Kudo】{r}but...{w}{c}",
+   "tl_cap": "Watchtower",
+   "tl": "Hey. I'm about to climb the watchtower and help keep lookout, but..."
   },
   {
    "id": "SC_I/2213/0/1",
    "jp": "【九桐】{r}この夕焼けだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}with this sunset,{w}{c}",
+   "tl": "with this sunset,"
   },
   {
    "id": "SC_I/2213/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}お{l}日様{(}ひさん{)}の方向を見てしまうと{r}目をやられてしまうからな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}if you look toward the sun, it'll{r}wreck your eyes.{w}{c}",
+   "tl": "if you look toward the sun, it'll wreck your eyes."
   },
   {
    "id": "SC_I/2213/0/3",
    "jp": "【九桐】{r}お前はこのうちで{r}どれが一番有効だと思う？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Which of these do you think works{r}best?{w}{c}",
+   "tl": "Which of these do you think works best?"
   },
   {
    "id": "SC_I/2213/0/4",
@@ -37,12 +42,14 @@
   {
    "id": "SC_I/2213/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}目を細くすると{l}眩{(}まぶ{)}しくないって？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Squint and it won't be so bright,{r}you say?{w}{c}",
+   "tl": "Squint and it won't be so bright, you say?"
   },
   {
    "id": "SC_I/2213/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}どれ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Let's see—{w}{c}",
+   "tl": "Let's see—"
   },
   {
    "id": "SC_I/2213/2/2",
@@ -53,22 +60,26 @@
   {
    "id": "SC_I/2213/2/3",
    "jp": "【九桐】{r}確かに、目を見開くよりは{r}いいかもしれんが―――{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Sure, it might beat keeping your{r}eyes wide open, but—{w}{c}",
+   "tl": "Sure, it might beat keeping your eyes wide open, but—"
   },
   {
    "id": "SC_I/2213/2/4",
    "jp": "【九桐】{r}どうもいまいち{r}よく見えないな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}somehow I can't quite see well.{w}{c}",
+   "tl": "somehow I can't quite see well."
   },
   {
    "id": "SC_I/2213/2/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}このやり方で今までお前が{r}見張りを続けてたとすれば、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}If that's how you've been keeping{r}watch all this time,{w}{c}",
+   "tl": "If that's how you've been keeping watch all this time,"
   },
   {
    "id": "SC_I/2213/2/6",
    "jp": "【九桐】{r}役に立ったのは細目よりも{r}精神集中じゃないのかな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'd say what helped wasn't the{r}squint so much as your{w}{c}【Kudo】{r}concentration.{w}{c}",
+   "tl": "I'd say what helped wasn't the squint so much as your concentration."
   },
   {
    "id": "SC_I/2213/2/7",
@@ -78,12 +89,14 @@
   {
    "id": "SC_I/2213/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}おいおい、いくらなんでも{r}寄り目って事はないだろ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hey now, crossing your eyes? That{r}can't be right.{w}{c}",
+   "tl": "Hey now, crossing your eyes? That can't be right."
   },
   {
    "id": "SC_I/2213/3/1",
    "jp": "【九桐】{r}試してみるか―――？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Should I give it a try—?{w}{c}",
+   "tl": "Should I give it a try—?"
   },
   {
    "id": "SC_I/2213/3/2",
@@ -94,17 +107,20 @@
   {
    "id": "SC_I/2213/3/3",
    "jp": "【九桐】{r}お、うえッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Oh, urgh...{w}{c}",
+   "tl": "Oh, urgh..."
   },
   {
    "id": "SC_I/2213/3/4",
    "jp": "【九桐】{r}き、気持ち悪く{r}なってきたぞ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I-I'm starting to feel sick...{w}{c}",
+   "tl": "I-I'm starting to feel sick..."
   },
   {
    "id": "SC_I/2213/3/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}悪い、見張りを代わってくれ。{r}ううッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Sorry, take over the lookout for me.{r}Ugh...{w}{c}",
+   "tl": "Sorry, take over the lookout for me. Ugh..."
   },
   {
    "id": "SC_I/2213/3/6",
@@ -114,32 +130,38 @@
   {
    "id": "SC_I/2213/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}勘―――！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}Instinct—!?{w}{c}",
+   "tl": "Instinct—!?"
   },
   {
    "id": "SC_I/2213/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}ははははッ。{r}そいつは参った。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha ha! You've got me there.{w}{c}",
+   "tl": "Ha ha ha ha! You've got me there."
   },
   {
    "id": "SC_I/2213/4/2",
    "jp": "【九桐】{r}お前が今までそいつで{r}危機を察知してたとは、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}If the young lord heard you'd been{r}sensing danger with that all this{w}{c}【Kudo】{r}time,{w}{c}",
+   "tl": "If the young lord heard you'd been sensing danger with that all this time,"
   },
   {
    "id": "SC_I/2213/4/3",
    "jp": "【九桐】{r}聞いたら若もきっと驚くな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}he'd be surprised, I bet.{w}{c}",
+   "tl": "he'd be surprised, I bet."
   },
   {
    "id": "SC_I/2213/4/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}大丈夫、{r}いわないでおいてやるよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Don't worry, I won't tell him.{w}{c}",
+   "tl": "Don't worry, I won't tell him."
   },
   {
    "id": "SC_I/2213/4/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}そのかわり、たまにはその両目を{r}見開いて見張りをしろよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}In return, keep watch with both eyes{r}wide open once in a while.{w}{c}",
+   "tl": "In return, keep watch with both eyes wide open once in a while."
   },
   {
    "id": "SC_I/2213/4/6",

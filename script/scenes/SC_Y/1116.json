@@ -7,7 +7,8 @@
   {
    "id": "SC_Y/1116/0/0",
    "jp": "{sbr0}{se019}{sbr1}{se023}{sbr2}{se082}{sbr2}{se41}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}道場{focw30}{mi0}{mu11}{_}",
-   "en": ""
+   "en": "{sbr0}{se019}{sbr1}{se023}{sbr2}{se082}{sbr2}{se41}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}Dojo{focw30}{mi0}{mu11}{_}",
+   "tl_cap": "Dojo"
   },
   {
    "id": "SC_Y/1116/1/0",
@@ -17,7 +18,8 @@
   {
    "id": "SC_Y/1116/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}{xa30212}【美冬】{r}よォ。ここは道場・・・もちろん、{r}お前も稽古をつけにきたのだろうな？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}{xa30212}【Mifuyu】{r}Hello. This is a dojo... Naturally,{r}you have come to train too?{w}{c}",
+   "tl": "Hello. This is a dojo... Naturally, you have come to train too?"
   },
   {
    "id": "SC_Y/1116/2/1",
@@ -32,17 +34,20 @@
   {
    "id": "SC_Y/1116/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【美冬】{r}それでこそ武芸者。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【Mifuyu】{r}That is what a martial artist should{r}be.{w}{c}",
+   "tl": "That is what a martial artist should be."
   },
   {
    "id": "SC_Y/1116/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}稽古なき者の剣は{l}錆{(}さ{)}び、{r}拳は{l}鈍{(}なま{)}る。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Without training, the sword rusts{r}and the fist dulls.{w}{c}",
+   "tl": "Without training, the sword rusts and the fist dulls."
   },
   {
    "id": "SC_Y/1116/4/2",
    "jp": "【美冬】{r}全てを研ぎ{l}澄{(}す{)}ます道―――{r}それこそ武道だな。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}A path that hones everything to a{r}fine edge— that is the martial way.{w}{c}",
+   "tl": "A path that hones everything to a fine edge— that is the martial way."
   },
   {
    "id": "SC_Y/1116/4/3",
@@ -52,17 +57,20 @@
   {
    "id": "SC_Y/1116/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}何・・・？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}What...?{w}{c}",
+   "tl": "What...?"
   },
   {
    "id": "SC_Y/1116/5/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01401}【美冬】{r}では、何をしにここへ来た？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Then what did you come here for?{w}{c}",
+   "tl": "Then what did you come here for?"
   },
   {
    "id": "SC_Y/1116/5/2",
    "jp": "【美冬】{r}見てのとおり、{r}ここは蕎麦屋ではないぞ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}As you can see, this is no soba{r}shop.{w}{c}",
+   "tl": "As you can see, this is no soba shop."
   },
   {
    "id": "SC_Y/1116/5/3",
@@ -72,12 +80,14 @@
   {
    "id": "SC_Y/1116/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01401}【美冬】{r}ここを出て角を左へ曲がると、{r}人なつこい飼い犬がいる。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Leave here and turn left at the{r}corner, and there is a friendly pet{w}{c}【Mifuyu】{r}dog.{w}{c}",
+   "tl": "Leave here and turn left at the corner, and there is a friendly pet dog."
   },
   {
    "id": "SC_Y/1116/6/1",
    "jp": "【美冬】{r}それに遊んでもらえ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Have it play with you.{w}{c}",
+   "tl": "Have it play with you."
   },
   {
    "id": "SC_Y/1116/6/2",
@@ -92,22 +102,26 @@
   {
    "id": "SC_Y/1116/8/0",
    "jp": "【葛乃の声】{r}せいッ！！{w}{c}",
-   "en": ""
+   "en": "【Katsuno's Voice】{r}Hyah!!{w}{c}",
+   "tl": "Hyah!!"
   },
   {
    "id": "SC_Y/1116/8/1",
    "jp": "【葛乃の声】{r}せいやッ！！{w}{c}",
-   "en": ""
+   "en": "【Katsuno's Voice】{r}Hiyaah!!{w}{c}",
+   "tl": "Hiyaah!!"
   },
   {
    "id": "SC_Y/1116/8/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01201}【葛乃】{r}そこに突っ立ってると危ないよ、{r}あんたッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01201}【Katsuno】{r}It's dangerous standin' there, you!!{w}{c}",
+   "tl": "It's dangerous standin' there, you!!"
   },
   {
    "id": "SC_Y/1116/8/3",
    "jp": "【葛乃】{r}とっととどきなッ！！{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Get outta the way, quick!!{w}{c}",
+   "tl": "Get outta the way, quick!!"
   },
   {
    "id": "SC_Y/1116/8/4",
@@ -122,12 +136,14 @@
   {
    "id": "SC_Y/1116/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}そうそう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}That's right.{w}{c}",
+   "tl": "That's right."
   },
   {
    "id": "SC_Y/1116/10/1",
    "jp": "【葛乃】{r}この葛乃さんの稽古を邪魔すると、{r}ろくな事にならないってねえ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}Gettin' in the way of Katsuno-san's{r}training never ends well, y'know.{w}{c}",
+   "tl": "Gettin' in the way of Katsuno-san's training never ends well, y'know."
   },
   {
    "id": "SC_Y/1116/10/2",
@@ -143,32 +159,38 @@
   {
    "id": "SC_Y/1116/11/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}危なッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}Look out—{w}{c}",
+   "tl": "Look out—"
   },
   {
    "id": "SC_Y/1116/11/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w30}{sbi0}{bk1}{w10}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bo1}{w80}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{w80}{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}あんたッ！！{r}大丈夫かい、あんた？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w30}{sbi0}{bk1}{w10}{ef01x+000y+000w+000h+000s3co1}{ef01x+000y+000w+000h+000s3bo1}{w80}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{w80}{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}You!! Are you all right, you?{w}{c}",
+   "tl": "You!! Are you all right, you?"
   },
   {
    "id": "SC_Y/1116/11/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}もうッ。どけっていったのに、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Honestly. I told you to move,{w}{c}",
+   "tl": "Honestly. I told you to move,"
   },
   {
    "id": "SC_Y/1116/11/3",
    "jp": "【葛乃】{r}{l}呆{(}ぼう{)}ッとしてるから{r}そうなるんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}that's what you get for standin'{r}there spaced out.{w}{c}",
+   "tl": "that's what you get for standin' there spaced out."
   },
   {
    "id": "SC_Y/1116/11/4",
    "jp": "【葛乃】{r}本物じゃなかったから{r}その程度で済んだけど、{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}It wasn't a real one, so that's all{r}you got,{w}{c}",
+   "tl": "It wasn't a real one, so that's all you got,"
   },
   {
    "id": "SC_Y/1116/11/5",
    "jp": "【葛乃】{r}そのたんこぶはどうにかして{r}隠した方がいいね。{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}but you'd better find some way to{r}hide that lump.{w}{c}",
+   "tl": "but you'd better find some way to hide that lump."
   },
   {
    "id": "SC_Y/1116/11/6",
@@ -184,42 +206,50 @@
   {
    "id": "SC_Y/1116/12/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk2}{w30}{sbi0}{bk1}{w40}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【葛乃】{r}甘いッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk2}{w30}{sbi0}{bk1}{w40}{ef13x+000y+000w+000h+000s3ci3}{ch01201}【Katsuno】{r}Too slow!!{w}{c}",
+   "tl": "Too slow!!"
   },
   {
    "id": "SC_Y/1116/12/1",
    "jp": "【葛乃】{r}あたいの薙刀がそんなに{r}簡単に受け止められると思ったか！！{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}You think my naginata can be stopped{r}that easily!?{w}{c}",
+   "tl": "You think my naginata can be stopped that easily!?"
   },
   {
    "id": "SC_Y/1116/12/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}ざまあないね、あんた―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Serves you right, you—{w}{c}",
+   "tl": "Serves you right, you—"
   },
   {
    "id": "SC_Y/1116/12/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【猫の声】{r}にゃー。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Cat's Voice】{r}Meow.{w}{c}",
+   "tl": "Meow."
   },
   {
    "id": "SC_Y/1116/12/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【葛乃】{r}ね、猫？{r}はッ―――！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01205}【Katsuno】{r}A-A cat? Ah—!?{w}{c}",
+   "tl": "A-A cat? Ah—!?"
   },
   {
    "id": "SC_Y/1116/12/5",
    "jp": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01204}【葛乃】{r}ま、まさか、{r}そのために、{w}{c}",
-   "en": ""
+   "en": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01204}【Katsuno】{r}D-Don't tell me, for that,{w}{c}",
+   "tl": "D-Don't tell me, for that,"
   },
   {
    "id": "SC_Y/1116/12/6",
    "jp": "【葛乃】{r}床板を割り抜いた事もある{r}あたいの一撃を・・・？{w}{c}",
-   "en": ""
+   "en": "【Katsuno】{r}you took my blow, the one that's{r}split floorboards before...?{w}{c}",
+   "tl": "you took my blow, the one that's split floorboards before...?"
   },
   {
    "id": "SC_Y/1116/12/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【葛乃】{r}くッ・・・。{r}あたいの敗けだ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01203}【Katsuno】{r}Ngh... I lose...{w}{c}",
+   "tl": "Ngh... I lose..."
   },
   {
    "id": "SC_Y/1116/12/8",
@@ -229,22 +259,26 @@
   {
    "id": "SC_Y/1116/13/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}{xa30044}【小鈴】{r}おッす！！ここへ来る途中に、{r}仔猫がいたんだけどさ、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}{xa30044}【Kosuzu】{r}Hiya!! On the way here, I found a{r}kitten,{w}{c}",
+   "tl": "Hiya!! On the way here, I found a kitten,"
   },
   {
    "id": "SC_Y/1116/13/1",
    "jp": "【小鈴】{r}それがもう危なっかしくて。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}and it looked so helpless.{w}{c}",
+   "tl": "and it looked so helpless."
   },
   {
    "id": "SC_Y/1116/13/2",
    "jp": "【小鈴】{r}ついつい、{r}この道場の前まで連れて来ちゃったよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I couldn't help bringing it all the{r}way to this dojo.{w}{c}",
+   "tl": "I couldn't help bringing it all the way to this dojo."
   },
   {
    "id": "SC_Y/1116/13/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}居着いちゃうかな？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Think it'll stick around?{w}{c}",
+   "tl": "Think it'll stick around?"
   },
   {
    "id": "SC_Y/1116/13/4",
@@ -259,22 +293,26 @@
   {
    "id": "SC_Y/1116/15/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}猫って縄張りつくるんだっけ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Cats make territories, right?{w}{c}",
+   "tl": "Cats make territories, right?"
   },
   {
    "id": "SC_Y/1116/15/1",
    "jp": "【小鈴】{r}だとすると、{r}ここを縄張りにして大きくなったりね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Then maybe it'll grow up with this{r}place as its turf.{w}{c}",
+   "tl": "Then maybe it'll grow up with this place as its turf."
   },
   {
    "id": "SC_Y/1116/15/2",
    "jp": "【小鈴】{r}あ、でも、{r}先客がいるかもしれないのか。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Oh, but there might already be{r}someone here first.{w}{c}",
+   "tl": "Oh, but there might already be someone here first."
   },
   {
    "id": "SC_Y/1116/15/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}やっぱりボク、{r}あとで貰い手を探す事にするよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}I think I'll look for someone to{r}take it later after all!{w}{c}",
+   "tl": "I think I'll look for someone to take it later after all!"
   },
   {
    "id": "SC_Y/1116/15/4",
@@ -284,17 +322,20 @@
   {
    "id": "SC_Y/1116/16/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}猫は犬とは違うからね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}Cats aren't like dogs, y'know.{w}{c}",
+   "tl": "Cats aren't like dogs, y'know."
   },
   {
    "id": "SC_Y/1116/16/1",
    "jp": "【小鈴】{r}放っておけばそのうち{r}どっか行っちゃうんだよなァ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Leave 'em alone and they'll wander{r}off somewhere sooner or later.{w}{c}",
+   "tl": "Leave 'em alone and they'll wander off somewhere sooner or later."
   },
   {
    "id": "SC_Y/1116/16/2",
    "jp": "【小鈴】{r}さーて、稽古稽古っと。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Okay, time to train, train.{w}{c}",
+   "tl": "Okay, time to train, train."
   },
   {
    "id": "SC_Y/1116/16/3",
@@ -304,27 +345,32 @@
   {
    "id": "SC_Y/1116/17/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}ええッ！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Whaat!?{w}{c}",
+   "tl": "Whaat!?"
   },
   {
    "id": "SC_Y/1116/17/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}ま、まあ、ここにはみんな武術を{r}鍛えに来てるんだけど―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}W-Well, everyone here comes to train{r}in martial arts, but—{w}{c}",
+   "tl": "W-Well, everyone here comes to train in martial arts, but—"
   },
   {
    "id": "SC_Y/1116/17/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【小鈴】{r}でもさ、武術を学んでる人ほど、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00400}【Kosuzu】{r}y'know, the more someone studies{r}martial arts,{w}{c}",
+   "tl": "y'know, the more someone studies martial arts,"
   },
   {
    "id": "SC_Y/1116/17/3",
    "jp": "【小鈴】{r}そういう弱いものを{r}{l}虐{(}いじ{)}めたりはしないんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}the less they pick on weak things{r}like that!{w}{c}",
+   "tl": "the less they pick on weak things like that!"
   },
   {
    "id": "SC_Y/1116/17/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【小鈴】{r}キミもそうなくせに。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【Kosuzu】{r}You're the same way, and you know{r}it.{w}{c}",
+   "tl": "You're the same way, and you know it."
   },
   {
    "id": "SC_Y/1116/17/5",
@@ -334,17 +380,20 @@
   {
    "id": "SC_Y/1116/18/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}おッ、やってるねえ。{r}よっと・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Oh, they're at it, huh. Hup...{w}{c}",
+   "tl": "Oh, they're at it, huh. Hup..."
   },
   {
    "id": "SC_Y/1116/18/1",
    "jp": "{xa30005}【京梧】{r}へへへ、たまにはこうして、{w}{c}",
-   "en": ""
+   "en": "{xa30005}【Kyogo】{r}Heh heh, every once in a while,{w}{c}",
+   "tl": "Heh heh, every once in a while,"
   },
   {
    "id": "SC_Y/1116/18/2",
    "jp": "【京梧】{r}人が稽古してるのを眺めるってのも{r}楽しいだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}it's fun just watchin' other folks{r}train like this, right?{w}{c}",
+   "tl": "it's fun just watchin' other folks train like this, right?"
   },
   {
    "id": "SC_Y/1116/18/3",
@@ -359,27 +408,32 @@
   {
    "id": "SC_Y/1116/20/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}へへッ、そうだろ、そうだろ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Heh, right, right.{w}{c}",
+   "tl": "Heh, right, right."
   },
   {
    "id": "SC_Y/1116/20/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}まァ・・・俺はどうもあの{r}{l}竹刀{(}しない{)}ってのが気に食わねェんだが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Well... I ain't too fond of them{r}bamboo swords,{w}{c}",
+   "tl": "Well... I ain't too fond of them bamboo swords,"
   },
   {
    "id": "SC_Y/1116/20/2",
    "jp": "【京梧】{r}こうして見てるだけなら{r}それも悪かねェ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but just watchin' like this, it{r}ain't bad.{w}{c}",
+   "tl": "but just watchin' like this, it ain't bad."
   },
   {
    "id": "SC_Y/1116/20/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}剣術ってのが、形だけのモンに{r}なっちまわねェかとか―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Though I do worry that{r}swordsmanship'll turn into nothin'{w}{c}【Kyogo】{r}but empty form—{w}{c}",
+   "tl": "Though I do worry that swordsmanship'll turn into nothin' but empty form—"
   },
   {
    "id": "SC_Y/1116/20/4",
    "jp": "【京梧】{r}そういう心配はあるけどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}stuff like that.{w}{c}",
+   "tl": "stuff like that."
   },
   {
    "id": "SC_Y/1116/20/5",
@@ -389,17 +443,20 @@
   {
    "id": "SC_Y/1116/21/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}なんだ、そうなのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}What, really?{w}{c}",
+   "tl": "What, really?"
   },
   {
    "id": "SC_Y/1116/21/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}まァ、俺も{l}竹刀{(}しない{)}だ、防具だってのは{r}あんまり好きじゃねェんだが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Well, I ain't too fond of bamboo{r}swords and armor either,{w}{c}",
+   "tl": "Well, I ain't too fond of bamboo swords and armor either,"
   },
   {
    "id": "SC_Y/1116/21/2",
    "jp": "【京梧】{r}こうして見てるだけなら{r}悪かねェと思うんだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but just watchin' like this, I{r}figure it ain't bad.{w}{c}",
+   "tl": "but just watchin' like this, I figure it ain't bad."
   },
   {
    "id": "SC_Y/1116/21/3",
@@ -409,22 +466,26 @@
   {
    "id": "SC_Y/1116/22/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}こりゃまた{r}すげェくつろぎっぷりだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Well, ain't you makin' yourself{r}right at home.{w}{c}",
+   "tl": "Well, ain't you makin' yourself right at home."
   },
   {
    "id": "SC_Y/1116/22/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}でもな、気をつけた方がいいぜ。{r}道場に出入りする連中は、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}But ya better watch out. The guys{r}who come and go at dojos{w}{c}",
+   "tl": "But ya better watch out. The guys who come and go at dojos"
   },
   {
    "id": "SC_Y/1116/22/2",
    "jp": "【京梧】{r}岩よりも{l}頭{(}おつむ{)}の硬ェのが{r}どっさりだ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}are mostly thicker in the skull than{r}a rock.{w}{c}",
+   "tl": "are mostly thicker in the skull than a rock."
   },
   {
    "id": "SC_Y/1116/22/3",
    "jp": "【京梧】{r}羽目を外し過ぎると、{r}{l}竹刀{(}しない{)}がぶッ飛んでくるぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Get too carried away, and a bamboo{r}sword'll come flyin' at ya.{w}{c}",
+   "tl": "Get too carried away, and a bamboo sword'll come flyin' at ya."
   },
   {
    "id": "SC_Y/1116/22/4",

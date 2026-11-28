@@ -7,22 +7,27 @@
   {
    "id": "SC_I/2614/0/0",
    "jp": "{sbr0}{se004}{sbr2}{se003}{sbr3}{se202}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4200}{fi}夜氏之杜{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch03000}{xa30463}【比良坂】{r}こんにちは。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se004}{sbr2}{se003}{sbr3}{se202}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4200}{fi}Yoshi Grove{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch03000}{xa30463}【Hirasaka】{r}Hello.{w}{c}",
+   "tl_cap": "Yoshi Grove",
+   "tl": "Hello."
   },
   {
    "id": "SC_I/2614/0/1",
    "jp": "【比良坂】{r}あの・・・、{r}あなたは、知ってますか？{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}Um... do you know?{w}{c}",
+   "tl": "Um... do you know?"
   },
   {
    "id": "SC_I/2614/0/2",
    "jp": "【比良坂】{r}夕方、ここに立つと歌が{r}聞こえる事・・・。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}That when you stand here in the{r}evening, you can hear a song...{w}{c}",
+   "tl": "That when you stand here in the evening, you can hear a song..."
   },
   {
    "id": "SC_I/2614/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03006}【比良坂】{r}ほら、聞こえるでしょう？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03006}【Hirasaka】{r}Listen, you can hear it, can't you?{w}{c}",
+   "tl": "Listen, you can hear it, can't you?"
   },
   {
    "id": "SC_I/2614/0/4",
@@ -32,27 +37,32 @@
   {
    "id": "SC_I/2614/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03004}【比良坂】{r}聞こえますよね。{r}里の方々の―――、生活の歌が。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03004}【Hirasaka】{r}You hear it, don't you? The song of{r}the villagers'—of their daily lives.{w}{c}",
+   "tl": "You hear it, don't you? The song of the villagers'—of their daily lives."
   },
   {
    "id": "SC_I/2614/1/1",
    "jp": "【比良坂】{r}楽しい声、仕事の声、{r}子供の鳴き声。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}Happy voices, working voices, babies{r}crying.{w}{c}",
+   "tl": "Happy voices, working voices, babies crying."
   },
   {
    "id": "SC_I/2614/1/2",
    "jp": "【比良坂】{r}それがみんな歌となって{r}聞こえてきます。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}All of them come together and reach{r}me as a song.{w}{c}",
+   "tl": "All of them come together and reach me as a song."
   },
   {
    "id": "SC_I/2614/1/3",
    "jp": "【比良坂】{r}それを聞く事ができるのは、{r}今まで私だけだと思っていました。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}I thought I was the only one who{r}could hear it.{w}{c}",
+   "tl": "I thought I was the only one who could hear it."
   },
   {
    "id": "SC_I/2614/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03002}【比良坂】{r}あなたにも聞こえるなんて、{r}とてもうれしいです。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03002}【Hirasaka】{r}I'm so very happy that you can hear{r}it too.{w}{c}",
+   "tl": "I'm so very happy that you can hear it too."
   },
   {
    "id": "SC_I/2614/1/5",
@@ -62,22 +72,26 @@
   {
    "id": "SC_I/2614/2/0",
    "jp": "【比良坂】{r}聞こえませんか？{r}里の人の声―――。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}You can't hear it? The villagers'{r}voices—{w}{c}",
+   "tl": "You can't hear it? The villagers' voices—"
   },
   {
    "id": "SC_I/2614/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03000}【比良坂】{r}あなたなら聞こえるかも{r}知れない―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03000}【Hirasaka】{r}I thought that you, of all people,{r}might be able to hear them—{w}{c}",
+   "tl": "I thought that you, of all people, might be able to hear them—"
   },
   {
    "id": "SC_I/2614/2/2",
    "jp": "【比良坂】{r}そう思ったのだけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}but...{w}{c}",
+   "tl": "but..."
   },
   {
    "id": "SC_I/2614/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03003}【比良坂】{r}そう―――、残念です。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03003}【Hirasaka】{r}I see—that's a shame.{w}{c}",
+   "tl": "I see—that's a shame."
   },
   {
    "id": "SC_I/2614/2/4",
@@ -87,32 +101,38 @@
   {
    "id": "SC_I/2614/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03004}【比良坂】{r}それです。{r}話し声が歌になってここに届く・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03004}【Hirasaka】{r}That's it. Their voices turn into a{r}song and reach us here...{w}{c}",
+   "tl": "That's it. Their voices turn into a song and reach us here..."
   },
   {
    "id": "SC_I/2614/3/1",
    "jp": "【比良坂】{r}人は皆、心に旋律を持っています。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}Every person holds a melody in their{r}heart.{w}{c}",
+   "tl": "Every person holds a melody in their heart."
   },
   {
    "id": "SC_I/2614/3/2",
    "jp": "【比良坂】{r}だから、しゃべれば心の波が{r}言葉に宿る―――。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}So when they speak, the waves of{r}their heart dwell in their words—{w}{c}",
+   "tl": "So when they speak, the waves of their heart dwell in their words—"
   },
   {
    "id": "SC_I/2614/3/3",
    "jp": "【比良坂】{r}あなたにも経験がありませんか？{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}Haven't you ever experienced it?{w}{c}",
+   "tl": "Haven't you ever experienced it?"
   },
   {
    "id": "SC_I/2614/3/4",
    "jp": "【比良坂】{r}同じ言葉でも楽しい時、{r}悲しい時―――{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}Even the same words, at happy times{r}and sad times—{w}{c}",
+   "tl": "Even the same words, at happy times and sad times—"
   },
   {
    "id": "SC_I/2614/3/5",
    "jp": "【比良坂】{r}その時々で音色が違う事があると{r}感じた事が・・・。{w}{c}",
-   "en": ""
+   "en": "【Hirasaka】{r}haven't you felt that their tone can{r}be different each time...?{w}{c}",
+   "tl": "haven't you felt that their tone can be different each time...?"
   },
   {
    "id": "SC_I/2614/3/6",

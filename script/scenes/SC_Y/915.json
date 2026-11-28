@@ -7,27 +7,33 @@
   {
    "id": "SC_Y/915/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4090}{fi}蕎麦屋前{focw60}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。どこ行ったかと思って{r}捜してたんだぜ？{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4090}{fi}Soba Shop—Front{focw60}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Hey. Been lookin' for ya, wonderin'{r}where ya went.{w}{c}",
+   "tl_cap": "Soba Shop—Front",
+   "tl": "Hey. Been lookin' for ya, wonderin' where ya went."
   },
   {
    "id": "SC_Y/915/0/1",
    "jp": "【京梧】{r}雄慶の奴も来るからよ、{r}蕎麦でも食おうかと思ってさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Yukei's comin' too, so I figured{r}we'd grab some soba.{w}{c}",
+   "tl": "Yukei's comin' too, so I figured we'd grab some soba."
   },
   {
    "id": "SC_Y/915/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}と―――そうだ、{r}お前、知ってるか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Oh—right, you heard about this?{w}{c}",
+   "tl": "Oh—right, you heard about this?"
   },
   {
    "id": "SC_Y/915/0/3",
    "jp": "【京梧】{r}杏花に聞いたんだが、蕎麦でもうどん{r}でもねェ麺の食い物があるらしいぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Kyoka told me there's some noodle{r}dish that ain't soba or udon.{w}{c}",
+   "tl": "Kyoka told me there's some noodle dish that ain't soba or udon."
   },
   {
    "id": "SC_Y/915/0/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}汁の味が色々あるって話だし・・・、{r}一度、食ってみてェと思わねェか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}They say it comes in all kinds of{r}broths... Don't ya wanna try it{w}{c}【Kyogo】{r}once?{w}{c}",
+   "tl": "They say it comes in all kinds of broths... Don't ya wanna try it once?"
   },
   {
    "id": "SC_Y/915/0/5",
@@ -37,12 +43,14 @@
   {
    "id": "SC_Y/915/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}{xa30005}【京梧】{r}へへへ、{r}やっぱりそう思うか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}{xa30005}【Kyogo】{r}Heh heh, so ya think so too?{w}{c}",
+   "tl": "Heh heh, so ya think so too?"
   },
   {
    "id": "SC_Y/915/1/1",
    "jp": "【京梧】{r}よしッ、一段落したら俺と一緒に{r}幻の麺を探す旅にでもでるかッ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}All right! Once things settle down,{r}let's go on a quest for the phantom{w}{c}【Kyogo】{r}noodles!{w}{c}",
+   "tl": "All right! Once things settle down, let's go on a quest for the phantom noodles!"
   },
   {
    "id": "SC_Y/915/1/2",
@@ -52,12 +60,14 @@
   {
    "id": "SC_Y/915/2/0",
    "jp": "【京梧】{r}なんだよ、{r}ずいぶんと保守的な奴だな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What, you're a real{r}stick-in-the-mud, huh.{w}{c}",
+   "tl": "What, you're a real stick-in-the-mud, huh."
   },
   {
    "id": "SC_Y/915/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}俺はいつか必ず食ってみせるぜ。{r}―――幻の麺をなッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}I'm gonna eat 'em someday, mark my{r}words. —The phantom noodles!!{w}{c}",
+   "tl": "I'm gonna eat 'em someday, mark my words. —The phantom noodles!!"
   },
   {
    "id": "SC_Y/915/2/2",
@@ -67,17 +77,20 @@
   {
    "id": "SC_Y/915/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}う・・・ま、まあな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Ugh... W-Well, yeah.{w}{c}",
+   "tl": "Ugh... W-Well, yeah."
   },
   {
    "id": "SC_Y/915/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}俺だって蕎麦が一番だとは思うが、{r}けど、気になるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}I think soba's the best too, but{r}still, ya can't help bein' curious,{w}{c}【Kyogo】{r}right?{w}{c}",
+   "tl": "I think soba's the best too, but still, ya can't help bein' curious, right?"
   },
   {
    "id": "SC_Y/915/3/2",
    "jp": "【京梧】{r}うーん、{r}幻の麺か・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hmm, the phantom noodles, huh...{w}{c}",
+   "tl": "Hmm, the phantom noodles, huh..."
   },
   {
    "id": "SC_Y/915/3/3",
@@ -87,27 +100,32 @@
   {
    "id": "SC_Y/915/4/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00306}{xa30043}【雄慶】{r}・・・やれやれ。{r}何を馬鹿な話をしてるんだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00306}{xa30043}【Yukei】{r}...Good grief. What foolish talk is{r}this?{w}{c}",
+   "tl": "...Good grief. What foolish talk is this?"
   },
   {
    "id": "SC_Y/915/4/1",
    "jp": "【京梧】{r}おう、遅かったな・・・、{r}―――って、誰が馬鹿だ！！{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Hey, you're late... —Wait, who're{r}you callin' a fool!!{w}{c}",
+   "tl": "Hey, you're late... —Wait, who're you callin' a fool!!"
   },
   {
    "id": "SC_Y/915/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}お前な・・・、{r}麺の話でよくもそこまで燃えられるな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Honestly... How can you get so fired{r}up over noodles?{w}{c}",
+   "tl": "Honestly... How can you get so fired up over noodles?"
   },
   {
    "id": "SC_Y/915/4/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}俺としてはやはり麺よりも{r}白米の方が好きだがな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}As for me, I prefer white rice to{r}noodles.{w}{c}",
+   "tl": "As for me, I prefer white rice to noodles."
   },
   {
    "id": "SC_Y/915/4/4",
    "jp": "【雄慶】{r}お前はどうなんだ？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}What about you?{w}{c}",
+   "tl": "What about you?"
   },
   {
    "id": "SC_Y/915/4/5",
@@ -117,12 +135,14 @@
   {
    "id": "SC_Y/915/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}なんだ、そうなのか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Oh, is that so?{w}{c}",
+   "tl": "Oh, is that so?"
   },
   {
    "id": "SC_Y/915/5/1",
    "jp": "【雄慶】{r}ならば蓬莱寺とも{r}気が合うはずだな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Then you should get along with{r}Horaiji.{w}{c}",
+   "tl": "Then you should get along with Horaiji."
   },
   {
    "id": "SC_Y/915/5/2",
@@ -132,12 +152,14 @@
   {
    "id": "SC_Y/915/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00302}【雄慶】{r}うむ、{r}やはり飯のほうが腹持ちもいいしな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00302}【Yukei】{r}Mm, rice fills the belly longer,{r}after all.{w}{c}",
+   "tl": "Mm, rice fills the belly longer, after all."
   },
   {
    "id": "SC_Y/915/6/1",
    "jp": "【雄慶】{r}白米に漬物があれば{r}俺はそれで{l}概{(}おおむ{)}ね満足だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Give me white rice and pickles and I{r}am more or less content.{w}{c}",
+   "tl": "Give me white rice and pickles and I am more or less content."
   },
   {
    "id": "SC_Y/915/6/2",
@@ -147,7 +169,8 @@
   {
    "id": "SC_Y/915/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}ふむ、まあその日の気分に{r}寄るところも確かにあるな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Hm, well, it does depend on the mood{r}of the day, true.{w}{c}",
+   "tl": "Hm, well, it does depend on the mood of the day, true."
   },
   {
    "id": "SC_Y/915/7/1",
@@ -157,22 +180,26 @@
   {
    "id": "SC_Y/915/8/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}だが何にせよ、こうして皆で楽しく{r}食う飯が一番だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}But whatever it is, a meal eaten{r}happily together like this is best.{w}{c}",
+   "tl": "But whatever it is, a meal eaten happily together like this is best."
   },
   {
    "id": "SC_Y/915/8/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}ちッ、{r}綺麗にまとめやがって・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Tch, wrappin' it all up nice and{r}neat...{w}{c}",
+   "tl": "Tch, wrappin' it all up nice and neat..."
   },
   {
    "id": "SC_Y/915/8/2",
    "jp": "【京梧】{r}ま、続きは飯食いながらって事で、{r}早く行こうぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, let's pick this up over food.{r}C'mon, let's go.{w}{c}",
+   "tl": "Well, let's pick this up over food. C'mon, let's go."
   },
   {
    "id": "SC_Y/915/8/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}さっきから{r}腹が鳴きっぱなしなんでなッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}My stomach's been growlin' this{r}whole time!{w}{c}",
+   "tl": "My stomach's been growlin' this whole time!"
   },
   {
    "id": "SC_Y/915/8/4",
@@ -182,12 +209,14 @@
   {
    "id": "SC_Y/915/9/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【京梧】{r}おう、邪魔するぜ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Kyogo】{r}Hey, comin' in—{w}{c}",
+   "tl": "Hey, comin' in—"
   },
   {
    "id": "SC_Y/915/9/1",
    "jp": "{xa30736}【蕎麦屋の親父】{r}へい、らっしゃい―――。{w}{c}",
-   "en": ""
+   "en": "{xa30736}【Soba Shop Owner】{r}Hey, welcome—{w}{c}",
+   "tl": "Hey, welcome—"
   },
   {
    "id": "SC_Y/915/9/2",

@@ -7,38 +7,45 @@
   {
    "id": "SC_I/2822/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4528}{fi}広場{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00210}{xa30014}【美里】{r}こんにちは。{w}{c}",
-   "en": "{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4528}{fi}Village Square{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00210}{xa30014}【美里】{r}こんにちは。{w}{c}",
-   "tl_cap": "Village Square"
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4528}{fi}Village Square{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00210}{xa30014}【Misato】{r}Good afternoon.{w}{c}",
+   "tl_cap": "Village Square",
+   "tl": "Good afternoon."
   },
   {
    "id": "SC_I/2822/0/1",
    "jp": "【美里】{r}みんなが元気になったら、{r}ここでも冬支度をするのよね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Once everyone is well again, we'll{r}be preparing for winter here too,{w}{c}【Misato】{r}won't we?{w}{c}",
+   "tl": "Once everyone is well again, we'll be preparing for winter here too, won't we?"
   },
   {
    "id": "SC_I/2822/0/2",
    "jp": "【美里】{r}今年の冬も寒さが{r}厳しいようだけれど、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It seems this winter will be a harsh{r}one again,{w}{c}",
+   "tl": "It seems this winter will be a harsh one again,"
   },
   {
    "id": "SC_I/2822/0/3",
    "jp": "【美里】{r}冬を暖かく過ごす方法は{r}いろいろあるわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}but there are many ways to spend the{r}winter warmly.{w}{c}",
+   "tl": "but there are many ways to spend the winter warmly."
   },
   {
    "id": "SC_I/2822/0/4",
    "jp": "【美里】{r}例えば、重ね着をしたり、{r}火鉢を置いたり、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Wearing layers, for example, or{r}setting out a brazier,{w}{c}",
+   "tl": "Wearing layers, for example, or setting out a brazier,"
   },
   {
    "id": "SC_I/2822/0/5",
    "jp": "【美里】{r}あなたたちは身体を動かす事で{r}暖まったりするでしょう？{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}and you all warm yourselves by{r}moving your bodies, don't you?{w}{c}",
+   "tl": "and you all warm yourselves by moving your bodies, don't you?"
   },
   {
    "id": "SC_I/2822/0/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00216}【美里】{r}一番暖まる方法は、{r}どれなのかしら？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00216}【Misato】{r}I wonder which way keeps you the{r}warmest?{w}{c}",
+   "tl": "I wonder which way keeps you the warmest?"
   },
   {
    "id": "SC_I/2822/0/7",
@@ -53,22 +60,26 @@
   {
    "id": "SC_I/2822/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}そうね。{r}誰にでもできる方法とすると、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}Yes. If it's something anyone can{r}do,{w}{c}",
+   "tl": "Yes. If it's something anyone can do,"
   },
   {
    "id": "SC_I/2822/2/1",
    "jp": "【美里】{r}やっぱり、{r}重ね着が一番かしら・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}then I suppose layering is best{r}after all...{w}{c}",
+   "tl": "then I suppose layering is best after all..."
   },
   {
    "id": "SC_I/2822/2/2",
    "jp": "【美里】{r}でも、あまり度がすぎると、{r}血の巡りが悪くなるのよ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But if you overdo it, your blood{r}won't flow as well.{w}{c}",
+   "tl": "But if you overdo it, your blood won't flow as well."
   },
   {
    "id": "SC_I/2822/2/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00212}【美里】{r}身体を動かす機会も減るし、{r}あなたも気をつけてね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00212}【Misato】{r}You'll move about less, too, so you{r}be careful as well.{w}{c}",
+   "tl": "You'll move about less, too, so you be careful as well."
   },
   {
    "id": "SC_I/2822/2/4",
@@ -78,22 +89,26 @@
   {
    "id": "SC_I/2822/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}暖かさではそれが一番ね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}For warmth, that's surely the best.{w}{c}",
+   "tl": "For warmth, that's surely the best."
   },
   {
    "id": "SC_I/2822/3/1",
    "jp": "【美里】{r}でも、空気が乾燥しているから{r}火の元には充分気をつけないと。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}But the air is dry, so we must take{r}great care with fire.{w}{c}",
+   "tl": "But the air is dry, so we must take great care with fire."
   },
   {
    "id": "SC_I/2822/3/2",
    "jp": "【美里】{r}一個の火鉢の消し忘れが{r}大火のもとになる事もあるし・・・、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}A single forgotten brazier can start{r}a great fire...{w}{c}",
+   "tl": "A single forgotten brazier can start a great fire..."
   },
   {
    "id": "SC_I/2822/3/3",
    "jp": "【美里】{r}気をつけなければいけないわね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}We have to be careful, don't we?{w}{c}",
+   "tl": "We have to be careful, don't we?"
   },
   {
    "id": "SC_I/2822/3/4",
@@ -109,32 +124,38 @@
   {
    "id": "SC_I/2822/4/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00214}【美里】{r}とてもあなたらしい答えで・・・、{r}なんだか嬉しいわ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00214}【Misato】{r}That's such a \"you\" answer... It{r}somehow makes me happy.{w}{c}",
+   "tl": "That's such a \"you\" answer... It somehow makes me happy."
   },
   {
    "id": "SC_I/2822/4/2",
    "jp": "【美里】{r}まるで、あなたから、元気を{r}分けてもらっているみたい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It's as if you're sharing some of{r}your energy with me.{w}{c}",
+   "tl": "It's as if you're sharing some of your energy with me."
   },
   {
    "id": "SC_I/2822/4/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}体を動かすことは{r}本当に大切よね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}Moving your body really is{r}important, isn't it?{w}{c}",
+   "tl": "Moving your body really is important, isn't it?"
   },
   {
    "id": "SC_I/2822/4/4",
    "jp": "【美里】{r}元気な子供達を見ていると{r}特にそう思うの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I think so all the more when I watch{r}the lively children.{w}{c}",
+   "tl": "I think so all the more when I watch the lively children."
   },
   {
    "id": "SC_I/2822/4/5",
    "jp": "【美里】{r}ただ、汗をかいたままで{r}体を冷やして―――、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Though I do worry a little that{r}they'll get chilled while still{w}{c}【Misato】{r}sweaty—{w}{c}",
+   "tl": "Though I do worry a little that they'll get chilled while still sweaty—"
   },
   {
    "id": "SC_I/2822/4/6",
    "jp": "【美里】{r}風邪をひいたりしないかって、{r}少し心配だけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}and catch a cold...{w}{c}",
+   "tl": "and catch a cold..."
   },
   {
    "id": "SC_I/2822/4/7",
@@ -144,37 +165,44 @@
   {
    "id": "SC_I/2822/5/0",
    "jp": "{w20}{ef01x+000y+000w+000h+000s3co3}{w40}{xa30255}{ef14x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}よう。{r}今年も沢山雪が降りそうだ。{w}{c}",
-   "en": ""
+   "en": "{w20}{ef01x+000y+000w+000h+000s3co3}{w40}{xa30255}{ef14x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}Hey. It looks like we will have{r}plenty of snow again this year.{w}{c}",
+   "tl": "Hey. It looks like we will have plenty of snow again this year."
   },
   {
    "id": "SC_I/2822/5/1",
    "jp": "【九角】{r}雪の重みで折れぬよう、{r}木々を補強せねばな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}We must brace the trees so they do{r}not snap under its weight.{w}{c}",
+   "tl": "We must brace the trees so they do not snap under its weight."
   },
   {
    "id": "SC_I/2822/5/2",
    "jp": "【九角】{r}いつもなら、もう取りかかっている{r}時期なのだが―――、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Usually we would have started on it{r}by this time—{w}{c}",
+   "tl": "Usually we would have started on it by this time—"
   },
   {
    "id": "SC_I/2822/5/3",
    "jp": "【九角】{r}今年はそうもいっておれん。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}but this year that cannot be helped.{w}{c}",
+   "tl": "but this year that cannot be helped."
   },
   {
    "id": "SC_I/2822/5/4",
    "jp": "【九角】{r}皆が健康を取り戻してから{r}かかることになるだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I expect we will get to it once{r}everyone has their health back.{w}{c}",
+   "tl": "I expect we will get to it once everyone has their health back."
   },
   {
    "id": "SC_I/2822/5/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}とはいえ、俺に植木の知識が{r}ある訳もないから、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}That said, I can hardly claim to{r}know anything of tending trees,{w}{c}",
+   "tl": "That said, I can hardly claim to know anything of tending trees,"
   },
   {
    "id": "SC_I/2822/5/6",
    "jp": "【九角】{r}手伝おうとしても{r}足手まといになるだけか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}so if I tried to help, would I only{r}be in the way?{w}{c}",
+   "tl": "so if I tried to help, would I only be in the way?"
   },
   {
    "id": "SC_I/2822/5/7",
@@ -189,27 +217,32 @@
   {
    "id": "SC_I/2822/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01715}【九角】{r}随分とはっきり{r}いってくれたものだな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01715}【Kozunu】{r}You certainly put that plainly...{w}{c}",
+   "tl": "You certainly put that plainly..."
   },
   {
    "id": "SC_I/2822/7/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}だが、確かにそれはそうだろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}But I suppose that is true enough.{w}{c}",
+   "tl": "But I suppose that is true enough."
   },
   {
    "id": "SC_I/2822/7/2",
    "jp": "【九角】{r}木々を補強するのは毎年の事。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Bracing the trees is done every{r}year.{w}{c}",
+   "tl": "Bracing the trees is done every year."
   },
   {
    "id": "SC_I/2822/7/3",
    "jp": "【九角】{r}黙っていても村の皆が{r}そつなく済ませてくれる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Even if I say nothing, the villagers{r}will see to it without a hitch.{w}{c}",
+   "tl": "Even if I say nothing, the villagers will see to it without a hitch."
   },
   {
    "id": "SC_I/2822/7/4",
    "jp": "【九角】{r}それは、そうなのだが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That is so, and yet...{w}{c}",
+   "tl": "That is so, and yet..."
   },
   {
    "id": "SC_I/2822/7/5",
@@ -225,32 +258,38 @@
   {
    "id": "SC_I/2822/8/0",
    "jp": "【九角】{r}そうか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You think so?{w}{c}",
+   "tl": "You think so?"
   },
   {
    "id": "SC_I/2822/8/1",
    "jp": "【九角】{r}できれば俺も手伝いたいという気は{r}あるのだがな、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I would like to help if I could,{w}{c}",
+   "tl": "I would like to help if I could,"
   },
   {
    "id": "SC_I/2822/8/2",
    "jp": "【九角】{r}いかんせん、だ―――。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}but, alas—{w}{c}",
+   "tl": "but, alas—"
   },
   {
    "id": "SC_I/2822/8/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}【九角】{r}毎年ただ見ているだけで{r}何やら手持ち無沙汰だった。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}【Kozunu】{r}Every year I only stood and watched,{r}and felt somewhat idle.{w}{c}",
+   "tl": "Every year I only stood and watched, and felt somewhat idle."
   },
   {
    "id": "SC_I/2822/8/4",
    "jp": "【九角】{r}要領を得ないなりに、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Clumsy as I may be,{w}{c}",
+   "tl": "Clumsy as I may be,"
   },
   {
    "id": "SC_I/2822/8/5",
    "jp": "【九角】{r}今年は思いきって名乗りを{r}あげてみるのもいいかもしれんな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}perhaps this year I should take the{r}plunge and offer myself.{w}{c}",
+   "tl": "perhaps this year I should take the plunge and offer myself."
   },
   {
    "id": "SC_I/2822/8/6",

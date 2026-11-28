@@ -7,27 +7,33 @@
   {
    "id": "SC_I/1915/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}双羅山{focw30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう。お前が{r}村に来てからもう随分経ったな。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}Mount Futara{focw30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey. It has been quite a while since{r}you came to the village.{w}{c}",
+   "tl_cap": "Mount Futara",
+   "tl": "Hey. It has been quite a while since you came to the village."
   },
   {
    "id": "SC_I/1915/0/1",
    "jp": "【九角】{r}鬼岩窟のような霊場と違って、{r}双羅山の《気配》は澄んでいる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Unlike a sacred site such as the Oni{r}Cave, the \"air\" of Mount Futara is{w}{c}【Kozunu】{r}clear.{w}{c}",
+   "tl": "Unlike a sacred site such as the Oni Cave, the \"air\" of Mount Futara is clear."
   },
   {
    "id": "SC_I/1915/0/2",
    "jp": "【九角】{r}俺はここの空気を吸うのが好きでな。{r}よく足を運ぶが・・・、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I like to breathe the air here. I{r}come here often, but...{w}{c}",
+   "tl": "I like to breathe the air here. I come here often, but..."
   },
   {
    "id": "SC_I/1915/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}お前はどうなのだ？{r}ここには何の目的で入る事が多い？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}what of you? What brings you here{r}most often?{w}{c}",
+   "tl": "what of you? What brings you here most often?"
   },
   {
    "id": "SC_I/1915/0/4",
    "jp": "【九角】{r}見まわりか、鍛錬か、{r}まさか、{l}狩猟{(}かり{)}というわけではないかな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Patrols, training... surely not{r}hunting, is it?{w}{c}",
+   "tl": "Patrols, training... surely not hunting, is it?"
   },
   {
    "id": "SC_I/1915/0/5",
@@ -42,37 +48,44 @@
   {
    "id": "SC_I/1915/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}それは助かる。{r}いくらまめにするとはいえ、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}That is a help. However diligent I{r}may be,{w}{c}",
+   "tl": "That is a help. However diligent I may be,"
   },
   {
    "id": "SC_I/1915/2/1",
    "jp": "【九角】{r}俺ひとりでは{r}目の届く範囲に限りがあるからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}there are limits to what I alone can{r}keep an eye on.{w}{c}",
+   "tl": "there are limits to what I alone can keep an eye on."
   },
   {
    "id": "SC_I/1915/2/2",
    "jp": "【九角】{r}他方からお前が手伝ってくれれば、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If you help from another side,{w}{c}",
+   "tl": "If you help from another side,"
   },
   {
    "id": "SC_I/1915/2/3",
    "jp": "【九角】{r}それだけ労も、{r}村が危機にさらされる事も減るだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}it will mean that much less toil,{r}and less danger to the village.{w}{c}",
+   "tl": "it will mean that much less toil, and less danger to the village."
   },
   {
    "id": "SC_I/1915/2/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}何、だからといって{r}気を張る事はない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Still, that is no reason to be{r}tense.{w}{c}",
+   "tl": "Still, that is no reason to be tense."
   },
   {
    "id": "SC_I/1915/2/5",
    "jp": "【九角】{r}村人や山の様子に変わったところが{r}ないかさえ気をつけていれば、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}So long as you watch for anything{r}unusual among the villagers or on{w}{c}【Kozunu】{r}the mountain,{w}{c}",
+   "tl": "So long as you watch for anything unusual among the villagers or on the mountain,"
   },
   {
    "id": "SC_I/1915/2/6",
    "jp": "【九角】{r}あとは散歩とそう変わらぬからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}it is not so different from a{r}stroll.{w}{c}",
+   "tl": "it is not so different from a stroll."
   },
   {
    "id": "SC_I/1915/2/7",
@@ -82,27 +95,32 @@
   {
    "id": "SC_I/1915/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}うむ、成る程な。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm, I see.{w}{c}",
+   "tl": "Mm, I see."
   },
   {
    "id": "SC_I/1915/3/1",
    "jp": "【九角】{r}山は特に、{r}足腰を鍛えるのに適した場所だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The mountains in particular are a{r}fine place to train the legs and{w}{c}【Kozunu】{r}hips.{w}{c}",
+   "tl": "The mountains in particular are a fine place to train the legs and hips."
   },
   {
    "id": "SC_I/1915/3/2",
    "jp": "【九角】{r}ただ歩いているだけでも{r}十分に鍛えられるだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Simply walking here should be{r}training enough.{w}{c}",
+   "tl": "Simply walking here should be training enough."
   },
   {
    "id": "SC_I/1915/3/3",
    "jp": "【九角】{r}それに、{l}齢{(}よわい{)}を重ねた樹と対峙して{r}精神を高めるのもいい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}And it is good to face trees of{r}great age and raise one's spirit.{w}{c}",
+   "tl": "And it is good to face trees of great age and raise one's spirit."
   },
   {
    "id": "SC_I/1915/3/4",
    "jp": "{xa30268}{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}俺も今度、一緒にさせてもらうかな。{w}{c}",
-   "en": ""
+   "en": "{xa30268}{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Perhaps I will join you next time.{w}{c}",
+   "tl": "Perhaps I will join you next time."
   },
   {
    "id": "SC_I/1915/3/5",
@@ -112,27 +130,32 @@
   {
    "id": "SC_I/1915/4/0",
    "jp": "{xa30261}{ef13x+000y+000w+000h+000s3ci3}{ch01702}【九角】{r}ははは、本当か？{w}{c}",
-   "en": ""
+   "en": "{xa30261}{ef13x+000y+000w+000h+000s3ci3}{ch01702}【Kozunu】{r}Ha ha ha, truly?{w}{c}",
+   "tl": "Ha ha ha, truly?"
   },
   {
    "id": "SC_I/1915/4/1",
    "jp": "【九角】{r}弓も鉄砲も持たずに、野の獣の相手とは{r}何ともお前らしい。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Taking on wild beasts without bow or{r}gun—how very like you.{w}{c}",
+   "tl": "Taking on wild beasts without bow or gun—how very like you."
   },
   {
    "id": "SC_I/1915/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}ただな、わかっているとは思うが、{r}いたずらに狩る事だけはならんぞ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}But, as I am sure you know, you must{r}never hunt needlessly.{w}{c}",
+   "tl": "But, as I am sure you know, you must never hunt needlessly."
   },
   {
    "id": "SC_I/1915/4/3",
    "jp": "【九角】{r}ほんの少しだけ{r}この自然から恵みを受けるだけで、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Accepting only a small share of{r}nature's blessings{w}{c}",
+   "tl": "Accepting only a small share of nature's blessings"
   },
   {
    "id": "SC_I/1915/4/4",
    "jp": "【九角】{r}鬼哭村は{r}十分に潤うのだからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}is more than enough for Kikoku{r}Village to prosper.{w}{c}",
+   "tl": "is more than enough for Kikoku Village to prosper."
   },
   {
    "id": "SC_I/1915/4/5",

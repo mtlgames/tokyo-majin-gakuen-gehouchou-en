@@ -7,48 +7,57 @@
   {
    "id": "SC_I/1711/0/0",
    "jp": "{sbr0}{se004}{sbr2}{se003}{sbr3}{se203}{fy}{w30}{sbi0}{bk3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}内藤新宿{focw30}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや？あんたも{l}新宿{(}こっち{)}に{r}来てたんだね。{w}{c}",
-   "en": "{sbr0}{se004}{sbr2}{se003}{sbr3}{se203}{fy}{w30}{sbi0}{bk3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw30}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや？あんたも{l}新宿{(}こっち{)}に{r}来てたんだね。{w}{c}",
-   "tl_cap": "Naito-Shinjuku"
+   "en": "{sbr0}{se004}{sbr2}{se003}{sbr3}{se203}{fy}{w30}{sbi0}{bk3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw30}{mi3}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Oh? So you came out here to Shinjuku{r}too?{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Oh? So you came out here to Shinjuku too?"
   },
   {
    "id": "SC_I/1711/0/1",
    "jp": "【桔梗】{r}あたしは天戒様の{r}お使いで、ちょっとね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I'm runnin' a little errand for{r}Tenkai-sama.{w}{c}",
+   "tl": "I'm runnin' a little errand for Tenkai-sama."
   },
   {
    "id": "SC_I/1711/0/2",
    "jp": "【桔梗】{r}でももう、仕事は終わり。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But the job's done now.{w}{c}",
+   "tl": "But the job's done now."
   },
   {
    "id": "SC_I/1711/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}それでぶらぶらと{r}歩いて、ふふッ―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}So I'm just strollin' about, heh—{w}{c}",
+   "tl": "So I'm just strollin' about, heh—"
   },
   {
    "id": "SC_I/1711/0/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}天戒様への{r}おみやげでもと思ってね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}thinkin' I might find a little gift{r}for Tenkai-sama.{w}{c}",
+   "tl": "thinkin' I might find a little gift for Tenkai-sama."
   },
   {
    "id": "SC_I/1711/0/5",
    "jp": "【桔梗】{r}ここだけの話、天戒様ったら{r}甘いものに目がなくってねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Just between us, Tenkai-sama's got a{r}real weakness for sweets.{w}{c}",
+   "tl": "Just between us, Tenkai-sama's got a real weakness for sweets."
   },
   {
    "id": "SC_I/1711/0/6",
    "jp": "【桔梗】{r}あそこの露店で{r}売ってる{l}飴細工{(}あめざいく{)}―――{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That candy sculpture they sell at{r}the stall over there—{w}{c}",
+   "tl": "That candy sculpture they sell at the stall over there—"
   },
   {
    "id": "SC_I/1711/0/7",
    "jp": "【桔梗】{r}ほら、飴を使っていろいろな{r}形をつくってる―――アレさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}see, where they shape candy into all{r}sorts of forms—that thing.{w}{c}",
+   "tl": "see, where they shape candy into all sorts of forms—that thing."
   },
   {
    "id": "SC_I/1711/0/8",
    "jp": "【桔梗】{r}あれにしようとは思ってんだけどさ、{r}どの形がいいかねえ？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I'm thinkin' I'll get one of those,{r}but which shape would be best, I{w}{c}【Kikyo】{r}wonder?{w}{c}",
+   "tl": "I'm thinkin' I'll get one of those, but which shape would be best, I wonder?"
   },
   {
    "id": "SC_I/1711/0/9",
@@ -58,17 +67,20 @@
   {
    "id": "SC_I/1711/1/0",
    "jp": "【桔梗】{r}確かに、優美な鶴は天戒様に{r}お似合いかも知れないねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}True, a graceful crane might suit{r}Tenkai-sama.{w}{c}",
+   "tl": "True, a graceful crane might suit Tenkai-sama."
   },
   {
    "id": "SC_I/1711/1/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}あんた、なかなかいい{r}見立てが出来るじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}My, you've got a pretty good eye for{r}these things.{w}{c}",
+   "tl": "My, you've got a pretty good eye for these things."
   },
   {
    "id": "SC_I/1711/1/2",
    "jp": "【桔梗】{r}見直したよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I'm impressed.{w}{c}",
+   "tl": "I'm impressed."
   },
   {
    "id": "SC_I/1711/1/3",
@@ -78,7 +90,8 @@
   {
    "id": "SC_I/1711/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}亀―――ねえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}A turtle—hmm.{w}{c}",
+   "tl": "A turtle—hmm."
   },
   {
    "id": "SC_I/1711/2/1",
@@ -89,17 +102,20 @@
   {
    "id": "SC_I/1711/2/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}まァ、縁起物だからねえ、{r}―――亀は万年って。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well, it's a lucky charm, sure—\"a{r}turtle lives ten thousand years,\"{w}{c}【Kikyo】{r}they say.{w}{c}",
+   "tl": "Well, it's a lucky charm, sure—\"a turtle lives ten thousand years,\" they say."
   },
   {
    "id": "SC_I/1711/2/3",
    "jp": "【桔梗】{r}でもさ、ちょいと鈍くさくはないかい？{r}優雅さってもんがないしねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But ain't it a bit of a dullard?{r}It's got no elegance to it at all.{w}{c}",
+   "tl": "But ain't it a bit of a dullard? It's got no elegance to it at all."
   },
   {
    "id": "SC_I/1711/2/4",
    "jp": "【桔梗】{r}天戒様にはやっぱり似合わないと{r}あたしは思うよ？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I really don't think it suits{r}Tenkai-sama, y'know?{w}{c}",
+   "tl": "I really don't think it suits Tenkai-sama, y'know?"
   },
   {
    "id": "SC_I/1711/2/5",
@@ -109,7 +125,8 @@
   {
    "id": "SC_I/1711/3/0",
    "jp": "【桔梗】{r}鬼？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}An oni?{w}{c}",
+   "tl": "An oni?"
   },
   {
    "id": "SC_I/1711/3/1",
@@ -120,7 +137,8 @@
   {
    "id": "SC_I/1711/3/2",
    "jp": "【桔梗】{r}随分と、短絡的だねえ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's awful short-sighted of you...{w}{c}",
+   "tl": "That's awful short-sighted of you..."
   },
   {
    "id": "SC_I/1711/3/3",
@@ -130,27 +148,32 @@
   {
    "id": "SC_I/1711/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}{xa30303}【風祭】{r}そんな事よりよ、{r}買い物が終わったなら―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}{xa30303}【Kazamatsuri】{r}Never mind that—if you're done{r}shoppin',{w}{c}",
+   "tl": "Never mind that—if you're done shoppin',"
   },
   {
    "id": "SC_I/1711/4/1",
    "jp": "【風祭】{r}{l}両国{(}りょうごく{)}行こうぜ、両国ッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}let's go to Ryogoku! Ryogoku!!{w}{c}",
+   "tl": "let's go to Ryogoku! Ryogoku!!"
   },
   {
    "id": "SC_I/1711/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}俺の聞いたとこによると、どうやら{r}{l}河童{(}かっぱ{)}が見せ物になってるらしいんだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}From what I hear, they got a kappa{r}on show there.{w}{c}",
+   "tl": "From what I hear, they got a kappa on show there."
   },
   {
    "id": "SC_I/1711/4/3",
    "jp": "【風祭】{r}本物だとすると、{r}こいつはすげえぜ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}If it's the real thing, that's gonna{r}be awesome!!{w}{c}",
+   "tl": "If it's the real thing, that's gonna be awesome!!"
   },
   {
    "id": "SC_I/1711/4/4",
    "jp": "【風祭】{r}な、行こうぜ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}C'mon, let's go!{w}{c}",
+   "tl": "C'mon, let's go!"
   },
   {
    "id": "SC_I/1711/4/5",
@@ -160,12 +183,14 @@
   {
    "id": "SC_I/1711/5/0",
    "jp": "【風祭】{r}ま、一緒に行くってんなら{r}連れてってやらねェ事もねェ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Well, if ya wanna come along, I{r}guess I could maybe take ya.{w}{c}",
+   "tl": "Well, if ya wanna come along, I guess I could maybe take ya."
   },
   {
    "id": "SC_I/1711/5/1",
    "jp": "【風祭】{r}行くぞッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Let's go!!{w}{c}",
+   "tl": "Let's go!!"
   },
   {
    "id": "SC_I/1711/5/2",
@@ -175,17 +200,20 @@
   {
    "id": "SC_I/1711/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}{xa30309}【風祭】{r}ふん、誰がお前を誘ったよ！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}{xa30309}【Kazamatsuri】{r}Hmph, who said I was invitin' you?!{w}{c}",
+   "tl": "Hmph, who said I was invitin' you?!"
   },
   {
    "id": "SC_I/1711/6/1",
    "jp": "【風祭】{r}どうしても行きてェってんなら、{r}お前ひとりで行けよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}If ya want to go that bad, go by{r}yourself.{w}{c}",
+   "tl": "If ya want to go that bad, go by yourself."
   },
   {
    "id": "SC_I/1711/6/2",
    "jp": "【風祭】{r}俺の後でなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}After me, that is!{w}{c}",
+   "tl": "After me, that is!"
   },
   {
    "id": "SC_I/1711/6/3",
@@ -195,27 +223,32 @@
   {
    "id": "SC_I/1711/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}{xa30309}【風祭】{r}へ～ッ、そいつはすげえや。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02002}{xa30309}【Kazamatsuri】{r}Whoa, that's awesome.{w}{c}",
+   "tl": "Whoa, that's awesome."
   },
   {
    "id": "SC_I/1711/7/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}だがなッ！！{r}勘違いすんなよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}But hey!! Don't get the wrong idea!{w}{c}",
+   "tl": "But hey!! Don't get the wrong idea!"
   },
   {
    "id": "SC_I/1711/7/2",
    "jp": "【風祭】{r}俺はお前を誘っちゃいねェからな。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I sure as hell ain't invitin' you.{w}{c}",
+   "tl": "I sure as hell ain't invitin' you."
   },
   {
    "id": "SC_I/1711/7/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}どうしても行きてェってんなら、{r}お前ひとりで行けよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}If ya want to go that bad, go by{r}yourself.{w}{c}",
+   "tl": "If ya want to go that bad, go by yourself."
   },
   {
    "id": "SC_I/1711/7/4",
    "jp": "【風祭】{r}俺の後でなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}After me, that is!{w}{c}",
+   "tl": "After me, that is!"
   },
   {
    "id": "SC_I/1711/7/5",

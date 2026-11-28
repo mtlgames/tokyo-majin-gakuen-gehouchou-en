@@ -7,18 +7,21 @@
   {
    "id": "SC_Y/1224/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}長屋前{focw30}{mi0}{mu09}【犬神】{r}お前は・・・。{w}{c}",
-   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu09}【犬神】{r}お前は・・・。{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4261}{fi}Outside the Row House{focw30}{mi0}{mu09}【Inugami】{r}You...{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "You..."
   },
   {
    "id": "SC_Y/1224/0/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03300}{xa30510}【犬神】{r}龍泉寺の餓鬼が、{r}こんなところで何をしている？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03300}{xa30510}【Inugami】{r}What is a Ryusenji Temple brat doing{r}in a place like this?{w}{c}",
+   "tl": "What is a Ryusenji Temple brat doing in a place like this?"
   },
   {
    "id": "SC_Y/1224/0/2",
    "jp": "【犬神】{r}俺には何もしてやれん。{r}とっとと寺へ戻れ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}There is nothing I can do for you.{r}Get back to the temple.{w}{c}",
+   "tl": "There is nothing I can do for you. Get back to the temple."
   },
   {
    "id": "SC_Y/1224/0/3",
@@ -28,17 +31,20 @@
   {
    "id": "SC_Y/1224/1/0",
    "jp": "【犬神】{r}・・・それでいい。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}...Good.{w}{c}",
+   "tl": "...Good."
   },
   {
    "id": "SC_Y/1224/1/1",
    "jp": "【犬神】{r}人は人の中で{r}その答えを出せば良い。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}People should find their answers{r}among people.{w}{c}",
+   "tl": "People should find their answers among people."
   },
   {
    "id": "SC_Y/1224/1/2",
    "jp": "【犬神】{r}俺には・・・関わりのない事だ。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}It has... nothing to do with me.{w}{c}",
+   "tl": "It has... nothing to do with me."
   },
   {
    "id": "SC_Y/1224/1/3",
@@ -54,17 +60,20 @@
   {
    "id": "SC_Y/1224/2/1",
    "jp": "【犬神】{r}いっただろう。{r}俺には何もできん。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}I told you. There is nothing I can{r}do.{w}{c}",
+   "tl": "I told you. There is nothing I can do."
   },
   {
    "id": "SC_Y/1224/2/2",
    "jp": "【犬神】{r}人は人の中で、{r}その答えを出せば良い。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}People should find their answers{r}among people.{w}{c}",
+   "tl": "People should find their answers among people."
   },
   {
    "id": "SC_Y/1224/2/3",
    "jp": "【犬神】{r}俺にできる事があるとすれば、{r}それは―――、{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}If there is anything I can do, it{r}is—{w}{c}",
+   "tl": "If there is anything I can do, it is—"
   },
   {
    "id": "SC_Y/1224/2/4",
@@ -75,17 +84,20 @@
   {
    "id": "SC_Y/1224/2/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03302}【犬神】{r}もっとも、あの女は{r}余計な世話だというだろうがな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03302}【Inugami】{r}Though that woman would surely call{r}it meddling.{w}{c}",
+   "tl": "Though that woman would surely call it meddling."
   },
   {
    "id": "SC_Y/1224/2/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}さあ、もう帰れ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Now, go home.{w}{c}",
+   "tl": "Now, go home."
   },
   {
    "id": "SC_Y/1224/2/7",
    "jp": "【犬神】{r}お前の顔を見ていると、{r}余計な言葉ばかりが出てくる。{w}{c}",
-   "en": ""
+   "en": "【Inugami】{r}Looking at your face only makes me{r}say more than I should.{w}{c}",
+   "tl": "Looking at your face only makes me say more than I should."
   },
   {
    "id": "SC_Y/1224/2/8",
@@ -95,7 +107,8 @@
   {
    "id": "SC_Y/1224/3/0",
    "jp": "{xa30511}【犬神】{r}・・・じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30511}【Inugami】{r}...So long.{w}{c}",
+   "tl": "...So long."
   },
   {
    "id": "SC_Y/1224/3/1",

@@ -7,18 +7,21 @@
   {
    "id": "SC_Y/818/0/0",
    "jp": "{sbr3}{se202}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{focw60}{sbo3}{bk3}{w10}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}お前も一服か？{w}{c}",
-   "en": "{sbr3}{se202}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw60}{sbo3}{bk3}{w10}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}お前も一服か？{w}{c}",
-   "tl_cap": "Teahouse"
+   "en": "{sbr3}{se202}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw60}{sbo3}{bk3}{w10}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Yo. You takin' a break too?{w}{c}",
+   "tl_cap": "Teahouse",
+   "tl": "Yo. You takin' a break too?"
   },
   {
    "id": "SC_Y/818/0/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}ここんとこ、{r}めっきり暑くなってきやがったな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}It's gotten damn hot lately, huh.{w}{c}",
+   "tl": "It's gotten damn hot lately, huh."
   },
   {
    "id": "SC_Y/818/0/2",
    "jp": "【京梧】{r}なあ。{r}お前、夏に飲むならどっちだ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Say. In summer, which d'ya drink?{w}{c}",
+   "tl": "Say. In summer, which d'ya drink?"
   },
   {
    "id": "SC_Y/818/0/3",
@@ -28,17 +31,20 @@
   {
    "id": "SC_Y/818/1/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}はははッ、{r}やっぱりそうだろッ？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Ha ha! Knew you'd say that.{w}{c}",
+   "tl": "Ha ha! Knew you'd say that."
   },
   {
    "id": "SC_Y/818/1/1",
    "jp": "【京梧】{r}暑い中で熱いのをきゅーっと{l}飲{(}や{)}んのも{r}いいもんだからな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Knockin' back somethin' hot in the{r}heat ain't half bad, y'know.{w}{c}",
+   "tl": "Knockin' back somethin' hot in the heat ain't half bad, y'know."
   },
   {
    "id": "SC_Y/818/1/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}それに、喉が乾いてる時は{r}熱いもんの方が乾きも収まるしな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Plus, when you're parched, a hot{r}drink settles your thirst better.{w}{c}",
+   "tl": "Plus, when you're parched, a hot drink settles your thirst better."
   },
   {
    "id": "SC_Y/818/1/3",
@@ -48,12 +54,14 @@
   {
    "id": "SC_Y/818/2/0",
    "jp": "【京梧】{r}確かに、{r}夏といやあ、それだが・・・、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Sure, summer means that, but...{w}{c}",
+   "tl": "Sure, summer means that, but..."
   },
   {
    "id": "SC_Y/818/2/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}冷たいもんはついつい{r}飲みすぎちまって良くねェんだよな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}with cold stuff ya end up drinkin'{r}way too much. That ain't good.{w}{c}",
+   "tl": "with cold stuff ya end up drinkin' way too much. That ain't good."
   },
   {
    "id": "SC_Y/818/2/2",
@@ -63,17 +71,20 @@
   {
    "id": "SC_Y/818/3/0",
    "jp": "【京梧】{r}はっきりしねェ奴だな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Make up your mind, will ya...{w}{c}",
+   "tl": "Make up your mind, will ya..."
   },
   {
    "id": "SC_Y/818/3/1",
    "jp": "【京梧】{r}けど、そん時の気分にもよるか。{r}剣振って汗かいた後なら、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Still, I guess it depends on the{r}mood. After swingin' a sword and{w}{c}【Kyogo】{r}workin' up a sweat,{w}{c}",
+   "tl": "Still, I guess it depends on the mood. After swingin' a sword and workin' up a sweat,"
   },
   {
    "id": "SC_Y/818/3/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}冷たい井戸水ってのも{r}案外、捨てがたいしなッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}cold well water's pretty hard to{r}beat, too.{w}{c}",
+   "tl": "cold well water's pretty hard to beat, too."
   },
   {
    "id": "SC_Y/818/3/3",
@@ -83,17 +94,20 @@
   {
    "id": "SC_Y/818/4/0",
    "jp": "【京梧】{r}ま、そうはいっても、{r}甘味あっての茶屋ってもんだぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Anyway, a teahouse ain't a teahouse{r}without sweets.{w}{c}",
+   "tl": "Anyway, a teahouse ain't a teahouse without sweets."
   },
   {
    "id": "SC_Y/818/4/1",
    "jp": "【京梧】{r}何か適当に注文しな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Order whatever ya like.{w}{c}",
+   "tl": "Order whatever ya like."
   },
   {
    "id": "SC_Y/818/4/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【京梧】{r}おーい、{r}こっち、頼むぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Kyogo】{r}Hey! Over here, please!{w}{c}",
+   "tl": "Hey! Over here, please!"
   },
   {
    "id": "SC_Y/818/4/3",
@@ -103,7 +117,8 @@
   {
    "id": "SC_Y/818/5/0",
    "jp": "【茶屋の娘】{r}あい、{r}ただいまあ～。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Girl】{r}Yes'm, comin' right up!{w}{c}",
+   "tl": "Yes'm, comin' right up!"
   },
   {
    "id": "SC_Y/818/5/1",
@@ -113,12 +128,14 @@
   {
    "id": "SC_Y/818/6/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}{xa30121}【花音】{r}よぐ来たの～。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}{xa30121}【Kanon】{r}Welcome, welcome~{w}{c}",
+   "tl": "Welcome, welcome~"
   },
   {
    "id": "SC_Y/818/6/1",
    "jp": "【花音】{r}んで、{r}何にすんだが？{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}So, whatcha havin'?{w}{c}",
+   "tl": "So, whatcha havin'?"
   },
   {
    "id": "SC_Y/818/6/2",
@@ -128,12 +145,14 @@
   {
    "id": "SC_Y/818/7/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}あははッ、{r}やっぱしそう来たか～。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Ah ha ha! Knew ya'd pick that~{w}{c}",
+   "tl": "Ah ha ha! Knew ya'd pick that~"
   },
   {
    "id": "SC_Y/818/7/1",
    "jp": "【花音】{r}ここの団子は格別だ～。{r}楽しみにしてくんな～。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}The dumplin's here are somethin'{r}special~ Ya just wait an' see~{w}{c}",
+   "tl": "The dumplin's here are somethin' special~ Ya just wait an' see~"
   },
   {
    "id": "SC_Y/818/7/2",
@@ -143,12 +162,14 @@
   {
    "id": "SC_Y/818/8/0",
    "jp": "【花音】{r}あい～。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Comin' right up~{w}{c}",
+   "tl": "Comin' right up~"
   },
   {
    "id": "SC_Y/818/8/1",
    "jp": "【花音】{r}だども、饅頭より団子の方が{r}お勧めなんだっけがなあ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}But I'd say the dumplin's are{r}better'n the buns, y'know.{w}{c}",
+   "tl": "But I'd say the dumplin's are better'n the buns, y'know."
   },
   {
    "id": "SC_Y/818/8/2",
@@ -164,12 +185,14 @@
   {
    "id": "SC_Y/818/9/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}なんだ～、{r}茶だけでええのがい？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}What~ Just tea fer ya?{w}{c}",
+   "tl": "What~ Just tea fer ya?"
   },
   {
    "id": "SC_Y/818/9/1",
    "jp": "【花音】{r}せっかく美味い団子も{r}あるんだっけが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}An' we got such tasty dumplin's,{r}too...{w}{c}",
+   "tl": "An' we got such tasty dumplin's, too..."
   },
   {
    "id": "SC_Y/818/9/2",
@@ -179,12 +202,14 @@
   {
    "id": "SC_Y/818/10/0",
    "jp": "【花音】{r}んだば、{r}ちょっくら待っててくなんせ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Well then, ya just wait a spell.{w}{c}",
+   "tl": "Well then, ya just wait a spell."
   },
   {
    "id": "SC_Y/818/10/1",
    "jp": "{xa30124}【花音】{r}{l}あるがっと{(}ありがとう{)}～。{w}{c}",
-   "en": ""
+   "en": "{xa30124}【Kanon】{r}Thankee kindly~{w}{c}",
+   "tl": "Thankee kindly~"
   },
   {
    "id": "SC_Y/818/10/2",

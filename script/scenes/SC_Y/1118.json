@@ -7,8 +7,9 @@
   {
    "id": "SC_Y/1118/0/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se003}{sbr3}{se001}{fy}{sbi0}{bk0}{w60}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{foc}{sbi0}{bk1}{w60}{sbi0}{bk3}{w50}{sbo0}{bk3}{w30}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00802}{xa30121}【花音】{r}よぐ来たの～。{r}あったかいお{l}汁粉{(}しるこ{)}はどうだ～？{w}{c}",
-   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se003}{sbr3}{se001}{fy}{sbi0}{bk0}{w60}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{foc}{sbi0}{bk1}{w60}{sbi0}{bk3}{w50}{sbo0}{bk3}{w30}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00802}{xa30121}【花音】{r}よぐ来たの～。{r}あったかいお{l}汁粉{(}しるこ{)}はどうだ～？{w}{c}",
-   "tl_cap": "Teahouse"
+   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se003}{sbr3}{se001}{fy}{sbi0}{bk0}{w60}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{foc}{sbi0}{bk1}{w60}{sbi0}{bk3}{w50}{sbo0}{bk3}{w30}{mi0}{mu11}{ef16x+000y+000w+000h+000s3ci3}{ch00802}{xa30121}【Kanon】{r}Welcome, welcome! How 'bout some{r}warm oshiruko?{w}{c}",
+   "tl_cap": "Teahouse",
+   "tl": "Welcome, welcome! How 'bout some warm oshiruko?"
   },
   {
    "id": "SC_Y/1118/0/1",
@@ -23,32 +24,38 @@
   {
    "id": "SC_Y/1118/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}はいなあ。{r}ちょっくら待っててくなんせ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Comin' right up. Just wait a bit.{w}{c}",
+   "tl": "Comin' right up. Just wait a bit."
   },
   {
    "id": "SC_Y/1118/2/1",
    "jp": "【花音】{r}すーぐ、できっからなあ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}It'll be ready in a jiffy.{w}{c}",
+   "tl": "It'll be ready in a jiffy."
   },
   {
    "id": "SC_Y/1118/2/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk2}{w60}{sbo0}{bk2}{w70}{sbi0}{bk3}{w50}{sbo0}{bk3}{w30}{ef16x+000y+000w+000h+000s3ci3}{ch00804}【花音】{r}は～い、おまちどお。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk2}{w60}{sbo0}{bk2}{w70}{sbi0}{bk3}{w50}{sbo0}{bk3}{w30}{ef16x+000y+000w+000h+000s3ci3}{ch00804}【Kanon】{r}Here ya go, sorry for the wait.{w}{c}",
+   "tl": "Here ya go, sorry for the wait."
   },
   {
    "id": "SC_Y/1118/2/3",
    "jp": "【花音】{r}おめさんのには特別にお{l}餅{(}もち{)}を{r}たんと盛ってきただよ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}I piled on extra rice cakes just fer{r}you, mister.{w}{c}",
+   "tl": "I piled on extra rice cakes just fer you, mister."
   },
   {
    "id": "SC_Y/1118/2/4",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}他のお客さんには内緒だど。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Don't tell the other customers, now.{w}{c}",
+   "tl": "Don't tell the other customers, now."
   },
   {
    "id": "SC_Y/1118/2/5",
    "jp": "{xa30125}【花音】{r}あはははッ。{w}{c}",
-   "en": ""
+   "en": "{xa30125}【Kanon】{r}Ah ha ha ha!{w}{c}",
+   "tl": "Ah ha ha ha!"
   },
   {
    "id": "SC_Y/1118/2/6",
@@ -58,12 +65,14 @@
   {
    "id": "SC_Y/1118/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}あんれ～？おめさん、{r}甘いもの苦手だっただか？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Oh my? Mister, don't ya like sweet{r}things?{w}{c}",
+   "tl": "Oh my? Mister, don't ya like sweet things?"
   },
   {
    "id": "SC_Y/1118/3/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}そんだば―――。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}Well then—{w}{c}",
+   "tl": "Well then—"
   },
   {
    "id": "SC_Y/1118/3/2",
@@ -74,12 +83,14 @@
   {
    "id": "SC_Y/1118/3/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00803}【花音】{r}甘くねえお茶{l}請{(}う{)}けなんて、{r}この茶屋にはねえだよ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00803}【Kanon】{r}We ain't got no snacks that ain't{r}sweet in this teahouse...{w}{c}",
+   "tl": "We ain't got no snacks that ain't sweet in this teahouse..."
   },
   {
    "id": "SC_Y/1118/3/4",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}お茶だけで堪忍してくれろ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}Please make do with just tea.{w}{c}",
+   "tl": "Please make do with just tea."
   },
   {
    "id": "SC_Y/1118/3/5",

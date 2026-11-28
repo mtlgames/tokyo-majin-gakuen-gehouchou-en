@@ -7,22 +7,27 @@
   {
    "id": "SC_I/2723/0/0",
    "jp": "{sbr0}{se045}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5271}{fi}見張り櫓{foc}{sbi0}{bk0}{w30}{sbi0}{bk0}{w30}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30429}【火邑】{r}よう、ちっと聞いてくれよ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se045}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5271}{fi}Watchtower{foc}{sbi0}{bk0}{w30}{sbi0}{bk0}{w30}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30429}【Homura】{r}Hey, hear me out a sec.{w}{c}",
+   "tl_cap": "Watchtower",
+   "tl": "Hey, hear me out a sec."
   },
   {
    "id": "SC_I/2723/0/1",
    "jp": "【火邑】{r}何かよう、このところ、{r}物忘れがひどくてよ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Lately, I dunno, I've been real{r}forgetful.{w}{c}",
+   "tl": "Lately, I dunno, I've been real forgetful."
   },
   {
    "id": "SC_I/2723/0/2",
    "jp": "【火邑】{r}色んな事をすぐに{r}忘れちまうんだ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}I forget all kinds of stuff right{r}away.{w}{c}",
+   "tl": "I forget all kinds of stuff right away."
   },
   {
    "id": "SC_I/2723/0/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}お前は何でも{r}よく覚えている方か？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Are you the type who remembers stuff{r}good?{w}{c}",
+   "tl": "Are you the type who remembers stuff good?"
   },
   {
    "id": "SC_I/2723/0/4",
@@ -32,17 +37,20 @@
   {
    "id": "SC_I/2723/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}そうか・・・。{r}そりゃ{l}羨{(}うらや{)}ましいぜ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Is that so... Man, I envy ya.{w}{c}",
+   "tl": "Is that so... Man, I envy ya."
   },
   {
    "id": "SC_I/2723/1/1",
    "jp": "【火邑】{r}はァ～、なんか最近{r}不安でしょうがねェんだよなァ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Haah, lately I just can't stop{r}worryin'.{w}{c}",
+   "tl": "Haah, lately I just can't stop worryin'."
   },
   {
    "id": "SC_I/2723/1/2",
    "jp": "【火邑】{r}そのうちてめェの名前まで{r}忘れちまうんじゃねェかってよう。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Like maybe one of these days I'll{r}forget my own damn name.{w}{c}",
+   "tl": "Like maybe one of these days I'll forget my own damn name."
   },
   {
    "id": "SC_I/2723/1/3",
@@ -52,17 +60,20 @@
   {
    "id": "SC_I/2723/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}そうか、お前もか！！{r}いや～、それならよかった・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Oh yeah, you too!? Man, that's a{r}relief...{w}{c}",
+   "tl": "Oh yeah, you too!? Man, that's a relief..."
   },
   {
    "id": "SC_I/2723/2/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}―――って、{r}全然よくねェよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}—wait, that ain't a relief at all.{w}{c}",
+   "tl": "—wait, that ain't a relief at all."
   },
   {
    "id": "SC_I/2723/2/2",
    "jp": "【火邑】{r}おい、俺様の名前まで{r}忘れるんじゃねェぞ！？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Hey, don't you go forgettin' my name{r}too, ya hear!?{w}{c}",
+   "tl": "Hey, don't you go forgettin' my name too, ya hear!?"
   },
   {
    "id": "SC_I/2723/2/3",
@@ -72,22 +83,26 @@
   {
    "id": "SC_I/2723/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_I/2723/3/1",
    "jp": "【火邑】{r}そりゃあお前、注意力が{r}ねェだけなんじゃねェのか？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Ain't that just 'cause you don't pay{r}attention?{w}{c}",
+   "tl": "Ain't that just 'cause you don't pay attention?"
   },
   {
    "id": "SC_I/2723/3/2",
    "jp": "【火邑】{r}そうじゃなかったら、人の話を{r}ちゃんと聞いてねェとか・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Or else, you ain't really listenin'{r}when folks talk...{w}{c}",
+   "tl": "Or else, you ain't really listenin' when folks talk..."
   },
   {
    "id": "SC_I/2723/3/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}とんでもねェ、{r}おっちょこちょいだとか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Or you're just a total scatterbrain.{w}{c}",
+   "tl": "Or you're just a total scatterbrain."
   },
   {
    "id": "SC_I/2723/3/4",
@@ -98,12 +113,14 @@
   {
    "id": "SC_I/2723/3/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02801}【火邑】{r}お、俺様も実はそうなのか！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02801}【Homura】{r}W-Wait, is that me too!?{w}{c}",
+   "tl": "W-Wait, is that me too!?"
   },
   {
    "id": "SC_I/2723/3/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}うう～ん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}Hmmmm...{w}{c}",
+   "tl": "Hmmmm..."
   },
   {
    "id": "SC_I/2723/3/7",
@@ -113,22 +130,26 @@
   {
    "id": "SC_I/2723/4/0",
    "jp": "【火邑】{r}とにかくよォ、今も一つ、{r}思い出せなくて困ってたんだよ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Anyway, there's somethin' I can't{r}remember right now, and it's buggin'{w}{c}【Homura】{r}me.{w}{c}",
+   "tl": "Anyway, there's somethin' I can't remember right now, and it's buggin' me."
   },
   {
    "id": "SC_I/2723/4/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【火邑】{r}ほら、{r}向こうに飛んでる{l}鴉{(}からす{)}―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Homura】{r}Look, that crow flyin' over there—{w}{c}",
+   "tl": "Look, that crow flyin' over there—"
   },
   {
    "id": "SC_I/2723/4/2",
    "jp": "{sbi0}{bk0}{w30}【火邑】{r}あれが何て鳥だったか、{r}思い出せねェんだよなァ・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w30}【Homura】{r}I just can't remember what kinda{r}bird that is...{w}{c}",
+   "tl": "I just can't remember what kinda bird that is..."
   },
   {
    "id": "SC_I/2723/4/3",
    "jp": "【火邑】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_I/2723/4/4",

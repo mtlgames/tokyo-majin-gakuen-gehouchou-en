@@ -7,7 +7,8 @@
   {
    "id": "SC_Y/916/0/0",
    "jp": "{sbr1}{se014}{sbr2}{se019}{sbr3}{se107}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}道場{focw30}{_}",
-   "en": ""
+   "en": "{sbr1}{se014}{sbr2}{se019}{sbr3}{se107}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}Dojo{focw30}{_}",
+   "tl_cap": "Dojo"
   },
   {
    "id": "SC_Y/916/1/0",
@@ -23,32 +24,38 @@
   {
    "id": "SC_Y/916/2/1",
    "jp": "【涼浬】{r}こんなものですか・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Is this the best I can do...{w}{c}",
+   "tl": "Is this the best I can do..."
   },
   {
    "id": "SC_Y/916/2/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}ひえええ・・・、{r}全部ド真中・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Yikes... Every single one dead{r}center...{w}{c}",
+   "tl": "Yikes... Every single one dead center..."
   },
   {
    "id": "SC_Y/916/2/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}所詮{l}苦無{(}くない{)}は腕力に頼るもの。{r}射程の長さでは到底弓にかないません。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}Kunai rely on arm strength, after{r}all. In range, they can never match{w}{c}【Suzuri】{r}a bow.{w}{c}",
+   "tl": "Kunai rely on arm strength, after all. In range, they can never match a bow."
   },
   {
    "id": "SC_Y/916/2/4",
    "jp": "【涼浬】{r}それに、今では鉄砲などという厄介な{r}武器も出ていますし―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Besides, these days there are{r}troublesome weapons called guns as{w}{c}【Suzuri】{r}well—{w}{c}",
+   "tl": "Besides, these days there are troublesome weapons called guns as well—"
   },
   {
    "id": "SC_Y/916/2/5",
    "jp": "【小鈴】{r}それ、{l}慰{(}なぐさ{)}めになってないよ、{r}涼浬サン・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}That's not exactly comforting,{r}Suzuri-san...{w}{c}",
+   "tl": "That's not exactly comforting, Suzuri-san..."
   },
   {
    "id": "SC_Y/916/2/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}そ、そうですか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}I-Is that so...{w}{c}",
+   "tl": "I-Is that so..."
   },
   {
    "id": "SC_Y/916/2/7",
@@ -65,17 +72,20 @@
   {
    "id": "SC_Y/916/2/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}{xa30060}【涼浬】{r}どうも・・・。{r}見ていたんですか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}{xa30060}【Suzuri】{r}Hello... You were watching?{w}{c}",
+   "tl": "Hello... You were watching?"
   },
   {
    "id": "SC_Y/916/2/10",
    "jp": "【涼浬】{r}私は届け物の途中なので{r}そろそろ行かねばなりませんが、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I am in the middle of a delivery and{r}must be going soon, but{w}{c}",
+   "tl": "I am in the middle of a delivery and must be going soon, but"
   },
   {
    "id": "SC_Y/916/2/11",
    "jp": "【涼浬】{r}あなたも私との{r}勝負をお望みですか？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}do you wish to have a contest with{r}me as well?{w}{c}",
+   "tl": "do you wish to have a contest with me as well?"
   },
   {
    "id": "SC_Y/916/2/12",
@@ -96,7 +106,8 @@
   {
    "id": "SC_Y/916/4/1",
    "jp": "{xa30062}【涼浬】{r}それでは、私はこれで失礼します。{w}{c}",
-   "en": ""
+   "en": "{xa30062}【Suzuri】{r}Well then, I shall take my leave.{w}{c}",
+   "tl": "Well then, I shall take my leave."
   },
   {
    "id": "SC_Y/916/4/2",
@@ -106,32 +117,38 @@
   {
    "id": "SC_Y/916/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00502}{xa30065}【涼浬】{r}ふふ、あなたらしい答えですね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00502}{xa30065}【Suzuri】{r}Heh. That is an answer just like{r}you.{w}{c}",
+   "tl": "Heh. That is an answer just like you."
   },
   {
    "id": "SC_Y/916/5/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}ですが、{r}私は届けものの途中ですし、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}However, I am in the middle of a{r}delivery,{w}{c}",
+   "tl": "However, I am in the middle of a delivery,"
   },
   {
    "id": "SC_Y/916/5/2",
    "jp": "【涼浬】{r}残念ながらあなたが弓を{r}引きなれない事も知っています。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}and I am afraid I know you are not{r}used to drawing a bow.{w}{c}",
+   "tl": "and I am afraid I know you are not used to drawing a bow."
   },
   {
    "id": "SC_Y/916/5/3",
    "jp": "【涼浬】{r}どうしてもというならまた今度―――。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}If you insist, then another time—{w}{c}",
+   "tl": "If you insist, then another time—"
   },
   {
    "id": "SC_Y/916/5/4",
    "jp": "【涼浬】{r}それまでに小鈴さんに手ほどきを{r}受けておくといいでしょう。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Until then, you would do well to{r}take lessons from Kosuzu-san.{w}{c}",
+   "tl": "Until then, you would do well to take lessons from Kosuzu-san."
   },
   {
    "id": "SC_Y/916/5/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00502}{xa30062}【涼浬】{r}では・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00502}{xa30062}【Suzuri】{r}Farewell...{w}{c}",
+   "tl": "Farewell..."
   },
   {
    "id": "SC_Y/916/5/6",
@@ -141,42 +158,50 @@
   {
    "id": "SC_Y/916/6/0",
    "jp": "{mi0}{mu09}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}あッ、良いところに来てくれたね。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu09}{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Ah, you came at a good time.{w}{c}",
+   "tl": "Ah, you came at a good time."
   },
   {
    "id": "SC_Y/916/6/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}あれを見てよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}Look at that.{w}{c}",
+   "tl": "Look at that."
   },
   {
    "id": "SC_Y/916/6/2",
    "jp": "【小鈴】{r}誰かが―――{r}誰かがボクより先に来て、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Someone— someone got here before me,{w}{c}",
+   "tl": "Someone— someone got here before me,"
   },
   {
    "id": "SC_Y/916/6/3",
    "jp": "【小鈴】{r}ここから何かを{r}投げてったみたいなんだ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}and it looks like they threw{r}something from here.{w}{c}",
+   "tl": "and it looks like they threw something from here."
   },
   {
    "id": "SC_Y/916/6/4",
    "jp": "【小鈴】{r}全部ド真ン中・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Every single one dead center...{w}{c}",
+   "tl": "Every single one dead center..."
   },
   {
    "id": "SC_Y/916/6/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}ボクには分かる。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}I can tell.{w}{c}",
+   "tl": "I can tell."
   },
   {
    "id": "SC_Y/916/6/6",
    "jp": "【小鈴】{r}あれはインチキなんかじゃ{r}ないってさ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}That wasn't any kind of trick...{w}{c}",
+   "tl": "That wasn't any kind of trick..."
   },
   {
    "id": "SC_Y/916/6/7",
    "jp": "【小鈴】{r}この江戸にはまだまだ{r}すごい人がいるんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}There are still so many amazing{r}people here in Edo.{w}{c}",
+   "tl": "There are still so many amazing people here in Edo."
   },
   {
    "id": "SC_Y/916/6/8",
@@ -186,7 +211,8 @@
   {
    "id": "SC_Y/916/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}ま、負けた・・・。{r}完璧に・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}I-I lost... Completely...{w}{c}",
+   "tl": "I-I lost... Completely..."
   },
   {
    "id": "SC_Y/916/7/1",
@@ -196,17 +222,20 @@
   {
    "id": "SC_Y/916/8/0",
    "jp": "【小鈴】{r}なんだか自信なくしちゃうな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I'm kinda losing my confidence...{w}{c}",
+   "tl": "I'm kinda losing my confidence..."
   },
   {
    "id": "SC_Y/916/8/1",
    "jp": "【小鈴】{r}ねェ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hey.{w}{c}",
+   "tl": "Hey."
   },
   {
    "id": "SC_Y/916/8/2",
    "jp": "【小鈴】{r}ボクの弓って、{r}実は大した事ないのかなァ？{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Is my archery actually not that{r}great after all?{w}{c}",
+   "tl": "Is my archery actually not that great after all?"
   },
   {
    "id": "SC_Y/916/8/3",
@@ -221,22 +250,26 @@
   {
    "id": "SC_Y/916/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}そ、そっか―――そうだよね・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}R-Right—of course...{w}{c}",
+   "tl": "R-Right—of course..."
   },
   {
    "id": "SC_Y/916/10/1",
    "jp": "【小鈴】{r}ボクくらいの歳で極められるほど、{r}弓の道は簡単じゃないんだよね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}The way of the bow isn't so easy{r}that someone my age could master it.{w}{c}",
+   "tl": "The way of the bow isn't so easy that someone my age could master it."
   },
   {
    "id": "SC_Y/916/10/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}{xa30049}【小鈴】{r}ありがと。{r}目が覚めたよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}{xa30049}【Kosuzu】{r}Thanks. That woke me up.{w}{c}",
+   "tl": "Thanks. That woke me up."
   },
   {
    "id": "SC_Y/916/10/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【小鈴】{r}よォ―――しッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【Kosuzu】{r}All riiight!!{w}{c}",
+   "tl": "All riiight!!"
   },
   {
    "id": "SC_Y/916/10/4",
@@ -246,27 +279,32 @@
   {
    "id": "SC_Y/916/11/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【小鈴】{r}ううん・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【Kosuzu】{r}Nuh-uh...{w}{c}",
+   "tl": "Nuh-uh..."
   },
   {
    "id": "SC_Y/916/11/1",
    "jp": "【小鈴】{r}気を使ってくれるのは嬉しいけど、{r}分かってるんだ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I'm glad you're being considerate,{r}but I know.{w}{c}",
+   "tl": "I'm glad you're being considerate, but I know."
   },
   {
    "id": "SC_Y/916/11/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}ボクはまだまださ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}I've still got a long way to go.{w}{c}",
+   "tl": "I've still got a long way to go."
   },
   {
    "id": "SC_Y/916/11/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【小鈴】{r}まだまだだから―――{r}まだ、もっと上手くなれるッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【Kosuzu】{r}And since I've got a long way to go—{r}I can still get even better!{w}{c}",
+   "tl": "And since I've got a long way to go— I can still get even better!"
   },
   {
    "id": "SC_Y/916/11/4",
    "jp": "【小鈴】{r}よォ―――しッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}All riiight!!{w}{c}",
+   "tl": "All riiight!!"
   },
   {
    "id": "SC_Y/916/11/5",
@@ -282,7 +320,8 @@
   {
    "id": "SC_Y/916/12/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【小鈴】{r}ちッくしょォォッ！！{r}見てろッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00401}【Kosuzu】{r}Dammiiit!! Just you watch!{w}{c}",
+   "tl": "Dammiiit!! Just you watch!"
   },
   {
    "id": "SC_Y/916/12/2",
@@ -292,12 +331,14 @@
   {
    "id": "SC_Y/916/13/0",
    "jp": "【小鈴】{r}ボク、頑張っちゃうぞォッ！！{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}I'm gonna give it my all!!{w}{c}",
+   "tl": "I'm gonna give it my all!!"
   },
   {
    "id": "SC_Y/916/13/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}【小鈴】{r}とりあえずあと千本ッ―――！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}【Kosuzu】{r}For now, another thousand shots—!!{w}{c}",
+   "tl": "For now, another thousand shots—!!"
   },
   {
    "id": "SC_Y/916/13/2",

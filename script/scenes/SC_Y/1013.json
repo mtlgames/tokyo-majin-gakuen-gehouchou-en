@@ -7,28 +7,33 @@
   {
    "id": "SC_Y/1013/0/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4026}{fi}如月骨董品店{focw30}{xa30059}【涼浬】{r}あ―――。{w}{c}",
-   "en": "{sbr0}{se029}{sbr1}{se030}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4026}{fi}Kisaragi Antiques{focw30}{xa30059}【涼浬】{r}あ―――。{w}{c}",
-   "tl_cap": "Kisaragi Antiques"
+   "en": "{sbr0}{se029}{sbr1}{se030}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4026}{fi}Kisaragi Antiques{focw30}{xa30059}【Suzuri】{r}Ah—{w}{c}",
+   "tl_cap": "Kisaragi Antiques",
+   "tl": "Ah—"
   },
   {
    "id": "SC_Y/1013/0/1",
    "jp": "{mi0}{mu30}{ef16x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}今日は早めに、龍泉寺へ{r}戻ろうと思っていました。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu30}{ef16x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}I was planning to return to Ryusenji{r}Temple early today.{w}{c}",
+   "tl": "I was planning to return to Ryusenji Temple early today."
   },
   {
    "id": "SC_Y/1013/0/2",
    "jp": "【涼浬】{r}丁度、出るところだったのです。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I was just about to leave.{w}{c}",
+   "tl": "I was just about to leave."
   },
   {
    "id": "SC_Y/1013/0/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}帰るついでに少し、町を見回って{r}行こうかと思うのですが・・・、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}I thought I might look around town a{r}little on my way back, but...{w}{c}",
+   "tl": "I thought I might look around town a little on my way back, but..."
   },
   {
    "id": "SC_Y/1013/0/4",
    "jp": "【涼浬】{r}あなたは出歩くのなら{r}どちらの時間帯がお好きですか？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}when you go out, which time of day{r}do you prefer?{w}{c}",
+   "tl": "when you go out, which time of day do you prefer?"
   },
   {
    "id": "SC_Y/1013/0/5",
@@ -38,12 +43,14 @@
   {
    "id": "SC_Y/1013/1/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【涼浬】{r}・・・そうですね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【Suzuri】{r}...I see.{w}{c}",
+   "tl": "...I see."
   },
   {
    "id": "SC_Y/1013/1/1",
    "jp": "【涼浬】{r}あなたにはきっと、{r}日の光の下がよく似合う。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I am sure the sunlight suits you{r}well.{w}{c}",
+   "tl": "I am sure the sunlight suits you well."
   },
   {
    "id": "SC_Y/1013/1/2",
@@ -59,17 +66,20 @@
   {
    "id": "SC_Y/1013/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}【涼浬】{r}それは・・・意外です。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}【Suzuri】{r}That is... unexpected.{w}{c}",
+   "tl": "That is... unexpected."
   },
   {
    "id": "SC_Y/1013/2/1",
    "jp": "【涼浬】{r}あなたはきっと、日の光の下を{r}選ぶと思っていたので・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I was sure you would choose to walk{r}under the sun...{w}{c}",
+   "tl": "I was sure you would choose to walk under the sun..."
   },
   {
    "id": "SC_Y/1013/2/2",
    "jp": "【涼浬】{r}夜の闇も、あなたと共に歩くのなら{r}また違った楽しみがある事でしょう。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Even the dark of night must hold a{r}different pleasure, if walked with{w}{c}【Suzuri】{r}you.{w}{c}",
+   "tl": "Even the dark of night must hold a different pleasure, if walked with you."
   },
   {
    "id": "SC_Y/1013/2/3",
@@ -79,12 +89,14 @@
   {
    "id": "SC_Y/1013/3/0",
    "jp": "【涼浬】{r}出歩くのはお嫌いですか？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Do you dislike going out?{w}{c}",
+   "tl": "Do you dislike going out?"
   },
   {
    "id": "SC_Y/1013/3/1",
    "jp": "【涼浬】{r}少し・・・意外でした。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}That was... a little unexpected.{w}{c}",
+   "tl": "That was... a little unexpected."
   },
   {
    "id": "SC_Y/1013/3/2",
@@ -94,12 +106,14 @@
   {
    "id": "SC_Y/1013/4/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00500}【涼浬】{r}それでは{r}そろそろ帰りましょう。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00500}【Suzuri】{r}Well then, let us head back.{w}{c}",
+   "tl": "Well then, let us head back."
   },
   {
    "id": "SC_Y/1013/4/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}【涼浬】{r}あなたさえよければ、{r}途中までご一緒に・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}【Suzuri】{r}If you do not mind, I could{r}accompany you part of the way...{w}{c}",
+   "tl": "If you do not mind, I could accompany you part of the way..."
   },
   {
    "id": "SC_Y/1013/4/2",

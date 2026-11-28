@@ -7,18 +7,21 @@
   {
    "id": "SC_Y/712/0/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se108}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}吉原{foc}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【お凛】{r}おや、あんたは・・・。{w}{c}",
-   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se108}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}Yoshiwara{foc}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【お凛】{r}おや、あんたは・・・。{w}{c}",
-   "tl_cap": "Yoshiwara"
+   "en": "{sbr0}{se029}{sbr1}{se030}{sbr2}{se108}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}Yoshiwara{foc}{sbi0}{bk0}{w60}{sbi0}{bk1}{w60}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【Orin】{r}Oh my, it's you...{w}{c}",
+   "tl_cap": "Yoshiwara",
+   "tl": "Oh my, it's you..."
   },
   {
    "id": "SC_Y/712/0/1",
    "jp": "【お凛】{r}ふふッ―――。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Heh heh—{w}{c}",
+   "tl": "Heh heh—"
   },
   {
    "id": "SC_Y/712/0/2",
    "jp": "{xa30632}{w6}【お凛】{r}お兄さん、ちょんの間、{r}遊んでかないかい？{w}{c}",
-   "en": ""
+   "en": "{xa30632}{w6}【Orin】{r}Hey there, handsome, care for a{r}quick bit of fun?{w}{c}",
+   "tl": "Hey there, handsome, care for a quick bit of fun?"
   },
   {
    "id": "SC_Y/712/0/3",
@@ -28,22 +31,26 @@
   {
    "id": "SC_Y/712/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}【お凛】{r}ふふふッ。{r}まあねえ、そうだろね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}【Orin】{r}Heh heh heh. Well, I'd figured as{r}much.{w}{c}",
+   "tl": "Heh heh heh. Well, I'd figured as much."
   },
   {
    "id": "SC_Y/712/1/1",
    "jp": "【お凛】{r}{l}吉原{(}こ　こ{)}にいるからにゃ、{r}その他である事のが珍しいからね。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Here in Yoshiwara, it'd be odd to{r}come for anything else.{w}{c}",
+   "tl": "Here in Yoshiwara, it'd be odd to come for anything else."
   },
   {
    "id": "SC_Y/712/1/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05004}【お凛】{r}さあさ、あがっておくれな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05004}【Orin】{r}Come now, step on up.{w}{c}",
+   "tl": "Come now, step on up."
   },
   {
    "id": "SC_Y/712/1/3",
    "jp": "【お凛】{r}{l}姐{(}ねえ{)}さんが、遊んであげるよ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Big Sister'll show you a good time.{w}{c}",
+   "tl": "Big Sister'll show you a good time."
   },
   {
    "id": "SC_Y/712/1/4",
@@ -53,22 +60,26 @@
   {
    "id": "SC_Y/712/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05005}【お凛】{r}あらら、つれないねえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05005}【Orin】{r}Oh my, how cold of you.{w}{c}",
+   "tl": "Oh my, how cold of you."
   },
   {
    "id": "SC_Y/712/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【お凛】{r}いいよいいよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【Orin】{r}That's fine, that's fine.{w}{c}",
+   "tl": "That's fine, that's fine."
   },
   {
    "id": "SC_Y/712/2/2",
    "jp": "【お凛】{r}忙しい時は{r}いつでもあるからねえ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}There's always a time when you're{r}busy.{w}{c}",
+   "tl": "There's always a time when you're busy."
   },
   {
    "id": "SC_Y/712/2/3",
    "jp": "【お凛】{r}また、お宜しい時に{r}お寄りくださいませ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Do call on us again whenever it{r}pleases you.{w}{c}",
+   "tl": "Do call on us again whenever it pleases you."
   },
   {
    "id": "SC_Y/712/2/4",

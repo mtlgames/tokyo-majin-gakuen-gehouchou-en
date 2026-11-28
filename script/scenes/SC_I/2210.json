@@ -7,18 +7,21 @@
   {
    "id": "SC_I/2210/0/0",
    "jp": "{sbr0}{se217}{fy}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}那智滝{focw30}{sbo2}{bk0}{w20}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30387}【們天丸】{r}こんにちは～。{w}{c}",
-   "en": "{sbr0}{se217}{fy}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{sbo2}{bk0}{w20}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30387}【們天丸】{r}こんにちは～。{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{sbr0}{se217}{fy}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{sbo2}{bk0}{w20}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30387}【Montenmaru】{r}Hellooo there.{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "Hellooo there."
   },
   {
    "id": "SC_I/2210/0/1",
    "jp": "【們天丸】{r}いやあ、毎日毎日{r}アッツイなあ～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Man, it's hot as blazes, day in, day{r}out.{w}{c}",
+   "tl": "Man, it's hot as blazes, day in, day out."
   },
   {
    "id": "SC_I/2210/0/2",
    "jp": "【們天丸】{r}こんな時は水辺で夕涼みに限るね。{r}あんたは、暑くないんか？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Weather like this, nothin' beats{r}coolin' off by the water at dusk.{w}{c}【Montenmaru】{r}Ain't you hot?{w}{c}",
+   "tl": "Weather like this, nothin' beats coolin' off by the water at dusk. Ain't you hot?"
   },
   {
    "id": "SC_I/2210/0/3",
@@ -33,17 +36,20 @@
   {
    "id": "SC_I/2210/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【們天丸】{r}暑くない？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【Montenmaru】{r}Not hot?{w}{c}",
+   "tl": "Not hot?"
   },
   {
    "id": "SC_I/2210/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}確かにあんたはいつでも{r}涼しい顔をしてはるが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}True, ya always got that cool look{r}on your face, but...{w}{c}",
+   "tl": "True, ya always got that cool look on your face, but..."
   },
   {
    "id": "SC_I/2210/2/2",
    "jp": "【們天丸】{r}江戸にゃ江戸の暑さの{l}凌{(}しの{)}ぎ方が{r}あるんかいな？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}does Edo have its own tricks for{r}beatin' the heat?{w}{c}",
+   "tl": "does Edo have its own tricks for beatin' the heat?"
   },
   {
    "id": "SC_I/2210/2/3",
@@ -53,17 +59,20 @@
   {
    "id": "SC_I/2210/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【們天丸】{r}そうやろ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【Montenmaru】{r}Right?{w}{c}",
+   "tl": "Right?"
   },
   {
    "id": "SC_I/2210/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}山は山でも{l}上下{(}かみしも{)}が違うと、{r}暑さも変わるもんなんやな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Same country and all, but up in{r}Kamigata and down here the heat's{w}{c}【Montenmaru】{r}just different, huh.{w}{c}",
+   "tl": "Same country and all, but up in Kamigata and down here the heat's just different, huh."
   },
   {
    "id": "SC_I/2210/3/2",
    "jp": "【們天丸】{r}江戸の夏はわいには暑くてかなわんわ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Edo summers are too dang hot for me.{w}{c}",
+   "tl": "Edo summers are too dang hot for me."
   },
   {
    "id": "SC_I/2210/3/3",
@@ -73,27 +82,32 @@
   {
    "id": "SC_I/2210/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}京{l}界隈{(}かいわい{)}は盆地やさかいな、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}See, the Kyoto area sits in a basin,{w}{c}",
+   "tl": "See, the Kyoto area sits in a basin,"
   },
   {
    "id": "SC_I/2210/4/1",
    "jp": "【們天丸】{r}夏の暑さも冬の寒さもとにかく{r}ビシッとしとる。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}so the summer heat and the winter{r}cold both hit ya hard and clean.{w}{c}",
+   "tl": "so the summer heat and the winter cold both hit ya hard and clean."
   },
   {
    "id": "SC_I/2210/4/2",
    "jp": "【們天丸】{r}その合間にある春や秋は{r}江戸のよりもっと急ぎ足や。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}And the spring and autumn in between{r}go by even quicker than Edo's.{w}{c}",
+   "tl": "And the spring and autumn in between go by even quicker than Edo's."
   },
   {
    "id": "SC_I/2210/4/3",
    "jp": "【們天丸】{r}ま、下手をすると、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Mind you, if you ain't careful,{w}{c}",
+   "tl": "Mind you, if you ain't careful,"
   },
   {
    "id": "SC_I/2210/4/4",
    "jp": "【們天丸】{r}それこそ季節に置いてかれて{r}調子を崩してまうんやけどな。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}the seasons leave ya behind and ya{r}end up gettin' sick, see.{w}{c}",
+   "tl": "the seasons leave ya behind and ya end up gettin' sick, see."
   },
   {
    "id": "SC_I/2210/4/5",

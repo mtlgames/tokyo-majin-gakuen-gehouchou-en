@@ -7,38 +7,45 @@
   {
    "id": "SC_I/2016/0/0",
    "jp": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{fi}礼拝堂{focw30}{mi0}{mu42}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【御神槌】{r}どうしました？{w}{c}",
-   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{fi}Chapel{focw30}{mi0}{mu42}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【御神槌】{r}どうしました？{w}{c}",
-   "tl_cap": "Chapel"
+   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4373}{fi}Chapel{focw30}{mi0}{mu42}{ef15x+000y+000w+000h+000s3ci3}{ch02100}{xa30318}【Mikazuchi】{r}What is it?{w}{c}",
+   "tl_cap": "Chapel",
+   "tl": "What is it?"
   },
   {
    "id": "SC_I/2016/0/1",
    "jp": "【御神槌】{r}ふふ、ここに来てもあまり、{r}面白い事はありませんよ？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Hee hee, there is not much of{r}interest here, you know.{w}{c}",
+   "tl": "Hee hee, there is not much of interest here, you know."
   },
   {
    "id": "SC_I/2016/0/2",
    "jp": "【御神槌】{r}でも、せっかくですから{r}お話を一つ―――。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}But since you have come, let me tell{r}you a story—{w}{c}",
+   "tl": "But since you have come, let me tell you a story—"
   },
   {
    "id": "SC_I/2016/0/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02103}【御神槌】{r}貴方が町を歩いていると、{r}石を投げられている女がいました。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02103}【Mikazuchi】{r}You are walking through town, and{r}there is a woman being stoned.{w}{c}",
+   "tl": "You are walking through town, and there is a woman being stoned."
   },
   {
    "id": "SC_I/2016/0/4",
    "jp": "【御神槌】{r}話を聞くと、女は悪い事をしたので、{r}罰を受けているのだそうです。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}You ask, and are told she did wrong{r}and is being punished.{w}{c}",
+   "tl": "You ask, and are told she did wrong and is being punished."
   },
   {
    "id": "SC_I/2016/0/5",
    "jp": "【御神槌】{r}すると、ひとりの男があなたに{r}石を渡してきました。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Then a man hands you a stone.{w}{c}",
+   "tl": "Then a man hands you a stone."
   },
   {
    "id": "SC_I/2016/0/6",
    "jp": "【御神槌】{r}あなたは―――、{r}それを投げますか？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Would you—throw it?{w}{c}",
+   "tl": "Would you—throw it?"
   },
   {
    "id": "SC_I/2016/0/7",
@@ -48,32 +55,38 @@
   {
    "id": "SC_I/2016/1/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02101}【御神槌】{r}そうですか。私の主はこのような{r}事にも御言葉を残しています。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02101}【Mikazuchi】{r}I see. My Lord left words on just{r}such a matter.{w}{c}",
+   "tl": "I see. My Lord left words on just such a matter."
   },
   {
    "id": "SC_I/2016/1/1",
    "jp": "【御神槌】{r}《汝らの内、真に罪無き者は誰ぞ？》{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}\"Who among you is truly without{r}sin?\"{w}{c}",
+   "tl": "\"Who among you is truly without sin?\""
   },
   {
    "id": "SC_I/2016/1/2",
    "jp": "【御神槌】{r}主は人が人を裁く事を―――{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}The Lord says that for people to{r}judge people—{w}{c}",
+   "tl": "The Lord says that for people to judge people—"
   },
   {
    "id": "SC_I/2016/1/3",
    "jp": "【御神槌】{r}そう、少なくともそれを行う事を{r}安易にしてはいけないといっています。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}or at least, to do so lightly—must{r}not be.{w}{c}",
+   "tl": "or at least, to do so lightly—must not be."
   },
   {
    "id": "SC_I/2016/1/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}我々は考えねばならないのです。{r}何事を行う時にも。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}We must think. Whatever we do.{w}{c}",
+   "tl": "We must think. Whatever we do."
   },
   {
    "id": "SC_I/2016/1/5",
    "jp": "【御神槌】{r}いつでも・・・。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Always...{w}{c}",
+   "tl": "Always..."
   },
   {
    "id": "SC_I/2016/1/6",
@@ -89,17 +102,20 @@
   {
    "id": "SC_I/2016/2/1",
    "jp": "【御神槌】{r}貴方が示したその愛情を{r}大切にしてください。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Cherish the love you have shown.{w}{c}",
+   "tl": "Cherish the love you have shown."
   },
   {
    "id": "SC_I/2016/2/2",
    "jp": "【御神槌】{r}それは、時にはひとりを{r}救うのみならず、{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}At times it may not only save one{r}person,{w}{c}",
+   "tl": "At times it may not only save one person,"
   },
   {
    "id": "SC_I/2016/2/3",
    "jp": "【御神槌】{r}万人を導く術となるはずですから。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}but become a way to guide all.{w}{c}",
+   "tl": "but become a way to guide all."
   },
   {
    "id": "SC_I/2016/2/4",
@@ -109,32 +125,38 @@
   {
    "id": "SC_I/2016/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}【御神槌】{r}ふふふッ、過激ですね。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}【Mikazuchi】{r}Hee hee, how radical.{w}{c}",
+   "tl": "Hee hee, how radical."
   },
   {
    "id": "SC_I/2016/3/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}ですが、貴方が示した言葉には{r}重みがあります。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}But the words you have shown carry{r}weight.{w}{c}",
+   "tl": "But the words you have shown carry weight."
   },
   {
    "id": "SC_I/2016/3/2",
    "jp": "【御神槌】{r}《平等たれ》―――難しい事です。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}\"Be equal\"—that is a difficult{r}thing.{w}{c}",
+   "tl": "\"Be equal\"—that is a difficult thing."
   },
   {
    "id": "SC_I/2016/3/3",
    "jp": "【御神槌】{r}では、今度はその石を渡した、{r}その男の人生を考えてみませんか？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Then, next, shall we consider the{r}life of the man who handed you the{w}{c}【Mikazuchi】{r}stone?{w}{c}",
+   "tl": "Then, next, shall we consider the life of the man who handed you the stone?"
   },
   {
    "id": "SC_I/2016/3/4",
    "jp": "【御神槌】{r}その男が本当に石を投げつけられる{r}ような男だったのだろうか？{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}Was that man truly one who had the{r}right to throw stones?{w}{c}",
+   "tl": "Was that man truly one who had the right to throw stones?"
   },
   {
    "id": "SC_I/2016/3/5",
    "jp": "【御神槌】{r}―――という事をです。{w}{c}",
-   "en": ""
+   "en": "【Mikazuchi】{r}—That is the question.{w}{c}",
+   "tl": "—That is the question."
   },
   {
    "id": "SC_I/2016/3/6",

@@ -7,38 +7,45 @@
   {
    "id": "SC_I/2312/0/0",
    "jp": "{sbr0}{se015}{sbr1}{se201}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}広場{focw30}【村人】{r}もうちょっと・・・、{r}あとちょっと、こっちです。{w}{c}",
-   "en": "{sbr0}{se015}{sbr1}{se201}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}【村人】{r}もうちょっと・・・、{r}あとちょっと、こっちです。{w}{c}",
-   "tl_cap": "Village Square"
+   "en": "{sbr0}{se015}{sbr1}{se201}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}【Villager】{r}A little more... just a little more,{r}over here.{w}{c}",
+   "tl_cap": "Village Square",
+   "tl": "A little more... just a little more, over here."
   },
   {
    "id": "SC_I/2312/0/1",
    "jp": "【雹】{r}ふむ・・・。{r}では、このあたりか？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Hm... Then, about here?{w}{c}",
+   "tl": "Hm... Then, about here?"
   },
   {
    "id": "SC_I/2312/0/2",
    "jp": "{w30}{sbi0}{bk0}{w30}{mi0}{mu11}【村人たち】{r}あ―――、{r}ありがとうございます！！{w}{c}",
-   "en": ""
+   "en": "{w30}{sbi0}{bk0}{w30}{mi0}{mu11}【Villagers】{r}Ah— Thank you so much!!{w}{c}",
+   "tl": "Ah— Thank you so much!!"
   },
   {
    "id": "SC_I/2312/0/3",
    "jp": "{sbi0}{bk1}【村人たち】{r}俺たちだけじゃ運べなくて{r}どうしようかと思ってたんです。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}【Villagers】{r}We couldn't carry it on our own and{r}didn't know what to do.{w}{c}",
+   "tl": "We couldn't carry it on our own and didn't know what to do."
   },
   {
    "id": "SC_I/2312/0/4",
    "jp": "【村人たち】{r}ありがとうございます、雹様。{w}{c}",
-   "en": ""
+   "en": "【Villagers】{r}Thank you, Hyo-sama.{w}{c}",
+   "tl": "Thank you, Hyo-sama."
   },
   {
    "id": "SC_I/2312/0/5",
    "jp": "【村人たち】{r}やっぱりすごいですね、{r}ガンリュウは！！{w}{c}",
-   "en": ""
+   "en": "【Villagers】{r}Ganryu really is amazing!!{w}{c}",
+   "tl": "Ganryu really is amazing!!"
   },
   {
    "id": "SC_I/2312/0/6",
    "jp": "【雹】{r}あ・・・ああ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Ah... ah...{w}{c}",
+   "tl": "Ah... ah..."
   },
   {
    "id": "SC_I/2312/0/7",
@@ -55,12 +62,14 @@
   {
    "id": "SC_I/2312/0/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}いつからそこに・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}How long have you been there...{w}{c}",
+   "tl": "How long have you been there..."
   },
   {
    "id": "SC_I/2312/0/10",
    "jp": "【雹】{r}今の・・・見ておったのか？{r}わらわは何か、おかしかったか？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Did you... see that just now? Was{r}there something strange about me?{w}{c}",
+   "tl": "Did you... see that just now? Was there something strange about me?"
   },
   {
    "id": "SC_I/2312/0/11",
@@ -70,7 +79,8 @@
   {
    "id": "SC_I/2312/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}やはり・・・、{r}慣れぬ事などするものではないな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}As I thought... I should not do{r}things I am unused to.{w}{c}",
+   "tl": "As I thought... I should not do things I am unused to."
   },
   {
    "id": "SC_I/2312/1/1",
@@ -86,37 +96,44 @@
   {
    "id": "SC_I/2312/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}そうか？{r}・・・よかった。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}Is that so? ...Good.{w}{c}",
+   "tl": "Is that so? ...Good."
   },
   {
    "id": "SC_I/2312/2/1",
    "jp": "【雹】{r}そんなつもりはなかったのじゃが、{r}是非、手伝いをと頼まれてのう。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I had not meant to, but they begged{r}me to help.{w}{c}",
+   "tl": "I had not meant to, but they begged me to help."
   },
   {
    "id": "SC_I/2312/2/2",
    "jp": "【雹】{r}あれほどの荷物を運ぶくらい、{r}ガンリュウには造作もない事。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Carrying a load like that is no{r}trouble at all for Ganryu.{w}{c}",
+   "tl": "Carrying a load like that is no trouble at all for Ganryu."
   },
   {
    "id": "SC_I/2312/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02606}【雹】{r}じゃが・・・、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02606}【Hyo】{r}But...{w}{c}",
+   "tl": "But..."
   },
   {
    "id": "SC_I/2312/2/4",
    "jp": "【雹】{r}闘い以外の事に、{r}このような事をするなど、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}doing such a thing for something{r}other than battle...{w}{c}",
+   "tl": "doing such a thing for something other than battle..."
   },
   {
    "id": "SC_I/2312/2/5",
    "jp": "【雹】{r}初めての事じゃった。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}That was the first time.{w}{c}",
+   "tl": "That was the first time."
   },
   {
    "id": "SC_I/2312/2/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}【雹】{r}何やら妙な気分じゃな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02602}【Hyo】{r}It is a strange feeling, somehow.{w}{c}",
+   "tl": "It is a strange feeling, somehow."
   },
   {
    "id": "SC_I/2312/2/7",
@@ -137,12 +154,14 @@
   {
    "id": "SC_I/2312/4/0",
    "jp": "【雹】{r}ではわらわは行くぞ。まだ手伝って{r}欲しいといわれておるのでな。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Well, I shall go. They have asked me{r}to help some more.{w}{c}",
+   "tl": "Well, I shall go. They have asked me to help some more."
   },
   {
    "id": "SC_I/2312/4/1",
    "jp": "{xa30401}【雹】{r}では、また・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30401}【Hyo】{r}Until next time, then...{w}{c}",
+   "tl": "Until next time, then..."
   },
   {
    "id": "SC_I/2312/4/2",

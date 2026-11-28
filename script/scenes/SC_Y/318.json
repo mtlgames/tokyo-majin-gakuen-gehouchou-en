@@ -7,18 +7,21 @@
   {
    "id": "SC_Y/318/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{focw30}{mi0}{mu008}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}ちょうどいいとこに来たな。{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu008}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}ちょうどいいとこに来たな。{w}{c}",
-   "tl_cap": "Teahouse"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu008}{ef16x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Yo. Ya came at just the right time.{w}{c}",
+   "tl_cap": "Teahouse",
+   "tl": "Yo. Ya came at just the right time."
   },
   {
    "id": "SC_Y/318/0/1",
    "jp": "【京梧】{r}まァ、見ろよ。{r}茶に茶柱が立ってるだろ！？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}C'mon, take a look. There's a tea{r}stalk standin' up in my tea!{w}{c}",
+   "tl": "C'mon, take a look. There's a tea stalk standin' up in my tea!"
   },
   {
    "id": "SC_Y/318/0/2",
    "jp": "【京梧】{r}茶柱が立つといい事があるってのは、{r}もちろん知ってるよな？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya know a standin' tea stalk means{r}good luck's comin', right?{w}{c}",
+   "tl": "Ya know a standin' tea stalk means good luck's comin', right?"
   },
   {
    "id": "SC_Y/318/0/3",
@@ -33,17 +36,20 @@
   {
    "id": "SC_Y/318/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}おうッ。{r}こいつは縁起がいいぜ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Yeah! This here's a lucky sign.{w}{c}",
+   "tl": "Yeah! This here's a lucky sign."
   },
   {
    "id": "SC_Y/318/2/1",
    "jp": "【京梧】{r}今日はもうお終ェだからよ、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Today's about done, so{w}{c}",
+   "tl": "Today's about done, so"
   },
   {
    "id": "SC_Y/318/2/2",
    "jp": "【京梧】{r}きっと明日、{r}いい事があるに違いねェや。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}somethin' good's bound to happen{r}tomorrow, no doubt about it.{w}{c}",
+   "tl": "somethin' good's bound to happen tomorrow, no doubt about it."
   },
   {
    "id": "SC_Y/318/2/3",
@@ -54,22 +60,26 @@
   {
    "id": "SC_Y/318/2/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【茶屋の親父】{r}お前さん、知らんのかい？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Teahouse Owner】{r}Don't you know, fella?{w}{c}",
+   "tl": "Don't you know, fella?"
   },
   {
    "id": "SC_Y/318/2/5",
    "jp": "【茶屋の親父】{r}茶柱ってのは、{r}誰にもいわずに飲みこまなきゃ、{w}{c}",
-   "en": ""
+   "en": "【Teahouse Owner】{r}A tea stalk's gotta be swallowed{r}without tellin' a soul,{w}{c}",
+   "tl": "A tea stalk's gotta be swallowed without tellin' a soul,"
   },
   {
    "id": "SC_Y/318/2/6",
    "jp": "【茶屋の親父】{r}なんのご{l}利益{(}りやく{)}もないんだよッ。{w}{c}",
-   "en": ""
+   "en": "【Teahouse Owner】{r}or it won't bring you a lick of{r}luck!{w}{c}",
+   "tl": "or it won't bring you a lick of luck!"
   },
   {
    "id": "SC_Y/318/2/7",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}な、なにィ！？{r}そいつを早くいえって！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Wh-What?! Ya coulda said that{r}sooner!!{w}{c}",
+   "tl": "Wh-What?! Ya coulda said that sooner!!"
   },
   {
    "id": "SC_Y/318/2/8",
@@ -79,17 +89,20 @@
   {
    "id": "SC_Y/318/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}知らねェってか？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Ya don't know?{w}{c}",
+   "tl": "Ya don't know?"
   },
   {
    "id": "SC_Y/318/3/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}・・・って、そういってる間に、{r}倒れちまったじゃねェか！！{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}...Hey, while I was talkin', it went{r}and fell over!!{w}{c}",
+   "tl": "...Hey, while I was talkin', it went and fell over!!"
   },
   {
    "id": "SC_Y/318/3/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}親父、お茶、お代わりッ。{r}勿論、茶柱入りでなッ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Old man, more tea! With a standin'{r}tea stalk, of course!{w}{c}",
+   "tl": "Old man, more tea! With a standin' tea stalk, of course!"
   },
   {
    "id": "SC_Y/318/3/3",

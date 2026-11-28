@@ -7,12 +7,15 @@
   {
    "id": "SC_Y/516/0/0",
    "jp": "{sbr0}{se012}{sbr1}{se013}{sbr2}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}道場{focw30}{sbi0}{bk0}{w60}{sbo0}{bk0}【小鈴】{r}やッ―――。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se012}{sbr1}{se013}{sbr2}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}Dojo{focw30}{sbi0}{bk0}{w60}{sbo0}{bk0}【Kosuzu】{r}Hah—{w}{c}",
+   "tl_cap": "Dojo",
+   "tl": "Hah—"
   },
   {
    "id": "SC_Y/516/0/1",
    "jp": "{sbi0}{bk1}{w30}{sbo0}{bk1}{w20}{sbi0}{bk2}{w30}【小鈴】{r}う～ん・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w30}{sbo0}{bk1}{w20}{sbi0}{bk2}{w30}【Kosuzu】{r}Hmmm...{w}{c}",
+   "tl": "Hmmm..."
   },
   {
    "id": "SC_Y/516/0/2",
@@ -23,12 +26,14 @@
   {
    "id": "SC_Y/516/0/3",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}【小鈴】{r}せいッ―――。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}【Kosuzu】{r}Hyah—{w}{c}",
+   "tl": "Hyah—"
   },
   {
    "id": "SC_Y/516/0/4",
    "jp": "{sbi0}{bk1}{w30}{sbo0}{bk1}{w20}{sbi0}{bk2}{w30}【小鈴】{r}うう～ん・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w30}{sbo0}{bk1}{w20}{sbi0}{bk2}{w30}【Kosuzu】{r}Hmmmm...{w}{c}",
+   "tl": "Hmmmm..."
   },
   {
    "id": "SC_Y/516/0/5",
@@ -39,12 +44,14 @@
   {
    "id": "SC_Y/516/0/6",
    "jp": "【小鈴】{r}あッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Ah.{w}{c}",
+   "tl": "Ah."
   },
   {
    "id": "SC_Y/516/0/7",
    "jp": "{w30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00403}{xa30048}【小鈴】{r}なんか今日は{r}調子悪くってさ・・・。{w}{c}",
-   "en": ""
+   "en": "{w30}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch00403}{xa30048}【Kosuzu】{r}I'm kinda off my game today...{w}{c}",
+   "tl": "I'm kinda off my game today..."
   },
   {
    "id": "SC_Y/516/0/8",
@@ -54,7 +61,8 @@
   {
    "id": "SC_Y/516/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}ね、そこで見てたんでしょ？{r}ボク、どこが悪かったのかな？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Hey, you were watching, right? What{r}was I doing wrong?{w}{c}",
+   "tl": "Hey, you were watching, right? What was I doing wrong?"
   },
   {
    "id": "SC_Y/516/1/1",
@@ -64,7 +72,8 @@
   {
    "id": "SC_Y/516/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}手か・・・。{r}確かに少し下がってたかも。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}My hands... Yeah, maybe they were{r}dropping a little.{w}{c}",
+   "tl": "My hands... Yeah, maybe they were dropping a little."
   },
   {
    "id": "SC_Y/516/2/1",
@@ -75,7 +84,8 @@
   {
    "id": "SC_Y/516/2/2",
    "jp": "【小鈴】{r}それじゃボク、{r}もう少し練習するからッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Okay then, I'm gonna practice a bit{r}more!{w}{c}",
+   "tl": "Okay then, I'm gonna practice a bit more!"
   },
   {
    "id": "SC_Y/516/2/3",
@@ -86,7 +96,8 @@
   {
    "id": "SC_Y/516/2/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w60}{sbo0}{bk0}【小鈴】{r}はッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w60}{sbo0}{bk0}【Kosuzu】{r}Hup—{w}{c}",
+   "tl": "Hup—"
   },
   {
    "id": "SC_Y/516/2/5",
@@ -97,7 +108,8 @@
   {
    "id": "SC_Y/516/2/6",
    "jp": "【小鈴】{r}う～ん・・・。{r}何か違う・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hmmm... Something's off...{w}{c}",
+   "tl": "Hmmm... Something's off..."
   },
   {
    "id": "SC_Y/516/2/7",
@@ -113,7 +125,8 @@
   {
    "id": "SC_Y/516/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【小鈴】{r}視線か・・・。{r}ちゃんと見てたつもりだったのにな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00406}【Kosuzu】{r}My eyes... I thought I was watching{r}properly, though.{w}{c}",
+   "tl": "My eyes... I thought I was watching properly, though."
   },
   {
    "id": "SC_Y/516/3/1",
@@ -124,7 +137,8 @@
   {
    "id": "SC_Y/516/3/2",
    "jp": "【小鈴】{r}それじゃボク、{r}もう少し練習するからッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Okay then, I'm gonna practice a bit{r}more!{w}{c}",
+   "tl": "Okay then, I'm gonna practice a bit more!"
   },
   {
    "id": "SC_Y/516/3/3",
@@ -135,7 +149,8 @@
   {
    "id": "SC_Y/516/3/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w60}{sbo0}{bk0}【小鈴】{r}はッ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{sbi0}{bk0}{w60}{sbo0}{bk0}【Kosuzu】{r}Hup—{w}{c}",
+   "tl": "Hup—"
   },
   {
    "id": "SC_Y/516/3/5",
@@ -146,7 +161,8 @@
   {
    "id": "SC_Y/516/3/6",
    "jp": "【小鈴】{r}う～ん・・・。{r}何か違う・・・。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Hmmm... Something's off...{w}{c}",
+   "tl": "Hmmm... Something's off..."
   },
   {
    "id": "SC_Y/516/3/7",
@@ -162,17 +178,20 @@
   {
    "id": "SC_Y/516/4/0",
    "jp": "【小鈴】{r}あ・・・、{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Ah...{w}{c}",
+   "tl": "Ah..."
   },
   {
    "id": "SC_Y/516/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}やっぱりそう・・・かな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}I guess you're right... huh.{w}{c}",
+   "tl": "I guess you're right... huh."
   },
   {
    "id": "SC_Y/516/4/2",
    "jp": "【小鈴】{r}ちょっと気になる事があって、{r}つい考え事しちゃってるんだよね。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}Something's been bugging me, so my{r}mind keeps wandering.{w}{c}",
+   "tl": "Something's been bugging me, so my mind keeps wandering."
   },
   {
    "id": "SC_Y/516/4/3",
@@ -183,27 +202,32 @@
   {
    "id": "SC_Y/516/4/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}{xa30049}【小鈴】{r}ありがと。{r}おかげでなんか、すっきりしたよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}{xa30049}【Kosuzu】{r}Thanks. I feel way better now,{r}somehow!{w}{c}",
+   "tl": "Thanks. I feel way better now, somehow!"
   },
   {
    "id": "SC_Y/516/4/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}【小鈴】{r}―――よしッ、{r}今日はこの辺にして、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00402}【Kosuzu】{r}—Okay! I'll stop here for today,{w}{c}",
+   "tl": "—Okay! I'll stop here for today,"
   },
   {
    "id": "SC_Y/516/4/6",
    "jp": "【小鈴】{r}お茶でも飲みに行こッ。{w}{c}",
-   "en": ""
+   "en": "【Kosuzu】{r}and let's go have some tea!{w}{c}",
+   "tl": "and let's go have some tea!"
   },
   {
    "id": "SC_Y/516/4/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【小鈴】{r}お団子のおいしいお店、{r}この前、見つけたんだ～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00404}【Kosuzu】{r}I found this shop with really yummy{r}dumplings the other day!{w}{c}",
+   "tl": "I found this shop with really yummy dumplings the other day!"
   },
   {
    "id": "SC_Y/516/4/8",
    "jp": "{xa30050}【小鈴】{r}えへへ・・・、{r}行こッ―――。{w}{c}",
-   "en": ""
+   "en": "{xa30050}【Kosuzu】{r}Hee hee... Let's go—{w}{c}",
+   "tl": "Hee hee... Let's go—"
   },
   {
    "id": "SC_Y/516/4/9",

@@ -7,18 +7,21 @@
   {
    "id": "SC_I/1610/0/0",
    "jp": "{fy}{sbr3}{se218}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}那智滝{focw20}{sbi0}{bk3}{w60}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【九桐】{r}おう。{r}こんな所に何の用だ？{w}{c}",
-   "en": "{fy}{sbr3}{se218}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw20}{sbi0}{bk3}{w60}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【九桐】{r}おう。{r}こんな所に何の用だ？{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{fy}{sbr3}{se218}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw20}{sbi0}{bk3}{w60}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【Kudo】{r}Oh. What brings you to a place like{r}this?{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "Oh. What brings you to a place like this?"
   },
   {
    "id": "SC_I/1610/0/1",
    "jp": "【九桐】{r}水汲みか・・・{r}いや、違うな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Fetching water...? No, that's not{r}it.{w}{c}",
+   "tl": "Fetching water...? No, that's not it."
   },
   {
    "id": "SC_I/1610/0/2",
    "jp": "【九桐】{r}その顔は、滝行を試みようと{r}思っている。・・・当たりだろう？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}That face says you're thinking of{r}trying waterfall training. ...Am I{w}{c}【Kudo】{r}right?{w}{c}",
+   "tl": "That face says you're thinking of trying waterfall training. ...Am I right?"
   },
   {
    "id": "SC_I/1610/0/3",
@@ -33,42 +36,50 @@
   {
    "id": "SC_I/1610/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}はははッ。見事的中したようだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha! Looks like I hit the mark.{w}{c}",
+   "tl": "Ha ha ha! Looks like I hit the mark."
   },
   {
    "id": "SC_I/1610/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}実は俺も今の今までやっていてな。{r}あれはいい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Truth is, I was at it myself until{r}just now. It's good stuff.{w}{c}",
+   "tl": "Truth is, I was at it myself until just now. It's good stuff."
   },
   {
    "id": "SC_I/1610/2/2",
    "jp": "【九桐】{r}余計な考えが吹っ飛んで、{r}研ぎ澄まされていくのを感じる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}All the needless thoughts get{r}blasted away, and you feel yourself{w}{c}【Kudo】{r}honed sharp.{w}{c}",
+   "tl": "All the needless thoughts get blasted away, and you feel yourself honed sharp."
   },
   {
    "id": "SC_I/1610/2/3",
    "jp": "【九桐】{r}まるで真剣勝負の様な、{r}心地よい緊張感だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}A pleasant tension, like a duel with{r}real blades.{w}{c}",
+   "tl": "A pleasant tension, like a duel with real blades."
   },
   {
    "id": "SC_I/1610/2/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}・・・・・・。{r}だがな、まだ水は冷たい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}...... But mind you, the water's{r}still cold.{w}{c}",
+   "tl": "...... But mind you, the water's still cold."
   },
   {
    "id": "SC_I/1610/2/5",
    "jp": "【九桐】{r}己の体を過信し、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Don't put too much faith in your{r}body,{w}{c}",
+   "tl": "Don't put too much faith in your body,"
   },
   {
    "id": "SC_I/1610/2/6",
    "jp": "【九桐】{r}油断して風邪をひくなどという{r}不様な真似だけはしてくれるなよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}and don't do anything as sorry as{r}catching a cold through{w}{c}【Kudo】{r}carelessness.{w}{c}",
+   "tl": "and don't do anything as sorry as catching a cold through carelessness."
   },
   {
    "id": "SC_I/1610/2/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}お前を見込んだ若に、{r}恥をかかせないようにな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Don't shame the young lord, who saw{r}something in you.{w}{c}",
+   "tl": "Don't shame the young lord, who saw something in you."
   },
   {
    "id": "SC_I/1610/2/8",
@@ -78,32 +89,38 @@
   {
    "id": "SC_I/1610/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}ふむ・・・。{r}するとやはり水汲みなのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hmm... So it's water you're fetching{r}after all?{w}{c}",
+   "tl": "Hmm... So it's water you're fetching after all?"
   },
   {
    "id": "SC_I/1610/3/1",
    "jp": "【九桐】{r}手桶の持ち合わせが無いように{r}見えるんだが。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You don't look to have a bucket on{r}you, though.{w}{c}",
+   "tl": "You don't look to have a bucket on you, though."
   },
   {
    "id": "SC_I/1610/3/2",
    "jp": "【九桐】{r}着物に染み込ませて帰るとか・・・{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Maybe you'll soak it into your{r}clothes and carry it home...{w}{c}",
+   "tl": "Maybe you'll soak it into your clothes and carry it home..."
   },
   {
    "id": "SC_I/1610/3/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}はははッ。まさかな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha! Surely not.{w}{c}",
+   "tl": "Ha ha ha! Surely not."
   },
   {
    "id": "SC_I/1610/3/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}どうだ、せっかくだから滝行に挑戦と{r}{l}洒落{(}しゃれ{)}こんでは。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}How about it? Since you're here, why{r}not have a go at waterfall training?{w}{c}",
+   "tl": "How about it? Since you're here, why not have a go at waterfall training?"
   },
   {
    "id": "SC_I/1610/3/5",
    "jp": "【九桐】{r}なに、俺はもう済んだところだ。{r}遠慮する事は無い。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Don't worry, I've just finished. No{r}need to hold back on my account.{w}{c}",
+   "tl": "Don't worry, I've just finished. No need to hold back on my account."
   },
   {
    "id": "SC_I/1610/3/6",

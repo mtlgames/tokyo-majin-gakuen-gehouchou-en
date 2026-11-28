@@ -7,13 +7,15 @@
   {
    "id": "SC_Y/414/0/0",
    "jp": "{sbr0}{se030}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}長屋前{focw30}【美里】{r}それではまた来ます。{w}{c}",
-   "en": "{sbr0}{se030}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{focw30}【美里】{r}それではまた来ます。{w}{c}",
-   "tl_cap": "Outside the Row House"
+   "en": "{sbr0}{se030}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4041}{fi}Outside the Row House{focw30}【Misato】{r}I'll come again, then.{w}{c}",
+   "tl_cap": "Outside the Row House",
+   "tl": "I'll come again, then."
   },
   {
    "id": "SC_Y/414/0/1",
    "jp": "{xa30028}【美里】{r}お大事に・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30028}【Misato】{r}Please take care of yourself...{w}{c}",
+   "tl": "Please take care of yourself..."
   },
   {
    "id": "SC_Y/414/0/2",
@@ -24,32 +26,38 @@
   {
    "id": "SC_Y/414/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}{xa30014}【美里】{r}こんにちは。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}{xa30014}【Misato】{r}Good afternoon.{w}{c}",
+   "tl": "Good afternoon."
   },
   {
    "id": "SC_Y/414/0/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}この長屋に、良仁先生の{r}患者さんがいらして、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}One of Ryojin-sensei's patients{r}lives in this row house,{w}{c}",
+   "tl": "One of Ryojin-sensei's patients lives in this row house,"
   },
   {
    "id": "SC_Y/414/0/5",
    "jp": "【美里】{r}お{l}遣{(}つか{)}いで、薬を届けに来たの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}so I came on an errand to deliver{r}medicine.{w}{c}",
+   "tl": "so I came on an errand to deliver medicine."
   },
   {
    "id": "SC_Y/414/0/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}世が乱れている心労からか、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Perhaps it's the strain of these{r}troubled times,{w}{c}",
+   "tl": "Perhaps it's the strain of these troubled times,"
   },
   {
    "id": "SC_Y/414/0/7",
    "jp": "【美里】{r}最近は、病に苦しむ人たちも{r}増えてきているみたいで・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}but more and more people seem to be{r}falling ill lately...{w}{c}",
+   "tl": "but more and more people seem to be falling ill lately..."
   },
   {
    "id": "SC_Y/414/0/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}そうだわ。あなたは何か、{r}大きな病を{l}患{(}わずら{)}った事がある？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Oh, I know. Have you ever had a{r}serious illness?{w}{c}",
+   "tl": "Oh, I know. Have you ever had a serious illness?"
   },
   {
    "id": "SC_Y/414/0/9",
@@ -64,37 +72,44 @@
   {
    "id": "SC_Y/414/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}そうなの・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_Y/414/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}でも、今はもう健康を{r}取り戻しているという事よね？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}But that means you've got your{r}health back now, doesn't it?{w}{c}",
+   "tl": "But that means you've got your health back now, doesn't it?"
   },
   {
    "id": "SC_Y/414/2/2",
    "jp": "【美里】{r}治って、本当に良かったわ。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm so glad you recovered.{w}{c}",
+   "tl": "I'm so glad you recovered."
   },
   {
    "id": "SC_Y/414/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}この江戸には、{r}まだまだ{l}不治{(}ふ　ち{)}の病も多いの。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Here in Edo, there are still many{r}illnesses with no cure.{w}{c}",
+   "tl": "Here in Edo, there are still many illnesses with no cure."
   },
   {
    "id": "SC_Y/414/2/4",
    "jp": "【美里】{r}特に{l}労咳{(}ろうがい{)}などは{r}苦しみもひどくて・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Consumption especially brings such{r}terrible suffering...{w}{c}",
+   "tl": "Consumption especially brings such terrible suffering..."
   },
   {
    "id": "SC_Y/414/2/5",
    "jp": "【美里】{r}早く医術が進歩してどんな病も、{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I hope medicine advances soon, so{r}that every illness{w}{c}",
+   "tl": "I hope medicine advances soon, so that every illness"
   },
   {
    "id": "SC_Y/414/2/6",
    "jp": "【美里】{r}治せるようになると{r}いいのだけれど・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}can be cured...{w}{c}",
+   "tl": "can be cured..."
   },
   {
    "id": "SC_Y/414/2/7",
@@ -104,27 +119,32 @@
   {
    "id": "SC_Y/414/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【美里】{r}うふふ、{r}それはとても素敵なことだわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00202}{xa30020}【Misato】{r}Hee hee, that's wonderful.{w}{c}",
+   "tl": "Hee hee, that's wonderful."
   },
   {
    "id": "SC_Y/414/3/1",
    "jp": "【美里】{r}きっと、あなたの普段の鍛練の{r}{l}賜物{(}たまもの{)}なのね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}It must be the fruit of your daily{r}training.{w}{c}",
+   "tl": "It must be the fruit of your daily training."
   },
   {
    "id": "SC_Y/414/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【美里】{r}あッ、ごめんなさい―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00205}【Misato】{r}Ah, I'm sorry—{w}{c}",
+   "tl": "Ah, I'm sorry—"
   },
   {
    "id": "SC_Y/414/3/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}私はこれから帰って、良仁先生に{r}ご報告をしなければならないの。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I have to go back now and report to{r}Ryojin-sensei.{w}{c}",
+   "tl": "I have to go back now and report to Ryojin-sensei."
   },
   {
    "id": "SC_Y/414/3/4",
    "jp": "{xa30017}【美里】{r}それじゃあ・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}Well then...{w}{c}",
+   "tl": "Well then..."
   },
   {
    "id": "SC_Y/414/3/5",

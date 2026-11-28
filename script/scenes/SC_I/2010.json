@@ -7,33 +7,39 @@
   {
    "id": "SC_I/2010/0/0",
    "jp": "{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}那智滝{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう、お前か。{w}{c}",
-   "en": "{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう、お前か。{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey, it is you.{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "Hey, it is you."
   },
   {
    "id": "SC_I/2010/0/1",
    "jp": "【九角】{r}こうして村を回ってみて思うのだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Making the rounds of the village{r}like this, I wonder.{w}{c}",
+   "tl": "Making the rounds of the village like this, I wonder."
   },
   {
    "id": "SC_I/2010/0/2",
    "jp": "【九角】{r}村の皆がしっかりと暮らせているか？{r}困るような事はないか・・・？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Is everyone in the village living{r}well? Is anything troubling them...?{w}{c}",
+   "tl": "Is everyone in the village living well? Is anything troubling them...?"
   },
   {
    "id": "SC_I/2010/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}だが、こうして毎日見回っても、{r}いつも心配が残る。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}But even making the rounds every day{r}like this, worry always remains.{w}{c}",
+   "tl": "But even making the rounds every day like this, worry always remains."
   },
   {
    "id": "SC_I/2010/0/4",
    "jp": "【九角】{r}俺は大切なものを見落として{r}いるんじゃないか、とな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}That I may be overlooking something{r}precious.{w}{c}",
+   "tl": "That I may be overlooking something precious."
   },
   {
    "id": "SC_I/2010/0/5",
    "jp": "【九角】{r}考えすぎなのだろうか？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Am I thinking too much?{w}{c}",
+   "tl": "Am I thinking too much?"
   },
   {
    "id": "SC_I/2010/0/6",
@@ -43,27 +49,32 @@
   {
    "id": "SC_I/2010/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}そうか。はっきりいってくれるな。{r}そこがお前の良いところなのだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}I see. You do not mince words. That{r}is what is good about you.{w}{c}",
+   "tl": "I see. You do not mince words. That is what is good about you."
   },
   {
    "id": "SC_I/2010/1/1",
    "jp": "【九角】{r}だからこそ、お前の言葉は{r}信用できる・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Which is exactly why I can trust{r}what you say...{w}{c}",
+   "tl": "Which is exactly why I can trust what you say..."
   },
   {
    "id": "SC_I/2010/1/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}さて―――、もう少し回ってみるか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Now—I will make the rounds a little{r}longer.{w}{c}",
+   "tl": "Now—I will make the rounds a little longer."
   },
   {
    "id": "SC_I/2010/1/3",
    "jp": "【九角】{r}もうすぐ{l}夕餉{(}ゆうげ{)}だ。{r}お前も刻限には戻れよ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Supper is almost ready. Be back in{r}time yourself.{w}{c}",
+   "tl": "Supper is almost ready. Be back in time yourself."
   },
   {
    "id": "SC_I/2010/1/4",
    "jp": "{xa30258}【九角】{r}じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30258}【Kozunu】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_I/2010/1/5",
@@ -73,32 +84,38 @@
   {
    "id": "SC_I/2010/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}そうか・・・。ひとりでも{r}そういってくれる者がいるのなら、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}I see... If there is even one person{r}who will say so,{w}{c}",
+   "tl": "I see... If there is even one person who will say so,"
   },
   {
    "id": "SC_I/2010/2/1",
    "jp": "【九角】{r}俺のしている事も無駄ではないな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}then what I do is not in vain.{w}{c}",
+   "tl": "then what I do is not in vain."
   },
   {
    "id": "SC_I/2010/2/2",
    "jp": "【九角】{r}ましてや、お前の言葉だ。{r}有難く受け止っておくぞ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Above all, these are your words. I{r}will accept them gratefully.{w}{c}",
+   "tl": "Above all, these are your words. I will accept them gratefully."
   },
   {
    "id": "SC_I/2010/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}さて―――、もう少し回ってみるか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Now—I will make the rounds a little{r}longer.{w}{c}",
+   "tl": "Now—I will make the rounds a little longer."
   },
   {
    "id": "SC_I/2010/2/4",
    "jp": "【九角】{r}もうすぐ{l}夕餉{(}ゆうげ{)}だ。{r}お前も刻限には戻れよ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Supper is almost ready. Be back in{r}time yourself.{w}{c}",
+   "tl": "Supper is almost ready. Be back in time yourself."
   },
   {
    "id": "SC_I/2010/2/5",
    "jp": "{xa30258}【九角】{r}じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30258}【Kozunu】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_I/2010/2/6",
@@ -108,17 +125,20 @@
   {
    "id": "SC_I/2010/3/0",
    "jp": "【九角】{r}分からないか・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You do not know...{w}{c}",
+   "tl": "You do not know..."
   },
   {
    "id": "SC_I/2010/3/1",
    "jp": "【九角】{r}俺には俺、お前にはお前の{r}生きる理由があって、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I have my reason to live, and you{r}have yours,{w}{c}",
+   "tl": "I have my reason to live, and you have yours,"
   },
   {
    "id": "SC_I/2010/3/2",
    "jp": "【九角】{r}俺たちはこの天の下に{r}存在してるのかもしれんな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and perhaps that is why we exist{r}beneath this heaven...{w}{c}",
+   "tl": "and perhaps that is why we exist beneath this heaven..."
   },
   {
    "id": "SC_I/2010/3/3",
@@ -129,22 +149,26 @@
   {
    "id": "SC_I/2010/3/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}いや、これは{r}俺がいう台詞ではないな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}No, that is not a line for me to{r}speak.{w}{c}",
+   "tl": "No, that is not a line for me to speak."
   },
   {
    "id": "SC_I/2010/3/5",
    "jp": "【九角】{r}さて―――、もう少し回ってみるか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Now—I will make the rounds a little{r}longer.{w}{c}",
+   "tl": "Now—I will make the rounds a little longer."
   },
   {
    "id": "SC_I/2010/3/6",
    "jp": "【九角】{r}もうすぐ{l}夕餉{(}ゆうげ{)}だ。{r}お前も刻限には戻れよ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Supper is almost ready. Be back in{r}time yourself.{w}{c}",
+   "tl": "Supper is almost ready. Be back in time yourself."
   },
   {
    "id": "SC_I/2010/3/7",
    "jp": "{xa30258}【九角】{r}じゃあな。{w}{c}",
-   "en": ""
+   "en": "{xa30258}【Kozunu】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_I/2010/3/8",
@@ -159,42 +183,50 @@
   {
    "id": "SC_I/2010/5/0",
    "jp": "{w20}{sbi0}{bk1}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30386}【們天丸】{r}よッ―――と。{r}一人かと思うたやろ。{w}{c}",
-   "en": ""
+   "en": "{w20}{sbi0}{bk1}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30386}【Montenmaru】{r}Hup—there. Thought ya were all{r}alone, didn'tcha?{w}{c}",
+   "tl": "Hup—there. Thought ya were all alone, didn'tcha?"
   },
   {
    "id": "SC_I/2010/5/1",
    "jp": "【們天丸】{r}もんちゃんがここにおったんやでッ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Mon-chan was right here all along!{w}{c}",
+   "tl": "Mon-chan was right here all along!"
   },
   {
    "id": "SC_I/2010/5/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}ん？{r}くんくんくん―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Hm? Sniff sniff sniff—{w}{c}",
+   "tl": "Hm? Sniff sniff sniff—"
   },
   {
    "id": "SC_I/2010/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}匂う、匂うでえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}I smell it, I smell it.{w}{c}",
+   "tl": "I smell it, I smell it."
   },
   {
    "id": "SC_I/2010/5/4",
    "jp": "【們天丸】{r}おい、{r}あんた、このわいを信じるか？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Hey, you. Do ya trust me?{w}{c}",
+   "tl": "Hey, you. Do ya trust me?"
   },
   {
    "id": "SC_I/2010/5/5",
    "jp": "【們天丸】{r}細かい事はいわん。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}I won't go into the details.{w}{c}",
+   "tl": "I won't go into the details."
   },
   {
    "id": "SC_I/2010/5/6",
    "jp": "【們天丸】{r}もし、わいを信じられる{r}いうんなら、ここへ今すぐ来るんや。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}If ya say ya can trust me, come over{r}here right now.{w}{c}",
+   "tl": "If ya say ya can trust me, come over here right now."
   },
   {
    "id": "SC_I/2010/5/7",
    "jp": "【們天丸】{r}この木の下へ―――な？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Under this tree—got it?{w}{c}",
+   "tl": "Under this tree—got it?"
   },
   {
    "id": "SC_I/2010/5/8",
@@ -204,47 +236,56 @@
   {
    "id": "SC_I/2010/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}{w1}【們天丸】{r}わははははッ！！{r}ええ子や。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}{w1}【Montenmaru】{r}Wa ha ha ha ha!! Good kid.{w}{c}",
+   "tl": "Wa ha ha ha ha!! Good kid."
   },
   {
    "id": "SC_I/2010/6/1",
    "jp": "【們天丸】{r}ちゃんとわいの事、{r}信用してくれたんやなあ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}So ya really did trust me, huh?{w}{c}",
+   "tl": "So ya really did trust me, huh?"
   },
   {
    "id": "SC_I/2010/6/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}その恩恵、ちゃんと{r}受ける事ができるで―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}Now ya get to enjoy the payoff, fair{r}and square—{w}{c}",
+   "tl": "Now ya get to enjoy the payoff, fair and square—"
   },
   {
    "id": "SC_I/2010/6/3",
    "jp": "【們天丸】{r}ほら、さっそくや・・・{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}see, here it comes...{w}{c}",
+   "tl": "see, here it comes..."
   },
   {
    "id": "SC_I/2010/6/4",
    "jp": "{ef00x+0y+0w+0is}{w60}【們天丸】{r}天気雨やが、濡れずにすんだやろ？{w}{c}",
-   "en": ""
+   "en": "{ef00x+0y+0w+0is}{w60}【Montenmaru】{r}A sunshower, but ya didn't get wet,{r}did ya?{w}{c}",
+   "tl": "A sunshower, but ya didn't get wet, did ya?"
   },
   {
    "id": "SC_I/2010/6/5",
    "jp": "【們天丸】{r}ま、すぐにやむさかいに、{r}感謝も薄いやろうけどなあ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Well, it'll stop soon, so I guess ya{r}won't be too grateful.{w}{c}",
+   "tl": "Well, it'll stop soon, so I guess ya won't be too grateful."
   },
   {
    "id": "SC_I/2010/6/6",
    "jp": "{w30}{ef00x+0y+0w+0ie}【們天丸】{r}ほら、もう終いや。{w}{c}",
-   "en": ""
+   "en": "{w30}{ef00x+0y+0w+0ie}【Montenmaru】{r}See, it's over already.{w}{c}",
+   "tl": "See, it's over already."
   },
   {
    "id": "SC_I/2010/6/7",
    "jp": "【們天丸】{r}ま、これからももんちゃんの{r}いう事は信じておきや。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Anyhow, keep believin' what Mon-chan{r}tells ya from now on.{w}{c}",
+   "tl": "Anyhow, keep believin' what Mon-chan tells ya from now on."
   },
   {
    "id": "SC_I/2010/6/8",
    "jp": "【們天丸】{r}ええ事、きっとあるで～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Good things'll come your way for{r}sure~.{w}{c}",
+   "tl": "Good things'll come your way for sure~."
   },
   {
    "id": "SC_I/2010/6/9",
@@ -254,42 +295,50 @@
   {
    "id": "SC_I/2010/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}なんや、わいのいう事、{r}信用せえへんのか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}What, ya don't trust what I say?{w}{c}",
+   "tl": "What, ya don't trust what I say?"
   },
   {
    "id": "SC_I/2010/7/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}ま、すぐに天罰が{r}降りかかる事になるで～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}Well, heaven's gonna punish ya real{r}soon~.{w}{c}",
+   "tl": "Well, heaven's gonna punish ya real soon~."
   },
   {
    "id": "SC_I/2010/7/2",
    "jp": "【們天丸】{r}ほら、きよった！！{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}See, here it comes!!{w}{c}",
+   "tl": "See, here it comes!!"
   },
   {
    "id": "SC_I/2010/7/3",
    "jp": "{ef00x+0y+0w+0is}{w60}{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}{w1}【們天丸】{r}わははははッ！！{w}{c}",
-   "en": ""
+   "en": "{ef00x+0y+0w+0is}{w60}{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}{w1}【Montenmaru】{r}Wa ha ha ha ha!!{w}{c}",
+   "tl": "Wa ha ha ha ha!!"
   },
   {
    "id": "SC_I/2010/7/4",
    "jp": "【們天丸】{r}天気雨やが、{r}結構濡れてしまうやろ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}A sunshower, but it's gettin' ya{r}pretty wet, ain't it?{w}{c}",
+   "tl": "A sunshower, but it's gettin' ya pretty wet, ain't it?"
   },
   {
    "id": "SC_I/2010/7/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}わいのいう事きいて、{r}木の下に来とったら―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}If ya'd listened to me and come{r}under the tree—{w}{c}",
+   "tl": "If ya'd listened to me and come under the tree—"
   },
   {
    "id": "SC_I/2010/7/6",
    "jp": "【們天丸】{r}そないな事、{r}ならへんですんだのになあ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}none of this woulda happened.{w}{c}",
+   "tl": "none of this woulda happened."
   },
   {
    "id": "SC_I/2010/7/7",
    "jp": "【們天丸】{r}これに懲りたら、もうちょっと{r}わいの事信用してぇな。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}If ya learned your lesson, trust me{r}a little more, will ya?{w}{c}",
+   "tl": "If ya learned your lesson, trust me a little more, will ya?"
   },
   {
    "id": "SC_I/2010/7/8",
@@ -299,37 +348,44 @@
   {
    "id": "SC_I/2010/8/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}そないな事いっとったら{r}間に合わへんのや。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Talk like that and ya won't make it{r}in time.{w}{c}",
+   "tl": "Talk like that and ya won't make it in time."
   },
   {
    "id": "SC_I/2010/8/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}ほら、もう―――{r}天罰や。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}See, there it is— heaven's{r}punishment.{w}{c}",
+   "tl": "See, there it is— heaven's punishment."
   },
   {
    "id": "SC_I/2010/8/2",
    "jp": "{ef00x+0y+0w+0is}{w60}{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}【們天丸】{r}わははははッ！！{w}{c}",
-   "en": ""
+   "en": "{ef00x+0y+0w+0is}{w60}{ef13x+000y+000w+000h+000s3ci3}{ch02502}{xa30392}【Montenmaru】{r}Wa ha ha ha ha!!{w}{c}",
+   "tl": "Wa ha ha ha ha!!"
   },
   {
    "id": "SC_I/2010/8/3",
    "jp": "【們天丸】{r}天気雨やが、{r}結構濡れてまうやろ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}A sunshower, but it's gettin' ya{r}pretty darn wet, ain't it?{w}{c}",
+   "tl": "A sunshower, but it's gettin' ya pretty darn wet, ain't it?"
   },
   {
    "id": "SC_I/2010/8/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}わいのいう事きいて、{r}すぐに木の下に来とったら―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}If ya'd listened to me and come{r}under the tree right away—{w}{c}",
+   "tl": "If ya'd listened to me and come under the tree right away—"
   },
   {
    "id": "SC_I/2010/8/5",
    "jp": "【們天丸】{r}そないな事、{r}ならへんですんだのになあ。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}none of this woulda happened.{w}{c}",
+   "tl": "none of this woulda happened."
   },
   {
    "id": "SC_I/2010/8/6",
    "jp": "【們天丸】{r}これに懲りたら、もうちょっと{r}わいの事信用してぇな。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}If ya learned your lesson, trust me{r}a little more, will ya?{w}{c}",
+   "tl": "If ya learned your lesson, trust me a little more, will ya?"
   },
   {
    "id": "SC_I/2010/8/7",

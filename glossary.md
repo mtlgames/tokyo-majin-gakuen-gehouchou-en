@@ -891,4 +891,13 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 町の女 | Townswoman |
 | 聞き覚えのある笑い声 | Familiar Laughter |
 | 支奴の声 | Shido's Voice |
+| 子供の声 | Child's Voice |
+| 軽快な声 | Cheerful Voice |
+| 花音の声 | Kanon's Voice |
+| 屋台の主人 | Stall Proprietor |
+| 葛乃の声 | Katsuno's Voice |
+| 猫の声 | Cat's Voice |
+| 店の娘 | Shop Girl |
+| 子供たち | Children |
+| 店員 | Server |
 

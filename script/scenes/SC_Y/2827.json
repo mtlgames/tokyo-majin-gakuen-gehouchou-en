@@ -7,23 +7,27 @@
   {
    "id": "SC_Y/2827/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}織部神社{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よ、お前か。{w}{c}",
-   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}Oribe Shrine{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よ、お前か。{w}{c}",
-   "tl_cap": "Oribe Shrine"
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5236}{fi}Oribe Shrine{focw30}{mi0}{mu017}{ef14x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【Yukei】{r}Hey, it's you.{w}{c}",
+   "tl_cap": "Oribe Shrine",
+   "tl": "Hey, it's you."
   },
   {
    "id": "SC_Y/2827/0/1",
    "jp": "【雄慶】{r}僧である俺が神社にいるとは{r}なんだか妙なとり合わせだと思うか？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Think it's an odd match, a monk like{r}me being at a shrine?{w}{c}",
+   "tl": "Think it's an odd match, a monk like me being at a shrine?"
   },
   {
    "id": "SC_Y/2827/0/2",
    "jp": "【雄慶】{r}実は、仏教と神道には、{r}面白いつながりがあるのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Truth is, Buddhism and Shinto share{r}an interesting bond.{w}{c}",
+   "tl": "Truth is, Buddhism and Shinto share an interesting bond."
   },
   {
    "id": "SC_Y/2827/0/3",
    "jp": "【雄慶】{r}お前は《{l}本地垂迹{(}ほんちすいじゃく{)}》という言葉を{r}知っているか？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Do you know the term \"honji{r}suijaku\"?{w}{c}",
+   "tl": "Do you know the term \"honji suijaku\"?"
   },
   {
    "id": "SC_Y/2827/0/4",
@@ -38,17 +42,20 @@
   {
    "id": "SC_Y/2827/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}お、知っているか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Oh, you know it.{w}{c}",
+   "tl": "Oh, you know it."
   },
   {
    "id": "SC_Y/2827/2/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}なかなか勉強熱心だな。{r}いかにも、《本地垂迹》とは、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}You're quite the studious one.{r}Indeed, \"honji suijaku\" means{w}{c}",
+   "tl": "You're quite the studious one. Indeed, \"honji suijaku\" means"
   },
   {
    "id": "SC_Y/2827/2/2",
    "jp": "【雄慶】{r}仏が全ての{l}衆生{(}しゅじょう{)}を救うために{r}時には神に姿を変えて{l}顕{(}あらわ{)}れる事をいう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}that to save all living beings, a{r}Buddha at times appears in the form{w}{c}【Yukei】{r}of a god.{w}{c}",
+   "tl": "that to save all living beings, a Buddha at times appears in the form of a god."
   },
   {
    "id": "SC_Y/2827/2/3",
@@ -58,32 +65,38 @@
   {
    "id": "SC_Y/2827/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}うむ、難しい言葉だ。{r}世の中の全ての神は、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Mm, it's a difficult term. Every god{r}in the world{w}{c}",
+   "tl": "Mm, it's a difficult term. Every god in the world"
   },
   {
    "id": "SC_Y/2827/3/1",
    "jp": "【雄慶】{r}仏教の仏がその姿を{r}変えたものである―――{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}is a Buddha of Buddhism in a changed{r}form—{w}{c}",
+   "tl": "is a Buddha of Buddhism in a changed form—"
   },
   {
    "id": "SC_Y/2827/3/2",
    "jp": "【雄慶】{r}{l}噛{(}か{)}み{l}砕{(}くだ{)}いていえば{r}まあ、それくらいの意味だ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Put simply, that's more or less what{r}it means.{w}{c}",
+   "tl": "Put simply, that's more or less what it means."
   },
   {
    "id": "SC_Y/2827/3/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}仏の慈悲は全ての人間を救う。{r}しかし、仏のままの姿では、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}A Buddha's mercy saves all people.{r}But in a Buddha's own form,{w}{c}",
+   "tl": "A Buddha's mercy saves all people. But in a Buddha's own form,"
   },
   {
    "id": "SC_Y/2827/3/4",
    "jp": "【雄慶】{r}例えばこの神社に参拝する{r}神道の徒は救ってはやれんだろう？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}he couldn't save, say, the Shinto{r}faithful who worship at this shrine,{w}{c}【Yukei】{r}could he?{w}{c}",
+   "tl": "he couldn't save, say, the Shinto faithful who worship at this shrine, could he?"
   },
   {
    "id": "SC_Y/2827/3/5",
    "jp": "【雄慶】{r}そのために仏はわざわざ神に{r}姿を変えて顕れるというのだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}That's why the Buddha goes to the{r}trouble of appearing in the form of{w}{c}【Yukei】{r}a god, they say.{w}{c}",
+   "tl": "That's why the Buddha goes to the trouble of appearing in the form of a god, they say."
   },
   {
    "id": "SC_Y/2827/3/6",
@@ -93,27 +106,32 @@
   {
    "id": "SC_Y/2827/4/0",
    "jp": "【雄慶】{r}例を挙げれば、神道でこの現世の{r}全ての摂理を司るとされている{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}For example, Ame-no-Minakanushi,{r}said in Shinto to govern all the{w}{c}【Yukei】{r}laws of this world,{w}{c}",
+   "tl": "For example, Ame-no-Minakanushi, said in Shinto to govern all the laws of this world,"
   },
   {
    "id": "SC_Y/2827/4/1",
    "jp": "【雄慶】{r}{l}天之御中主神{(}あめのみなかぬしのかみ{)}の正体は{r}全ての徳を体現する{l}大日如来{(}だいにちにょらい{)}であり、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}is in truth Dainichi Nyorai, who{r}embodies every virtue,{w}{c}",
+   "tl": "is in truth Dainichi Nyorai, who embodies every virtue,"
   },
   {
    "id": "SC_Y/2827/4/2",
    "jp": "【雄慶】{r}悪霊を退散させる力を持つという{r}{l}須佐之男命{(}すさのおのみこと{)}は、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}and Susanoo, said to have the power{r}to drive off evil spirits,{w}{c}",
+   "tl": "and Susanoo, said to have the power to drive off evil spirits,"
   },
   {
    "id": "SC_Y/2827/4/3",
    "jp": "【雄慶】{r}同じ意味合いを持つ{r}{l}不動明王{(}ふどうみょうおう{)}であるとも思える・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}might be seen as Fudo Myoo, who{r}holds the same meaning...{w}{c}",
+   "tl": "might be seen as Fudo Myoo, who holds the same meaning..."
   },
   {
    "id": "SC_Y/2827/4/4",
    "jp": "【雄慶】{r}こうして見てみると、{r}中々興味深いものだろう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Looked at this way, it's rather{r}fascinating, isn't it?{w}{c}",
+   "tl": "Looked at this way, it's rather fascinating, isn't it?"
   },
   {
    "id": "SC_Y/2827/4/5",
@@ -123,37 +141,44 @@
   {
    "id": "SC_Y/2827/5/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【九桐】{r}破戒僧とはいいながら―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【Kudo】{r}Corrupt monk though I may be—{w}{c}",
+   "tl": "Corrupt monk though I may be—"
   },
   {
    "id": "SC_Y/2827/5/1",
    "jp": "【九桐】{r}やはり霊地の{l}静謐{(}せいひつ{)}な空気は{r}いいものだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}the tranquil air of a sacred place{r}is still a fine thing.{w}{c}",
+   "tl": "the tranquil air of a sacred place is still a fine thing."
   },
   {
    "id": "SC_Y/2827/5/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}ここのところ、少し腰を落ちつければ、{r}思い浮かぶのはあの事ばかりだ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Lately, whenever I settle down a{r}little, that's all that comes to{w}{c}【Kudo】{r}mind...{w}{c}",
+   "tl": "Lately, whenever I settle down a little, that's all that comes to mind..."
   },
   {
    "id": "SC_Y/2827/5/3",
    "jp": "【九桐】{r}{l}宮本{(}みやもと{)}　{l}武蔵{(}むさし{)}―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Musashi Miyamoto—{w}{c}",
+   "tl": "Musashi Miyamoto—"
   },
   {
    "id": "SC_Y/2827/5/4",
    "jp": "【九桐】{r}最強を誇り、{r}蘇ってなお強さを求めていた・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}He prided himself as the strongest,{r}and even revived, still sought{w}{c}【Kudo】{r}strength...{w}{c}",
+   "tl": "He prided himself as the strongest, and even revived, still sought strength..."
   },
   {
    "id": "SC_Y/2827/5/5",
    "jp": "【九桐】{r}武人としてその執着には{r}恐るべきものがあるが、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}As a warrior, that obsession of his{r}is a fearsome thing, but{w}{c}",
+   "tl": "As a warrior, that obsession of his is a fearsome thing, but"
   },
   {
    "id": "SC_Y/2827/5/6",
    "jp": "【九桐】{r}人生、悔いは残したくは{r}ないものだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}in life, one doesn't want to leave{r}regrets behind.{w}{c}",
+   "tl": "in life, one doesn't want to leave regrets behind."
   },
   {
    "id": "SC_Y/2827/5/7",
@@ -168,7 +193,8 @@
   {
    "id": "SC_Y/2827/7/0",
    "jp": "【九桐】{r}うむ・・・。恐らく宮本に、全く{r}悔いがなければ{l}蘇{(}よみがえ{)}る事もなかったろう。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Mm... Had Miyamoto had no regrets at{r}all, he likely never would have{w}{c}【Kudo】{r}revived.{w}{c}",
+   "tl": "Mm... Had Miyamoto had no regrets at all, he likely never would have revived."
   },
   {
    "id": "SC_Y/2827/7/1",
@@ -178,32 +204,38 @@
   {
    "id": "SC_Y/2827/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}おいおい、まさか、{r}本気じゃあるまいな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}Hey now, surely you're not serious.{w}{c}",
+   "tl": "Hey now, surely you're not serious."
   },
   {
    "id": "SC_Y/2827/8/1",
    "jp": "【九桐】{r}お前も{r}この世に残した悔いにしがみついて{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}You don't mean to say you'd also{r}cling to regrets left in this world{w}{c}",
+   "tl": "You don't mean to say you'd also cling to regrets left in this world"
   },
   {
    "id": "SC_Y/2827/8/2",
    "jp": "【九桐】{r}{l}二度{(}ふたたび{)}の生を得たいなどと{r}いうのではないだろう？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}and want a second life, do you?{w}{c}",
+   "tl": "and want a second life, do you?"
   },
   {
    "id": "SC_Y/2827/8/3",
    "jp": "【九桐】{r}そんな事をすれば、{r}宮本の時と同じく―――{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Do that, and just like with{r}Miyamoto—{w}{c}",
+   "tl": "Do that, and just like with Miyamoto—"
   },
   {
    "id": "SC_Y/2827/8/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}行き着く先は、見えているじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}it's plain to see where you'd end{r}up.{w}{c}",
+   "tl": "it's plain to see where you'd end up."
   },
   {
    "id": "SC_Y/2827/8/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}何て、{l}殺伐{(}さつばつ{)}とするまでもなく、{r}お前には分かってるよな？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}No need to get grim about it,{r}though. You understand that, right?{w}{c}",
+   "tl": "No need to get grim about it, though. You understand that, right?"
   },
   {
    "id": "SC_Y/2827/8/6",
@@ -213,17 +245,20 @@
   {
    "id": "SC_Y/2827/9/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}とはいえ、全く悔いを残さない事など{r}それこそ{l}解脱{(}げだつ{)}の境地だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Still, leaving no regrets at{r}all—that's the very state of{w}{c}【Kudo】{r}enlightenment.{w}{c}",
+   "tl": "Still, leaving no regrets at all—that's the very state of enlightenment."
   },
   {
    "id": "SC_Y/2827/9/1",
    "jp": "【九桐】{r}俺は俺の{r}信じるように生きる―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'll live the way I believe in—{w}{c}",
+   "tl": "I'll live the way I believe in—"
   },
   {
    "id": "SC_Y/2827/9/2",
    "jp": "【九桐】{r}それが、一番なんだと思っているよ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}That's what I think is best.{w}{c}",
+   "tl": "That's what I think is best."
   },
   {
    "id": "SC_Y/2827/9/3",

@@ -7,33 +7,39 @@
   {
    "id": "SC_I/2827/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}雹の屋敷{focw30}{mi0}{mu017}{ef15x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【雹】{r}おォ、そなたか。{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Hyo's Manor{focw30}{mi0}{mu017}{ef15x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【雹】{r}おォ、そなたか。{w}{c}",
-   "tl_cap": "Hyo's Manor"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Hyo's Manor{focw30}{mi0}{mu017}{ef15x+000y+000w+000h+000s3ci3}{ch02600}{xa30400}【Hyo】{r}Oh, it is you.{w}{c}",
+   "tl_cap": "Hyo's Manor",
+   "tl": "Oh, it is you."
   },
   {
    "id": "SC_I/2827/0/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}今、こうしての、ガンリュウの中に{r}流れておる《河》のせせらぎに{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Just now I was listening closely to{r}the murmur of the \"river\" that flows{w}{c}【Hyo】{r}within Ganryu.{w}{c}",
+   "tl": "Just now I was listening closely to the murmur of the \"river\" that flows within Ganryu."
   },
   {
    "id": "SC_I/2827/0/2",
    "jp": "【雹】{r}耳を澄ませていたところじゃ。{r}こうしておると、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Doing so,{w}{c}",
+   "tl": "Doing so,"
   },
   {
    "id": "SC_I/2827/0/3",
    "jp": "【雹】{r}何とも落ちついた{r}気持ちになる・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I come to feel ever so calm...{w}{c}",
+   "tl": "I come to feel ever so calm..."
   },
   {
    "id": "SC_I/2827/0/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}それはの、わらわの中にも、{r}《河》が流れておるからじゃ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}That is because a \"river\" flows{r}within me as well.{w}{c}",
+   "tl": "That is because a \"river\" flows within me as well."
   },
   {
    "id": "SC_I/2827/0/5",
    "jp": "【雹】{r}そなたには分かるか？{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Do you understand?{w}{c}",
+   "tl": "Do you understand?"
   },
   {
    "id": "SC_I/2827/0/6",
@@ -48,17 +54,20 @@
   {
    "id": "SC_I/2827/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}そうじゃ、{r}そなたの思うた通り―――{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}Yes, it is just as you thought—{w}{c}",
+   "tl": "Yes, it is just as you thought—"
   },
   {
    "id": "SC_I/2827/2/1",
    "jp": "【雹】{r}わらわの―――{r}人の中の《河》とは、{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}The \"river\" within me— within a{r}person—{w}{c}",
+   "tl": "The \"river\" within me— within a person—"
   },
   {
    "id": "SC_I/2827/2/2",
    "jp": "【雹】{r}全身を巡る{r}血の《河》の事じゃ・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}is the \"river\" of blood that flows{r}through the whole body...{w}{c}",
+   "tl": "is the \"river\" of blood that flows through the whole body..."
   },
   {
    "id": "SC_I/2827/2/3",
@@ -74,22 +83,26 @@
   {
    "id": "SC_I/2827/3/1",
    "jp": "【雹】{r}そなたは自らの中にある{r}《河》を感じる事ができぬのか。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}Can you not feel the \"river\" within{r}yourself?{w}{c}",
+   "tl": "Can you not feel the \"river\" within yourself?"
   },
   {
    "id": "SC_I/2827/3/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【雹】{r}少し残念じゃが、{r}意識を静かにもてば、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02604}【Hyo】{r}That is a little sad, but if you{r}hold your mind still,{w}{c}",
+   "tl": "That is a little sad, but if you hold your mind still,"
   },
   {
    "id": "SC_I/2827/3/3",
    "jp": "【雹】{r}やがてはそのせせらぎが{r}聞こえてこよう。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}in time you shall hear its murmur.{w}{c}",
+   "tl": "in time you shall hear its murmur."
   },
   {
    "id": "SC_I/2827/3/4",
    "jp": "【雹】{r}そなたの全身を巡る血の{r}《河》のせせらぎが・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}The murmur of the \"river\" of blood{r}that flows through your whole{w}{c}【Hyo】{r}body...{w}{c}",
+   "tl": "The murmur of the \"river\" of blood that flows through your whole body..."
   },
   {
    "id": "SC_I/2827/3/5",
@@ -99,27 +112,32 @@
   {
    "id": "SC_I/2827/4/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02606}【雹】{r}ガンリュウ、そしてわらわの中には、{r}河が流れておる。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02606}【Hyo】{r}Within Ganryu, and within me, a{r}river flows.{w}{c}",
+   "tl": "Within Ganryu, and within me, a river flows."
   },
   {
    "id": "SC_I/2827/4/1",
    "jp": "【雹】{r}だからこうして、{r}じっと耳を澄ましていれば―――{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}And so, if I listen closely, quite{r}still, like this—{w}{c}",
+   "tl": "And so, if I listen closely, quite still, like this—"
   },
   {
    "id": "SC_I/2827/4/2",
    "jp": "【雹】{r}それと溶けあう事ができる。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I can melt together with it.{w}{c}",
+   "tl": "I can melt together with it."
   },
   {
    "id": "SC_I/2827/4/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}溶けあって、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Melting together,{w}{c}",
+   "tl": "Melting together,"
   },
   {
    "id": "SC_I/2827/4/4",
    "jp": "【雹】{r}わらわは生きておるのだと、{r}しっかり感ずる事ができる・・・。{w}{c}",
-   "en": ""
+   "en": "【Hyo】{r}I can feel truly that I am alive...{w}{c}",
+   "tl": "I can feel truly that I am alive..."
   },
   {
    "id": "SC_I/2827/4/5",

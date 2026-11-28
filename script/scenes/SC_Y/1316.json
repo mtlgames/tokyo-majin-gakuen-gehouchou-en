@@ -7,7 +7,8 @@
   {
    "id": "SC_Y/1316/0/0",
    "jp": "{sbr0}{se045}{sbr1}{se107}{sbr2}{se105}{sbr3}{se022}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}道場{focw30}{mi0}{mu014}{_}",
-   "en": ""
+   "en": "{sbr0}{se045}{sbr1}{se107}{sbr2}{se105}{sbr3}{se022}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4116}{fi}Dojo{focw30}{mi0}{mu014}{_}",
+   "tl_cap": "Dojo"
   },
   {
    "id": "SC_Y/1316/1/0",
@@ -22,32 +23,38 @@
   {
    "id": "SC_Y/1316/3/0",
    "jp": "{w90}{sbi0}{bk2}{w120}{ef13x+000y+000w+000h+000s3ci3}{ch01400}{xa30212}【美冬】{r}奇遇だな。{w}{c}",
-   "en": ""
+   "en": "{w90}{sbi0}{bk2}{w120}{ef13x+000y+000w+000h+000s3ci3}{ch01400}{xa30212}【Mifuyu】{r}What a coincidence.{w}{c}",
+   "tl": "What a coincidence."
   },
   {
    "id": "SC_Y/1316/3/1",
    "jp": "【美冬】{r}いや、お前がここに来るのは{r}極めて自然な事か。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}No, it is only natural for you to{r}come here.{w}{c}",
+   "tl": "No, it is only natural for you to come here."
   },
   {
    "id": "SC_Y/1316/3/2",
    "jp": "【美冬】{r}私がここにいる方が珍しい。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}It is rarer for me to be here.{w}{c}",
+   "tl": "It is rarer for me to be here."
   },
   {
    "id": "SC_Y/1316/3/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}それよりも、最近、何だか、{r}寝ても寝た気がしなくてな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}More to the point, lately, somehow,{r}even when I sleep I do not feel{w}{c}【Mifuyu】{r}rested.{w}{c}",
+   "tl": "More to the point, lately, somehow, even when I sleep I do not feel rested."
   },
   {
    "id": "SC_Y/1316/3/4",
    "jp": "【美冬】{r}まるで、ずっと起きてるかのように、{r}身体が疲れている時がある。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}At times my body is tired, as though{r}I had been awake the whole time.{w}{c}",
+   "tl": "At times my body is tired, as though I had been awake the whole time."
   },
   {
    "id": "SC_Y/1316/3/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}いろいろあったんで、少し、{r}気が張っているのかもしれないな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}Much has happened, so perhaps I am a{r}little on edge.{w}{c}",
+   "tl": "Much has happened, so perhaps I am a little on edge."
   },
   {
    "id": "SC_Y/1316/3/6",
@@ -58,17 +65,20 @@
   {
    "id": "SC_Y/1316/3/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}お前には、感謝している。私に、{r}いろいろな事を気付かせてくれたから。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}I am grateful to you. You made me{r}realize a great many things.{w}{c}",
+   "tl": "I am grateful to you. You made me realize a great many things."
   },
   {
    "id": "SC_Y/1316/3/8",
    "jp": "【美冬】{r}いつか礼が出来ればと、{r}そう思っている。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}I hope that one day I can repay you.{w}{c}",
+   "tl": "I hope that one day I can repay you."
   },
   {
    "id": "SC_Y/1316/3/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}お前の方には私と出会ってよかったと{r}思えるような事はあったか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}And you—has anything happened that{r}made you glad you met me?{w}{c}",
+   "tl": "And you—has anything happened that made you glad you met me?"
   },
   {
    "id": "SC_Y/1316/3/10",
@@ -78,22 +88,26 @@
   {
    "id": "SC_Y/1316/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【美冬】{r}そ、そうか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【Mifuyu】{r}I-I see.{w}{c}",
+   "tl": "I-I see."
   },
   {
    "id": "SC_Y/1316/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}それはよかった。{r}私とても、捨てたものではない。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}I am glad. So even I am not{r}worthless.{w}{c}",
+   "tl": "I am glad. So even I am not worthless."
   },
   {
    "id": "SC_Y/1316/4/2",
    "jp": "【美冬】{r}そういう事だな。{r}すっきりした。時間を取らせたな。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}That is how it is, then. I feel much{r}better. Forgive me for taking your{w}{c}【Mifuyu】{r}time.{w}{c}",
+   "tl": "That is how it is, then. I feel much better. Forgive me for taking your time."
   },
   {
    "id": "SC_Y/1316/4/3",
    "jp": "{xa30216}{w1}【美冬】{r}かたじけない。{r}では、失礼する。{w}{c}",
-   "en": ""
+   "en": "{xa30216}{w1}【Mifuyu】{r}I am obliged. Now, I shall take my{r}leave.{w}{c}",
+   "tl": "I am obliged. Now, I shall take my leave."
   },
   {
    "id": "SC_Y/1316/4/4",
@@ -103,27 +117,32 @@
   {
    "id": "SC_Y/1316/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01405}【美冬】{r}―――！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01405}【Mifuyu】{r}—!!{w}{c}",
+   "tl": "—!!"
   },
   {
    "id": "SC_Y/1316/5/1",
    "jp": "【美冬】{r}そ、そうか。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}I-I see.{w}{c}",
+   "tl": "I-I see."
   },
   {
    "id": "SC_Y/1316/5/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}それは―――すまなかった。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}That is—I am sorry.{w}{c}",
+   "tl": "That is—I am sorry."
   },
   {
    "id": "SC_Y/1316/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}役に立てなくてすまんな。{r}償いは、実戦でさせてもらおう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Forgive me for being of no use. I{r}shall make amends in real battle.{w}{c}",
+   "tl": "Forgive me for being of no use. I shall make amends in real battle."
   },
   {
    "id": "SC_Y/1316/5/4",
    "jp": "{xa30214}【美冬】{r}失礼する。{w}{c}",
-   "en": ""
+   "en": "{xa30214}【Mifuyu】{r}I take my leave.{w}{c}",
+   "tl": "I take my leave."
   },
   {
    "id": "SC_Y/1316/5/5",
@@ -133,47 +152,56 @@
   {
    "id": "SC_Y/1316/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}こ、困らせる{r}つもりはなかったのだ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}I-I did not mean to trouble you.{w}{c}",
+   "tl": "I-I did not mean to trouble you."
   },
   {
    "id": "SC_Y/1316/6/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}そこまでして{r}結論を出す事もあるまい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}There is no need to go that far to{r}reach an answer.{w}{c}",
+   "tl": "There is no need to go that far to reach an answer."
   },
   {
    "id": "SC_Y/1316/6/2",
    "jp": "【美冬】{r}考え過ぎるのもつまらん事だ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Thinking too hard is a dull thing to{r}do.{w}{c}",
+   "tl": "Thinking too hard is a dull thing to do."
   },
   {
    "id": "SC_Y/1316/6/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01404}【美冬】{r}・・・ん？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01404}【Mifuyu】{r}...Hm?{w}{c}",
+   "tl": "...Hm?"
   },
   {
    "id": "SC_Y/1316/6/4",
    "jp": "【美冬】{r}こ、これも―――私がお前に{r}教わったものだ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Th-This too—is something I learned{r}from you.{w}{c}",
+   "tl": "Th-This too—is something I learned from you."
   },
   {
    "id": "SC_Y/1316/6/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【美冬】{r}はははッ！！{r}そういう事だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01402}【Mifuyu】{r}Ha ha ha!! That is how it is.{w}{c}",
+   "tl": "Ha ha ha!! That is how it is."
   },
   {
    "id": "SC_Y/1316/6/6",
    "jp": "【美冬】{r}やはり私は―――お前とその仲間に{r}会ってかなり変わったらしいな。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}It seems I really have changed a{r}great deal since meeting you and{w}{c}【Mifuyu】{r}your comrades.{w}{c}",
+   "tl": "It seems I really have changed a great deal since meeting you and your comrades."
   },
   {
    "id": "SC_Y/1316/6/7",
    "jp": "【美冬】{r}本当に、自分でもわかるくらいに{r}おもしろい物言いをするようになった。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Truly, I have started talking in{r}amusing ways, so much that even I{w}{c}【Mifuyu】{r}can tell.{w}{c}",
+   "tl": "Truly, I have started talking in amusing ways, so much that even I can tell."
   },
   {
    "id": "SC_Y/1316/6/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}本当に感謝している。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}I am truly grateful.{w}{c}",
+   "tl": "I am truly grateful."
   },
   {
    "id": "SC_Y/1316/6/9",
@@ -184,7 +212,8 @@
   {
    "id": "SC_Y/1316/6/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}さて、それでは失礼する。{r}―――御免。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Well then, I shall take my leave.{r}—Farewell.{w}{c}",
+   "tl": "Well then, I shall take my leave. —Farewell."
   },
   {
    "id": "SC_Y/1316/6/11",
@@ -194,47 +223,56 @@
   {
    "id": "SC_Y/1316/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}{xa30226}【ピセル】{r}{l}Ｂｏｎｊｏｕｒ{(}こ　ん　に　ち　は{)}．{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}{xa30226}【Pisel】{r}Bonjour (hello).{w}{c}",
+   "tl": "Bonjour (hello)."
   },
   {
    "id": "SC_Y/1316/7/1",
    "jp": "【ピセル】{r}ミフユは今、眠っています。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}Mifuyu is asleep now.{w}{c}",
+   "tl": "Mifuyu is asleep now."
   },
   {
    "id": "SC_Y/1316/7/2",
    "jp": "【ピセル】{r}ワタシは、そういう時しか、{r}こうして、表に出れません。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}Only at such times can I come to the{r}surface like this.{w}{c}",
+   "tl": "Only at such times can I come to the surface like this."
   },
   {
    "id": "SC_Y/1316/7/3",
    "jp": "【ピセル】{r}もっと、貴方と{r}いろいろな話をしたいのですが・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}I would like to talk with you about{r}many more things, but...{w}{c}",
+   "tl": "I would like to talk with you about many more things, but..."
   },
   {
    "id": "SC_Y/1316/7/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01506}【ピセル】{r}戦争とは、惨いものです。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01506}【Pisel】{r}War is a cruel thing.{w}{c}",
+   "tl": "War is a cruel thing."
   },
   {
    "id": "SC_Y/1316/7/5",
    "jp": "【ピセル】{r}いつの時代、どこの国でも、{r}それは変わりはしません。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}In every age, in every land, that{r}does not change.{w}{c}",
+   "tl": "In every age, in every land, that does not change."
   },
   {
    "id": "SC_Y/1316/7/6",
    "jp": "【ピセル】{r}人々が流す血の色が等しく{r}真紅であるように・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}Just as the blood people shed is the{r}same crimson for all...{w}{c}",
+   "tl": "Just as the blood people shed is the same crimson for all..."
   },
   {
    "id": "SC_Y/1316/7/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}【ピセル】{r}貴方はどのように考えますか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}【Pisel】{r}What do you think?{w}{c}",
+   "tl": "What do you think?"
   },
   {
    "id": "SC_Y/1316/7/8",
    "jp": "【ピセル】{r}人が人である以上、争いとは{r}避けられないものでしょうか？{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}So long as people are people, is{r}conflict unavoidable?{w}{c}",
+   "tl": "So long as people are people, is conflict unavoidable?"
   },
   {
    "id": "SC_Y/1316/7/9",
@@ -255,32 +293,38 @@
   {
    "id": "SC_Y/1316/9/1",
    "jp": "【ピセル】{r}歴史が動き続ける為の{r}避けられぬ犠牲・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}An unavoidable sacrifice so that{r}history may keep moving...{w}{c}",
+   "tl": "An unavoidable sacrifice so that history may keep moving..."
   },
   {
    "id": "SC_Y/1316/9/2",
    "jp": "【ピセル】{r}それもまた真実なのでしょうね・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}That, too, must be a truth...{w}{c}",
+   "tl": "That, too, must be a truth..."
   },
   {
    "id": "SC_Y/1316/9/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01501}【ピセル】{r}でも、これだけは忘れないで。{r}戦争で失われていく命の{l}殆{(}ほとん{)}どは、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01501}【Pisel】{r}But never forget this. Nearly all{r}the lives lost in war{w}{c}",
+   "tl": "But never forget this. Nearly all the lives lost in war"
   },
   {
    "id": "SC_Y/1316/9/4",
    "jp": "【ピセル】{r}その名も記憶されず{r}忘れ去られていくだけなのです。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}are simply forgotten, without even{r}their names being remembered.{w}{c}",
+   "tl": "are simply forgotten, without even their names being remembered."
   },
   {
    "id": "SC_Y/1316/9/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01503}【ピセル】{r}彼らは自らに生の意義を問いかけ、{r}{l}怯{(}おび{)}え、泣いています。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01503}【Pisel】{r}They ask themselves what their lives{r}meant, and they tremble, and they{w}{c}【Pisel】{r}weep.{w}{c}",
+   "tl": "They ask themselves what their lives meant, and they tremble, and they weep."
   },
   {
    "id": "SC_Y/1316/9/6",
    "jp": "【ピセル】{r}ワタシにはそれが分かります。{r}そんな命を{l}沢山{(}たくさん{)}見てきたから・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}I understand that. Because I have{r}seen so many such lives...{w}{c}",
+   "tl": "I understand that. Because I have seen so many such lives..."
   },
   {
    "id": "SC_Y/1316/9/7",
@@ -290,17 +334,20 @@
   {
    "id": "SC_Y/1316/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}{xa30231}【ピセル】{r}{l}Ｍｅｒｃｉ{(}あ　り　が　と　う{)}―――．{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01500}{xa30231}【Pisel】{r}Merci (thank you)—.{w}{c}",
+   "tl": "Merci (thank you)—."
   },
   {
    "id": "SC_Y/1316/10/1",
    "jp": "【ピセル】{r}ワタシは貴方への{r}助力を惜しみません・・・。{w}{c}",
-   "en": ""
+   "en": "【Pisel】{r}I will spare nothing to help you...{w}{c}",
+   "tl": "I will spare nothing to help you..."
   },
   {
    "id": "SC_Y/1316/10/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01503}{xa30239}【ピセル】{r}{l}Ｄｉｅｕ　ｖｏｕｓ　ｓｏｉｔ{(}か　　　　　　み　　　　　　の{)}{r}{l}ｅｎ　ａｉｄｅ{(}　ご　　か　　ご　　を　　{)}―――．{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01503}{xa30239}【Pisel】{r}Dieu vous soit en aide—May God be{r}with you.{w}{c}",
+   "tl": "Dieu vous soit en aide—May God be with you."
   },
   {
    "id": "SC_Y/1316/10/3",
@@ -321,22 +368,26 @@
   {
    "id": "SC_Y/1316/12/1",
    "jp": "{w60}【美冬】{r}・・・ッ！！{w}{c}",
-   "en": ""
+   "en": "{w60}【Mifuyu】{r}...!!{w}{c}",
+   "tl": "...!!"
   },
   {
    "id": "SC_Y/1316/12/2",
    "jp": "{xa30219}{w30}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w60}{xa30215}【美冬】{r}し、し・・・失礼・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30219}{w30}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w60}{xa30215}【Mifuyu】{r}P-P... Pardon me...{w}{c}",
+   "tl": "P-P... Pardon me..."
   },
   {
    "id": "SC_Y/1316/12/3",
    "jp": "【美冬】{r}お前であったとは・・・。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}I did not know it was you...{w}{c}",
+   "tl": "I did not know it was you..."
   },
   {
    "id": "SC_Y/1316/12/4",
    "jp": "【美冬】{r}す、すまないが、今日のところは{r}御引取り願いたい・・・。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}I-I am sorry, but I must ask you to{r}leave for today...{w}{c}",
+   "tl": "I-I am sorry, but I must ask you to leave for today..."
   },
   {
    "id": "SC_Y/1316/12/5",

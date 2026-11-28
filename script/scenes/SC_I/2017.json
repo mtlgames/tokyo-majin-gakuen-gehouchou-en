@@ -7,8 +7,9 @@
   {
    "id": "SC_I/2017/0/0",
    "jp": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}弥勒の工房{focw30}{sbi0}{bk0}{w10}【弥勒】{r}・・・・・・。{w}{c}",
-   "en": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}弥勒の工房{focw30}{sbi0}{bk0}{w10}【Miroku】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{sbr0}{se014}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Miroku's Workshop{focw30}{sbi0}{bk0}{w10}【Miroku】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Miroku's Workshop"
   },
   {
    "id": "SC_I/2017/0/1",
@@ -53,42 +54,50 @@
   {
    "id": "SC_I/2017/2/0",
    "jp": "{xa30334}【弥勒】{r}ん・・・？{w}{c}",
-   "en": ""
+   "en": "{xa30334}【Miroku】{r}Hm...?{w}{c}",
+   "tl": "Hm...?"
   },
   {
    "id": "SC_I/2017/2/1",
    "jp": "{mi0}{mu11}{ef15x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}君か・・・。{r}それにもう夕刻とは・・・。{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu11}{ef15x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}It is you... And dusk already...{w}{c}",
+   "tl": "It is you... And dusk already..."
   },
   {
    "id": "SC_I/2017/2/2",
    "jp": "【弥勒】{r}夢中になるあまり{r}どうやら時を忘れていたようだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}I was so absorbed, it seems I lost{r}track of time.{w}{c}",
+   "tl": "I was so absorbed, it seems I lost track of time."
   },
   {
    "id": "SC_I/2017/2/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}たまにあるんだ。{r}食事も睡眠も忘れて彫りつづけて、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}It happens now and then. I carve on,{r}forgetting food and sleep,{w}{c}",
+   "tl": "It happens now and then. I carve on, forgetting food and sleep,"
   },
   {
    "id": "SC_I/2017/2/4",
    "jp": "【弥勒】{r}・・・倒れる事がな。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}...until I collapse.{w}{c}",
+   "tl": "...until I collapse."
   },
   {
    "id": "SC_I/2017/2/5",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}{xa30338}【弥勒】{r}助かった。{r}―――礼をいう。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}{xa30338}【Miroku】{r}You saved me. —My thanks.{w}{c}",
+   "tl": "You saved me. —My thanks."
   },
   {
    "id": "SC_I/2017/2/6",
    "jp": "【弥勒】{r}そうだ、{r}よければ飯でも食っていけ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Yes. If you like, stay and eat.{w}{c}",
+   "tl": "Yes. If you like, stay and eat."
   },
   {
    "id": "SC_I/2017/2/7",
    "jp": "【弥勒】{r}今、用意しよう―――。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}I will prepare it now—{w}{c}",
+   "tl": "I will prepare it now—"
   },
   {
    "id": "SC_I/2017/2/8",

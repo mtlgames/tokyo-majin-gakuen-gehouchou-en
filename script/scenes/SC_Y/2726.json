@@ -7,22 +7,26 @@
   {
    "id": "SC_Y/2726/0/0",
    "jp": "{sbr0}{se110}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5235}{fi}道場{focw30}{mi0}{mu17}{_}",
-   "en": ""
+   "en": "{sbr0}{se110}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5235}{fi}Dojo{focw30}{mi0}{mu17}{_}",
+   "tl_cap": "Dojo"
   },
   {
    "id": "SC_Y/2726/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}{xa30212}【美冬】{r}よお。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}{xa30212}【Mifuyu】{r}Hey.{w}{c}",
+   "tl": "Hey."
   },
   {
    "id": "SC_Y/2726/1/1",
    "jp": "【美冬】{r}今日は色んな奴が来ていて{r}道場も{l}殊{(}こと{)}の{l}外{(}ほか{)}、賑やかだぞ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}All sorts of people are here today,{r}so the dojo is unusually lively.{w}{c}",
+   "tl": "All sorts of people are here today, so the dojo is unusually lively."
   },
   {
    "id": "SC_Y/2726/1/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01402}【美冬】{r}そうだ、たまにはお前も{r}刀を握ってみてはどうだ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01402}【Mifuyu】{r}I know. Why not try holding a sword{r}yourself for once?{w}{c}",
+   "tl": "I know. Why not try holding a sword yourself for once?"
   },
   {
    "id": "SC_Y/2726/1/3",
@@ -32,47 +36,56 @@
   {
    "id": "SC_Y/2726/2/0",
    "jp": "{xa30217}【美冬】{r}ふふ、随分と気軽に請け負ったな？{w}{c}",
-   "en": ""
+   "en": "{xa30217}【Mifuyu】{r}Heh, you agreed to that rather{r}lightly, did you not?{w}{c}",
+   "tl": "Heh, you agreed to that rather lightly, did you not?"
   },
   {
    "id": "SC_Y/2726/2/1",
    "jp": "【美冬】{r}まあお前には武道の筋がある。{r}取り回せぬ事はないだろうが―――、{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Well, you have a talent for the{r}martial arts. You could surely{w}{c}【Mifuyu】{r}handle one, but—{w}{c}",
+   "tl": "Well, you have a talent for the martial arts. You could surely handle one, but—"
   },
   {
    "id": "SC_Y/2726/2/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}真剣の扱いを甘く見ていると、{r}痛い目を見るぞ？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}take the handling of a real blade{r}lightly and you will get hurt, you{w}{c}【Mifuyu】{r}know?{w}{c}",
+   "tl": "take the handling of a real blade lightly and you will get hurt, you know?"
   },
   {
    "id": "SC_Y/2726/2/3",
    "jp": "【美冬】{r}まあ、それでも尚と{r}いうのなら、止めはせぬが・・・、{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Still, if you insist even so, I will{r}not stop you...{w}{c}",
+   "tl": "Still, if you insist even so, I will not stop you..."
   },
   {
    "id": "SC_Y/2726/2/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30005}【京梧】{r}へへッ、やめとけよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30005}【Kyogo】{r}Heh heh, forget it.{w}{c}",
+   "tl": "Heh heh, forget it."
   },
   {
    "id": "SC_Y/2726/2/5",
    "jp": "【京梧】{r}そんなもん、{r}お前にゃ似合わねェよ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That kinda thing don't suit ya.{w}{c}",
+   "tl": "That kinda thing don't suit ya."
   },
   {
    "id": "SC_Y/2726/2/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}・・・そうだな。{r}私も蓬莱寺に同感だ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}...Indeed. I agree with Horaiji.{w}{c}",
+   "tl": "...Indeed. I agree with Horaiji."
   },
   {
    "id": "SC_Y/2726/2/7",
    "jp": "【美冬】{r}つまらん誘いをしてすまなかった。{r}許してくれ。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Forgive me for such a foolish{r}invitation. Please excuse me.{w}{c}",
+   "tl": "Forgive me for such a foolish invitation. Please excuse me."
   },
   {
    "id": "SC_Y/2726/2/8",
    "jp": "{xa30214}【美冬】{r}・・・失礼する。{w}{c}",
-   "en": ""
+   "en": "{xa30214}【Mifuyu】{r}...I take my leave.{w}{c}",
+   "tl": "...I take my leave."
   },
   {
    "id": "SC_Y/2726/2/9",
@@ -83,12 +96,14 @@
   {
    "id": "SC_Y/2726/2/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00115}【京梧】{r}何もあそこまで{r}謝る事もねェと思うが・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00115}【Kyogo】{r}Ain't no need to apologize that{r}much, if ya ask me...{w}{c}",
+   "tl": "Ain't no need to apologize that much, if ya ask me..."
   },
   {
    "id": "SC_Y/2726/2/11",
    "jp": "【京梧】{r}まったくお堅い奴だぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What a stiff, I swear.{w}{c}",
+   "tl": "What a stiff, I swear."
   },
   {
    "id": "SC_Y/2726/2/12",
@@ -98,32 +113,38 @@
   {
    "id": "SC_Y/2726/3/0",
    "jp": "{xa30217}【美冬】{r}ふふ、やはりそうか。{w}{c}",
-   "en": ""
+   "en": "{xa30217}【Mifuyu】{r}Heh, I thought as much.{w}{c}",
+   "tl": "Heh, I thought as much."
   },
   {
    "id": "SC_Y/2726/3/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}武道家たるもの、己が身につけた技こそ{r}最強と信じるのが筋というもの。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}A martial artist ought to believe{r}the art he has mastered is the{w}{c}【Mifuyu】{r}strongest.{w}{c}",
+   "tl": "A martial artist ought to believe the art he has mastered is the strongest."
   },
   {
    "id": "SC_Y/2726/3/2",
    "jp": "【美冬】{r}伊達や酔狂で意にそぐわぬものを{r}手にするなど、あってはならぬ事だな。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Taking up something against one's{r}grain on a whim is not to be done.{w}{c}",
+   "tl": "Taking up something against one's grain on a whim is not to be done."
   },
   {
    "id": "SC_Y/2726/3/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}それにお前には刃物は似合わぬ。{r}どうしてか・・・そんな気がする。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Besides, blades do not suit you.{r}Somehow... I feel that way.{w}{c}",
+   "tl": "Besides, blades do not suit you. Somehow... I feel that way."
   },
   {
    "id": "SC_Y/2726/3/4",
    "jp": "【美冬】{r}つまらん誘いをして{r}すまなかったな。{w}{c}",
-   "en": ""
+   "en": "【Mifuyu】{r}Forgive me for such a foolish{r}invitation.{w}{c}",
+   "tl": "Forgive me for such a foolish invitation."
   },
   {
    "id": "SC_Y/2726/3/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}{xa30225}【美冬】{r}それじゃ―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}{xa30225}【Mifuyu】{r}Well then—{w}{c}",
+   "tl": "Well then—"
   },
   {
    "id": "SC_Y/2726/3/6",
@@ -133,27 +154,32 @@
   {
    "id": "SC_Y/2726/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30000}【京梧】{r}よう、来たな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30000}【Kyogo】{r}Hey, ya made it.{w}{c}",
+   "tl": "Hey, ya made it."
   },
   {
    "id": "SC_Y/2726/4/1",
    "jp": "【京梧】{r}ちょうど今、{r}刀の話をしてたとこでな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}We were just talkin' about swords.{w}{c}",
+   "tl": "We were just talkin' about swords."
   },
   {
    "id": "SC_Y/2726/4/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}なあ、{r}お前の意見も聞かせてくれよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Say, let me hear your opinion too.{w}{c}",
+   "tl": "Say, let me hear your opinion too."
   },
   {
    "id": "SC_Y/2726/4/3",
    "jp": "【九桐】{r}刃のない異国の大剣と、{r}刃のある細身の日本刀と―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}A foreign broadsword with no edge,{r}or a slender Japanese sword with an{w}{c}【Kudo】{r}edge—{w}{c}",
+   "tl": "A foreign broadsword with no edge, or a slender Japanese sword with an edge—"
   },
   {
    "id": "SC_Y/2726/4/4",
    "jp": "【九桐】{r}お前なら、{r}どっちが優れていると思う？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}which do you think is better?{w}{c}",
+   "tl": "which do you think is better?"
   },
   {
    "id": "SC_Y/2726/4/5",
@@ -163,32 +189,38 @@
   {
    "id": "SC_Y/2726/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}ほう、お前もそう思うか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Oh, so you think so too?{w}{c}",
+   "tl": "Oh, so you think so too?"
   },
   {
    "id": "SC_Y/2726/5/1",
    "jp": "【九桐】{r}確かに日本刀は小回りが利くし、{r}音もなく相手を瞬殺できる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}can kill in an instant without a{w}{c}【Kudo】{r}sound.{w}{c}",
+   "tl": "True, a Japanese sword is nimble and can kill in an instant without a sound."
   },
   {
    "id": "SC_Y/2726/5/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}だが、相手がもしも継ぎ目のない{r}鎧を着ていたら？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}But what if the enemy wore armor{r}with no seams?{w}{c}",
+   "tl": "But what if the enemy wore armor with no seams?"
   },
   {
    "id": "SC_Y/2726/5/3",
    "jp": "【九桐】{r}そう考えると―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}When you think of it that way—{w}{c}",
+   "tl": "When you think of it that way—"
   },
   {
    "id": "SC_Y/2726/5/4",
    "jp": "【九桐】{r}俺は力まかせに振るえる{r}異国の剣の方が、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}a foreign sword you can swing with{r}brute force{w}{c}",
+   "tl": "a foreign sword you can swing with brute force"
   },
   {
    "id": "SC_Y/2726/5/5",
    "jp": "【九桐】{r}万能のように思えるんだが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}seems more versatile to me...{w}{c}",
+   "tl": "seems more versatile to me..."
   },
   {
    "id": "SC_Y/2726/5/6",
@@ -198,32 +230,38 @@
   {
    "id": "SC_Y/2726/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}う～ん、{r}やはりお前もそうか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hmm, so you think so too, after all.{w}{c}",
+   "tl": "Hmm, so you think so too, after all."
   },
   {
    "id": "SC_Y/2726/6/1",
    "jp": "【九桐】{r}確かに日本刀は小回りが利くし、{r}音もなく相手を瞬殺できる。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}can kill in an instant without a{w}{c}【Kudo】{r}sound.{w}{c}",
+   "tl": "True, a Japanese sword is nimble and can kill in an instant without a sound."
   },
   {
    "id": "SC_Y/2726/6/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}だが、相手がもしも継ぎ目のない{r}鎧を着ていたら？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}But what if the enemy wore armor{r}with no seams?{w}{c}",
+   "tl": "But what if the enemy wore armor with no seams?"
   },
   {
    "id": "SC_Y/2726/6/3",
    "jp": "【九桐】{r}そう考えると―――、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}When you think of it that way—{w}{c}",
+   "tl": "When you think of it that way—"
   },
   {
    "id": "SC_Y/2726/6/4",
    "jp": "【九桐】{r}俺は力まかせに振るえる{r}異国の剣の方が、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}a foreign sword you can swing with{r}brute force{w}{c}",
+   "tl": "a foreign sword you can swing with brute force"
   },
   {
    "id": "SC_Y/2726/6/5",
    "jp": "【九桐】{r}万能のように思えるんだが・・・。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}seems more versatile to me...{w}{c}",
+   "tl": "seems more versatile to me..."
   },
   {
    "id": "SC_Y/2726/6/6",
@@ -233,22 +271,26 @@
   {
    "id": "SC_Y/2726/7/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}あははは、{r}それはずるいぞ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ah ha ha, that's cheating.{w}{c}",
+   "tl": "Ah ha ha, that's cheating."
   },
   {
    "id": "SC_Y/2726/7/1",
    "jp": "【九桐】{r}もちろん、どちらにも長所があり{r}どちらにも短所があるさ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Of course, each has its strengths{r}and each has its weaknesses.{w}{c}",
+   "tl": "Of course, each has its strengths and each has its weaknesses."
   },
   {
    "id": "SC_Y/2726/7/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}俺は敢えていうなら、異国の剣の方が{r}勝っている気がする。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}If I had to choose, I'd say the{r}foreign sword wins.{w}{c}",
+   "tl": "If I had to choose, I'd say the foreign sword wins."
   },
   {
    "id": "SC_Y/2726/7/3",
    "jp": "【九桐】{r}あの剣は、力さえあれば叩き斬れない{r}ものはないと思えるからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}With that sword, so long as you're{r}strong enough, there's nothing you{w}{c}【Kudo】{r}can't hack through.{w}{c}",
+   "tl": "With that sword, so long as you're strong enough, there's nothing you can't hack through."
   },
   {
    "id": "SC_Y/2726/7/4",
@@ -258,37 +300,44 @@
   {
    "id": "SC_Y/2726/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00116}【京梧】{r}そうかあ？{r}俺は絶対、日本刀だと思うぜ？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00116}【Kyogo】{r}That so? I say it's the Japanese{r}sword, no question.{w}{c}",
+   "tl": "That so? I say it's the Japanese sword, no question."
   },
   {
    "id": "SC_Y/2726/8/1",
    "jp": "【京梧】{r}そもそも、継ぎ目のねえ鎧なんて{r}ないんだし、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}For starters, there ain't no such{r}thing as armor with no seams,{w}{c}",
+   "tl": "For starters, there ain't no such thing as armor with no seams,"
   },
   {
    "id": "SC_Y/2726/8/2",
    "jp": "【京梧】{r}それにどんな鎧だって、必ず生身の{r}部分が見えてる場所があるはずさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}and any armor's gotta leave some{r}bare flesh showin' somewhere.{w}{c}",
+   "tl": "and any armor's gotta leave some bare flesh showin' somewhere."
   },
   {
    "id": "SC_Y/2726/8/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00111}【京梧】{r}刀は刃筋を通せば絶対に{r}狙った場所を外さねえ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}Keep your edge true and a sword'll{r}never miss what you aim at.{w}{c}",
+   "tl": "Keep your edge true and a sword'll never miss what you aim at."
   },
   {
    "id": "SC_Y/2726/8/4",
    "jp": "【京梧】{r}それが剣術の極意って奴だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}That's the secret of swordsmanship,{r}right there.{w}{c}",
+   "tl": "That's the secret of swordsmanship, right there."
   },
   {
    "id": "SC_Y/2726/8/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}そうだ、お前―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}Oh yeah, you—{w}{c}",
+   "tl": "Oh yeah, you—"
   },
   {
    "id": "SC_Y/2726/8/6",
    "jp": "【京梧】{r}剣術の極意を得るのに、こん中で{r}一番必要なのはなんだかわかるか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Of all these, d'ya know what ya need{r}most to master the secret of{w}{c}【Kyogo】{r}swordsmanship?{w}{c}",
+   "tl": "Of all these, d'ya know what ya need most to master the secret of swordsmanship?"
   },
   {
    "id": "SC_Y/2726/8/7",
@@ -298,27 +347,32 @@
   {
    "id": "SC_Y/2726/9/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【京梧】{r}そりゃもちろん、{r}技術がなくちゃ話にならねえよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【Kyogo】{r}Sure, without skill you're nowhere.{w}{c}",
+   "tl": "Sure, without skill you're nowhere."
   },
   {
    "id": "SC_Y/2726/9/1",
    "jp": "【京梧】{r}でも中身の伴わない小手先の技術じゃ{r}たかが知れてる。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}But cheap tricks with nothin' behind{r}'em only get ya so far.{w}{c}",
+   "tl": "But cheap tricks with nothin' behind 'em only get ya so far."
   },
   {
    "id": "SC_Y/2726/9/2",
    "jp": "【京梧】{r}本当に大事なのは、{r}一に鍛錬、二に鍛錬―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What really matters is trainin'{r}first, trainin' second—{w}{c}",
+   "tl": "What really matters is trainin' first, trainin' second—"
   },
   {
    "id": "SC_Y/2726/9/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}三、四も鍛錬、{r}んで五に鍛錬だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}trainin' third and fourth, and{r}trainin' fifth.{w}{c}",
+   "tl": "trainin' third and fourth, and trainin' fifth."
   },
   {
    "id": "SC_Y/2726/9/4",
    "jp": "【京梧】{r}そうして技術と体力と精神力の{r}均衡が整って初めて得られるもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya only get it once skill, strength{r}and spirit are all in balance.{w}{c}",
+   "tl": "Ya only get it once skill, strength and spirit are all in balance."
   },
   {
    "id": "SC_Y/2726/9/5",
@@ -328,32 +382,38 @@
   {
    "id": "SC_Y/2726/10/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【京梧】{r}ははは、そりゃ良い刀に{r}越したことはねェけどよ、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【Kyogo】{r}Ha ha ha, sure, a good sword's{r}better than a bad one,{w}{c}",
+   "tl": "Ha ha ha, sure, a good sword's better than a bad one,"
   },
   {
    "id": "SC_Y/2726/10/1",
    "jp": "【京梧】{r}それがホントに大事なもんか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}but is that what really matters?{w}{c}",
+   "tl": "but is that what really matters?"
   },
   {
    "id": "SC_Y/2726/10/2",
    "jp": "【京梧】{r}お前だってそれくらい{r}わかってんだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You know that much yourself,{r}don'tcha?{w}{c}",
+   "tl": "You know that much yourself, don'tcha?"
   },
   {
    "id": "SC_Y/2726/10/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}本当に大事なのは、{r}一に鍛錬、二に鍛錬―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}What really matters is trainin'{r}first, trainin' second—{w}{c}",
+   "tl": "What really matters is trainin' first, trainin' second—"
   },
   {
    "id": "SC_Y/2726/10/4",
    "jp": "【京梧】{r}三、四も鍛錬、{r}んで五に鍛錬だ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}trainin' third and fourth, and{r}trainin' fifth.{w}{c}",
+   "tl": "trainin' third and fourth, and trainin' fifth."
   },
   {
    "id": "SC_Y/2726/10/5",
    "jp": "【京梧】{r}そうして技術と体力と精神力の{r}均衡が整って初めて得られるもんさ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Ya only get it once skill, strength{r}and spirit are all in balance.{w}{c}",
+   "tl": "Ya only get it once skill, strength and spirit are all in balance."
   },
   {
    "id": "SC_Y/2726/10/6",
@@ -363,22 +423,26 @@
   {
    "id": "SC_Y/2726/11/0",
    "jp": "{xa30005}【京梧】{r}へへへ、{r}さすがにわかってんじゃねェか。{w}{c}",
-   "en": ""
+   "en": "{xa30005}【Kyogo】{r}Heh heh heh, figures you'd know.{w}{c}",
+   "tl": "Heh heh heh, figures you'd know."
   },
   {
    "id": "SC_Y/2726/11/1",
    "jp": "【京梧】{r}大事なのは、{r}一に鍛錬、二に鍛錬―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}What matters is trainin' first,{r}trainin' second—{w}{c}",
+   "tl": "What matters is trainin' first, trainin' second—"
   },
   {
    "id": "SC_Y/2726/11/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00116}【京梧】{r}三、四も鍛錬、{r}んで五に鍛錬―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00116}【Kyogo】{r}trainin' third and fourth, and{r}trainin' fifth—{w}{c}",
+   "tl": "trainin' third and fourth, and trainin' fifth—"
   },
   {
    "id": "SC_Y/2726/11/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【京梧】{r}そうして技術と体力と精神力の均衡が{r}整って、初めて得られるってわけだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00112}【Kyogo】{r}Ya only get it once skill, strength{r}and spirit are all in balance, see.{w}{c}",
+   "tl": "Ya only get it once skill, strength and spirit are all in balance, see."
   },
   {
    "id": "SC_Y/2726/11/4",
@@ -388,32 +452,38 @@
   {
    "id": "SC_Y/2726/12/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}まあ、{r}俺もその点には賛成だが―――、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Well, I agree with you on that{r}point, but—{w}{c}",
+   "tl": "Well, I agree with you on that point, but—"
   },
   {
    "id": "SC_Y/2726/12/1",
    "jp": "【九桐】{r}刀の優劣についてはやはり、{r}実際に試してみるのが早そうだな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}as for which sword is better, it'd{r}be quickest to actually test them.{w}{c}",
+   "tl": "as for which sword is better, it'd be quickest to actually test them."
   },
   {
    "id": "SC_Y/2726/12/2",
    "jp": "【九桐】{r}知り合いの鍛冶屋にそれらしい物を{r}作らせたからな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I had a blacksmith I know make{r}something along those lines.{w}{c}",
+   "tl": "I had a blacksmith I know make something along those lines."
   },
   {
    "id": "SC_Y/2726/12/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}これで勝負だ、蓬莱寺ッ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}We settle this with these, Horaiji!!{w}{c}",
+   "tl": "We settle this with these, Horaiji!!"
   },
   {
    "id": "SC_Y/2726/12/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00111}【京梧】{r}望むところだッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}Bring it on!!{w}{c}",
+   "tl": "Bring it on!!"
   },
   {
    "id": "SC_Y/2726/12/5",
    "jp": "{xa00142}{w20}【京梧】{r}―――行くぜッ！！{w}{c}",
-   "en": ""
+   "en": "{xa00142}{w20}【Kyogo】{r}—Here I come!!{w}{c}",
+   "tl": "—Here I come!!"
   },
   {
    "id": "SC_Y/2726/12/6",
@@ -428,22 +498,26 @@
   {
    "id": "SC_Y/2726/14/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}{xa30370}【壬生】{r}ふッ・・・、{r}本当に物好きな奴らだ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}{xa30370}【Mibu】{r}Hmph... What eccentrics.{w}{c}",
+   "tl": "Hmph... What eccentrics."
   },
   {
    "id": "SC_Y/2726/14/1",
    "jp": "【壬生】{r}道場というのは、まれにああいう者が{r}いるから面白い。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Now and then a dojo has people like{r}that. That is what makes it{w}{c}【Mibu】{r}interesting.{w}{c}",
+   "tl": "Now and then a dojo has people like that. That is what makes it interesting."
   },
   {
    "id": "SC_Y/2726/14/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}しかしだ。{r}鍛錬とは自らを高め鍛えるもの。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}However. Training is how one raises{r}and hardens oneself.{w}{c}",
+   "tl": "However. Training is how one raises and hardens oneself."
   },
   {
    "id": "SC_Y/2726/14/3",
    "jp": "【壬生】{r}本来は、場所も時も問わぬものだ。{r}そうだろう？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}By rights, it needs no particular{r}place or time. Is that not so?{w}{c}",
+   "tl": "By rights, it needs no particular place or time. Is that not so?"
   },
   {
    "id": "SC_Y/2726/14/4",
@@ -453,12 +527,14 @@
   {
    "id": "SC_Y/2726/15/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}そうだ。日々の中で絶えず{r}己を磨いていく事が重要だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}Yes. What matters is to keep{r}polishing oneself every day.{w}{c}",
+   "tl": "Yes. What matters is to keep polishing oneself every day."
   },
   {
    "id": "SC_Y/2726/15/1",
    "jp": "【壬生】{r}たとえどこに居ようとも{r}それは変わる事はない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Wherever one may be, that does not{r}change.{w}{c}",
+   "tl": "Wherever one may be, that does not change."
   },
   {
    "id": "SC_Y/2726/15/2",
@@ -474,7 +550,8 @@
   {
    "id": "SC_Y/2726/16/1",
    "jp": "【壬生】{r}俺とお前では{r}考え方が違うのだな。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}So you and I think differently.{w}{c}",
+   "tl": "So you and I think differently."
   },
   {
    "id": "SC_Y/2726/16/2",
@@ -484,12 +561,14 @@
   {
    "id": "SC_Y/2726/17/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}なるほど。{r}お前にはお前の考えがあろう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}I see. You have your own way of{r}thinking.{w}{c}",
+   "tl": "I see. You have your own way of thinking."
   },
   {
    "id": "SC_Y/2726/17/1",
    "jp": "【壬生】{r}だが忘れてはならないのは、{r}日々是全て鍛錬であるという事だ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}But you must not forget that every{r}day is training.{w}{c}",
+   "tl": "But you must not forget that every day is training."
   },
   {
    "id": "SC_Y/2726/17/2",
@@ -499,17 +578,20 @@
   {
    "id": "SC_Y/2726/18/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}それにしても、あの勝負―――、{r}どうにも長引きそうだな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Still, that match—it looks set to{r}drag on.{w}{c}",
+   "tl": "Still, that match—it looks set to drag on."
   },
   {
    "id": "SC_Y/2726/18/1",
    "jp": "【壬生】{r}迷惑でなければ、{r}お前の相手は俺がしよう。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}If it is no bother, I will be your{r}opponent.{w}{c}",
+   "tl": "If it is no bother, I will be your opponent."
   },
   {
    "id": "SC_Y/2726/18/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}お前とならば久々に、この{l}村正{(}かたな{)}に頼らぬ{r}いい勝負ができそうだからな―――。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}With you, I may have a good match{r}for once, without relying on this{w}{c}【Mibu】{r}Muramasa—{w}{c}",
+   "tl": "With you, I may have a good match for once, without relying on this Muramasa—"
   },
   {
    "id": "SC_Y/2726/18/3",

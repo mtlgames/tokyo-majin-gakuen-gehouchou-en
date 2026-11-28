@@ -7,13 +7,15 @@
   {
    "id": "SC_Y/1312/0/0",
    "jp": "{sbr0}{se001}{sbr2}{se003}{sbr3}{se204}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}吉原{focw60}{sbo3}{bk3}{w10}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【お凛】{r}おや、久し振りだねェ。{w}{c}",
-   "en": "{sbr0}{se001}{sbr2}{se003}{sbr3}{se204}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}Yoshiwara{focw60}{sbo3}{bk3}{w10}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【お凛】{r}おや、久し振りだねェ。{w}{c}",
-   "tl_cap": "Yoshiwara"
+   "en": "{sbr0}{se001}{sbr2}{se003}{sbr3}{se204}{fy}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4395}{fi}Yoshiwara{focw60}{sbo3}{bk3}{w10}{mi0}{mu50}{ef13x+000y+000w+000h+000s3ci3}{ch05000}{xa30619}【Orin】{r}Well, it's been a while, hasn't it.{w}{c}",
+   "tl_cap": "Yoshiwara",
+   "tl": "Well, it's been a while, hasn't it."
   },
   {
    "id": "SC_Y/1312/0/1",
    "jp": "【お凛】{r}どこぞ、{l}贔屓{(}ひいき{)}の娘でも{r}できたのかい？{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Found yourself a girl you fancy{r}somewhere?{w}{c}",
+   "tl": "Found yourself a girl you fancy somewhere?"
   },
   {
    "id": "SC_Y/1312/0/2",
@@ -23,22 +25,26 @@
   {
    "id": "SC_Y/1312/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05005}【お凛】{r}おや、これは正直な事。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05005}【Orin】{r}My, how honest.{w}{c}",
+   "tl": "My, how honest."
   },
   {
    "id": "SC_Y/1312/1/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【お凛】{r}あんたもただの{r}{l}朴念仁{(}ぼくねんじん{)}じゃなかったって訳だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【Orin】{r}So you're not just some clueless{r}blockhead after all.{w}{c}",
+   "tl": "So you're not just some clueless blockhead after all."
   },
   {
    "id": "SC_Y/1312/1/2",
    "jp": "【お凛】{r}ま、いいさ。{r}今日の所は引き上げておくよ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Oh well. I'll back off for today.{w}{c}",
+   "tl": "Oh well. I'll back off for today."
   },
   {
    "id": "SC_Y/1312/1/3",
    "jp": "【お凛】{r}だけど、今度はあたしんとこにも{r}お寄りくださいませよ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}But next time, do drop in at my{r}place too, won't you.{w}{c}",
+   "tl": "But next time, do drop in at my place too, won't you."
   },
   {
    "id": "SC_Y/1312/1/4",
@@ -49,7 +55,8 @@
   {
    "id": "SC_Y/1312/1/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【お凛】{r}それじゃあ、失礼いたします。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【Orin】{r}Well then, I'll take my leave.{w}{c}",
+   "tl": "Well then, I'll take my leave."
   },
   {
    "id": "SC_Y/1312/1/6",
@@ -59,32 +66,38 @@
   {
    "id": "SC_Y/1312/2/0",
    "jp": "【お凛】{r}そうなのかい？{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Is that so?{w}{c}",
+   "tl": "Is that so?"
   },
   {
    "id": "SC_Y/1312/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}{w1}【お凛】{r}ふふ・・・{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}{w1}【Orin】{r}Hee hee...{w}{c}",
+   "tl": "Hee hee..."
   },
   {
    "id": "SC_Y/1312/2/2",
    "jp": "【お凛】{r}―――じゃあ、今日はここに{r}憂さ晴らしに来たんだね？{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}—So you came here today to blow off{r}some steam?{w}{c}",
+   "tl": "—So you came here today to blow off some steam?"
   },
   {
    "id": "SC_Y/1312/2/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05004}【お凛】{r}と、なれば―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05004}【Orin】{r}In that case—{w}{c}",
+   "tl": "In that case—"
   },
   {
    "id": "SC_Y/1312/2/4",
    "jp": "【お凛】{r}もちろんあたしんとこへは{r}お寄りなんだろう？{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}you'll be stopping by my place too,{r}of course?{w}{c}",
+   "tl": "you'll be stopping by my place too, of course?"
   },
   {
    "id": "SC_Y/1312/2/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【お凛】{r}じゃ、行こうか？{r}今夜は楽しくなりそうだよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【Orin】{r}Shall we go, then? Tonight's going{r}to be fun.{w}{c}",
+   "tl": "Shall we go, then? Tonight's going to be fun."
   },
   {
    "id": "SC_Y/1312/2/6",
@@ -94,22 +107,26 @@
   {
    "id": "SC_Y/1312/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}{w1}【お凛】{r}ふふッ。{r}これはこれは―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05002}{xa30624}{w1}【Orin】{r}Hee hee. Well, well—{w}{c}",
+   "tl": "Hee hee. Well, well—"
   },
   {
    "id": "SC_Y/1312/3/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【お凛】{r}口も随分と達者になったようで。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch05000}【Orin】{r}Your tongue's gotten quite nimble, I{r}see.{w}{c}",
+   "tl": "Your tongue's gotten quite nimble, I see."
   },
   {
    "id": "SC_Y/1312/3/2",
    "jp": "【お凛】{r}まあ、そんならそうで、{r}あたしゃ、別に構わないけどねえ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Well, if that's how it is, I don't{r}mind one bit.{w}{c}",
+   "tl": "Well, if that's how it is, I don't mind one bit."
   },
   {
    "id": "SC_Y/1312/3/3",
    "jp": "【お凛】{r}じゃ、行こうか？{r}今夜は楽しくなりそうだよ。{w}{c}",
-   "en": ""
+   "en": "【Orin】{r}Shall we go, then? Tonight's going{r}to be fun.{w}{c}",
+   "tl": "Shall we go, then? Tonight's going to be fun."
   },
   {
    "id": "SC_Y/1312/3/4",

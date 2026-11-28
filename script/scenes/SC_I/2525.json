@@ -7,7 +7,8 @@
   {
    "id": "SC_I/2525/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5272}{fi}双羅山{focw30}{mi0}{mu09}{_}",
-   "en": ""
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg5272}{fi}Mount Futara{focw30}{mi0}{mu09}{_}",
+   "tl_cap": "Mount Futara"
   },
   {
    "id": "SC_I/2525/1/0",
@@ -17,17 +18,20 @@
   {
    "id": "SC_I/2525/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【壬生】{r}お前か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【Mibu】{r}It's you...{w}{c}",
+   "tl": "It's you..."
   },
   {
    "id": "SC_I/2525/2/1",
    "jp": "【壬生】{r}こんな時刻に山をうろつくなど{r}あまり感心しないぞ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Wandering the mountain at this hour{r}is hardly wise.{w}{c}",
+   "tl": "Wandering the mountain at this hour is hardly wise."
   },
   {
    "id": "SC_I/2525/2/2",
    "jp": "【壬生】{r}お前は、《{l}逢魔{(}おうま{)}が時》という{r}言葉を知っているか？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Do you know the phrase \"Omagatoki,\"{r}the hour of meeting demons?{w}{c}",
+   "tl": "Do you know the phrase \"Omagatoki,\" the hour of meeting demons?"
   },
   {
    "id": "SC_I/2525/2/3",
@@ -42,7 +46,8 @@
   {
    "id": "SC_I/2525/4/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}そう・・・、日が沈まんとする、{r}その前後の時刻の事だ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Yes... The hour around the moment{r}the sun is about to set.{w}{c}",
+   "tl": "Yes... The hour around the moment the sun is about to set."
   },
   {
    "id": "SC_I/2525/4/1",
@@ -52,17 +57,20 @@
   {
    "id": "SC_I/2525/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}知らぬのも無理はないか。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}I suppose it is no wonder you do not{r}know.{w}{c}",
+   "tl": "I suppose it is no wonder you do not know."
   },
   {
    "id": "SC_I/2525/5/1",
    "jp": "【壬生】{r}お前は俺ほどそれについて{r}敏感になる必要もないからな。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}You have no need to be as sensitive{r}to it as I am.{w}{c}",
+   "tl": "You have no need to be as sensitive to it as I am."
   },
   {
    "id": "SC_I/2525/5/2",
    "jp": "【壬生】{r}簡単にいえば、日が沈まんとする{r}その前後の時刻の事だ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Put simply, it is the hour around{r}the moment the sun is about to set.{w}{c}",
+   "tl": "Put simply, it is the hour around the moment the sun is about to set."
   },
   {
    "id": "SC_I/2525/5/3",
@@ -72,57 +80,68 @@
   {
    "id": "SC_I/2525/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}《逢魔が時》―――{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Omagatoki—{w}{c}",
+   "tl": "Omagatoki—"
   },
   {
    "id": "SC_I/2525/6/1",
    "jp": "【壬生】{r}古くは《{l}大禍時{(}おおまがとき{)}》とも{r}書いたそうだ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}In olden times, they say it was also{r}written as \"the hour of great{w}{c}【Mibu】{r}calamity.\"{w}{c}",
+   "tl": "In olden times, they say it was also written as \"the hour of great calamity.\""
   },
   {
    "id": "SC_I/2525/6/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02401}【壬生】{r}その名のとおり、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02401}【Mibu】{r}Just as the name says,{w}{c}",
+   "tl": "Just as the name says,"
   },
   {
    "id": "SC_I/2525/6/3",
    "jp": "【壬生】{r}{l}陽{(}ひ{)}の束縛から解き放たれた{r}{l}魑魅魍魎{(}ち　み　もうりょう{)}や{l}禍{(}わざわい{)}が、{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}it is the hour when spirits, goblins{r}and calamities, freed from the sun's{w}{c}【Mibu】{r}bonds,{w}{c}",
+   "tl": "it is the hour when spirits, goblins and calamities, freed from the sun's bonds,"
   },
   {
    "id": "SC_I/2525/6/4",
    "jp": "【壬生】{r}薄暗闇に溢れ出す時刻・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}spill out into the gloom...{w}{c}",
+   "tl": "spill out into the gloom..."
   },
   {
    "id": "SC_I/2525/6/5",
    "jp": "【壬生】{r}それはこの背の妖刀にも{r}捨て置けぬ力を与える。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}It lends power that cannot be{r}ignored even to the cursed sword on{w}{c}【Mibu】{r}my back.{w}{c}",
+   "tl": "It lends power that cannot be ignored even to the cursed sword on my back."
   },
   {
    "id": "SC_I/2525/6/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}だが、それにももう馴れた。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}But I have grown used to that.{w}{c}",
+   "tl": "But I have grown used to that."
   },
   {
    "id": "SC_I/2525/6/7",
    "jp": "【壬生】{r}今日も、それと闘い、{r}それをいなし―――、{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Today, too, I fought it, held it in{r}check—{w}{c}",
+   "tl": "Today, too, I fought it, held it in check—"
   },
   {
    "id": "SC_I/2525/6/8",
    "jp": "【壬生】{r}それゆえに俺はこうして{r}ここにいる事ができる・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}and that is why I am able to stand{r}here like this...{w}{c}",
+   "tl": "and that is why I am able to stand here like this..."
   },
   {
    "id": "SC_I/2525/6/9",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}さて、もう少し奥まで{r}行ってくるとしよう。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Now, I shall go a little deeper in.{w}{c}",
+   "tl": "Now, I shall go a little deeper in."
   },
   {
    "id": "SC_I/2525/6/10",
    "jp": "【壬生】{r}なるべく早く帰る事だ。{r}{l}妖{(}あやかし{)}に出逢わぬうちに・・・。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Head home as soon as you can. Before{r}you meet any spirits...{w}{c}",
+   "tl": "Head home as soon as you can. Before you meet any spirits..."
   },
   {
    "id": "SC_I/2525/6/11",
@@ -137,37 +156,44 @@
   {
    "id": "SC_I/2525/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30429}【火邑】{r}よう、お前か。実は、{r}ちょいと悩んでる事があってよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30429}【Homura】{r}Hey, it's you. Truth is, there's{r}somethin' I've been chewin' on.{w}{c}",
+   "tl": "Hey, it's you. Truth is, there's somethin' I've been chewin' on."
   },
   {
    "id": "SC_I/2525/8/1",
    "jp": "【火邑】{r}コイツ―――、{r}俺様の{l}義手{(}う　で{)}に備えつけられた火砲だが、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}This thing—the fire cannon built{r}into my artificial arm—{w}{c}",
+   "tl": "This thing—the fire cannon built into my artificial arm—"
   },
   {
    "id": "SC_I/2525/8/2",
    "jp": "【火邑】{r}何だか最近もの足りねェんだよ。{r}壊れた訳じゃねェから、{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}lately it just ain't enough. It{r}ain't broken or nothin',{w}{c}",
+   "tl": "lately it just ain't enough. It ain't broken or nothin',"
   },
   {
    "id": "SC_I/2525/8/3",
    "jp": "【火邑】{r}大した事ねェっちゃ、ねェんだが、{r}何だかモヤモヤしちまってよ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}so it ain't a big deal, I guess, but{r}it's been buggin' me somethin'{w}{c}【Homura】{r}fierce.{w}{c}",
+   "tl": "so it ain't a big deal, I guess, but it's been buggin' me somethin' fierce."
   },
   {
    "id": "SC_I/2525/8/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}嵐王に改良してもらおうと{r}思うんだが、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}I'm thinkin' of gettin' Ran'o to{r}upgrade it,{w}{c}",
+   "tl": "I'm thinkin' of gettin' Ran'o to upgrade it,"
   },
   {
    "id": "SC_I/2525/8/5",
    "jp": "【火邑】{r}射程を延ばすか、{r}連発力を増すか―――{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}but should I extend the range, or{r}boost the rapid fire—{w}{c}",
+   "tl": "but should I extend the range, or boost the rapid fire—"
   },
   {
    "id": "SC_I/2525/8/6",
    "jp": "【火邑】{r}どっちがいいと思うよ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}which d'ya think is better?{w}{c}",
+   "tl": "which d'ya think is better?"
   },
   {
    "id": "SC_I/2525/8/7",
@@ -182,37 +208,44 @@
   {
    "id": "SC_I/2525/10/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}おお、なんだ、狙撃かァ！？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Ohh, what's this, sniping, huh!?{w}{c}",
+   "tl": "Ohh, what's this, sniping, huh!?"
   },
   {
    "id": "SC_I/2525/10/1",
    "jp": "【火邑】{r}相手に見えねェ長距離から{r}そいつの頭をぶっ飛ばすッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Blow some guy's head off from way{r}out where he can't even see ya!{w}{c}",
+   "tl": "Blow some guy's head off from way out where he can't even see ya!"
   },
   {
    "id": "SC_I/2525/10/2",
    "jp": "【火邑】{r}確かにそいつァ役に立ちそうだよな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Yeah, that'd sure come in handy.{w}{c}",
+   "tl": "Yeah, that'd sure come in handy."
   },
   {
    "id": "SC_I/2525/10/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30434}【火邑】{r}だがなあ、ちょいと問題が・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02806}{xa30434}【Homura】{r}But, y'know, there's a bit of a{r}problem...{w}{c}",
+   "tl": "But, y'know, there's a bit of a problem..."
   },
   {
    "id": "SC_I/2525/10/4",
    "jp": "【火邑】{r}俺様、誰もいないとこで{r}{l}標的{(}エモノ{)}が現れんのを待つなんて苦手だぜ？{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Me, I ain't no good at waitin'{r}around alone for the prey to show{w}{c}【Homura】{r}up, see?{w}{c}",
+   "tl": "Me, I ain't no good at waitin' around alone for the prey to show up, see?"
   },
   {
    "id": "SC_I/2525/10/5",
    "jp": "【火邑】{r}代わりに、いっぱいいる中に{r}斬り込んでくのは得意だけどよッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Now, chargin' into a big crowd of{r}'em, that I'm great at!{w}{c}",
+   "tl": "Now, chargin' into a big crowd of 'em, that I'm great at!"
   },
   {
    "id": "SC_I/2525/10/6",
    "jp": "【火邑】{r}そう考えると、{r}やっぱり連発のが向いてるかもな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}When ya put it that way, rapid fire{r}might suit me better after all.{w}{c}",
+   "tl": "When ya put it that way, rapid fire might suit me better after all."
   },
   {
    "id": "SC_I/2525/10/7",
@@ -222,17 +255,20 @@
   {
    "id": "SC_I/2525/11/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【火邑】{r}おうッ、やっぱり俺様に似合うのは{r}爆裂する火力か！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02802}【Homura】{r}Yeah! Explosive firepower's what{r}suits a guy like me, after all!!{w}{c}",
+   "tl": "Yeah! Explosive firepower's what suits a guy like me, after all!!"
   },
   {
    "id": "SC_I/2525/11/1",
    "jp": "【火邑】{r}斬り込んで行って、{r}一気に敵をぶっ斃す！！{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Charge right in and flatten the{r}enemy in one go!!{w}{c}",
+   "tl": "Charge right in and flatten the enemy in one go!!"
   },
   {
    "id": "SC_I/2525/11/2",
    "jp": "【火邑】{r}それでこそ俺様って{r}感じがするなッ。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Now that feels like me!{w}{c}",
+   "tl": "Now that feels like me!"
   },
   {
    "id": "SC_I/2525/11/3",
@@ -242,17 +278,20 @@
   {
    "id": "SC_I/2525/12/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}ま、とにかくお前の意見、{r}参考になったぜッ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Well, anyway, your advice helped me{r}out!{w}{c}",
+   "tl": "Well, anyway, your advice helped me out!"
   },
   {
    "id": "SC_I/2525/12/1",
    "jp": "【火邑】{r}そうとなりゃ後は{r}嵐王に相談あるのみだな。{w}{c}",
-   "en": ""
+   "en": "【Homura】{r}Now all that's left is to talk it{r}over with Ran'o.{w}{c}",
+   "tl": "Now all that's left is to talk it over with Ran'o."
   },
   {
    "id": "SC_I/2525/12/2",
    "jp": "{xa30432}【火邑】{r}あばよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30432}【Homura】{r}Later!{w}{c}",
+   "tl": "Later!"
   },
   {
    "id": "SC_I/2525/12/3",
@@ -267,57 +306,68 @@
   {
    "id": "SC_I/2525/14/0",
    "jp": "【子供】{r}わああー、{r}すっごく、高い！！{w}{c}",
-   "en": ""
+   "en": "【Child】{r}Wowww, it's sooo high!!{w}{c}",
+   "tl": "Wowww, it's sooo high!!"
   },
   {
    "id": "SC_I/2525/14/1",
    "jp": "【子供】{r}あっ、御屋形様の家の{r}屋根が見えるよおー！！{w}{c}",
-   "en": ""
+   "en": "【Child】{r}Ah, I can see the roof of the{r}Master's house!!{w}{c}",
+   "tl": "Ah, I can see the roof of the Master's house!!"
   },
   {
    "id": "SC_I/2525/14/2",
    "jp": "【子供たち】{r}お兄ちゃん、{r}ぼくもぼくもー！！{w}{c}",
-   "en": ""
+   "en": "【Children】{r}Mister, me too, me too!!{w}{c}",
+   "tl": "Mister, me too, me too!!"
   },
   {
    "id": "SC_I/2525/14/3",
    "jp": "【子供たち】{r}あたしも乗っけてー！！{w}{c}",
-   "en": ""
+   "en": "【Children】{r}Put me up there too!!{w}{c}",
+   "tl": "Put me up there too!!"
   },
   {
    "id": "SC_I/2525/14/4",
    "jp": "{xa30420}【泰山】{r}がはははは！！{r}みんな、順番で乗っげでやるど～。{w}{c}",
-   "en": ""
+   "en": "{xa30420}【Taizan】{r}Gwa ha ha ha!! Everybody gets a turn{r}up top, take turns now~.{w}{c}",
+   "tl": "Gwa ha ha ha!! Everybody gets a turn up top, take turns now~."
   },
   {
    "id": "SC_I/2525/14/5",
    "jp": "【泰山】{r}そんじゃあ次は―――、{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Right then, next up is—{w}{c}",
+   "tl": "Right then, next up is—"
   },
   {
    "id": "SC_I/2525/14/6",
    "jp": "【泰山】{r}おお！？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Ooh!?{w}{c}",
+   "tl": "Ooh!?"
   },
   {
    "id": "SC_I/2525/14/7",
    "jp": "【泰山】{r}ごめんな、みんな。{r}ちょっど待っででぐれ。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Sorry, everybody. Wait just a bit.{w}{c}",
+   "tl": "Sorry, everybody. Wait just a bit."
   },
   {
    "id": "SC_I/2525/14/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【泰山】{r}よおー！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02700}{xa30416}【Taizan】{r}Heyyy!!{w}{c}",
+   "tl": "Heyyy!!"
   },
   {
    "id": "SC_I/2525/14/9",
    "jp": "【泰山】{r}今、子供だぢを肩に乗っけで{r}遊んでだどこだ～。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}I's playin' with the kids, givin'{r}'em rides on my shoulders~.{w}{c}",
+   "tl": "I's playin' with the kids, givin' 'em rides on my shoulders~."
   },
   {
    "id": "SC_I/2525/14/10",
    "jp": "【泰山】{r}おめえ、子供は好ぎがあ？{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}You likes kids?{w}{c}",
+   "tl": "You likes kids?"
   },
   {
    "id": "SC_I/2525/14/11",
@@ -332,12 +382,14 @@
   {
    "id": "SC_I/2525/16/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}{xa30420}【泰山】{r}がはははは！！{r}なら、おでと一緒だあ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}{xa30420}【Taizan】{r}Gwa ha ha ha!! Then you's just like{r}me.{w}{c}",
+   "tl": "Gwa ha ha ha!! Then you's just like me."
   },
   {
    "id": "SC_I/2525/16/1",
    "jp": "【泰山】{r}子供は元気でええど。{r}遊んでるどおでも元気になる。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Lively kids is good. Playin' with{r}'em makes me lively too.{w}{c}",
+   "tl": "Lively kids is good. Playin' with 'em makes me lively too."
   },
   {
    "id": "SC_I/2525/16/2",
@@ -347,17 +399,20 @@
   {
    "id": "SC_I/2525/17/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}そうがあ？{r}子供は元気でええど？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}That so? Ain't lively kids good?{w}{c}",
+   "tl": "That so? Ain't lively kids good?"
   },
   {
    "id": "SC_I/2525/17/1",
    "jp": "【泰山】{r}一緒に遊んでるど、{r}ごっちまで元気になる。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}When ya play with 'em, it makes you{r}lively too.{w}{c}",
+   "tl": "When ya play with 'em, it makes you lively too."
   },
   {
    "id": "SC_I/2525/17/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}そうだ、おめも一緒に遊ぼ！！{r}そだ、それがええ！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}I know, you play with us too!! Yeah,{r}that's good!!{w}{c}",
+   "tl": "I know, you play with us too!! Yeah, that's good!!"
   },
   {
    "id": "SC_I/2525/17/3",
@@ -367,7 +422,8 @@
   {
    "id": "SC_I/2525/18/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}なら、おめも一緒に遊ぼ！！{r}子供らも喜ぶど～！！{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}Then you play with us too!! The{r}kids'll be real happy~!!{w}{c}",
+   "tl": "Then you play with us too!! The kids'll be real happy~!!"
   },
   {
    "id": "SC_I/2525/18/1",
@@ -377,32 +433,38 @@
   {
    "id": "SC_I/2525/19/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【泰山】{r}お～い、おめえら、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Taizan】{r}Heyyy, you lot,{w}{c}",
+   "tl": "Heyyy, you lot,"
   },
   {
    "id": "SC_I/2525/19/1",
    "jp": "【泰山】{r}ごの兄ちゃんも一緒に{r}遊んでぐれるどよ！！{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}this mister's gonna play with us{r}too!!{w}{c}",
+   "tl": "this mister's gonna play with us too!!"
   },
   {
    "id": "SC_I/2525/19/2",
    "jp": "【子供たち】{r}わあーホント！？{w}{c}",
-   "en": ""
+   "en": "【Children】{r}Wow, really!?{w}{c}",
+   "tl": "Wow, really!?"
   },
   {
    "id": "SC_I/2525/19/3",
    "jp": "【子供たち】{r}早く早く！！{r}お兄ちゃんも来てよ！！{w}{c}",
-   "en": ""
+   "en": "【Children】{r}Hurry, hurry!! Come on, mister!!{w}{c}",
+   "tl": "Hurry, hurry!! Come on, mister!!"
   },
   {
    "id": "SC_I/2525/19/4",
    "jp": "【子供】{r}あははっ！！{r}ねえねえ、何して遊ぶのー？{w}{c}",
-   "en": ""
+   "en": "【Child】{r}Ah ha ha!! Hey, hey, what're we{r}gonna play?{w}{c}",
+   "tl": "Ah ha ha!! Hey, hey, what're we gonna play?"
   },
   {
    "id": "SC_I/2525/19/5",
    "jp": "【泰山】{r}おう、ぞうだな―――。{w}{c}",
-   "en": ""
+   "en": "【Taizan】{r}Yeah, let's see now—{w}{c}",
+   "tl": "Yeah, let's see now—"
   },
   {
    "id": "SC_I/2525/19/6",

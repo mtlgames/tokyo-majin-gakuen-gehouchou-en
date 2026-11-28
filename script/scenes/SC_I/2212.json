@@ -7,68 +7,81 @@
   {
    "id": "SC_I/2212/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}広場{focw30}{mi0}{mu11}【子供】{r}ねえ、御屋形様ァ、{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}【子供】{r}ねえ、御屋形様ァ、{w}{c}",
-   "tl_cap": "Village Square"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}【Child】{r}Hey, Master,{w}{c}",
+   "tl_cap": "Village Square",
+   "tl": "Hey, Master,"
   },
   {
    "id": "SC_I/2212/0/1",
    "jp": "【子供】{r}どうすれば御屋形様みたいに{r}強くなれるの？{w}{c}",
-   "en": ""
+   "en": "【Child】{r}how can I get strong like you,{r}Master?{w}{c}",
+   "tl": "how can I get strong like you, Master?"
   },
   {
    "id": "SC_I/2212/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}俺のように―――？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Like me—?{w}{c}",
+   "tl": "Like me—?"
   },
   {
    "id": "SC_I/2212/0/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}{xa30268}【九角】{r}俺はその問いに{r}誇って答えられるほど{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}{xa30268}【Kozunu】{r}I am no man strong enough{w}{c}",
+   "tl": "I am no man strong enough"
   },
   {
    "id": "SC_I/2212/0/4",
    "jp": "【九角】{r}強い人間などではないよ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}to answer that question with pride.{w}{c}",
+   "tl": "to answer that question with pride."
   },
   {
    "id": "SC_I/2212/0/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【子供】{r}えッ、御屋形様は強くないの？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Child】{r}Huh? Master, you're not strong?{w}{c}",
+   "tl": "Huh? Master, you're not strong?"
   },
   {
    "id": "SC_I/2212/0/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}うむ―――、そうだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm—I suppose so.{w}{c}",
+   "tl": "Mm—I suppose so."
   },
   {
    "id": "SC_I/2212/0/7",
    "jp": "【九角】{r}そういう事を訊くなら、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If you want to ask about that,{w}{c}",
+   "tl": "If you want to ask about that,"
   },
   {
    "id": "SC_I/2212/0/8",
    "jp": "【九角】{r}他の者たちの方がきっと{r}明確に答えてくれる。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}the others would surely give you a{r}clearer answer.{w}{c}",
+   "tl": "the others would surely give you a clearer answer."
   },
   {
    "id": "SC_I/2212/0/9",
    "jp": "【九角】{r}例えば尚雲なら{r}《日々鍛錬》、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}For Shoun, for instance, \"Daily{r}training,\"{w}{c}",
+   "tl": "For Shoun, for instance, \"Daily training,\""
   },
   {
    "id": "SC_I/2212/0/10",
    "jp": "【九角】{r}どんな状況にでも対応する桔梗は{r}《臨機応変》、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}for Kikyo, who can handle any{r}situation, \"Adapt to the moment,\"{w}{c}",
+   "tl": "for Kikyo, who can handle any situation, \"Adapt to the moment,\""
   },
   {
    "id": "SC_I/2212/0/11",
    "jp": "【九角】{r}澳継ならさしずめ{r}《卑怯千万》といったところか。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and for Okitsugu, I would say \"Dirty{r}tricks.\"{w}{c}",
+   "tl": "and for Okitsugu, I would say \"Dirty tricks.\""
   },
   {
    "id": "SC_I/2212/0/12",
    "jp": "【九角】{r}お前なら{r}どれが最も有効だと思う？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Which do you think works best?{w}{c}",
+   "tl": "Which do you think works best?"
   },
   {
    "id": "SC_I/2212/0/13",
@@ -83,27 +96,32 @@
   {
    "id": "SC_I/2212/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}うむ、尚雲でなくとも、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm. Not only for Shoun—{w}{c}",
+   "tl": "Mm. Not only for Shoun—"
   },
   {
    "id": "SC_I/2212/2/1",
    "jp": "【九角】{r}武人である以上、{r}やはり毎日の鍛錬は欠かせんな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}anyone who lives by the sword cannot{r}neglect daily training.{w}{c}",
+   "tl": "anyone who lives by the sword cannot neglect daily training."
   },
   {
    "id": "SC_I/2212/2/2",
    "jp": "【九角】{r}無論、筋力をただ闇雲に{r}鍛えるだけではいかん。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Of course, blindly building muscle{r}is not enough.{w}{c}",
+   "tl": "Of course, blindly building muscle is not enough."
   },
   {
    "id": "SC_I/2212/2/3",
    "jp": "【九角】{r}{l}精神{(}こころ{)}の面も強固に{r}鍛え上げてはじめて、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Only once you have forged a strong{r}spirit as well{w}{c}",
+   "tl": "Only once you have forged a strong spirit as well"
   },
   {
    "id": "SC_I/2212/2/4",
    "jp": "【九角】{r}強い人間になったといえるのだな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}can you say you have become strong.{w}{c}",
+   "tl": "can you say you have become strong."
   },
   {
    "id": "SC_I/2212/2/5",
@@ -113,27 +131,32 @@
   {
    "id": "SC_I/2212/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}なるほど、お前もそう思って{r}日々闘っているのだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}I see. So you fight each day{r}thinking that too.{w}{c}",
+   "tl": "I see. So you fight each day thinking that too."
   },
   {
    "id": "SC_I/2212/3/1",
    "jp": "【九角】{r}確かに、一対一ならともかく、{r}俺たちの敵は他でもない幕府だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}True, one on one is one thing, but{r}our enemy is none other than the{w}{c}【Kozunu】{r}shogunate.{w}{c}",
+   "tl": "True, one on one is one thing, but our enemy is none other than the shogunate."
   },
   {
    "id": "SC_I/2212/3/2",
    "jp": "【九角】{r}とにかくいくつもの策を用意し、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Prepare many plans, whatever{r}happens,{w}{c}",
+   "tl": "Prepare many plans, whatever happens,"
   },
   {
    "id": "SC_I/2212/3/3",
    "jp": "【九角】{r}柔軟に対応する事が{r}勝利への鍵となるのは{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}and adapt flexibly—that this is the{r}key to victory{w}{c}",
+   "tl": "and adapt flexibly—that this is the key to victory"
   },
   {
    "id": "SC_I/2212/3/4",
    "jp": "【九角】{r}俺も同意するところだな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}is something I agree with as well.{w}{c}",
+   "tl": "is something I agree with as well."
   },
   {
    "id": "SC_I/2212/3/5",
@@ -143,32 +166,38 @@
   {
    "id": "SC_I/2212/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01702}【九角】{r}ははははッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01702}【Kozunu】{r}Ha ha ha ha!{w}{c}",
+   "tl": "Ha ha ha ha!"
   },
   {
    "id": "SC_I/2212/4/1",
    "jp": "【九角】{r}仲が悪いように見えて{r}澳継と同じ考えとはな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}You seem to be at odds, yet you{r}think like Okitsugu.{w}{c}",
+   "tl": "You seem to be at odds, yet you think like Okitsugu."
   },
   {
    "id": "SC_I/2212/4/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}卑怯というと聞こえが悪いが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}\"Dirty\" sounds bad, but{w}{c}",
+   "tl": "\"Dirty\" sounds bad, but"
   },
   {
    "id": "SC_I/2212/4/3",
    "jp": "【九角】{r}相手に対して冷酷な手段を用いる事を{r}{l}躊躇{(}ためら{)}わないというのは{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}not hesitating to use ruthless means{r}against an opponent{w}{c}",
+   "tl": "not hesitating to use ruthless means against an opponent"
   },
   {
    "id": "SC_I/2212/4/4",
    "jp": "【九角】{r}確かに強さとも呼べるのかも知れん。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}may well be called a kind of{r}strength.{w}{c}",
+   "tl": "may well be called a kind of strength."
   },
   {
    "id": "SC_I/2212/4/5",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【九角】{r}特に幕府という大軍勢と{r}やり合わねばならん我らはな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【Kozunu】{r}Especially for us, who must take on{r}the vast army of the shogunate...{w}{c}",
+   "tl": "Especially for us, who must take on the vast army of the shogunate..."
   },
   {
    "id": "SC_I/2212/4/6",

@@ -7,23 +7,27 @@
   {
    "id": "SC_I/1811/0/0",
    "jp": "{sbr0}{se069}{sbr3}{se203}{fy}{sbi3}{bk3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}内藤新宿{focw60}{sbo3}{bk3}{w10}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや。{w}{c}",
-   "en": "{sbr0}{se069}{sbr3}{se203}{fy}{sbi3}{bk3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw60}{sbo3}{bk3}{w10}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや。{w}{c}",
-   "tl_cap": "Naito-Shinjuku"
+   "en": "{sbr0}{se069}{sbr3}{se203}{fy}{sbi3}{bk3}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4075}{fi}Naito-Shinjuku{focw60}{sbo3}{bk3}{w10}{mi0}{mu08}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Oh my.{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Oh my."
   },
   {
    "id": "SC_I/1811/0/1",
    "jp": "【桔梗】{r}ちょうどよかったよ、{r}村で色々頼まれて、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Good timin'. Folks in the village{r}asked me for all sorts,{w}{c}",
+   "tl": "Good timin'. Folks in the village asked me for all sorts,"
   },
   {
    "id": "SC_I/1811/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}ちょいと買い物しすぎちゃってさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}and I went and bought a bit too{r}much.{w}{c}",
+   "tl": "and I went and bought a bit too much."
   },
   {
    "id": "SC_I/1811/0/3",
    "jp": "【桔梗】{r}悪いんだけど、荷物運ぶの{r}手伝ってくれないかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Sorry to ask, but would you give us{r}a hand carryin' all this?{w}{c}",
+   "tl": "Sorry to ask, but would you give us a hand carryin' all this?"
   },
   {
    "id": "SC_I/1811/0/4",
@@ -33,12 +37,14 @@
   {
    "id": "SC_I/1811/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}{xa30277}【桔梗】{r}どうもありがとう。{r}やっぱりあんた、頼りになるねえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01804}{xa30277}【Kikyo】{r}Thank you kindly. You really are{r}dependable, ain't you?{w}{c}",
+   "tl": "Thank you kindly. You really are dependable, ain't you?"
   },
   {
    "id": "SC_I/1811/1/1",
    "jp": "【桔梗】{r}あたしと風祭の坊やだけで{r}どうしようかと思ってたところさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I was just wonderin' what to do with{r}only me and the Kazamatsuri brat.{w}{c}",
+   "tl": "I was just wonderin' what to do with only me and the Kazamatsuri brat."
   },
   {
    "id": "SC_I/1811/1/2",
@@ -48,7 +54,8 @@
   {
    "id": "SC_I/1811/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01801}【桔梗】{r}ああそうかい。{r}まったく、冷たいもんだねえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01801}【Kikyo】{r}Oh, is that so? My, how cold.{w}{c}",
+   "tl": "Oh, is that so? My, how cold."
   },
   {
    "id": "SC_I/1811/2/1",
@@ -58,12 +65,14 @@
   {
    "id": "SC_I/1811/3/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}ああもうッ、なんでもいいから{r}半分持てッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}Ah, dammit, whatever—just carry{r}half!!{w}{c}",
+   "tl": "Ah, dammit, whatever—just carry half!!"
   },
   {
    "id": "SC_I/1811/3/1",
    "jp": "【風祭】{r}お、俺一人じゃ{r}もう持ってられないッ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I-I can't hold all this by myself no{r}more...{w}{c}",
+   "tl": "I-I can't hold all this by myself no more..."
   },
   {
    "id": "SC_I/1811/3/2",
@@ -73,37 +82,44 @@
   {
    "id": "SC_I/1811/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}こっ・・・このッ―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Wh... Why you—{w}{c}",
+   "tl": "Wh... Why you—"
   },
   {
    "id": "SC_I/1811/4/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}わああッ！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Waaah!!{w}{c}",
+   "tl": "Waaah!!"
   },
   {
    "id": "SC_I/1811/4/2",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}【桔梗】{r}あーあー、{r}やっちまったねえ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}【Kikyo】{r}Oh dear, oh dear. Now you've done{r}it.{w}{c}",
+   "tl": "Oh dear, oh dear. Now you've done it."
   },
   {
    "id": "SC_I/1811/4/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あんたにだって{r}責任はあるからね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}You're to blame too, y'know.{w}{c}",
+   "tl": "You're to blame too, y'know."
   },
   {
    "id": "SC_I/1811/4/4",
    "jp": "【桔梗】{r}ほら、さっさと手を貸しとくれ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Come on, lend a hand, quick.{w}{c}",
+   "tl": "Come on, lend a hand, quick."
   },
   {
    "id": "SC_I/1811/4/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}あいててて・・・、{r}くっそォ～。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Ow ow ow... Damn it...{w}{c}",
+   "tl": "Ow ow ow... Damn it..."
   },
   {
    "id": "SC_I/1811/4/6",
    "jp": "【風祭】{r}この借りは必ず返すからなッ。{r}覚えてろよッ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I'll pay you back for this, I swear!{r}Remember that!!{w}{c}",
+   "tl": "I'll pay you back for this, I swear! Remember that!!"
   },
   {
    "id": "SC_I/1811/4/7",
@@ -113,12 +129,14 @@
   {
    "id": "SC_I/1811/5/0",
    "jp": "【風祭】{r}くッ―――、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Ngh—{w}{c}",
+   "tl": "Ngh—"
   },
   {
    "id": "SC_I/1811/5/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【風祭】{r}はあ・・・。{r}なんとか助かったぜ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Kazamatsuri】{r}Phew... Saved, somehow...{w}{c}",
+   "tl": "Phew... Saved, somehow..."
   },
   {
    "id": "SC_I/1811/5/2",
@@ -128,17 +146,20 @@
   {
    "id": "SC_I/1811/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}え・・・？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Huh...?{w}{c}",
+   "tl": "Huh...?"
   },
   {
    "id": "SC_I/1811/6/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}ふッ、ふざけるなッ。{r}誰も全部持てなんていってねえよッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}D-Don't screw with me! Nobody said{r}carry the whole lot!{w}{c}",
+   "tl": "D-Don't screw with me! Nobody said carry the whole lot!"
   },
   {
    "id": "SC_I/1811/6/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}俺が半分持つから{r}お前も半分でいい。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}I'll carry half, so you just take{r}half.{w}{c}",
+   "tl": "I'll carry half, so you just take half."
   },
   {
    "id": "SC_I/1811/6/3",
@@ -149,7 +170,8 @@
   {
    "id": "SC_I/1811/6/4",
    "jp": "{xa30308}【風祭】{r}あ、ありがとよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30308}【Kazamatsuri】{r}Th-Thanks!{w}{c}",
+   "tl": "Th-Thanks!"
   },
   {
    "id": "SC_I/1811/6/5",
@@ -159,22 +181,26 @@
   {
    "id": "SC_I/1811/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ふふふ。{r}二人で分ければ楽なもんだろう？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Heh heh. Easy when you split it{r}between two, ain't it?{w}{c}",
+   "tl": "Heh heh. Easy when you split it between two, ain't it?"
   },
   {
    "id": "SC_I/1811/7/1",
    "jp": "【風祭】{r}そういう桔梗は最初から{r}手ぶらだけどな・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Says Kikyo, who's had her hands{r}empty from the start...{w}{c}",
+   "tl": "Says Kikyo, who's had her hands empty from the start..."
   },
   {
    "id": "SC_I/1811/7/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}{xa30278}【桔梗】{r}あはははは。{r}あたしはか弱い女だからいいのさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}{xa30278}【Kikyo】{r}Ah ha ha ha! I'm a delicate woman,{r}so it's fine.{w}{c}",
+   "tl": "Ah ha ha ha! I'm a delicate woman, so it's fine."
   },
   {
    "id": "SC_I/1811/7/3",
    "jp": "【桔梗】{r}さ、それじゃ村へ{r}帰るとしようか―――。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well then, shall we head back to the{r}village—{w}{c}",
+   "tl": "Well then, shall we head back to the village—"
   },
   {
    "id": "SC_I/1811/7/4",

@@ -7,8 +7,9 @@
   {
    "id": "SC_I/2110/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}那智滝{focw60}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}よう。{r}お前も鍛錬しに来たのか？{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw60}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}よう。{r}お前も鍛錬しに来たのか？{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw60}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Hey. Did you come to train too?{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "Hey. Did you come to train too?"
   },
   {
    "id": "SC_I/2110/0/1",
@@ -19,12 +20,14 @@
   {
    "id": "SC_I/2110/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}お前が古武術を得意としているのは{r}知っているが、あえてひとつ聞こう。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}I know you excel at the old martial{r}arts, but I'll ask you one thing{w}{c}【Kudo】{r}anyway.{w}{c}",
+   "tl": "I know you excel at the old martial arts, but I'll ask you one thing anyway."
   },
   {
    "id": "SC_I/2110/0/3",
    "jp": "【九桐】{r}武術において最も大切なのは{r}どれだと思う？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}What do you think matters most in{r}martial arts?{w}{c}",
+   "tl": "What do you think matters most in martial arts?"
   },
   {
    "id": "SC_I/2110/0/4",
@@ -34,12 +37,14 @@
   {
    "id": "SC_I/2110/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}あははは、{r}そりゃあ確かに大事だがな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Ah ha ha, that's important, sure.{w}{c}",
+   "tl": "Ah ha ha, that's important, sure."
   },
   {
    "id": "SC_I/2110/1/1",
    "jp": "【九桐】{r}ただ速く打てばいいってもんじゃない。{r}それはわかってるはずだろう？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But it's not just about striking{r}fast. You know that, don't you?{w}{c}",
+   "tl": "But it's not just about striking fast. You know that, don't you?"
   },
   {
    "id": "SC_I/2110/1/2",
@@ -49,17 +54,20 @@
   {
    "id": "SC_I/2110/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}もちろんそれも大切だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Of course that matters too.{w}{c}",
+   "tl": "Of course that matters too."
   },
   {
    "id": "SC_I/2110/2/1",
    "jp": "【九桐】{r}的確に蹴りださなければ、{r}当たっても威力は知れている。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}If you don't kick with precision,{r}even a hit won't have much force.{w}{c}",
+   "tl": "If you don't kick with precision, even a hit won't have much force."
   },
   {
    "id": "SC_I/2110/2/2",
    "jp": "【九桐】{r}だがその前にもっと{r}大切な事があるはずだろう？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}But there's something more important{r}before that, isn't there?{w}{c}",
+   "tl": "But there's something more important before that, isn't there?"
   },
   {
    "id": "SC_I/2110/2/3",
@@ -69,17 +77,20 @@
   {
    "id": "SC_I/2110/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}うん、さすがだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Mm, just what I'd expect of you.{w}{c}",
+   "tl": "Mm, just what I'd expect of you."
   },
   {
    "id": "SC_I/2110/3/1",
    "jp": "【九桐】{r}立身中正を保ち、{r}身体の重心を整える事によって、{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Only by keeping the body upright and{r}centered, and settling your center{w}{c}【Kudo】{r}of gravity,{w}{c}",
+   "tl": "Only by keeping the body upright and centered, and settling your center of gravity,"
   },
   {
    "id": "SC_I/2110/3/2",
    "jp": "【九桐】{r}初めて拳にも蹴りにも{r}威力が乗るという事だ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}does power flow into your fists and{r}kicks.{w}{c}",
+   "tl": "does power flow into your fists and kicks."
   },
   {
    "id": "SC_I/2110/3/3",
@@ -89,7 +100,8 @@
   {
    "id": "SC_I/2110/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30294}{w20}【九桐】{r}精進しろよ―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30294}{w20}【Kudo】{r}Keep at your training—{w}{c}",
+   "tl": "Keep at your training—"
   },
   {
    "id": "SC_I/2110/4/1",
@@ -104,12 +116,14 @@
   {
    "id": "SC_I/2110/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30386}【們天丸】{r}よッ。なんやなんや、{r}こないなところで暗～く鍛錬かあ？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30386}【Montenmaru】{r}Yo. What's this, what's this?{r}Trainin' all gloomy-like in a place{w}{c}【Montenmaru】{r}like this?{w}{c}",
+   "tl": "Yo. What's this, what's this? Trainin' all gloomy-like in a place like this?"
   },
   {
    "id": "SC_I/2110/6/1",
    "jp": "【們天丸】{r}あんさん、一人でこつこつ{r}練習すんのが好きなんか？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}You like practicin' away all by your{r}lonesome, pal?{w}{c}",
+   "tl": "You like practicin' away all by your lonesome, pal?"
   },
   {
    "id": "SC_I/2110/6/2",
@@ -119,22 +133,26 @@
   {
    "id": "SC_I/2110/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【們天丸】{r}うっわ～、{r}暗いやっちゃなあ～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02505}【Montenmaru】{r}Whoa~, what a gloomy guy~.{w}{c}",
+   "tl": "Whoa~, what a gloomy guy~."
   },
   {
    "id": "SC_I/2110/7/1",
    "jp": "【們天丸】{r}何事ももっと、{r}明るく楽しくやらなあかんでえ～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Ya gotta do everything brighter and{r}happier~.{w}{c}",
+   "tl": "Ya gotta do everything brighter and happier~."
   },
   {
    "id": "SC_I/2110/7/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}武道家いうんは何でもかんでも、{r}暗くて辛いのを我慢したがるけどな、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Martial artists always wanna grit{r}their teeth through everything dark{w}{c}【Montenmaru】{r}and painful,{w}{c}",
+   "tl": "Martial artists always wanna grit their teeth through everything dark and painful,"
   },
   {
    "id": "SC_I/2110/7/3",
    "jp": "【們天丸】{r}短い人生、そんな風に無駄に使うのは{r}わいはどうかと思うで。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}but wastin' a short life like that—I{r}dunno about that.{w}{c}",
+   "tl": "but wastin' a short life like that—I dunno about that."
   },
   {
    "id": "SC_I/2110/7/4",
@@ -144,22 +162,26 @@
   {
    "id": "SC_I/2110/8/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}そうやろそうやろ、{r}そんなん、根暗のやるこっちゃで～。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Right, right? That kinda stuff's for{r}mopes~.{w}{c}",
+   "tl": "Right, right? That kinda stuff's for mopes~."
   },
   {
    "id": "SC_I/2110/8/1",
    "jp": "【們天丸】{r}わいかて、辛い事はしとうない。{r}どうしてもせなあかん時は―――、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}I don't wanna do painful stuff{r}either. When I really gotta—{w}{c}",
+   "tl": "I don't wanna do painful stuff either. When I really gotta—"
   },
   {
    "id": "SC_I/2110/8/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}それでも何とかその中に、{r}楽しみを見出すこっちゃ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}I still find some way to have fun in{r}it somehow.{w}{c}",
+   "tl": "I still find some way to have fun in it somehow."
   },
   {
    "id": "SC_I/2110/8/3",
    "jp": "【們天丸】{r}それこそが長続きと上達のコツやと{r}わいは思うんやけどな～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}That's the trick to stickin' with it{r}and gettin' better, if ya ask me~.{w}{c}",
+   "tl": "That's the trick to stickin' with it and gettin' better, if ya ask me~."
   },
   {
    "id": "SC_I/2110/8/4",
@@ -169,12 +191,14 @@
   {
    "id": "SC_I/2110/9/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【們天丸】{r}んー、まあ誰でも、{r}一人になりたい時いうんはあるからな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02506}【Montenmaru】{r}Mm, well, everybody has times they{r}wanna be alone.{w}{c}",
+   "tl": "Mm, well, everybody has times they wanna be alone."
   },
   {
    "id": "SC_I/2110/9/1",
    "jp": "【們天丸】{r}けど短い人生、楽しく過ごす事{r}考えた方がよっぽどええで～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}But in a short life, ya'd do way{r}better thinkin' about havin' fun~.{w}{c}",
+   "tl": "But in a short life, ya'd do way better thinkin' about havin' fun~."
   },
   {
    "id": "SC_I/2110/9/2",
@@ -184,12 +208,14 @@
   {
    "id": "SC_I/2110/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}―――おっと、{r}わいはそろそろお出かけの時間や。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}—Oops, time for me to head out.{w}{c}",
+   "tl": "—Oops, time for me to head out."
   },
   {
    "id": "SC_I/2110/10/1",
    "jp": "{xa30389}【們天丸】{r}ほな、これで～。{r}あんまし無理すんなや。{w}{c}",
-   "en": ""
+   "en": "{xa30389}【Montenmaru】{r}Later, then~. Don't push yourself{r}too hard.{w}{c}",
+   "tl": "Later, then~. Don't push yourself too hard."
   },
   {
    "id": "SC_I/2110/10/2",

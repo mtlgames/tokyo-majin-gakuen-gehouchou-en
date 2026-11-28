@@ -7,7 +7,8 @@
   {
    "id": "SC_Y/918/0/0",
    "jp": "{sbr0}{se002}{sbr1}{se004}{sbr2}{se024}{ef01x+000y+000w+000h+000s3bi3}{bg4020}{fi}茶屋前{focw30}{mi0}{mu11}{_}",
-   "en": ""
+   "en": "{sbr0}{se002}{sbr1}{se004}{sbr2}{se024}{ef01x+000y+000w+000h+000s3bi3}{bg4020}{fi}Teahouse—Front{focw30}{mi0}{mu11}{_}",
+   "tl_cap": "Teahouse—Front"
   },
   {
    "id": "SC_Y/918/1/0",
@@ -17,12 +18,14 @@
   {
    "id": "SC_Y/918/2/0",
    "jp": "{sbi0}{bk0}{w70}{sbo0}{bk0}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30101}【十郎太】{r}いよッ。{r}とろとろ歩いてると、{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w70}{sbo0}{bk0}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30101}【Jurota】{r}Yo! Dawdle along like that,{w}{c}",
+   "tl": "Yo! Dawdle along like that,"
   },
   {
    "id": "SC_Y/918/2/1",
    "jp": "【十郎太】{r}飛脚に{l}轢{(}ひ{)}き殺されちまうぞッ？{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}and a courier'll run ya flat,{r}y'know!?{w}{c}",
+   "tl": "and a courier'll run ya flat, y'know!?"
   },
   {
    "id": "SC_Y/918/2/2",
@@ -37,12 +40,14 @@
   {
    "id": "SC_Y/918/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00702}【十郎太】{r}はははッ、それが賢明だッ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00702}【Jurota】{r}Ha ha ha! That's the smart move!{w}{c}",
+   "tl": "Ha ha ha! That's the smart move!"
   },
   {
    "id": "SC_Y/918/4/1",
    "jp": "{xa30104}【十郎太】{r}あばよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30104}【Jurota】{r}Later!{w}{c}",
+   "tl": "Later!"
   },
   {
    "id": "SC_Y/918/4/2",
@@ -52,7 +57,8 @@
   {
    "id": "SC_Y/918/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00701}【十郎太】{r}むむッ・・・！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00701}【Jurota】{r}Hmm...!?{w}{c}",
+   "tl": "Hmm...!?"
   },
   {
    "id": "SC_Y/918/5/1",
@@ -63,22 +69,26 @@
   {
    "id": "SC_Y/918/5/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00706}【十郎太】{r}それは、俺に対する挑戦・・・{r}って事だなッ！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00706}【Jurota】{r}So that's a challenge to me... is{r}that it!?{w}{c}",
+   "tl": "So that's a challenge to me... is that it!?"
   },
   {
    "id": "SC_Y/918/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30114}【十郎太】{r}あらよっとッ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30114}【Jurota】{r}Hup!!{w}{c}",
+   "tl": "Hup!!"
   },
   {
    "id": "SC_Y/918/5/4",
    "jp": "【十郎太】{r}俺の邪魔をするには、まだまだ{r}熱いハートが足りないぜッ！！{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}To get in my way, you need a lot{r}more \"Hot Heart\"!!{w}{c}",
+   "tl": "To get in my way, you need a lot more \"Hot Heart\"!!"
   },
   {
    "id": "SC_Y/918/5/5",
    "jp": "{xa30104}【十郎太】{r}あばよッ。{w}{c}",
-   "en": ""
+   "en": "{xa30104}【Jurota】{r}Later!{w}{c}",
+   "tl": "Later!"
   },
   {
    "id": "SC_Y/918/5/6",
@@ -88,17 +98,20 @@
   {
    "id": "SC_Y/918/6/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00701}【十郎太】{r}むッ、なかなかやるなッ！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00701}【Jurota】{r}Whoa, not bad!?{w}{c}",
+   "tl": "Whoa, not bad!?"
   },
   {
    "id": "SC_Y/918/6/1",
    "jp": "【十郎太】{r}だが、俺は飛脚の《ぷらいど》にかけて{r}負ける訳にはいかんのだッ！！{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}But on my \"Pride\" as a courier, I{r}can't afford to lose!!{w}{c}",
+   "tl": "But on my \"Pride\" as a courier, I can't afford to lose!!"
   },
   {
    "id": "SC_Y/918/6/2",
    "jp": "【十郎太】{r}サンダ―――ッ！！{w}{c}",
-   "en": ""
+   "en": "【Jurota】{r}\"Thunder\"—!!{w}{c}",
+   "tl": "\"Thunder\"—!!"
   },
   {
    "id": "SC_Y/918/6/3",
@@ -108,22 +121,26 @@
   {
    "id": "SC_Y/918/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}お前も今、ひと休みか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Hey. You takin' a break too?{w}{c}",
+   "tl": "Hey. You takin' a break too?"
   },
   {
    "id": "SC_Y/918/7/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}どうも毎日調査調査って{r}怪異の元を断つのも楽じゃねェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Investigatin' every single day...{r}Cuttin' off these mysteries at the{w}{c}【Kyogo】{r}root ain't easy.{w}{c}",
+   "tl": "Investigatin' every single day... Cuttin' off these mysteries at the root ain't easy."
   },
   {
    "id": "SC_Y/918/7/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}とはいえ、俺は今日、{r}三回目の茶屋だが、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}That said, this is my third teahouse{r}today,{w}{c}",
+   "tl": "That said, this is my third teahouse today,"
   },
   {
    "id": "SC_Y/918/7/3",
    "jp": "【京梧】{r}こりゃいくらなんでも{r}寄り過ぎか？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}so is that pushin' it, even for me?{w}{c}",
+   "tl": "so is that pushin' it, even for me?"
   },
   {
    "id": "SC_Y/918/7/4",
@@ -138,32 +155,38 @@
   {
    "id": "SC_Y/918/9/0",
    "jp": "【京梧】{r}ま、お前のいう事も{r}もっともだけどな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Well, ya got a point there.{w}{c}",
+   "tl": "Well, ya got a point there."
   },
   {
    "id": "SC_Y/918/9/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}けどよ、俺にとっちゃこんな同心の{r}真似事みたいのしてるよりはよ、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}But for me, rather than playin' at{r}bein' a constable like this,{w}{c}",
+   "tl": "But for me, rather than playin' at bein' a constable like this,"
   },
   {
    "id": "SC_Y/918/9/2",
    "jp": "【京梧】{r}寺に戻って鍛錬でもしてた方が{r}よっぽど有益だと思うぜ。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}I'd say it'd be way more useful to{r}go back to the temple and train.{w}{c}",
+   "tl": "I'd say it'd be way more useful to go back to the temple and train."
   },
   {
    "id": "SC_Y/918/9/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}情報がそろって{r}いざ出陣―――、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Once all the info's in and it's time{r}to march out—{w}{c}",
+   "tl": "Once all the info's in and it's time to march out—"
   },
   {
    "id": "SC_Y/918/9/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}って段になったら{r}呼んでくれりゃいいんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}that's when ya can call me.{w}{c}",
+   "tl": "that's when ya can call me."
   },
   {
    "id": "SC_Y/918/9/5",
    "jp": "【京梧】{r}特に、俺みたいのはさ。{r}お前だってそう思うだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Especially a guy like me. Don't ya{r}think so too?{w}{c}",
+   "tl": "Especially a guy like me. Don't ya think so too?"
   },
   {
    "id": "SC_Y/918/9/6",
@@ -174,12 +197,14 @@
   {
    "id": "SC_Y/918/9/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}しょうがねェ。{r}一服したら、もう一周見回るか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Can't be helped. After a break, I'll{r}do another round of patrols.{w}{c}",
+   "tl": "Can't be helped. After a break, I'll do another round of patrols."
   },
   {
    "id": "SC_Y/918/9/8",
    "jp": "【京梧】{r}お前の視線が痛くてしょうがねェや。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}The way you're starin' at me really{r}stings.{w}{c}",
+   "tl": "The way you're starin' at me really stings."
   },
   {
    "id": "SC_Y/918/9/9",
@@ -189,12 +214,14 @@
   {
    "id": "SC_Y/918/10/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}そうだよなッ。{r}疲れた目の前に茶屋がある―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Right!? There's a teahouse right in{r}front of your tired eyes—{w}{c}",
+   "tl": "Right!? There's a teahouse right in front of your tired eyes—"
   },
   {
    "id": "SC_Y/918/10/1",
    "jp": "【京梧】{r}そしたらお前、{r}一服しねェ手はねェだろ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}then, c'mon, there's no way ya don't{r}stop for a break, right?{w}{c}",
+   "tl": "then, c'mon, there's no way ya don't stop for a break, right?"
   },
   {
    "id": "SC_Y/918/10/2",
@@ -205,17 +232,20 @@
   {
    "id": "SC_Y/918/10/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}ところがそのせいですっかり{r}懐が寂しくなっちまうんだけどな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Only trouble is, it leaves my wallet{r}feelin' awful light.{w}{c}",
+   "tl": "Only trouble is, it leaves my wallet feelin' awful light."
   },
   {
    "id": "SC_Y/918/10/4",
    "jp": "【京梧】{r}しょうがねェ。{r}一服したら、もう一周見回るか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Can't be helped. After a break, I'll{r}do another round of patrols.{w}{c}",
+   "tl": "Can't be helped. After a break, I'll do another round of patrols."
   },
   {
    "id": "SC_Y/918/10/5",
    "jp": "【京梧】{r}お前も付き合えよな。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}You're comin' with me, got it?{w}{c}",
+   "tl": "You're comin' with me, got it?"
   },
   {
    "id": "SC_Y/918/10/6",
@@ -230,17 +260,20 @@
   {
    "id": "SC_Y/918/12/0",
    "jp": "【花音の声】{r}おめさんッ―――！！{w}{c}",
-   "en": ""
+   "en": "【Kanon's Voice】{r}Mister—!!{w}{c}",
+   "tl": "Mister—!!"
   },
   {
    "id": "SC_Y/918/12/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00800}{xa30120}【花音】{r}暇があんなら、{r}寄ってってくなんせ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00800}{xa30120}【Kanon】{r}If ya got time, come on in an' stop{r}by.{w}{c}",
+   "tl": "If ya got time, come on in an' stop by."
   },
   {
    "id": "SC_Y/918/12/2",
    "jp": "【花音】{r}今ならできたての{r}お団子があるだよ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}We got fresh-made dumplin's right{r}now.{w}{c}",
+   "tl": "We got fresh-made dumplin's right now."
   },
   {
    "id": "SC_Y/918/12/3",
@@ -255,17 +288,20 @@
   {
    "id": "SC_Y/918/14/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00805}【花音】{r}寄ってってくれるだか！？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00805}【Kanon】{r}Yer stoppin' by!?{w}{c}",
+   "tl": "Yer stoppin' by!?"
   },
   {
    "id": "SC_Y/918/14/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00802}【花音】{r}うーれしいなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00802}【Kanon】{r}Ooh, I'm so happy.{w}{c}",
+   "tl": "Ooh, I'm so happy."
   },
   {
    "id": "SC_Y/918/14/2",
    "jp": "{xa30124}【花音】{r}ありがっと、おめさん。{w}{c}",
-   "en": ""
+   "en": "{xa30124}【Kanon】{r}Thank ya kindly, mister.{w}{c}",
+   "tl": "Thank ya kindly, mister."
   },
   {
    "id": "SC_Y/918/14/3",
@@ -275,17 +311,20 @@
   {
    "id": "SC_Y/918/15/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00803}【花音】{r}あ、忙しかっただか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00803}【Kanon】{r}Ah, were ya busy?{w}{c}",
+   "tl": "Ah, were ya busy?"
   },
   {
    "id": "SC_Y/918/15/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00801}【花音】{r}それなのに、お、おらったら、{r}通りで大きな声さ出して―――{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00801}【Kanon】{r}An' here I-I went an' shouted out{r}loud in the street—{w}{c}",
+   "tl": "An' here I-I went an' shouted out loud in the street—"
   },
   {
    "id": "SC_Y/918/15/2",
    "jp": "【花音】{r}{l}おしょすごとお{(}は　ず　か　し　い{)}・・・。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}How embarrassin'...{w}{c}",
+   "tl": "How embarrassin'..."
   },
   {
    "id": "SC_Y/918/15/3",
@@ -295,17 +334,20 @@
   {
    "id": "SC_Y/918/16/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00800}【花音】{r}ぜんざい―――？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00800}【Kanon】{r}Zenzai—?{w}{c}",
+   "tl": "Zenzai—?"
   },
   {
    "id": "SC_Y/918/16/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00802}{xa30125}【花音】{r}こりゃまた、{r}おめさんは甘党なんだなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00802}{xa30125}【Kanon】{r}Well now, mister, ya sure got a{r}sweet tooth.{w}{c}",
+   "tl": "Well now, mister, ya sure got a sweet tooth."
   },
   {
    "id": "SC_Y/918/16/2",
    "jp": "【花音】{r}あ、寄ってってくなんせ。{r}す～ぐ、出しますからあ。{w}{c}",
-   "en": ""
+   "en": "【Kanon】{r}Ah, come on in. I'll have it out in{r}a jiffy.{w}{c}",
+   "tl": "Ah, come on in. I'll have it out in a jiffy."
   },
   {
    "id": "SC_Y/918/16/3",

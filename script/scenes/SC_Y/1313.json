@@ -14,7 +14,8 @@
   {
    "id": "SC_Y/1313/0/1",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu30}{ef16x+000y+000w+000h+000s3ci3}{ch00500}{xa30061}【涼浬】{r}こんにちは。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu30}{ef16x+000y+000w+000h+000s3ci3}{ch00500}{xa30061}【Suzuri】{r}Good day.{w}{c}",
+   "tl": "Good day."
   },
   {
    "id": "SC_Y/1313/0/2",
@@ -25,22 +26,26 @@
   {
    "id": "SC_Y/1313/0/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}―――よかったら{r}これを見ていただけませんか？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}—If you do not mind, would you look{r}at this?{w}{c}",
+   "tl": "—If you do not mind, would you look at this?"
   },
   {
    "id": "SC_Y/1313/0/4",
    "jp": "【涼浬】{r}どこかから掘り出されたものらしくて、{r}鑑定を頼まれたのですが、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}It seems to have been dug up{r}somewhere, and I was asked to{w}{c}【Suzuri】{r}appraise it, but{w}{c}",
+   "tl": "It seems to have been dug up somewhere, and I was asked to appraise it, but"
   },
   {
    "id": "SC_Y/1313/0/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00504}【涼浬】{r}どうもよく分からなくて・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00504}【Suzuri】{r}I cannot make much sense of it...{w}{c}",
+   "tl": "I cannot make much sense of it..."
   },
   {
    "id": "SC_Y/1313/0/6",
    "jp": "【涼浬】{r}ここにきてから少しは目が肥えた{r}つもりだったのですが―――、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I believed my eye had grown somewhat{r}keener since I came here, but—{w}{c}",
+   "tl": "I believed my eye had grown somewhat keener since I came here, but—"
   },
   {
    "id": "SC_Y/1313/0/7",
@@ -50,7 +55,8 @@
   {
    "id": "SC_Y/1313/1/0",
    "jp": "【涼浬】{r}あなたは、{r}何だと思いますか？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}What do you think it is?{w}{c}",
+   "tl": "What do you think it is?"
   },
   {
    "id": "SC_Y/1313/1/1",
@@ -60,17 +66,20 @@
   {
    "id": "SC_Y/1313/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}皿・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}A plate...{w}{c}",
+   "tl": "A plate..."
   },
   {
    "id": "SC_Y/1313/2/1",
    "jp": "【涼浬】{r}そういわれてみれば、{r}そんな気も・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Now that you say so, it does seem{r}that way...{w}{c}",
+   "tl": "Now that you say so, it does seem that way..."
   },
   {
    "id": "SC_Y/1313/2/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【涼浬】{r}ですが、このような焼き物は{r}見たことがありません。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【Suzuri】{r}Yet I have never seen pottery like{r}this.{w}{c}",
+   "tl": "Yet I have never seen pottery like this."
   },
   {
    "id": "SC_Y/1313/2/3",
@@ -80,12 +89,14 @@
   {
    "id": "SC_Y/1313/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}鏡・・・ですか？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}A mirror... is it?{w}{c}",
+   "tl": "A mirror... is it?"
   },
   {
    "id": "SC_Y/1313/3/1",
    "jp": "【涼浬】{r}これが・・・、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}This is...{w}{c}",
+   "tl": "This is..."
   },
   {
    "id": "SC_Y/1313/3/2",
@@ -96,12 +107,14 @@
   {
    "id": "SC_Y/1313/3/3",
    "jp": "【涼浬】{r}あなたにそういわれたら、{r}何だか本当にそんな気がしてきました。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}When you say so, I begin to feel{r}that it truly is one.{w}{c}",
+   "tl": "When you say so, I begin to feel that it truly is one."
   },
   {
    "id": "SC_Y/1313/3/4",
    "jp": "【涼浬】{r}これは本当は、{r}すごい品なのかも・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Perhaps this is in fact a remarkable{r}piece...{w}{c}",
+   "tl": "Perhaps this is in fact a remarkable piece..."
   },
   {
    "id": "SC_Y/1313/3/5",
@@ -111,22 +124,26 @@
   {
    "id": "SC_Y/1313/4/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【涼浬】{r}なんと・・・。{r}ではひょっとすると―――、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00506}【Suzuri】{r}What... Then perhaps—{w}{c}",
+   "tl": "What... Then perhaps—"
   },
   {
    "id": "SC_Y/1313/4/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【涼浬】{r}私は今まで大変な過ちを{r}犯していたのでは・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00503}【Suzuri】{r}I have been making a grave mistake{r}all this time...{w}{c}",
+   "tl": "I have been making a grave mistake all this time..."
   },
   {
    "id": "SC_Y/1313/4/2",
    "jp": "【涼浬】{r}これはただの団子屋の盆・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}I took this for a mere tray from a{r}dumpling shop...{w}{c}",
+   "tl": "I took this for a mere tray from a dumpling shop..."
   },
   {
    "id": "SC_Y/1313/4/3",
    "jp": "【涼浬】{r}これは・・・、{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}This is...{w}{c}",
+   "tl": "This is..."
   },
   {
    "id": "SC_Y/1313/4/4",
@@ -142,32 +159,38 @@
   {
    "id": "SC_Y/1313/5/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}{xa30064}【涼浬】{r}すみません。{r}あなたのおかげで道が見えそうです。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00502}{xa30064}【Suzuri】{r}Thank you. Thanks to you, I believe{r}I can see the way forward.{w}{c}",
+   "tl": "Thank you. Thanks to you, I believe I can see the way forward."
   },
   {
    "id": "SC_Y/1313/5/2",
    "jp": "【涼浬】{r}とにかくその線で{r}もう一度調べてみますので。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}In any case, I shall look into it{r}again along those lines.{w}{c}",
+   "tl": "In any case, I shall look into it again along those lines."
   },
   {
    "id": "SC_Y/1313/5/3",
    "jp": "{xa30062}【涼浬】{r}では・・・。{w}{c}",
-   "en": ""
+   "en": "{xa30062}【Suzuri】{r}Farewell...{w}{c}",
+   "tl": "Farewell..."
   },
   {
    "id": "SC_Y/1313/5/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}【涼浬】{r}しかし・・・、{w}{c}",
-   "en": ""
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}【Suzuri】{r}But...{w}{c}",
+   "tl": "But..."
   },
   {
    "id": "SC_Y/1313/5/5",
    "jp": "【涼浬】{r}いや、でも・・・？{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}No, and yet...?{w}{c}",
+   "tl": "No, and yet...?"
   },
   {
    "id": "SC_Y/1313/5/6",
    "jp": "【涼浬】{r}むう・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Suzuri】{r}Hmm......{w}{c}",
+   "tl": "Hmm......"
   },
   {
    "id": "SC_Y/1313/5/7",

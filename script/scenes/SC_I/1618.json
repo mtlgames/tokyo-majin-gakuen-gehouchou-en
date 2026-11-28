@@ -7,37 +7,45 @@
   {
    "id": "SC_I/1618/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}九角屋敷{focw30}{mi0}{mu044}{ef15x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう。{w}{c}",
-   "en": ""
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}Kozunu Mansion{focw30}{mi0}{mu044}{ef15x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey.{w}{c}",
+   "tl_cap": "Kozunu Mansion",
+   "tl": "Hey."
   },
   {
    "id": "SC_I/1618/0/1",
    "jp": "【九角】{r}俺は今後の事について色々と{r}思案していたところだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I was just mulling over a number of{r}things about what lies ahead.{w}{c}",
+   "tl": "I was just mulling over a number of things about what lies ahead."
   },
   {
    "id": "SC_I/1618/0/2",
    "jp": "【九角】{r}お前に関する事もある。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Some of it concerns you.{w}{c}",
+   "tl": "Some of it concerns you."
   },
   {
    "id": "SC_I/1618/0/3",
    "jp": "【九角】{r}近いうちに村の皆と顔を{r}合わせてもらおうと思ってな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I mean to have you meet everyone in{r}the village before long.{w}{c}",
+   "tl": "I mean to have you meet everyone in the village before long."
   },
   {
    "id": "SC_I/1618/0/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}すでにこの村のために一度骨を{r}折ってくれているお前の事。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}You have already put yourself out{r}for this village once.{w}{c}",
+   "tl": "You have already put yourself out for this village once."
   },
   {
    "id": "SC_I/1618/0/5",
    "jp": "【九角】{r}皆、きっと歓迎してくれるだろう。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I am sure everyone will welcome you.{w}{c}",
+   "tl": "I am sure everyone will welcome you."
   },
   {
    "id": "SC_I/1618/0/6",
    "jp": "【九角】{r}気楽に構えておく事だ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Take it easy.{w}{c}",
+   "tl": "Take it easy."
   },
   {
    "id": "SC_I/1618/0/7",
@@ -58,17 +66,20 @@
   {
    "id": "SC_I/1618/2/1",
    "jp": "【九角】{r}この村に堅苦しい礼儀など必要ない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}This village has no need for stiff{r}formalities.{w}{c}",
+   "tl": "This village has no need for stiff formalities."
   },
   {
    "id": "SC_I/1618/2/2",
    "jp": "【九角】{r}そんなものは上下や貧富の差のある{r}幕府の{l}膝元{(}ひざもと{)}でのみ通用する{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Such things only hold sway at the{r}shogunate's feet, where there are{w}{c}【Kozunu】{r}ranks and rich and poor—{w}{c}",
+   "tl": "Such things only hold sway at the shogunate's feet, where there are ranks and rich and poor—"
   },
   {
    "id": "SC_I/1618/2/3",
    "jp": "【九角】{r}概念なのだからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}notions, nothing more.{w}{c}",
+   "tl": "notions, nothing more."
   },
   {
    "id": "SC_I/1618/2/4",
@@ -78,22 +89,26 @@
   {
    "id": "SC_I/1618/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01705}【九角】{r}つまり、{r}折り目正しく{l}挨拶{(}あいさつ{)}がしたいと？{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}In other words, you wish to greet{r}them with proper decorum?{w}{c}",
+   "tl": "In other words, you wish to greet them with proper decorum?"
   },
   {
    "id": "SC_I/1618/3/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01702}{xa30261}【九角】{r}ははははッ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01702}{xa30261}【Kozunu】{r}Ha ha ha ha!{w}{c}",
+   "tl": "Ha ha ha ha!"
   },
   {
    "id": "SC_I/1618/3/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}なに、気を張る事はない。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Come now, there's no need to be so{r}tense.{w}{c}",
+   "tl": "Come now, there's no need to be so tense."
   },
   {
    "id": "SC_I/1618/3/3",
    "jp": "【九角】{r}それに、あまり顔を{l}強{(}こわ{)}張らせると、{r}子供たちに怖がられてしまうぞ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Besides, if you keep your face that{r}stiff, you will frighten the{w}{c}【Kozunu】{r}children.{w}{c}",
+   "tl": "Besides, if you keep your face that stiff, you will frighten the children."
   },
   {
    "id": "SC_I/1618/3/4",
@@ -109,17 +124,20 @@
   {
    "id": "SC_I/1618/4/1",
    "jp": "【桔梗】{r}天戒様と膝つきあわせて、{r}難しい話の最中かい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Sittin' knee to knee with{r}Tenkai-sama, in the middle of some{w}{c}【Kikyo】{r}weighty talk?{w}{c}",
+   "tl": "Sittin' knee to knee with Tenkai-sama, in the middle of some weighty talk?"
   },
   {
    "id": "SC_I/1618/4/2",
    "jp": "【桔梗】{r}あんたも、鬼道衆の一員としての{r}自覚が出てきたって訳だ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}So you're startin' to see yourself{r}as one of the Kido Clan, eh?{w}{c}",
+   "tl": "So you're startin' to see yourself as one of the Kido Clan, eh?"
   },
   {
    "id": "SC_I/1618/4/3",
    "jp": "【桔梗】{r}ときに、あんたはこれから自分の何を{r}活かそうと思ってるんだい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}By the way, what part of yourself do{r}you mean to put to use from here on?{w}{c}",
+   "tl": "By the way, what part of yourself do you mean to put to use from here on?"
   },
   {
    "id": "SC_I/1618/4/4",
@@ -134,27 +152,32 @@
   {
    "id": "SC_I/1618/6/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}なるほど、武術ねえ。{r}確かにこれまでの闘いで{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Martial arts, is it? Sure enough, in{r}the fights so far{w}{c}",
+   "tl": "Martial arts, is it? Sure enough, in the fights so far"
   },
   {
    "id": "SC_I/1618/6/1",
    "jp": "【桔梗】{r}あんたの勇猛さは、{r}ひときわ目立って見えたよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}your daring stood out above the{r}rest.{w}{c}",
+   "tl": "your daring stood out above the rest."
   },
   {
    "id": "SC_I/1618/6/2",
    "jp": "【桔梗】{r}でもね―――、{r}気をつけとくれ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}But—you be careful, now.{w}{c}",
+   "tl": "But—you be careful, now."
   },
   {
    "id": "SC_I/1618/6/3",
    "jp": "【桔梗】{r}あんまり腕を振るうと、{r}この村の猛者どもが{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Swing that arm around too much, and{r}the toughs of this village{w}{c}",
+   "tl": "Swing that arm around too much, and the toughs of this village"
   },
   {
    "id": "SC_I/1618/6/4",
    "jp": "【桔梗】{r}遊び相手が増えたって{r}意気込んじまうからねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}will get all fired up about havin' a{r}new playmate.{w}{c}",
+   "tl": "will get all fired up about havin' a new playmate."
   },
   {
    "id": "SC_I/1618/6/5",
@@ -170,22 +193,26 @@
   {
    "id": "SC_I/1618/7/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}へェ、軍略とは。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}My, strategy, of all things.{w}{c}",
+   "tl": "My, strategy, of all things."
   },
   {
    "id": "SC_I/1618/7/1",
    "jp": "【桔梗】{r}こりゃまたどんな{l}子房{(}しぼう{)}か{l}孔明{(}こうめい{)}か、{r}全く、楽しみじゃないの。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Now what sort of Zhang Liang or{r}Zhuge Liang will you turn out to be?{w}{c}【Kikyo】{r}I can hardly wait.{w}{c}",
+   "tl": "Now what sort of Zhang Liang or Zhuge Liang will you turn out to be? I can hardly wait."
   },
   {
    "id": "SC_I/1618/7/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}頼りにしてるよ、{r}手甲をはめた軍師さん。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}I'm countin' on you, my gauntleted{r}strategist.{w}{c}",
+   "tl": "I'm countin' on you, my gauntleted strategist."
   },
   {
    "id": "SC_I/1618/7/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【桔梗】{r}ふふふふッ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Heh heh heh heh...{w}{c}",
+   "tl": "Heh heh heh heh..."
   },
   {
    "id": "SC_I/1618/7/4",
@@ -195,32 +222,38 @@
   {
    "id": "SC_I/1618/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}とんち―――！？{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}Wit—?!{w}{c}",
+   "tl": "Wit—?!"
   },
   {
    "id": "SC_I/1618/8/1",
    "jp": "【桔梗】{r}橋の真ン中を歩く―――、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Like walkin' down the middle of the{r}bridge—{w}{c}",
+   "tl": "Like walkin' down the middle of the bridge—"
   },
   {
    "id": "SC_I/1618/8/2",
    "jp": "【桔梗】{r}とか、そういうので{r}幕府がすッ転ぶとでも思ってんのかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}you think tricks like that'll send{r}the shogunate tumblin'?{w}{c}",
+   "tl": "you think tricks like that'll send the shogunate tumblin'?"
   },
   {
    "id": "SC_I/1618/8/3",
    "jp": "【桔梗】{r}そんな事に力を発揮されちゃあ、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}If you put your talents into that{r}sort of thing,{w}{c}",
+   "tl": "If you put your talents into that sort of thing,"
   },
   {
    "id": "SC_I/1618/8/4",
    "jp": "【桔梗】{r}幕府の前に鬼道衆が{r}ずっこけちまうよッ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}it'll be the Kido Clan takin' a{r}pratfall before the shogunate does!{w}{c}",
+   "tl": "it'll be the Kido Clan takin' a pratfall before the shogunate does!"
   },
   {
    "id": "SC_I/1618/8/5",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ま、そのくらいの余裕は{r}必要かも知れないけどね。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well, maybe a little of that ease is{r}just what we need, though.{w}{c}",
+   "tl": "Well, maybe a little of that ease is just what we need, though."
   },
   {
    "id": "SC_I/1618/8/6",

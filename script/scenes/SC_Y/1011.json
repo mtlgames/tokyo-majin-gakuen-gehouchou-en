@@ -7,8 +7,9 @@
   {
    "id": "SC_Y/1011/0/0",
    "jp": "{sbr0}{se216}{sbr1}{se211}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}河原{focw30}【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "{sbr0}{se216}{sbr1}{se211}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}河原{focw30}【Yukei】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{sbr0}{se216}{sbr1}{se211}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}Riverbank{focw30}【Yukei】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Riverbank"
   },
   {
    "id": "SC_Y/1011/0/1",
@@ -25,22 +26,26 @@
   {
    "id": "SC_Y/1011/0/3",
    "jp": "{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【雄慶】{r}よう。お主か。{r}いつからそこに？{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00300}{xa30029}【Yukei】{r}Hey. It's you. How long have you{r}been there?{w}{c}",
+   "tl": "Hey. It's you. How long have you been there?"
   },
   {
    "id": "SC_Y/1011/0/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}いや、その気配に気づかなかった{r}俺こそが未熟というべきか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}No, perhaps I should say the{r}immature one is me, for not sensing{w}{c}【Yukei】{r}your presence.{w}{c}",
+   "tl": "No, perhaps I should say the immature one is me, for not sensing your presence."
   },
   {
    "id": "SC_Y/1011/0/5",
    "jp": "【雄慶】{r}{l}瞑想{(}めいそう{)}をしていたつもりが、いつの間にか{r}考え事に没頭していたようだな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I meant to be meditating, yet it{r}seems I got lost in thought.{w}{c}",
+   "tl": "I meant to be meditating, yet it seems I got lost in thought."
   },
   {
    "id": "SC_Y/1011/0/6",
    "jp": "【雄慶】{r}つまらぬ考え事というのは{r}なかなか消えてはくれないものだ。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Idle thoughts are not easily{r}dispelled.{w}{c}",
+   "tl": "Idle thoughts are not easily dispelled."
   },
   {
    "id": "SC_Y/1011/0/7",
@@ -51,17 +56,20 @@
   {
    "id": "SC_Y/1011/0/8",
    "jp": "【雄慶】{r}ま、そういう時はこうして{r}座禅に限る。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Well, at such times nothing beats{r}sitting in zazen like this.{w}{c}",
+   "tl": "Well, at such times nothing beats sitting in zazen like this."
   },
   {
    "id": "SC_Y/1011/0/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}なに、{l}河原{(}こ　こ{)}でやろうが{r}道場でやろうが変わらんさ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Why, it makes no difference whether{r}you do it on the riverbank or in a{w}{c}【Yukei】{r}dojo.{w}{c}",
+   "tl": "Why, it makes no difference whether you do it on the riverbank or in a dojo."
   },
   {
    "id": "SC_Y/1011/0/10",
    "jp": "【雄慶】{r}お主もやるか？{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Will you join me?{w}{c}",
+   "tl": "Will you join me?"
   },
   {
    "id": "SC_Y/1011/0/11",
@@ -77,37 +85,44 @@
   {
    "id": "SC_Y/1011/1/1",
    "jp": "【雄慶】{r}悩みや不安、欲望といった煩悩は、{r}いともたやすく人を支配してしまう。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Worldly desires like worry, fear and{r}craving rule a person all too{w}{c}【Yukei】{r}easily.{w}{c}",
+   "tl": "Worldly desires like worry, fear and craving rule a person all too easily."
   },
   {
    "id": "SC_Y/1011/1/2",
    "jp": "【雄慶】{r}俺の中にもそういったものが{r}山ほどある。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I have mountains of such things in{r}me too.{w}{c}",
+   "tl": "I have mountains of such things in me too."
   },
   {
    "id": "SC_Y/1011/1/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}それらを打ち払うためにも、{r}―――お前もそこに。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}To drive them away as well— you sit{r}there too.{w}{c}",
+   "tl": "To drive them away as well— you sit there too."
   },
   {
    "id": "SC_Y/1011/1/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}【雄慶】{r}足は軽く組んで、{r}手は―――そうだ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Yukei】{r}Cross your legs loosely, and your{r}hands— that's it.{w}{c}",
+   "tl": "Cross your legs loosely, and your hands— that's it."
   },
   {
    "id": "SC_Y/1011/1/5",
    "jp": "【雄慶】{r}いいか―――、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}Now—{w}{c}",
+   "tl": "Now—"
   },
   {
    "id": "SC_Y/1011/1/6",
    "jp": "【雄慶】{r}心を落ち着けて―――、{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}calm your mind—{w}{c}",
+   "tl": "calm your mind—"
   },
   {
    "id": "SC_Y/1011/1/7",
    "jp": "【雄慶】{r}風の音と自らの呼気を{r}合わせるのだ・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}and match your breath to the sound{r}of the wind...{w}{c}",
+   "tl": "and match your breath to the sound of the wind..."
   },
   {
    "id": "SC_Y/1011/1/8",
@@ -117,37 +132,44 @@
   {
    "id": "SC_Y/1011/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}そうか・・・。{r}それは羨ましい。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}I see... I envy you.{w}{c}",
+   "tl": "I see... I envy you."
   },
   {
    "id": "SC_Y/1011/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}お前がそんな境地に{r}達していようとは―――。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}To think you have reached such a{r}state—{w}{c}",
+   "tl": "To think you have reached such a state—"
   },
   {
    "id": "SC_Y/1011/2/2",
    "jp": "【雄慶】{r}やはり俺は修行が足りんな。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I truly lack training.{w}{c}",
+   "tl": "I truly lack training."
   },
   {
    "id": "SC_Y/1011/2/3",
    "jp": "【雄慶】{r}・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}.....{w}{c}",
+   "tl": "....."
   },
   {
    "id": "SC_Y/1011/2/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00303}{xa30033}【雄慶】{r}すまん。{r}悪いが今は一人にしておいてくれ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00303}{xa30033}【Yukei】{r}Forgive me. I'm sorry, but leave me{r}alone for now.{w}{c}",
+   "tl": "Forgive me. I'm sorry, but leave me alone for now."
   },
   {
    "id": "SC_Y/1011/2/5",
    "jp": "【雄慶】{r}俺はここでもう少し{r}瞑想を続ける事にする。{w}{c}",
-   "en": ""
+   "en": "【Yukei】{r}I'll keep on meditating here a while{r}longer.{w}{c}",
+   "tl": "I'll keep on meditating here a while longer."
   },
   {
    "id": "SC_Y/1011/2/6",
    "jp": "{xa30032}【雄慶】{r}それじゃあな―――。{w}{c}",
-   "en": ""
+   "en": "{xa30032}【Yukei】{r}Take care, then—{w}{c}",
+   "tl": "Take care, then—"
   },
   {
    "id": "SC_Y/1011/2/7",

@@ -7,42 +7,51 @@
   {
    "id": "SC_I/2318/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}九角屋敷{focw30}{mi0}{mu08}{ef15x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【九桐】{r}おう、お前か。{r}丁度良い所に来た。{w}{c}",
-   "en": ""
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}Kozunu Mansion{focw30}{mi0}{mu08}{ef15x+000y+000w+000h+000s3ci3}{ch01900}{xa30288}【Kudo】{r}Oh, it's you. You came at just the{r}right time.{w}{c}",
+   "tl_cap": "Kozunu Mansion",
+   "tl": "Oh, it's you. You came at just the right time."
   },
   {
    "id": "SC_I/2318/0/1",
    "jp": "【九桐】{r}俺はこれから用事で山を下りる。{r}ちょっとした、調べものでな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}I'm heading down the mountain on an{r}errand. A little research.{w}{c}",
+   "tl": "I'm heading down the mountain on an errand. A little research."
   },
   {
    "id": "SC_I/2318/0/2",
    "jp": "【九桐】{r}とはいえ、これが当てはないんだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}That said, I've got no real leads.{w}{c}",
+   "tl": "That said, I've got no real leads."
   },
   {
    "id": "SC_I/2318/0/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}確定した場所に行けば{r}知りたいことがすぐ判る―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}It's not as though going to some set{r}place will tell me what I want to{w}{c}【Kudo】{r}know right away—{w}{c}",
+   "tl": "It's not as though going to some set place will tell me what I want to know right away—"
   },
   {
    "id": "SC_I/2318/0/4",
    "jp": "【九桐】{r}というものではない。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}nothing like that.{w}{c}",
+   "tl": "nothing like that."
   },
   {
    "id": "SC_I/2318/0/5",
    "jp": "【九桐】{r}だから、お前がいう所から{r}当たってみるのも面白いかと思ってな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}So I figured it might be fun to{r}start with wherever you suggest.{w}{c}",
+   "tl": "So I figured it might be fun to start with wherever you suggest."
   },
   {
    "id": "SC_I/2318/0/6",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}なるべく人の話を集めやすい場所に{r}行っくのが妥当だが―――{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}The sensible thing is to go where{r}it's easiest to gather what people{w}{c}【Kudo】{r}are saying—{w}{c}",
+   "tl": "The sensible thing is to go where it's easiest to gather what people are saying—"
   },
   {
    "id": "SC_I/2318/0/7",
    "jp": "【九桐】{r}お前だったら、この中で{r}どこを選ぶ？{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}If it were you, which of these would{r}you pick?{w}{c}",
+   "tl": "If it were you, which of these would you pick?"
   },
   {
    "id": "SC_I/2318/0/8",
@@ -52,17 +61,20 @@
   {
    "id": "SC_I/2318/1/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}そいつはいい案だな。{r}山を降りた後は喉が―――、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}That's a good idea. After coming{r}down the mountain, my throat's—{w}{c}",
+   "tl": "That's a good idea. After coming down the mountain, my throat's—"
   },
   {
    "id": "SC_I/2318/1/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}あ、いや・・・。{r}茶屋は人の出入りが激しいし、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Ah, no... A teahouse has lots of{r}people coming and going,{w}{c}",
+   "tl": "Ah, no... A teahouse has lots of people coming and going,"
   },
   {
    "id": "SC_I/2318/1/2",
    "jp": "【九桐】{r}噂話を集めるのには{r}ちょうどいいところだ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}so it's just the place to gather{r}rumors.{w}{c}",
+   "tl": "so it's just the place to gather rumors."
   },
   {
    "id": "SC_I/2318/1/3",
@@ -72,12 +84,14 @@
   {
    "id": "SC_I/2318/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}そうだな、着く頃には飯時だ。{r}人の出入りも激しくなる。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}True, it'll be mealtime by the time{r}we get there. Plenty of people{w}{c}【Kudo】{r}coming and going.{w}{c}",
+   "tl": "True, it'll be mealtime by the time we get there. Plenty of people coming and going."
   },
   {
    "id": "SC_I/2318/2/1",
    "jp": "【九桐】{r}居座って話を集めるには{r}最適かもしれないな。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Might be the best place to sit tight{r}and gather talk.{w}{c}",
+   "tl": "Might be the best place to sit tight and gather talk."
   },
   {
    "id": "SC_I/2318/2/2",
@@ -87,17 +101,20 @@
   {
    "id": "SC_I/2318/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}そうだなあ、末端の情報を集めるには{r}最適な場所だが・・・、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Hmm, it's the best place to pick up{r}word from the bottom rungs, but...{w}{c}",
+   "tl": "Hmm, it's the best place to pick up word from the bottom rungs, but..."
   },
   {
    "id": "SC_I/2318/3/1",
    "jp": "【九桐】{r}俺たちの{l}格{(}ナ{)}{l}好{(}リ{)}じゃ、{r}ちょいと目立ちすぎるかもしれん。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}in our getup, we might stand out a{r}bit too much.{w}{c}",
+   "tl": "in our getup, we might stand out a bit too much."
   },
   {
    "id": "SC_I/2318/3/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}まあ、そろそろ陽も落ちるし、{r}それほどの心配はいらないか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Well, the sun'll be setting soon, so{r}maybe there's not much to worry{w}{c}【Kudo】{r}about.{w}{c}",
+   "tl": "Well, the sun'll be setting soon, so maybe there's not much to worry about."
   },
   {
    "id": "SC_I/2318/3/3",
@@ -107,7 +124,8 @@
   {
    "id": "SC_I/2318/4/0",
    "jp": "【九桐】{r}それじゃ行くぞ。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Let's go, then.{w}{c}",
+   "tl": "Let's go, then."
   },
   {
    "id": "SC_I/2318/4/1",
@@ -118,22 +136,26 @@
   {
    "id": "SC_I/2318/4/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01902}{xa30301}【九桐】{r}―――お前も来るんだよ。{r}しっかり目を見開いて、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01902}{xa30301}【Kudo】{r}—You're coming too. Keep your eyes{r}wide open{w}{c}",
+   "tl": "—You're coming too. Keep your eyes wide open"
   },
   {
    "id": "SC_I/2318/4/3",
    "jp": "【九桐】{r}聞き耳を立てて、な。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}and your ears pricked, got it?{w}{c}",
+   "tl": "and your ears pricked, got it?"
   },
   {
    "id": "SC_I/2318/4/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}なに、情けないようにも思えるけど、{r}これで結構大事な仕事だ。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Sure, it might seem a bit pathetic,{r}but it's actually pretty important{w}{c}【Kudo】{r}work.{w}{c}",
+   "tl": "Sure, it might seem a bit pathetic, but it's actually pretty important work."
   },
   {
    "id": "SC_I/2318/4/5",
    "jp": "【九桐】{r}さ、行こう―――。{w}{c}",
-   "en": ""
+   "en": "【Kudo】{r}Come on, let's go—{w}{c}",
+   "tl": "Come on, let's go—"
   },
   {
    "id": "SC_I/2318/4/6",

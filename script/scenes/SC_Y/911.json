@@ -7,47 +7,56 @@
   {
    "id": "SC_Y/911/0/0",
    "jp": "{sbr0}{se037}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}河原{focw60}{mi0}{mu11}{_}",
-   "en": ""
+   "en": "{sbr0}{se037}{ef01x+000y+000w+000h+000s3bi3}{bg4093}{fi}Riverbank{focw60}{mi0}{mu11}{_}",
+   "tl_cap": "Riverbank"
   },
   {
    "id": "SC_Y/911/1/0",
    "jp": "【武流】{r}準備良しッと。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}All set, then.{w}{c}",
+   "tl": "All set, then."
   },
   {
    "id": "SC_Y/911/1/1",
    "jp": "【武流】{r}発射ッ！！{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}Fire!!{w}{c}",
+   "tl": "Fire!!"
   },
   {
    "id": "SC_Y/911/1/2",
    "jp": "{sbi0}{bk0}{w50}【武流】{r}うん、{r}まあまあってところかな・・・。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk0}{w50}【Takeru】{r}Hmm, I'd say that was so-so...{w}{c}",
+   "tl": "Hmm, I'd say that was so-so..."
   },
   {
    "id": "SC_Y/911/1/3",
    "jp": "【武流】{r}あ―――。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}Ah—{w}{c}",
+   "tl": "Ah—"
   },
   {
    "id": "SC_Y/911/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}{xa30084}【武流】{r}こ、こんにちは。{r}今日はお仕事です。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}{xa30084}【Takeru】{r}H-Hello. I'm at work today.{w}{c}",
+   "tl": "H-Hello. I'm at work today."
   },
   {
    "id": "SC_Y/911/1/5",
    "jp": "【武流】{r}どうすればより高く花火を{r}打ち上げられるか、{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}I'm testing how to launch fireworks{r}even higher,{w}{c}",
+   "tl": "I'm testing how to launch fireworks even higher,"
   },
   {
    "id": "SC_Y/911/1/6",
    "jp": "【武流】{r}その試しをやってるんですよ。{r}どうです、さっきの上がりっぷりは？{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}that's what. So, how'd you like the{r}way that one went up?{w}{c}",
+   "tl": "that's what. So, how'd you like the way that one went up?"
   },
   {
    "id": "SC_Y/911/1/7",
    "jp": "【武流】{r}高く上がったでしょう？{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}It went pretty high, didn't it?{w}{c}",
+   "tl": "It went pretty high, didn't it?"
   },
   {
    "id": "SC_Y/911/1/8",
@@ -62,22 +71,26 @@
   {
    "id": "SC_Y/911/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00604}【武流】{r}本当ですか―――！！{r}嬉しいです！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00604}【Takeru】{r}Really—!! I'm so happy!!{w}{c}",
+   "tl": "Really—!! I'm so happy!!"
   },
   {
    "id": "SC_Y/911/3/1",
    "jp": "【武流】{r}大川の花火では、数ある花火屋が{r}一斉に打ち上げますからね。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}At the Okawa fireworks, loads of{r}fireworks makers all launch at once,{w}{c}【Takeru】{r}see.{w}{c}",
+   "tl": "At the Okawa fireworks, loads of fireworks makers all launch at once, see."
   },
   {
    "id": "SC_Y/911/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【武流】{r}花火の華やかさもさる事ながら、{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【Takeru】{r}The splendor of the fireworks{r}matters, sure,{w}{c}",
+   "tl": "The splendor of the fireworks matters, sure,"
   },
   {
    "id": "SC_Y/911/3/3",
    "jp": "【武流】{r}より高く打ち上げられたほうが{r}見栄えがいいんです。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}but the higher they go, the better{r}they look.{w}{c}",
+   "tl": "but the higher they go, the better they look."
   },
   {
    "id": "SC_Y/911/3/4",
@@ -87,22 +100,26 @@
   {
    "id": "SC_Y/911/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00605}【武流】{r}ええッ！？{r}あれでもまだ低いですか？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00605}【Takeru】{r}Whaa!? That still wasn't high{r}enough?{w}{c}",
+   "tl": "Whaa!? That still wasn't high enough?"
   },
   {
    "id": "SC_Y/911/4/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00606}【武流】{r}お、おかしいな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00606}【Takeru】{r}Th-That's strange...{w}{c}",
+   "tl": "Th-That's strange..."
   },
   {
    "id": "SC_Y/911/4/2",
    "jp": "【武流】{r}おいらにはだいぶ高くあがったように{r}見えたんですけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}To me it looked like it went up{r}pretty high...{w}{c}",
+   "tl": "To me it looked like it went up pretty high..."
   },
   {
    "id": "SC_Y/911/4/3",
    "jp": "【武流】{r}おいらの目が悪いせいでしょうか？{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}Is it 'cause my eyes are bad?{w}{c}",
+   "tl": "Is it 'cause my eyes are bad?"
   },
   {
    "id": "SC_Y/911/4/4",
@@ -112,27 +129,32 @@
   {
    "id": "SC_Y/911/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00606}【武流】{r}に、偽物っていったって―――、{r}あくまで試しなんですから。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00606}【Takeru】{r}E-Even if you call it fake—it's only{r}a test, after all.{w}{c}",
+   "tl": "E-Even if you call it fake—it's only a test, after all."
   },
   {
    "id": "SC_Y/911/5/1",
    "jp": "【武流】{r}花火ってのは普通、{r}あげられないんですよ。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}Normally you're not allowed to set{r}off fireworks, see.{w}{c}",
+   "tl": "Normally you're not allowed to set off fireworks, see."
   },
   {
    "id": "SC_Y/911/5/2",
    "jp": "【武流】{r}大川―――そこだけが{r}許可が出るんですけどね。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}The Okawa—that's the only place you{r}get permission.{w}{c}",
+   "tl": "The Okawa—that's the only place you get permission."
   },
   {
    "id": "SC_Y/911/5/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【武流】{r}ここで本物を上げたら―――{r}それこそ！！{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【Takeru】{r}If I launched a real one here—that'd{r}be it!!{w}{c}",
+   "tl": "If I launched a real one here—that'd be it!!"
   },
   {
    "id": "SC_Y/911/5/4",
    "jp": "【武流】{r}{l}奉行所{(}ぶぎょうしょ{)}まで{r}しょっ引かれちまいますよッ。{w}{c}",
-   "en": ""
+   "en": "【Takeru】{r}They'd haul me off to the{r}magistrate's office!{w}{c}",
+   "tl": "They'd haul me off to the magistrate's office!"
   },
   {
    "id": "SC_Y/911/5/5",

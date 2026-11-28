@@ -7,23 +7,27 @@
   {
    "id": "SC_I/2721/0/0",
    "jp": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}内藤新宿{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【桔梗】{r}おや、あんたかい。{r}ちょうど良かった。{w}{c}",
-   "en": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【桔梗】{r}おや、あんたかい。{r}ちょうど良かった。{w}{c}",
-   "tl_cap": "Naito-Shinjuku"
+   "en": "{sbr3}{se203}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku{focw60}{sbo3}{bk3}{w10}{mi0}{mu17}{ef14x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【Kikyo】{r}Well, if it isn't you. Good timing.{w}{c}",
+   "tl_cap": "Naito-Shinjuku",
+   "tl": "Well, if it isn't you. Good timing."
   },
   {
    "id": "SC_I/2721/0/1",
    "jp": "【桔梗】{r}ねえ、今日のあたし、{r}いつもと違うような気がしないかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Say, don't I seem a little different{r}today?{w}{c}",
+   "tl": "Say, don't I seem a little different today?"
   },
   {
    "id": "SC_I/2721/0/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【桔梗】{r}新しい{l}白粉{(}おしろい{)}を{r}試してみたんだけどさ、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【Kikyo】{r}I tried out a new face powder, you{r}see.{w}{c}",
+   "tl": "I tried out a new face powder, you see."
   },
   {
    "id": "SC_I/2721/0/3",
    "jp": "【桔梗】{r}見た感じ、{r}いつもよりいいと思わないかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Don't you think it looks better than{r}usual?{w}{c}",
+   "tl": "Don't you think it looks better than usual?"
   },
   {
    "id": "SC_I/2721/0/4",
@@ -33,22 +37,26 @@
   {
    "id": "SC_I/2721/1/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01814}{xa30285}【桔梗】{r}うふふ、さすがにあんたは{r}見る目があるねえ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01814}{xa30285}【Kikyo】{r}Hee hee, you've got a good eye, I'll{r}give you that.{w}{c}",
+   "tl": "Hee hee, you've got a good eye, I'll give you that."
   },
   {
    "id": "SC_I/2721/1/1",
    "jp": "【桔梗】{r}江戸前の白粉でね、{r}こんなに薄く塗っただけなのに、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}It's Edo-style powder. Just a thin{r}coat like this,{w}{c}",
+   "tl": "It's Edo-style powder. Just a thin coat like this,"
   },
   {
    "id": "SC_I/2721/1/2",
    "jp": "【桔梗】{r}いつもよりずっと、{r}肌が白く見えるのさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}and my skin looks so much whiter{r}than usual.{w}{c}",
+   "tl": "and my skin looks so much whiter than usual."
   },
   {
    "id": "SC_I/2721/1/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【桔梗】{r}もともと《上方ぼってり、江戸淡く》{r}ともいうからね。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}【Kikyo】{r}After all, they do say \"Kamigata{r}lays it on thick, Edo keeps it{w}{c}【Kikyo】{r}light.\"{w}{c}",
+   "tl": "After all, they do say \"Kamigata lays it on thick, Edo keeps it light.\""
   },
   {
    "id": "SC_I/2721/1/4",
@@ -64,7 +72,8 @@
   {
    "id": "SC_I/2721/2/1",
    "jp": "【桔梗】{r}こいつはちょっと、{l}子{(}・{)}{l}供{(}・{)}には{r}難しい質問だったかねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Maybe that question was a bit hard{r}for a child, hm?{w}{c}",
+   "tl": "Maybe that question was a bit hard for a child, hm?"
   },
   {
    "id": "SC_I/2721/2/2",
@@ -74,17 +83,20 @@
   {
    "id": "SC_I/2721/3/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}まったく鈍いんだから。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}Honestly, you're so dense.{w}{c}",
+   "tl": "Honestly, you're so dense."
   },
   {
    "id": "SC_I/2721/3/1",
    "jp": "【桔梗】{r}いつもより振り返る男は{r}断然多いってのに、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Far more men are turning their heads{r}than usual, and yet{w}{c}",
+   "tl": "Far more men are turning their heads than usual, and yet"
   },
   {
    "id": "SC_I/2721/3/2",
    "jp": "【桔梗】{r}どうしてあたしの周りは{r}こんなのばっかりなんだろうねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}why is it I'm surrounded by nothing{r}but your sort, I wonder?{w}{c}",
+   "tl": "why is it I'm surrounded by nothing but your sort, I wonder?"
   },
   {
    "id": "SC_I/2721/3/3",
@@ -94,27 +106,32 @@
   {
    "id": "SC_I/2721/4/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}桔梗ってば、さっきから{r}そんな話ばっかりだよな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}Kikyo, all you've been talkin' about{r}this whole time is that stuff...{w}{c}",
+   "tl": "Kikyo, all you've been talkin' about this whole time is that stuff..."
   },
   {
    "id": "SC_I/2721/4/1",
    "jp": "【桔梗】{r}そういうあんたもさっきから、{r}文句ばっかりだねえ、坊や？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}And all you've been doing this whole{r}time is complain, little boy.{w}{c}",
+   "tl": "And all you've been doing this whole time is complain, little boy."
   },
   {
    "id": "SC_I/2721/4/2",
    "jp": "【風祭】{r}だってよ、白粉の善し悪しなんて{r}俺にはわかんねェよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Well, c'mon, I can't tell good face{r}powder from bad.{w}{c}",
+   "tl": "Well, c'mon, I can't tell good face powder from bad."
   },
   {
    "id": "SC_I/2721/4/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02016}【風祭】{r}女の顔って白くて恐いし、{r}俺は白粉の匂いもちょっとな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02016}【Kazamatsuri】{r}Women's white faces are creepy, and{r}the smell of that powder kinda gets{w}{c}【Kazamatsuri】{r}to me...{w}{c}",
+   "tl": "Women's white faces are creepy, and the smell of that powder kinda gets to me..."
   },
   {
    "id": "SC_I/2721/4/4",
    "jp": "【風祭】{r}なあ、{r}化粧って何か嫌だよな？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Hey, makeup's kinda gross, right?{w}{c}",
+   "tl": "Hey, makeup's kinda gross, right?"
   },
   {
    "id": "SC_I/2721/4/5",
@@ -124,17 +141,20 @@
   {
    "id": "SC_I/2721/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02010}【風祭】{r}そうだよなァ、{r}だって、何か変だろう？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02010}【Kazamatsuri】{r}Right!? I mean, it's kinda weird,{r}ain't it?{w}{c}",
+   "tl": "Right!? I mean, it's kinda weird, ain't it?"
   },
   {
    "id": "SC_I/2721/5/1",
    "jp": "【風祭】{r}何が楽しくて毎日、あんなもの{r}塗りたくらなくちゃいけないんだか。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What's so fun about smearin' that{r}stuff on every day?{w}{c}",
+   "tl": "What's so fun about smearin' that stuff on every day?"
   },
   {
    "id": "SC_I/2721/5/2",
    "jp": "【風祭】{r}そのまんまでいる方が、{r}よっぽどいいよなッ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Stayin' just how you are is way{r}better!{w}{c}",
+   "tl": "Stayin' just how you are is way better!"
   },
   {
    "id": "SC_I/2721/5/3",
@@ -144,12 +164,14 @@
   {
    "id": "SC_I/2721/6/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【風祭】{r}そ、そうなのか・・・？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02015}【Kazamatsuri】{r}R-Really...?{w}{c}",
+   "tl": "R-Really...?"
   },
   {
    "id": "SC_I/2721/6/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02016}【風祭】{r}う～ん・・・、{r}俺にはやっぱりわかんねェな。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02016}【Kazamatsuri】{r}Hmmm... I still don't get it.{w}{c}",
+   "tl": "Hmmm... I still don't get it."
   },
   {
    "id": "SC_I/2721/6/2",
@@ -159,17 +181,20 @@
   {
    "id": "SC_I/2721/7/0",
    "jp": "【風祭】{r}けどさァ、化粧して綺麗だって事は{r}化粧しないと綺麗じゃないって事だろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}But if makeup makes 'em pretty,{r}don't that mean they ain't pretty{w}{c}【Kazamatsuri】{r}without it?{w}{c}",
+   "tl": "But if makeup makes 'em pretty, don't that mean they ain't pretty without it?"
   },
   {
    "id": "SC_I/2721/7/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}綺麗じゃないくせに綺麗に見せて{r}顔のいい男ひっかけて・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}They ain't pretty but they make 'em{r}look pretty to hook good-lookin'{w}{c}【Kazamatsuri】{r}guys...{w}{c}",
+   "tl": "They ain't pretty but they make 'em look pretty to hook good-lookin' guys..."
   },
   {
    "id": "SC_I/2721/7/2",
    "jp": "【風祭】{r}それで結局何だっていうんだ？{r}女ってのはホントわかんねェよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}and then what's the point? I really{r}don't get women.{w}{c}",
+   "tl": "and then what's the point? I really don't get women."
   },
   {
    "id": "SC_I/2721/7/3",
@@ -179,27 +204,32 @@
   {
    "id": "SC_I/2721/8/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}まったく・・・、{r}だから坊やは{l}坊{(}・{)}{l}や{(}・{)}だっていうんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}Honestly... this is why I say a{r}little boy is just a little boy.{w}{c}",
+   "tl": "Honestly... this is why I say a little boy is just a little boy."
   },
   {
    "id": "SC_I/2721/8/1",
    "jp": "【桔梗】{r}いつまでも坊やが嫌なら、{r}もうちょっと女心を勉強するんだね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}If you're tired of being a little{r}boy, you'd best study a woman's{w}{c}【Kikyo】{r}heart a bit more.{w}{c}",
+   "tl": "If you're tired of being a little boy, you'd best study a woman's heart a bit more."
   },
   {
    "id": "SC_I/2721/8/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}{xa30275}【桔梗】{r}それじゃ、{r}あんたはこんな風になるんじゃないよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01812}{xa30275}【Kikyo】{r}Well then, don't you go turning out{r}like him.{w}{c}",
+   "tl": "Well then, don't you go turning out like him."
   },
   {
    "id": "SC_I/2721/8/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}{xa30307}【風祭】{r}わ、悪かったなッ、{r}こんな風で・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02014}{xa30307}【Kazamatsuri】{r}S-Sorry for bein' like this, then...{w}{c}",
+   "tl": "S-Sorry for bein' like this, then..."
   },
   {
    "id": "SC_I/2721/8/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【風祭】{r}あー、もうッ！！{r}ちょっと、待ってくれってば！！{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kazamatsuri】{r}Argh, geez!! Hey, wait up already!!{w}{c}",
+   "tl": "Argh, geez!! Hey, wait up already!!"
   },
   {
    "id": "SC_I/2721/8/5",

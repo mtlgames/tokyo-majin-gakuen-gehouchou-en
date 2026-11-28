@@ -14,27 +14,32 @@
   {
    "id": "SC_I/2922/0/1",
    "jp": "【美里】{r}今ね、村の方に{r}話を聞いていたところなの。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I was just talking with the people{r}of the village.{w}{c}",
+   "tl": "I was just talking with the people of the village."
   },
   {
    "id": "SC_I/2922/0/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00213}【美里】{r}ここは整った治療所が無いし、人々の{r}間にも不安が広まっていると思って。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00213}【Misato】{r}There's no proper clinic here, and I{r}thought unease must be spreading{w}{c}【Misato】{r}among them.{w}{c}",
+   "tl": "There's no proper clinic here, and I thought unease must be spreading among them."
   },
   {
    "id": "SC_I/2922/0/3",
    "jp": "【美里】{r}元気に笑いかけてくれる{r}子供達もいるのだけど・・・。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}There are children who smile at me{r}so cheerfully, but...{w}{c}",
+   "tl": "There are children who smile at me so cheerfully, but..."
   },
   {
    "id": "SC_I/2922/0/4",
    "jp": "【美里】{r}やっぱり不安ね。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}I'm still uneasy.{w}{c}",
+   "tl": "I'm still uneasy."
   },
   {
    "id": "SC_I/2922/0/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00211}【美里】{r}この村のために何か・・・、{r}わたしにもできる事があるわよね？{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00211}【Misato】{r}There must be something I can do for{r}this village too... don't you think?{w}{c}",
+   "tl": "There must be something I can do for this village too... don't you think?"
   },
   {
    "id": "SC_I/2922/0/6",
@@ -44,12 +49,14 @@
   {
    "id": "SC_I/2922/1/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00214}{xa30019}【美里】{r}ありがとう、{r}そういってくれて。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00214}{xa30019}【Misato】{r}Thank you for saying that.{w}{c}",
+   "tl": "Thank you for saying that."
   },
   {
    "id": "SC_I/2922/1/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00212}【美里】{r}私は私にできる事を、まずは{r}一生懸命頑張ってみようと思うの。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00212}【Misato】{r}For now, I mean to put my whole{r}heart into doing what I can.{w}{c}",
+   "tl": "For now, I mean to put my whole heart into doing what I can."
   },
   {
    "id": "SC_I/2922/1/2",
@@ -59,7 +66,8 @@
   {
    "id": "SC_I/2922/2/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00213}【美里】{r}で、でも・・・、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00213}【Misato】{r}B-But...{w}{c}",
+   "tl": "B-But..."
   },
   {
    "id": "SC_I/2922/2/1",
@@ -86,17 +94,20 @@
   {
    "id": "SC_I/2922/4/0",
    "jp": "【美里】{r}たとえ今はわからなくても、{r}私はそれを探していきたい。{w}{c}",
-   "en": ""
+   "en": "【Misato】{r}Even if I don't know it yet, I want{r}to search for it.{w}{c}",
+   "tl": "Even if I don't know it yet, I want to search for it."
   },
   {
    "id": "SC_I/2922/4/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}本当に・・・、{r}そう思っているのよ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}I truly... I truly mean that.{w}{c}",
+   "tl": "I truly... I truly mean that."
   },
   {
    "id": "SC_I/2922/4/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}・・・まったく、{r}本当に物好きな女だな。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}...Honestly, you are a peculiar{r}woman.{w}{c}",
+   "tl": "...Honestly, you are a peculiar woman."
   },
   {
    "id": "SC_I/2922/4/3",
@@ -107,32 +118,38 @@
   {
    "id": "SC_I/2922/4/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{xa30268}【九角】{r}村の者もその不安を打ち消そうと{r}年越しの用意で忙しくしている。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{xa30268}【Kozunu】{r}The villagers keep busy readying for{r}the new year, to shake off that{w}{c}【Kozunu】{r}unease.{w}{c}",
+   "tl": "The villagers keep busy readying for the new year, to shake off that unease."
   },
   {
    "id": "SC_I/2922/4/5",
    "jp": "【九角】{r}お前も手が空いているなら、{r}手伝ってやってくれ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}If your hands are free, help them{r}out.{w}{c}",
+   "tl": "If your hands are free, help them out."
   },
   {
    "id": "SC_I/2922/4/6",
    "jp": "【九角】{r}{l}煤{(}すす{)}払いや大掃除で、{r}どこも手一杯だからな。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Everyone has their hands full with{r}sweeping out the soot and the{w}{c}【Kozunu】{r}year-end cleaning.{w}{c}",
+   "tl": "Everyone has their hands full with sweeping out the soot and the year-end cleaning."
   },
   {
    "id": "SC_I/2922/4/7",
    "jp": "【九角】{r}もうすぐ今年も終わりだ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}This year too is nearly over.{w}{c}",
+   "tl": "This year too is nearly over."
   },
   {
    "id": "SC_I/2922/4/8",
    "jp": "【九角】{r}俺たちの長い闘いの{r}終わった年―――、{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}The year our long struggle comes to{r}an end—{w}{c}",
+   "tl": "The year our long struggle comes to an end—"
   },
   {
    "id": "SC_I/2922/4/9",
    "jp": "【九角】{r}最後の戦いを迎えるにはいっそ{r}相応しい時期ともいえるだろう？{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Would you not say it is a rather{r}fitting time to face the final{w}{c}【Kozunu】{r}battle?{w}{c}",
+   "tl": "Would you not say it is a rather fitting time to face the final battle?"
   },
   {
    "id": "SC_I/2922/4/10",
@@ -142,12 +159,14 @@
   {
    "id": "SC_I/2922/5/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}【九角】{r}うむ。すべてを無事片付けて、{r}新たな心意気で―――、{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Mm. I hope we can settle everything{r}safely, and with a new spirit—{w}{c}",
+   "tl": "Mm. I hope we can settle everything safely, and with a new spirit—"
   },
   {
    "id": "SC_I/2922/5/1",
    "jp": "【九角】{r}この村で新しい年を{r}向かえる事が出来ればいいと思う。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}welcome the new year in this{r}village.{w}{c}",
+   "tl": "welcome the new year in this village."
   },
   {
    "id": "SC_I/2922/5/2",
@@ -163,7 +182,8 @@
   {
    "id": "SC_I/2922/6/1",
    "jp": "【九角】{r}お前にならばわかってもらえると{r}思ったのだが・・・仕方ない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}I thought you of all people would{r}understand... but it cannot be{w}{c}【Kozunu】{r}helped.{w}{c}",
+   "tl": "I thought you of all people would understand... but it cannot be helped."
   },
   {
    "id": "SC_I/2922/6/2",
@@ -179,7 +199,8 @@
   {
    "id": "SC_I/2922/7/1",
    "jp": "【九角】{r}まあ、感じ方は人それぞれだ。{r}無理に俺に合わせる事もない。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Well, everyone feels differently.{r}You need not force yourself to match{w}{c}【Kozunu】{r}me.{w}{c}",
+   "tl": "Well, everyone feels differently. You need not force yourself to match me."
   },
   {
    "id": "SC_I/2922/7/2",
@@ -189,7 +210,8 @@
   {
    "id": "SC_I/2922/8/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}俺はまだ回らねばならぬ{r}場所があるので行くぞ。{w}{c}",
-   "en": ""
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}I still have places I must make the{r}rounds of, so I am off.{w}{c}",
+   "tl": "I still have places I must make the rounds of, so I am off."
   },
   {
    "id": "SC_I/2922/8/1",
@@ -200,12 +222,14 @@
   {
    "id": "SC_I/2922/8/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}私ももう少し、{r}村の人の様子を見に行ってくるわ。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}I'll go see how the villagers are{r}doing a little longer too.{w}{c}",
+   "tl": "I'll go see how the villagers are doing a little longer too."
   },
   {
    "id": "SC_I/2922/8/3",
    "jp": "{xa30017}【美里】{r}それじゃ、{r}またね―――。{w}{c}",
-   "en": ""
+   "en": "{xa30017}【Misato】{r}See you later, then—{w}{c}",
+   "tl": "See you later, then—"
   },
   {
    "id": "SC_I/2922/8/4",

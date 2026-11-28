@@ -7,37 +7,45 @@
   {
    "id": "SC_I/1917/0/0",
    "jp": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}弥勒の工房{focw30}{mi0}{mu08}{xa30334}【弥勒】{r}・・・ん？{w}{c}",
-   "en": ""
+   "en": "{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4143}{fi}Miroku's Workshop{focw30}{mi0}{mu08}{xa30334}【Miroku】{r}...Hm?{w}{c}",
+   "tl_cap": "Miroku's Workshop",
+   "tl": "...Hm?"
   },
   {
    "id": "SC_I/1917/0/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}君か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}It is you...{w}{c}",
+   "tl": "It is you..."
   },
   {
    "id": "SC_I/1917/0/2",
    "jp": "【弥勒】{r}今は面を彫っていない。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}I am not carving masks right now.{w}{c}",
+   "tl": "I am not carving masks right now."
   },
   {
    "id": "SC_I/1917/0/3",
    "jp": "【弥勒】{r}昨日中に頼まれていた面が{r}そろったのでな、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}The masks I was commissioned for{r}were all finished yesterday,{w}{c}",
+   "tl": "The masks I was commissioned for were all finished yesterday,"
   },
   {
    "id": "SC_I/1917/0/4",
    "jp": "【弥勒】{r}こうして改めて足りぬ点が{r}ないかどうか眺めていたところだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}so I was looking them over once more{r}for any shortcomings.{w}{c}",
+   "tl": "so I was looking them over once more for any shortcomings."
   },
   {
    "id": "SC_I/1917/0/5",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}そうだな、{r}試しに君にも見てもらうとするか。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}Yes... I will have you take a look{r}as well, as a test.{w}{c}",
+   "tl": "Yes... I will have you take a look as well, as a test."
   },
   {
    "id": "SC_I/1917/0/6",
    "jp": "【弥勒】{r}君ならこのうちどの面が{r}最も好ましく思う？{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}Which of these masks would you like{r}best?{w}{c}",
+   "tl": "Which of these masks would you like best?"
   },
   {
    "id": "SC_I/1917/0/7",
@@ -52,27 +60,32 @@
   {
    "id": "SC_I/1917/2/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02203}【弥勒】{r}これか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02203}【Miroku】{r}This one...{w}{c}",
+   "tl": "This one..."
   },
   {
    "id": "SC_I/1917/2/1",
    "jp": "【弥勒】{r}だが、これが好ましいとは、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}That you would like this one...{w}{c}",
+   "tl": "That you would like this one..."
   },
   {
    "id": "SC_I/1917/2/2",
    "jp": "【弥勒】{r}君の感性が独特なのか、{r}或いは俺の{l}鑿{(}のみ{)}が至らないのか。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}either your sensibilities are{r}peculiar, or my chisel falls short.{w}{c}",
+   "tl": "either your sensibilities are peculiar, or my chisel falls short."
   },
   {
    "id": "SC_I/1917/2/3",
    "jp": "【弥勒】{r}この面の女が背負うのは{r}無念と悔恨―――{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}The woman of this mask bears regret{r}and remorse—{w}{c}",
+   "tl": "The woman of this mask bears regret and remorse—"
   },
   {
    "id": "SC_I/1917/2/4",
    "jp": "【弥勒】{r}その名も、{l}霊女{(}りょうのおんな{)}だ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}it is called Ryo-no-Onna, the Spirit{r}Woman.{w}{c}",
+   "tl": "it is called Ryo-no-Onna, the Spirit Woman."
   },
   {
    "id": "SC_I/1917/2/5",
@@ -82,22 +95,26 @@
   {
    "id": "SC_I/1917/3/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}{l}翁{(}おきな{)}の面か・・・。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}The Okina mask, the old man...{w}{c}",
+   "tl": "The Okina mask, the old man..."
   },
   {
    "id": "SC_I/1917/3/1",
    "jp": "【弥勒】{r}これは多く{l}蛭子{(}えびす{)}などの福の神や{r}仙人の役に用いられるものだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}It is mostly used for gods of{r}fortune such as Ebisu, or for hermit{w}{c}【Miroku】{r}sages.{w}{c}",
+   "tl": "It is mostly used for gods of fortune such as Ebisu, or for hermit sages."
   },
   {
    "id": "SC_I/1917/3/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}【弥勒】{r}これを{l}好々爺{(}こうこうや{)}と{r}取ってくれたのであれば、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}【Miroku】{r}If you took it as a kindly old man,{w}{c}",
+   "tl": "If you took it as a kindly old man,"
   },
   {
    "id": "SC_I/1917/3/3",
    "jp": "【弥勒】{r}彫った俺としても{l}安堵{(}あんど{)}の息がつける。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}then as the one who carved it, I can{r}breathe a sigh of relief.{w}{c}",
+   "tl": "then as the one who carved it, I can breathe a sigh of relief."
   },
   {
    "id": "SC_I/1917/3/4",
@@ -107,42 +124,50 @@
   {
    "id": "SC_I/1917/4/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}これか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}This one...{w}{c}",
+   "tl": "This one..."
   },
   {
    "id": "SC_I/1917/4/1",
    "jp": "【弥勒】{r}これは{l}火男{(}ひょっとこ{)}といって、{r}{l}竈{(}かまど{)}の神の面だ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}This is called Hyottoko, the mask of{r}the hearth god.{w}{c}",
+   "tl": "This is called Hyottoko, the mask of the hearth god."
   },
   {
    "id": "SC_I/1917/4/2",
    "jp": "【弥勒】{r}{l}神楽{(}かぐら{)}などで{l}道化{(}どうけ{)}た素振りで{r}舞うものだが、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}It dances with clownish gestures in{r}kagura and the like, but{w}{c}",
+   "tl": "It dances with clownish gestures in kagura and the like, but"
   },
   {
    "id": "SC_I/1917/4/3",
    "jp": "【弥勒】{r}実はこの面が{r}一番彫り直した回数が多い。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}in truth, it is the mask I have{r}re-carved most often.{w}{c}",
+   "tl": "in truth, it is the mask I have re-carved most often."
   },
   {
    "id": "SC_I/1917/4/4",
    "jp": "【弥勒】{r}この、口が飛び出て曲がった表情を{r}いかに{l}凹凸{(}おうとつ{)}をはっきりつけ、{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}This expression, with its mouth{r}thrust out and twisted—how to give{w}{c}【Miroku】{r}it clear relief,{w}{c}",
+   "tl": "This expression, with its mouth thrust out and twisted—how to give it clear relief,"
   },
   {
    "id": "SC_I/1917/4/5",
    "jp": "【弥勒】{r}かつ滑らかに仕上げるか・・・。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}and yet finish it smooth...{w}{c}",
+   "tl": "and yet finish it smooth..."
   },
   {
    "id": "SC_I/1917/4/6",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}【弥勒】{r}だが、その手間を知らない君が{r}これを選んでくれるのだとすると、{w}{c}",
-   "en": ""
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02202}【Miroku】{r}But if you, knowing nothing of that{r}labor, chose this one,{w}{c}",
+   "tl": "But if you, knowing nothing of that labor, chose this one,"
   },
   {
    "id": "SC_I/1917/4/7",
    "jp": "【弥勒】{r}俺の苦心は無駄ではなかったようだ。{w}{c}",
-   "en": ""
+   "en": "【Miroku】{r}it seems my pains were not wasted.{w}{c}",
+   "tl": "it seems my pains were not wasted."
   },
   {
    "id": "SC_I/1917/4/8",

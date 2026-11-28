@@ -7,32 +7,39 @@
   {
    "id": "SC_I/2613/0/0",
    "jp": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}物見櫓{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30387}【們天丸】{r}こんにちは～。{r}なあ、知っとるか？{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}Lookout Tower{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02500}{xa30387}【Montenmaru】{r}Hiya~. Hey, didja know?{w}{c}",
+   "tl_cap": "Lookout Tower",
+   "tl": "Hiya~. Hey, didja know?"
   },
   {
    "id": "SC_I/2613/0/1",
    "jp": "【們天丸】{r}こないな低い{l}櫓{(}やぐら{)}でもこの里ん中なら{r}一番高いんやで？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Even a low little tower like this is{r}the tallest thing in this village,{w}{c}【Montenmaru】{r}y'know?{w}{c}",
+   "tl": "Even a low little tower like this is the tallest thing in this village, y'know?"
   },
   {
    "id": "SC_I/2613/0/2",
    "jp": "【們天丸】{r}でもな、わいのいた森には{r}これよりず～っと、{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}But see, in the forest where I{r}lived, there was a cedar way, waaay{w}{c}",
+   "tl": "But see, in the forest where I lived, there was a cedar way, waaay"
   },
   {
    "id": "SC_I/2613/0/3",
    "jp": "【們天丸】{r}たっかい杉の木があってな。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}taller than this one.{w}{c}",
+   "tl": "taller than this one."
   },
   {
    "id": "SC_I/2613/0/4",
    "jp": "【們天丸】{r}それがわいのいっちゃん好きな{r}場所やったんや。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}That was my most favorite spot in{r}the whole world.{w}{c}",
+   "tl": "That was my most favorite spot in the whole world."
   },
   {
    "id": "SC_I/2613/0/5",
    "jp": "【們天丸】{r}ず～っと高いんやで？{r}あんさん、信じるか？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}It's waaay taller, y'know? You{r}believe me?{w}{c}",
+   "tl": "It's waaay taller, y'know? You believe me?"
   },
   {
    "id": "SC_I/2613/0/6",
@@ -42,27 +49,32 @@
   {
    "id": "SC_I/2613/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}はは！！{r}素直なやっちゃなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Ha ha!! Ain't you an honest one.{w}{c}",
+   "tl": "Ha ha!! Ain't you an honest one."
   },
   {
    "id": "SC_I/2613/1/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}覚えとき。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}Remember this.{w}{c}",
+   "tl": "Remember this."
   },
   {
    "id": "SC_I/2613/1/2",
    "jp": "【們天丸】{r}高い杉の木がある場所には{r}天狗がおる。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Wherever there's tall cedars,{r}there's tengu.{w}{c}",
+   "tl": "Wherever there's tall cedars, there's tengu."
   },
   {
    "id": "SC_I/2613/1/3",
    "jp": "【們天丸】{r}そこでは天狗を怒らさんように{r}せえへんと大変な目に遭うで。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Ya gotta be careful not to rile 'em{r}up there, or you'll be in a world of{w}{c}【Montenmaru】{r}trouble.{w}{c}",
+   "tl": "Ya gotta be careful not to rile 'em up there, or you'll be in a world of trouble."
   },
   {
    "id": "SC_I/2613/1/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}・・・あんたには余計な心配かも{r}しれへんけどな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}...Not that you'd need me worryin'{r}about it, I bet.{w}{c}",
+   "tl": "...Not that you'd need me worryin' about it, I bet."
   },
   {
    "id": "SC_I/2613/1/5",
@@ -72,22 +84,26 @@
   {
    "id": "SC_I/2613/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02503}【們天丸】{r}まったく、ほんまにあんた、{r}人の話はよう信じんなあ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02503}【Montenmaru】{r}Jeez, you really don't believe a{r}word folks say, do ya.{w}{c}",
+   "tl": "Jeez, you really don't believe a word folks say, do ya."
   },
   {
    "id": "SC_I/2613/2/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【們天丸】{r}じゃあ、ほんまのいい事を教えたる{r}さかいに、よくきき。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02500}【Montenmaru】{r}Fine, then I'll tell ya somethin'{r}really worth knowin', so listen up.{w}{c}",
+   "tl": "Fine, then I'll tell ya somethin' really worth knowin', so listen up."
   },
   {
    "id": "SC_I/2613/2/2",
    "jp": "【們天丸】{r}高い杉の木は天狗のお気に入りや。{r}だからそこで悪さしちゃあかん。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Tall cedars are a tengu's favorite.{r}So don't go makin' mischief there.{w}{c}",
+   "tl": "Tall cedars are a tengu's favorite. So don't go makin' mischief there."
   },
   {
    "id": "SC_I/2613/2/3",
    "jp": "【們天丸】{r}杉の木に串刺しにされても{r}わいはしらんで？{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}If ya end up skewered on a cedar,{r}don't come cryin' to me, 'kay?{w}{c}",
+   "tl": "If ya end up skewered on a cedar, don't come cryin' to me, 'kay?"
   },
   {
    "id": "SC_I/2613/2/4",
@@ -97,27 +113,32 @@
   {
    "id": "SC_I/2613/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【們天丸】{r}ははは！！ほんまに？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02502}【Montenmaru】{r}Ha ha ha!! Really?{w}{c}",
+   "tl": "Ha ha ha!! Really?"
   },
   {
    "id": "SC_I/2613/3/1",
    "jp": "【們天丸】{r}嬉しい事いうてくれるやないの。{r}その杉はな、わいの自慢なんや。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Now ain't that nice of ya to say.{r}That cedar's my pride and joy.{w}{c}",
+   "tl": "Now ain't that nice of ya to say. That cedar's my pride and joy."
   },
   {
    "id": "SC_I/2613/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【們天丸】{r}せやな、機会があったら{r}いっぺん登らせたるわ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02504}【Montenmaru】{r}Tell ya what, if I get the chance,{r}I'll let ya climb it sometime.{w}{c}",
+   "tl": "Tell ya what, if I get the chance, I'll let ya climb it sometime."
   },
   {
    "id": "SC_I/2613/3/3",
    "jp": "【們天丸】{r}もちろん、特等席までは{r}もんちゃんの案内つきやで～。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}'Course, Mon-chan'll guide ya all{r}the way up to the best seat in the{w}{c}【Montenmaru】{r}house~.{w}{c}",
+   "tl": "'Course, Mon-chan'll guide ya all the way up to the best seat in the house~."
   },
   {
    "id": "SC_I/2613/3/4",
    "jp": "【們天丸】{r}楽しみにしとき。{w}{c}",
-   "en": ""
+   "en": "【Montenmaru】{r}Look forward to it.{w}{c}",
+   "tl": "Look forward to it."
   },
   {
    "id": "SC_I/2613/3/5",

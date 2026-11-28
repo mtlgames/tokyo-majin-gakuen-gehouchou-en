@@ -7,22 +7,26 @@
   {
    "id": "SC_Y/1015/0/0",
    "jp": "{sbr0}{se015}{sbr1}{se006}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4090}{fi}蕎麦屋前{focw30}{_}",
-   "en": ""
+   "en": "{sbr0}{se015}{sbr1}{se006}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4090}{fi}Soba Shop—Front{focw30}{_}",
+   "tl_cap": "Soba Shop—Front"
   },
   {
    "id": "SC_Y/1015/1/0",
    "jp": "【屋台の主人】{r}待ちやがれッ、{r}この泥棒～～～ッ！！{w}{c}",
-   "en": ""
+   "en": "【Stall Proprietor】{r}Get back here, ya thief!!{w}{c}",
+   "tl": "Get back here, ya thief!!"
   },
   {
    "id": "SC_Y/1015/1/1",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}【京梧】{r}なんだァ？{r}今日はずいぶんと騒がしいな。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}【Kyogo】{r}Huh? Sure is noisy today.{w}{c}",
+   "tl": "Huh? Sure is noisy today."
   },
   {
    "id": "SC_Y/1015/1/2",
    "jp": "{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【京梧】{r}よう。{r}こんな時間にどうした？{w}{c}",
-   "en": ""
+   "en": "{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00100}{xa30000}【Kyogo】{r}Hey. What're you doin' out at this{r}hour?{w}{c}",
+   "tl": "Hey. What're you doin' out at this hour?"
   },
   {
    "id": "SC_Y/1015/1/3",
@@ -32,17 +36,20 @@
   {
    "id": "SC_Y/1015/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}おいおいッ、{r}だったらさっさと行けって。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}Whoa, whoa, then hurry up and go.{w}{c}",
+   "tl": "Whoa, whoa, then hurry up and go."
   },
   {
    "id": "SC_Y/1015/2/1",
    "jp": "【京梧】{r}あっちでまだ、{r}何か騒いでるみたいだぜ？{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Looks like there's still a ruckus{r}goin' on over there.{w}{c}",
+   "tl": "Looks like there's still a ruckus goin' on over there."
   },
   {
    "id": "SC_Y/1015/2/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}ま―――あの足の速さじゃ、{r}ちょっと出遅れた感じだがな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Well—with legs that fast, I'd say{r}you're a bit late.{w}{c}",
+   "tl": "Well—with legs that fast, I'd say you're a bit late."
   },
   {
    "id": "SC_Y/1015/2/3",
@@ -52,12 +59,14 @@
   {
    "id": "SC_Y/1015/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}ははッ、{r}お前も好きだねェ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}Ha! You sure love that, huh.{w}{c}",
+   "tl": "Ha! You sure love that, huh."
   },
   {
    "id": "SC_Y/1015/3/1",
    "jp": "【京梧】{r}いい風も吹いてる事だし、{r}俺も飯食ったら河原にでも出るか。{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}There's a nice breeze blowin' too,{r}so maybe I'll head to the riverbank{w}{c}【Kyogo】{r}after I eat.{w}{c}",
+   "tl": "There's a nice breeze blowin' too, so maybe I'll head to the riverbank after I eat."
   },
   {
    "id": "SC_Y/1015/3/2",
@@ -67,7 +76,8 @@
   {
    "id": "SC_Y/1015/4/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}じゃ、俺は今から{r}{l}蕎麦屋{(}そ　こ{)}で飯だからよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Well, I'm off to eat at the soba{r}shop there.{w}{c}",
+   "tl": "Well, I'm off to eat at the soba shop there."
   },
   {
    "id": "SC_Y/1015/4/1",
@@ -83,27 +93,32 @@
   {
    "id": "SC_Y/1015/5/0",
    "jp": "【京梧】{r}なら丁度良かった。{r}一緒に食おうぜ―――、{w}{c}",
-   "en": ""
+   "en": "【Kyogo】{r}Then perfect timin'. Let's eat{r}together—{w}{c}",
+   "tl": "Then perfect timin'. Let's eat together—"
   },
   {
    "id": "SC_Y/1015/5/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}って、当然そこの蕎麦屋でだけどな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}at that soba shop right there, of{r}course.{w}{c}",
+   "tl": "at that soba shop right there, of course."
   },
   {
    "id": "SC_Y/1015/5/2",
    "jp": "{xa30005}【京梧】{r}へへへ、{r}んじゃ、行こうぜ。{w}{c}",
-   "en": ""
+   "en": "{xa30005}【Kyogo】{r}Heh heh, well then, let's go.{w}{c}",
+   "tl": "Heh heh, well then, let's go."
   },
   {
    "id": "SC_Y/1015/5/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【京梧】{r}おう、邪魔するぜ―――。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Kyogo】{r}Hey, comin' in—{w}{c}",
+   "tl": "Hey, comin' in—"
   },
   {
    "id": "SC_Y/1015/5/4",
    "jp": "{xa30736}【蕎麦屋の親父】{r}へい、らっしゃい―――。{w}{c}",
-   "en": ""
+   "en": "{xa30736}【Soba Shop Owner】{r}Hey, welcome—{w}{c}",
+   "tl": "Hey, welcome—"
   },
   {
    "id": "SC_Y/1015/5/5",

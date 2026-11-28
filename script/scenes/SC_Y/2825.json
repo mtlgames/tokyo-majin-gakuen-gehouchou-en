@@ -7,32 +7,39 @@
   {
    "id": "SC_Y/2825/0/0",
    "jp": "{sbr0}{se029}{sbr1}{se030}{fy}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{fi}蕎麦屋{focw30}{sbi0}{bk1}{w60}{mi0}{mu17}{ef16x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【桔梗】{r}おや、あんたも{l}夕餉{(}ゆうげ{)}かい？{r}さ、そこにお座りよ。{w}{c}",
-   "en": ""
+   "en": "{sbr0}{se029}{sbr1}{se030}{fy}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{fi}Soba Shop{focw30}{sbi0}{bk1}{w60}{mi0}{mu17}{ef16x+000y+000w+000h+000s3ci3}{ch01810}{xa30272}【Kikyo】{r}Oh my, you here for supper too?{r}Come, have a seat.{w}{c}",
+   "tl_cap": "Soba Shop",
+   "tl": "Oh my, you here for supper too? Come, have a seat."
   },
   {
    "id": "SC_Y/2825/0/1",
    "jp": "【桔梗】{r}ときにね、あんた―――。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Say, you—{w}{c}",
+   "tl": "Say, you—"
   },
   {
    "id": "SC_Y/2825/0/2",
    "jp": "【桔梗】{r}甲州街道を下ると桜並木があるんだ。{r}覚えてるかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Down the Koshu Road there's a row of{r}cherry trees. Remember?{w}{c}",
+   "tl": "Down the Koshu Road there's a row of cherry trees. Remember?"
   },
   {
    "id": "SC_Y/2825/0/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}こうやって寒い日ばかりが{r}続くと―――、{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}When it's nothing but cold days, one{r}after another—{w}{c}",
+   "tl": "When it's nothing but cold days, one after another—"
   },
   {
    "id": "SC_Y/2825/0/4",
    "jp": "【桔梗】{r}ついつい桜の頃の{r}温かさが思い出されてさ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I can't help thinking back on the{r}warmth of cherry blossom season...{w}{c}",
+   "tl": "I can't help thinking back on the warmth of cherry blossom season..."
   },
   {
    "id": "SC_Y/2825/0/5",
    "jp": "【桔梗】{r}時期が来たらさ、満開の桜の下を{r}歩きたいとは思わないかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}When the time comes, don't you want{r}to stroll under the cherry trees in{w}{c}【Kikyo】{r}full bloom?{w}{c}",
+   "tl": "When the time comes, don't you want to stroll under the cherry trees in full bloom?"
   },
   {
    "id": "SC_Y/2825/0/6",
@@ -47,22 +54,26 @@
   {
    "id": "SC_Y/2825/2/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}{xa30285}【桔梗】{r}ふふふ、そうだね。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}{xa30285}【Kikyo】{r}Heh heh heh, that's right.{w}{c}",
+   "tl": "Heh heh heh, that's right."
   },
   {
    "id": "SC_Y/2825/2/1",
    "jp": "【桔梗】{r}視界を遮られるほど{r}降る桜の下を歩く・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Walking under blossoms falling so{r}thick they hide the view...{w}{c}",
+   "tl": "Walking under blossoms falling so thick they hide the view..."
   },
   {
    "id": "SC_Y/2825/2/2",
    "jp": "【桔梗】{r}あたしの春の楽しみさ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's my springtime pleasure.{w}{c}",
+   "tl": "That's my springtime pleasure."
   },
   {
    "id": "SC_Y/2825/2/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01812}【桔梗】{r}ああ、早く来ないかねえ、春。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01812}【Kikyo】{r}Oh, I wish it'd hurry up and come,{r}spring.{w}{c}",
+   "tl": "Oh, I wish it'd hurry up and come, spring."
   },
   {
    "id": "SC_Y/2825/2/4",
@@ -72,12 +83,14 @@
   {
    "id": "SC_Y/2825/3/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}あんたとあたしってやっぱり{r}あわないのかねえ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}Guess you and I just don't see eye{r}to eye, huh.{w}{c}",
+   "tl": "Guess you and I just don't see eye to eye, huh."
   },
   {
    "id": "SC_Y/2825/3/1",
    "jp": "【桔梗】{r}なんだか寂しい話だよ・・・。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}That's kind of a lonely thing to{r}hear...{w}{c}",
+   "tl": "That's kind of a lonely thing to hear..."
   },
   {
    "id": "SC_Y/2825/3/2",
@@ -87,22 +100,26 @@
   {
    "id": "SC_Y/2825/4/0",
    "jp": "【桔梗】{r}一緒なら・・・？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}If it's together...?{w}{c}",
+   "tl": "If it's together...?"
   },
   {
    "id": "SC_Y/2825/4/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01814}【桔梗】{r}なやましい事いって{r}くれるじゃないか。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01814}【Kikyo】{r}My, aren't you saying something{r}tantalizing.{w}{c}",
+   "tl": "My, aren't you saying something tantalizing."
   },
   {
    "id": "SC_Y/2825/4/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}でもね、その為にはもう少し{r}努力しておくれな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}But for that, you'll have to put in{r}a little more effort, you hear?{w}{c}",
+   "tl": "But for that, you'll have to put in a little more effort, you hear?"
   },
   {
    "id": "SC_Y/2825/4/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01812}{xa30285}【桔梗】{r}ふふッ、待ってるよ。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01812}{xa30285}【Kikyo】{r}Heh heh, I'll be waiting.{w}{c}",
+   "tl": "Heh heh, I'll be waiting."
   },
   {
    "id": "SC_Y/2825/4/4",
@@ -112,32 +129,38 @@
   {
    "id": "SC_Y/2825/5/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02010}{xa30303}【風祭】{r}ったく、{r}花の話なんかどうでもいいじゃねえか。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02010}{xa30303}【Kazamatsuri】{r}Geez, who cares about flowers?{w}{c}",
+   "tl": "Geez, who cares about flowers?"
   },
   {
    "id": "SC_Y/2825/5/1",
    "jp": "【風祭】{r}それで腹がふくれるかっての。{r}飯屋に来たら飯の話だろ！！{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Does that fill your belly? You come{r}to an eatery, you talk about food!!{w}{c}",
+   "tl": "Does that fill your belly? You come to an eatery, you talk about food!!"
   },
   {
    "id": "SC_Y/2825/5/2",
    "jp": "【風祭】{r}俺が頼んだのは、{l}天麩羅{(}てんぷら{)}蕎麦なんだぜ。{r}いいだろ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}What I ordered is tempura soba, see.{r}Nice, huh?{w}{c}",
+   "tl": "What I ordered is tempura soba, see. Nice, huh?"
   },
   {
    "id": "SC_Y/2825/5/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}ずっと思ってたんだがよ、{r}天麩羅の《ぷら》ってなんだ？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}I've been wonderin' this whole{r}time—what's the \"pura\" in \"tempura\"?{w}{c}",
+   "tl": "I've been wonderin' this whole time—what's the \"pura\" in \"tempura\"?"
   },
   {
    "id": "SC_Y/2825/5/4",
    "jp": "【風祭】{r}俺としちゃ、このうちの{r}どれかだと思うんだけど―――{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Way I figure, it's gotta be one of{r}these—{w}{c}",
+   "tl": "Way I figure, it's gotta be one of these—"
   },
   {
    "id": "SC_Y/2825/5/5",
    "jp": "【風祭】{r}お前はどれだと思う？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Which one d'you think it is?{w}{c}",
+   "tl": "Which one d'you think it is?"
   },
   {
    "id": "SC_Y/2825/5/6",
@@ -152,17 +175,20 @@
   {
    "id": "SC_Y/2825/7/0",
    "jp": "【風祭】{r}そう来たか。{r}この海老の形を見るとよ、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}So that's your pick. Lookin' at this{r}shrimp's shape, see,{w}{c}",
+   "tl": "So that's your pick. Lookin' at this shrimp's shape, see,"
   },
   {
    "id": "SC_Y/2825/7/1",
    "jp": "【風祭】{r}どうもこう《ぷらぷら》っと{r}揺らしたくなるじゃねェか。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}don't it just make ya wanna swing it{r}around, \"pura-pura\"?{w}{c}",
+   "tl": "don't it just make ya wanna swing it around, \"pura-pura\"?"
   },
   {
    "id": "SC_Y/2825/7/2",
    "jp": "【風祭】{r}この反り具合といい・・・。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}The way it curves and all...{w}{c}",
+   "tl": "The way it curves and all..."
   },
   {
    "id": "SC_Y/2825/7/3",
@@ -172,17 +198,20 @@
   {
    "id": "SC_Y/2825/8/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02010}【風祭】{r}もとは屋台の食いモンだからな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02010}【Kazamatsuri】{r}It started out as street-stall grub,{r}right?{w}{c}",
+   "tl": "It started out as street-stall grub, right?"
   },
   {
    "id": "SC_Y/2825/8/1",
    "jp": "【風祭】{r}ちょいと寄って食ってく、{r}っていうような、{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}Like, you drop by and grab a bite,{r}that sorta thing...{w}{c}",
+   "tl": "Like, you drop by and grab a bite, that sorta thing..."
   },
   {
    "id": "SC_Y/2825/8/2",
    "jp": "【風祭】{r}意味があるんじゃねェかって{r}俺も思ってたんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}I was thinkin' maybe that's what it{r}means, too.{w}{c}",
+   "tl": "I was thinkin' maybe that's what it means, too."
   },
   {
    "id": "SC_Y/2825/8/3",
@@ -192,7 +221,8 @@
   {
    "id": "SC_Y/2825/9/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02012}【風祭】{r}ぷらぷらぷらぷら―――ってな。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02012}【Kazamatsuri】{r}Pura-pura-pura-pura— like that.{w}{c}",
+   "tl": "Pura-pura-pura-pura— like that."
   },
   {
    "id": "SC_Y/2825/9/1",
@@ -203,7 +233,8 @@
   {
    "id": "SC_Y/2825/9/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02016}【風祭】{r}いや結構、{r}ホントにそうなんじゃねェのか・・・？{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02016}【Kazamatsuri】{r}Nah, actually... maybe that really{r}is it...?{w}{c}",
+   "tl": "Nah, actually... maybe that really is it...?"
   },
   {
    "id": "SC_Y/2825/9/3",
@@ -213,27 +244,32 @@
   {
    "id": "SC_Y/2825/10/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【店の親父】{r}そいつはねェ、もとは西洋の{r}どこそこって国の言葉で、{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Shop Owner】{r}Well, y'see, it's from a word in{r}some country out West or other,{w}{c}",
+   "tl": "Well, y'see, it's from a word in some country out West or other,"
   },
   {
    "id": "SC_Y/2825/10/1",
    "jp": "【店の親父】{r}揚げ物の事を《てんぽーら》とかいう{r}とっから来てるらしいですわ。{w}{c}",
-   "en": ""
+   "en": "【Shop Owner】{r}somethin' like \"tempora\" for fried{r}food, so they say.{w}{c}",
+   "tl": "somethin' like \"tempora\" for fried food, so they say."
   },
   {
    "id": "SC_Y/2825/10/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02015}【風祭】{r}何ッ！？{r}そ、そうなのか・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02015}【Kazamatsuri】{r}What?! S-So that's how it is...{w}{c}",
+   "tl": "What?! S-So that's how it is..."
   },
   {
    "id": "SC_Y/2825/10/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}くそッ、絶対どれかは{r}当たってると思ってたのによ・・・。{w}{c}",
-   "en": ""
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}Damn, I was sure one of mine had to{r}be right...{w}{c}",
+   "tl": "Damn, I was sure one of mine had to be right..."
   },
   {
    "id": "SC_Y/2825/10/4",
    "jp": "【風祭】{r}お前だって、そう思ったろ？{w}{c}",
-   "en": ""
+   "en": "【Kazamatsuri】{r}You thought so too, didn't ya?{w}{c}",
+   "tl": "You thought so too, didn't ya?"
   },
   {
    "id": "SC_Y/2825/10/5",

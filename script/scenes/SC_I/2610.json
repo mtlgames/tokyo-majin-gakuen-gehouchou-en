@@ -7,23 +7,27 @@
   {
    "id": "SC_I/2610/0/0",
    "jp": "{sbr0}{se216}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}那智滝{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【壬生】{r}お前か・・・。{w}{c}",
-   "en": "{sbr0}{se216}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【壬生】{r}お前か・・・。{w}{c}",
-   "tl_cap": "Nachi Falls"
+   "en": "{sbr0}{se216}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4422}{fi}Nachi Falls{focw30}{mi0}{mu014}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【Mibu】{r}It's you...{w}{c}",
+   "tl_cap": "Nachi Falls",
+   "tl": "It's you..."
   },
   {
    "id": "SC_I/2610/0/1",
    "jp": "【壬生】{r}少し・・・考え事をしていた。{r}俺の心には何もないと思っていたが{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}I was... thinking a little. I{r}believed there was nothing in my{w}{c}【Mibu】{r}heart, but{w}{c}",
+   "tl": "I was... thinking a little. I believed there was nothing in my heart, but"
   },
   {
    "id": "SC_I/2610/0/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}ここでただ鍛錬をしていても{r}何か妙な感覚を覚える時がある。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}even just training here, there are{r}times I feel a strange sensation.{w}{c}",
+   "tl": "even just training here, there are times I feel a strange sensation."
   },
   {
    "id": "SC_I/2610/0/3",
    "jp": "【壬生】{r}これは俺が―――俺そのものが{r}変わって来ている証拠なのだろうか？{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Is this proof that I—that my very{r}self—is changing?{w}{c}",
+   "tl": "Is this proof that I—that my very self—is changing?"
   },
   {
    "id": "SC_I/2610/0/4",
@@ -33,12 +37,14 @@
   {
    "id": "SC_I/2610/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}そうか・・・。{r}お前の目から見ても変わっているか。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}I see... So even in your eyes, I{r}have changed.{w}{c}",
+   "tl": "I see... So even in your eyes, I have changed."
   },
   {
    "id": "SC_I/2610/1/1",
    "jp": "【壬生】{r}俺も―――、変わるのだな。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}So I, too—can change.{w}{c}",
+   "tl": "So I, too—can change."
   },
   {
    "id": "SC_I/2610/1/2",
@@ -48,12 +54,14 @@
   {
    "id": "SC_I/2610/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02403}【壬生】{r}そうだな・・・。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02403}【Mibu】{r}Perhaps so...{w}{c}",
+   "tl": "Perhaps so..."
   },
   {
    "id": "SC_I/2610/2/1",
    "jp": "【壬生】{r}人の本質など、{r}そう簡単に変わるものではない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}A person's true nature does not{r}change so easily.{w}{c}",
+   "tl": "A person's true nature does not change so easily."
   },
   {
    "id": "SC_I/2610/2/2",
@@ -69,27 +77,32 @@
   {
    "id": "SC_I/2610/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}ふッ―――、そうだな。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}Heh—perhaps so.{w}{c}",
+   "tl": "Heh—perhaps so."
   },
   {
    "id": "SC_I/2610/3/1",
    "jp": "【壬生】{r}人は自分の事でさえ{r}わからないのだ。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}People cannot even understand{r}themselves.{w}{c}",
+   "tl": "People cannot even understand themselves."
   },
   {
    "id": "SC_I/2610/3/2",
    "jp": "【壬生】{r}人の事など・・・{r}わかろうはずもない。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}Much less could they understand{r}others...{w}{c}",
+   "tl": "Much less could they understand others..."
   },
   {
    "id": "SC_I/2610/3/3",
    "jp": "【壬生】{r}お前は正直な奴だな。{r}だが・・・それでいい。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}You are an honest one. But... that{r}is fine.{w}{c}",
+   "tl": "You are an honest one. But... that is fine."
   },
   {
    "id": "SC_I/2610/3/4",
    "jp": "【壬生】{r}それで・・・な。{w}{c}",
-   "en": ""
+   "en": "【Mibu】{r}That is... fine.{w}{c}",
+   "tl": "That is... fine."
   },
   {
    "id": "SC_I/2610/3/5",

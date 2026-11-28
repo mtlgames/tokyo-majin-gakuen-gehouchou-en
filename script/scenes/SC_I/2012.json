@@ -7,23 +7,27 @@
   {
    "id": "SC_I/2012/0/0",
    "jp": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}広場{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}{w1}【桔梗】{r}おや？どうしたんだい？{w}{c}",
-   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}{w1}【桔梗】{r}おや？どうしたんだい？{w}{c}",
-   "tl_cap": "Village Square"
+   "en": "{sbr0}{se048}{sbr1}{se007}{sbr2}{se003}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}{w1}【Kikyo】{r}Oh? What's the matter?{w}{c}",
+   "tl_cap": "Village Square",
+   "tl": "Oh? What's the matter?"
   },
   {
    "id": "SC_I/2012/0/1",
    "jp": "【桔梗】{r}もう夕暮れだねえ。{r}あたしはよくここで占いとかしながら、{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}It's dusk already, ain't it? I often{r}tell fortunes here and such,{w}{c}",
+   "tl": "It's dusk already, ain't it? I often tell fortunes here and such,"
   },
   {
    "id": "SC_I/2012/0/2",
    "jp": "【桔梗】{r}村の人たちと話したりするんだよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}and chat with the village folk.{w}{c}",
+   "tl": "and chat with the village folk."
   },
   {
    "id": "SC_I/2012/0/3",
    "jp": "【桔梗】{r}これでも結構、役に立ってると{r}思うんだけど・・・あんたはどう思う？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}I think I'm a fair bit of help this{r}way... what do you think?{w}{c}",
+   "tl": "I think I'm a fair bit of help this way... what do you think?"
   },
   {
    "id": "SC_I/2012/0/4",
@@ -33,22 +37,26 @@
   {
    "id": "SC_I/2012/1/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}そうかい。{r}嬉しい事、いってくれるねえ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Is that so? You say the sweetest{r}things.{w}{c}",
+   "tl": "Is that so? You say the sweetest things."
   },
   {
    "id": "SC_I/2012/1/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}話を聞いて、悩みなんかを解決する。{r}結構やりがいがあるもんなんだよ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Listenin' to folks and sortin' out{r}their troubles. It's mighty{w}{c}【Kikyo】{r}rewardin', y'know.{w}{c}",
+   "tl": "Listenin' to folks and sortin' out their troubles. It's mighty rewardin', y'know."
   },
   {
    "id": "SC_I/2012/1/2",
    "jp": "【桔梗】{r}さて、あたしは{r}もう一回りしてくるとするよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well, I'll go make another round.{w}{c}",
+   "tl": "Well, I'll go make another round."
   },
   {
    "id": "SC_I/2012/1/3",
    "jp": "{xa30275}【桔梗】{r}それじゃあね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_I/2012/1/4",
@@ -58,17 +66,20 @@
   {
    "id": "SC_I/2012/2/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}あんたなら、分かってくれると{r}思ったんだけどね。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}I thought you of all people would{r}understand.{w}{c}",
+   "tl": "I thought you of all people would understand."
   },
   {
    "id": "SC_I/2012/2/1",
    "jp": "【桔梗】{r}ああ、世間様の目ってのは{r}冷たいモンなんだねえ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Ah, the world sure is cold, ain't{r}it?{w}{c}",
+   "tl": "Ah, the world sure is cold, ain't it?"
   },
   {
    "id": "SC_I/2012/2/2",
    "jp": "{xa30275}【桔梗】{r}それじゃあね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See you.{w}{c}",
+   "tl": "See you."
   },
   {
    "id": "SC_I/2012/2/3",
@@ -78,32 +89,38 @@
   {
    "id": "SC_I/2012/3/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}ふうん・・・そうかい？{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Hmm... is that so?{w}{c}",
+   "tl": "Hmm... is that so?"
   },
   {
    "id": "SC_I/2012/3/1",
    "jp": "【桔梗】{r}ま、しょうがないさ、{r}答の出しにくい問題だからね。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well, can't be helped. It's a hard{r}question to answer.{w}{c}",
+   "tl": "Well, can't be helped. It's a hard question to answer."
   },
   {
    "id": "SC_I/2012/3/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}でもね、あたしとあんたの仲だ。{w}{c}",
-   "en": ""
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}But y'know, considerin' what we are{r}to each other,{w}{c}",
+   "tl": "But y'know, considerin' what we are to each other,"
   },
   {
    "id": "SC_I/2012/3/3",
    "jp": "【桔梗】{r}ちょっと{l}贔屓{(}ひいき{)}目に見てくれても{r}よかったんじゃないかい？{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}you could've looked on me a little{r}kindly, don'tcha think?{w}{c}",
+   "tl": "you could've looked on me a little kindly, don'tcha think?"
   },
   {
    "id": "SC_I/2012/3/4",
    "jp": "【桔梗】{r}じゃ、あたしは行くよ。{w}{c}",
-   "en": ""
+   "en": "【Kikyo】{r}Well, I'm off.{w}{c}",
+   "tl": "Well, I'm off."
   },
   {
    "id": "SC_I/2012/3/5",
    "jp": "{xa30275}【桔梗】{r}それじゃね。{w}{c}",
-   "en": ""
+   "en": "{xa30275}【Kikyo】{r}See ya.{w}{c}",
+   "tl": "See ya."
   },
   {
    "id": "SC_I/2012/3/6",
