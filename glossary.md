@@ -380,4 +380,5 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 柄の悪い男の声 | Thug's Voice |
 | 柄の悪い男 | Thug |
 | 別の柄の悪い男 | Another Thug |
+| 老人の声 | Old Man's Voice |
 
