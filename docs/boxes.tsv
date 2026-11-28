@@ -34,10 +34,12 @@ siki_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 skill.10	none	10		UNMEASURED: JP max 10 cells
 skill.14	none	14		UNMEASURED: JP max 14 cells
 skill.22	none	22	docs/boxes/skill_list.png	skill list (schedule square, sched_square_open): full 22-letter fill #14884 ends before the stat icons
-skill.28	none	28		UNMEASURED: JP max 28 cells
+skill.28	none	28	docs/boxes/shop_sell_confirm.png	EQUIP2 shop popups (28-byte line fields from 0x1A68): sell confirm (shop_sell, circle on an item; #23512..14) box x=82..218, text from x=86: 20 letters draw, the 28-letter fill is cut at the frame. Each English line <= its own JP width (stripped), never the 28-byte field. Appraisal / exchange / warning popups (鑑定料.., 28-cell JP lines) not seen yet
 skill.32	none	32	docs/boxes/skill_detail.png	skill detail (skill list, square): 3 description lines #14886..88, full 32-letter fills inside the frame (shot predates the pack fix: last cell drew 坤, see docs/re/font.md)
 skill.44	none	44	docs/boxes/skill_detail.png	skill readings (#14885 しょうだ): tiny furigana bar above the name in skill list and detail. English: leave blank, as item.30
-skill.6	none	6		UNMEASURED: JP max 6 cells
+equip2.6	none	6	docs/boxes/hensei_party.png	party roster records (EQUIP2 0x10C..0x867, stride 0x3C; full party = card flags 100-131, entry hensei_party). Given name +0x29 on the 編成 grid card (#23339 小鈴): left-aligned at card x+20, 56 px to the card edge = 4 cells (8 letters) of room, field 6 bytes. Surname +0 heads the status-screen name line (docs/boxes/hensei_status.png #23336), given name (equip2.misc) glued on after it. Phase 7: names over 6 letters need the field grown or repointed
+equip2.misc	none	4	docs/boxes/hensei_status.png	status-screen given name +7 (4 bytes, #233 = 小鈴 cut to 4), drawn right after the surname: the line has x=51..160 = 9 cells (18 letters) before the HP icon. Phase 7: draw one full-name string (e.g. in the blank reading field +0xC, 28 bytes) instead of surname + given
+equip2.28	none	28	docs/boxes/hensei_status.png	reading +0xC: the white furigana bar above the status-screen name (x=51..163). English: leave blank, as item.30 / skill.44 (D9)
 skill.misc	none	106		UNMEASURED: JP max 106 cells
 slps_033.battle	none	34	docs/boxes/battle_help.png	battle help/confirm box (b000 first-battle help #56981-#56984, full fills): auto-sized and centred, lines drawn one per string; budget = each string's bytes
 slps_033.label	none	6	docs/boxes/battle_cmd.png	EXE, in place (<= each JP's own width). Battle command plaques draw 4 letters edge to edge = 2 kanji; equip tabs (docs/boxes/equip_list.png, 武器 装壱 装弐 大神) draw 2 cells stacked = 2 rows of 2 letters: English 4 letters split 2+2 (e.g. "Arms"). 3-kanji labels (方陣技) and shop/party labels still to see

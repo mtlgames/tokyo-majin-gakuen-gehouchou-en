@@ -47,6 +47,9 @@ DEAD_FILES = {"DATY/FIVE_BG/WIN_WORD.MFP", "DATY/FONT/SKILL/Y_WAZA.MFP", "DATY/F
 # shikigami records: the all-hiragana 28-byte field is the name's furigana bar (式神羅写, docs/boxes/siki_record.png)
 RUBY_FILES = ("DATY/SHOP/SIKI.MTP", "DATY/COMP/OMIT_SK.MTP", "DATY/FIVE_BG/HEN_DAT.MFP")
 HIRAGANA = re.compile(r"^[ぁ-ゖー゛゜]+$")
+# party roster name records (stride 0x3C from 0x10C): surname 6 + given 4 = status-screen name line, reading 28 =
+# its furigana bar, given 6 = 編成 grid card (docs/boxes/hensei_party.png); the 方陣 rows after stay skill.22/.44
+EQUIP2_NAMES = ("DATY/SHOP/EQUIP2.MFP", 0x868)
 
 
 def picker(i):
@@ -56,6 +59,8 @@ def picker(i):
 
 def family(i):
     path = i.split("@")[0]
+    if path == EQUIP2_NAMES[0] and int(i.split("@")[1].split("#")[0], 16) < EQUIP2_NAMES[1]:
+        return "equip2"
     for name, prefixes in FAMILY.items():
         if path.startswith(prefixes):
             return name
