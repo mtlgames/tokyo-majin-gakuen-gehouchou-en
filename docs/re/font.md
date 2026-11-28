@@ -46,9 +46,13 @@ Fonts the screens draw from (marker build shows English in each):
   the memory-card load/save screens and other menus draw from them by code. insert.py overwrites each digraph
   code's kanji in place (size unchanged; no Japanese text uses pool codes).
 - **Table packs** (`DAT/FONT/*.FPK`, `DATY/FONT/*.FPK`, 20 files): a pack that holds every glyph a changed string
-  drew gets the new digraphs **added** (sorted; packs grew by up to 140 glyphs with no visible problem: title
-  menu, schedule screen, battle). Never drop kanji from them: the player's name (runtime, from the save) draws
-  from the same packs and went blank when an earlier build dropped them.
+  drew gets the new digraphs, each **in the slot of an evicted kanji** (session o): kanji that no Japanese text
+  left in the build draws, rarest in the script first, so the pack keeps its Japanese size; it grows only when
+  nothing is evictable (small packs: ITEM, FINISH, OPEN). Why: `DAT/FONT/STATIC.FPK` (battle) grown by 144 glyphs
+  (0x2520 bytes) shifted the battle heap by exactly that and the game hung on 戦術指南 (EFCSLG entry 1138 loads,
+  then the MSCD VM at 0x8003A35C waits forever) and on 志士一覧. Kana, symbols and common kanji stay: the player's
+  name (runtime, from the save) draws from the same packs and went blank when an early build dropped all kanji.
+  A player name in a rare evicted kanji draws a letter pair in battle (decision D14).
 - EXE strings (title menu `OV_OP`, schedule command tiles `休息`.., battle help) render through these too.
 - **Packs inside MFPs** (`insert.EMBEDDED_FPK`, found by scanning every MFP entry for the FPK layout): `DATS/SYSTEM/
   DISC.MFP#0` (the 23 glyphs of the 3 OV_DISC messages; without it the disc-swap box drew solid white),

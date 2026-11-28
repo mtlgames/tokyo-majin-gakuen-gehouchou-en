@@ -93,3 +93,7 @@ def test_insert_identity_and_marker(tmp_path):
     # every glyph the pack gained or changed at a digraph code is that digraph (codes it draws replace its kanji)
     changed = [c for c in new.keys() & full.keys() if c not in old or new[c] != old[c]]
     assert changed and all(new[c] == full[c] for c in changed), "digraph codes kept the pack's kanji glyphs"
+    # the battle pack keeps its Japanese size (grown, it ran the battle heap out: 戦術指南 hung), kana stay
+    old = font.fpk_parse((TREE / "DAT/FONT/STATIC.FPK").read_bytes())
+    new = font.fpk_parse((tmp_path / "m/DAT/FONT/STATIC.FPK").read_bytes())
+    assert len(new) == len(old) and {c for c in old if c < 0x889F} <= new.keys()

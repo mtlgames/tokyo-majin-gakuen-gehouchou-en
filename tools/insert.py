@@ -13,6 +13,7 @@ import json
 import os
 import re
 import sys
+from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -169,16 +170,22 @@ def load_docs(pattern):
 KANA = re.compile("[ぁ-んァ-ヶ]")
 
 
+def codes(text):
+    """Shift-JIS codes a text draws (commands and raw bytes dropped)."""
+    return {c for c in map(code_of, RAW.sub("", CMD_TOKEN.sub("", text))) if c}
+
+
 def jp_used():
-    """Codes the Japanese text draws. Table fields without kana are skipped: most are binary read as SJIS
-    (with them, 6,642 codes and only 4 left for digraphs)."""
-    used = set()
+    """Codes the Japanese text draws, with how many strings draw each (pack eviction keeps common kanji). Table
+    fields without kana are skipped: most are binary read as SJIS (with them, 6,642 codes and only 4 left for
+    digraphs)."""
+    used = Counter()
     for p in glob.glob(os.path.join(REPO, "script", "**", "*.json"), recursive=True):
         for e in json.load(open(p, encoding="utf-8"))["entries"]:
             text = RAW.sub("", CMD_TOKEN.sub("", e["jp"]))
             if e.get("kind") == "noise" or (e.get("kind") == "field" and not KANA.search(text)):
                 continue
-            used.update(c for c in map(code_of, text) if c)
+            used.update(codes(text))
     return used
 
 
@@ -221,7 +228,8 @@ def main(argv=None):
     forms = {e["off"]: (qa.get(e["id"]) or e["en"] or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
              for k, e in enumerate(cn2_doc)}
     forms_en = {e["off"] for e in cn2_doc if forms[e["off"]] != e["jp"]}
-    enc = Encoder(jp_used())
+    used = jp_used()
+    enc = Encoder(used)
     enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings]
              + [forms[o] for o in forms_en])
     forms_drawn = set()
@@ -301,7 +309,11 @@ def main(argv=None):
             if c != 0x8140 and c in index:
                 f[index[c]:index[c] + 64] = g
     if strings:
-        fpks(blob, enc, drawn_by)
+        changed = {id(e) for _, e, _ in strings}
+        stays_jp = [e["jp"] for d in data_docs for e in d["entries"] if id(e) not in changed]
+        stays_jp += [t for t, english in pages.values() if not english]
+        stays_jp += [t for o, t in forms.items() if o not in forms_en]
+        fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used)
         open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
 
     for rel, b in sorted(blobs.items()):
@@ -314,19 +326,25 @@ def main(argv=None):
     return written
 
 
-def fpks(blob, enc, drawn_by):
+def fpks(blob, enc, drawn_by, keep, freq):
     """Table glyph packs (every standalone FPK but the full fonts): a pack that holds every glyph a changed string
-    drew gets the glyphs its new text draws, added (nothing dropped: runtime text such as the player's name draws
-    kanji from the same packs). docs/re/font.md."""
+    drew gets the glyphs its new text draws. Each new glyph takes the slot of a kanji no Japanese text left in
+    the build draws (`keep`), rarest in the script first (`freq`), so the pack keeps its size: a grown battle
+    pack (STATIC.FPK +144 glyphs) ran the battle heap out and hung 戦術指南 / 志士一覧. Kana, symbols and common
+    kanji stay for runtime text such as the player's name. A pack grows only when nothing is left to evict.
+    docs/re/font.md."""
     def grow(name, data):
         old = font.fpk_parse(data)
         add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
         if not add:
             return None
         glyphs = dict(old)
+        evict = sorted((c for c in old if c >= 0x889F and c not in keep and c not in add), key=lambda c: (freq[c], c))
+        for c in evict[:len(add - old.keys())]:
+            del glyphs[c]
         for c in add:  # a digraph code wins over the pack's kanji there (pool skips kana-less fields: 坤 in SK_FONT)
             glyphs[c] = enc.glyph[c] if c in enc.glyph else old[c]
-        print(f"  {name}: {len(old)} -> {len(glyphs)} glyphs")
+        print(f"  {name}: {len(old)} -> {len(glyphs)} glyphs ({min(len(evict), len(add - old.keys()))} evicted)")
         return font.fpk_build(glyphs)
 
     for rel in sorted(glob.glob("**/*.FPK", root_dir=TREE, recursive=True)):
