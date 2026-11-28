@@ -31,3 +31,4 @@ references/pipeline.md §Width gate: in-place data markers lose their tag in nar
 - references/emulator-qa.md §Play: `shot.py ... --mash none` is a Lua error (unknown key); pass `--mash ""`. `play.py` presses don't take `wN`: use `--wait N`.
 - references/pipeline.md §Marker: never let a glyph pack outgrow the original. A battle pack grown by 144 glyphs (+9.5 KB) shifted the heap and hung two menus with no crash (the script VM waited forever); give digraphs the slots of kanji no remaining text draws instead. A/B build (one pack ungrown) proved it in 25 s.
 - references/platform-ps1.md: a repo helper named `tools/dis.py` shadows the stdlib `dis` and breaks `import capstone` (inspect imports dis); name RE helpers distinctly (`disram.py`).
+- references/emulator-qa.md: emu.py --route-str takes 'FRAMES BUTTON;FRAMES -' (play.py log format), not the scenes.txt 'w60,r2*8' form; 'w60,..' dies with a bare ValueError (n, spec = line.split()).

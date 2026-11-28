@@ -2,11 +2,30 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 11 problems (session r: leads only)
-  (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys D15); torture line done. Last build:
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 8 problems (session s)
+  (scroll/scene_list dead copies D12, 9 dead data files D13, ADVSYS keys D15, EQUIP2 装備/道具 D16); torture line done. Last build:
   2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
   regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party / town on this build; others
   predate it (stale states can lack glyph-pack fixes: town plates drew blank white until `regen.py town`).
+- **Session 2026-11-28 s (play sessions `work/play/{sp5,sk2,cm}`; 11 -> 8: comp.14/20/28/30, plan_dat.24/.misc,
+  quote.36, siki_scr.mscd left):**
+  - **Haiku measured** (skill.10/.14, `docs/boxes/haiku_{upper,middle}.png`): `sched_party`, `down*8` x2 from the
+    sp5 grid cursor = unit 10 (col 2 row 2), **square** = skill list = page 9 (`*(0x800E3C3C)+0x6C`), key help
+    `○詠む`, circle -> 句詠み (pick list + vertical tanzaku), left/right = next phrase column. Grid R1 姿見 is a
+    portrait only (page stays 0).
+  - **Fireworks measured** (new group `skill.6` = 橙炎剤.., `docs/boxes/fireworks.png`): unit 6 (col 1 row 2),
+    square, poke `*(0x800E3C50)+0xE5 = 5` after the page is 9 (gp = 0x800E3228; byte is re-copied on square, so
+    poke after it), circle = 作成.
+  - groups.py: junk-prefixed fields (`6.mt..`, `!!!!..`, `..R`) join their column by own width; long skill-family
+    readings -> skill.44 (D9 blank). EQUIP2 装備/道具 never read (watch) -> noise, D16. New probe `tools/lua/peek.lua`
+    (PEEKS, logs changes), scenes `shikigami_flags` / `hub_flags` (all story flags: unlock nothing new).
+  - 式神羅写 keys: △装備 (unit list), SELECT 能力 (toggles text), START 台詞, d-pad 選択 (taps ignored here).
+    **創成 unlocked**: poke `*(0x8010B8A8)+0xE8+i = 3` (i < 0x60; handler 0x8009EC80 tests >= 2) on `shikigami`,
+    circle -> 羅写 now shows `○創成`; circle -> 創成 list (state `work/play/cm/0001.sstate`): all `???????` (another
+    "known" array), 2 grey item.28 lines; circle on ??? does nothing. Next: find the known flag (watch reads while
+    the list draws, or SIKI.MTP index), then circle -> 式神実験 confirm (EXE 0x800891C0, set up by 0x80089890 from
+    the 0x8009E.. 羅写 key handler) -> COMP screen. SIKI_SCR: header loads at battle init (`t_pre5` log f770),
+    entries on demand: likely a summoned / enemy shikigami's status; path string 0x80010948 has no direct xref.
 - **Session 2026-11-28 r (play sessions `work/play/{sp2,sp3,sp4,sp5,hk,hk2,hk3,jsc}`; no group measured, still 11):**
   - **OV_DTL file list** EXE 0x80011FD8.. (strings, walked by 0x8006E70C through 0x80031318): OV_DTL, PLAN.FPK,
     SK_PIC, **COMP.MFP**, OMIT_COMP, Y_BG, WEAPON, ACCESARY, BARTER, SIKI.MTP, WAZA_Y, WAZA_IN, DETAILS, HENSEI,
@@ -339,11 +358,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 11 (session q; advsys = D15 keys, ov_talk measured): skill.misc (炎剤 x16 SKILL/WAZA_Y 6-byte names: find their screen, maybe a
-     high-level unit's 技 list on the full-party card; EQUIP2 装備/道具 tabs #23425/6; junk `6.mt..`, `!!!!..`,
-     `..R` entries: mark noise if they never draw; `tools/lua/watch_read.lua` on the loaded table tells) and
-     skill.10/.14 (haiku 句詠み: session r lead = unit 10's page-9 詠む on `sched_party`; session q lead above);
-     siki_scr (battle with a shikigami); quote.36 (WINNER.MTP win quote: a reijou battle on the full-party card,
+  000. Remaining 8 (session s): comp.* (session s lead: 創成 list, need the known flag), siki_scr (battle with a
+     shikigami); quote.36 (WINNER.MTP win quote: a reijou battle on the full-party card,
      level-28 units should win fast; or poke enemy HP); comp.* (式神創成 with a recorded shikigami: save 0xB7A..
      holds 銀影一.. records, maybe the shikigami list); plan_dat.* (寄り道設定 on 編成). ov_disc done (session n).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
