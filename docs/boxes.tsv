@@ -12,7 +12,7 @@ comp.misc	none	19		UNMEASURED: JP max 19 cells
 dialogue	stored	36	docs/boxes/dialogue.png	ADV window: 19 cells to the screen edge, wait cursor ~cell 18 (font.md); JP lines max 36
 efcadv.mscd	none	36	docs/boxes/staff_roll.png	MSCD, in place (<= each JP's own bytes). Ending staff roll / epilogue (entry ending_324, f30200-31600): one string per line, centred on the 320-px screen (40 letters); full fill #01717 (マウス・プロモーション, 22 letters) centred with room. Marker `#0` draws as 袷 here too (same digraph gap as name entry). Episode-end credits (docs/boxes/ep_credits.png, entry ep10_end_save f16800, e.g. #02264 方言指導) are EFCADV too: lines left-aligned beside a photo, x ~105 to the screen edge. Chapter intro cards (scene starts) not shot yet: same file, same in-place rule
 efcslg.mscd	none	68		UNMEASURED: JP max 68 cells
-houjin.mscd	none	40		UNMEASURED: JP max 40 cells
+houjin.mscd	none	40	docs/boxes/houjin_help.png	MSCD, in place (<= each JP's own bytes). Battle help box (b000 after the tutorial boxes, circle on the selected unit, play session work/play/bs step 3): formation name #54561 + reading line #54560 drawn full size, one string per line, box auto-sized and centred like slps_033.battle
 item.14	none	14	docs/boxes/sched_fill.png	schedule screen equipped weapon (#28389 = DATY/SHOP/WEAPON.MFP 春日甲, full 14-letter fill; the Spleen 0 reads as 8 unzoomed, an earlier note said #20392); equip list rows (docs/boxes/equip_list.png #28412) also 14: last 2 letters touch the key-help icon, as 7-glyph JP names do
 item.25	none	13		UNMEASURED: JP max 13 cells
 item.26	none	24		UNMEASURED: JP max 24 cells
@@ -22,7 +22,6 @@ item.4	none	4		UNMEASURED: JP max 4 cells
 item.6	none	6		UNMEASURED: JP max 6 cells
 item.misc	none	32		UNMEASURED: JP max 32 cells
 name.4	none	7	docs/boxes/name_province.png	出身地 province picker (name entry {op}, s11 46/23; play session work/play/ne step 13): 4 columns x 6 rows, column pitch 64 px = 8 letters, so 7 fit with a gap. Field max is 4 bytes (extract) but the slots are 8 apart: widen max to 7+NUL after checking the reader stops at NUL, else names cut at 4 letters
-name.misc	none	14		UNMEASURED: JP max 14 cells (道天地王 @48A0, 四大 question in name entry; the picker rows @34-@2F6 are out of the gate, D10)
 news_num.6	none	6	docs/boxes/kawaraban.png	瓦版屋 issue grid (entry kawaraban, circle): 4x4 cells, full 6-letter fills (#25908..) centred with room to spare; locked issues draw the #259 tail of another tag
 ov_adv.exe	none	26	docs/boxes/name_entry.png	name entry (s11, state work/states/name_screen.sstate = warp s11 + mash R1 to f17000, then circle): top bar 苗字/名前 (#06011/12, 4-byte tags), L2/R2 tab row 漢字..英数記号 (#06000-03 "#06001 T" fits its tab), bottom prompt (#06008 @778, 22 letters inside). In place, so English <= own JP bytes fits. Marker `#0` draws as 絢 and some letters as button icons here: this screen's font lacks the digraphs (open bug)
 ov_disc.exe	none	24		UNMEASURED: JP max 24 cells
@@ -54,9 +53,7 @@ skill.6	none	6		UNMEASURED: JP max 6 cells
 skill.8	none	8		UNMEASURED: JP max 8 cells
 skill.misc	none	106		UNMEASURED: JP max 106 cells
 slps_033.battle	none	34	docs/boxes/battle_help.png	battle help/confirm box (b000 first-battle help #56981-#56984, full fills): auto-sized and centred, lines drawn one per string; budget = each string's bytes
-slps_033.kanji	none	50		UNMEASURED: JP max 50 cells (one kanji pool, 命生健大勇..: likely the random shikigami-name parts; check where it draws)
 slps_033.label	none	6	docs/boxes/battle_cmd.png	EXE, in place (<= each JP's own width). Battle command plaques draw 4 letters edge to edge = 2 kanji; equip tabs (docs/boxes/equip_list.png, 武器 装壱 装弐 大神) draw 2 cells stacked = 2 rows of 2 letters: English 4 letters split 2+2 (e.g. "Arms"). 3-kanji labels (方陣技) and shop/party labels still to see
-slps_033.numeral	none	20		UNMEASURED: JP max 20 cells (壱..拾 numeral glyph table: counts/dates; maybe digits-only, check)
 slps_033.shop	none	36	docs/boxes/equip_list.png	EXE, in place (<= each JP's own width). Equip header bar (#57091 装備できるものがありません, full 26-letter fill) centred in the red bar with room to spare. Shop, compose, 霊場, fukubukuro lines need the OV_DTL debug-tool gap to see
 stat_scr.mscd	none	46		UNMEASURED: JP max 46 cells
 address	none	20	docs/boxes/address.png	{prNN} address forms (script/cn2.json), inline in a dialogue line: QA page SC_S/41/0/0 shows {pr01}-{pr04} as name + marker form (%04T = さん). Pool is rebuilt, so no per-string byte cap; the real limit is the dialogue line (36 letters) with the longest player name: keep forms short (20 counts {cmd} tokens as cells; with the name inserted the line must still fit 36)

@@ -2,9 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 22 of 62 groups measured
-  (`boxes.py` 40 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` (disc 1 sha1
-  766ff73c), shop_sell + shikigami warps on it ok (states regenerated).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 36 problems
+  (houjin.mscd measured; kanji/numeral/name.misc tables marked noise, D11); torture line done. Last build:
+  2026-11-28 `build.py --marker --fill` (disc 1 sha1 766ff73c; predates session i's extractor id changes, so
+  rebuild before tagging item.* shots), shop_sell + shikigami warps on it ok, b000 state regenerated.
+- **Session 2026-11-28 j (play sessions `work/play/{bs,dp}`):**
+  - **houjin.mscd measured** (`docs/boxes/houjin_help.png`): b000 state, `--wait 2600`, circle x4 (gap 120)
+    dismisses the tutorial boxes; then circle on the selected unit opens a help box with the formation name +
+    reading (#54561 / #54560), auto-sized and centred. square / triangle / select on that map did nothing (no
+    status screen yet: stat_scr / siki_scr still unseen).
+  - STAT_SCR.MFP is loaded at every battle init (EXE 0x800161F8, called from OV_SLG 0x800ED5D0), so its strings
+    draw somewhere in battle: next try circle on an enemy unit, or the command plaques' 技 / 方陣技 submenus, or
+    find the reader of its RAM buffer (`tools/ramgrep.py` on `work/qa/ramb0/ram_000030.bin`, a b000 dump).
+  - D11: `SLPS_033.30@85C` / `@C5528` and `NAME.MFP@48A0` are kind `noise` (lookup tables; the marker build
+    changed them and no screen changed). Rows removed from `docs/boxes.tsv`.
+  - ov_disc: circle on the disc_prompt swap screen does nothing (waits for the lid). OV_DISC (base 0x800ECBC8):
+    message table at 0x800ED938 (3 string pointers), draw callbacks 0x800ECF48 (wait) / 0x800ECF88 (wrong disc) /
+    0x800ECFC8 (no disc), each `jal 0x8003557c(slot, str, 2, 2)`, registered at 0x800ED3EC.. via
+    `jal 0x800389a8`. To measure: Lua-call or poke so one callback runs (e.g. make the lid check return open),
+    or find a PCSX-Redux Lua call that opens the lid.
 - **Session 2026-11-28 i (shots `work/qa/m5i/`, play session `work/play/sk`):**
   - **Extractor fix:** item records are `owner b1 b2 name[14] NUL` (`docs/re/extract.md`); `extract.name14`
     snaps glued-on record bytes and truncated rare-kanji names (338 entries moved, ids changed: no English yet).
@@ -208,8 +224,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      shikigami / formation screens = stat_scr, siki_scr, houjin, battle.6, rei_enem, efcslg cut-ins); ADV
      (efcadv intro cards, advsys name plates, scroll, scene_list); name entry (name.*, ov_adv.exe); talk tabs
      (ov_talk.exe); ov_mem / ov_disc; equip tabs R2 + accessories (item.15/16, item.4/6); OV_DTL gap (shop, haiku =
-     skill.10/14, notes = plan_dat/quote, compose = comp.*, item.25/26, shop.misc, news_num, ov_dtl.exe);
-     glyph tables slps_033.kanji / numeral (decide: lookup tables, not lines).
+     skill.10/14, notes = plan_dat/quote, compose = comp.*, item.25/26, shop.misc, news_num, ov_dtl.exe).
+     (glyph tables: decided noise, D11.)
   1. Measure the UNMEASURED groups (see session c notes above for battle timing) in `docs/boxes.tsv` (build `--marker --fill`, warp with
      `tools/debug/shot.py NAME --land 5600` for save-kind entries: they land ~f4100 and draw ~f5000; copy the
      proof shot to `docs/boxes/`, set wrap/line_max/shot/note). Reachable now: caption (any scene with `{fi}`),
