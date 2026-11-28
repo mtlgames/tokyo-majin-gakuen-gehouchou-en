@@ -768,27 +768,32 @@
   {
    "id": "SC_S/271/11/86",
    "jp": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3co1}{ef47x+000y+000w+000h+000s3bi3}{bg5203}{ef01x+000y+000w+000h+000s3bo3}{ef12x+000y+000w+000h+000s3bi3}{bg4009}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch04000}【黒蝿翁】{r}御主・・・{l}仙道士{(}せんどうし{)}カ。{w}{c}",
-   "en": ""
+   "en": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3co1}{ef47x+000y+000w+000h+000s3bi3}{bg5203}{ef01x+000y+000w+000h+000s3bo3}{ef12x+000y+000w+000h+000s3bi3}{bg4009}{w20}{ef12x+000y+000w+000h+000s3ci3}{ch04000}【Kokujo-o】{r}You... are a xiandao adept.{w}{c}",
+   "tl": "You... are a xiandao adept."
   },
   {
    "id": "SC_S/271/11/87",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch01602}【劉】{r}そうだ。俺の名は、劉。{r}{l}客家封龍{(}ハッカフォンロン{)}の一族だ。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch01602}【Ryu】{r}That's right. My name is Ryu. Of the{r}Hakka Fenglong clan.{w}{c}",
+   "tl": "That's right. My name is Ryu. Of the Hakka Fenglong clan."
   },
   {
    "id": "SC_S/271/11/88",
    "jp": "【劉】{r}仙境より、仙道の秘術を盗んで{r}海を渡った男を追って来た。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}I came across the sea after a man{r}who stole the secret arts of xiandao{w}{c}【Ryu】{r}from the land of immortals.{w}{c}",
+   "tl": "I came across the sea after a man who stole the secret arts of xiandao from the land of immortals."
   },
   {
    "id": "SC_S/271/11/89",
    "jp": "【黒蝿翁】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Kokujo-o】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/271/11/90",
    "jp": "{ef12x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}教えて貰おうか？{r}{l}崑崙{(}こんろん{)}の居場所を―――。{w}{c}",
-   "en": ""
+   "en": "{ef12x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Tell me, then. Where is Konron—{w}{c}",
+   "tl": "Tell me, then. Where is Konron—"
   },
   {
    "id": "SC_S/271/11/91",
@@ -2447,7 +2452,8 @@
   {
    "id": "SC_S/271/89/25",
    "jp": "【劉】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "【Ryu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/271/89/26",
@@ -2529,7 +2535,8 @@
   {
    "id": "SC_S/271/89/41",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}・・・・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}......{w}{c}",
+   "tl": "......"
   },
   {
    "id": "SC_S/271/89/42",
@@ -5872,7 +5879,8 @@
   {
    "id": "SC_S/271/157/33",
    "jp": "【童В】{r}キキッ。{w}{c}",
-   "en": ""
+   "en": "【Tanki】{r}Kiki.{w}{c}",
+   "tl": "Kiki."
   },
   {
    "id": "SC_S/271/157/34",

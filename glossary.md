@@ -47,7 +47,9 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 織部 / 葛乃 | Oribe / Katsuno | | Katsuno Oribe | Kuzuno |
 | 支奴 / 洒門 | Shido / Shamon | | Shamon Shido | |
 | 桧神 / 美冬 | Hinokami / Mifuyu | | Mifuyu Hinokami | |
-| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2) | |
+| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!") | |
+| 童В | Tanki | | Ryu's monkey (garbled glyph, ruby タンキー) | |
+| 仙道 | xiandao | | Ryu's art; 仙道士 -> xiandao adept; 神仙道 -> the immortals' way; 仙境 -> land of immortals | |
 | 九角 / 天戒 | Kozunu / Tenkai | | Tenkai Kozunu (reading こづぬ) | Kuzumi |
 | 桔梗 | Kikyo | | | |
 | 九桐 / 尚雲 | Kudo / Shoun | | Shoun Kudo | |
@@ -611,4 +613,10 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 軍艦奉行・勝{l}麟太郎{(}りんたろう{)} | Navy Magistrate Rintaro Katsu |
 | {l}漆黒{(}しっこく{)}の影 | Jet-Black Shadow |
 | 漆黒の影 | Jet-Black Shadow |
+| 猿を連れた少年 | Boy with a Monkey |
+| 小猿 | Little Monkey |
+| 杏花の声 | Kyoka's Voice |
+| 円空の声 | Enku's Voice |
+| 猿の声 | Monkey's Voice |
+| 童В | Tanki |
 
