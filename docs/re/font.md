@@ -50,6 +50,15 @@ Fonts the screens draw from (marker build shows English in each):
   menu, schedule screen, battle). Never drop kanji from them: the player's name (runtime, from the save) draws
   from the same packs and went blank when an earlier build dropped them.
 - EXE strings (title menu `OV_OP`, schedule command tiles `休息`.., battle help) render through these too.
+- **Packs inside MFPs** (`insert.EMBEDDED_FPK`, found by scanning every MFP entry for the FPK layout): `DATS/SYSTEM/
+  DISC.MFP#0` (the 23 glyphs of the 3 OV_DISC messages; without it the disc-swap box drew solid white),
+  `DATS/TALK/KEEP.MFP#0` (99 glyphs: talk-map / OV_TALK names, effect unverified), `DATY/FONT/EX_BUKI.MFP#0-16`.
+  Same rule as table packs. DISC.MFP is loaded whole at 0x800EDACC (after OV_DISC); it grew 23 -> 153 glyphs in
+  the marker build with no visible problem.
+- **Player name** on the name-entry screen draws from a RAM glyph buffer holding real kanji glyphs (seen at
+  0x8013B24A.. in `work/qa/m5n/talk_ram/ram_030200.bin`, alternating 88BA 絢 / 8BA7 匡 = the marker name's digraph
+  codes rendered from a kanji font): this is why `#0` draws as 絢 there. Find who fills that buffer (write watch)
+  and from which font (NAME.MFP entry 5?) to fix the open name-entry bug.
 
 ## Dialogue box (measured, `work/qa/m5/s21/f004500.png` zoom)
 

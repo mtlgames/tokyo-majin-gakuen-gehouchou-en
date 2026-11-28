@@ -2,10 +2,22 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 18 problems
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 17 problems
   (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
-  2026-11-28 session k `build.py --marker --fill` (tags current; session m changed only JSON kinds/ids of
-  REI_ENEM/BATTLE `噛みつく`, no rebuild needed for measuring). reijou_battle regen needs `--frames 18000`.
+  2026-11-28 session n `build.py --marker --fill` (embedded packs patched). reijou_battle regen needs `--frames 18000`.
+- **Session 2026-11-28 n (shots `work/qa/m5n/`, play session `work/play/hs`):**
+  - **Bug fixed: glyph packs inside MFPs were never patched.** Scan of every MFP entry: `DATS/SYSTEM/DISC.MFP#0`,
+    `DATS/TALK/KEEP.MFP#0`, `DATY/FONT/EX_BUKI.MFP#0-16`. insert.py `EMBEDDED_FPK` grows them like table packs
+    (test `test_embedded_fpk_entries_are_glyph_packs`). Before: the disc-swap message box drew solid white.
+  - **ov_disc.exe measured** (`docs/boxes/ov_disc.png`): `tools/lua/lid_at.lua` (`PCSX.CDRom.openLid/closeLid`,
+    vars OPEN/CLOSE) on the `disc_prompt` warp: OPEN=6200 CLOSE=7400 -> "wrong disc" box at f7700.
+  - **Correction:** the "talk mode tabs" of sessions b/c/f (`name_entry` warp, f29790+) are the **name-entry
+    screen's** 苗字/名前 bar (JP shot `work/qa/m5n/talk_jp/f030200.png`): `絢60 絢59` = marker player name with the
+    `#0` digraph bug. ov_talk.exe (51 character names お　凛..) is still unseen; its screen is unknown (not the town
+    map: `town` entry = mode 4 roof view with graphic signs only). Lead for the name bug: docs/re/font.md §Player name.
+  - New entry `hensei` (霊場 prep -> 編成 = deploy grid). Grid keys: ○解 ×詳 □装 △出 R1姿見. □ = skill-equip list
+    (skill.22 names, □ again = skill.32 detail box; R2 tab = empty 方陣 list at lv 1). EQUIP2 strings (skill.6/.28/
+    .misc) not seen there yet: try × (詳) / R1 (姿見) on the grid, or a later card with formations.
 - **Session 2026-11-28 m (play session `work/play/rb` from `reijou_battle`):**
   - **item.ruby:** all-hiragana 28-byte fields of SIKI.MTP / OMIT_SK / HEN_DAT = shikigami furigana bar
     (`tools/groups.py` RUBY_FILES), measured on siki_record.png. item.28 passes.
@@ -267,7 +279,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
      prep grid) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path); siki_scr / efcslg (battle with a
      shikigami / a party member's special skill: cut-in lines); quote.36 (WINNER.MTP win quote: finish the
      reijou battle from `work/play/rb` step 33, 3 dogs + 2 crows left, or poke enemy HP); comp.* (式神創成 with a
-     recorded shikigami); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe, ov_disc.exe (lid).
+     recorded shikigami); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe (find its screen: who loads
+     OV_TALK.BIN; KEEP.MFP is in DATS/TALK). ov_disc done (session n).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the

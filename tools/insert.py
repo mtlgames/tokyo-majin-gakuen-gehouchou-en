@@ -30,6 +30,8 @@ SCRIPT_MAX = 0x2CBB4
 SCENE_MAX = 0x45CA6
 FILLER = "The quick brown fox jumps over the lazy dog. "
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
+# glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
+EMBEDDED_FPK = {"DATS/SYSTEM/DISC.MFP": [0], "DATS/TALK/KEEP.MFP": [0], "DATY/FONT/EX_BUKI.MFP": list(range(17))}
 RUBY = re.compile(r"\{l\}(.*?)\{\(\}.*?\{\)\}")
 KEEP = re.compile(r"【[^】]*】|[Ψσ]|\[[0-9A-Fa-f]{2}\]")  # speaker tags, choice markers, raw bytes stay
 
@@ -316,19 +318,30 @@ def fpks(blob, enc, drawn_by):
     """Table glyph packs (every standalone FPK but the full fonts): a pack that holds every glyph a changed string
     drew gets the glyphs its new text draws, added (nothing dropped: runtime text such as the player's name draws
     kanji from the same packs). docs/re/font.md."""
+    def grow(name, data):
+        old = font.fpk_parse(data)
+        add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
+        if not add:
+            return None
+        glyphs = dict(old)
+        for c in add:  # a digraph code wins over the pack's kanji there (pool skips kana-less fields: 坤 in SK_FONT)
+            glyphs[c] = enc.glyph[c] if c in enc.glyph else old[c]
+        print(f"  {name}: {len(old)} -> {len(glyphs)} glyphs")
+        return font.fpk_build(glyphs)
+
     for rel in sorted(glob.glob("**/*.FPK", root_dir=TREE, recursive=True)):
         rel = rel.replace(os.sep, "/")
         if rel.startswith("DATS/DEBUG/") or rel.endswith(("FONT1.FPK", "FONT2.FPK")):
             continue
-        old = font.fpk_parse(bytes(blob(rel)))
-        add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
-        if not add:
-            continue
-        glyphs = dict(old)
-        for c in add:  # a digraph code wins over the pack's kanji there (pool skips kana-less fields: 坤 in SK_FONT)
-            glyphs[c] = enc.glyph[c] if c in enc.glyph else old[c]
-        blob(rel)[:] = font.fpk_build(glyphs)
-        print(f"  {rel}: {len(old)} -> {len(glyphs)} glyphs")
+        out = grow(rel, bytes(blob(rel)))
+        if out:
+            blob(rel)[:] = out
+    for rel, ents in EMBEDDED_FPK.items():  # packs inside MFPs (found by a scan of every MFP entry)
+        data = bytes(blob(rel))
+        _, entries = mfp.parse(data)
+        new = {k: out for k in ents if (out := grow(f"{rel}#{k}", data[entries[k][1]:entries[k][1] + entries[k][2]]))}
+        if new:
+            blob(rel)[:] = mfp.rebuild(data, new)
 
 
 if __name__ == "__main__":

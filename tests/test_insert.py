@@ -53,6 +53,19 @@ def test_mfp_rebuild_roundtrips():
 
 
 @need_disc
+def test_embedded_fpk_entries_are_glyph_packs():
+    """insert.EMBEDDED_FPK names MFP entries that are FPKs (the disc-swap box drew white without its pack)."""
+    from insert import EMBEDDED_FPK
+    for rel, ents in EMBEDDED_FPK.items():
+        data = (TREE / rel).read_bytes()
+        _, entries = mfp.parse(data)
+        for k in ents:
+            _, off, size = entries[k]
+            b = font.fpk_build(font.fpk_parse(data[off:off + size]))
+            assert len(b) <= size and data[off:off + len(b)] == b, (rel, k)
+
+
+@need_disc
 def test_insert_identity_and_marker(tmp_path):
     import insert
     page = json.load(open(ROOT / "script/scenes/SC_S/21.json", encoding="utf-8"))["entries"][2]
