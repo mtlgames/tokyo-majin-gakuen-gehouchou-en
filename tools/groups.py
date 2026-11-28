@@ -43,7 +43,10 @@ DEAD = {"scroll", "scene_list"}
 # never loaded in trace_loads.lua runs of the hub, shop, equip, skill, 式神, 瓦版屋 and 霊場 screens. They stay Japanese.
 DEAD_FILES = {"DATY/FIVE_BG/WIN_WORD.MFP", "DATY/FONT/SKILL/Y_WAZA.MFP", "DATY/FONT/Y_WAZA.MFP", "DATY/SHOP/COMPOSE.MFP",
               "DATY/SHOP/EQUIP.MFP", "DATY/SHOP/E_ALL.MTP", "DAT/ITEM/E_ALL.MTP", "DATY/SHOP/SHOP_OT.MFP",
-              "DATY/SHOP/Y_HEN.MFP"}
+              "DATY/SHOP/Y_HEN.MFP",
+              # D17: named only as stem 1 of the skill-MFP loader 0x80073E18 (table 0x800D5300), whose 9 callers
+              # all pass 0 or 2, and in the OV_DTL CdSearchFile pre-list; never read in any tour
+              "DATY/COMP/COMP.MFP"}
 # decision D15: lookup keys, never drawn. ADVSYS.MFP entry 0 = speaker-tag table (name NUL id): OV_ADV 0x800F9FD4 cuts
 # the page's 【name】 and strcmps it against each name to set the speaker id (+0x185E). Phase 7 rebuilds it from the
 # English tags (docs/re/text.md §Speaker table), so it has no box of its own.

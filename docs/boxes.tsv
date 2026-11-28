@@ -1,10 +1,6 @@
 # group	wrap	line_max	shot	note  (docs/re/font.md; text export: python -X utf8 tools/groups.py)
 battle.mscd	none	40	docs/boxes/battle_unit.png	MSCD, in place: each English string <= its own JP bytes = the JP's pixel width. Seen: terrain name bottom-right (#42045 地べた, full width), unit panel name top-right (4 letters drawn). Names + "(reading)" lines of enemy/skill panels not seen yet
 caption	none	24	docs/boxes/caption.png	VERTICAL at the top-right, one digraph cell (2 letters) per 16 px row: ruler (--qa SC_I/1610/0/0, i1610 f3900) shows 12 full rows above the dialogue wait cursor, row 13 under it, row 14 cut at the screen bottom; 24 letters, = JP max (12 kanji). English reads "Na/ch/i" vertically: consider horizontal captions (engine) before phase 6
-comp.14	none	14		UNMEASURED: JP max 14 cells
-comp.20	none	20		UNMEASURED: JP max 20 cells
-comp.28	none	28		UNMEASURED: JP max 28 cells
-comp.30	none	22		UNMEASURED: JP max 22 cells
 dialogue	stored	36	docs/boxes/dialogue.png	ADV window: 19 cells to the screen edge, wait cursor ~cell 18 (font.md); JP lines max 36
 efcadv.mscd	none	36	docs/boxes/staff_roll.png	MSCD, in place (<= each JP's own bytes). Ending staff roll / epilogue (entry ending_324, f30200-31600): one string per line, centred on the 320-px screen (40 letters); full fill #01717 (マウス・プロモーション, 22 letters) centred with room. Marker `#0` draws as 袷 here too (same digraph gap as name entry). Episode-end credits (docs/boxes/ep_credits.png, entry ep10_end_save f16800, e.g. #02264 方言指導) are EFCADV too: lines left-aligned beside a photo, x ~105 to the screen edge. Chapter intro cards (scene starts) not shot yet: same file, same in-place rule
 efcslg.mscd	none	68	docs/boxes/efcslg_tutorial.png	MSCD, in place (English <= its own JP bytes). 戦術指南 tutorial page (b000, triangle -> last plaque -> topic 1, play session work/play/tc step 7): title in 【】 and body lines centred on the 320-px screen (40 letters), full fills #05385-#05387 fit with room. The 方陣技 cut-in lines share the file (same in-place rule); the 68-cell lines are furigana spacer lines (D9: blank)
