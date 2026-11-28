@@ -2,10 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 16 problems
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: `boxes.py` 14 problems
   (scroll/scene_list dead copies D12, 9 dead data files D13); torture line done. Last build:
   2026-11-28 session o `build.py --marker --fill` (packs evict instead of grow, sha1 disc1 7082bd8a). reijou_battle
-  regen needs `--frames 18000`. States b000 / hensei regenerated on this build; others predate it (regen before use).
+  regen needs `--frames 18000`. States b000 / hensei / hensei_party / reijou_party on this build; others predate it.
+- **Session 2026-11-28 p (shots `work/qa/{hp2,hp3,ss1}`):**
+  - **Party join found:** unit i (32 units, RAM *0x800E3C88 + i*0x54C, +0x40 = available) joins when story flag
+    100+i is set (EXE 0x8006CC7C; flag n = save 0x136C + n>>3, bit n&7; 200+i / 300+i set +0x161/+0x162). Card
+    `ep01_end+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F` = all 32: new entries `reijou_party`, `hensei_party`
+    (16 units on the grid, levels 1-28). Use this card for any screen that needs party members (status, formations,
+    battle with several units, win quotes).
+  - **EQUIP2 0x10C..0x867 = party roster name records** (stride 0x3C: surname 6, given 4, reading 28, given 6):
+    `tools/groups.py` family `equip2` (EQUIP2_NAMES). Measured: equip2.6 (grid card given name, room 8 letters,
+    field 6), equip2.misc (status-line given name, 4 bytes after the surname; the line has 18 letters of room),
+    equip2.28 (furigana bar: blank). Phase 7 engine item: status line should draw one full-name string (e.g. the
+    blank reading field) instead of surname 6 + given 4; grid name field 6 bytes is short for 7+ letter names.
+  - skill.28 is now only EQUIP2 shop popups (0x1A68..): sell confirm measured (`docs/boxes/shop_sell_confirm.png`,
+    20 letters draw; in place <= own JP width). skill.6 gone (炎剤 x16 moved to skill.misc).
+  - Hensei: taps after the first `right` were dropped (use `right*8` holds); □ on a unit = skill list (skill.22),
+    R2 = 方陣 list, still empty on 桜井. Status tab labels (L2/R2, 2x2 cells `#5`/`71`) are EXE `#571xx`.
 - **Session 2026-11-28 o (play sessions `work/play/{tc,tj,he}`):**
   - **Bug fixed: battle hang on 戦術指南 and 志士一覧.** `DAT/FONT/STATIC.FPK` grown by 144 digraphs (+0x2520) shifted
     the battle heap by exactly that; EFCSLG entry 1138 loaded, then the MSCD VM (0x8003A35C, `tools/lua/pc_sample.lua`)
@@ -289,12 +304,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Episode summary scroll (mode 9) not seen again; 寄り道 town events need a save where a sign has an event
     (they are the SC_Y / SC_I scenes, already warped directly).
 - **Next (phase 5, in order):**
-  000. Remaining 16 (session o): skill.6/.28/.misc (EQUIP2 = party members' names on the 編成 / status screens:
-     need a card with party members) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path); siki_scr (battle
-     with a shikigami); quote.36 (WINNER.MTP win quote: finish the
-     reijou battle from `work/play/rb` step 33, 3 dogs + 2 crows left, or poke enemy HP); comp.* (式神創成 with a
-     recorded shikigami); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe (find its screen: who loads
-     OV_TALK.BIN; KEEP.MFP is in DATS/TALK). ov_disc done (session n).
+  000. Remaining 14 (session p): skill.misc (炎剤 x16 SKILL/WAZA_Y 6-byte names: find their screen, maybe a
+     high-level unit's 技 list on the full-party card; EQUIP2 装備/道具 tabs #23425/6; junk `6.mt..`, `!!!!..`,
+     `..R` entries: mark noise if they never draw) and skill.10/.14 (haiku 句詠み: find the OV_DTL menu path);
+     siki_scr (battle with a shikigami); quote.36 (WINNER.MTP win quote: a reijou battle on the full-party card,
+     level-28 units should win fast; or poke enemy HP); comp.* (式神創成 with a recorded shikigami: save 0xB7A..
+     holds 銀影一.. records, maybe the shikigami list); plan_dat.* (寄り道設定 on 編成); advsys.*, ov_talk.exe (find
+     its screen: who loads OV_TALK.BIN; KEEP.MFP is in DATS/TALK). ov_disc done (session n).
   00. OV_DTL is reachable now (session h: `hub=0x11` entries). Next: walk the shop's 5 options (buy categories,
      sell, 下取購入, 鑑定, 物々交換) and 式神創成 / 霊場 with play.py, tag every box (`tools/tag.py`) and measure
      item.15/16/25/26/4/6/misc, shop.misc, comp.*, skill.* there (`tools/gate_todo.py` lists sample tags). Then the

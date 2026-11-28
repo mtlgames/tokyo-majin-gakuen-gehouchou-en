@@ -18,4 +18,6 @@
 0x1BE0  u16  number of item records the loader scans (B+0x1AE0)                                              verified
 0x135E  u16  SLG battle id = DAT/MAP/BATTLE.MFP entry (0-501), read by OV_SLG 0x800ED604                 verified
 0x136C  bits story flags (EXE 0x800459DC set_flag(id, on) -> bit array at B+0x126C; ~0x1B8 ids)        code
+#       flag 100+i = party unit i joined (record 0x13C + i*0x2C; EXE 0x8006CC7C); 0x1378=0xFFF0, 0x137A=0xFFFF,
+#       0x137C=0x000F sets all 32 (entry hensei_party shows 16 units on the 編成 grid)                        verified
 0x1EBB  u8   XOR of block[0x100:0x1EBB]; 0x1EBC u8 SUM (low 8 bits) of the same range                    verified
