@@ -2,11 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session at: b245-b252 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
+- **Phase:** 6. Translate in progress (session au: b254-b268 merged; SC_S/11-13, 21-23, 31-33, 41-43, 51-53, 61-63,
   71-73, 81-83, 91-93, 101-104, 111-114, 121-123, 131-133, 141-143, 151-153, 161-163, 171-173, 181-183, 191-193,
-  201-203, 211-213, 221-223, 231-233 done). Progress: `python -X utf8 tools/batches.py progress` (~47.8k / 109.9k units, 0 problems).
-- **Next (session au):** b254-b256 are split and unstarted (rest of SC_S/241: Mataichiro and Omasa's story); then
-  `split --only SC_S/242/`, 243, 251 ... (`ls script/scenes/SC_S`). b253 (SC_S/241 start) merged: Kozunu enters
+  201-203, 211-213, 221-223, 231-233, 241-243, 251-253, 261-263 done). Progress: `python -X utf8 tools/batches.py progress`.
+- **Next (session av):** b269-b276 are split (SC_S/271); continue from the lowest without `.out.tsv`, then
+  `split --only SC_S/272/`, 281, 282, 291 ... then SC_Y, SC_I, data groups.
+  Session au story (Kido route): SC_S/241 end: Kudo's test, Mataichiro offers his life ("You have just died"),
+  Omasa's tortoiseshell comb, "Kozunu Manor—2 a.m.", "Open-Air Bath" (Kikyo: souls become stars), lovers leave and
+  are killed by Bizenya's ronin ("Yoshi Grove—Same Hour"; plates Bell-Like Voice, Vulgar Man's Voice, Omasa's
+  Scream). SC_S/242: Kikyo revives Omasa into the cat (Arima Cat Disturbance tale, nekomata); plates "Draper
+  Hikosaburo of Bizenya", "Finance Magistrate Saemon Kuramae"; caption "Draper's Shop—9 p.m."; Katsuno (あたい)
+  recites the Great Purification prayer. SC_S/243: Omasa refuses revenge, Mataichiro's shikigami, Seimei (plate
+  Fine-Featured Boy) = Kikyo's father. SC_S/251-253: 反魂 "Resurrection" (Saigyo), flashback plates Half-Yokai Fox,
+  Red-Haired Boy, Young Kudo's Voice, "Tenkai, Long Ago", "Kikyo, Long Ago"; caption "Seimei Shrine"; Ashiya house;
+  "Todoroki Fudo", "Todoroki Valley—10 p.m."; 八門遁甲 -> "Eight Gates of Concealment" (gates of Rest, Life, Harm,
+  Obstruction, Scenery, Death, Fright, Opening; 奇門遁甲 -> Qimen Dunjia); plates Overbearing Voice, Mounted
+  Samurai, Unhorsed Samurai, Hoarse Woman's Voice, Voluptuous Woman; Kagero (insect user, 蟲毒 -> "insect poison",
+  "King of Chaos"). SC_S/261-263: "Kikoku Village—2 p.m.", 荒羅土山 (ruby あららとさん) -> "Mount Ararat" (the
+  ark); Munetaka reveals 黄龍之器 -> "Receptacle of the Golden Dragon" (NEW TERM, add to glossary), Ran'o = Zenon =
+  Shido (possessed speech in Title Case), Koshu Road; village turned to stone (ki channels dammed); Kyogo, Misato,
+  Kosuzu, Yukei, Ryu + Tanki join; Kokujo-o escorts Munetaka to Konron.
+  Session at notes: b253 (SC_S/241 start) merged: Kozunu enters
   Todoroki for the "Rite of Spirit Descent" (降霊之儀) on Mifuyu; "Yoshi Grove—5 p.m."; Kudo finds runaway lovers
   Mataichiro (sake-wholesaler apprentice, Shinkawa) and Omasa (Yoshiwara courtesan, cat Karin), chased by men of
   Bizenya (silk merchant buying her out); plate "Mataichiro and Omasa"; caption "Kikoku Manor—7 p.m." (鬼哭村屋敷).
