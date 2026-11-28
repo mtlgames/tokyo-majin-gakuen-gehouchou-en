@@ -168,7 +168,7 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 |---|---|---|---|---|
 | 鬼道衆 | Kido Clan | | | |
 | 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
-| 公儀隠密 | shogunate secret agents | | what Tokisuza calls the Ryusengumi | |
+| 公儀隠密 | shogunate secret agent | | what Tokisuza calls the Ryusengumi | |
 | 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
 | 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
 | 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
@@ -463,4 +463,15 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | {l}威勢{(}いせい{)}のいい女の声 | Brash Woman's Voice |
 | 野太い男の声 | Deep Male Voice |
 | 元気な少女の声 | Cheerful Girl's Voice |
+| 眼鏡をかけた少年 | Boy with Glasses |
+| 若い職人風の男・壱 | Young Craftsman 1 |
+| 若い職人風の男・弐 | Young Craftsman 2 |
+| 若い職人風の男・参 | Young Craftsman 3 |
+| 若い職人風の男たち | Young Craftsmen |
+| 粗末な着物の少女 | Girl in a Shabby Kimono |
+| 商人風の男 | Merchant-Looking Man |
+| 商売人風の男 | Merchant-Looking Man |
+| 客の男・壱 | Customer 1 |
+| 客の男・弐 | Customer 2 |
+| 威勢のいい少年の声 | Brash Boy's Voice |
 
