@@ -289,6 +289,10 @@ def main():
     for rels in data_files():
         ok = write(os.path.join(SCRIPT, "data", data_name(rels[0])), data_json(rels), a.force)
         n, kept = n + ok, kept + (not ok)
+    import cn2  # address forms, scene sub-entry 4 (imports this module, so not at the top)
+    forms = {"entries": [{"id": f"CN2@{o:X}", "off": o, "jp": jp, "en": ""} for o, jp in cn2.strings(cn2.original()).items()]}
+    ok = write(cn2.JSON, forms, a.force)
+    n, kept = n + ok, kept + (not ok)
     print(f"wrote {n} files, kept {kept} existing (use --force to overwrite)")
 
 

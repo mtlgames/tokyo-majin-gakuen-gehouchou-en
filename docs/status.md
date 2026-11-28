@@ -2,8 +2,25 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 17 of 63 groups measured
-  (`boxes.py` 47 problems). Last build: 2026-11-28 `python -X utf8 build.py --marker --fill` (sha1 disc1 b7c92dd0).
+- **Phase:** 5. Full marker build boots (scenes + all data/MSCD/EXE); width gate: 18 of 64 groups measured
+  (`boxes.py` 47 problems); torture line done. Last build: 2026-11-28 `build.py --marker --fill` + 4 QA pages
+  (scratchpad `qa_build.py`; plain `--marker --fill` now differs from b7c92dd0: CN2 markers).
+- **Session 2026-11-28 f (shots `work/qa/m5f/`):**
+  - **Torture line OK** (done-when item): QA pages SC_S/41/0/1-2 (warp s41, land 4300, R1 every 100) draw all of
+    `font.CHARSET` but `{}` (command syntax) plus double spaces correctly: `docs/boxes/torture1.png`, `torture2.png`.
+  - **Extractor gap closed: CN2 address forms.** `{prNN}` draws character NN's form of the player's name from scene
+    sub-entry 4 (same table in all 277 scenes; `docs/re/text.md`). `tools/cn2.py`, `script/cn2.json` (49 forms,
+    written by extract.py), insert.py rebuilds the pool into every scene, group `address` measured
+    (`docs/boxes/address.png`), test `test_cn2_roundtrips_and_relocates`. Translators keep `{pn}{pm}{pn1}{y1}` tokens.
+  - **ADVSYS names (advsys.4/.misc) are not the `{pr}` inserts**: still unknown where they draw (35+48 names,
+    packed `\0 id name` records, in place). Find with a read watch on ADVSYS entry 0 in RAM, or tour 感情入力 /
+    talk mode. Speaker tags 【】 are inline scene text.
+  - Odd-length names leave a half-cell gap: `【Kyogo 】` (speaker tag) and the inserted player name. Pad glyph /
+    join halves before phase 7 (skill: digraph notes).
+  - Player-name marker draws `袷59` in ADV (same `#0` digraph bug as name entry: runtime name codes are not in the
+    scene subset). Fix with the name-entry font bug.
+  - Talk tabs (`work/qa/m5b/ne_top.png`) show `⊆60 ⊆59` = player-name markers, not ov_talk.exe strings: ov_talk
+    still unmeasured.
 - **Session 2026-11-28 e (shots `work/qa/m5e/`, play sessions `work/play/{b1,ne}`):**
   - **Name entry reached:** warp `s11` + mash R1 every 30 to f17000 = name screen; state
     `work/states/name_screen.sstate` (gitignored; regenerate with that emu.py run, `--state-out`). play.py from it:
@@ -145,8 +162,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   2. Mark non-text `noise` found in the tour (strings that never show; tty printf strings ending `[0A]`).
   3. Data English convention for phase 6: a field's jp may start with an ASCII record byte the scan grew over
      (`"美弥`): its `en` must keep it as `[22]` (data_marker does this for markers). Make the batch check enforce it.
-  4. Glyph torture line (`--qa` a page with all of `font.CHARSET`), player-name inserts (`pm`/`pn`) and the
-     name-entry font (`NAME.MFP` entry 5) for English names: odd-length names leave a half-cell gap.
+  4. (torture line done, session f) Player-name inserts (`pm`/`pn`, `{prNN}` forms) and the name-entry font
+     (`NAME.MFP` entry 5) for English names: odd-length names leave a half-cell gap; `#0` draws as a kanji.
   5. Measure real buffers (scene script/subset/whole-scene caps in insert.py are the largest originals).
 - **Open bugs:** none.
 - **Waiting on the user:** (not blocking) keyboard input in the PCSX-Redux window not tested by hand (headless

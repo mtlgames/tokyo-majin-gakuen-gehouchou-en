@@ -16,6 +16,7 @@ import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import cn2  # noqa: E402
 import font  # noqa: E402
 import mfp  # noqa: E402
 import scene  # noqa: E402
@@ -85,6 +86,11 @@ def data_marker(e, tag, fill=False):
             out.append(fill[:width])
             first = False
     return "".join(out)
+
+
+def cn2_marker(jp, k):
+    """Address form -> marker: name commands kept, each Japanese run becomes `%k` letters at its byte width."""
+    return re.sub(r"[^{}]+(?![^{]*\})", lambda m: f"%{k:02d}{FILLER}"[:len(TBL.encode(m[0]))], jp)
 
 
 class Encoder:
@@ -208,8 +214,17 @@ def main(argv=None):
             en = qa.get(e["id"]) or e["en"]
             if en or marked(e["id"]):
                 strings.append((d, e, en or data_marker(e, tag, args.fill)))
+    # address forms ({prNN}): one table copied into every scene's sub-entry 4 (tools/cn2.py)
+    cn2_doc = json.load(open(cn2.JSON, encoding="utf-8"))["entries"]
+    forms = {e["off"]: (qa.get(e["id"]) or e["en"] or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
+             for k, e in enumerate(cn2_doc)}
+    forms_en = {e["off"] for e in cn2_doc if forms[e["off"]] != e["jp"]}
     enc = Encoder(jp_used())
-    enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings])
+    enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings]
+             + [forms[o] for o in forms_en])
+    forms_drawn = set()
+    orig4 = cn2.original()
+    sub4 = cn2.build(orig4, {o: enc.page(t, o in forms_en, forms_drawn) for o, t in forms.items()})
 
     blobs = {}  # disc path -> bytearray, loaded from the pristine tree on first use
 
@@ -228,12 +243,13 @@ def main(argv=None):
         new = {}
         for k, (sid, off, size) in enumerate(entries):
             d = docs[sid]
-            if not any(pages[e["id"]][1] for e in d["entries"]):
+            if not forms_en and not any(pages[e["id"]][1] for e in d["entries"]):
                 continue
             inner = data[off:off + size]
             subs = [inner[o:o + s] for _, o, s in mfp.parse(inner)[1]]
             old = font.fpk_parse(subs[2])
-            orig_drawn, drawn, segs = set(), set(), {}
+            assert subs[4] == orig4,f"{bank} {sid}: sub-entry 4 is not the CN2 table"
+            orig_drawn, drawn, segs = set(), set(forms_drawn if forms_en else ()), {}
             for e in d["entries"]:
                 text, english = pages[e["id"]]
                 enc.page(e["jp"], False, orig_drawn)
@@ -250,7 +266,7 @@ def main(argv=None):
             script = script_encode(seg_bytes, d.get("table"))
             assert len(glyphs) <= SUBSET_MAX, f"{bank} {sid}: {len(glyphs)} glyphs > {SUBSET_MAX}"
             assert len(script) <= SCRIPT_MAX, f"{bank} {sid}: script {len(script):#x} > {SCRIPT_MAX:#x}"
-            new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs)})
+            new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs), **({4: sub4} if forms_en else {})})
             assert len(new[k]) <= SCENE_MAX, f"{bank} {sid}: scene {len(new[k]):#x} > {SCENE_MAX:#x}"
         if new:
             out = mfp.rebuild(data, new)

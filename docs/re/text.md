@@ -19,7 +19,7 @@ Outer MFP flag 0x85, entry id = scene number. SC_S 99 scenes (ids 11-333; main s
 | 1 | **script**: u16 offset table then segments (below) |
 | 2 | FPK-format glyph subset: every SJIS char the scene's text uses (max seen 0x29E = 670 glyphs) |
 | 3 | RPK-format subset (guess: ruby glyphs) |
-| 4 | `CN2\0` block (guess: character/portrait layout) |
+| 4 | `CN2\0` address-form table (verified 2026-11-28, `tools/cn2.py`, `script/cn2.json`): the same 1344 bytes in all 277 scenes. 50 records of 20 bytes from 4 (id u32, three form offsets u32, two u16 thresholds: which form by relationship, guess), NUL-terminated pool from 1004 (49 strings: `{pn}さん`, `リーダー`, `{pn1}先生`..). `{prNN}` in dialogue draws character NN's form; `{pn}`/`{pm}` = given/surname, `{pn1}` `{pm1}` `{y1}` = name parts (guess). insert.py rebuilds the pool (relocated offsets, no per-string cap) into every scene and adds its digraphs to each subset. Proven in-game: `docs/boxes/address.png` |
 | 5 | 6 bytes |
 
 **Script block (verified: all 14,827 segments split and tokenize, `tools/scene.py` + `tests/test_scene.py`):**

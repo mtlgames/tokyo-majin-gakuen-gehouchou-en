@@ -62,3 +62,4 @@ slps_033.label	none	6	docs/boxes/battle_cmd.png	EXE, in place (<= each JP's own 
 slps_033.numeral	none	20		UNMEASURED: JP max 20 cells (壱..拾 numeral glyph table: counts/dates; maybe digits-only, check)
 slps_033.shop	none	36	docs/boxes/equip_list.png	EXE, in place (<= each JP's own width). Equip header bar (#57091 装備できるものがありません, full 26-letter fill) centred in the red bar with room to spare. Shop, compose, 霊場, fukubukuro lines need the OV_DTL debug-tool gap to see
 stat_scr.mscd	none	46		UNMEASURED: JP max 46 cells
+address	none	20	docs/boxes/address.png	{prNN} address forms (script/cn2.json), inline in a dialogue line: QA page SC_S/41/0/0 shows {pr01}-{pr04} as name + marker form (%04T = さん). Pool is rebuilt, so no per-string byte cap; the real limit is the dialogue line (36 letters) with the longest player name: keep forms short (20 counts {cmd} tokens as cells; with the name inserted the line must still fit 36)

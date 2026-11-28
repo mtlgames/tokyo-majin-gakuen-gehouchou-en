@@ -28,6 +28,20 @@ def test_digraph_font():
 
 
 @need_disc
+@need_disc
+def test_cn2_roundtrips_and_relocates():
+    import struct
+    import cn2
+    from insert import Encoder, jp_used
+    block = cn2.original()
+    forms = {e["off"]: e["jp"] for e in json.load(open(cn2.JSON, encoding="utf-8"))["entries"]}
+    enc = Encoder(jp_used())
+    assert cn2.build(block, {o: enc.page(t, False, set()) for o, t in forms.items()}) == block
+    longer = cn2.build(block, {o: enc.page(t, False, set()) + b"\x81\x40" * 3 for o, t in forms.items()})
+    assert sorted(t.rstrip("　") for t in cn2.strings(longer).values()) == sorted(forms.values())
+    assert struct.unpack_from("<3I", longer, 8) != struct.unpack_from("<3I", block, 8)
+
+
 def test_mfp_rebuild_roundtrips():
     n = 0
     for p in glob.glob(str(TREE / "**" / "*.MFP"), recursive=True):
@@ -56,4 +70,13 @@ def test_insert_identity_and_marker(tmp_path):
     # a pack that already had a kanji at a digraph code draws the digraph (坤 0x8DA3 in SK_FONT showed as kanji)
     old = font.fpk_parse((TREE / "DATY/FONT/SK_FONT.FPK").read_bytes())
     new = font.fpk_parse((tmp_path / "m/DATY/FONT/SK_FONT.FPK").read_bytes())
-    assert any(new[c] != old[c] for c in old), "digraph codes kept the pack's kanji glyphs"
+    # digraph codes = the full-font codes insert overwrote (which codes collide depends on the digraph plan)
+    full = {}
+    for f in ("DATS/ADV/FONT1.FPK", "DATS/ADV/FONT2.FPK"):
+        if not (tmp_path / "m" / f).exists():  # unchanged: no digraph code is in this font
+            continue
+        o, n =font.fpk_parse((TREE / f).read_bytes()), font.fpk_parse((tmp_path / "m" / f).read_bytes())
+        full.update({c: n[c] for c in o if n[c] != o[c]})
+    # every glyph the pack gained or changed at a digraph code is that digraph (codes it draws replace its kanji)
+    changed = [c for c in new.keys() & full.keys() if c not in old or new[c] != old[c]]
+    assert changed and all(new[c] == full[c] for c in changed), "digraph codes kept the pack's kanji glyphs"

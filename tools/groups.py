@@ -85,6 +85,8 @@ def rows():
         else:
             group = f"{fam}.{e['kind']}"
         out.append((e["id"], group, e["jp"].rstrip("　"), e["en"]))  # `　` padding is not drawn text
+    for e in json.load(open(os.path.join(REPO, "script", "cn2.json"), encoding="utf-8"))["entries"]:
+        out.append((e["id"], "address", e["jp"], e["en"]))  # {prNN} forms, inline in dialogue (tools/cn2.py)
     return out
 
 
