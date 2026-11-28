@@ -7,8 +7,8 @@
   {
    "id": "SC_S/11/0/0",
    "jp": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5005}{w90}{ef01x+000y+000w+000h+000s3bo4}{w100}{sbr0}{se03}{sbr1}{se44}{sbr2}{se29}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4155}{fi}内藤新宿―――丑三ツ刻{focw60}{sbi0}{bk1}{w60}【黒い{l}羽織{(}はおり{)}の男】{r}それでは、帰るとするか。{w}{c}",
-   "en": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5005}{w90}{ef01x+000y+000w+000h+000s3bo4}{w100}{sbr0}{se03}{sbr1}{se44}{sbr2}{se29}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4155}{fi}Naito-Shinjuku, 2 a.m.{focw60}{sbi0}{bk1}{w60}【Man in a Black Haori】{r}Well then, I shall take my leave.{w}{c}",
-   "tl_cap": "Naito-Shinjuku, 2 a.m.",
+   "en": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5005}{w90}{ef01x+000y+000w+000h+000s3bo4}{w100}{sbr0}{se03}{sbr1}{se44}{sbr2}{se29}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4155}{fi}Naito-Shinjuku—2 a.m.{focw60}{sbi0}{bk1}{w60}【Man in a Black Haori】{r}Well then, I shall take my leave.{w}{c}",
+   "tl_cap": "Naito-Shinjuku—2 a.m.",
    "tl": "Well then, I shall take my leave."
   },
   {
@@ -98,8 +98,8 @@
   {
    "id": "SC_S/11/0/15",
    "jp": "【黒い羽織の男】{r}最近、江戸を騒がしている鬼の{r}{l}仕業{(}しわざ{)}やもしれぬのう。{w}{c}",
-   "en": "【Man in a Black Haori】{r}Perhaps it is the work of the demons{r}that have been stirring up Edo of{w}{c}【Man in a Black Haori】{r}late.{w}{c}",
-   "tl": "Perhaps it is the work of the demons that have been stirring up Edo of late."
+   "en": "【Man in a Black Haori】{r}Perhaps this is the work of the oni{r}stirring up Edo of late.{w}{c}",
+   "tl": "Perhaps this is the work of the oni stirring up Edo of late."
   },
   {
    "id": "SC_S/11/0/16",
@@ -176,8 +176,8 @@
   {
    "id": "SC_S/11/0/28",
    "jp": "【御付きの男】{r}答えよ、鬼めッ！！{w}{c}",
-   "en": "【Attendant】{r}Answer me, demon!!{w}{c}",
-   "tl": "Answer me, demon!!"
+   "en": "【Attendant】{r}Answer me, you oni!!{w}{c}",
+   "tl": "Answer me, you oni!!"
   },
   {
    "id": "SC_S/11/0/29",
@@ -200,8 +200,8 @@
   {
    "id": "SC_S/11/0/32",
    "jp": "【鬼面の男】{r}{l}徳川{(}とくがわ{)}よ・・・{l}昔日{(}せきじつ{)}の{l}怨{(}うら{)}み{r}忘れたとはいわさぬぞ・・・。{w}{c}",
-   "en": "【Oni-Masked Man】{r}Tokugawa... Do not think we have{r}forgotten our grudge of old...{w}{c}",
-   "tl": "Tokugawa... Do not think we have forgotten our grudge of old..."
+   "en": "【Oni-Masked Man】{r}Tokugawa... You will not say you{r}have forgotten the grudge of old...{w}{c}",
+   "tl": "Tokugawa... You will not say you have forgotten the grudge of old..."
   },
   {
    "id": "SC_S/11/0/33",
@@ -681,8 +681,8 @@
   {
    "id": "SC_S/11/24/0",
    "jp": "【少女】{r}あら・・・？{r}この傷は何かしら？{w}{c}",
-   "en": "【Girl】{r}Oh...?{r}What's this wound?{w}{c}",
-   "tl": "Oh...? / What's this wound?"
+   "en": "【Girl】{r}Oh...?{r}I wonder what this wound is...{w}{c}",
+   "tl": "Oh...? / I wonder what this wound is..."
   },
   {
    "id": "SC_S/11/24/1",
@@ -2060,8 +2060,8 @@
   {
    "id": "SC_S/11/79/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}なッ、何だよ。{r}おかしな{l}瞳{(}め{)}で見んじゃねェよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Wh-What? Quit lookin' at me with{r}those weird eyes.{w}{c}",
-   "tl": "Wh-What? / Quit lookin' at me with those weird eyes."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Wh-What?{r}Quit lookin' at me funny.{w}{c}",
+   "tl": "Wh-What? / Quit lookin' at me funny."
   },
   {
    "id": "SC_S/11/79/1",
@@ -2819,8 +2819,8 @@
   {
    "id": "SC_S/11/100/3",
    "jp": "【京梧】{r}それじゃ、勘定、ここに置いとくぜ。{w}{c}",
-   "en": "【Kyogo】{r}Well then, I'll leave the bill here.{w}{c}",
-   "tl": "Well then, I'll leave the bill here."
+   "en": "【Kyogo】{r}Well, I'll leave what I owe{r}right here.{w}{c}",
+   "tl": "Well, I'll leave what I owe / right here."
   },
   {
    "id": "SC_S/11/100/4",
@@ -3048,8 +3048,8 @@
   {
    "id": "SC_S/11/106/2",
    "jp": "【京梧】{r}打合わす剣の下に迷いなく、{r}身を捨ててこそ、生きる道あれってな。{w}{c}",
-   "en": "【Kyogo】{r}\"Beneath crossed blades, no doubt;{r}cast yourself aside, and there's{w}{c}【Kyogo】{r}your road to live,\" as they say.{w}{c}",
-   "tl": "\"Beneath crossed blades, no doubt; / cast yourself aside, and there's your road to live,\" as they say."
+   "en": "【Kyogo】{r}\"No doubts beneath crossed blades—{r}cast life aside to live,\" they say.{w}{c}",
+   "tl": "\"No doubts beneath crossed blades— / cast life aside to live,\" they say."
   },
   {
    "id": "SC_S/11/106/3",
@@ -4187,8 +4187,8 @@
   {
    "id": "SC_S/11/144/2",
    "jp": "【美里】{r}限りあれば　吹かねど花は　散るものを{r}心みじかき　春の山風―――。{w}{c}",
-   "en": "【Misato】{r}Though no wind should blow,{r}the blossoms fall in their time—{w}{c}【Misato】{r}why so impatient,{r}O mountain wind of spring?{w}{c}",
-   "tl": "Though no wind should blow, / the blossoms fall in their time— / why so impatient, / O mountain wind of spring?"
+   "en": "【Misato】{r}Blossoms fall in time, wind or no;{r}why so hasty, spring mountain wind?{w}{c}",
+   "tl": "Blossoms fall in time, wind or no; / why so hasty, spring mountain wind?"
   },
   {
    "id": "SC_S/11/144/3",
@@ -4504,8 +4504,8 @@
   {
    "id": "SC_S/11/157/9",
    "jp": "【京梧】{r}おッ、{l}四十雀{(}しじゅうから{)}が飛んでらァな。{r}{l}風流{(}ふうりゅう{)}だねェ。{w}{c}",
-   "en": "【Kyogo】{r}Oh, a little tit just flew by.{r}How charming.{w}{c}",
-   "tl": "Oh, a little tit just flew by. / How charming."
+   "en": "【Kyogo】{r}Oh, there goes a chickadee.{r}Now ain't that poetic.{w}{c}",
+   "tl": "Oh, there goes a chickadee. / Now ain't that poetic."
   },
   {
    "id": "SC_S/11/157/10",

@@ -2,7 +2,7 @@
 
     python -X utf8 tools/review_batches.py run [bNNN ..] [--jobs 4] [--spec claude]   # missing reports only
     python -X utf8 tools/review_batches.py summary                                     # Critical/Important per batch
-    python -X utf8 tools/review_batches.py apply [bNNN ..]   # report ```fixes block -> out.tsv; then merge --overwrite
+    python -X utf8 tools/review_batches.py apply [bNNN ..]   # ```fixes block -> work/tl/rv_bNNN; then merge rv_.. --overwrite
 
 Reports: work/qa/review/bNNN.md (review_agent.py output). Prompt = skill reviewer brief + style reference +
 glossary + the batch's terms + every row as `>> id | speaker | JP` / `EN` in batch order (that order is the context).
@@ -46,16 +46,15 @@ def fixes(text: str) -> dict:
     return out
 
 def apply(b: str) -> int:
-    """Write the report's fixes into work/tl/bNNN.out.tsv; returns rows changed (ids not in the batch are skipped)."""
-    p = TL / f"{b}.out.tsv"
-    lines = p.read_text("utf-8").splitlines()
-    fx, n = fixes((OUT / f"{b}.md").read_text("utf-8")), 0
-    for i, l in enumerate(lines):
-        k, _, v = l.partition("\t")
-        if k in fx and fx[k] != v:
-            lines[i], n = f"{k}\t{fx[k]}", n + 1
-    p.write_text("\n".join(lines) + "\n", "utf-8", newline="\n")
-    return n
+    """Write the report's fixes as batch work/tl/rv_bNNN(.tsv, .out.tsv) holding only the fixed rows, so
+    `batches.py merge rv_bNNN --overwrite` leaves every other row's current script English alone. Returns rows."""
+    fx = fixes((OUT / f"{b}.md").read_text("utf-8"))
+    src = [l for l in (TL / f"{b}.tsv").read_text("utf-8").splitlines() if l.split("\t")[0] in fx]
+    if not src:
+        return 0
+    for suffix, lines in ((".tsv", src), (".out.tsv", [f"{l.split(chr(9))[0]}\t{fx[l.split(chr(9))[0]]}" for l in src])):
+        (TL / f"rv_{b}{suffix}").write_text("".join(x + "\n" for x in lines), "utf-8", newline="\n")
+    return len(src)
 
 def prompt(b: str) -> str:
     terms = ROOT / f"build/terms_{b}.txt"
@@ -111,10 +110,10 @@ def main(argv):
         return print("selftest ok")
     OUT.mkdir(parents=True, exist_ok=True)
     all_b = sorted(p.name.split(".")[0] for p in TL.glob("b*.out.tsv"))
-    if a.cmd == "apply":  # then: batches.py merge <batches> --overwrite
+    if a.cmd == "apply":  # then: batches.py merge rv_<batches> --overwrite
         for b in a.batches or all_b:
-            if (OUT / f"{b}.md").exists():
-                print(f"{b}: {apply(b)} rows")
+            if (OUT / f"{b}.md").exists() and (n := apply(b)):
+                print(f"rv_{b}: {n} rows")
         return
     if a.cmd == "summary":
         for b in all_b:
