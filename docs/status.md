@@ -13,9 +13,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - 式神創成 -> circle opens 式神羅写 (SIKI.MTP, `docs/boxes/siki_record.png`): item.14 name, item.28 lines at 28
     letters with room. Bottom key-help bar (選択 装備 能力 台詞 戻る) and the kana tab row are graphics: check
     they are in the graphics survey. COMP.MFP (comp.*) needs a recorded shikigami: not reached yet.
-  - Still junk in item.misc / item.25 (`J`-prefixed readings `Jゃっこ` in EQUIP/SHOP_OT/COMP: probably a record
-    byte before a reading field, same family of bug as name14) and `er.mオリハルコン`, `　　　.R手甲` (SHOP_OT):
-    check their record layout and extend name14 rather than measuring them.
+  - Still junk in item.misc / item.25: `J`-prefixed readings (`Jゃっこ` EQUIP@B27A = bytes `82D0 814A 82E1..` at
+    B276, びゃっこ with a separate dakuten 814A ゛): 814A/814B are not FONT chars, so the run splits, `ひ` is
+    dropped and the grow-back takes the 4A byte as ASCII "J". Fix in `extract.sites`/`textscan` (treat 814A/814B
+    as text), then re-extract only the affected JSONs (move them aside, `extract.py`, diff like session i: keeps
+    noise marks elsewhere). These readings are furigana (item.30 rule: blank). Also `er.mオリハルコン`
+    (SHOP_OT@30A4: ASCII junk grown onto オリハルコン) and `　　　.R手甲` (@8EC): snap them the same way.
 - **Session 2026-11-28 h (shots `work/qa/m5h/`, play sessions `work/play/{shop,si,kawaraban,shikigami,rj}`):**
   - **OV_DTL unlocked:** the between-episode hub *is* OV_DTL (loaded at 0x800ECBC8; top-loop byte 0x3A8C=1,
     sub 2 = EXE 0x800550E4). Hub struct S = `*(u32 *)0x8010B8B8`: S+0 state byte, S+0x1CC screen (0 menu, 2 shop
