@@ -117,6 +117,11 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 龍泉寺 | Ryusenji Temple | | | |
 | 内藤新宿 | Naito-Shinjuku | | | |
 | 鬼哭村 | Kikoku Village | | | |
+| 那智滝 | Nachi Falls | | Kikoku sacred site, named after Kumano's falls; caption "Nachi Falls" | |
+| 双羅山 | Mount Futara | | Kikoku sacred site (Nikko's 二荒山 / 男体山 -> Mount Futara / Mount Nantai) | |
+| 夜氏之杜 | Yoshi Grove | | Kikoku sacred site (after 吉野森 -> Yoshino Forest, 吉野山 -> Mount Yoshino) | |
+| 鬼岩窟 | Oni Cave | | Kikoku sacred site, said to lead to the Land of the Dead (黄泉) | |
+| 礼拝堂 | chapel | | Mikazuchi's chapel in Kikoku; 大浦の天主堂 -> the Cathedral in Oura | |
 | 新撰組 | Shinsengumi | | 壬生の狼 -> "Wolves of Mibu"; 局中法度 -> the Articles of the Corps; 一番隊 -> First Unit; 局抜け -> desert(ing) the corps; 屯所 -> headquarters | |
 | 芹沢 / 鴨 | Serizawa / Kamo | | Kamo Serizawa, former Shinsengumi leader, ghost on the Sanjo riverbed (SC_S/62); 芹沢はん -> Serizawa-han | |
 | 近藤 / 勇 | Kondo / Isami | | Isami Kondo, Shinsengumi leader | |
@@ -193,6 +198,8 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 方陣 | formation | | | |
 | 宿星 | destiny star | | | |
 | 菩薩眼 | Bodhisattva Eye | | | |
+| 鬼道書 | Kido Book | | plural "Kido Books"; Himiko's two books, 陰 Yin / 陽 Yang (SC_S/151); 反魂 -> resurrection, 厭魅 -> cursing, 練丹 -> alchemy | |
+| 参番隊 | Third Unit | | Kido Clan unit sent along the Koshu Road | |
 | 黄龍 | Golden Dragon | | | |
 | 両 | ryo | | currency | |
 | お杏 | Okyo | | Kyoka's nickname (Misato: お杏さん -> Okyo-san) | |
@@ -651,4 +658,25 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 忍び装束の若者 | Young Man in Ninja Garb |
 | 風祭の声 | Kazamatsuri's Voice |
 | 村人 | Villager |
+| 馬上にいた男 | Man on Horseback |
+| 村人・伍 | Villager 5 |
+| 風祭の腹の虫 | Kazamatsuri's Stomach |
+| 村の女 | Village Woman |
+| 静かな男の声 | Quiet Man's Voice |
+| 十字架を下げた女 | Woman with a Cross |
+| 十字架を下げた男 | Man with a Cross |
+| 香具師の男・壱 | Peddler 1 |
+| 香具師の男・弐 | Peddler 2 |
+| 香具師の男・参 | Peddler 3 |
+| 香具師の男たち | Peddlers |
+| 神主 | Shrine Priest |
+| 町人の女・壱 | Townswoman 1 |
+| 町人の男・参 | Townsman 3 |
+| 町人の女・四 | Townswoman 4 |
+| 町人の男・伍 | Townsman 5 |
+| 人相の悪い武士・壱 | Mean-Looking Samurai 1 |
+| 人相の悪い武士・弐 | Mean-Looking Samurai 2 |
+| 眼光鋭い女 | Sharp-Eyed Woman |
+| 若い僧 | Young Monk |
+| 臥龍館門下生 | Garyukan Disciple |
 

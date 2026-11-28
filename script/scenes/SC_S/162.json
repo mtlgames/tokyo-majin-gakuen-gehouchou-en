@@ -1743,7 +1743,8 @@
   {
    "id": "SC_S/162/55/0",
    "jp": "【九角】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes.{w}{c}",
+   "tl": "Yes."
   },
   {
    "id": "SC_S/162/55/1",
@@ -2010,7 +2011,8 @@
   {
    "id": "SC_S/162/66/0",
    "jp": "【九角】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes.{w}{c}",
+   "tl": "Yes."
   },
   {
    "id": "SC_S/162/66/1",
@@ -2293,8 +2295,9 @@
   {
    "id": "SC_S/162/75/0",
    "jp": "{sbr0}{se026}{sbr3}{se046}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}礼拝堂{focw40}{mi0}{mu42}【御神槌】{r}・・・・・・。{w}{c}",
-   "en": "{sbr0}{se026}{sbr3}{se046}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}礼拝堂{focw40}{mi0}{mu42}【Mikazuchi】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{sbr0}{se026}{sbr3}{se046}{fx}{ef10x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}Chapel{focw40}{mi0}{mu42}【Mikazuchi】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Chapel"
   },
   {
    "id": "SC_S/162/75/1",
@@ -5950,7 +5953,8 @@
   {
    "id": "SC_S/162/190/6",
    "jp": "【九角】{r}うむ。{w}{c}",
-   "en": ""
+   "en": "【Kozunu】{r}Yes.{w}{c}",
+   "tl": "Yes."
   },
   {
    "id": "SC_S/162/190/7",
@@ -6000,8 +6004,9 @@
   {
    "id": "SC_S/162/193/1",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se026}{sbr1}{se33}{sbr2}{se062}{sbr3}{se046}{fx}{ef01x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}礼拝堂{focw40}{mi0}{mu42}【御神槌】{r}・・・・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se026}{sbr1}{se33}{sbr2}{se062}{sbr3}{se046}{fx}{ef01x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}礼拝堂{focw40}{mi0}{mu42}【Mikazuchi】{r}......{w}{c}",
-   "tl": "......"
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr0}{se026}{sbr1}{se33}{sbr2}{se062}{sbr3}{se046}{fx}{ef01x+000y+000w+000h+000s3bi5}{bg4373}{w30}{fi}Chapel{focw40}{mi0}{mu42}【Mikazuchi】{r}......{w}{c}",
+   "tl": "......",
+   "tl_cap": "Chapel"
   },
   {
    "id": "SC_S/162/193/2",
@@ -6622,7 +6627,8 @@
   {
    "id": "SC_S/162/204/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}そうかい・・・。{w}{c}",
-   "en": ""
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}I see...{w}{c}",
+   "tl": "I see..."
   },
   {
    "id": "SC_S/162/204/1",
