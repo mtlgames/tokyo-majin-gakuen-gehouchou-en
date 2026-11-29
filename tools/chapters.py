@@ -16,9 +16,9 @@ MAX = 160_000  # bytes per file (~50k tokens): a scene bigger than this stays wh
 
 
 def plain(s: str) -> str:
-    s = re.sub(r"\{\(\}.*?\{\)\}", "", s)  # furigana reading
+    s = re.sub(r"\{\(\}(.*?)\{\)\}", r"(\1)", s)  # furigana reading: the reviewer needs ruby like 毒(サマエル)
     s = re.sub(r"\{r\}", " / ", s)
-    return re.sub(r"\{[^}]*\}", "", s).strip(" /")
+    return re.sub(r"\{(?!p[a-z]?\d*\})[^}]*\}", "", s).strip(" /")  # keep name codes {pn} {pm} {pr01}..
 
 
 def split(s: str):
@@ -54,7 +54,7 @@ def main():
     print(f"{len(chapters)} chapters, {n} files")
 
 
-assert plain("【A】{r}紅{(}あか{)}く{w}{c}") == "【A】 / 紅く" and split("【A】 / x") == ("A", "x")
+assert plain("【A】{r}紅{(}あか{)}く{pr01}{w}{c}") == "【A】 / 紅(あか)く{pr01}" and split("【A】 / x") == ("A", "x")
 
 if __name__ == "__main__":
     main()

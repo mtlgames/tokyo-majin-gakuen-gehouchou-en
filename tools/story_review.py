@@ -4,7 +4,8 @@
     python -X utf8 tools/story_review.py run [CHAPTER ..] [--jobs 4] [--spec claude]  # chapters with no current verdict
     python -X utf8 tools/story_review.py apply [CHAPTER ..]  # ```fixes -> work/tl/rv_<chapter>; then batches.py merge --overwrite
         # rows that are copies of a shared line -> work/tl/rv_<chapter>_ctx: batches.py merge --overwrite --single
-    python -X utf8 tools/story_review.py polish              # Minors of every batch + story report -> docs/polish.md (new ids)
+    python -X utf8 tools/story_review.py merge CHAPTER ..    # apply + merge both, dropping rows the check rejects
+    python -X utf8 tools/story_review.py polish            # Minors of every batch + story report -> docs/polish.md (new ids)
 
 Reports: work/qa/story/reports/<chapter>.md. `run` writes the verdict from each report's Assessment into
 work/qa/story/verdicts/<chapter>-<time>.tsv: `ok`/`issue`; an `ok` on a chapter that had a verdict before = `fixed`.
@@ -34,7 +35,8 @@ def prompt(ch: str) -> str:
         "working directory (in parts: offset/limit). The chapter is inlined below, one episode's scene files in file "
         "order; side events (files I*/Y*) and route branches can sit next to each other, so a jump between scenes "
         "is not a continuity break by itself. ` / ` in EN is a line break the translator chose; keep that style and "
-        "each row's length about the same as now (boxes are fixed width).",
+        "each row's length about the same as now (boxes are fixed width). {pn} {pm} {pa} {prNN} are the hero's name "
+        "forms the game fills in (keep each one the JP row has, in both JP and EN); 字(よみ) is a ruby reading.",
         FIX_RULE,
         "# docs/style-reference.md\n" + (ROOT / "docs/style-reference.md").read_text("utf-8"),
         f"# Chapter {ch}\n" + (CH / f"{ch}.txt").read_text("utf-8"),
@@ -81,10 +83,39 @@ def apply(ch: str) -> int:
     # ids that are no batch row are copies of a shared line: rv_<ch>_ctx, merged with --single
     ctx = [k for k in fx if k not in src]
     for name, rows in ((f"rv_{ch}", list(src)), (f"rv_{ch}_ctx", ctx)):
+        for suf in ("" if rows else ".tsv", "" if rows else ".out.tsv"):  # no stale batch from an older report
+            if suf:
+                (TL / f"{name}{suf}").unlink(missing_ok=True)
         if rows:
             (TL / f"{name}.tsv").write_text("".join((src.get(k, k)) + "\n" for k in rows), "utf-8", newline="\n")
             (TL / f"{name}.out.tsv").write_text("".join(f"{k}\t{fx[k]}\n" for k in rows), "utf-8", newline="\n")
     return len(fx)
+
+
+def merge(ch: str) -> str:
+    """apply, then merge rv_<ch> (--overwrite) and rv_<ch>_ctx (--single), dropping rows batches.py check rejects
+    (over a field's bytes, off-glossary, control codes) so the rest still lands."""
+    apply(ch)
+    done = []
+    for name, extra in ((f"rv_{ch}", []), (f"rv_{ch}_ctx", ["--single"])):
+        if not (TL / f"{name}.tsv").exists():
+            continue
+        bt = [sys.executable, "-X", "utf8", str(ROOT / "tools/batches.py")]
+        out = subprocess.run(bt + ["check", name], capture_output=True, text=True, encoding="utf-8", cwd=ROOT).stdout
+        bad = set(re.findall(r"^\s+(\S+?): ", out, re.M))
+        from batches import index  # noqa: E402  (units that exist; a fix to a non-unit id is dropped)
+        known = set(index()[0])
+        for suf in (".tsv", ".out.tsv"):
+            p = TL / f"{name}{suf}"
+            keep = [l for l in p.read_text("utf-8").splitlines() if l.split("\t")[0] not in bad
+                    and l.split("\t")[0] in known]
+            p.write_text("".join(x + "\n" for x in keep), "utf-8", newline="\n")
+        if keep:
+            r = subprocess.run(bt + ["merge", name, "--overwrite"] + extra, capture_output=True, text=True,
+                               encoding="utf-8", cwd=ROOT)
+            done.append(f"{name} {'ok' if r.returncode == 0 else 'FAIL ' + r.stdout[-200:]} {len(keep)} rows"
+                        + (f", dropped {sorted(bad)}" if bad else ""))
+    return "; ".join(done) or f"{ch}: no fixes"
 
 
 def minors(text: str) -> list:
@@ -111,7 +142,7 @@ def polish():
 
 def main(argv):
     ap = argparse.ArgumentParser()
-    ap.add_argument("cmd", choices=["run", "apply", "polish", "selftest"])
+    ap.add_argument("cmd", choices=["run", "apply", "merge", "polish", "selftest"])
     ap.add_argument("chapters", nargs="*")
     ap.add_argument("--jobs", type=int, default=4)
     ap.add_argument("--spec", default="claude")
@@ -128,6 +159,10 @@ def main(argv):
         for ch in a.chapters or sorted(p.stem for p in REP.glob("*.md")):
             if (n := apply(ch)):
                 print(f"rv_{ch}: {n} rows")
+        return
+    if a.cmd == "merge":
+        for ch in a.chapters:
+            print(merge(ch), flush=True)
         return
     with ThreadPoolExecutor(a.jobs) as ex:
         for line in ex.map(lambda c: run_one(c, a.spec), a.chapters or todo()):
