@@ -38,6 +38,8 @@ def slots():
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
     for addr, _, _ in insert.CODE_PATCHES:  # the turn-counter code words
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
+    for addr, _, _ in insert.CELL_X:  # hub label cell x immediates
+        out.setdefault(insert.OV_DTL, []).append((insert.ov_off(addr), insert.ov_off(addr) + 2))
     for e, _, new, patches in insert.moves(insert.load_docs("data/*.json")):  # MOVED labels: new slot + repointed refs
         out.setdefault(insert.EXE, []).append((insert.exe_off(new), insert.exe_off(new) + insert.MOVED[e["id"]]))
         for rel, off, _ in patches:

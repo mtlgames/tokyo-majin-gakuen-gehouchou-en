@@ -205,14 +205,19 @@ a term across rows)
 - Discs: 陰之章 Yin Chapter, 邪之章 Evil Chapter. Save cards: 無題 Untitled, 不可 Unusable.
 - Turn banners: 味方行動 Ally Turn, 敵行動 Enemy Turn, 勝負 Fight!. Battle cards: 勝利条件 Victory Condition; places as
   `gfx/cards.tsv` (e.g. 小塚原刑場 Kozukappara Grounds, 鈴ヶ森刑場 Suzugamori Grounds, 龍泉寺地下 Ryusenji Temple Basement).
-- Hub buttons: 寄り道設定 Side Trip Settings, 編成読込 Load Formation, 戦場確認 Check Battlefield, あらすじ Story So Far,
-  分岐選択 Choose Branch, 記録辞書 Record Book, 次の話へ Next Episode, 戦闘開始 Start Battle, 予定入力 Set Schedule;
+- Hub buttons (the menus draw single-word cells: insert.CELL_X): 予定入力 Set Schedule, 寄り道 Side Trip, 記録 Save,
+  読込 Load, 設定 Settings, 次の話へ Next Episode, 編成 Formation, 戦闘開始 Start Battle; unused rows 戦場確認 Check
+  Battlefield, あらすじ Story So Far, 分岐選択 Choose Branch, 辞書 Book;
   剣戟之間 Hall of Clashing Swords, 闘将!! 拉麺洞 Fight!! Ramen Den.
 - Help labels (EFCEAT): 式神弱点 Shikigami Weakness, 五行属性 Five Phases, 技型 Skill Form, 効果力 Effect Power,
   状態不能 Disabled, 支援回復 Support/Heal, 方向キー D-Pad; emotion orbs 愛 悩 喜 友 同 悲 冷 怒 LOVE WORRY JOY PAL PITY
   SAD COLD ANGER.
 
 ## Items / skills / terms
+Preferred renderings, not bound by `check` (short choice options shorten them, e.g. "the puppets"): 霊場 holy
+ground, 言霊 kotodama (word-power), 村正 Muramasa, 八門遁甲 the Eight Gates, 神隠し spiriting away, からくり人形
+clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy, 短冊 tanzaku, 小柄 kozuka.
+
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 鬼道衆 | Kido Clan | | | |

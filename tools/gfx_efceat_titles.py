@@ -59,8 +59,9 @@ def make(k, spec):
     a = np.array(orig)
     ys, xs = np.where(a[..., 3] > 0)
     wide = xs.max() > 200  # 172 / 176: the number sits far right as its own piece
-    H = max(int(ys.max()) + 1, 87)
-    box_w = 122 if wide else 142
+    H = max(int(ys.max()) + 1, 87) if wide else orig.size[1]  # narrow cards: words stack down the title strip
+    # the 144-wide cards are 3 sprite strips (title x<80, reading, number) that animate apart: all ink in x<80
+    box_w = 122 if wide else 78
     x0 = 4 if wide else 1
     clear = (0, 0, 256, H) if wide else (0, 0, max(144, int(xs.max()) + 1), H)
     img = Image.new("L", orig.size, 0)
@@ -72,10 +73,16 @@ def make(k, spec):
     d.text((x0, 1), hs, font=hf, fill=215)
     y = 1 + int(hf.size * 1.3)
     ph = 15 if part else 0
-    f, size, lines = fit(EN[jp], cin, box_w, H - y - ph - 2, 40, gap=1.15, floor=10)
+    # a long word in the narrow strip: draw it wider, then squeeze to the strip (down to 55%) rather than go tiny
+    title = EN[jp] if wide else {"菩薩眼": "Bodhi- sattva Eye"}.get(jp, EN[jp])  # hyphenated for the strip
+    sx = 1.0 if wide else min(1.0, max(0.55, fit(title, cin, box_w, H - y - ph - 2, 40, gap=1.15, floor=6)[1] / 24))
+    f, size, lines = fit(title, cin, int(box_w / sx), H - y - ph - 2, 40, gap=1.15, floor=10)
+    lay = Image.new("L", (int(box_w / sx) + 4, H), 0)
     for t in lines:
-        d.text((x0, y), t, font=f, fill=255)
+        ImageDraw.Draw(lay).text((0, y), t, font=f, fill=255)
         y += int(size * 1.15)
+    sq = lay.resize((round(lay.width * sx), H), Image.LANCZOS)
+    img.paste(sq, (x0, 0), sq)  # the title sits below the header: the mask keeps the header pixels
     if part:
         pf = sans(16)
         d.text((x0, y), f"Part {part}", font=pf, fill=230)

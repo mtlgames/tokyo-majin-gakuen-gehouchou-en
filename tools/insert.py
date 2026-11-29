@@ -195,6 +195,25 @@ CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0
                 (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
                 (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034)]
 EXE = "SLPS_033.30"
+# Hub / pre-battle menu labels: OV_DTL calls 0x800ED394(prim, col, row, x, y) draw single 25x25 cells of the label
+# sheet (DETAILS 6 / HENSEI 8) at a 30 px pitch, which split English words. Each call's `addiu a3, zero, x` moves
+# to a 25 px pitch, the word centred where it was (docs/re/graphics.md, hub menu). (address, original x, new x)
+OV_DTL = "DATY/OV/OV_DTL.BIN"
+CELL_X = [(0x800ED788, 210, 212), (0x800ED7AC, 240, 237), (0x800ED7C4, 210, 212), (0x800ED7E0, 240, 237),
+          (0x800ED7F8, 210, 212), (0x800ED814, 240, 237), (0x800ED82C, 180, 187), (0x800ED848, 210, 212),
+          (0x800ED860, 240, 237), (0x800ED878, 270, 262), (0x800EDE10, 180, 187), (0x800EDE2C, 210, 212),
+          (0x800EDE44, 240, 237), (0x800EDE5C, 270, 262), (0x800EDE74, 190, 195), (0x800EDE90, 220, 220),
+          (0x800EDEA8, 250, 245), (0x800EDEC0, 210, 212), (0x800EDEDC, 240, 237), (0x800EDEF4, 210, 212),
+          (0x800EDF10, 240, 237), (0x800EDF28, 210, 212), (0x800EDF44, 240, 237), (0x800EDF5C, 180, 187),
+          (0x800EDF78, 210, 212), (0x800EDF90, 240, 237), (0x800EDFA8, 270, 262), (0x800EE6F0, 210, 212),
+          (0x800EE714, 240, 237), (0x800EE72C, 180, 187), (0x800EE748, 210, 212), (0x800EE760, 240, 237),
+          (0x800EE778, 270, 262)]
+
+
+def ov_off(addr):
+    return addr - 0x800ECBC8  # overlay load address (extract.OVERLAY_BASE)
+
+
 # One-cell code labels whose English needs more than the 2 JP bytes (技 -> Arts): written into free EXE space and
 # every reference repointed (.word, or lui + addiu whose lui serves only that addiu). Only labels passed by pointer
 # to a draw call (0x8003557C / 0x80035F30); inline 3-byte copies (禁 奇 偶) can't move. Entry id -> byte budget.
@@ -518,6 +537,11 @@ def main(argv=None):
             o = exe_off(addr)
             assert f[o:o + 4] == old.to_bytes(4, "little"), f"EXE {addr:08X}: not the original code"
             f[o:o + 4] = new.to_bytes(4, "little")
+        f = blob(OV_DTL)
+        for addr, old, new in CELL_X:
+            o = ov_off(addr)
+            assert f[o:o + 4] == (0x24070000 | old).to_bytes(4, "little"), f"{OV_DTL} {addr:08X}: not addiu a3,{old}"
+            f[o:o + 2] = new.to_bytes(2, "little")
     for rel, new in grown.items():  # after the in-place writes: a grown entry shifts the entries after it
         if rel in GROWN_MSCD:
             f = bytes(blob(rel))

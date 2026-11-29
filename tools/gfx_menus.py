@@ -237,18 +237,28 @@ def card(k):
 for _k in range(9):
     SPECS[("DATY/FIVE_BG/OPENING.MFP", _k)] = (CARD_EN[_k], "0,0,96,192", CARD_JP[_k], card(_k))
 
-MENU_EN = ["Side Trip Settings", "Load Formation", "Check Battlefield", "Story So Far", "Choose Branch",
-           "Record Book", "Next Episode", "Start Battle", "Set Schedule"]
+MENU_EN = ["Side Trip / Settings", "Formation / Load", "Check Battlefield", "Story So Far", "Choose Branch",
+           "Save / Book", "Next Episode", "Start Battle", "Set Schedule"]
 MENU_JP = ["寄り道設定", "編成読込", "戦場確認", "あらすじ", "分岐選択", "記録辞書", "次の話へ", "戦闘開始", "予定入力"]
 MENU_Y = [(4, 21), (29, 46), (54, 71), (80, 95), (104, 121), (130, 147), (155, 171), (180, 197), (205, 221)]
 MENU_RECTS = ";".join(f"0,{a - 2},126,{b - a + 6}" for a, b in MENU_Y)
 
 
+# The hub / pre-battle menus draw single 25x25 cells of this sheet (insert.CELL_X), so a word must lie in the cells
+# its kanji held: row -> [(first cell, cells, word)]. 寄り道|設定, 編成|読込, 記録|辞書 are separate buttons.
+MENU_CELLS = {0: [(0, 3, "Side Trip"), (3, 2, "Settings")], 1: [(0, 2, "Formation"), (2, 2, "Load")],
+              5: [(0, 2, "Save"), (2, 2, "Book")], 6: [(0, 4, "Next Episode")], 7: [(0, 4, "Start Battle")],
+              8: [(0, 4, "Set Schedule")]}
+
+
 def menu_sheet(img):
-    for (a, b), t in zip(MENU_Y, MENU_EN):
+    kw = dict(fill=(240, 248, 232, 255), stroke=1, sfill=(32, 32, 40, 255), shadow=(1, 1, (16, 16, 8, 255)))
+    for r, ((a, b), t) in enumerate(zip(MENU_Y, MENU_EN)):
         img = erase(img, (0, a - 2, 126, b - a + 6), "clear")
-        put(img, t, (2, a - 1, 122, 20), PB, 17, align="l", fill=(240, 248, 232, 255), stroke=1,
-            sfill=(32, 32, 40, 255), shadow=(1, 1, (16, 16, 8, 255)), minx=0.8)
+        if r not in MENU_CELLS:  # rows no menu draws cell by cell
+            put(img, t, (2, a - 1, 122, 20), PB, 17, align="l", minx=0.8, **kw)
+        for c, n, word in MENU_CELLS.get(r, []):
+            put(img, word, (25 * c + 1, a - 1, 25 * n - 2, 20), PB, 17, minx=0.6, min_size=13, **kw)
     return img
 
 
