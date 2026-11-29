@@ -27,8 +27,18 @@ rendered, Japanese from the old subset or FONT1/FONT2). Ruby readings are not co
 sectors (white blocks, then a hang). insert.py rewrites them. Other sector-aligned MFPs have no such copy
 (searched every file); BGCRS/BGPIC/BGSCR/CHR headers are also in ADVSYS (entries 2/4/3/1) if those ever change.
 
-**Limits (guesses: the largest originals; real buffers unmeasured):** script block 0x2CBB4 (SC_S 71), glyph subset
-1,447 glyphs (SC_S 333), whole scene 0x45CA6. insert.py asserts them. Measure before the translation grows past.
+**Limits (measured, session ax):** OV_ADV `0x800EEA44` mallocs the whole scene (`0x8001470C(size, tag 3)`) and reads
+it into that block; script, glyph subset etc. are used in place (pointers at ctx+0x8C..0xA0), so there is no separate
+script or subset buffer: SC_S 333 with 1628 glyphs (original max 1447) draws correctly (`work/qa/p7/s333`). The cap
+is the heap: SC_S 71 (largest, 0x45CA6) leaves 0x656EC free, unchanged over 35k frames of play, and BG loads use
+0x1B000 of that free tail as scratch. insert.py caps a scene at 0x60000.
+
+## Heap (`tools/heap.py RAM.bin` walks it)
+
+EXE heap from `*(0x800118F0)` to `0x801FA620` (init 0x80014B98), first-fit block list, sentinel node `0x800E3E40`;
+node +0 next, +4 prev, +8 = bit31 used | tag<<24 | size; data at +0xC. ADV blocks in scene order: fixed tag 4/5
+blocks, the scene (tag 3) at 0x8010AF04, then tag-13 / tag-5 / tag-0 / tag-8 blocks that follow it (so their
+addresses move with the scene size), then one free tail.
 
 ## Data strings and glyph packs (verified in-game 2026-11-28, `work/qa/m5/{hub3,sched,b000,save_menu,config}`)
 

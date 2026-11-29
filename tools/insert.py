@@ -25,10 +25,11 @@ from extract import CMD_TOKEN, TBL, script_encode  # noqa: E402
 
 REPO = os.path.join(HERE, "..")
 TREE = os.path.join(REPO, "work", "disc1", "tree")
-# guess: largest originals (script SC_S 71, subset SC_S 333, whole scene). Real RAM buffers unmeasured (docs/re/font.md).
-SUBSET_MAX = 1447
-SCRIPT_MAX = 0x2CBB4
-SCENE_MAX = 0x45CA6
+# Scene: one heap block, script and glyph subset used in place (SC_S 333 drew fine with 1628 > 1447 original glyphs);
+# SC_S 71 leaves 0x656EC heap free and BG loads need 0x1B000 scratch: +0x1A35A over the largest original
+# (docs/re/font.md §Heap). SUBSET_MAX is a sanity cap only.
+SUBSET_MAX = 4096
+SCENE_MAX = 0x60000
 FILLER = "The quick brown fox jumps over the lazy dog. "
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
 # glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
@@ -279,7 +280,6 @@ def main(argv=None):
                 seg_bytes.append(b + b"\0" * ((-len(b)) % 4 if pad is None else pad))
             script = script_encode(seg_bytes, d.get("table"))
             assert len(glyphs) <= SUBSET_MAX, f"{bank} {sid}: {len(glyphs)} glyphs > {SUBSET_MAX}"
-            assert len(script) <= SCRIPT_MAX, f"{bank} {sid}: script {len(script):#x} > {SCRIPT_MAX:#x}"
             new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs), **({4: sub4} if forms_en else {})})
             assert len(new[k]) <= SCENE_MAX, f"{bank} {sid}: scene {len(new[k]):#x} > {SCENE_MAX:#x}"
         if new:
@@ -314,10 +314,13 @@ def main(argv=None):
                 f[index[c]:index[c] + 64] = g
     if strings:
         changed = {id(e) for _, e, _ in strings}
-        stays_jp = [e["jp"] for d in data_docs for e in d["entries"] if id(e) not in changed]
+        from groups import DEAD_FILES, KEY_FILES, picker  # lazy: groups imports insert
+        # dead files and keys are never drawn; the name picker draws from its own font (D10, D14)
+        stays_jp = [e["jp"] for d in data_docs if not set(d["files"]) <= DEAD_FILES | KEY_FILES
+                    for e in d["entries"] if id(e) not in changed and e["kind"] != "noise" and not picker(e["id"])]
         stays_jp += [t for t, english in pages.values() if not english]
         stays_jp += [t for o, t in forms.items() if o not in forms_en]
-        fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used)
+        fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used, full)
         open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
 
     for rel, b in sorted(blobs.items()):
@@ -330,7 +333,7 @@ def main(argv=None):
     return written
 
 
-def fpks(blob, enc, drawn_by, keep, freq):
+def fpks(blob, enc, drawn_by, keep, freq, full):
     """Table glyph packs (every standalone FPK but the full fonts): a pack that holds every glyph a changed string
     drew gets the glyphs its new text draws. Each new glyph takes the slot of a kanji no Japanese text left in
     the build draws (`keep`), rarest in the script first (`freq`), so the pack keeps its size: a grown battle
@@ -347,7 +350,7 @@ def fpks(blob, enc, drawn_by, keep, freq):
         for c in evict[:len(add - old.keys())]:
             del glyphs[c]
         for c in add:  # a digraph code wins over the pack's kanji there (pool skips kana-less fields: 坤 in SK_FONT)
-            glyphs[c] = enc.glyph[c] if c in enc.glyph else old[c]
+            glyphs[c] = enc.glyph.get(c) or old.get(c) or full[c]  # full: a symbol (【) the English adds
         print(f"  {name}: {len(old)} -> {len(glyphs)} glyphs ({min(len(evict), len(add - old.keys()))} evicted)")
         return font.fpk_build(glyphs)
 
