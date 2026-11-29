@@ -1,0 +1,36 @@
+-- Text coverage probe for ADV scenes: logs "TEXT <hex>" once per scenario segment the VM starts. OV_ADV
+-- 0x800F9ED8(a0 = segment) returns table + u16[seg] * 4 (table = ctx+0x90, ctx = *(u32 *)0x80103B04) and both
+-- callers store it at ctx+0xbc (docs/re/debug.md). Polled each frame (no --debugger: an exec hook forces the slow
+-- interpreter); a pointer that matches a segment start of the table is logged. Bank and scene id come from
+-- G = *(u32 *)0x800E3BE0 (+0x10c, +0x10e). Key = bank << 24 | scene << 12 | segment (tools/cover.py writes the
+-- matching work/qa/cover/strings.tsv). Other overlays load at the same base: check OV_ADV's code words first.
+-- STOP=1: end the run once the game has been out of ADV (mode 2) for 600 frames after the first segment.
+local seen, last, out, any = {}, -1, 0, false
+local function u16(m, a) a = a & 0x1fffff; return m[a] + m[a + 1] * 256 end
+local function u32(m, a) return u16(m, a) + u16(m, a + 2) * 65536 end
+L.on_frame(function(n)
+  local m = PCSX.getMemPtr()
+  local g = u32(m, 0x800E3BE0)
+  if g < 0x80000000 or g >= 0x80200000 then return end
+  if u32(m, 0x800F9ED8) == 0x3C028010 and u32(m, 0x800F9EDC) == 0x8C423B04 then
+    local ctx = u32(m, 0x80103B04)
+    if ctx >= 0x80000000 and ctx < 0x80200000 then
+      -- the read pointer stops just past the segment's `_`, which is the next segment's start when `_` ends a
+      -- 4-byte word: so a pointer alone can't tell; the flow VM passes ctx+0xa6 as the segment (0 at scene start)
+      local p, t, seg = u32(m, ctx + 0xbc), u32(m, ctx + 0x90), u16(m, ctx + 0xa6)
+      local now = p * 4096 + seg
+      if now ~= last and t >= 0x80000000 and t < 0x80200000 and seg < u16(m, t) * 2 then
+        last = now
+        if t + u16(m, t + 2 * seg) * 4 ~= p then seg = nil end
+        if seg then
+          local key = (m[(g & 0x1fffff) + 0x10c] << 24) | (u16(m, g + 0x10e) << 12) | (seg & 0xfff)
+          if not seen[key] then seen[key] = true; any = true; L.log(string.format("TEXT %X", key)) end
+        end
+      end
+    end
+  end
+  if STOP and any then
+    if u16(m, g + 0x100) == 2 then out = 0 else out = out + 1 end
+    if out >= 600 then L.log("cover: left ADV at frame " .. n); L.finish(0) end
+  end
+end)
