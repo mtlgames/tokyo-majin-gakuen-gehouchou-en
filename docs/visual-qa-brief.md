@@ -26,7 +26,11 @@ Standing non-bugs, `ok`:
 - short forms in fixed-cell fields (unit-name labels cut at 4 or 6 letters, talk-map name plates cut at 6, `Kanj`,
   province names clipped with a period like `Iwashi.`): decisions D22 / D23;
 - the shop-list `装備` / `道具` 4-byte tags (D16) and the 式神羅写 header (D19);
-- newspaper pages (瓦版) not yet English: tracked separately (graphics group `news`).
+- newspaper pages (瓦版) not yet English: tracked separately (graphics group `news`);
+- the hero's name 緋勇 龍斗 and a 0月 0日 date in menus: the warp's save card was made in Japanese (player data);
+- `Shiki Rasha` in 14-letter item-name fields (glossary short form); Japanese text baked into FMV videos;
+- the formation / schedule button help in tiny caps (OFF INFO EQP GO VIEW START BACK ...: D27);
+- the schedule activity tabs (L2/R2 panel) as 2x2-letter words (Rest, Spar, Lore, Roam ...: D23).
 
 ## Verdicts
 Your final message is only the verdict file, one line per id in the chunk, nothing else:
