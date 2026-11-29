@@ -2,11 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 6. Translate in progress (session av: b269-b475 merged except b400, b402-b407; SC_S, SC_Y, SC_I and data groups done; 104.9k / 109.9k units).
-  Progress: `python -X utf8 tools/batches.py progress` (left: efcadv.mscd, part of efcslg.mscd, name.4, all held).
-- **Next (session aw):** Phase 6 done-when: review pass (`review_agent.py`, claude; owed b003-b171 + data groups,
-  D20), terminology cleanup (行動力 AP vs "action power", 崩し break/stagger, 昏倒 faint vs Stun, 生命力 HP; add
-  stat terms to glossary), story pass. Then Phase 7.
+- **Phase:** 7. Insert, fit, check (Phase 6 done in session aw: all scene text translated, 105.0k / 109.9k units;
+  left = held efcadv.mscd, part of efcslg.mscd, name.4 = Phase 7 field work below).
+  Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`
+  (only the held b400, b402-b407 may show).
+- **Session aw (Phase 6 close):** batch review (`tools/review_batches.py`, claude) on all 475 batches: 15 Critical
+  / 927 Important, fixes merged as rv_bNNN (rows the check rejects dropped: overlong data reading lines,
+  off-glossary). Story pass (`tools/story_review.py run|merge`, 91 chapter files of `tools/chapters.py`) in 9
+  rounds: `qa_gate.py check work/qa/story/manifest.tsv work/qa/story/verdicts` exits 0 (91/91 ok or fixed,
+  commit of session aw end). Lines changed later cost their chapter its verdict: re-run `chapters.py`, `qa_gate.py
+  init ...`, `story_review.py run`, `merge`. Found + fixed: b087 (162 SC_S/81 rows) was never merged (check failed: 家茂様 -sama, Ryusenji
+  Temple); 3 dialogue bodies carried a doubled caption + plate (SC_S/141/3/2, 142/63/0, 212/150/7; new lint);
+  4 story fixes had pasted renderer 【Name】 tags (removed; story_review strips them now). New: `merge --single`
+  (context fix to one copy of a shared line), `docs/glossary-waivers.tsv` (ruby-gag rows: 風祭(ぼうや) "little
+  boy", 百鬼(ぬァきりィ), 御厨(はっちょうぼり)). Reviewer Minors: docs/polish.md (5065 unticked lines from batch
+  + story reports; Phase 9 needs each fixed or `waived: reason`; batch-review Minors may be stale after the story
+  fixes). Batch-review fixes were not re-reviewed per batch; the story pass covers scenes, data rows rely on check. Held b407 has review fixes in work/tl/rv_b407 (apply when b407 merges).
+- **Next (Phase 7):** the held field work below (b400, b402-b407, D4 short forms), then build green: width/overflow
+  lint, control codes, `romdiff.py` allowed ranges.
   - **b402-b407 (EFCADV staff roll / episode cast credits, EFCSLG 方陣技 cut-in 【name】 titles) translated, held
     back, not merged:** in-place MSCD (<= own JP bytes, boxes.tsv efcadv/efcslg) and romanized names are longer
     than kanji (274 rows over, e.g. 'Shuho Imai' 10b in 8b). `work/tl/b402-b407.out.tsv` hold the English. Phase 7

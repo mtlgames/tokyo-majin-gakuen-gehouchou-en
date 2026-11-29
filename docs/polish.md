@@ -1,0 +1,5068 @@
+# Polish pass
+
+Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The release script refuses to run while any line is unticked.
+- [ ] b001: `SC_S/11/38/0` - 遠慮しないで - "don't hold back" sounds odd for offering medicine. - "Please, don't be shy." (44/1 already says this) or "Go on, take it."
+- [ ] b001: `SC_S/11/47/2` - 大丈夫なようだな - "ya'll" reads as "y'all". - "Still, lookin' at ya, seems you'll be just fine."
+- [ ] b001: `SC_S/11/21/0` - これでも、医術の心得はあります - The "I may not look it" nuance of これでも is dropped. - "Don't worry. / I may not look it, but I know medicine."
+- [ ] b001: `SC_S/11/0/34` - 貴様ら、いったい・・・ - "in blazes" is slightly colloquial for the lord's formal voice. - "What manner of men are you...?"
+- [ ] b001: `SC_S/11/30/2`, `SC_S/11/35/*` - The speaker tag reads "Misato" before her name is given (34/0). This is a tooling/label issue, not the translation. Check the in-game nameplate.
+- [ ] b002: `SC_S/11/98/25` - 全ては御屋形様の――― = "It's all for the Master's—" - "on our Master's—" reads oddly when cut off. - "It's all for our Master's—"
+- [ ] b002: `SC_S/11/98/22` - 何だと？ is an angry "What?!" - "What did you say?" repeats 98/13 and loses the heat. - "What was that?!"
+- [ ] b002: `SC_S/11/98/3` - そっただ、おっかねえ事ッ - the rustic voice turns neutral here. - "You're gonna fight oni?! / Wh-Why, that's awful scary!"
+- [ ] b002: `SC_S/11/94/0` - 案外、臆病なんだなァ - 案外 ("didn't expect it") is dropped. - "Ha ha ha. / Didn't figure ya for a scaredy-cat."
+- [ ] b002: `SC_S/11/88/5` - お前も食えよ - "You eat too." is flat for Kyogo. - "Go on, dig in. / It's on me."
+- [ ] b002: `SC_S/11/98/41` - お客さ～ん。 - a whining stretch; the style rules allow repeating a letter. - "Misterrr..."
+- [ ] b002: `SC_S/11/98/17` - 行き過ぎだッ = "you overshot". "Too far!!" also reads as "you've gone too far", which is acceptable as a pun. - optional: "You overshot!!"
+- [ ] b003: **100/4** - "let's meet up, pal" sounds stiff for 会おうぜ. Suggested: "If fate brings us together again, / I'll see ya then."
+- [ ] b003: **101/13** - "die by the sword—." The em dash followed by a period looks odd. Drop the period.
+- [ ] b003: **111/4** - "an acquaintance's row house" is awkward. Suggested: "an acquaintance of mine's row house" or "a row house a friend of mine runs".
+- [ ] b003: **122/2** - よォ、覚えてたかい is a cocky question. Suggested: "Yo, so ya remember me?"
+- [ ] b003: **133/23** - "Upsy-daisy" is a bit cutesy for っしょっと. Suggested: "—Hup."
+- [ ] b003: **144/7** - あなたたちは・・・ is recognition. Suggested: "It's you..."
+- [ ] b003: **145/1** - A statement ending in a question mark reads oddly. Suggested: "Move, and you know what happens / to this woman, don't you?"
+- [ ] b004: **SC_S/11/157/13** and **SC_S/11/159/6**: These are the only rows written as one long line with no ` / ` break. 157/13 is 83 characters against a 36x2 box. If the check tool's width pass doesn't wrap them, they overflow. Suggested EN for 157/13: "I knew you lot had your eyes on that / girl since you walked into the shop."
+- [ ] b004: **SC_S/11/157/3**: The first line is 39 characters against a width of 36. If width is counted in characters rather than pixels, move "the" down: "Pullin' somethin' that dangerous in / the middle of the road ain't smart."
+- [ ] b004: **SC_S/11/157/8**: In 桜だと？ the だと signals disbelief, and plain "Cherry blossoms?" loses it. Suggested EN: "Cherry blossoms, you say?"
+- [ ] b004: **SC_S/11/159/6**: 誑かした means deceived or hoodwinked. "Sweet-talked" works as a play on the yam joke, so this is optional. The Satsuma-yam joke on Saigo itself comes through well.
+- [ ] b005: `SC_S/12/0/1` - 相手を見て喧嘩を売んだな - "Look at who your opponent is" lost its object. "take a good look" is vague. - `From now on, size up who you're / pickin' a fight with.`
+- [ ] b005: `SC_S/12/20/7` - 勝《・》て《・》ん - The emphasis dots are dropped. 0/8 already marks emphasis. - `I'll tell you now: you two / can't. Beat. Me.`
+- [ ] b005: `SC_S/12/20/21`, `20/22` - 斃す means strike down or kill, and 22/1 ("names of the dying") builds on it. "defeat" and "beat" soften the stakes. - `Before I cut you down, may I / at least ask your names?` / `Kyogo Horaiji— / The name of the guy who's gonna cut you down.`
+- [ ] b005: `SC_S/12/20/15` - この棒 - 20/10 says "spear" and this row says "staff". "pole" fits both. - `...have to come within this pole's reach.`
+- [ ] b005: `SC_S/12/22/0` - それもよかろう (the player won't give a name) - "That's fine too" is flat. - `Suit yourself.`
+- [ ] b005: `SC_S/12/10/38` - 俺も救われる - "I'll be saved as well" is stiff. - `If it puts you in better spirits, / it'll ease my conscience too.`
+- [ ] b005: `SC_S/12/0/27-28` - "interesting talk" and then "all the excitement" says the same thing twice. Optional tighten: `Out west, there's talk of the / Choshu Expedition and the Shinsengumi,` / `and I'd figured that was where / all the excitement was,`
+- [ ] b005: Speaker labels: `12/0/20` shows the raw label 若い僧侶の声, and `12/10/15` shows raw 浪人, though the glossary has 浪人 = Ronin. Check whether the name table maps these rows.
+- [ ] b006: `SC_S/13/0/102` - 東照権現公《とくがわいえやすこう》 - The furigana spells out Tokugawa Ieyasu, but "Lord Toshogu" will mean nothing to most players. - "In the warring age of Lord Ieyasu, at the / first sign of trouble, men took up spear and sword,"
+- [ ] b006: `SC_S/13/0/103` - 上様の楯 - 上様 is the shogun, and "their lord" is vague. - "...to be a shield for the shogun."
+- [ ] b006: `SC_S/13/0/109` - 征長軍 - This should match the Choshu campaign term. - "...been taken into the Choshu campaign army."
+- [ ] b006: `SC_S/13/0/98` - 幕府健在の旗 - The point is "the shogunate still stands strong", not "mighty". - "...burn the banner of a shogunate still / standing strong into the townsfolk's eyes."
+- [ ] b006: `SC_S/13/0/117` - それには――― - "For that—" reads awkwardly. - "To that end—"
+- [ ] b006: `SC_S/13/0/27`, `/31` - それじゃ / じゃあな - Kudo is casual, so "Farewell." is a bit stiff. - "Later, then." / "See ya."
+- [ ] b006: `SC_S/13/0/44` - てめェ、待ちやがれッ！！ - Kyogo's rough てめェ is softened. - "Get back here, you bastard!!"
+- [ ] b006: `SC_S/13/0/45#cap` - 日暮れ前 - This means "before sunset", not dusk. "Before Dusk" won't fit in 24 characters, so "Dusk" is acceptable.
+- [ ] b007: SC_S/13/0/170 - 実に恐ろしというは、ただ人なり―――で御座います (the quote ends, followed by a polite "so it is") - adding "—my lord" after the closing quote reads oddly. The "my lord" isn't in the JP, which is only the polite copula. - `What is truly fearsome / is man himself"—so it is said.`
+- [ ] b007: SC_S/13/0/191 - 僅かなれど (few though they are) - "A few, though they are rare" says the same thing twice. - `A few, my lord, though only a few.`
+- [ ] b007: SC_S/13/0/195 - そのための組織となりましょう (it shall be an organization for exactly that purpose) - the line is flat and "the group" is vague. - `It would be formed for that very purpose.`
+- [ ] b007: SC_S/13/0/213 - 人捜しのための人手が入り用ならば、申し出るがよい - "search for people" is too generic, since 人捜し here means finding these specific gifted people. "Say so" is also a little curt for the shogun. - `If you need men to help find / such people, you have only to ask.`
+- [ ] b007: SC_S/13/0/214 - いえ (polite "no") - a bare "No." to the shogun is abrupt for Enku, whose speech is formal and full of 御座います. - `That will not be necessary.`
+- [ ] b007: SC_S/13/0/205 - 懐かしいのォ (drawn-out, wistful のう) - the drawn-out ending could carry more of a sigh. - `Ahh... how I miss it so...`
+- [ ] b008: **0/9 vs 0/11**: the two faction lines aren't parallel. 0/11 names the "Open Country" faction, but 0/9 only gives the slogan. Suggest ending 0/9 with "…Expel the Barbarians" faction,".
+- [ ] b008: **0/14**: 志士 is closer to "men of high purpose" or "patriots" than "loyal men".
+- [ ] b008: **0/23**: "forced into Osaka Castle" sounds like he was locked up. JP 入城を余儀なくされた means "had no choice but to move into Osaka Castle". Suggest "was obliged to take up residence in Osaka Castle".
+- [ ] b008: **4/5**: the name explanation (Naito + 新 "new" + 宿 "post town") is only implied. Suggest "the Naito family's new post town— / 'Naito-Shinjuku,' as it was named." This keeps the meaning, as the 美里 approved pair does.
+- [ ] b008: **4/7**: "An'ei 1" doesn't match the "eleventh year of Genroku" / "third year of Kyoho" style. Suggest "the first year of An'ei".
+- [ ] b008: **5/5**: 天職とはいえ means "even if it's my true calling", but "calling or not" makes it sound doubtful. Suggest "Sure it's my callin', but bein' an okappiki…".
+- [ ] b008: **5/25**: in 腹減った、腹減った―――っと, the っと is just a trailing sound as he walks off. "there we go" reads oddly. Suggest "Man, I'm starvin'… starvin'…".
+- [ ] b008: **5/34**: the drawn-out ちが～う is flattened. Suggest "Wait, that ain't iiit!!"
+- [ ] b008: **5/37**: 親分～ is drawn out, as 5/39 already shows ("Bossss"). Suggest "B-Bossss!!".
+- [ ] b008: **5/38**: "We have no time to dawdle here." is a bit stiff for Mikuriya's gruff, plain register. Suggest "We've got no time to stand around here."
+- [ ] b008: **9/0**: "another's tastes" is stiff. Suggest "I won't tell a man what his tastes / ought to be, but".
+- [ ] b009: SC_S/21/42/2#cap - 蕎麦屋―――久寿屋店内 - drops the dash structure and "inside". - "Soba Shop—Kusuya"
+- [ ] b009: SC_S/21/63/17 - this row has no ` / ` break, though every other long row has one. "Ten ken" is also obscure. - "That broadsheet's from a young girl, Kyoka, / in the row house just west of here."
+- [ ] b009: SC_S/21/63/12 - 行ったきりだ: "went and hasn't come back yet". "Never came back" sounds final, and "Shogun Iemochi-sama" stacks a title and an honorific. - "and Lord Iemochi, the Shogun, left Edo / for Osaka and he's still there."
+- [ ] b009: SC_S/21/63/23 - "never mind that, the broadsheet." reads clipped. - "Whoops— / enough of that, let's read this thing."
+- [ ] b009: SC_S/21/63/27 - "Spirited-away folks" is clunky. - "Spiritings-away, foxfire, / curses?!"
+- [ ] b009: SC_S/21/63/7 - should be "red-haired" (hyphenated).
+- [ ] b009: SC_S/21/53/8 - そうだ。 is Kyogo getting an idea. - "Hey, I got it."
+- [ ] b009: SC_S/21/53/4 - 有象無象 means "riffraff, every two-bit outfit". "The good with the bad" is softer than the JP. - "Countin' every two-bit outfit, they say / Edo's got some five hundred schools."
+- [ ] b009: SC_S/21/31/4 - "It's known for being delicious." is stiff. - "Everyone says it's delicious."
+- [ ] b009: SC_S/21/42/1 - ごめんください when entering a shop. - "Hello?"
+- [ ] b010: SC_S/21/83/26 - 待ってて - Read as "Wait—", it sounds like she's telling someone to stop. - "Hold on— / I'll save you now."
+- [ ] b010: SC_S/21/113/0 - 年増 - This means a woman past her prime, not an "old woman". - "...at an older woman like me."
+- [ ] b010: SC_S/21/132/3 - こ《・》こ《・》 - The JP stresses "here", and the EN drops that stress. - "That's why I'm here— / to make that dream come true."
+- [ ] b010: SC_S/21/125/0 - それがいいよ - She is approving of the player going home. "That's the spirit" reads as cheering them on. - "That's the wise choice."
+- [ ] b010: SC_S/21/132/0, 132/2 - あァ - "Yes" is stiff for Tokisuza's worldly voice. - "Yeah."
+- [ ] b010: SC_S/21/83/16 - あいつらは、この江戸を - "They're going to... Edo..." makes up a verb. - "They... this Edo..."
+- [ ] b011: SC_S/21/164/4 - この御時世だ "these are the times we live in" - "It's that kind of age." reads stiffly - "Ahaha. Sign of the times."
+- [ ] b011: SC_S/21/145/0 - 当たり前だろ (answering "you think there are no oni?") - "Of course." is flat for Kyogo, and it's unclear whether he agrees or disagrees - "Course not. Obviously."
+- [ ] b011: SC_S/21/145/3 - 鬼《・》は《・》い《・》る《・》よ (emphasis dots) - the emphasis is lost; "Oni exist" sounds a bit textbook for Yuri's wry voice - "Oni are real— / Make no mistake."
+- [ ] b011: SC_S/21/153/0 - ふん・・・下らん "worthless, nonsense" - "Pathetic." leans on the style sheet's stock line more than on the JP - "Hmph... Ridiculous."
+- [ ] b011: SC_S/21/161/16 - 邪魔したな (curt sign-off) - "Sorry for the bother." makes Inugami sound apologetic - "Pardon the intrusion." or "I'll be off."
+- [ ] b011: SC_S/21/165/4 - 長屋に住んでいる "lives in a row house" - "the row house" assumes the player already knows the place; this is its first mention - "Yes. Her name is Kyoka-san, and she lives in a row house in town."
+- [ ] b011: SC_S/21/164/14 - 静かだったんだけどねェ - the wry ねェ trail is flattened into neutral prose - "...fewer folks around, and it'd gotten quiet, you know."
+- [ ] b012: `SC_S/22/13/1`: 町外れにある古いお寺だって…聞いた事があるわ ("I've heard it's an old temple on the edge of town"). "there's an old temple" shifts the meaning slightly. Suggested EN: "I've heard it's an old temple on the edge of town."
+- [ ] b012: `SC_S/22/14/6`: 大人しく出てきやがれッ！！ "Come on out quietly!!" is weak for やがれ. Suggested EN: "Get out here and come quietly!!"
+- [ ] b012: `SC_S/22/14/17`: 拙僧の名は…雄慶と申す. "This humble monk is named Yukei" is clunky. Suggested EN: "This humble monk is Yukei, / come from Daigo in Kyoto."
+- [ ] b012: `SC_S/22/19/1`: よろしくされたくないという事か. "you'd rather not be pleased to meet me" is awkward. Suggested EN: "So you're saying you're not pleased / to meet me?"
+- [ ] b012: `SC_S/22/24/34`: ただの妖異. "haunting" is narrow. Suggested EN: "this doesn't seem to be any ordinary / supernatural doing."
+- [ ] b012: `SC_S/22/24/35`: 冷静に解説してんじゃねェよ. "Quit calmly explainin' things!!" is stiff. Suggested EN: "Quit lecturin' all calm-like!!"
+- [ ] b013: `SC_S/23/0/13`, `0/14`, `10/6`: JP ！？ became "!?", but the punctuation map says "?!". Use "damn it?!", "didn't ya?!", "too?!".
+- [ ] b013: `SC_S/23/1/1`: "whether he even understood what we said and answered" reads awkwardly. Try "Not sure he even followed what we said before answerin', but".
+- [ ] b013: `SC_S/23/11/17`: "This temple is Ryusenji Temple." repeats itself. Tokisuza's voice takes contractions. Try "This is Ryusenji Temple. / And I'm Yuri Tokisuza."
+- [ ] b013: `SC_S/23/12/2`: "bound together by the bonds of love" doubles up. Try "bound together by love".
+- [ ] b013: `SC_S/23/32/28`: the ruby ここ on 龍泉寺 means "here", which the EN dropped. Try "stay here at Ryusenji Temple."
+- [ ] b013: `SC_S/23/34/10`: 黄泉の国 is "the land of the dead", but the glossary's Oni Cave note spells it "Land of the Dead". Capitalise it for consistency.
+- [ ] b014: SC_S/23/44/8 - それらの原因を探り…集め (her plan: find the causes and gather fighters) - "We seek out" is present tense, so it sounds like the group already exists. In the JP she is only about to form it (編成する), and 44/11 calls it "the job I'm about to take on". - "To seek out their causes and, in the shogunate's name, gather skilled patriots and ronin"
+- [ ] b014: SC_S/23/44/10 - 組織を編成する (form an organization) - The verb "form" is dropped. The line ends on a bare noun: "...: a band of shogunate secret agents." - "the peace and property of Edo's 808 wards, as a band of shogunate secret agents." (only if it fits the width)
+- [ ] b014: SC_S/23/44/14 - 聞かなきゃ良かっただろ？ (you'd rather not have heard, right?) - "Wish you hadn't asked, don't you?" has a broken tag question. - "Well? / Bet you wish you hadn't asked, huh?"
+- [ ] b014: SC_S/23/44/3 - 他言無用だよ (keep this to yourself) - "Not a word of what I'm about to say to anyone." reads clumsily. - "Not a word to anyone about what I'm about to tell you. If it got out, it'd cause chaos."
+- [ ] b014: SC_S/23/49/0 - そうかい。 (oh, is that so?) - Needs a question mark, and "than you look" is a little stiff. - "Is that so? You've got more nerve than you let on."
+- [ ] b014: SC_S/23/54/11 - 並々ならぬ覚悟を強いられる (be forced into an extraordinary resolve) - "make an extraordinary resolve" is awkward English. - "the time may come when you're forced to steel yourself as never before."
+- [ ] b015: SC_S/31/0/10 - 藍・・・おねえちゃん・・・ - the EN swaps the JP order. Calling the name first sounds more natural for a feverish child. - "Aoi... / Big sister..."
+- [ ] b015: SC_S/31/0/7 - 老先生の部屋のを使おう ("the old doctor's" bedding) - "the old doctor's" has no noun after it. - "We'll use the bedding in the old doctor's room. / Lay it out in there for me!"
+- [ ] b015: SC_S/31/3/31 / 3/32 - ふふふふッ / へへへへッ - both are "Heh heh heh heh.", so the two sides of the standoff read the same. - Yukei: "Hm hm hm hm."
+- [ ] b015: SC_S/31/3/37 - 寝起きで足を滑らせたか - "Slip on your feet, half asleep?" reads awkwardly. - "What's the matter? / Slip while still half asleep?"
+- [ ] b015: SC_S/31/3/39 - 足腰を鍛錬 - "legs and hips" is too literal. - "That won't do. You must train your footing every day, or else—"
+- [ ] b015: SC_S/31/3/47 - この鈍ら剣士 - "blunt-bladed swordsman" is clunky as an insult. - "You dull-bladed hack!! / I'll beat that rotten spirit out of you!!"
+- [ ] b015: SC_S/31/3/49 - 望むところだ - "Just what I wanted!!" is too literal. - "You're on!! / Step outside!!"
+- [ ] b015: SC_S/31/3/52 - 喧嘩すんじゃないよ - the JP is a scolding order; the EN only observes. - "Honestly... Grown men shouldn't be fighting over something so silly."
+- [ ] b015: SC_S/31/3/54 - ちゃんと直しておくんだよ - the line order is stilted. - "Make sure you fix those sliding doors / you knocked over."
+- [ ] b015: SC_S/31/3/68 - つまり、そういう事さ - reads flat for Tokisuza. - "So that's how it is, see."
+- [ ] b015: SC_S/31/3/73 - 返事はッ！！ - "Answer me!!" is fine, but a scolding-mother tone fits better. - "Well?! I didn't hear an answer!!"
+- [ ] b015: SC_S/31/14/5 - 品のない奴だ - a statement of disgust, not a question. - "How crude..."
+- [ ] b015: SC_S/31/14/9 - な？ - "Huh?" reads as confusion. - "Right? Ain't that a great idea?"
+- [ ] b016: **31/24/3, 31/25/3**: 起こらないとは限らぬぞ. The double negative "there's no telling another... won't occur" makes the reader stumble, and 25/3 is a question in the JP. Suggested EN: "But who's to say another strange happening like the other day won't occur?"
+- [ ] b016: **31/25/14**: 仏像の影 means behind the statue, not in its shadow. Suggested EN: "The whole time. / Behind that Buddha statue there."
+- [ ] b016: **31/58/5**: 藩 means feudal domains. "Clans" could be confused with the Kido Clan. Suggested EN: "organizations and domains and all that".
+- [ ] b016: **31/39/1**: 単純っていうか means simple-minded; "Simple" alone is flat. Suggested EN: "Simple-minded, or whatever ya call it..."
+- [ ] b016: **31/48/1**: 邪魔するぜ in Kyogo's voice. "Pardon me." is too polite for him. Suggested EN: "Comin' in."
+- [ ] b016: **31/37/1**: あァ、よろしくね. "Yes, thank you." is flat for Tokisuza. Suggested EN: "Yeah, I'm counting on you."
+- [ ] b016: **31/79/9, 31/89/2**: 兄さん方 / さね. Kikyo's sultry voice is a little neutral in these lines. 79/9 could use "you fellas", which she already uses in other lines.
+- [ ] b016: **31/25/26**: "twenty ken" is fine but obscure. Leave it unless the glossary has a ruling on units.
+- [ ] b017: `SC_S/31/90/8` - 刀《こいつ》 is Kyogo calling his sword "this baby", with pride - plain "a sword" drops that - "Well, oni or whatever, there ain't nothin' this baby can't cut."
+- [ ] b017: `SC_S/31/92/3` - 小石川の療養所 - the glossary has "Koishikawa Clinic" as a proper name - "They say the sick are being carried into Koishikawa Clinic."
+- [ ] b017: `SC_S/31/92/9` - あの鱗さ - "Those kind of scales" is ungrammatical - "That's right. Those scales."
+- [ ] b017: `SC_S/31/92/13` - その患者 is the patient who turned snake-like, not just "one patient" - "That one died raving in the fever, they say."
+- [ ] b017: `SC_S/31/93/0` - いい事を教えてあげる - "something good" is flat for Kikyo's sultry voice - "Oh, I know. Here's a little something worth knowing."
+- [ ] b017: `SC_S/31/93/4` - 六間 - players won't know "ken" - "Every night, a giant snake over thirty feet long appeared at the mansion."
+- [ ] b017: `SC_S/31/94/4` - それじゃ、あんたたちも - "you two as well" is stiff - "So long, you two. / Till fate brings us together again—"
+- [ ] b017: `SC_S/31/95/5` - 杏花姉さん - "Sister Kyoka" can read as a nun - "Big Sis Kyoka's broadsheet takes a good hard look at who that oni really is—"
+- [ ] b017: `SC_S/31/113/0` - ハッキリしない男ねェ - her jab at a wishy-washy man is lost - "What a wishy-washy guy..."
+- [ ] b017: `SC_S/31/115/1-2` - the long split sentence makes the reader stumble - 115/1 "I put out this broadsheet, the Tales of Wonder. I tell ordinary folk" / 115/2 "all about what's going on in Edo right now. That's my trade."
+- [ ] b017: `SC_S/31/135/10` - てめェ is dropped, so Kyogo's anger is softer - "Tall tales?! You callin' me a liar?!"
+- [ ] b017: `SC_S/31/135/13` - 馬鹿も休み休みいいなさいよ is flattened - "Give the nonsense a rest, would you?!"
+- [ ] b017: `SC_S/31/135/16` - 次の瓦版に間に合わない - "miss the next broadsheet" is odd - "...or I won't make the next issue."
+- [ ] b017: `SC_S/31/135/31` - 後ろ姿も見えやしねェ - "Can't even see her back" is literal - "Can't even spot her anymore."
+- [ ] b018: `SC_S/31/146/0` - ちょっとォ…通行の邪魔 - Kyoka's snappy ちょっとォ is flattened into a polite "Excuse me". - "Hey, standing around in a spot like that, you're blocking the way."
+- [ ] b018: `SC_S/31/168/2` - 奇病？ - Yukei is picking up her word "strange disease". - "A strange disease?"
+- [ ] b018: `SC_S/31/169/5` - 六間余り / 醤油の一升樽 - "ken" means nothing to most readers. Also, a one-sho keg is small, so "big" adds something the JP doesn't say. - "Over thirty-five feet long, / and as thick around as a soy sauce keg."
+- [ ] b018: `SC_S/31/170/6` - むッ、そうだ - The beat is "that reminds me". - "Ah, that reminds me. / Wait a moment!"
+- [ ] b018: `SC_S/31/172/6` - 白い着物・・・か - "is it?" sounds stilted. - "A white kimono, hm..."
+- [ ] b018: `SC_S/31/173/4` - そこを左に曲がってとかいってたな――― - The trailing "and..." is added. - "She said to turn left there—"
+- [ ] b018: `SC_S/31/173/8` - はて - This is puzzlement, not "Now then". - "Hmm, how odd..."
+- [ ] b018: `SC_S/31/173/12` - ふァ～あ - A yawn. "Hwaaah" is hard to read. - "Yaaawn..."
+- [ ] b018: `SC_S/31/168/1` - ―――ってね - Could read more naturally. - "—or something like that."
+- [ ] b019: **SC_S/31/189/2**: "Eyes so full of dreams and hope... / like those." The word order is clumsy. Suggested EN: "Eyes brimming with dreams and hope... / That kind."
+- [ ] b019: **SC_S/31/193/0**: 暑苦しい means stifling or overly intense. "Tiresome" loses that. Suggested EN: "Hmph. / What an overbearing fellow."
+- [ ] b019: **SC_S/31/199/18**: 事件でなくて良かった. "glad it wasn't an incident" sounds stiff. Suggested EN: "Well, good thing it was nothing serious."
+- [ ] b019: **SC_S/31/199/19**: おや is rendered "Oh my?", which is odd. Suggested EN: "Oh?"
+- [ ] b019: **SC_S/31/209/6**: "The name's Shamon Shido." is brash for Shido's fussy-polite voice. Suggested EN: "Shamon Shido, at your service."
+- [ ] b019: **SC_S/31/220/2-4**: The JP says the principle rests on (因る) the doctrine that unites the two theories. The EN says the principle itself "unites" them. Suggested EN: rephrase 220/2 as "Onmyodo's basic principle rests on the union of the Yin-Yang theory, which…".
+- [ ] b019: **SC_S/31/220/8**: 京 in the Heian era means the capital, so "Kyoto" is slightly anachronistic. Suggested EN: "guarding the capital".
+- [ ] b019: **SC_S/31/227/7**: 家鳴り (yanari) is also the name of a yokai. "house-groans" could keep that flavour. Suggested EN: "…That's your 'yanari' house-groans."
+- [ ] b020: 228/1: ご苦労様 is rendered "You must be tired.", the same as 228/8 "You must be tired, aren't you?". Use "Welcome back. Thank you for all your hard work."
+- [ ] b020: 228/2: こんな処で is rendered "in a place like this"; at the temple, "What brings you here—" fits better.
+- [ ] b020: 228/3, 238/37: the reading is 龍泉寺《ここ》 ("here"). "Of course I'd come here, wouldn't I?" / "Then you're the one who brought her here, Sensei?"
+- [ ] b020: 238/23: 一体、どうしようって is aimed at Tokisuza: "What the hell're you plannin' to do with a brat like—" (not "we").
+- [ ] b020: 238/33: "C-Can you stand, Horaiji?"
+- [ ] b020: 239/0: "I'll be in your care" is a calque. Use "Starting today I'm one of you, so treat me well, everyone!"
+- [ ] b020: 247/1: "So nice to meet you" reads as the intensifier "so". Use "So... I'm counting on you, {pn} {pm}-kun."
+- [ ] b020: 249/0: 拙僧…と申す is a formal self-introduction where 拙僧 is stressed. Use "This humble monk is Yukei, of Daigo in Kyoto."
+- [ ] b020: 249/7: なんつう女だ is rendered "What a woman.", which can read as admiring. Use "What the hell kinda woman is she?"
+- [ ] b020: 249/19: "Mine is word that…" is stiff. Use "Mine is that strange happenings are afoot in Edo again."
+- [ ] b020: 249/20: "mysterious, strange disease" is redundant. Use "a mysterious strange disease" or "this strange disease of unknown cause".
+- [ ] b020: 249/35: 私――― is a pause after "I". Use "I... Last night, I went to help out at Koishikawa."
+- [ ] b020: 262/6–7: "ken" is unclear to most players. Consider "six ken—over thirty feet—long".
+- [ ] b020: 262/8: Kosuzu sounds flat here. Use "A snake that big could even swallow a person!"
+- [ ] b021: SC_S/31/262/19, SC_S/31/263/13 - 『鬼が来る』 - the style map says 『』 becomes '...', but the EN uses double quotes. - 'The oni are coming'
+- [ ] b021: SC_S/31/263/3 - 身の丈六間 - "six ken" will mean nothing to most players. - "a snake nearly forty feet long"
+- [ ] b021: SC_S/31/264/8 - 行ってもらうとしようか - "I'll have you all go." is stiff and loses Tokisuza's wry voice. - "Yeah. Time I sent you all in."
+- [ ] b021: SC_S/31/275/4 - 誰もいないのかしら - "I wonder if no one's here..." is awkward English. - "Is no one here, I wonder..."
+- [ ] b021: SC_S/31/275/12 - ホントだッ - "It's true!" sounds odd as a reply to Kyogo. - "You're right!"
+- [ ] b021: SC_S/31/275/14 - 縄暖簾《いざかや》 - the furigana gives the meaning (izakaya), so "rope-curtain dive" is a calque. - "...at some backstreet tavern."
+- [ ] b021: SC_S/31/275/26 - 何だ、貴様らは - "What are you people?" lacks the masked men's cold menace. - "And who might you be?"
+- [ ] b021: SC_S/31/276/21, SC_S/31/287/1 - 〜 stretch - the style map says to repeat a letter instead of using a tilde. - "Huuuh." / "You think sooo?"
+- [ ] b021: SC_S/31/276/29 - 地獄絵図 - "a scroll painting of Hell" is too literal. - "It's like... a living hell."
+- [ ] b021: SC_S/31/287/11 - うわあァァァッ - "Uh, uwaaaaagh!!" is a romanised scream. - "Wh-Whoaaaagh!!"
+- [ ] b021: SC_S/31/282/0 etc. - お医者サマ - Kosuzu's cutesy サマ is gone; acceptable.
+- [ ] b022: SC_S/31/289/1: the JP それと…の話も・・・ just means "also, talk of…". "And with it" makes it sound like the curse story came attached to the first rumour, which the JP doesn't say. Suggested EN: `Along with talk of this so-called "serpent's curse"...`
+- [ ] b022: SC_S/31/287/15: the meaning is right and the voice is acceptable, but Kyogo's line could be rougher and more clipped. Suggested EN: `Yeah, looks like this weren't no ordinary sickness.`
+- [ ] b023: **1/2**: "Mikazuchi... -sa... ma..." The dangling hyphen reads oddly. Suggested: "Mi... Mikazuchi-sa... ma..."
+- [ ] b023: **1/15**: あらよっと is a heave-ho as he swings. "Up she goes" suggests lifting. Suggested: "Here goes—!"
+- [ ] b023: **1/17**: お待ちなさい is a polite command. "Wait, please" is too meek for the entrance line. Suggested: "Hold, if you please—"
+- [ ] b023: **1/20 to 1/28**: the speaker field shows 黒服の男 untranslated. If that is the nameplate, the glossary gives "Man in Black".
+- [ ] b023: **1/37**: 貴様 is hostile, and "You... who are you?" loses the edge. Suggested: "You... just what are you?"
+- [ ] b023: **1/40**: in the JP, the name comes last for the reveal (鬼道衆がひとり―――御神槌). Suggested: "My name is... one of the Kido Clan—Mikazuchi."
+- [ ] b023: **3/0**: お前な・・・ is exasperated. Suggested: "Geez, you..."
+- [ ] b023: **12/19**: 嗤う means mocking laughter. Suggested: "sneered".
+- [ ] b023: **12/27**: "Doesn't revenge give birth to nothing at all?" is clunky. Suggested: "Revenge creates nothing, does it?"
+- [ ] b023: **15/2 and 16/2**: "Face it prepared." and "Face it with resolve befitting it." read stiffly. Suggested: "Go prepared." / "Steel yourself accordingly before you face it."
+- [ ] b023: **23/2**: あッ here works as "Hey". Suggested: "Hey, wait, damn you!!"
+- [ ] b023: **23/20**: ささッ is "Come, come". Suggested: "Come, come inside."
+- [ ] b023: **25/1**: 厭わなかった means "was willing to". "didn't even mind" sounds flippant. Suggested: "...So much that he was even willing to stray from the path."
+- [ ] b024: SC_S/32/34/57 - 井上正重の屋敷も (the mansion "too") - "…known as the Christian Mansion, too..." trails off and reads oddly where 34/58 picks the sentence up - drop "too": "Inoue Masashige's mansion, known as the Christian Mansion,"
+- [ ] b024: SC_S/32/34/98 - てめェの保身 - Kyogo is explaining to the group here (34/100 has "こいつは", "this guy"), so the line could be third person - think about "So he sold his patients to the shogunate to save his own skin." Either reading works.
+- [ ] b024: SC_S/32/61/8 - うぐわッ - "Uguwah!!" is a letter-by-letter transliteration - "Gwaagh!!"
+- [ ] b024: SC_S/32/34/13 - 先生に聞きたい事があって - "they'd like to ask" loses the "Doctor" address and Misato's own part in asking - "We have something we'd like to ask you, Doctor."
+- [ ] b025: `SC_S/32/66/0` - だろッ！？ is a rhetorical retort. - The tag "is it?!" sounds soft. - "This is no time to be fooling around!"
+- [ ] b025: `SC_S/32/72/21` - 静かにしといて貰おうか means "I'll have you stay quiet for a while", said as he knocks the man out. - "Kindly keep it down" is too polite for Kyogo. - "Heh... You can stay quiet for a bit."
+- [ ] b025: `SC_S/32/72/32` - 生きてやがったか uses the contemptuous やがる. - It came out neutral. - "Tch... So the bastard's still alive."
+- [ ] b025: `SC_S/32/83/18` - 神の裁きと知るがいい. - "Know that lightning as" is unidiomatic. - "Know that lightning for the judgment of God."
+- [ ] b025: `SC_S/32/83/34` - 飼犬. - "lapdog" reads better than "pet dog". - "...That is nothing but the Tokugawa's lapdog."
+- [ ] b025: `SC_S/32/85/0` - 私欲を肥やす. - "fattening their own greed" is awkward. - "...friends are merely accomplices in lining their own pockets."
+- [ ] b025: `SC_S/32/87/1` - The line is stiff. - "Your face tells me you have not grasped the truth."
+- [ ] b025: `SC_S/32/103/0` - お前だって ("and you too") was dropped. - "And you— listenin' to you this whole time, it's all revenge this and grudges that."
+- [ ] b025: `SC_S/32/103/7` - "the likes of you" adds a contempt that courteous Mikazuchi doesn't use here. - "Heh... What could you possibly do on your own?"
+- [ ] b026: SC_S/32/113/10 - 我ら鬼道衆を統べる御方 - "rules over us, the Kido Clan" reads like an appositive slip - "The one who leads us, the Kido Clan."
+- [ ] b026: SC_S/32/113/31 - あの時と同じ - "the same as that time" is stiff in an exclamation - "Just like that time—!!"
+- [ ] b026: SC_S/32/114/4 - 小石川には - this means the clinic - "There are sick children being cared for at the Koishikawa Clinic too." (check the width)
+- [ ] b026: SC_S/32/114/6 - 切支丹狩りをした人たちと同じ - the English compares an action to people - "isn't what you're doing the same as what the Christian hunters did?"
+- [ ] b026: SC_S/32/114/21 - 見逃す訳にはいかぬ - "unpunished" adds meaning - "We cannot let it go!"
+- [ ] b026: SC_S/32/130/2 - Kyogo 救けて欲しい奴？ - neutral for Kyogo - "Someone ya want saved?"
+- [ ] b026: SC_S/32/142/7 - Yosuke - "My eyes, out investigatin'…" is a dangling modifier - "Oh, nothin' much. Out on the case, my eyes just caught sight of you, lookin' all sorrowful."
+- [ ] b026: SC_S/32/142/10 - 君に探し物は似合わねェ - vague - "Huntin' for things just don't suit a girl like you."
+- [ ] b026: SC_S/32/142/13 - おいらで良けりゃ - "If I'll do" is awkward - "If I'm good enough for ya, I'll lend you all the help you want."
+- [ ] b026: SC_S/32/145/10 - 口の訊き方を知らぬ - this means "no manners when he talks", not "can't keep quiet" - "My apologies. He's never learned to mind his manners."
+- [ ] b026: SC_S/32/145/12 - Kosuzu - the sentence fragment and the double "know" don't read well, and the line is not bright enough for her - "I know! Maybe this guy knows where Shigehisa Inoue's mansion is!"
+- [ ] b026: SC_S/32/142/6 - the speaker field is the raw JP tag `{l}与助{(}よすけ{)}` - make sure the name-intro tag shows "Yosuke" in-game. This is outside the dialogue text.
+- [ ] b027: SC_S/32/154/0 - 悩むような事かなァ？…すぐ訊けばいいと思うけど (why fret, just ask) - "I say" is the shopkeeper's verbal tic from the style reference and doesn't fit Kosuzu's bright voice - "Is that worth fretting over? If you don't know something, just ask, y'know!"
+- [ ] b027: SC_S/32/156/2 - この先の角を右に曲がった処だ (turn right at the corner ahead) - the EN says "past the corner, on the right", so the right turn gets blurred - "Turn right at the corner up ahead and you'll find it."
+- [ ] b027: SC_S/32/156/13-14 - 今はもう取り壊されてしまっているが、小日向《このあたり》に切支丹屋敷… - "It has since been torn down," opens a box with no antecedent, and the ruby このあたり ("around here") is dropped - 13: "Though it is long gone now," / 14: "the Inoue family once had a secondary mansion here in Kohinata called the Christian Mansion."
+- [ ] b027: SC_S/32/167/32 - 死んでるってのは、どういう事だよ (dead? what's this mean) - the word order is clunky - "Dead? What the hell's goin' on here—"
+- [ ] b027: SC_S/32/178/20 - ほう・・・貴方も切支丹でしたか - ほう is an intrigued "oh ho" or "hmm", and a plain "Oh..." loses that knowing tone - "Hmm... So you are a Christian as well."
+- [ ] b027: SC_S/32/178/24 - 幕府全てが悪だという考えの方が間違っているわ - the "It's the idea… that is mistaken" cleft reads stiff for Misato's soft register - "It's wrong to believe the entire shogunate is evil."
+- [ ] b028: SC_S/33/31/16–17: いつの日か…人間を出さぬ世が来る事を、夢見て闘う. The EN "for the day when a world comes that makes no more men like him— / let us fight, dreaming of it." is awkward. Suggested EN: "And someday, a world that breeds no more men like him— / let us fight, dreaming that such a day will come."
+- [ ] b028: SC_S/33/11/2: わかんねェさ. "I don't understand." is flat for Kyogo, who is shrugging off the challenge. Suggested EN: "Course I don't."
+- [ ] b028: SC_S/33/25/0: そうかいそうかい. "Is that so, is that so." is stiff. Suggested EN: "Oh, I see, I see. Then you report to Yuri-chan in my place."
+- [ ] b028: SC_S/33/33/4: Mikazuchi's style row says no contractions, so "Please do not touch me!!"
+- [ ] b028: SC_S/33/14/2: "That's surely for the people…" is awkward. Suggested EN: "Surely it's for the sake of the people who believe in us."
+- [ ] b028: SC_S/33/31/12: "Perhaps… may" says the same thing twice, and この時代 reads better as "this age". Suggested EN: "Perhaps, in the near future, that will be what saves this age."
+- [ ] b028: SC_S/33/1/27: "Every person alive is livin' with dreams and hopes." is clunky. Suggested EN: "...Listen. Everybody lives with dreams and hopes."
+- [ ] b029: SC_S/33/33/27 - 哀しい犠牲を生まぬ世 - "a world that creates… sacrifices" sounds stiff - "We must make a world where there are no more sorrowful sacrifices like you—"
+- [ ] b029: SC_S/33/37/0 - 生涯を貫いた (stayed true to his calling until death) - "stayed true to his life" loses the "to the end" sense - "One could say Mikazuchi lived as a missionary to the very end..."
+- [ ] b029: SC_S/33/38/1 - 何も始まりはしない - "will not get anything started" is a calque - "True, grieving alone will get us nowhere..."
+- [ ] b029: SC_S/33/39/0 - 悔やむ事も大事だ - "regret them" sounds odd when the object is sacrifices - "And it is right that we grieve over them."
+- [ ] b029: SC_S/33/44/19 - 叶わねェ願いなんざねェ follows "nothing lasts forever" (since nothing is permanent, no wish is hopeless). "But" sets up a contrast, which muddies that reasoning - "So there ain't no wish that can't come true, Mikazuchi."
+- [ ] b029: SC_S/33/45/19 - お主の想い - "what you felt" is flat for a eulogy - "Your devotion… we will not forget it..."
+- [ ] b030: `SC_S/41/0/27` - せっかく…会えたんだし means "now that I've had the chance to meet". "I finally got to meet" suggests a long wait. - "After all, I've only just met two new customers, {pr43} and Kyo-san."
+- [ ] b030: `SC_S/41/4/10` - 眠ィ means "sleepy". - "Hmph. Fwaaah, so sleepy..."
+- [ ] b030: `SC_S/41/15/8` - ちわ～すッ is a breezy delivery-boy greeting. - "Hiya~!"
+- [ ] b030: `SC_S/41/15/11` - "It's a bit, here..." reads awkwardly. - "Oh, uh, well... Not here, it's a bit..."
+- [ ] b030: `SC_S/41/15/13` - こちらのお坊様は reads more naturally as a hesitant "about the monk". - "Um, what about the reverend monk here..."
+- [ ] b030: `SC_S/41/15/21` - 怪しいものだ - "I have my doubts." sounds more like a monk.
+- [ ] b031: `SC_S/41/19/15` - 黒き稲妻 is his self-styled epithet, and later lines call it his nickname (21/0, 29/0). - Capitalise it: `I'm the Black Lightning that races across great Edo—Jurota!!`. Do the same in 29/0: `Black Lightning, huh...`
+- [ ] b031: `SC_S/41/29/16` - 峠の茶屋 - "the pass teahouse" is awkward. - `We shut the teahouse up on the pass, and now we're openin' a shop here in Naito-Shinjuku.`
+- [ ] b031: `SC_S/41/29/20` - Kanon names {pr08} as a way of addressing them. In English it reads as if she's talking about someone who isn't there. - `What're you and Kyogo-san up to, {pr08}?`
+- [ ] b031: `SC_S/41/30/0` - The emphasis dots on お《・》葉《・》さ《・》ん《・》 flag her slip: Kyogo never told her the name, and 40/0 pays it off. That emphasis is lost. - `This... "Oyo-san" lady... is she Kyogo-san's sweetheart?`
+- [ ] b031: `SC_S/41/33/0` - そ、そうなのけ！？ - "R-Really, is she?!" is clumsy. - `R-Really?! She is?!`
+- [ ] b031: `SC_S/41/29/14`, `32/0` - Kanon's rustic だども / なのけ flatten a bit here. - `I'm Kanon. Folks at the shop called me Ohana, though.` and `Oh, so she's just a friend, huh?`
+- [ ] b031: `SC_S/41/38/0`, `51/2` - The drawn-out 微妙～ and まだな～ are lost. - `kinda compli~cated`, `See ya~!`
+- [ ] b031: `SC_S/41/51/10` - 一服盛る is the stock idiom for poisoning someone, so the quack's patter carries a dark joke. If the translator wants to keep it: `...slip you one dose and—`
+- [ ] b031: `SC_S/41/51/14` - へい、らっしゃい - "Hey, welcome!!" is a stock phrase that reads stiffly. - `Hey there, step right up!!`
+- [ ] b031: `SC_S/41/53/9` - 邪魔するぜ is said on stepping into someone's space. "Butt in" suggests interrupting a conversation. - `Pardon the intrusion.` or `Don't mind me.`
+- [ ] b031: Em-dash spacing is mixed: "Edo— Jurota" and "That guy— looks" have a space after the dash, other lines don't. Normalise this in the polish pass.
+- [ ] b032: SC_S/41/56/1–56/2 - 君には…ひとつひとつに、魂が宿っていると信じる事ができるか - the comma between subject and verb ("…laid out here, / holds a soul") is ungrammatical - drop the comma: "Can you believe that each and every one of the pieces laid out here / holds a soul within it?"
+- [ ] b032: SC_S/41/57/0 - ふッ・・・おかしな奴だな - "A strange one, you are." sounds like Yoda, not Miroku's terse voice - "Heh... You are a strange one."
+- [ ] b032: SC_S/41/66/4 - 瓢箪の細工が乗ってるの、なかなか洒落てる - "with the gourd work on it's pretty stylish" stumbles on "it's" - "Oh, this one with the gourd design? Pretty stylish."
+- [ ] b032: SC_S/41/66/7 - そうだ - "That is right." is stiff even for Miroku - "It is."
+- [ ] b032: SC_S/41/66/16 - こっちのなら三十文で構わない - word order is awkward - "If you want something cheap, I will let this one go for thirty mon."
+- [ ] b032: SC_S/41/68/2 - そうだ。あの女なら、いい土産を知ってるかも - "I know. That woman might know…" repeats "know" - "Hey, that's it. That woman might know a good gift."
+- [ ] b032: SC_S/41/68/13, 80/19 - 千差万別 - "come in a thousand kinds" is a calque - "...Let me see. Every woman's taste is different, you know."
+- [ ] b032: SC_S/41/68/18, 80/24 - お葉っていうんでね - "It's just that" is a bit flat for Kikyo; the line can stand, optional "Just that this shamisen here goes by the name Oyo."
+- [ ] b032: SC_S/41/75/1, 87/1 - たまにはいるんだって事だね - "once in a while, too" is clunky - "So men like you do turn up now and then."
+- [ ] b032: SC_S/41/80/11 - 女《コレ》 (pinky gesture = "my girl") - "a woman" loses the sweetheart sense that Kikyo's "pardon me" answers - "Nah, just lookin' for a little gift for my sweetheart." (Check that 80/13 "by woman, I mean…" still reads; "Though she's a Yoshiwara girl, mind." works.)
+- [ ] b032: SC_S/41/80/15 - 尻の毛まで抜かれない - this bawdy idiom (fleeced of everything) lost some of its earthiness - "Well, mind you don't get so smitten she fleeces you down to the hairs on your backside."
+- [ ] b032: SC_S/41/91/1 - 探し物の邪魔しちまって - the fragment reads choppy - "Oh, sorry about that, gettin' in the way of your search."
+- [ ] b032: SC_S/41/93/3 - よし、決めたッ - "All right, decided!" is unidiomatic - "All right, that settles it!"
+- [ ] b033: SC_S/41/107/28 - 大丈夫なのかよ、奥山は ("what's with this place, is it even safe?") - "is Okuyama gonna be all right" sounds like worry about the place's future, and there is no question mark - "A shady sideshow, a thief's stall— what's with Okuyama, anyway..."
+- [ ] b033: SC_S/41/119/10 - men must be off earning the money they lavish (貢ぐ) on courtesans at this hour - "the money to spend this time of day" lets "this time of day" attach to "spend" - "Guess this time of day the fellas who visit gotta be out earnin' cash to lavish on their girls."
+- [ ] b033: SC_S/41/108/1 - "but got any classy gift?" is missing its subject and reads clumsily - "I ain't got enough for a shamisen, but you got any classy gifts?"
+- [ ] b033: SC_S/41/107/17 - あァ、頼むぜ - "Yeah, please." makes Kyogo sound flat and polite - "Yeah, do that."
+- [ ] b033: SC_S/41/140/5 - てめェって―――わッ、私ッ！？ (Sakaki repeats Kyogo's rude "you" back at him) - the echo is lost - "'You'—m-me?!"
+- [ ] b033: SC_S/41/135/0 - "Wh-What is that attitude?!" is stiff - "Wh-What's with that attitude?!"
+- [ ] b033: SC_S/41/134/1 - 大人しく教えなさい is said to two people - "like a good boy" is singular - "be good boys and tell me."
+- [ ] b033: SC_S/41/150/1 - 嫌だねェ、男の嫉妬は - "What a drag, a jealous man." is weak as Kyogo's comeback - "Ugh, ain't nothin' uglier than a jealous man."
+- [ ] b033: SC_S/41/107/24 - おさらばッ is a comic exit line - "F-Farewell—!!" works, but "I-I'm outta here—!!" lands harder.
+- [ ] b033: SC_S/41/95/2 - おいらを岡っ引と知っての狼藉か copies the lord's stock line from the episode 1 approved pair, and that echo is lost - optional: "D'ya dare this outrage knowin' I'm an okappiki?!"
+- [ ] b034: `SC_S/41/150/4` and `150/5` - Sakaki's ですッ/わッ come out fairly neutral. Suggested EN: "B-Being around you two is simply disagreeable!!" / "Well, I never! I have never met such boors!!"
+- [ ] b034: `SC_S/41/151/14` - 浅草寺の奥山. The glossary says Okuyama is behind Sensoji. Suggested EN: "...at Okuyama behind Sensoji—"
+- [ ] b034: `SC_S/41/151/17` and `151/18` - 救けて means "save/rescue", and `152/0` already uses "save". Suggested EN: "I want the two of you to save me..." / "Save you?"
+- [ ] b034: `SC_S/41/152/0` - "...that's what I think" repeats the line's first half. Suggested EN: "You two would save me... I just have that feeling."
+- [ ] b034: `SC_S/41/158/0` - the second sentence is a fragment. Suggested EN: "...I'm sorry for saying something to worry you."
+- [ ] b034: `SC_S/41/186/8` - 八丁堀 here is slang for the constable (Mikuriya), but "Hatchobori has it rough" reads as a place. Suggested EN: "Honestly... the poor Hatchobori's got his hands full."
+- [ ] b034: `SC_S/41/186/18` - "either" is not in the JP (でもない = "doesn't quite seem"). Suggested EN: "From the look of you, you ain't exactly ronin."
+- [ ] b034: `SC_S/41/186/32` - The source tags this line as Kyogo, but the content and でね ending belong to Orin, who is telling the rumor. The EN is right as written. Check the in-game nameplate: it is probably a source quirk and needs no text fix.
+- [ ] b034: `SC_S/41/181/0` - "N-No need to get all worked up?!" is a statement, so it should end in "!!".
+- [ ] b035: SC_S/41/194/0 - 心とても人のものではありえない - "can no longer be a person's" is stiff - "even your heart can't stay human—"
+- [ ] b035: SC_S/41/199/1 - 自己満足じゃねェか - Kyogo's rough じゃねェか comes out neutral - "In the end, it's just makin' yourself feel better, ain't it?"
+- [ ] b035: SC_S/41/200/9 - 何処にあんだ？ - Kyogo sounds a bit plain - "That... brothel from the rumor. Where's it at?"
+- [ ] b035: SC_S/41/200/19 - 構やしないよ - "Don't mind it." is awkward - "No trouble at all. So long."
+- [ ] b035: SC_S/41/200/22 - お葉ちゃんのいる妓楼 - "house" reads vaguely - "that's where Oyo-chan works."
+- [ ] b035: SC_S/41/200/31 - いない？ - "Don't have?" is awkward - "No such girl?"
+- [ ] b035: SC_S/41/200/52 - 口惜しい = vexed/regretful, not "hateful" - "How vexinnng—"
+- [ ] b035: SC_S/41/207/1 - "I'll go hear what she has, quickly." is clumsy - "I shall hear what she knows, and be quick about it."
+- [ ] b035: SC_S/41/212/8 - いや、瓦版屋へな = "No, we're here for the broadsheet shop" - "Well, at the broadsheet shop" doesn't answer the question - "No, we're here for the broadsheet shop. To hear of any incidents."
+- [ ] b036: **SC_S/41/259/0, 268/0**: Yukei's "Don't you" and "You don't understand" are casual for his formal-ish voice. Suggested: "Do you not think so as well, {pr03}?" and "Do you not understand what I am saying..."
+- [ ] b036: **SC_S/41/224/16**: おかしくない means "it would be no surprise if". "no wonder ... turns up" states it as a fact. Suggested: "In a world like that, it'd be no surprise if a ghost or vengeful spirit or two turned up."
+- [ ] b036: **SC_S/41/224/29**: "What has?" sounds stiff for Kosuzu. Suggested: "Why's that?"
+- [ ] b036: **SC_S/41/250/0**: "buys ... with money" is redundant. Suggested: "A procurer is a vile trader who buys the daughters of poor families,"
+- [ ] b036: **SC_S/41/236/7**: 同じ剣士として describes Horaiji ("being a swordsman like her"), not Yukei. The EN works but could be clearer. Suggested: "Horaiji, a swordsman himself, could stand to learn a thing or two from her."
+- [ ] b036: **SC_S/41/226/0, 226/2, 237/2, 248/17–270/0**: some speaker labels (鋭い女の声, 目つきの鋭い女, 刀を差した女, 多葉粉屋の親父) are still Japanese, while 237/0 is "Woman's Voice". If the speaker table doesn't map them, they need English: "Sharp Female Voice", "Sharp-Eyed Woman", "Woman with a Sword", "Tobacconist".
+- [ ] b037: SC_S/41/271/29 - 迷って出たかッ (a ghost that can't rest has come back) - "come back to haunt" needs an object, so the line reads cut off - "So, you could not rest in peace!"
+- [ ] b037: SC_S/41/271/1 - これでも持っていきな (a gruff shopkeeper telling them to take this) - "take this along" is a bit flat for the gruff, chatty voice - "But at least take this with ya as a charm."
+- [ ] b037: SC_S/41/271/9 - これは・・・血か (Yukei wondering if it's blood) - か is a half-question here, so a question reads more naturally - "Is this... blood?"
+- [ ] b038: SC_S/42/2/2 - 怨むのは御門違い = "you're hating the wrong man" - "no cause" is weaker than the JP's "blame my sellers, not me" - "You're hatin' the wrong man. H-Help me—"
+- [ ] b038: SC_S/42/3/7 - 俺もお前も―――{pr03}も - "you, I—and" reads choppy - "A name you and I—and {pr03}—have all heard."
+- [ ] b038: SC_S/42/42/10/0 → SC_S/42/10/0 - 可哀相だ = it's cruel/unfair to her if this stands - "got it rough" is vague - "Yeah. Leave it like this and it ain't fair to Oyo-chan."
+- [ ] b038: SC_S/42/14/6 - Yukei elsewhere avoids contractions ("I cannot") - "I can't" slips - "...I cannot help feeling it."
+- [ ] b038: SC_S/42/14/26, 14/45, 14/49 - dash before the line break - "gets— what's" etc. has a space after the em dash, which other lines don't - drop the space: "gets—what's", "Eye—properly", "Eye—in other words".
+- [ ] b038: SC_S/42/14/39 - 鬼が、ね - "The oni, is it..." is stilted - "The oni, huh..."
+- [ ] b038: SC_S/42/14/42 - 仏神 - "divine buddha" is doctrinally off, since a bodhisattva is not a buddha - "A holy being sent down to earth to save all living beings—"
+- [ ] b038: SC_S/42/14/46 - 清の仏教 - "Qing Buddhism" is odd for players - "It began as a concept in Chinese Buddhism, meaning..."
+- [ ] b038: SC_S/42/14/78 - 立場 - reads loosely - "Our role as shogunate secret agents exists for times like this."
+- [ ] b038: SC_S/42/14/83 - しっかりと、調べておいで - Tokisuza's motherly-wry tone is flattened - "Go on, and look into it good and proper."
+- [ ] b039: **14/93** - ありがとよ is casual, "thank you" is stiff for Orin - "Ha ha, thanks, little miss."
+- [ ] b039: **14/104** - ご苦労なこって is wry, "Thank you for your trouble" is flat - "Well, is that so? Good of you to take the trouble."
+- [ ] b039: **15/0** - "pray well for them" is awkward - "Please, pray for them with all your heart."
+- [ ] b039: **20/0** - そういわずにさ - "Oh, don't be like that."
+- [ ] b039: **25/1** - The fussy "My," doesn't fit Mikuriya's plain voice - "Well now. An odd bunch, gathered in an odd place."
+- [ ] b039: **25/3** - "the Hatchobori gentleman" reads oddly - "Oh, if it isn't the gentleman from Hatchobori."
+- [ ] b039: **25/19** - "can't get in" - "aren't allowed in" (it's a rule, not a physical barrier).
+- [ ] b039: **27/0** - "any funny business… is useless" is clunky - "I'm warning you, don't bother with any funny business to throw me off."
+- [ ] b039: **36/16** - "increasing sharply of late" - "They've been on the rise lately."
+- [ ] b039: **47/15** - Tense: "couldn't" should be "can't" - "True, she can't hold a grudge. Not when she's already dead..."
+- [ ] b039: **47/22** - "Look, take a look" repeats itself - "L-Look, check this out!!"
+- [ ] b039: **58/9** - Kikyo's line is a bit plain for her sultry voice - "Now, now, you don't go stompin' up a brothel's stairs like that."
+- [ ] b039: **Speaker labels (glossary, not this batch)** - 妖艶な女の声 is "Bewitching Woman's Voice" but 妖艶な女 is "Alluring Woman" (and glossary line 394 also uses "Alluring Woman's Voice"). The same woman is shown with two different words for 妖艶 within this scene. Pick one in the glossary.
+- [ ] b039: **36/7** - The speaker header shows raw 与助の声. The glossary maps it to "Yosuke's Voice", so the name table should catch it, but check it in-game.
+- [ ] b040: **62/7**: 偶然、一緒になってな means "happened to end up together there". "Share the night with her" adds an innuendo the monk doesn't make. Suggested EN: "At a mountain hut I came upon, I happened to end up with her."
+- [ ] b040: **62/17**: 鬼・・・って is a startled echo. Suggested EN: "Oni...?! Yukei-kun!!"
+- [ ] b040: **71/0**: The English is stiff. Suggested EN: "You have to stop and think about it? Oyo'd be in tears!"
+- [ ] b040: **85/2**: The かしらねェ musing has gone flat. Suggested EN: "How many of them could keep that up, I wonder?"
+- [ ] b040: **86/1**: ふざけるんじゃないよ means "don't give me that" or "don't mess with me", not "don't make me laugh". Suggested EN: "Don't give me that!!"
+- [ ] b040: **88/1-2**: The subject is "a fiend like you", so "your own body" doesn't agree. Suggested EN: "A fiend like you— / I'll make you pay with your own body for trampling on women's lives."
+- [ ] b040: **90/0**: The English reads awkwardly. Suggested EN: "The victims who fall before your way bears fruit can't be helped—"
+- [ ] b040: **93/0**: Kikyo is taunting the player's silence here, so "Nothing to say back." is flat. Suggested EN: "Nothing to say back, huh."
+- [ ] b040: **94/10**: てめェ is "you bastard" and isn't gendered, so "bitch" is stronger than the JP. Suggested EN: "Kikyo, you bastard!!"
+- [ ] b041: SC_S/42/107/1 - ごめんなさい・・・、私は、もう引き返す事はできない (I'm sorry... I can no longer go back) - meaning is right. The style reference says Oyo speaks in soft, complete sentences, and "can't ... anymore" is a bit casual for her. - "I'm sorry... I can no longer turn back."
+- [ ] b041: SC_S/42/106/28 - 行くぜッ―――！！ (Kyogo charging in) - "Here I come" works. "Let's go" would fit better if he is rallying the party into battle. - "Here we go—!!" (optional)
+- [ ] b041: SC_S/42/106/26 - 怨念よ (O grudge / O vengeful spirit) - "spirit of vengeance" is fine. Kikyo's teasing voice is gloating here, which suits the villain moment. No change needed.
+- [ ] b042: SC_S/43/0/3, 0/6, 0/7 - この江戸 - "this Edo" sounds stiff when repeated - "Edo" / "this city of Edo".
+- [ ] b042: SC_S/43/2/11 - そういう吉原だから - "like that that" is clunky - "Because the Yoshiwara was that kind of place, I meant to give my whole life to it."
+- [ ] b042: SC_S/43/13/3 - 愛していたはずなのに - "I thought I loved" suggests she doubts it, but はずなのに means "even though I surely did" - "And yet I loved / this Yoshiwara so..."
+- [ ] b042: SC_S/43/13/13 - 気付いてやれなかった - "see it for her" sounds odd - "Why couldn't I / notice in time for her..."
+- [ ] b042: SC_S/43/14/4 - 江戸川柳 - single quotes and "Edo verse" are vague - "As the Edo senryu goes: "Born into a world of pain, dead into Jokanji Temple.""
+- [ ] b042: SC_S/43/14/5 - それ程…眠っている - wording is a bit off - "That is how many courtesans lie at rest in this temple."
+- [ ] b042: SC_S/43/14/30 - 生者じゃないかしら - かしら is gentler than "Isn't it" - "Perhaps it's we, the living, who can save such souls."
+- [ ] b042: SC_S/43/14/20 - 拙僧 is used here, but it isn't stressed, so plain "I" is fine (no change needed).
+- [ ] b043: **SC_S/51/25/15**: 以後、お見知り置きを. "I hope we may be acquainted..." is stiff. Suggest "I trust you will remember me..." or "Please remember me hereafter..."
+- [ ] b043: **SC_S/51/25/24**: この江戸に潜んでいます. "Hiding in this Edo" is a calque. Suggest "That person is / without doubt hiding here in Edo."
+- [ ] b043: **SC_S/51/25/20**: 大袈裟だな. "Rather a fuss for a mere search for a person" is clunky. Suggest "Indeed, that is a great deal of fuss just to find one person."
+- [ ] b043: **SC_S/51/15/5**: この御寺の人ですか. "Are you people / of this temple?" reads oddly. Suggest "Are you / from this temple?"
+- [ ] b043: **SC_S/51/0/24**: 何をいうか. "What are you saying?" is flat for Yukei's indignation. Suggest "What nonsense. I am telling you this for your own good."
+- [ ] b043: **SC_S/51/25/6**: すいません、戻るのが遅くなって. Suggest "Forgive us. / We are late getting back." That fits Yukei's formal-ish voice better.
+- [ ] b043: **SC_S/51/4/0**: 愛い奴よのォ is Yosuke putting on a mock-lordly tone, and "sweet fella" drops that. Suggest "Yeah? Yeah!! / What a darlin' fellow you are, {pr42}."
+- [ ] b044: **SC_S/51/41/15**: The ruby たたかう ("fight") sits over 鬼を斃す ("slay oni"), a deliberate twist. The glossary rule says the English carries the reading's sense, and "defeat oni" only has the kanji meaning. Suggested EN: "I told you before: your job isn't fighting oni."
+- [ ] b044: **SC_S/51/25/52**: んな事いってもよ, Kyogo pushing back. "Even if ya say so..." is stiff. Suggested EN: "Yeah, but c'mon..."
+- [ ] b044: **SC_S/51/35/22**: The sentence runs on and "a bit" is clumsy. Suggested EN: "Oh, just the look on your face when you heard where the shop was. Got me curious."
+- [ ] b044: **SC_S/51/37/0**: 清国 is simply what China was called at the time. "Born in Qing China" suggests feng shui began in the Qing dynasty. Suggested EN: "Feng shui is the art of reading the land that was born in China, the land of Qing."
+- [ ] b044: **SC_S/51/41/14**: The comma before the verb is awkward. Suggested EN: "And at the root of it all / lies feng shui."
+- [ ] b044: **SC_S/51/42/0**: Suggested EN: "...Good grief. / And right after I said it, too."
+- [ ] b044: **SC_S/51/64/0**: さすがは公儀隠密 refers to one person. Suggested EN: "...As expected of a shogunate secret agent."
+- [ ] b044: **SC_S/51/65/0**: The double negative is clunky. Suggested EN: "Of course. / You could hardly not know."
+- [ ] b044: **SC_S/51/53/0#cap**: 中庭 means courtyard. Suggested EN: "Ryusenji Courtyard—"
+- [ ] b045: **SC_S/51/100/1**: Yukei repeats Tokisuza's dotted phrase 何が音をたてようと不思議ではない. Her EN is "things go bump" but his is "things make noises", so the echo is lost. Suggested: `Well, it is a very old temple. / It is no wonder if things go bump.`
+- [ ] b045: **SC_S/51/91/1, 97/0**: the dots on 何が stress "whatever it is". "things go bump" works, but `no matter what makes a sound` would keep the stress.
+- [ ] b045: **SC_S/51/110/6**: "and some hear a sound or a call, / and whoever comes near—" doesn't hold together as a sentence. Suggested: `and some that, hearing a sound or a call, / fall upon whoever comes near—`
+- [ ] b045: **SC_S/51/123/8**: the clauses are stacked awkwardly ("The ancient gods, beings of…, as human history changed,"). Suggested: `As human history changed, the ancient gods, beings of yin and yang in harmony,`
+- [ ] b045: **SC_S/51/123/24**: 勘違い, so "may have mistaken" needs an object. Suggested: `I do not know what you all / may have misunderstood,`
+- [ ] b045: **SC_S/51/126/1**: "force closeness" is stiff. Suggested: `There is no need to force yourselves / to draw close to me.`
+- [ ] b045: **SC_S/51/125/1**: 幸せな方だ is a cold jab. "How fortunate you are." works, but `...What a carefree soul.` is sharper.
+- [ ] b045: **SC_S/51/90/0**: "like a good boy" is singular, but in 91/2 she addresses "you two". Fine if this is the player's choice branch.
+- [ ] b046: **129/3, 131/1** (無理に歩み寄る必要など): "force closeness" is stiff. Better: "There is no need to force ourselves / to get along, is there?" / "There is no need / to force ourselves to get along."
+- [ ] b046: **135/0** (感心してねェで): it's not clear what "it" is in "quit admirin' it". Better: "Idiot, quit standin' there impressed / and fight alongside me!"
+- [ ] b046: **134/34** (俺たちゃ気にいらねェが): the JP subject is "we", but the EN says "I". Better: "Sure, we don't like it, / but we're movin' on the shogunate's orders."
+- [ ] b046: **144/25**: Suzuri is talking to the thugs, but "Fools who bare their fangs" is third person. Better: "You fools who bare your fangs at the shogunate— / learn it with your own flesh—"
+- [ ] b046: **144/17** (この女《アマ》): "witch" is milder than アマ. "ya bitch" would fit the thug better, if the project allows it.
+- [ ] b046: **157/1** (快く引き受けてもらえて): the JP says he agreed willingly. Better: "I'm glad you agreed so readily, / {pr49}."
+- [ ] b047: SC_S/51/189/1 - じゃあ遠慮なく扱き使わせてもらおうかね (I'll work you hard, no holding back) - "hold back / working you" doesn't parse - "Then I won't hold back— / I'll work you to the bone."
+- [ ] b047: SC_S/51/205/1 - こんな時代じゃ (in times like these) - "These are such times." reads oddly - "Times being what they are, / caution is surely needed, eh?"
+- [ ] b047: SC_S/51/206/0 - 難しく考える事はない (no need to overthink it) - "think it so hard" is awkward - "No need to overthink it. / Why, it's simple."
+- [ ] b047: SC_S/51/210/6 - 困った事ができた時でもよい (you may also come when you're in trouble) - the first sentence is a fragment and "Even" muddies the meaning - "Or come when you're in trouble. / I'll lend you my strength too."
+- [ ] b047: SC_S/51/197/14 - まさか (no way) - "Heavens, no." sounds prim for Tokisuza's wry voice - "Hardly. / We just share the road partway."
+- [ ] b047: SC_S/51/197/16 - あ《・》の《・》爺さん (emphasis dots on "that") - the stress is lost - "*That* old man" if the font has italics; otherwise leave it.
+- [ ] b047: SC_S/51/177/15 - 世間じゃ (people in general) - "around here" adds a place the JP doesn't have - "Folks call it a haunted temple, it seems,"
+- [ ] b047: SC_S/51/187/1 - "constables who are constables in name only" repeats itself - "You're not like those corrupt constables / who are lawmen in name only."
+- [ ] b048: SC_S/51/211/0: JP is お前も好きだねェ～, a teasing stock phrase ("you like this stuff too, eh?"). The EN drops も ("too") and the drawn-out ～. Suggest: "Heh, you're into this too, huh~?"
+- [ ] b048: SC_S/51/210/20: JP is んな事いったって ("easy for you to say"). "Even if ya say that" is too literal. Suggest: "Easy for you to say, / but curious is curious, dammit!"
+- [ ] b048: SC_S/51/224/4 and SC_S/51/225/12: JP is 立ち聞きさせてもらってた, which is breezy and cheeky. "havin' ourselves a little listen to somebody's talk" reads stiff. Suggest: "We were just doin' a little / eavesdroppin', is all."
+- [ ] b048: SC_S/51/224/9 and SC_S/51/225/7: JP is 〜が女だったとは… ("who'd have thought… was a woman"). The bare fragment ", a woman..." loses the surprise. Suggest: "Who'd've thought the famous Hinokami / of the Garyukan was a woman..."
+- [ ] b048: SC_S/51/229/1: JP is 黙って聞いてりゃ、いいたい放題いいやがって, and Kyogo is angry. The EN is too literal and the anger comes through soft. Suggest: "Here I am keepin' my mouth shut, / and you just run yours all ya like..."
+- [ ] b048: SC_S/51/223/3 and 223/4: The clause "What I can do for your sake—" is left hanging before "I've thought it over". It reads a little awkwardly. Suggest: 223/3 "won't you give me a chance, just once? / I've been thinkin' about what I can do" and 223/4 "for you, / in my own way."
+- [ ] b049: **SC_S/52/1/10**: The emphasis dots on そ・う・だ・ろ show Yukei pushing Kyogo to play along. "Is that not so" is flat. Suggest "Isn't that RIGHT, Horaiji?"
+- [ ] b049: **SC_S/52/1/12**: なァ？ is more prodding pressure on Kyogo. "Hm?" is weak. Suggest "Right?"
+- [ ] b049: **SC_S/52/1/18**: いつもの事 (with emphasis dots) means "this is his usual habit", part of the bluff. "It happens all the time" is vague. Suggest "This is his usual habit, but—"
+- [ ] b049: **SC_S/52/1/51**: "Is it not something that has nothing to do with us?" is a clumsy double negative. Suggest "Surely that has nothing / to do with us?"
+- [ ] b049: **SC_S/52/11/0**: "wasted needless time" says the same thing twice. Suggest "...We have lost time / on a needless detour."
+- [ ] b049: **SC_S/52/15/1**: 調子いいなァ is closer to "you've got it easy" or "lucky you" than "show-off". Optional: "Aww, / lucky you, {pr04}!"
+- [ ] b049: **SC_S/52/21/1**: The JP is causal: "you're not tired, so no dumplings?" Suggest "So you ain't tired, so you / don't need no dumplings, huh?"
+- [ ] b049: **Speaker headers**: 柄の悪い男たち, 茶屋の女 and 町人たち are still in Japanese. Check that their name tags are translated somewhere else.
+- [ ] b050: **44/17**: 本当ね: "So there is..." is stiff. Suggested EN: "Oh, you're right..."
+- [ ] b050: **44/27**: "his hands full": Inari's gender is debatable. Suggested EN: "must have quite enough to do".
+- [ ] b050: **45/5**: 物好き: "curious" can mean inquisitive. Suggested EN: "You are an odd one, too."
+- [ ] b050: **55/9**: The boy's rough 〜だぞ is softened. Suggested EN: "I was worried sick, y'know..."
+- [ ] b050: **69/0**: 私の事に興味がありますか: "interested in me?" reads as romantic, but she means her story. Suggested EN: "Do you... / wish to know about me?"
+- [ ] b050: **70/1**: The "that that" is clumsy. Suggested EN: "But perhaps that is why, with you, / I feel this way."
+- [ ] b050: **70/3**: ずっと: "Not ever..." is awkward. Suggested EN: "All this time..."
+- [ ] b050: **81/0**: The term string is heavy. Suggested EN: "The Hisui School, shogunate secret agents, are shinobi who have served the Tokugawa since olden times—"
+- [ ] b050: **84/5**: "rather" softens 随分と, and "eh?" is weak. Suggested EN: "My, my, what a forward / young lass you are."
+- [ ] b050: **86/4**: 見つかったとして. Suggested EN: "And suppose you do find this person— / what then?"
+- [ ] b051: `SC_S/52/88/0`: 生憎じゃが、儂は何も知らぬよ. "Missy" is added; the JP has no form of address. Suggested EN: "I'm afraid I know nothing at all."
+- [ ] b051: `SC_S/52/88/2`: 無縁のおいぼれよ. The よ is a flat statement, but "eh?" turns it into a question and makes the denial sound unsure. Suggested EN: "I'm just an old codger with no tie / to the name Kisaragi."
+- [ ] b051: `SC_S/52/124/0`: あなたまでそのような事を. "Even you say such things..." is a little ungrammatical. Suggested EN: "{pr05}... / Even you would say such things..."
+- [ ] b051: The old man's lines lean hard on "eh" (88/2, 88/11, 106/1, 107/0, 108/4). In the polish pass, swap a few for other old-man devices ("you see", "I'd wager", or none).
+- [ ] b052: 139/1 - そこまでいわれるのなら - "If you insist so" is awkward. - "Very well. / If you insist, I shall come."
+- [ ] b052: 140/13 - あの鍛冶屋め - the contempt of め is flat. - "...but that wretched smith..."
+- [ ] b052: 140/16 - 鍛冶を引き受けなかった - "refused to forge it": no sword has been mentioned yet. - "he insolently refused the commission,"
+- [ ] b052: 140/23 - 偽って - "I lied that it was" is clumsy. - "I claimed it was a gift for the shogun / and had him sink his fortune into forging it."
+- [ ] b052: 148/0 - わからないというのですか - "You too / do not know...?" is stilted. - "Are you saying / even you do not know...?"
+- [ ] b052: 150/5 - じゃねェのか - "ain't it?" doesn't scan grammatically. - "...on believin' in it, right?"
+- [ ] b052: 150/22 - 何が鬼だッ - "What oni?!" is weak. - "Wh-What oni?! / Oni, my foot!! Get rid of them, now!!" (or keep it short)
+- [ ] b052: 150/34, 153/2 - 名乗る名すら持たぬ - "Holding not even a name" is awkward. - "One without even a name to give— / a shadow—"
+- [ ] b052: 153/8 - いざ―――。 - "Now—" loses the call to battle. - "That is my enemy!! / Have at you—"
+- [ ] b052: 150/64 - "is Kido Clan..." - "is with the Kido Clan..."
+- [ ] b053: SC_S/52/166/1 - Yukei: the mood was tense for a meeting between acquaintances - "that was a rather tense air" reads stiffly - "Hmm, for a meeting of acquaintances, / the air was rather tense."
+- [ ] b053: SC_S/52/166/6 - 破戒僧 (a monk who breaks the precepts) - "corrupt monk" sounds like bribery, and the glossary has no ruling for this term - "Just a monk who's broken his vows." / "Just an apostate monk."
+- [ ] b053: SC_S/52/166/11 - 仮にも僧侶が二人 means "two monks, nominally at least" - the "of all people / supposedly" irony is gone - "Besides, with two monks here, of all people, / brawling at a shrine just won't do."
+- [ ] b053: SC_S/52/166/13 - Yukei's う、うむ・・・ is a flustered "indeed" - "Y-Yes, well..." is fine, but "I-Indeed..." keeps his formal register.
+- [ ] b053: SC_S/52/166/0 - ふざけた野郎 - "smart-mouthed" is a little narrow - "Damn, he's as infuriating / a bastard as ever..."
+- [ ] b054: **SC_S/53/1/12–13**: The run-on doesn't parse ("and his insisting all along… it seems the inquiry officers had threatened him"). Suggested EN: "and it seems he only kept insisting / he'd done it himself" / "because the inquiry officers / had threatened him."
+- [ ] b054: **SC_S/53/3/25**: "little by / little" is split across the line break. Suggested EN: "It means you need only grow, little / by little, without haste or hurry."
+- [ ] b054: **SC_S/53/3/53**: 所詮 is dropped. Suggested EN: "The Tokugawa age is but an age of power."
+- [ ] b054: **SC_S/53/6/4**: The word order is stiff. Suggested EN: "But that shop, / I intend to take over myself."
+- [ ] b054: **SC_S/53/7/1**: "act together with you all" is stiff. Suggested EN: "I too would like to join / you all from now on."
+- [ ] b054: **SC_S/53/9/0–1**: ならでは comes out as "are just like you—are they not?", which reads oddly. Suggested EN: "…are so very like you."
+- [ ] b054: **SC_S/53/14/1**: The break is awkward. Suggested EN: "I am already / all right, so..."
+- [ ] b054: **SC_S/53/20/3**: For 人望, "the people's trust" is clumsy. Suggested EN: "and the respect of all..."
+- [ ] b054: **SC_S/53/20/8**: For 将軍様, "shogun-sama" reads oddly. Suggested EN: "the Shogun himself".
+- [ ] b054: **SC_S/53/20/24**: "precious / to being human" is awkward. Suggested EN: "would have lost what is precious / in being human."
+- [ ] b054: **SC_S/53/21/4**: The contempt in なんぞ is lost. Suggested EN: "Why would the likes of the Arson / and Theft Patrol come all the way here..."
+- [ ] b054: **SC_S/53/1/5#cap** (all three occurrences): 翌日 is dropped. This is consistent with the project's other "Ryusenji Temple—time" captions, so I'd note it rather than fix it.
+- [ ] b055: SC_S/53/21/19 - 江戸に住む人々のために - "for the people who live in this Edo" sounds stiff - "we just do our job, / for the people of this Edo."
+- [ ] b055: SC_S/53/21/22 - 何か用事でも？ - "Have you some business" sounds too stiff and British for Mikuriya, whose voice is plain and gruff - "And you are...? / Got some business at this mansion?"
+- [ ] b055: SC_S/53/21/29-30 - 彼らならばきっと、我が一族のように…道を見誤る事はないかもしれん - "surely" followed by "may" hedges twice and reads awkwardly - "They, surely, / unlike my clan—" / "will not stray from their path..."
+- [ ] b055: SC_S/53/24/16 - 投げ文で密告 - "an anonymous letter" is more natural than "an unsigned letter" - "Somebody tipped 'em off / with an anonymous letter..."
+- [ ] b055: SC_S/53/21/11 - 終わりましたぜ～ - the drawn-out ぜ～ is only partly carried. Optionally: "Bo-oss, / we're 'bout wrapped up over here~!"
+- [ ] b056: SC_S/61/2/4, 61/2/6 - JP: 用件を伝えたら / 用件だけを御主に伝えられれば. - "Passed on the business" and "tell you the business" read oddly. - Suggested: "Once I have delivered my message" / "It is enough that I deliver my message to you."
+- [ ] b056: SC_S/61/2/7 - JP: 話を聞こうか？ - "Shall I hear it, then?" is stiff for Tokisuza's wry voice. - Suggested: "So, let's hear it."
+- [ ] b056: SC_S/61/16/2 - "More important," -> "More importantly,".
+- [ ] b056: SC_S/61/33/7#cap - JP: 幕府御用船船上. - "On the" is weaker than "Aboard" for 船上. - Suggested: "Aboard the Shogunate Ship—".
+- [ ] b056: SC_S/61/38/1 - JP: しょーがないじゃないか. - "It can't be helped!" is a bit flat for Kosuzu. - Suggested: "Well, what do you expect?!"
+- [ ] b056: SC_S/61/13/1 - "It's just something I thought, that's all." is slightly awkward. - Suggested: "I was only thinking it, that's all."
+- [ ] b057: **55/15** — 剣の道の果て: "the end of the sword's path I'm walkin'" is clunky. Better: "the end of the path of the sword I'm walkin'."
+- [ ] b057: **69/1** — お前さんも海が好き―――かい: "So you like / the sea too—do you." is awkward. Better: "So you like / the sea too—huh?"
+- [ ] b057: **75/5** — ―――こんな時代だ: "—It's times like these." reads unfinished. Better: "—These are the times we live in."
+- [ ] b057: **85/0** — 俗物 means philistine / common sort. "worldly" can read as a compliment. Better: "however common a sort / you might be, I won't blame you."
+- [ ] b057: **85/1** — Stiff. Better: "These times share the blame / for making people like that."
+- [ ] b057: **85/3** — あんたこそ is lost, and with it Kyogo's "look who's talking" comeback. Better: "Look who's talkin'. A mere retainer sayin' / stuff like that'll lose his head, y'know?"
+- [ ] b057: **86/0** — "What covers the world... worthless trouble" is stiff. Better: "These days the world's buried / in nothin' but petty troubles."
+- [ ] b057: **86/4** — 日本《くに》: "this Japan" is odd. Better: "The exact opposite of our country."
+- [ ] b057: **87/18** — "go under Edo Castle" can be misread as "fail". Better: "...get hauled beneath Edo Castle."
+- [ ] b057: **Fufusai voice (general)** — His JP is Edo-rough (ちまった, こった, やがって, あんじゃねえ) on top of a refined 君/～かね layer. The EN catches it in places ("'em", "Whoops", "crackpot old man") but runs neutral in 86/0, 86/1 and 86/15. A light pass with more contractions would help. There's no style-reference row for him yet; one should be added.
+- [ ] b057: **89/0** — "—I-Is that so?" Optional softer reading: "—O-Oh, really?"
+- [ ] b058: **SC_S/61/100/0, 102/0, 133/0**: これからもよろしく as "I'm counting on you from here on (too)" is a stock calque. Options: "Let's keep looking out / for each other, okay?" (Misato) or "Mm— / Let us keep at it together." (Yukei).
+- [ ] b058: **SC_S/61/99/2, 102/1**: 良かったらこれ… as "if you'd like, this is..." trails off awkwardly. Option: "Um, this is for you, / if you'd like..."
+- [ ] b058: **SC_S/61/99/3**: "Please... eat it later." is a bit stiff for Misato. Option: "Have it... later, okay?"
+- [ ] b058: **SC_S/61/98/9-11**: the clause order is fragmented, and "I had never thought very much..." lands flat. Option: "Until now, / my own power," / "or why I was / born into this world—" / "I'd never given / them much thought..."
+- [ ] b058: **SC_S/61/131/2**: "Where there are monks, there are mountaintops. That is the rule." is clunky. Option: "A monk's place, as everyone / knows, is atop a mountain."
+- [ ] b058: **SC_S/61/131/9**: "Allow me to thank you. / Thank you." is redundant. Option: "Let me say it properly. / Thank you."
+- [ ] b058: **SC_S/61/121/4**: "it is dangerous alone" leaves out "to go". Option: "Kosuzu-dono, it is dangerous to go alone."
+- [ ] b058: **SC_S/61/122/2**: "The sea—huh." is a bit casual for Yukei. Option: "The sea—is it."
+- [ ] b058: **SC_S/61/174/4-7**: おじさん→"mister" matches 62.json ("Good-bye, mister!!"), so keep it. But "old geezer" overshoots おっさん. Option: "Well, I suppose I am / a middle-aged fella, sure."
+- [ ] b058: **SC_S/61/186/43**: the speaker label 雄慶の声 has no EN in the glossary. Add "Yukei's Voice", as already exists for 小鈴の声.
+- [ ] b058: **SC_S/61/185/5**: the あめんぼ→"A meerkat?" pun adaptation works, and the follow-up in 185/6 still lands. Approved.
+- [ ] b059: SC_S/61/194/3 - 邪魔だってんだよッ！！ ("I'm telling you, you're in the way!!", a rough shout) - the line is accurate but a bit flat for Kyogo's brash voice - "I said outta my way, dammit!!"
+- [ ] b060: **SC_S/62/4/1–2** - 楽しかったは楽しかったのだが - "enjoy" appears in both rows, so the pair stumbles, and "I suppose" isn't in the JP. -> "I-I was aboard with you as well, and" / "it was fun, it was, / but still..."
+- [ ] b060: **SC_S/62/2/3** - Kyogo: 今までの鬼と同じだぜ - "Same as the oni up to now." is stiff and loses his ぜ swagger. -> "Same as all the oni we've fought, huh."
+- [ ] b060: **SC_S/62/23/1** - 若え内の苦労は幾らでもするもんさ - "is something you take all you can get of" is clunky. -> "hardship while you're young / is worth all you can get."
+- [ ] b060: **SC_S/62/13/22** - Yukei: そうだが？ - "And you?" was added. -> "Indeed we are. What of it?"
+- [ ] b060: **SC_S/62/13/24** - 遠路はるばる - "over so long a road" doesn't fit a sea voyage. -> "for escorting it all this way."
+- [ ] b060: **SC_S/62/25/4–5** - "That's why, I'd say. Drawn to you, lots of comrades gather around." is choppy. -> "That's probably why / so many comrades are drawn to you."
+- [ ] b060: **SC_S/62/23/3** - Kyogo: 思いやがって - his roughness is flattened. -> "Easy for you to say, damn it..."
+- [ ] b060: **SC_S/62/28/1–7** - グッバイ joke - the hyphenated "Good-bye" reads as plain English. Consider "Goodbye" in quotes, like the loanword convention for Jurota.
+- [ ] b060: **SC_S/62/14/0** - The emphasis dots on な・つ・か・れ・る are lost. -> "Didn't think you'd get so attached to me."
+- [ ] b061: SC_S/62/33/5 - ま、そのうちでいいさ ("eh, someday is fine") - "in time is fine" reads stiffly - "Well, someday's good enough."
+- [ ] b061: SC_S/62/43/3 - speaker tag says Kyogo, but the JP carries on Yukei's sentence from 43/2 (it ends with でな, Yukei's style), and Kyogo answers at 43/8. The English correctly continues Yukei's speech. Check the name tag in-game; it may be an extraction slip or come from the original. Also 幕臣 here is plain "retainers"; the glossary has "shogunate retainer". Fine if the line can't fit it.
+- [ ] b061: SC_S/62/43/17 - ほえ～、すごい人がいたんだね is an exclamation, not a question - "Whoa, what an amazing person!"
+- [ ] b061: SC_S/62/43/18 - しかしな ("but, you see") - "However." as a sentence on its own is stiff - "But, you see, because that ascetic worshiped / tengu, he was driven out of Kyoto."
+- [ ] b061: SC_S/62/43/20 - 外法である天狗の《力》 ("the tengu's power, which is Gehou") - "the tengu's power, the Gehou—" reads like a list - "For using the tengu's power—the Gehou— / as one who had violated the Buddha's law."
+- [ ] b061: SC_S/62/57/5 - 生臭坊主 (a monk who breaks his precepts, a jab) - "worldly" is too mild for Kyogo's dig - "Heh, some holy man you are..."
+- [ ] b061: SC_S/62/69/0 - 鴨さん: the townsman says "Kamo-san", but "-san" was dropped, while 69/9 keeps "Serizawa-han" - "Just the other day, Kamo-san's ghost showed / up and put a scare into some samurai."
+- [ ] b061: SC_S/62/70/3 - どうせ逃げられんぞ is a taunt; "you know?" is limp - "You've got nowhere to run!"
+- [ ] b061: SC_S/62/70/4 - 叩き斬ってやるわッ ends on ッ but the English has no exclamation mark - "Heh heh heh, / I'll cut you to pieces!"
+- [ ] b062: `SC_S/62/95/18` - 壬生さ《・》ん《・》 has emphasis dots on さん: Okita, talking about a deserter, slips into the respectful -san. Yukei's next line (お主、壬生の事を…) reacts to that slip. The English drops the stress, while `90/3` did carry its emphasis dots as "that" in quotes. Consider "Mibu-san... grieved more than anyone" or something similar to show the slip.
+- [ ] b062: `SC_S/62/95/9` - 局―――つまり、組を抜ける事は即、死を意味します: the "局, that is, the corps" gloss is lost, and the dangling dash reads oddly. Suggested: "Deserting the corps—leaving our ranks— / means immediate death."
+- [ ] b062: `SC_S/62/105/2` - くれぐれも ("whatever you do") is dropped. Suggested: "Whatever you do, if you find Mibu, / do not try to fight him."
+- [ ] b062: `SC_S/62/90/19` - 手持ち無沙汰だった means "I've been bored stiff / had time on my hands"; "I got nothin' to do" is flat. Suggested: "Came all the way to Kyoto, / and I've been bored stiff."
+- [ ] b062: `SC_S/62/90/6` - よく御存知で means "You are well informed"; "You know a great deal" is slightly off. Suggested: "You are well informed, / swordsman of the Ryusengumi."
+- [ ] b062: `SC_S/62/93/1` - あァ、迷惑をかけたな: "Yes." reads as an answer to a question. Suggested: "Ah. Sorry for the trouble."
+- [ ] b062: `SC_S/62/70/17` - 処分するのだ: the bare "Dispose of him." reads like an order. Suggested: "They dispose of him."
+- [ ] b063: **105/5**: "you could not win" is a little stiff. Suggest "you cannot beat him."
+- [ ] b063: **107/20**: "The Matsudaira house means the Aizu domain" is clunky. Suggest "The Matsudaira house rules / the Aizu domain—a noble house of the northeast."
+- [ ] b063: **107/24**: "no stretch to say he governs the city's peace" reads awkwardly. Suggest "it is no stretch to say / Kyoto's peace rests in his hands."
+- [ ] b063: **111/23**: な？ comes out as "C'mon?", and the question mark is odd. Suggest "C'mon, whaddaya say? / I'll show ya a real good time."
+- [ ] b063: **112/16**: この通り is said with a bow; "I beg you—" is fine, but "Please, I ask your pardon—" fits better.
+- [ ] b063: **112/21**: The glossary has "Taro-bo", but the enemy data (DAT_MAP_REI_ENEM) has "Tarobo". The name of Atago's great tengu is usually written "Tarobo". Not this batch's error, but the two need one form.
+- [ ] b063: **134/0**: 違う事あれへんやろ answers the "wrong" choice; "Ain't nothin' wrong about it" is ambiguous. Suggest "No way I'm wrong. / Only humans do that kinda thing."
+- [ ] b063: The style reference has no row for Montenmaru. Suggested row: Kansai わい/〜や/〜へん/〜で/はん, carried in English by "ya", dropped g's, "ain't", "pal". The batch already uses this voice consistently.
+- [ ] b064: `SC_S/62/152/0#cap`: 茶屋内 should match the later "Teahouse Rear" caption. Suggest "Teahouse Interior—9 p.m."
+- [ ] b064: `SC_S/62/152/1`: 暗ェ部屋だな comes out flat. Suggest "Damn, it's dark in here..."
+- [ ] b064: `SC_S/62/152/8`: 御苦労であった. "Well done on the journey" is awkward. Suggest "You must be weary from your journey from Osaka."
+- [ ] b064: `SC_S/62/153/1`: 此度は. "this time" is a calque. Suggest "We are grateful for your kind invitation."
+- [ ] b064: `SC_S/62/153/8`: 徳川幕府 is shortened to "the shogunate". Suggest "the Tokugawa shogunate".
+- [ ] b064: `SC_S/62/165/1`: 推す. "recommends" should be past tense: "recommended you". Could also give 翁 as "Elder Enku".
+- [ ] b064: `SC_S/62/167/1`: "how's one guy build it" reads rough. Suggest "how's one guy s'posed to build it alone?"
+- [ ] b064: `SC_S/62/167/35`: the emphasis dots on 江戸がある / 幕府がある are lost. Could stress it: "There's a shogunate / 'cause there's *Edo*, ain't there?" (italics or caps only if the font supports them).
+- [ ] b064: `SC_S/62/168/0`: そこまでいわれると照れる means "you praising me that much makes me blush". Suggest "Sayin' it like that, ya got me blushin'."
+- [ ] b064: `SC_S/62/177/5`: the lord's register is a bit flat. Suggest "Tonight I have heard / a most enjoyable discussion."
+- [ ] b065: SC_S/63/23/4 - Kosuzu: nobody judges good or bad before helping - "decides first ... before" says the same thing twice - "Nobody stops to decide if that person's / good or bad before helping, right?"
+- [ ] b065: SC_S/63/24/7 - 何とかなんじゃねェの？ - Kyogo's shrug comes out a bit neutral - "Eh, we'll manage somehow, won'tcha think?" or "Eh, we'll manage somehow."
+- [ ] b065: SC_S/63/24/9 - ここに倒れている松平殿 - "who is lying here" is stiff - "Horaiji... You said that to Matsudaira-dono, / lying there, did you not?"
+- [ ] b065: SC_S/63/25/0 - この野郎、うるせェな - "this guy's noisy" is flat for Kyogo - "This bastard won't shut up—"
+- [ ] b065: SC_S/63/28/11 - そういう奴らのためにも・・・よ - "too" alone on line 2 reads badly - "For guys like them, too... / y'know."
+- [ ] b065: SC_S/63/24/32 - ゴホッ、ゴホッ - consider "*Cough, cough*!!" to show it's a sound effect, not speech.
+- [ ] b065: SC_S/63/27/0#cap - 昼六ツ刻 - this is the only use of 昼六ツ in the script. Daytime 六ツ = 6 a.m. is right and fits the scene (they're packing to leave). No change.
+- [ ] b066: **SC_S/71/0/14**: "Heaven's judgment cannot be waited on" is clunky for a hero's set-piece chant. Suggested: "We cannot wait on Heaven's judgment— nor rely on this world's justice—"
+- [ ] b066: **SC_S/71/0/16**: "we judge in darkness and punish" is stiff. Suggested: "...we judge it in darkness and deal out punishment."
+- [ ] b066: **SC_S/71/0/26**: "Rotten scum like you, we punish in Heaven's place!!" has odd word order. Suggested: "Damn right!! We'll punish rotten scum like you in Heaven's stead!!"
+- [ ] b066: **SC_S/71/13/0**: "what're ya sayin', you?" is awkward. Suggested: "Ha ha ha, what're ya on about, you?"
+- [ ] b066: **SC_S/71/18/0**: "like nothin' else, though" is clunky. Suggested: "Talk about a pain in the neck, though."
+- [ ] b066: **SC_S/71/36/3**: "It's work, work." Suggested: "Got a job, pal. A job."
+- [ ] b066: **SC_S/71/21/2**: "no ma'am" is an odd tag for a crowd-hawker. Suggested: "...it's not all gloomy news out there, folks!"
+- [ ] b066: **SC_S/71/24/2**: The drawn-out よォ～く is flattened. Suggested: "Hmmm. Now I know rea~lly well how you see me."
+- [ ] b066: **SC_S/71/24/1 vs 21/7**: 瓦版屋 is "broadsheet seller" in 21/7 but "broadsheet writer" in 24/1 and 35/6. Pick one, or keep the split on purpose (she writes and sells).
+- [ ] b066: **SC_S/71/37/2**: "So here you both were." Suggested: "So this is where you two were."
+- [ ] b066: **SC_S/71/21/3**: "insect songs" could be "insect-song listening".
+- [ ] b067: SC_S/71/101/1, 102/1, 107/1 - 俺で良ければ力になる - "if I will do" reads stiffly in English - "Of course. If I can be of use, I shall lend you my strength." / "If I can be of use, I shall help you." / "If this humble monk can be of use, I shall help you."
+- [ ] b067: SC_S/71/106/1 - 達観しすぎるのもどうかと思うが - the JP says being too detached is not ideal; the EN reads as though Yukei is talking about his own conduct - "Rising too far above it all is not ideal either, but for a man, the fewer worries the better."
+- [ ] b067: SC_S/71/94/0 - そっけないな - "Curt, are we?" is a slightly odd tag - "How curt. Well, keeping calm is the first step to success."
+- [ ] b067: SC_S/71/76/3 - いいからいいからッ - "Never mind, never mind!" is weak for Kyoka pushing the sheet on them - "Oh, just take it, take it! Here you go—"
+- [ ] b067: SC_S/71/87/6 - 心強い - here it means "reassuring", not "brave" - "With {pr04} around, I feel so much safer."
+- [ ] b067: SC_S/71/55/4, 109/4 - 噂なのだけど - the trailing "but..." is just a lead-in in the JP and dangles in English - "...it's a rumor going around Ryogoku..."
+- [ ] b067: SC_S/71/115/2 - この仕事 - "job" comes right after "Our job" in 115/1 - "and I would say this mission is the very symbol of that."
+- [ ] b067: SC_S/71/68/0 - ええ、そうよねッ・・・ - this line has no stutter in the JP (70/0 does) - "Yes, that's right..." (optional)
+- [ ] b067: Speaker labels 元気な少女の声 (87/0) and 野太い男の声 (98/0) show in Japanese in the row headers. If the Speakers table has no rows for them, Japanese will be left in the game: "Cheerful Girl's Voice" and "Gruff Man's Voice", in the same style as "Young Woman's Voice".
+- [ ] b068: **SC_S/71/141/3**: the speaker field says Yukei, but the line finishes Kyogo's sentence from 141/2 (現れねェとは). The EN is correctly in Kyogo's voice. This looks like a speaker carry-over in the metadata; check the in-game nameplate.
+- [ ] b068: **SC_S/71/120/11**: なあ、{pr03}？ "Is it, {pr03}?" is a correct tag question after "nothing so grand", but it is stiff across a box break. Suggest "Right, {pr03}?".
+- [ ] b068: **SC_S/71/120/7**: 瓦版――― is Yukei naming her by her trade. "The broadsheet girl— why, it is Kyoka-dono." reads clearer.
+- [ ] b068: **SC_S/71/176/1, 180/1**: ほころびが出ちゃった: "the cracks are showing" is the natural English idiom.
+- [ ] b068: **SC_S/71/164/0**: 良かったあ～ came out as "Yay!", which drops the relief. Suggest "Really? Phew, I'm so glad~!".
+- [ ] b069: SC_S/71/220/1-2 - 忍びの私には、何に対して迷う余地があるのか、さっぱり解せませんが: the clause split reads tangled ("what there is to hesitate over, / I cannot understand at all"). Suggest "As a ninja, I simply cannot see" / "what there is to hesitate over..."
+- [ ] b069: SC_S/71/227/1 - 前から約束していた: means "arranged beforehand", not "long ago". "long ago" overstates it. Suggest "Something we had arranged beforehand— you might say."
+- [ ] b069: SC_S/71/233/0 - ほとぼりが冷めたらでもいいから: "Once things cool down is fine, but..." is clunky. Suggest "Even if it's after things cool down, won't you let me in on that scoop?"
+- [ ] b069: SC_S/71/198/1 - 冷てェ奴だな: "Cold, man..." is clipped flat. Suggest "You're a cold one, ya know..."
+- [ ] b069: SC_S/71/232/1 - 何だか、おかしなやりとりね: a bit neutral for Kyoka. Suggest "What a weird back-and-forth."
+- [ ] b069: SC_S/71/216/1 - 肩の力を抜いて構える: "stand ready with your shoulders at ease" is literal. Suggest "Whatever the situation, you stay so relaxed—"
+- [ ] b070: **268/0**: In 彼らだって, "either" reads oddly. Better: "They wouldn't go off and leave you behind."
+- [ ] b070: **272/7**: "What interesting broadsheet" has a grammar slip. Better: "What sort of interesting broadsheet are you selling today?"
+- [ ] b070: **280/3**: 大宇宙党―――、ねェ・・・: "is it..." is awkward. Better: "The Great Cosmos Squad— huh..." This also matches the "eh..." in 287/14.
+- [ ] b070: **287/0**: Stiff word order. Better: "They say this Great Cosmos Squad never runs or hides, but shows itself right in front of people."
+- [ ] b070: **289/3**: For ホントだ, "Really!" can read as a question. Better: "It's true!"
+- [ ] b070: **301/3**: Clunky. Better: "What one person can't shoulder alone, a few more heads can handle, you know."
+- [ ] b070: **296/5**: "More importantly" is stiff for Kyogo. Better: "Anyway, let's start investigatin' in Ryogoku while the sun's still high!"
+- [ ] b070: **278/3**: For ずばり, "I'd wager" softens his "already solved" boast. It fits Shido's voice, so it's acceptable.
+- [ ] b071: `SC_S/71/315/13`: 世にいう means "what people call", not "as the saying goes". Suggested EN: "And that is how what people call the Ryogoku River Opening fireworks began."
+- [ ] b071: `SC_S/71/315/14`: Kosuzu's かなァ is wondering, and "maybe" flattens it. Suggested EN: "Then I wonder if the people who died are watching the fireworks from above the clouds too."
+- [ ] b071: `SC_S/71/317/1`: 称えたいものだ is a wish ("one hopes to"), and "I would always praise" is stiff. Suggested EN: "May we always praise the beauty of fireworks without forgetting their true meaning."
+- [ ] b071: `SC_S/71/344/6`: "You know… y'know?" says the same thing twice in one line. Suggested EN: "Not wantin' soba? That's downright sacrilege, y'know?"
+- [ ] b071: `SC_S/71/324/7`: "huh?" is awkward with a threat. Suggested EN: "Ah-ah, don't move, okay?"
+- [ ] b071: `SC_S/71/315/8`: 《コロリ》 (cholera) is reduced to "an epidemic". Optional EN: "an epidemic of korori spread."
+- [ ] b071: `SC_S/71/315/1`: Misato's ですもの softness is lost. Suggested EN: "…it's even in woodblock prints, after all."
+- [ ] b071: `SC_S/71/313/10` and `314/3`: Tokisuza ends both lines with ね as "you see". The repeat is a little mechanical. Optional: make one of them "…mind you."
+- [ ] b072: **SC_S/71/345/3 and 346/2.** JP: 今日という今日は. "Today of all days" is a calque; it means "this time for sure". Suggested EN: "This time I'm gonna nab her for sure." and "This time I was gonna nab her for sure,"
+- [ ] b072: **SC_S/71/357/6.** JP: 見たとか見なかったとか is a hearsay hedge. "saw it, or maybe didn't, or somethin'" reads a bit literal. Suggested EN: "...the daughter of a sake shop I go to in Oji supposedly saw it or somethin'..."
+- [ ] b072: **SC_S/71/360/8.** Jurota's voice: "cutting edge" could take his dropped g, "cuttin' edge".
+- [ ] b072: **SC_S/71/344/22.** JP: よッ―――と. "Hup— there," is a little awkward. Suggested EN: "Hup—there we go,"
+- [ ] b072: Glossary terms are consistent: Great Cosmos Squad, Following Lantern, Oji Inari Shrine, guardhouse, broadsheet, Okawa, Seven Wonders of Honjo, Naito-Shinjuku, Jurota and "Courier Boy".
+- [ ] b072: Voices hold:
+- [ ] b072: The girl's Kansai rough speech comes through as "ya / yer / 'kay".
+- [ ] b072: Kyogo stays brash.
+- [ ] b072: Yukei is formal with no contractions, and uses "this humble monk" only where 拙僧 appears.
+- [ ] b072: Misato is soft.
+- [ ] b072: Jurota's loanwords ("frenz", "o-pen", "Just a mo-ment") carry well.
+- [ ] b073: `SC_S/71/372/0` - お前な・・・ - "You know..." reads like a filler. - "Look, you... You didn't get a word I said, did ya?"
+- [ ] b073: `SC_S/71/375/0` - つれないねェ - "as ever" is added. - "Tch. You're no fun."
+- [ ] b073: `SC_S/71/378/5` - そりゃ怒られるんじゃ・・・！？ - "of course he got mad...!?" doesn't fit the shocked tone. - "Th-That'd make anyone mad...!?"
+- [ ] b073: `SC_S/71/378/20` - そいつは頼りになる - "a reliable man to know" is stiff. - "Oh? Then we are in good hands."
+- [ ] b073: `SC_S/71/378/33` - お祓いを受けたり (all under らしい) - the tenses clash with 378/34. - "Yeah. Parents with daughters of the right age have been gettin' purified at Oji Inari Shrine,"
+- [ ] b073: `SC_S/71/382/0` - なんでェなんでェ ("what's with you") - "What, what?" is odd English. - "Hey, what's the big idea?"
+- [ ] b073: `SC_S/71/383/2` - 話のつまらねェ飛脚ってェイメエジ - the line is clunky. - "I ain't about to get famous with the "image" of a courier with boring stories."
+- [ ] b073: `SC_S/71/386/21` - やはり ("as I thought") is dropped. - "Just as I thought, this may not be the same Following Lantern of old that only gave people a fright."
+- [ ] b073: `SC_S/71/394/0` - "Ah—." has a stray period after the dash. - "Ah—"
+- [ ] b073: `SC_S/71/394/8` - それより - "More importantly" is stiff for Kosuzu. - "Anyway, I'm so glad you're both doing well!"
+- [ ] b073: `SC_S/71/399/15` - the colon clause is awkward for the boy's speech. - "a girl who'd caused a big fuss a while back, snatched by the Following Lantern—"
+- [ ] b074: `SC_S/71/409/0`, `409/15` - 何だとォ: "What did you say?!" - "Whaddya say" can read as "how about it?" - "What'd you say, you wench?!" / "Wh-What'd you say?!"
+- [ ] b074: `SC_S/71/403/1` - 手を拱いて - "sit here with folded arms" is literal - "while we sit idly by,"
+- [ ] b074: `SC_S/71/407/1` - もういいかい？ - "Is that okay?" is flat - "That's all we know. Can we go now?"
+- [ ] b074: `SC_S/71/407/6` - "a real pain of a story" is clunky - "Tch. This is gettin' to be a real pain..."
+- [ ] b074: `SC_S/71/409/16` - "Here I been listenin' quiet, and you just keep goin', you shrew!!"
+- [ ] b074: `SC_S/71/412/12` - はいッ is a fighting shout, not "yes" - "Hyah!!"
+- [ ] b074: `SC_S/71/412/24` - この大切な時期: an important time, because the River Opening is coming - "With the big day this close, I can't afford to get hurt!"
+- [ ] b074: `SC_S/71/412/35` - JP is a conditional, so the "?" is wrong - "You saved not just me but one of our craftsmen too,"
+- [ ] b074: `SC_S/71/419/11` - "—or so it's supposed to: Bentendo!" is awkward - "—supposedly, anyway. Bentendo!"
+- [ ] b074: `SC_S/71/419/17` - 気にせず上がって means "never mind, come on in", not "don't mind me" - "Oh, never mind, just come in and wait. I'll go check the main house."
+- [ ] b075: SC_S/71/426/15 - 脚を伸ばされていたのだ - "Why had you gone" is the wrong tense. - "why did you go all the way to Oji Inari Shrine, Miya-dono?"
+- [ ] b075: SC_S/71/428/6 - その、まさかでね - "That 'surely not' is exactly it" is clunky. - "Oh, you know that much? Yeah, it's just what you feared..."
+- [ ] b075: SC_S/71/428/22 - 攫った娘を帰す、か - The plural "girls" generalises; only one case is known. - "It snatches a girl, then sends her back, does it?"
+- [ ] b075: SC_S/71/429/12 - Kyogo: おうよ、どんと任せとけってんだ - Flatter than his voice. - "Damn right! Leave it all to me!"
+- [ ] b075: SC_S/71/429/5 - 弟弟子《た　け　る》 - The ruby name is dropped. Optional: "...the young miss and our junior, Takeru."
+- [ ] b075: SC_S/71/442/4 - 梃でも動かん - Could keep the image. - "He won't budge now, not even with a crowbar."
+- [ ] b075: SC_S/71/426/16 - Miya: 知ってるかしら - The soft かしら is gone. Fine for her brisk voice; no change needed.
+- [ ] b076: `SC_S/71/453/0`, `453/9` - 『』 quotes - the style map has 『』 -> '...', but the EN uses outer double quotes. た～まや～ is drawn out, so "Taaa-mayaaa!" would carry it better. The senryu adds "all night long", and its ending is clunky. Suggest: `'On the bridge, only "Tamaya! Tamaya!"— why not "Kagiya"? Heartless—a key with no lock!'` The 情/錠 pun is still clear.
+- [ ] b076: `SC_S/71/453/6` - 手代 means a clerk, not a head clerk (that would be 番頭). - "Seishichi, who'd served as a clerk under the sixth Kagiya, struck out on his own,"
+- [ ] b076: `SC_S/71/454/10` - 武流ッ――― - "Takeru—." has two kinds of punctuation stacked. - "Takeru!"
+- [ ] b076: `SC_S/71/454/13` - "The master is?" reads awkwardly. - "The master? Is everyone else gathering too?"
+- [ ] b076: `SC_S/71/454/14` - さァ、あんたひとりなんじゃない？ - the tag question is awkward. - "Dunno. Probably just you, right?"
+- [ ] b076: `SC_S/71/455/16` - 単純明快 - "simple and plain" reverses the idiom. - "Ain't nothin' to it. Plain and simple."
+- [ ] b076: `SC_S/71/455/37` - してやがる - the master's roughness flattens here. - "Takeru, what color are them feelings of yours?"
+- [ ] b076: `SC_S/71/446/2` - "pretty... pretty much" repeats the word. - "Sure, today's fireworks are beautiful, but they're all pretty much the same."
+- [ ] b076: `SC_S/71/442/20` - 流石に詳しいのね - "know your stuff" is slightly slangy for Misato. - "Hee hee. You really are an expert, Takeru-kun."
+- [ ] b076: `SC_S/71/458/0` - やっぱり、そうですよね - "Yeah, I guess so after all..." is clunky. - "Yeah... I figured."
+- [ ] b076: `SC_S/71/442/10` - こんにちは -> "Good evening" works only if the scene is at dusk (the glossary caption says 6 p.m.). Otherwise use "Hello".
+- [ ] b077: SC_S/71/460/13 - 弁天堂《うち》 - the "our place" ruby is lost - "...our Bentendo could go under, couldn't it?"
+- [ ] b077: SC_S/71/461/12 - いや、丁度いい - "No, this is just right" reads stiff - "No, perfect timing. Horaiji, here's water."
+- [ ] b077: SC_S/71/466/1 - 花火師諸兄 - "fireworks gentlemen" is awkward - "the fireworks makers here, and the master"
+- [ ] b077: SC_S/71/470/16 - な、蓬莱寺？ - "Eh, Horaiji?" - "Right, Horaiji?"
+- [ ] b077: SC_S/71/477/7 - 意外と顔が広い - "surprisingly" is dropped - "you know a surprising lotta people"
+- [ ] b077: SC_S/71/477/18 - 久々に会った - "finally met" adds impatience that isn't in the JP - "Since it's been so long since we last met,"
+- [ ] b077: SC_S/71/477/25 - は・・・はァ - this is a doubtful "uh, okay", not "Yes" - "Uh... okay."
+- [ ] b078: `477/38`: 活きのいいネタ is a sushi pun ("freshest catch") and it's lost. Suggested: "your freshest catch of top-grade powder".
+- [ ] b078: `477/44`: 泊まってくがいい is an offer, but the EN sounds like an order. Suggested: "It's late now. Place is filthy, but you're welcome to stay the night."
+- [ ] b078: `481/7`: the stammered おいら…おいらは is dropped. Suggested: "I... what am I supposed to do?!"
+- [ ] b078: `481/16`: 青瓢箪 means "pale weakling", and the thug's swagger is thin. Suggested: "Well, if it ain't Bentendo's pasty little weakling."
+- [ ] b078: `481/19` and `481/28`: the thugs' ぜ/やがる roughness is flattened. Suggested: "That's real convenient." / "Listen to that voice crack."
+- [ ] b078: `488/23`: ends with a period but is a question. Change to "?".
+- [ ] b078: `488/30`: "I daresay" doesn't work tacked onto a question. Suggested: "Wouldn't you call that a luxury, hm?"
+- [ ] b078: `488/37`: "Give Takeru's back a good push" is a calque. Suggested: "Give Takeru a little push from behind, would you?"
+- [ ] b078: `488/48`: stilted. Suggested: "You're... not real fireworks makers!"
+- [ ] b078: `488/51`: "him" has no antecedent yet. Suggested: "cries to the master the right way".
+- [ ] b079: 73 - 用心棒を雇うほど…信用ならなかった - the EN is clunky - "Did you trust us so little you had to go hire muscle?"
+- [ ] b079: 77 - 後生大事に - "like it's your life" is off - "like your life depends on it!!"
+- [ ] b079: 104 - その代わり - "in exchange" is stiff - "But if ya do, don't think you lot are gettin' outta here alive."
+- [ ] b079: 112 / 141 - 見参 / 見ッ参ッ - "here I am!!" is a flat sentai entrance line, and the staccato ッ in 141 is lost - "Momokage, has arrived!!" / "Akakage—has—arrived!!"
+- [ ] b079: 113 - ふざけやがって - "Are you kiddin' me?!" fits better.
+- [ ] b079: 119 - "throw this fire" - "Once I throw this, Bentendo's finished either way!!"
+- [ ] b079: 129 - 消えぬ例はない - "will ever fail to die" is a clumsy double negative - "no flame of evil has ever gone unquenched."
+- [ ] b079: 154 - 先生方 - "Sensei" for hired ronin is fine, but "Gentlemen, if you please!" reads more naturally.
+- [ ] b079: 160 - 頭数がそろいやがった - "now the numbers are even" is loose - "Perfect, now you've got enough of you to be worth it!"
+- [ ] b080: `SC_S/72/1/1`, `32/2` - 悪が栄えた試しはない ("evil has never once prospered") - "and it never will" isn't in the Japanese. It works as a catchphrase, so polish pass only. - "Never in this world has evil— ever once prospered!!"
+- [ ] b080: `SC_S/72/6/0` - いいじゃねェかよ ("what's wrong with that?") - "Ain't that fine?" reads oddly. - "Eh, what's the harm?"
+- [ ] b080: `SC_S/72/21/9` - お《・》い《・》ら《・》 (emphasis dots on his humble "I", the moment he slips into Takeru's own voice) - the emphasis is lost. - "The reason I—yes, me—can keep going isn't only because it's Bentendo."
+- [ ] b080: `SC_S/72/31/20` - 死んで貰うとしよう ("you'll die here") - "I'll have you die here" sounds stilted for a villain. - "Sorry, but playtime is over. Time for you to die."
+- [ ] b080: `SC_S/72/32/35` - なんでェ、なんでェ ("what's this, what's this?!") - "What, what?!" is flat for Kurokage. - "What the heck?!"
+- [ ] b080: `SC_S/72/42/40` (`SC_S/72/40/0`) - このクソ忙しい時に ("at this damn busy moment") - "At a time this damn busy..." is clunky. - "Of all the damn times..."
+- [ ] b081: `SC_S/72/42/10`: 見させていただきました is humble and polite. Shido is a fussy-polite speaker, so: "Indeed, I took the liberty of watching..."
+- [ ] b081: `SC_S/72/46/1`: In "glad of it", "it" is unclear (it means the Squad being finished), and "Though" is extra. Suggested EN: "From the standpoint of those they judged, some may well be glad to see them gone."
+- [ ] b081: `SC_S/72/52/1`: "But breaking isn't all there is to this world." reads better.
+- [ ] b081: `SC_S/72/52/2`: For 蘇る: "Perhaps they'll rise again."
+- [ ] b081: `SC_S/72/52/7`: 失礼しますよ is a leave-taking here: "I'll take my leave, then..."
+- [ ] b081: `SC_S/72/52/15`, `SC_S/72/62/15`: The "—." endings break the punctuation map. Use "A dumpling skewer..." (a trailing pause, not a cut-off) and "Don't tell me, you're—".
+- [ ] b081: `SC_S/72/62/14`: The furigana 魂《こころ》 points at "heart". "the heart of an oni" would carry the reading, and 62/15 would then match. "soul" is still acceptable.
+- [ ] b082: **SC_S/73/0/6** - "I'll take you on" if you still want to fight - "though" at the end sounds odd. - "If you still wanna go, I'll take you on, y'hear?"
+- [ ] b082: **SC_S/73/0/18** - 命ぎりぎりの死闘 - "right on the edge" is clumsy. - "Not that they were weak. I fought deathmatches with my life on the line."
+- [ ] b082: **SC_S/73/0/23** - the dots on も《・》の《・》 stress "this" - the stress is gone in English. Optional fix: "this is *it*—what I've been looking for."
+- [ ] b082: **SC_S/73/0/34** - 鬼道衆に風穴を空ける - "blow a hole in us, the Kido Clan" sounds stiff. - "Do that, and you'll surely tear a hole in the Kido Clan."
+- [ ] b082: **SC_S/73/10/5** - 帰《け》ェるんだよ, rough slurred speech - plain "Home." loses Kyogo's swagger. - "Goin' home, what's it look like?"
+- [ ] b082: **SC_S/73/10/8, 10/18** - "—." is doubled punctuation. - "Kudo— I still owe you one." / "...that you won't give up—"
+- [ ] b082: **SC_S/73/10/27** - 仲間・・・か。 - "is it?" sounds odd. - "Comrades... huh."
+- [ ] b082: **SC_S/73/10/36** - どこのどいつだよ - Kyogo's rough edge is softened. - "Hmph. And who the heck lost to that mere swordsman, huh?"
+- [ ] b082: **SC_S/73/20/17** - the ruby 龍閃組《おれたち》 means "us" - the "us" is lost. - "It may turn out to be a long day for us of the Ryusengumi."
+- [ ] b082: **SC_S/73/20/7** - Yukei's line is stiff, but that is acceptable for him. Optional: "You certainly are a man who gets hungry often."
+- [ ] b083: Em dash followed by a period or comma copies JP ―――、/―――。. Not English punctuation; fix in the polish pass.
+- [ ] b083: `0/3` "too—."
+- [ ] b083: `0/43` "spirit—."
+- [ ] b083: `0/53` "oni—."
+- [ ] b083: `23/1` "times—."
+- [ ] b083: `33/12` "life—, the comrades he loved—,"
+- [ ] b083: `0/47-48` - The split ends 47 with "— the shogunate" (space after the dash, subject left dangling). Reorder across the two rows:
+- [ ] b083: 47: "The shogunate picked its moment and deliberately spread the rumor"
+- [ ] b083: 48: "that the shogun's returning from Osaka for the fireworks..."
+- [ ] b083: `0/30` - 龍閃組《うち》 has the ruby "us", which is lost. - "Ha ha, well, there's no need for us Ryusengumi to bother with that,"
+- [ ] b083: `0/33` - まさか means "don't tell me", and "surely" is ambiguous here. - "Then... don't tell me that rumor is—"
+- [ ] b083: `0/2`, `0/52` - Kyogo is a bit flat.
+- [ ] b083: 0/2: "You're late, you two!"
+- [ ] b083: 0/52: "Heh, so that's your game, huh."
+- [ ] b083: `0/5` - "the appointed hour" is stiff for Tokisuza. - "Well, that's rare—you two showing up late."
+- [ ] b083: `0/15` - そういや means "come to think of it", not "Speaking of which". - "By the way, that Following Lantern I had you look into—"
+- [ ] b083: `3/7` - 一体誰に means "by whom" (who called you here). - "What? Who the hell asked ya...?"
+- [ ] b083: `11/0` - "The things in a rubbish heap are..." is awkward. - "Hmph. What gathers in a rubbish heap is just stray dogs after all."
+- [ ] b083: `23/4` - The emphasis dots on 人間 (Tokisuza stressing "humans" to a non-human) are lost. - "We *humans*, you see—" in whatever emphasis style the glossary allows, or "We humans—yes, humans—"
+- [ ] b083: `23/6` - Awkward. - "Everyone here is someone I saw promise in and brought together."
+- [ ] b083: `33/37` - "I'm not idle enough" copies 暇じゃない word for word. - "I don't have time to believe in dreams and hopes that can never come true."
+- [ ] b083: `33/24` - 今更 means "at this late date". - "Atonement, after all this time? What's lost never comes back."
+- [ ] b084: **33/50** (Kyogo): あの山とかに棲む獣のかよ？ is a little neutral for Kyogo. Suggest "Ya mean those beasts up in the mountains and such?"
+- [ ] b084: **33/76**: 勝手な話さね. The line needs end punctuation. Suggest "Selfish of us, isn't it?"
+- [ ] b084: **33/81**: 犬→大. English players won't see which dot is meant. Suggest "Take the dot off the 'inu' character, and it becomes 'Okami,' the Great God..."
+- [ ] b084: **47/10, 48/8** (Suzuri): では、失礼します. "Now, excuse me." reads stiff and slightly rude. Suggest "Now, if you will excuse me."
+- [ ] b084: **60/15** (Yukei): 何をいう. Suggest "What nonsense."
+- [ ] b084: **60/18**: "Faster to just go to the shrine quietly" sounds clunky. Suggest "I'd sooner go to the shrine quiet-like than sit through your sermon."
+- [ ] b084: **60/23**: For 盛り場, suggest "less a shrine than a hangout."
+- [ ] b084: **60/24**: 一度待ち合わせ comes out as "once", a calque. Suggest "Prob'ly meetin' up here first before headin' out to Ryogoku."
+- [ ] b084: **60/25**: "the tolerance to let that pass" reads awkwardly. Suggest "And letting that slide is just like the god of a post town, isn't it?"
+- [ ] b084: **43/4**: "offence" is a British spelling. Check that the project spelling is consistent.
+- [ ] b085: **SC_S/81/60/33 vs 60/35**: 押忍 is spelled "Osu" in one line and "Ossu" in the other. Pick one spelling, e.g. "O... Ossu!!" and "Ossu!!".
+- [ ] b085: **SC_S/81/70/2**: 《人の剣》 is rendered as "human's sword", which reads clumsily. Suggested: "the 'Sword of Man'" (or whatever the glossary ruling is, if this term recurs).
+- [ ] b085: **SC_S/81/70/3**: The emphasis dots on 野・獣・ (a jab at Kyogo) are lost. Suggested: "that swordsman of the Wild *Beast* Shinkage school".
+- [ ] b085: **SC_S/81/71/3**: 舐めてかかる means "underestimate", but "Go easy on him" suggests showing mercy. Suggested: "Take him lightly 'cause he's empty-handed, and you'll be in for a world of hurt."
+- [ ] b085: **SC_S/81/73/0**: ざっとこんなもんよ is a boast. Suggested: "Well, that's how it's done."
+- [ ] b085: **SC_S/81/94/3**: "the same shogunate's agencies" is awkward. Suggested: "We may both serve the shogunate, but their position and methods differ from ours."
+- [ ] b085: **SC_S/81/60/30**: ふ is a faint modest scoff. "Heh." fits better than "Hmph".
+- [ ] b086: 81/96/1: 手取り足取り. "I shall guide you" is stiff for fussy Shido. Suggested: "Then by all means, I'll teach you hand over hand, ever so carefully—"
+- [ ] b086: 81/105/5: いい機会だから. "It's a fine chance, so" reads clunky. Suggested: "While we're at it, shall I explain a thing or two?"
+- [ ] b086: 81/117/1: こいつをあげますから. Suggested: "Here, take this. Do put it to good use."
+- [ ] b086: 81/116/14: すみませんねえ. Could carry Shido's ねえ: "Terribly sorry, I'm afraid I'm not much help."
+- [ ] b086: 81/119/8: 新宿《こんなとこ》. The ruby means "a place like this". Suggested: "Still loitering around a dump like Shinjuku?"
+- [ ] b086: 81/129/2: The first sentence is a fragment. Suggested: "Country-bumpkin samurai from who knows where—too rowdy for men on Edo duty,"
+- [ ] b086: 81/129/15: 気構え. Suggested: "Yeah, knowin' that sure changes how ya brace yourself."
+- [ ] b086: 81/133/3: 乗られる. "rides" should be future. Suggested: "we are to board the pleasure boat Lord Iemochi will ride, together with him."
+- [ ] b086: 81/133/1: Enku could sound older. Suggested: "Oho, it's you lot. Off to Ryogoku now, eh?"
+- [ ] b086: 81/130/2: Kosuzu says ボク here, but her style-reference row says アタシ. Check the speaker attribution. The EN needs no change.
+- [ ] b087: 143/29 "don't take kindly" -> "do not take kindly" (Enku, same as above).
+- [ ] b087: 143/25 - the emphasis dots on 出来が良過ぎた are lost. Could be "But it was made *far too well*", if the font can show emphasis.
+- [ ] b087: 143/32 - "looks like a man as if seen in a mirror" is awkward -> "A puppet the very image of a man, like his reflection in a mirror."
+- [ ] b087: 153/9 - the ruby switches from かげ to 陰《やみ》 -> "swell the darkness in a heart".
+- [ ] b087: 153/3 - the 幕府《そんなヤツら》 ruby ("people like that") is dropped -> "Like I'm gonna keep doin' this for a bunch like the shogunate!"
+- [ ] b087: 148/0 - "That so." -> "That so?"
+- [ ] b087: 176/1 - "who is this person?" is stiff for Kosuzu -> "who's this guy?"
+- [ ] b087: 181/0 - キーッ is a shriek of comic frustration, but "Eeek!!" reads as fright -> "Kiiieee!! I knew it!!"
+- [ ] b087: 185/0 - 嘘おっしゃい is Sakaki's prissy scold -> "Don't you lie to me!!"
+- [ ] b087: 190/6 - the も ("you too") is dropped -> "{pr06}, you look forward to tonight's fireworks too, okay?"
+- [ ] b087: 190/0 - the speaker column still shows 武流の声. The glossary has "Takeru's Voice" (line 882); check the speaker map.
+- [ ] b088: SC_S/81/200/2 - 張り切ってるねェ、武流クン (Takeru-kun is really fired up) - "He's ... Takeru-kun" puts "he" and the name used as a direct address in one sentence, so it reads clumsily - "Takeru-kun's really fired up, huh."
+- [ ] b088: SC_S/81/201/1 - こんにちは (hello / good afternoon) - "Good evening" adds a time of day the JP doesn't give, and the boat caption comes later (7 p.m.) - "Hello, Mikuriya-san. Thank you for your hard work."
+- [ ] b088: SC_S/81/211/3 - どこの馬の骨とも知れぬ若造ども (upstart brats of unknown pedigree) - "whelps of who knows what stock" is awkward to read - "Hmph... Upstart whelps of no known pedigree, getting full of yourselves."
+- [ ] b088: SC_S/81/212/4 - いわせておけばいい気になりやがって (I let you talk and you got carried away) - "You've had your say, and now..." slightly misses the sense of "I let you run your mouth" - "You bastard... I let you run your mouth and you get cocky."
+- [ ] b088: SC_S/81/214/12 - ―――そうだろ？{pr01}。 - "—Right? {pr01}." has odd punctuation in English - "and when it's time to fight, ya fight without holdin' back. —Right, {pr01}?"
+- [ ] b088: SC_S/81/247/24 - ももたろうゥゥ？ (mocking repeat of the name) - "Mo-mo-taroooo?" adds a stutter the JP doesn't have - "Momotarooo? Don't mess with us!!"
+- [ ] b088: SC_S/81/247/16 - "without a hitch" also appears in 200/6 a page earlier, so it repeats - "...can slip onto the boat unnoticed."
+- [ ] b089: SC_S/81/250/8 - 重症だね (about how hard Yosuke has fallen for her) - "a bad case" is flat - "...He's got it bad."
+- [ ] b089: SC_S/81/250/13 - 違わいッ！！ rough Edo denial - "Wrong!!" sounds neutral - "That ain't it!!"
+- [ ] b089: SC_S/81/250/14,21 - 人魚ちゃん - "My little mermaid" makes her his - "That sweet little mermaid" (optional, since it does carry his crush)
+- [ ] b089: SC_S/81/260/1 - 保護してやってくれ - "keep safe for me" is loose - "take the girl in for me."
+- [ ] b089: SC_S/81/261/15 - いかにも俺がご主人様よ (pompous) - "Yeah, that's right, I'm the master here."
+- [ ] b089: SC_S/81/261/20 - "I'll have you know…!?" with "!?" punctuation reads oddly - "I paid a fortune for that brat, ya hear!?"
+- [ ] b089: SC_S/81/267/0 - けッ is a sneer, not a laugh - "Tch, hidin' things…"
+- [ ] b089: SC_S/81/271/19 - 過去の妄執 - "old obsessions" - "the obsessions of the past."
+- [ ] b089: SC_S/81/271/26 - Misato's ねェ - "Hey" is a bit casual for her row - "Say, {pr02}..."
+- [ ] b089: SC_S/81/277/0, 278/0 - そうね here means agreeing - "That's right..." is stiff - "You're right..."
+- [ ] b089: SC_S/81/281/20 vs 282/0 - 《氣》 is "ki" in quotes in one line and bare ki in the next - pick one (bare "ki").
+- [ ] b089: SC_S/81/281/21 - "You are not people who came to catch me?" is clunky. Her stilted voice is fine, but - "You did not come to catch me?"
+- [ ] b089: SC_S/81/291/3 - 案の定だぜ - "Tailed ya, and sure enough, just like I figured."
+- [ ] b090: SC_S/81/305/0 - 傾《かたむ》かないで: the voice is telling the hero not to sway toward something, or not to waver - "Do not lean..." reads as physical posture. Suggest "Do not waver..."
+- [ ] b090: SC_S/81/318/0 - てめェが見世物小屋の主人か: Kyogo's contempt (てめェ) is gone. Suggest "So you're the bastard who runs the freak show." Same for 322/0: "So you're the bastard who runs the tent."
+- [ ] b090: SC_S/81/318/4 - やめてくださいッ、そんな・・・: the ッ is a sharp cry, but the EN trails off softly. Suggest "Please stop! Don't—"
+- [ ] b090: SC_S/81/319/10 - きゃああああッ: "Kyaaaaah!!" is a JP stock scream left romanized. Suggest "Eeeeek!!" or "Aaaaah!!"
+- [ ] b090: SC_S/81/329/0 - 関係ねェだろッ: the tag "...does it!" is clumsy. Suggest "A-Anyway, this ain't none of your business, passers-by like you!"
+- [ ] b090: SC_S/81/333/7 - うるせェなァ: うるせェなァ is a grumble, not a bark. Suggest "Aw, shaddup. My hand just kinda moved on its own!"
+- [ ] b090: SC_S/81/336/0 - あれを放っておくようじゃ終わりだぜ: means "I'd be finished as a man," but "done for" sounds like danger. Suggest "Yeah, if I could just walk away from somethin' like that, I'd be no kind of man."
+- [ ] b090: SC_S/81/343/0 - 骨の一本や二本折っといて: "a bone or two of his" is awkward. Suggest "Well, while I'm at it, might as well break a bone or two—"
+- [ ] b090: SC_S/81/353/11 - まだ、その刻ではない: suggest "The time has not yet come..."
+- [ ] b090: SC_S/81/354/1 - 今こ《・》こ《・》に《・》い《・》る《・》あなた: the emphasis dots on "here" are lost. Suggest "...is not you—not the you who is *here*, now..." (or spaced letters if the font has no italics).
+- [ ] b090: SC_S/81/366/10 - なんともいえぬ不思議な娘: "beyond words" is stiff. Suggest "A strange girl, past all describing."
+- [ ] b091: `SC_S/82/0/5` - てめェ… is dropped, so Kyogo's roughness is lost. Suggested: "You bastard... You can still move...?"
+- [ ] b091: `SC_S/82/0/24` - てめェら is flattened. Suggested: "Now let's hear who you bastards are, too."
+- [ ] b091: `SC_S/82/0/27` - 大人しく白状しやがれ: "spit it out quiet-like" reads oddly. Suggested: "C'mon, quit stallin' and confess, damn it!!"
+- [ ] b091: `SC_S/82/0/34` - 縄につきな: "get in the ropes" is unnatural, and Yosuke should drop his g's. Suggested: "C'mon, c'mon, quit dawdlin' and get tied up. We'll hear the whole story nice 'n' slow later!"
+- [ ] b091: `SC_S/82/10/6` - the ruby 龍閃組《おれたち》 means "we, the Ryusengumi". Suggested: "Not even knowin' we, the Ryusengumi, were here. What a bunch of idiots."
+- [ ] b091: `SC_S/82/10/15` - 始まりやがった (the fireworks) has no clear subject in "They finally started." Suggested: "So it's finally startin'."
+- [ ] b091: `SC_S/82/10/19` - "how many ryo d'you think goes into one of these instants" is clunky. Suggested: "But still, just one of these flashes costs who knows how many ryo, right?"
+- [ ] b091: `SC_S/82/20/26` - 飛水の者: "The Hisui" reads as a people. Suggested: "Hisui School ninja are keeping watch from the pleasure boat's roof down into the water,"
+- [ ] b091: `SC_S/82/26/0` - grammar. Suggested: "Forgive me for asking such a thing during a mission."
+- [ ] b091: `SC_S/82/31/22` - the clause order is tangled. Suggested: "Whoever fouls the waters of this Edo shall not be forgiven, in my name—"
+- [ ] b092: `SC_S/82/31/60` - なんという事だ - "What a thing..." is stiff, and "ourselves" repeats "our very midst". - "How could this be... We invited the enemy into our very midst."
+- [ ] b092: `SC_S/82/32/3` - いかん - "No good," is a calque. - "This is bad—a lantern's fallen and caught fire—!!"
+- [ ] b092: `SC_S/82/32/12` - 命など安いもの - "a cheap price" is unidiomatic. - "my life is a small price to pay."
+- [ ] b092: `SC_S/82/33/5` - おかしな話 (absurd) - "funny tale" works only loosely as irony. - "what an amusing tale, is it not?"
+- [ ] b092: `SC_S/82/33/7` - 所行こそが鬼ではないか - the English is a question but ends in "!!". - "The Tokugawa... Is it not their deeds that are the true oni!?"
+- [ ] b092: `SC_S/82/33/8` - これが治世か - "Is this rule!?" reads oddly. - "Is this how they govern!? Is this what they call justice!?"
+- [ ] b092: `SC_S/82/43/21` - こ、これはッ - "Th-This is!!" is a calque of これは. - "Wh-What is this!?"
+- [ ] b092: `SC_S/82/43/17` - あう―――ッ (a cry of pain) - "Agh—!!" fits better than "Ah—!!".
+- [ ] b092: Throughout: the glossary says ！？ -> "?!", but this batch uses "!?". The script itself is split roughly evenly (1972 "!?" to 1948 "?!"), so pick one form for the polish pass.
+- [ ] b092: The style reference has no row for Hyo (わらわ, ～じゃ, ～のう, ～かえ, そなた, ほほほ). Her voice holds up here: formal, no contractions, "Ho ho ho". Add a row so later batches match it.
+- [ ] b093: SC_S/83/5/23, SC_S/83/20/39 - 鬼道衆《あのひと》たちと私たちは分かりあえるの ("how can those people, the Kido Clan, and we understand each other") - "the Kido Clan and we" reads stiff - "How can we and the Kido Clan ever understand each other...?" (same fix in both rows to keep them matching)
+- [ ] b093: SC_S/83/8/4 - 皆の元へ逝ける (逝く = go in death, "join everyone in death") - "go to where everyone is" loses the death sense and "At last, now" is padded - "At last, I can go to join my people..."
+- [ ] b093: SC_S/83/8/10 - 魂のない人形の様に・・・な - the tag "...yes." sounds odd - "Just like a soulless puppet... truly."
+- [ ] b093: SC_S/83/18/27 - 人形の目から涙が――― - flat, and Kosuzu is a bright, exclamatory voice - "The puppet's crying—"
+- [ ] b093: SC_S/83/18/54 - 一張羅 (his one good outfit) - "My best clothes..." loses the joke that he only owns one - "My one good outfit..."
+- [ ] b093: SC_S/83/18/66 - 龍閃組《おれたち》は (ruby おれたち = "we") - "It overlooks no one's tears" is clunky, and the ruby asks for "we" - "We of the Ryusengumi abandon no one. We overlook no one's tears."
+- [ ] b093: SC_S/83/18/69 - きっと、いつか…許し合える日が来る - "someday, the day" says the same thing twice - "That surely, one day, we will be able to forgive one another..."
+- [ ] b093: SC_S/83/18/71 - 絶望する程、幕府は腐ってはおらぬよ - "as to despair of" makes the reader stop - "Besides—the shogunate is not so rotten that we must despair of it."
+- [ ] b093: SC_S/83/18/72 - この江戸に遣わした - "to this Edo" sounds odd, even as a setup for 18/73 - "After all, it sent the likes of us here to Edo."
+- [ ] b094: `0/1`: は～、旨かった、旨かった. The literal repeat reads stiffly. Suggested: "Ahh, that hit the spot. Mmm, mmm."
+- [ ] b094: `1/1`: こいつだなッ, said as he grabs her. Suggested: "Gotcha—!!"
+- [ ] b094: `1/3`: がうッ, a bite noise. Suggested: "Chomp!!" or "Grrah!!"
+- [ ] b094: `1/8`: いつもいつも. Suggested: "Every single time, swipin' my goods..."
+- [ ] b094: `5/2`: 男の癖に泣き言をいうな. Suggested: "Quit whining. Call yourself a man?"
+- [ ] b094: `8/0`: 踏んだり蹴ったり. Suggested: "Ha ha! Talk about adding insult to injury, Kyogo."
+- [ ] b094: `18/11`: "let's just us go" is ungrammatical. Suggested: "Can't be helped. It's just us, then—let's get it done quick."
+- [ ] b094: `20/4`: 喚くな. "Bawl" reads as crying. Suggested: "Stop yelling. ...It rings in my skull."
+- [ ] b094: `35/0`: The English is awkward. Suggested: "Ha ha! My, you do say the nicest things."
+- [ ] b094: `42/4`: よいよい. Suggested: "Ho ho ho, no matter, no matter."
+- [ ] b097: `117/15`: けッ is a scoff. "Heh" is too light; "Tch, must be nice bein' you." is closer.
+- [ ] b097: `117/18`, `121/0`: フッ is an aloof little laugh, not a grumble. "Heh..." fits better than "Hmph...".
+- [ ] b097: `128/5`: "than in the world I live in" is clumsy. Better: "you certainly lead a far more dangerous life than anyone in my world."
+- [ ] b097: `141/4`: あいつッ… as "Her...!" reads oddly. Better: "Hey...! Ain't that the brat who bit my hand this mornin'!?"
+- [ ] b097: `151/0`: "I don't care what" is stiff. Better: "Whatever! Just lemme go, ya blockhead! Ya dull-blade hack!!"
+- [ ] b097: `151/3`: なんだァ？ reads better as "Huh?" than "What?".
+- [ ] b097: `151/10`: "no presence at all" is a calque of 気配. Better: "We sensed nothing at all until a moment ago..."
+- [ ] b097: `159/1`: "as they say, don't they?" is redundant. Better: "Better safe than sorry—like they say, right?"
+- [ ] b097: `163/2`: the trailing "properly," is awkward and loses the だが ("…but"). Better: "Mm. It is the tale of the "Leave-It-Behind Canal." Properly one of the Seven Wonders of Honjo, but"
+- [ ] b097: `140/1`: "follow that man's words" is stiff. Better: "Not that I am taking that man's advice, but…"
+- [ ] b097: `117/2`: the "favourite" spelling depends on the project's spelling convention; I didn't check it.
+- [ ] b098: SC_S/91/175/13 - The girl says it's lucky the world is full of cowards, in Kansai dialect (ホンマ, 〜わ〜). - "it's a real lifesaver how many..." reads stiff and drops her Kansai swagger. - "Whew, sure is handy how the world's full o' scaredy-cats~"
+- [ ] b098: SC_S/91/175/14 - しけてる means "cheap" or "measly". - "How stingy." is flat. - "...Still, one measly manju? What a cheapskate."
+- [ ] b098: SC_S/91/175/25 - 性懲りもなく: "you never learn, and you're back again". - "ain't ya" appears twice and the first clause reads clumsily. - "Back again, never learnin'... You're in with them that raided this place, ain't ya!?"
+- [ ] b098: SC_S/91/175/29 - 許さんどお～ has a drawn-out rustic ending. - The drawl is lost. - "W-We won't forgive ya, nooo!!"
+- [ ] b098: SC_S/91/175/31 - Kosuzu's そ、そんな～ is a stammered, drawn-out whine. - "Oh, no..." drops the stammer. - "N-No way~..."
+- [ ] b098: SC_S/91/175/6 - Yukei says 様子を見よう ("let's wait and watch"). - "let us see what happens" is slightly off, and "I'll" is loose for his voice. - "No, let us watch for now. I will be taking this, Kyogo."
+- [ ] b098: SC_S/91/175/5 - 拝ませてもらおう: "let's have a look at its true face". - Fine, could be punchier. - "Better yet, let's drag it out and see its real face."
+- [ ] b098: SC_S/91/185/5 - 荒療治 means drastic, rough treatment. - "rough medicine" is a slight calque. - "This'll be a little rough on 'em, but—no help for it!!"
+- [ ] b101: `SC_S/92/82/6` - 身体を楽にして - "relax your body" sounds clinical - "It's all right, just let yourself relax..."
+- [ ] b101: `SC_S/92/82/15` - 後光が射したようじゃ - the old-man じゃ is gone, and "on her" is unclear (they are praising Misato) - "Why, it's like she's got a halo a-shinin'. Namu Amida, Namu Amida."
+- [ ] b101: `SC_S/92/82/17` - 嬢ちゃんも落ち着けねェ - "won't settle down" sounds like she's misbehaving; the JP means she can't rest - "If we don't chase these guys off, the little lady won't get any rest."
+- [ ] b101: `SC_S/92/82/22` - また後でゆっくりなッ - "take your time later" is awkward - "Okay, okay. You can see her later, nice and slow!"
+- [ ] b101: `SC_S/92/82/28` - お姉ちゃんたちは - plural, so it covers the whole party, not just "miss" - "Um... Who are all of you...?"
+- [ ] b101: `SC_S/92/92/0` - こんな身体で動けない - "move with my body like this" is a calque - "With my big sister Mana. Since I'm too sickly to get around,"
+- [ ] b101: `SC_S/92/95/2` - 朝からひどかった - tense - "My cough's been bad since this morning, so"
+- [ ] b101: `SC_S/92/107/9` - 早ゥ帰って泰山にも分けたろッ - Mana's Kansai swagger is flattened - "Heh heh, gonna hurry on home an' split it with Taizan!"
+- [ ] b101: `SC_S/92/110/4` - 結局それか、お前は - reads stiff - "That's all you care about, huh?"
+- [ ] b101: `SC_S/92/110/7` - そんなに有名な寺なのか - "temple... temple" is redundant - "Hmm, is this Chomeiji Temple really so famous?"
+- [ ] b101: `SC_S/92/112/20` - こうして遭う結果になる - "meeting like this" repeats "come to this" and loses 遭う's sense of bad luck - "and still I end up running into you..."
+- [ ] b102: **112/32**: "because you insisted so" is awkward. つき合って来てあげた is condescending. Try "I only came along because you insisted,"
+- [ ] b102: **112/40**: try "...Your sort always says the same thing."
+- [ ] b102: **125/3**: "come to this, meeting like this" repeats "this". やはり implies he saw it coming. Try "and still, just as I thought, I run into you..."
+- [ ] b102: **138/5**: 親分～ is drawn out. Try "Bo-oss~!"
+- [ ] b102: **148/2**: "I heard… did it not?" is a clumsy tag. Try "…the work of a beast, or so I heard?"
+- [ ] b102: **148/10**: 寝ぼけた事 means babbling while half-asleep. The wash-your-face joke depends on that. Try "What are you babbling about, still half-asleep?…"
+- [ ] b102: **148/13→14**: the sentence runs on ungrammatically. 14 could be "or else—with a subordinate like you, why, I'll simply die of embarrassment!" Sakaki could also be prissier overall.
+- [ ] b102: **148/26**: "warns the row houses" should be "warns the row-house folk".
+- [ ] b102: **148/28**: 意外に is lost. Try "Huh, so usually they do surprisingly dull work."
+- [ ] b102: **150/4**: Yukei's "let's" breaks his formal register. Use "let us".
+- [ ] b102: **150/7**: おおォォォ is a beastly roar. "Ooooh" reads like awe. Try "Oooaaaaargh—!!"
+- [ ] b102: **150/14 vs 150/17**: "hun... gry" and then "hun-gwy" are inconsistent.
+- [ ] b102: **Taizan, overall**: the JP voices every consonant (ども, ずぎ, 減っだ), which is thick, slurred speech. The EN uses an r→w lisp ("fwiends", "twick"). That overlaps with Inoue's baby talk ("It huwts"). Consider a thick or dull voice with bad grammar but no lisp, and add a Taizan row to the style reference.
+- [ ] b102: **150/24**: "Who's youse..." should be "Who's you guys..."
+- [ ] b102: **160/15**: ぐで～ッ is drawn out. Try "Lemme stay heeere!!"
+- [ ] b102: **Speaker labels**: 獣のような声 and 獣のような男 have no English label. If those nameplates show in-game, they need "Beastlike Voice" and "Beastlike Man".
+- [ ] b103: `SC_S/92/172/1`: the JP is {pr04}がそういってくれたら元気出てきた. "When {pr04} says that" reads as if the player is being talked about in the third person. Suggested EN: "Hee hee... Hearing you say that, {pr04}, cheers me up."
+- [ ] b103: `SC_S/92/181/9`: the JP is 私の方こそ…楽しみにしてるんです. The こそ ("I'm the one who should thank you") is half lost. Suggested EN: "Not at all, I'm the one who should thank you. I always look forward to visiting the shrine."
+- [ ] b103: `SC_S/92/186/2`: the JP is ちょいと面倒だぜ. "kinda trouble" is ungrammatical. Suggested EN: "If it is her, that's gonna be a real pain, ya know?"
+- [ ] b103: `SC_S/92/191/8`: the word order "to catch, just like that, the one nobody..." is clunky. Suggested EN: "But nobody could lay a hand on that thief till now, and he caught them just like that,"
+- [ ] b103: `SC_S/92/212/2`: the JP is ―――ここかァ！！ "—Here, is it!!" is awkward. Suggested EN: "—Is this the place!!"
+- [ ] b103: `SC_S/92/212/31`: the JP is そう・・・そうなんか・・・よかったァ～. Mana's Kansai voice comes out flat. Suggested EN: "That so... that so... Phew, thank goodness~..."
+- [ ] b103: `SC_S/92/212/14`: "apologise" is British spelling. Check which spelling the project uses.
+- [ ] b104: SC_S/92/227/1, 227/3, 227/4, 227/8 - お姉ちゃん - "Sister Mana" / "Sister" sounds stiff and a little like a nun, and loses a little sister's affection. No glossary ruling covers it. - "Ah, Big Sis Mana..." / "I'm fine, Sis." / "Thank you, Sis..."
+- [ ] b104: SC_S/92/259/3 - 大人しく喋ってもらおうか - "talk nice and quiet" reads as "talk softly", but the JP means "quit resisting and talk". - "Well now, time you quit fussin' and started talkin'..."
+- [ ] b104: SC_S/92/238/2 - あまり関わりのない事なのかもしれないがね - "not much of a concern" is vague. The JP means "it may have little to do with someone like you". - "perhaps it has little to do with you."
+- [ ] b104: SC_S/92/246/0 - 君には意味のない話だったか - "pointless story" is clunky. - "Perhaps this talk meant nothing to you..."
+- [ ] b104: SC_S/92/223/5 - 何だ、この子供は - "What is this child?" is unidiomatic. - "Who is this child? An acquaintance of yours?"
+- [ ] b104: SC_S/92/237/17 - 知っているかい？ - "Did you know...?" suits the lecture that follows better.
+- [ ] b104: SC_S/92/226/20 - "let's go see that brat Mana's home" is awkward. - "Anyway, let's head over to that brat Mana's place."
+- [ ] b104: SC_S/92/259/0 - 大した余裕だなッ - "ain't you relaxed" doesn't carry the sarcasm. - "Gazin' at that stuff without a care—you sure got nerve."
+- [ ] b104: SC_S/92/258/12-13 - two Yukei lines in a row open with "They say". - Change 258/13 to "Only a handful ever gain light like this..."
+- [ ] b104: SC_S/92/237/8 - み～んな - the drawn-out word was flattened. - "That's right. Ev~erybody here is my precious family!!"
+- [ ] b105: `SC_S/92/269/24` - ま《・》た《・》記憶が飛んだ - the dots under また stress "again", which hints that Taizan has lost his memory before. The EN drops the stress. Fix: "...made him lose his memory AGAIN, huh?" (or whatever emphasis the font allows).
+- [ ] b105: Taizan's speech devices don't match. The JP slurs his consonants into voiced ones (おで, ずまねえ, いがねえ, おやがだざま), which sounds thick-tongued. The EN mixes "Mashter" (sh-slur) with "fwiends/sowwy/fowgive" (r/s→w baby talk). The w-device is already Inoue's baby talk ("It huwts"), so Taizan risks sounding like him. Pick one device, e.g. the thick slur: "Mashter", "shorry", "fergive", "friendsh". Rows: 271/4, 272/4, 272/7, 272/8.
+- [ ] b105: `SC_S/92/269/33`, `271/11` - "I's" for おで(は) is a fragment and reads like a typo. Fix: "I-I... I is..." or "Me... I..."
+- [ ] b105: `SC_S/92/272/2` - 嘘やろ・・・？ - "No way...?" loses Mana's Kansai voice. Fix: "Yer kiddin'... right?"
+- [ ] b105: `SC_S/92/272/3` - なんで・・・なんでや - Fix: "Taizan... Why... why'd ya...?"
+- [ ] b105: `SC_S/92/269/21` - 壊れた船 - "busted boat" is fine, but "wrecked ship" carries the shipwreck sense better.
+- [ ] b105: `SC_S/92/265/0` - 情けない面《ツラ》 - ツラ is rough. Fix: "Tch, what a sorry mug..."
+- [ ] b105: Glossary and binding terms (Master, Tokugawa, Taizan, Mana, dark ki, Ryusengumi) are all correct.
+- [ ] b106: **SC_S/93/1/16–17**: 話を聞かせてもらおうか means "let's have a little talk". "tell us a little story" sounds like storytime. Suggested: "—Well now, how 'bout you / tell us a few things..." then "About the Kido Clan... / you lot."
+- [ ] b106: **SC_S/93/11/12**: 龍閃組《おれたち》 is read as "we", and glossary rule 28 says the English carries the reading's sense. "protect this Edo" is stiff. Suggested: "Our duty as the Ryusengumi / is to protect Edo."
+- [ ] b106: **SC_S/93/11/16**: ～のではないだろうか is a tentative "can they not?" and that tone is lost. "walk on together" reads oddly. Suggested: "...then surely people / can walk the same road together, can they not?"
+- [ ] b106: **SC_S/93/11/22**: "approve of the act of killing someone" is stiff for Misato. Suggested: "But... even so, we must never / accept killing another."
+- [ ] b106: **SC_S/93/21/18**: いいから means "never mind that, just...". "Just do it" doesn't fit. Suggested: "Never mind that— / just take a good look around ya."
+- [ ] b106: **SC_S/93/32/6**: "ask Enku-sensei about it once" is awkward. Suggested: "Let us consult Tokisuza-sensei, then / go hear what Enku-sensei has to say."
+- [ ] b106: **SC_S/93/39/0**: The drawn-out ～ of カンジ悪いなァ～ is lost. Suggested: "Jeez, / that ain't very niiice~."
+- [ ] b106: **SC_S/93/44/3–4**: "will surely— ... I think" doubles the hedge. Suggested ending: "welcome Mana-chan / with open arms."
+- [ ] b106: **SC_S/93/46/1**: "what is called warmth" is stiff. Suggested: "About people's strength, and— / what warmth truly is..."
+- [ ] b106: **SC_S/93/1/2#cap**: 夜四ツ刻 (about 10 pm) is cut down to "Night". That's fine if the other captions do the same; otherwise use "Late Night".
+- [ ] b107: **SC_S/93/46/5**: Starts lowercase ("it seems"). The repeat at 73/41 is capitalised. Capitalise it unless 46/4 ends mid-sentence.
+- [ ] b107: **SC_S/93/58/2**: The 代々 meaning (generation after generation) is lost. Suggested: "had for generations been granted a special ability."
+- [ ] b107: **SC_S/93/58/3, 73/10**: The 占う事ができた part ("they could divine") is dropped, so the line is a fragment. Suggested: "They could read the stars—watch their / motions above and divine all manner of things."
+- [ ] b107: **SC_S/93/58/45**: 今からだって遅い事なんてあらへん. "Even from now on" is awkward. Suggested: "It ain't too late / to start now."
+- [ ] b107: **SC_S/93/56/19**: "Why would I gotta" is ungrammatical even in dialect. Suggested: "Why would I hafta run away?"
+- [ ] b107: **SC_S/93/50/0**: Baigetsu's そうだね comes out stiff as "That is right". Suggested: "That's right."
+- [ ] b107: **SC_S/93/62/11**: よかったら、付き合ってくれ. Suggested: "Keep me company, if you don't mind."
+- [ ] b107: **SC_S/93/62/9**: "…was it." should end in a question: "wasn't it?"
+- [ ] b107: **SC_S/93/80/0**: Kyogo's そうかい. Suggested: "That so?"
+- [ ] b108: SC_S/93/83/15 - それもまた―――風流というものだ: "that too is 風流 (refined taste, poetic grace)" - "is what one calls true elegance" reads stiff, and "true" is not in the JP - "That, too—has its own elegance."
+- [ ] b108: SC_S/93/85/0 - 一丁前にあたしを口説こうってのかい: "acting all grown up and trying to woo me?" - "like a grown man" sounds clunky - "Ah ha ha ha ha. / All grown up and sweet-talking me, are you?"
+- [ ] b108: SC_S/93/85/1 - 能天気な子だねえ: "such a carefree kid" - "child" is a little stiff for Tokisuza's wry ～だねえ voice - "Honestly, / what a happy-go-lucky kid you are."
+- [ ] b108: SC_S/93/90/1 - そんな事、考えなくたって恥ずかしい事でも何でもない: "not having thought about it is nothing to be embarrassed about" - "Not having thought about such a thing" reads like a literal translation - "Never having thought about it / is nothing to be ashamed of."
+- [ ] b108: SC_S/93/83/2 - 視えるものだけが全てではない: "what is visible isn't everything" - accurate, but "what can be seen / is not everything" is a little flat - "No... what one can see / is not all there is."
+- [ ] b109: `101/48/8`: 仏は仏でも、今度のは尋常ではない. "But a body as it may be, this one is no ordinary one..." is clunky and repeats "one". Suggested EN: "Something like that. But body or not, / this one's no ordinary corpse..."
+- [ ] b109: `101/48/0`: こいつは、随分とひどい有り様だな. "This is quite a terrible state." reads stiffly. Suggested EN: "What a ghastly sight / this is."
+- [ ] b109: `101/4/13`: "The Five Colors are the five colors of..." repeats itself. Suggested EN: "The Five Colors are / yellow, white, red, black and blue,"
+- [ ] b109: `101/4/3`: まさしく…じゃな. Enku's old-man tone goes flat here. Suggested EN: "Hmm... / Truly, an orb like a lump of dark ki itself."
+- [ ] b109: `101/4/4`: 百合より預かって means Yuri entrusted the orbs to him. Suggested EN: "Since Yuri entrusted them to me, / I have looked into them in many ways,"
+- [ ] b109: `101/15/2` and `101/25/4`: "this Edo" is a word-for-word rendering of この江戸. Suggested EN: "Edo" or "our Edo".
+- [ ] b109: `101/41/0`: 堅苦しく考えんな. "don't think about it so stiffly" is unnatural. Suggested EN: "Hey, hey, don't be / so uptight about it."
+- [ ] b109: `101/4/11`–`12`: the goshiki / nishikigoi joke works but lands softly. Kyogo's comeback could carry more snap: "Those're koi, dummy..."
+- [ ] b109: `101/0/2`: 私は知っている. "I know this..." fits the vision better than "I know it...".
+- [ ] b109: `101/27/1`: this line continues into a later line that isn't in this batch. Check that the next line finishes the sentence ("to see through to the truth, I believe."), since in 26/1–2 the clause order was swapped.
+- [ ] b110: SC_S/101/69/0, 69/16, 79/8 - 〜 stretch - an ASCII "~" breaks the punctuation map, which says to repeat a letter - "Ummm...", "Gimme blooood... Gimme blooood...", "Come back again, ya hear!"
+- [ ] b110: SC_S/101/58/0 - それより - "More importantly" is too stiff for Kyogo - "Anyway, you watch yourself too."
+- [ ] b110: SC_S/101/60/0 - 俺だって〜じゃねェって = "even I don't just slack off" - the "either" reads oddly - "I don't just slack off all the time, ya know."
+- [ ] b110: SC_S/101/64/1 - 続行しない手はねェ - the double negative is clumsy - "Then we'd be crazy not to keep up the patrol."
+- [ ] b110: SC_S/101/79/7 - ありがたく貰っとく - "gratefully take it" is flat for Kyogo - "Well, guess I'll take it, then. Thanks."
+- [ ] b110: SC_S/101/83/1 - いい事いうじゃねェか - "Now you're talkin', / {pr01}."
+- [ ] b110: SC_S/101/52/0 - "because you are like that that I worry" has a "that that" stumble - "It is because you are like that / that I worry. Show a little restraint, eh?"
+- [ ] b110: SC_S/101/69/10, 86/0 - 紅毛人だか異国の偉い人 is one person ("some foreign big shot, a red-hair or whatever"), not two choices. Honoka's 86/1 line explains 紅毛人 as a term for the Dutch, so the term should show as a term - 69/10 'They say some big shot from overseas, / a "red-hair" or somethin', lives there.' and 86/0 'Right, right, some foreign big shot, / a "red-hair," lives in a mansion in Omori.'
+- [ ] b110: SC_S/101/87/0 - 白い女の幽霊 - "woman in white" drifts from Kanon's "pale-white woman" (69/12), and it is also the style reference's epithet for Tokisuza - "...a ghost of a / pale woman shows up at the mansion in Omori."
+- [ ] b110: SC_S/101/85/3 - wording is clunky - "isn't one who dislikes people, but / he can't really meet with others much."
+- [ ] b110: SC_S/101/48/14 - the emphasis dots on 干からびてる are lost - "The body is dried up. Shriveled."
+- [ ] b111: **87/7**: "the white ghost / is actually the maids" has a number mismatch. Suggested: "Maybe the 'white ghost' people saw / was really the maids."
+- [ ] b111: **87/12-13**: "...coulda mistaken 'em for ghosts, / seems likely." is clumsy. Suggested: "So maybe some jumpy fella / spotted 'em at night" + "and took 'em for ghosts. / Sounds likely."
+- [ ] b111: **88/1**: The second line is overlong. Suggested: "Oh yeah, right. That mansion's got some / dried-up, skin-and-bones monster—"
+- [ ] b111: **88/3**: オバケ is closer to "spook / ghost" than "monster". Suggested: "G-Ghosts!?"
+- [ ] b111: **89/8**: The JP ("wanting to do something for him, I'm allowed to stay by his side") gets lost in "so he lets me stay". Suggested: "and so I'm allowed / to stay by his side."
+- [ ] b111: **90/6**: The emphasis on 嫌な震え (an *ugly* shiver) is flattened. Suggested: "Anyhow, it's givin' me / a real nasty shiver."
+- [ ] b111: **95/1**: 彼女にゃ悪ィが means "no offense to her", not "Sorry to her". Suggested: "No offense to her, but this place... / it's got one nasty feelin' to it."
+- [ ] b111: **101/8**: "Welcome" is repeated. Suggested: "Welcome, honored guests. / Please, be at home here."
+- [ ] b111: **101/13**: Suggested: "They're both people / I owe a great deal to."
+- [ ] b111: **101/21, 116/1**: Samael's ladylike ですわ comes out flat. Suggested: "Yes, indeed." and "But I rather like / that sort of thing."
+- [ ] b111: **115/9**: それにしても means "by the way", not "Anyhow". Suggested: "Say, are you folks / really foreigners?"
+- [ ] b111: **115/12**: Kemuel's chirpy ハイ is lost. Suggested: "Me too, yup!"
+- [ ] b111: **115/14**: やっぱり ("just as I figured") is dropped. Suggested: "So I figured right— / you folks are Christians too?"
+- [ ] b111: **115/23**: This is an idiom, and the literal rendering is stiff. Suggested: "Forgive me. Of all the things / to bring up so suddenly..."
+- [ ] b112: `126/28` - ハジメマシテ is in katakana, which marks a foreign accent. "Nice to meet you." drops it. Could be "Hi. Nice-to-meet-you."
+- [ ] b112: `136/0` - 祈リ (katakana リ, the accent again) 心を豊かにしてくれる. "Prayer makes the heart— rich." is clunky. Suggested: "Prayer— / enriches the heart."
+- [ ] b112: `126/15` - 導きたまえ. "guide him..." works, but "lead him..." keeps more of the liturgical register.
+- [ ] b112: `146/6` - "a devoted and sincere one..." is awkward. Suggested: "a devoted and sincere soul..."
+- [ ] b112: `139/0` - 救われます also means "I feel saved", which fits the faith theme. "is a relief" is flat. Option: "Hearing you say that / makes me feel saved."
+- [ ] b112: `147/9` - "It's nothin' like how fishy those 'maid' whatsits are—" is hard to parse. Option: "Those 'maid' gals are fishy, but / they got nothin' on him—"
+- [ ] b112: `157/2` - おう here is an acknowledgement, not surprise. "Yeah, come on in." fits better than "Oh, come on in."
+- [ ] b112: `146/9` - ほう from Vlad. "Oh—" is weak. "Hoh—" or "Indeed—" fits his register better.
+- [ ] b113: **177/3** - それより comes out as the stiff "More importantly". Suggested: "Nah, it's fine. / Thanks for tellin' us, though."
+- [ ] b113: **177/13, 181/3** - 無粋 means boorish or uncouth. "Tasteless" reads as flavour, which only half works for blood. Suggested: "boorish sword" and "uncouth blood".
+- [ ] b113: **178/2** - "command me anything" isn't idiomatic. Suggested: "Now, ask of me / anything you wish—".
+- [ ] b113: **180/2** - 身持ちが堅い means chaste and upright, not faithful to a partner. Suggested: "we don't fool around."
+- [ ] b113: **181/2** - The emphasis dots on 特別な are lost. "our s-p-e-c-i-a-l guests" would carry them if it fits the width.
+- [ ] b113: **181/6** - いわれる筋合いはない means "you've got no right to say that". Suggested: "monsters who crave it ain't got / the right to say so!!"
+- [ ] b113: **194/10-11** - The sentence split across these two rows dangles. Suggested: "If you ask me, you lot, who concern / yourselves with deaths that are" + "nothing to do with you, / seem far stranger."
+- [ ] b113: **194/12** - "play" is used twice. Suggested: "Rather than humour brats playing constable".
+- [ ] b113: **167/34-35** - "they" appears before the "kind people" it refers to. Suggested: "Perhaps pitying me, / unable to leave his side," + "some kind people helped / me carry him."
+- [ ] b113: **177/15, 177/19, 178/0** - "Hee hee" sounds girlish for Samael, who is poised. Suggested: "Heh heh heh..." or "Fufufu...". This needs a style-reference row first.
+- [ ] b114: `SC_S/101/194/58`: ちょいと遠いが、今から――― reads "now—", which is clipped and odd. Suggested: "Well then, / it's a ways off, but let's head out now—"
+- [ ] b114: `SC_S/101/195/9`: "I daresay?" with a question mark is awkward. Suggested: "...left somewhere dry, wouldn't you say?"
+- [ ] b114: `SC_S/101/195/17`: ましてや目的もわかりません comes out flat. Suggested: "And to what end, I couldn't fathom."
+- [ ] b114: `SC_S/101/195/19`: さァ、あちきにはそこまでは. Suggested: "Now, that I couldn't tell you."
+- [ ] b114: `SC_S/101/205/0`: "lately a ghost appears in Omori, they say" uses the wrong tense. Suggested: "a ghost has been appearing in Omori lately, they say."
+- [ ] b114: `SC_S/101/205/9`: 見るからに幽霊の出そうな―――ね is clumsy in EN. Suggested: "The kind that just looks haunted— / if you take my meaning."
+- [ ] b114: `SC_S/101/206/2`: 一度、龍泉寺に: "go back to Ryusenji Temple once" is a literal "once". Suggested: "But maybe we oughta swing by / Ryusenji Temple first—"
+- [ ] b114: `SC_S/101/206/6`: お疲れ様 means "good work", not "thanks", and dropped g's aren't in Kosuzu's style row. Suggested: "You guys were patrolling too? Good work!"
+- [ ] b114: `SC_S/101/206/9`: "What's this, the whole bunch." Suggested: "What's this, the whole gang's here?"
+- [ ] b114: `SC_S/101/216/6`: うわ、杏花ッ is a startled cry. Suggested: "Whoa, Kyoka!"
+- [ ] b115: SC_S/101/247/26: 色々あってな means "long story." "Well, a lotta things." reads awkwardly. Suggest: "Well, long story."
+- [ ] b115: SC_S/101/247/32: 皆さんはお二人のお友だちですか asks whether the others are friends of these two. "Is everyone a friend of you two?" is clumsy. Suggest: "Oh, are all of you / friends of these two?"
+- [ ] b115: SC_S/101/247/38: 馬鹿 is aimed at Kosuzu as a teasing "dummy." "Idiot" is harsher than the moment calls for. Suggest: "Dummy, there's no way that—"
+- [ ] b115: SC_S/101/247/13: こいつは here refers to the place. "This here..." is vague. Suggest: "This place... / might be just like the rumors say."
+- [ ] b115: SC_S/101/248/6: 思わんか comes from Yukei, whose voice avoids contractions. "Don't you think so" breaks that. Suggest: "...Do you not think so, {pr03}?"
+- [ ] b115: SC_S/101/237/0: Same Yukei contraction problem with "The sun's sunk." Suggest: "The sun has sunk quite low. / I wonder where we are now."
+- [ ] b115: SC_S/101/237/22: それより is better as "Anyway" here. "More importantly" sounds stiff. Suggest: "Anyway, night will come soon. / ..."
+- [ ] b115: SC_S/101/258/3: The line has the right meaning, but "welcomed me, with nowhere to go, into this mansion" is tangled. Suggest: "He took me into this mansion / when I had nowhere to go."
+- [ ] b115: SC_S/101/258/25: よくご存知ですね is a courteous "you are well informed." "You know it well" is flat. Suggest: "Oh my, you are well informed."
+- [ ] b115: SC_S/101/258/26: "Angel" is used as a word here, so it needs quotes. Suggest: ""Angel" is a word that stands for / what is pure, beautiful and supreme."
+- [ ] b115: SC_S/101/273/0: おくつろぎいただきましょう means "please make yourselves comfortable." "Let us have everyone relax" reads oddly. Suggest: "Now then, please, everyone, / make yourselves comfortable."
+- [ ] b115: SC_S/101/273/1 and SC_S/101/273/2: ごゆっくりどうぞ is a host's "rest well / be at ease." "Take your time" is a calque. Suggest "...so please, rest well..." and "Rest well~!!"
+- [ ] b115: SC_S/101/273/11: ほう is a measured "Hmm..." from a gentleman. "Oh..." is weak. Suggest: "Hmm..."
+- [ ] b115: SC_S/101/273/13: "the night ... tonight" says the same thing twice. Suggest: "Then you must stay the night / here at the mansion."
+- [ ] b116: SC_S/101/305/2 - それにお答えできたらと、参上いたしましたのに。 The のに means "and yet you meet us with swords". That reproach is lost. - "And here we came in the hope / of answering that."
+- [ ] b116: SC_S/101/305/7 - 行く手を阻もうとして. The JP gives no gender and "she" adds one. It reads as Kemuel describing herself, not the angel. - "But, but, it tried to stand in the way / of the "One Great Man"..."
+- [ ] b116: SC_S/101/305/8 - 打ち据えられ、滅びた、悲劇の天使の名なのですう. The "a tragic angel~" tail dangles. - "and was struck down and destroyed— / that's the tragic angel's name~"
+- [ ] b116: SC_S/101/305/10 - 楽園を追放されし《人》に淫らな誘いをかける者. The word order is clumsy. - "who whispers lewd temptations / to "Man," cast out of paradise."
+- [ ] b116: SC_S/101/304/14 - 無粋な刀. "Crude" is weak for 無粋 ("boorish, uncouth"), given Samael's polite ございます register. - "Against women such as us, / such boorish swords are hardly needed."
+- [ ] b116: SC_S/101/304/16 - こんな夜更けに. "Late hour of the night" says the same thing twice. - "At this late hour, / what business brings you here?"
+- [ ] b116: SC_S/101/306/6 - 大丈夫か、美里ッ. It's a question, but the EN ends on "!" alone. - "You all right, Misato!?"
+- [ ] b116: SC_S/101/321/6 - そ、そんなっ. "Wh-What!..." punctuation reads oddly. - "N-No!... / It's nothing like that!"
+- [ ] b116: SC_S/101/321/30 - 近頃珍しいいい話じゃねェか. Stiff. - "Ain't that a rare kind of story / these days?"
+- [ ] b116: SC_S/101/327/1 - 嫌々やってるってんなら. "If she were" is too correct for Kyogo. - "If she was doin' it against her will, / that'd be another story."
+- [ ] b116: SC_S/101/331/1 - 無償の奉仕. "Free service" sounds commercial. - "That selfless service of yours, / I mean."
+- [ ] b116: SC_S/101/331/11 - 姉ちゃん！！ほのか姉ちゃん. The child isn't her sibling, so "Sis Honoka" reads oddly. - "Big sis!! / Big sis Honoka—!!"
+- [ ] b116: SC_S/101/294/56 - 私は決して諦めないと・・・. The と suggests a vow or quote ("that I would never give up"). Check the context. - "That I would never / give up..."
+- [ ] b117: **25/1**: JP 諸君 means "all of you". "gentlemen" leaves out Misato and Kosuzu, and "—good evening—." has odd punctuation. Suggested: `Buna seara... Good evening. / Welcome, all of the Ryusengumi!!`
+- [ ] b117: **25/4**: Reads stiffly. Suggested: `I see you are indeed capable— / for Humans.`
+- [ ] b117: **2/6**: この者たち means "these people". "creatures" adds meaning. Suggested: `But who in the world / are these women?`
+- [ ] b117: **2/20**: ひとりで means "on his own". "alone with her" adds an interpretation. Suggested: `By now, that monster, / all on his own—`
+- [ ] b117: **14/1**: 何とかな. "somehow" is awkward. Suggested: `Yeah, just about.`
+- [ ] b117: **12/19**: Yukei's 俺 line is a little stiff. Suggested: `Anyway, we're going too.`
+- [ ] b117: **35/19**: "Now, very soon..." is awkward. Suggested: `Now, it will not be long...`
+- [ ] b117: **46/10**: 遅れを取る means "be outdone". "fall behind" is a calque. Suggested: `I should be bested / by mere Humans—`
+- [ ] b117: **46/4**: Suggested: `Impossible! / Is that holy fire!?`
+- [ ] b117: **25/11**: The speaker label is still the raw JP 義手の男. Check the name-tag table has an English entry (e.g. "Man with Iron Arm").
+- [ ] b118: `SC_S/103/1/2`: うおおお is romanized as "Uoooooooh!!", which reads like a transliteration and not a death scream. Suggest "Graaaaaagh!!"
+- [ ] b118: `SC_S/103/1/15`: ここは退くのだ is calqued as "Here, you must withdraw—". Ran'o's archaic register can stay. Suggest "You have lost, Homura. / Withdraw for now—"
+- [ ] b118: `SC_S/103/1/45`: the ruby 地下礼拝堂《ここ》 means "here". The EN could carry both senses: "Quickly, let's get out of here— / out of this underground chapel!" (or keep the current line, it is acceptable).
+- [ ] b118: `SC_S/103/2/3`: the rhetorical というの is softened. Suggest "...what could possibly remain...?"
+- [ ] b118: `SC_S/103/5/2`: 背負って歩かねばならない is literal as "carry as I walk". Suggest "a sin I must / carry with me..."
+- [ ] b118: `SC_S/103/24/4`: それこそが is rendered "that, of all things", which is awkward. Suggest "But that very thing..."
+- [ ] b118: `SC_S/103/24/8`: "yes, it wishes that..." is clunky. Suggest "that is what it longs for..."
+- [ ] b118: `SC_S/103/25/0`: 出逢いを支えに is stiff as "With our meeting as my support". Suggest "Holding on to having met you all, / I will live with this sin."
+- [ ] b118: `SC_S/103/25/19`: Misato's かしら softness is partly lost. Suggest "I wonder why it is so hard / to truly understand someone..."
+- [ ] b118: `SC_S/103/15/2`: Honoka otherwise avoids contractions, so "I am sure" fits her better than "I'm sure".
+- [ ] b119: `SC_S/104/7/2`: "meet / in some other way" has no object. Better: "I would have liked to meet you / some other way."
+- [ ] b119: `SC_S/104/11/1` and `13/2`: for {pm}、といったな, "{pm}, you said." is a calque. 7/1 already uses "{pm}, was it?"; use that in both.
+- [ ] b119: `SC_S/104/11/2`: for お前になら, "You, surely—" is vague. Better: "For you, surely—".
+- [ ] b119: `SC_S/104/16/0`: the sentence break falls mid-line ("trying. This heart of mine..."). Better: "You lot could never understand this heart / of mine, not if you tried all your lives..."
+- [ ] b119: `SC_S/104/20/1-2`: "that you will realize it— / that is what I... hope." reads awkwardly. Better 20/1: "But someday, / I want you to realize it." 20/2: "That is what I... hope."
+- [ ] b119: `SC_S/104/15/2`: Kyogo's 何《・》を《・》見た emphasis is lost and he sounds too neutral. Better: "Just what the hell... / did you see in the Tokugawa?"
+- [ ] b119: `SC_S/104/31/1`, `31/3`, `35/2`: Mikuriya's dropped g's ("Sayin'", "countin'", "leavin'") clash with his "plain, measured" row and his other lines. Drop them or keep them consistent.
+- [ ] b119: `SC_S/104/33/1`: smoother: "Seeing you look like that / makes even me... happy."
+- [ ] b119: `SC_S/104/41/1`: better: "Are you trying—to win me over?"
+- [ ] b119: `SC_S/104/51/0`: for 笑えん冗談だ, "A joke that is no laughing matter." is clunky. Better: "That joke is not funny. / —I take my leave."
+- [ ] b119: `SC_S/104/53/0`: the vocative ends in a period. Better: "...Would that be a bother, / {pr14}?"
+- [ ] b119: `SC_S/104/60/1`: for 消えるとしよう, better: "I shall make myself scarce."
+- [ ] b119: `SC_S/104/61/0`: better: "...I suppose that cannot be helped."
+- [ ] b119: `SC_S/104/67/2`: the "!?" after a statement reads oddly. Better: "This is nothing short of treason! / That woman..."
+- [ ] b119: `SC_S/104/67/15`: ことだ is advice. Better: "Then you would do well to quietly / follow the orders of my lord."
+- [ ] b120: `SC_S/104/68/2` and `SC_S/104/68/5`: the emphasis dots on 扉《・》 and こ《・》の《・》書《・》 are lost. 扉 hints that the door means the Heavenly Rock Cave in line 10. If the font can show emphasis, use *door* and *this* book.
+- [ ] b120: `SC_S/104/68/10`: 知らず ("without knowing") is only implied by "would never dream". Suggested EN: "They would never dream that they have / unwittingly become fools opening the Heavenly Rock Cave."
+- [ ] b120: `SC_S/104/68/8`: in この私の―――、可愛い僕に the dash comes after "this me of mine". "to my—lovely servant" reads a little choppy. Optional: "to my—my lovely servant..."
+- [ ] b121: `SC_S/111/3/0#cap` - 龍泉寺奥の間 - "inner room" is dropped. Fine if it won't fit in 24, otherwise "Ryusenji, Back Room—6 a.m."
+- [ ] b121: `SC_S/111/3/9` - 礼をいわせてもらうよ。ありがとう - "Let me thank you. / Thank you..." repeats itself - "I owe you my thanks. / Thank you..."
+- [ ] b121: `SC_S/111/7/0` - そんなに嬉しかったかい - "Did it make you that happy?"
+- [ ] b121: `SC_S/111/13/1` - 広い - "wide" is stiff - "This land of Japan is vast—"
+- [ ] b121: `SC_S/111/16/0` / `18/1` - 広い視点 - "from a wide view" - "take the broad view"
+- [ ] b121: `SC_S/111/23/1` - 人間《あたしたち》 - the "we" in the furigana reading is lost - "We people shouldn't fight over..."
+- [ ] b121: `SC_S/111/23/7` - "That's what an outfit called the Ryusengumi is for" is clunky - "That's why the Ryusengumi exists. You understand?"
+- [ ] b121: `SC_S/111/47/1` - あたしの話なんざ - "My stories" isn't quite right - "Never mind me. / That don't matter one bit."
+- [ ] b121: `SC_S/111/49/1` - その調子なら - "At that rate" means speed - "Keep that up, and I'm sure old man Kongo..."
+- [ ] b121: `SC_S/111/58/7` - "Sensei seemed somehow different from usual, I thought..." has odd word order - "I thought Sensei seemed / somehow unlike her usual self..."
+- [ ] b121: `SC_S/111/64/0` / `68/0` - それなら、いいのだがな - "If so, then good..." reads oddly - "I would like to think so..."
+- [ ] b121: `SC_S/111/80/0` - 人ん家の庭で - "Making a racket in a man's own yard."
+- [ ] b121: `SC_S/111/80/2` - よお - "Yo." from an old priest sounds odd - "Hey there."
+- [ ] b122: `SC_S/111/86/0`: 怒るな怒るな is a jovial doubling. "don't be angry, don't be angry" reads stiff. Suggested: "Gwa ha ha ha, / now, now, don't get angry!"
+- [ ] b122: `SC_S/111/91/15`: 放しやがれ is rough. "let go of me" is neutral. Suggested: "Let go, dammit, lemme go!!"
+- [ ] b122: `SC_S/111/91/21`: のう, the old-man tag, is lost. Suggested: "Wouldn't you say so, boy?"
+- [ ] b122: `SC_S/111/94/1` and `SC_S/111/96/1`: 補足してやる means "fill in the gaps". "add a little to what you think" is awkward. Suggested: "Then let me fill in / your thinking a little."
+- [ ] b122: `SC_S/111/110/2`: 国の秘宝 is "a treasured secret of the state". "national secret" sounds modern.
+- [ ] b122: `SC_S/111/110/7`: "since old" is awkward. Suggested: "from ancient times".
+- [ ] b122: `SC_S/111/120/2`: 天文 is meant to mirror 地理 two lines later. "the patterns of the sky" breaks the parallel with "geography". Suggested: "astronomy".
+- [ ] b122: `SC_S/111/120/10`–`11`: the comma splice makes "if the flow is calm" seem to modify "governs". End `120/10` with a semicolon, or start `120/11` with "and if".
+- [ ] b122: `SC_S/111/126/0`: "I see, then good." Suggested: "I see. Good, then."
+- [ ] b122: Kongo has no row in the style reference yet. Suggested row: 儂, お主, ～わい, ～のう, がっはっは, plus Edo-casual ってヤツ, 若ェ, こったな. English: hearty, booming old priest, mostly formal, with folksy "mighty", "you lot", "eh".
+- [ ] b123: `SC_S/111/137/14` - 龍閃組などという者たち - "a lot called the Ryusengumi" can be misread as "plenty of". - "some bunch calling themselves the Ryusengumi"
+- [ ] b123: `SC_S/111/147/44` - この寺へ - the JP says temple, the EN says "shrine". It was probably changed to fit 神主, but check the location name. - "We were told to come to this temple,"
+- [ ] b123: `SC_S/111/147/39` - つい長話しちまったわい - "Oops" flattens the old man's わい. - "Heh, listen to me, rambling on."
+- [ ] b123: `SC_S/111/147/43` and `SC_S/111/147/58` - "priest-dono" and "Priest-san" are awkward hybrids. Elsewhere the batch uses "the priest" / "Mister Priest". - "Father Priest, please wait." / "Thank you so much, sir." (or keep them, but make them consistent)
+- [ ] b123: `SC_S/111/157/0` - さんせ～ッ - "on this onnne!!" puts the stretch on the wrong word. - "I'm with Kyogo! Agreeeed!!"
+- [ ] b123: `SC_S/111/152/0` - 融通の利かねェ奴 - "real stiff" is fine; "stick-in-the-mud" fits Kyogo's voice better.
+- [ ] b123: `SC_S/111/147/15`-`147/17` - 口寄せ = "calling up". The 口 (mouth) link is lost, so Kyogo's "口なんとか" no longer echoes it, though "callin' whatsit" still works. You could consider using "kuchiyose" as the term.
+- [ ] b124: `169/13`: そうだ here means "Oh, I know!" "That's right" is a calque.
+- [ ] b124: `169/17`: ・・・何だよ is disappointment ("…Seriously?"). "What is it?" contradicts the next line.
+- [ ] b124: `169/29`: 薬草の三本柱 → "three great medicinal herbs" reads better than "three pillars of herbs".
+- [ ] b124: `169/45`: "your training is still far from enough" → "you still lack training".
+- [ ] b124: `169/55`: 拙僧 is stressed here, so "This humble monk shall punish you!!" fits the style rule.
+- [ ] b124: `180/5`: 先代の神主 → "the previous head priest".
+- [ ] b124: `180/12`: "You're sayin' that's the same thing…?" for Kyogo's voice.
+- [ ] b124: `196/5`: "Now then—, / first…": the "—," punctuation is odd. Same with "...," in 169/40, 172/0 and 182/2: drop the comma.
+- [ ] b124: `197/0`: "history" is added; the JP is just 鬼道の事. Keep it only if the line being quoted earlier said history.
+- [ ] b124: `197/3`: "Let's see...." has 4 dots.
+- [ ] b124: `208/0`: "I'm sure … might" contradicts itself → "Okyo-san may well know something."
+- [ ] b125: **SC_S/111/227/7** – the name tag is 【藍】 in the JP, which comes out as 【Aoi】 when every other line says 【Misato】. A one-off "Aoi" tag will read as a new character. Suggest 【Misato】 to match the other tags. This is a tag-map issue, not a row text issue.
+- [ ] b125: **SC_S/111/237/30** – どっちが憑きモン: "which one is the real possessing spirit", meaning the shrine maiden is worse than the fox. The current line keeps only part of the joke. → "Ugh, nasty. / Makes ya wonder which one's doin' the possessin'."
+- [ ] b125: **SC_S/111/237/45** – あんた～ッ is a wife calling her husband. → "Dear~! Quit yappin' already / and give me a hand over here!!"
+- [ ] b125: **SC_S/111/233/2-3** – the split "stole / from a kind old man / a pot of soba" reads clumsily. → "Once upon a time, a nasty old man / swiped a pot of soba from a kind old man," then "and inside that pot, / a little fox cub—"
+- [ ] b125: **SC_S/111/237/52** – "Could that affair not be…" is stiff. → "Do you not think that affair / is the Kido Clan's doing?"
+- [ ] b125: **SC_S/111/237/3** – Kyogo's 何でそうなんだよ is rough, and "How does that follow?" is too formal for him. → "How'd ya figure that?"
+- [ ] b125: **SC_S/111/237/40** – the だろ guess is lost. → "…she ran outta places to hide, I bet."
+- [ ] b125: **SC_S/111/217/5** – "first before" says the same thing twice. → "Maybe we should eat something / before we get moving."
+- [ ] b125: **SC_S/111/252/0** – 気味の悪い奴だ: "Creepy one." is clipped oddly. → "What a creep."
+- [ ] b125: **SC_S/111/248/6** – 肩透かし means a wasted trip. → "So we came for nothing, huh..."
+- [ ] b125: **SC_S/111/268/5** – "caller shrine maidens" is awkward. → "those calling shrine maidens" or "shrine maidens who call the dead".
+- [ ] b126: SC_S/316/20 - 鬼道衆らしき者の姿が目撃され (people who seemed to be Kido Clan were seen) - "Figures like the Kido Clan" sounds like "figures resembling" or "such as". It loses the JP hedge. - "Men who seemed to be Kido Clan / were spotted in Todoroki—"
+- [ ] b126: SC_S/305/19 - あんたは、こういう話、判るかい？{pr12}。 - the name hangs on its own as "{pr12}." and reads oddly. - "How 'bout you, {pr12}? / You get this kinda talk?"
+- [ ] b126: SC_S/305/4 - 四ツ足を手荒に叩き出した (roughly drove the four-legger out) - "knock out" can be read as "knocked unconscious". - "Power? All I did was rough the four-legger / that got into him right back out!"
+- [ ] b126: SC_S/316/36 - 《土地》として霊的な氣が流れている (spiritual ki flows through the land itself) - "as 'land,'" makes the reader stop. - "In other words, the land itself / has spiritual ki flowin' through it."
+- [ ] b126: SC_S/315/7 - あたしで良けりゃ何でも訊いとくれ - "If I'll do" is stiff. - "What is it? If I can help, / ask away."
+- [ ] b126: SC_S/316/37 - 手掛かりが掴めるかも - "grab some kind of clue" is awkward. - "...we might / turn up some kind of clue."
+- [ ] b126: SC_S/321/0 - あんただって (you too) - "Even you" sounds a little condescending. - "You'll feel it too, / once you go to Todoroki."
+- [ ] b126: SC_S/316/6 - ・・・な - the trailing "...indeed." is stiff. - "...Tenkai, who raised Edo's barrier."
+- [ ] b126: SC_S/316/2 - 鬼《・》道《・》 has emphasis dots - "The Kido of the Kido Clan?" could carry the emphasis better. - "The 'Kido' in Kido Clan?"
+- [ ] b126: SC_S/297/0 - "confident~?" - "~" breaks the style rule (show a stretch by repeating a letter). - "Whaaat, not so sure of yourself?"
+- [ ] b126: SC_S/281/10, 295/0, 303/4 - ―――、 became "—," - the comma after the em dash is untidy. - drop the comma ("Now then— / what are we gonna do next?").
+- [ ] b126: SC_S/269/0 - the speaker label 威勢のいい女の声 is left in JP, while 305/0 has "Bold Woman's Voice". Check the speaker mapping. (老女 at 305/3 too.)
+- [ ] b126: SC_S/269/0 - "you lot" sounds British for Kyoka. - "What are you guys doing?"
+- [ ] b127: SC_S/111/326/13 - 葛乃 as the person spoken to - comma and question mark are in the wrong order - "What's wrong, Katsuno?"
+- [ ] b127: SC_S/111/326/20 - 連発砲《うで》: the word means "repeating cannon", but the reading printed over it is うで, "arm" - the joke that his arm is the gun is lost - "...blown you / to bits with my prized cannon arm."
+- [ ] b127: SC_S/111/326/23 - え？龍閃組よォ - the tag reads oddly as its own sentence - "...just like / I promised. Eh, Ryusengumi?"
+- [ ] b127: SC_S/111/326/33 - こいつはいいぜ - "just fine" sounds flat for Homura relishing a fight - "Hmph, a shrine maiden... / Now that I like."
+- [ ] b127: SC_S/111/332/0 - 馬鹿か、てめェ - "You an idiot?" is weak for rough てめェ - "You stupid or somethin'?"
+- [ ] b127: SC_S/111/336/10 - 果たしてそいつはどうかな - a bit stiff - "Sounds awful reasonable, / but I wonder 'bout that—?"
+- [ ] b127: SC_S/111/346/6, 346/11 - この日本 - "this Japan" is a calque - "To build a good future / for this land of Japan—" / "...grievin' for this country!!"
+- [ ] b127: SC_S/111/346/8 - 大きく出た (talking big) - "that's a big one" is unclear - "Heh, now that's / some big talk."
+- [ ] b127: SC_S/111/346/14-15 - 尊皇攘夷派 - "Expel the barbarians" is dropped. Also, 346/15 ends in the fragment "That war.", so the sentence never closes properly - 14: "It's when the loyalists, led by Choshu, / cried "Satsuma traitors, Aizu villains,"" 15: "and stormed the Imperial Palace to take / the Emperor back from Satsuma and Aizu."
+- [ ] b127: SC_S/111/361/1 - 生まれてきた以上は、無駄な魂など - "Anyone... has no wasted soul" garbles the logic - "No soul born into this world / is ever wasted—"
+- [ ] b127: SC_S/111/366/14 - いかんッ - "No," is weaker than the alarm in いかん - "This is bad! Could that be—"
+- [ ] b127: SC_S/111/326/32 - 織部　葛乃―――、 - the "—," is clunky, though it matches the batch-wide convention for ―――、. Fine to leave for the polish pass.
+- [ ] b128: `SC_S/111/378/0` - 美冬《おやぶん》: the ruby makes Mifuyu "your boss". That teasing is lost. Suggested EN: "By the way, how's your boss Mifuyu doin'?"
+- [ ] b128: `SC_S/111/368/5` - こっちは、東藤: the speaker is formal, and "This here is Todo" sounds folksy. Suggested EN: "And this is Todo."
+- [ ] b128: `SC_S/111/373/0` - 稽古だよ、稽古: "It's training, training." is stiff. Suggested EN: "It's just training, is all."
+- [ ] b128: `SC_S/111/381/15` - 暑苦しい: "you're stifling" sounds odd. Suggested EN: "Geez, you guys are too much."
+- [ ] b128: `SC_S/111/381/19` - Suggested EN: "Right, {pr03}?"
+- [ ] b128: `SC_S/111/413/13` - "She'd better be safe!?": the "!?" is odd on a demand. Suggested EN: "She'd better be safe!!"
+- [ ] b128: `SC_S/111/433/8` - 大きく出た means "big talk". "now that's a big one" is unclear. Suggested EN: "Heh, that's some / big talk."
+- [ ] b128: `SC_S/111/413/9` - キミ―――と来たかよ: Homura mocks Kosuzu's cutesy キミ. "Ain't we polite!" mostly works. Possible alternative: "'Kimi,' huh? Ain't that cute!"
+- [ ] b128: `SC_S/111/381/1`–`381/2` - The 然る/猿 pun (saru: "a certain" / "monkey") became "sparring call"/"sparrow call". That is acceptable. The source line has no sparring in it, but the addition only sets up the joke.
+- [ ] b130: **SC_S/112/2/9, 22/1, 22/3, 32/8, 33/8, 52/3, 52/7** - ―――、 became "—," - the comma after a dash isn't in the style map (――― -> —). Drop the comma in the polish pass.
+- [ ] b130: **SC_S/112/48/7** - よくも…邪魔してくれたな ("how dare you thwart…") - "You have done well to thwart" can read as praise. -> "So you are the ones who dared thwart my / Kido Clan's schemes, Ryusengumi."
+- [ ] b130: **SC_S/112/12/3** - 欲望の赴くままに闘ってきた己 - "fought however it craved" is clumsy. -> "the self that fought wherever its cravings led"
+- [ ] b130: **SC_S/112/50/2** - 貴様だけは許さん - "you, I shall never forgive!" is a stiff inversion and loses だけは ("you alone"). -> "you alone I shall never forgive!"
+- [ ] b130: **SC_S/112/50/4** - そうか、火邑が・・・。 - "I see, Homura..." -> "I see... so Homura has..."
+- [ ] b130: **SC_S/112/52/0** - どこじゃ (old-man じゃ) - "is this place..." is neutral. -> "Wh-Where... might this be..."
+- [ ] b130: **SC_S/112/52/3** - 貴様ァッ from Yukei - "You bastard—" is coarse for the monk. -> "You fiend—"
+- [ ] b130: **SC_S/112/52/9** - 喚び出しやがったのか - shock lost. -> "Th-That bastard really / went and called up Tenkai!?"
+- [ ] b130: **SC_S/112/44/8** - あれ、見てッ！？ - "Look at that!?" is odd. -> "Look over there!"
+- [ ] b130: **SC_S/112/14/1, 17/2** - できないはずはない - "can't be impossible" is clunky. -> "isn't beyond you!"
+- [ ] b131: **52/21**: "Oh—, a perfectly proper opinion." The "—," is awkward. Suggested: "Hmm—a perfectly reasonable view." Kozunu opens with ほう→"Oh" five times in a row (52/21, 53/0, 57/0); vary with "Hoh" or "Well".
+- [ ] b131: **52/25, 84/7**: "—," punctuation. Drop the comma.
+- [ ] b131: **53/0**: 暗愚な幕臣 is softer as "benighted retainer" than the JP. Suggested: "dim-witted shogunate vassal".
+- [ ] b131: **58/1**: "this so-called rock of the shogunate" is awkward. Suggested: "the shogunate's so-called bedrock", which also matches the 116 fix.
+- [ ] b131: **74/4**: "Opposite the lives being lost…" is a calque. Suggested: "For every life that's lost, there must / be another growing up healthy and strong!"
+- [ ] b131: **80/1**: "But you should / know it." is flat. Suggested: "But surely / you know that."
+- [ ] b131: **94/0**: "you can / surely become one!" Suggested: "I'm sure / you can!"
+- [ ] b131: **110/0**: "U... Uuugh..." Suggested: "Ngh... Uuugh..."
+- [ ] b132: `SC_S/113/12/14` - 叶えなければならない願い: "a wish you must fulfil". - "grant" a wish of your own is odd. - "Is your wish worth / going this far for?"
+- [ ] b132: `SC_S/113/12/21` - 〜顕現させるのだ: "we will make the hells appear". - It opens "To awaken…" and never finishes the sentence. - "We shall awaken the vengeful spirits of Edo / and make the Eight Hells appear on earth."
+- [ ] b132: `SC_S/113/22/1` - てめェの理屈だろうよッ: Kyogo's rough voice. - "That's just your own logic!!" is flat. - "Well, that's just your logic, pal!!"
+- [ ] b132: `SC_S/113/18/1` - 下らん馴れ合い - "worthless coziness" reads awkwardly. - "those petty bonds of yours"
+- [ ] b132: `SC_S/113/32/25` - あッ、言葉が: her speech has switched to Japanese. - "Oh, her words—," is unclear. - "Oh, she's talking normal now—,"
+- [ ] b132: `SC_S/113/32/32` - 〜乙女《ピュセル》なる: "I am the maiden…". - The line drops the "I am" and the Pucelle gloss. - "I am the maiden—the Pucelle— / who rose up sword in hand..."
+- [ ] b132: `SC_S/113/42/17` - 止むをえん、俺がッ: "No choice, I'll carry her". - "I will!" is vague. - "it cannot be helped, I shall carry her!"
+- [ ] b132: `SC_S/113/42/13` - 地鳴り: same word as Kosuzu's "rumbling" in 42/12. - "earth tremor" breaks the echo. - "This ain't no / rumblin' in the ground!!"
+- [ ] b132: Speaker labels ピュセル (32/32, 32/34) and 不気味な声 show untranslated in the speaker column. Glossary has ピュセル -> Pucelle. Check the speaker-name map.
+- [ ] b133: 114/0/45 - 長屋《ここ》よりも大事な人: "someone more important than the people here". - The EN compares a person to a building. - "...someone more important / than the folks here—!?"
+- [ ] b133: 114/0/48 - 貴様ァ: Mikuriya is in a rage. - A plain "You," is flat. - "Why you—what did you say!! / Say that again!!"
+- [ ] b133: 114/0/59 - 随分と燃えているな - "It is certainly burning." is stiff. - "Quite a blaze."
+- [ ] b133: 114/0/62 - 捨て置け: "abandon them / ignore them". - "Leave such people be" is soft and could read as "don't disturb them". - "Never mind such people."
+- [ ] b133: 114/0/68 - "rescuing the row houses" means rescuing the buildings. - "rescuing the row house folk yet!"
+- [ ] b133: 114/2/0 - 頼もしいじゃねェか - "now that's reliable" is flat for Kyogo. - "Heh heh heh, now ain't you dependable."
+- [ ] b133: 114/10/2 - すいません here means "Excuse me", not an apology. - "Excuse me— / please lend us a hand!!"
+- [ ] b133: 114/10/3 - The word order is awkward. - "Some kids who didn't get out in time / are trapped over there."
+- [ ] b133: 114/10/15 - The line is a rhetorical question but ends with a period. - "Hmph, what nonsense is this?"
+- [ ] b133: 114/10/36 - 八丁堀の旦那よ is sarcastic and the EN loses 旦那. - "Huh, Mister Hatchobori!!"
+- [ ] b133: 114/10/46 and 114/21/1 - "—," (em dash followed by a comma) reads oddly. - Drop the comma.
+- [ ] b134: 21/34 - 捨てた…の間違いではないのか - "Would it not be "threw it away"... / instead?" stumbles at a key beat - "Are you sure you don't mean... / you threw it away?"
+- [ ] b134: 21/89 - 反幕の意思ありととられても文句はないな - stilted - "Those words—you will not object / if they are taken as sedition?"
+- [ ] b134: 21/28 - 相違ないか - "Is there any mistake?" is stiff - "Is it his, beyond doubt?"
+- [ ] b134: 21/15 - "You, just now, / said you lost it?" - "Did you just say / you lost it?"
+- [ ] b134: 21/22 - "lying at the fire" - "lying at the scene of the fire."
+- [ ] b134: 21/77 - その心が揺らいでいる - "that heart of mine" - "my resolve has been wavering."
+- [ ] b134: 21/79 - "make sure of them" - "I wish to confirm them / once more for myself."
+- [ ] b134: 21/20 - まァ、良い - "Well, never mind." is light for the chief - "Very well. No matter."
+- [ ] b134: 21/17 - "I'm terribly sorry." - "My apologies, sir." (officer to his superior)
+- [ ] b134: 21/60 - 冗談ばっかりィ - Sakaki's prissy register is a bit flat - "Oh, y-you're such a kidder!"
+- [ ] b134: 22/18 - "more / power of science" - "If only I had more / of the power of science—,"
+- [ ] b134: 27/0 - "Why do you make that face?" - "Why are you making that face?"
+- [ ] b134: 32/4 - the break "light the / night" splits the phrase - "Lights brighter than lanterns may / light the night, and none need fear the dark."
+- [ ] b134: 37/0 - "a thing like the heart" - "You—, are you saying something / like the heart can do anything?"
+- [ ] b134: 42/5 - "Ain't that right? Shido." - "Ain't that right, Shido?"
+- [ ] b134: 42/12 - どうもありがとうござんした - "for this time" is a calque, and Shido's fussy politeness is flat - "Much obliged to you / for today, I'm sure."
+- [ ] b134: General: across the scene Shido's あちき/～ですよ fussiness mostly reads as neutral prose. It's acceptable for a serious scene, but one or two style-reference devices would help.
+- [ ] b135: **SC_S/114/65/5**: その代わり in a threat. "But in exchange—," reads stiff. Try "But then—".
+- [ ] b135: **65/2, 65/5, 65/79, 65/80**: the "—," ending (dash then comma) looks odd in English. Drop the comma unless the project rules keep it.
+- [ ] b135: **52/6–7**: "on why the Ryusengumi exists, / opinion was split" is clunky. Try "I'd long heard that within the shogunate, / opinion was divided" + "on what the Ryusengumi is for."
+- [ ] b135: **52/13**: "a day like this... someday" repeats itself. Try "I always thought a day like this / might come..."
+- [ ] b135: **65/49**: try "This is Lord Katamori Matsudaira, / Protector of Kyoto!!" so it matches the speaker label.
+- [ ] b135: **65/93**: いずれ ("eventually") is dropped. Try "Leave them alive, and in time / they bring disaster."
+- [ ] b135: **66/4**: はッ is a clipped "Ha!", not a stammer, so drop the "Y-": "Yes, my lord. I am terribly sorry."
+- [ ] b135: **66/21**: おのれ / ただで… Try "C... Curse you... / Y-You won't get away with this..."
+- [ ] b135: **66/24**: Sakaki's prissy voice is a little flat. Try "Hmph. I know that perfectly well, / thank you very much."
+- [ ] b135: **66/41**: あッ、あァ is said to Yosuke (his subordinate), so "Y-Yeah." or "R-Right." fits better than "Y-Yes."
+- [ ] b135: **66/51**: 締まらない means "it's just not right without it", not "you're no good". Try "It's just not you without it, is it?"
+- [ ] b136: SC_S/114/66/57 - おォッ！！ (a group battle cry) - "Yeah!!" is fine. "Right!!" or "Ohhh!!" would also work.
+- [ ] b137: `SC_S/121/16/15` - 彼奴らを迎え討つ - "meet those men" is too mild for 迎え討つ (go out and fight them). - "I shall go out and take them on head-on."
+- [ ] b137: `SC_S/121/16/49` - 成敗してくれるわ - "punish" is weak for a monk's battle cry. - "This humble monk shall strike you down!!"
+- [ ] b137: `SC_S/121/16/26` - 思い起こせば、不思議な男だ - the tenses clash ("Looking back, he is"). - "When I think back on it, he truly is a strange man."
+- [ ] b137: `SC_S/121/16/57` - 皆の者ッ - "Hey, everyone!!" sounds too casual for a constable giving orders. - "Such gibberish... Men!!"
+- [ ] b137: `SC_S/121/16/59` - おォッ！！ - a group battle cry. "Yeaaah!!" sounds like a crowd cheering. - "Ooooh!!" or "Hoo-ah!!"
+- [ ] b137: `SC_S/121/26/7`–`8` - the sentence dangles across the two lines ("This body of the one called Mifuyu— / we may be well matched"). - "…This body, belonging to one called Mifuyu—" / "though it suits me well, it is still borrowed, so..."
+- [ ] b137: `SC_S/121/26/10` - ふふふッ from Pisel, a composed knight. "Hee hee" is Misato's girlish giggle. - "Heh heh." or "Mm hm hm."
+- [ ] b137: `SC_S/121/27/2` - それを援護する - "to aid it" has an unclear "it" (the knightly soul, meaning the party). - "Surely the Lord sent me back to this earth to aid you."
+- [ ] b137: `SC_S/121/31/0` - 犠牲を憎むもの - "Does the fire … hate sacrifice" makes the fire the one hating. - "Is the fire burning in your eyes one born of hatred for sacrifice—"
+- [ ] b137: `SC_S/121/32/1` - くじけて - "give in to it" loses the sense of losing heart. - "But you must not lose heart."
+- [ ] b137: `SC_S/121/24/0` - 心強い - "stronger" is a little off; the sense is reassured. - "Just having you back makes me feel so reassured..."
+- [ ] b138: SC_S/121/36/0 - 然るべき時にこの娘の表へ出でて ("come out to the surface of this girl") - "from this girl" is a bit flat and makes it sound like she leaves the girl's body; "from within" fits better - "If you have need of my power, I will come forth from within this girl when the time is right,"
+- [ ] b138: SC_S/121/36/7 - 是非…となりたい、―――そう思います - the "that is how I feel" tag reads clunky - "I truly wish to become your "power"—or so I feel."
+- [ ] b138: SC_S/121/50/0 - おのれ、怪しげなッ ("Curse you, how suspicious/eerie!") - "you uncanny thing" sounds odd for an archaic constable's bark - "Damn you! What devilry is this?!"
+- [ ] b139: `SC_S/122/1/5` - 野良犬 (one stray, Kyogo) - "How this stray dog does bark."
+- [ ] b139: `SC_S/122/13/2` - 活躍 - "I hear you have made quite a name for yourselves."
+- [ ] b139: `SC_S/122/13/18` - 見られても致し方ない means "may rightly be seen as", not "could only be seen" - "All of it may well be taken as rebellion against our shogunate."
+- [ ] b139: `SC_S/122/19/1` - 芸は身を助く - "A good trick can save your hide" fits the dog jibe better.
+- [ ] b139: `SC_S/122/23/1`, `24/4` - この者共 - the party includes women, so "these men" is wrong - "these wretches".
+- [ ] b139: `SC_S/122/24/5` - 御見せする is humble, toward Matsudaira - "Show His Lordship the might..."
+- [ ] b139: `SC_S/122/25/20` - 筈です - "Surely most people want a world without strife!"
+- [ ] b139: `SC_S/122/25/50` - "in that ship" -> "on that ship".
+- [ ] b139: `SC_S/122/25/55` - 馬鹿な - "Impossible..." reads more naturally than "Madness...".
+- [ ] b139: `SC_S/122/31/0` - "huh" is casual for Mifuyu - "Friends... That is a fine thing."
+- [ ] b139: `SC_S/122/39/3` - "this Edo" is awkward, and 剣のひと振り means "one sword among you" - "Like you, I too will become one more sword to protect Edo."
+- [ ] b140: SC_S/122/41/8 - 儂を誰だと思っておるッ！！ - it's a question, so "?!" reads better than "!!" - "Wh-! Out of my way!! Do you know who I am?!"
+- [ ] b140: SC_S/122/41/15 - 同じ幕府の人間をッ！！ ("a man of the same shogunate as you") - "your own shogunate" sounds like Matsudaira owns it - "Wh-Why... He was one of your own shogunate men!!"
+- [ ] b140: SC_S/122/41/9, /11 - 尽忠報国 (serve with utmost loyalty, repay the nation) - the comma is a little awkward for a chant - "Utmost loyalty to the nation..."
+- [ ] b140: SC_S/122/46/0, /49/0 - the katakana in ニンゲン marks a speaker who stands outside humanity - "That is the trouble with you humans." would make the contempt land harder.
+- [ ] b140: SC_S/122/51/0 - 皆殺しにせよ - "kill everyone here" is flat for a massacre order - "Oni Corps—slaughter every last one here."
+- [ ] b141: 10/3: この江戸を護る. "protect this Edo" sounds odd. Use "protect this city of Edo."
+- [ ] b141: 16/2: "Both us and you—" is ungrammatical. Use "Us and you alike—".
+- [ ] b141: 10/17: 何をォ？ is indignant, and a bare "What?" flattens it. Use "What did you say!?"
+- [ ] b141: 40/13: "I know not" is the fake archaism the glossary rules out. Use "I do not know what Katsu-dono made of them, but—".
+- [ ] b141: 40/16: "Weren't it your own?" reads as an error, not as dialect. Use "Wasn't it your call alone?"
+- [ ] b141: 40/5: the anger in 囲みやがって is lost. Use "...surrounding women and kids, damn it."
+- [ ] b141: 40/21: the ruby 龍閃組《こいつら》 ("these guys") isn't carried over. Use "...cut these folks down—the Ryusengumi—on...", or leave it as is.
+- [ ] b141: 40/58: ふざけんじゃねえ. "Quit screwin' around!!" fits his rough voice better than "Don't make me laugh!!".
+- [ ] b142: `SC_S/123/40/66` - この御方が、江戸に・・・江戸にいる訳は - "There's no way he could be in Edo"; the stammered repeat is placed oddly. -> "This person, in Edo... There's no way he could be in Edo...!"
+- [ ] b142: `SC_S/123/40/71` - "this Edo" is stiff. -> "...to protect the people of Edo."
+- [ ] b142: `SC_S/123/50/21` - その為の剣であれ - "be a sword for that" is clumsy. -> "Not to kill people, but to protect them—let that be what our sword is for."
+- [ ] b142: `SC_S/123/50/24` - 容《・》保《・》殿 - The emphasis dots are lost. -> "...eh, Katamori-*dono*?" (or "my dear Katamori-dono")
+- [ ] b142: `SC_S/123/50/27` - 道理という二文字 - 道理 is one word written with two characters, and "reason and right" invents a second word. -> "All law rests upon a single word: reason."
+- [ ] b142: `SC_S/123/50/35` - 上様 - "His Highness" fits a prince, not the shogun. -> "Talking that way to the Shogun—"
+- [ ] b142: `SC_S/123/50/40` - 何を馬鹿な事を - Stiff for Katsu's Edo roughness. -> "What kinda nonsense is that..."
+- [ ] b142: `SC_S/123/50/61` / `63` - のじゃ / 唱えよ - Enku's old-man register is flattened. -> "Kosuzu, sound your bowstring." / "Yukei, chant the sutra, now."
+- [ ] b142: `SC_S/123/50/62` - あッ、はい - Kosuzu sounds flat. -> "Oh—r-right!"
+- [ ] b142: `SC_S/123/50/69` - 何だとォ？ - The drawn-out ォ is dropped. -> "Whaaat?"
+- [ ] b142: `SC_S/123/50/72` - ほう - The sneer is lost. -> "Oho, a Shinto Kojin invocation, is it?"
+- [ ] b142: `SC_S/123/50/99` - 良かった - "Good." is curt. -> "I see. Thank goodness."
+- [ ] b142: `SC_S/123/50/90`-`118` - Kokujo-o's katakana voice is carried only by formality. That is acceptable, but a slightly more halting cadence ("Soon... the darkness comes.") would help.
+- [ ] b143: SC_S/131/0/6 - コレハ、モシカスルト - "This, maybe..." is clumsy - "This... could it be..."
+- [ ] b143: SC_S/131/3/3 - 今までが嘘の様 - "as if everything until now had been a lie" is a calque - "as if none of it had ever happened..."
+- [ ] b143: SC_S/131/13/6 - 苦虫を噛み潰した様な顔 - "bit into a bitter bug" is a literal calque of the idiom - "quit makin' that sour face, and have some soba."
+- [ ] b143: SC_S/131/13/19 - 龍閃組《おれたち》 - the "we" in the ruby is lost - "We of the Ryusengumi must steel ourselves more than ever."
+- [ ] b143: SC_S/131/14/1-2 - "I feel… / vaguely, but I come to feel that way" says "feel" twice and reads stiff - 14/2: "Vaguely, perhaps, but that is how it seems to me."
+- [ ] b143: SC_S/131/25/0-2 - 細く長く (soba = long, modest life) and 飲み込めねェ (can't swallow = can't grasp). The "long and thin" line means nothing in EN, and the pun only half lands. - 25/2: "Can't digest soba and heavy talk together—literally, ha."
+- [ ] b143: SC_S/131/31/0 - そうしてる間にも = "meanwhile". "While you're at it" means "in addition" - "Meanwhile, your soba's gettin' soggier by the second."
+- [ ] b143: SC_S/131/33/0 - お主という男は - "what a man you are" is odd - "Honestly, you are impossible..."
+- [ ] b143: SC_S/131/33/1 - "—there" dangles - "Thanks for the grub—done."
+- [ ] b143: SC_S/131/33/6, 33/9 - "this Edo" is stiff (江戸《まち》) - "this city's gonna be swallowed by darkness" / "to protect Edo."
+- [ ] b143: SC_S/131/34/3 - 御主人／勘定 - "Master… leaving the bill" can read as "leaving the check unpaid" - "Proprietor. I shall leave the payment here."
+- [ ] b143: SC_S/131/35/4 - かしらねェ comes out flat - "Why can't something big like that happen, hm?"
+- [ ] b143: SC_S/131/48/0, 57/0 - Enku's old-man register is thin in places - "Ho ho ho, splendid—nothing could be better, eh?" / "Have you business with someone, hm?"
+- [ ] b144: `76/7`: 我姓劉《ゴーセンラウ》／請問称貴姓呀《チンマイネイクァイセンアー》. The ruby is Cantonese but the EN is Mandarin pinyin ("Wo xing Liu... nin gui xing"). The glossary says Cantonese ruby is romanized as Cantonese, which would be `Ngo sing Lau. Cheng man nei gwai sing a?`. The glossary's own "Ni hao" example muddies the rule, so the user should decide.
+- [ ] b144: `76/18`: О呀《ガムアー》 is Cantonese "gam a" ("I see / so that's it"). "Aiya..." is a stand-in. Could be `Gam a...`.
+- [ ] b144: `62/1`, `66/0`: Inugami says "Tokisuza sure gathered a fine bunch." "Sure" is too folksy for his curt, contemptuous voice. Suggested: `Tokisuza has gathered quite a sorry bunch.`
+- [ ] b144: `64/0`: "Pathetic face." reads clipped. Suggested: `What a pathetic face.`
+- [ ] b144: `78/0`: おかしな人間 → "strange people" is flat. Suggested: `Good thing you aren't a bunch of weirdos.`
+- [ ] b144: `83/0`: 見飽きた means "seen so many you're bored of them". Suggested: `You look like you've seen more than enough foreigners.`
+- [ ] b144: `83/1`: 話が早く進めば means "if things move along fast", not "the faster we can talk". Suggested: `Well, the quicker this goes, the better.`
+- [ ] b144: `87/2`: "The thought of the immortals' way used..." is awkward. Suggested: `The immortals' way drew on talismans and divination, and merged with Five Phases thought,`
+- [ ] b144: `87/10`: 仙境 → "lands where immortals dwell". The glossary has "land of immortals", which `88/7` uses. Suggested: `In fact, in Qing there are said to be lands of immortals.`
+- [ ] b144: `68/19`: "Just in case." is thin for Yukei. Suggested: `One can never be too careful.`
+- [ ] b144: `69/1`: "What the, it's fine." Suggested: `What the—everything's fine.`
+- [ ] b144: `68/11`, `76/12`: 邪氣 → "evil aura" is the same EN as the glossary's 妖氣. Either fine, or add a glossary row.
+- [ ] b145: `98/22` - 閃《スィム》ッ, where the ruby スィム is a Cantonese reading - the glossary romanizes Ryu's Cantonese ruby, so it could be "Sim!!". Or keep "Flash!!" if this counts as a technique name.
+- [ ] b145: `108/114/0` - 慟哭セヨ。ソノ声コソ… - "That very voice" is vague - "Wail. Your wailing shall be the sweetest nectar."
+- [ ] b145: `123/0` - 無限ノ命ヲ持ツ我ヲ斃ス術ハナイ - "me, who has infinite life" is clunky - "None can slay one of infinite life such as I."
+- [ ] b145: `123/17` - 仙道士ダッタトハ - the surprise in ～トハ is lost - "but to think it was a xiandao adept. Yet it was your misfortune to meet me."
+- [ ] b145: `118/0` - 勝手に抜かしてやがれ - the line switches between "ya" and "you", and "say whatever ya like" is mild - "Heh, run your mouth all ya want. Like we'd let ya do that!!"
+- [ ] b145: `123/22` - なッ、ここは――― - "Wh-This place is—" reads like a typo - "Wha—? This place is—"
+- [ ] b145: `123/28` - 御主・・・こやつの仲間だったのか？ - "this one's ally" is awkward for Yukei - "You... were you in league with this creature?"
+- [ ] b146: **2/7**: "so at last I have found him..." → "Have I... found him at last...?" (keeps the か question).
+- [ ] b146: **2/15–16**: "heat haze" is literal. "mirage" reads more naturally: "is nothing but a mirage." / "no way in this world to hold a mirage in place..."
+- [ ] b146: **2/18**: "can become your nourishment" is awkward → "can become your strength."
+- [ ] b146: **2/30**: "later ages" → "future generations."
+- [ ] b146: **2/4**: Kyogo is slightly flat. Something like "Damn right, this here's my answer..." would fit him better.
+- [ ] b146: **22/8**: "you who must die" → "O mortal ones."
+- [ ] b146: **22/19, 22/24**: "this Edo" is a calque → "here in Edo."
+- [ ] b146: **23/1**: "you end up like that" → "you fall apart like this."
+- [ ] b146: **28/1**: Long and awkward → "Lament what you are—pieces on my board, who killed so many and heaped up sin!"
+- [ ] b146: **32/8**: "believing hearts" → "faith."
+- [ ] b146: **39/0**: "make such a face" → "Oh? You can still wear that look?"
+- [ ] b146: **43/0**: "betray" → "betray one another."
+- [ ] b146: **46/6**: "——!!" uses two em dashes. The style map allows one: "—!!"
+- [ ] b146: **46/19**: 憤ッ is an attack kiai. "Hmph!!" reads as a scoff → "Hah!!"
+- [ ] b146: **46/26**: The emphasis dots on だけ are lost → "You can't beat this man... not by yourselves alone..."
+- [ ] b146: **Kokujo-o (12/x, 22/x)**: His katakana voice is rendered as neutral English. The style reference has no device for him yet, so either add a row or accept this.
+- [ ] b146: **22/3, 22/8**: The speaker headers still show raw JP furigana-tag names. This is a speaker-table issue, not a translation one.
+- [ ] b147: 46/42 - 無限の命を持つ俺を斃す事など誰にもできぬわ - "who has infinite life" is clumsy. - "No one can defeat me—I, who possess infinite life."
+- [ ] b147: 48/1 - そうだ{pm}よ、お前のその姿こそ… - "that very figure of yours is… the figure of a human" is stiff. - "Yes, {pm}. That sight of you is, beyond doubt, the true face of humanity—"
+- [ ] b147: 58/17 - 俺が送り込んだ尖兵よ - "That is the vanguard" refers to a person as "that". - "He is the vanguard I sent in for that very purpose."
+- [ ] b147: 60/0 - あちきは・・・ - "I daresay" is added; it doesn't fit a line that trails off. - "I..."
+- [ ] b147: 63/0, 65/1, 66/2, 68/2 - 気付く事ができたんです - "I could realize it" is repeated four times and reads awkwardly. - "I was finally able to see it."
+- [ ] b147: 61/2, 65/2 - 身体を擲ち - "throw your bodies in" is too literal. - "Why you all throw yourselves into battle, staking your very souls..."
+- [ ] b147: 70/30 - そんな呪文に負けんじゃねェぞ - 呪文 means a spell or incantation, not a curse, and Kyogo's line could be rougher. - "Don't you let some damn spell beat you!!"
+- [ ] b147: 46/34 - ひと太刀だと - Reads better as a stunned question. - "O... One stroke...!?"
+- [ ] b148: `1/9` - 解けたのか - "has broken?" reads oddly as a question - "Has Kokujo-o's spell been broken?"
+- [ ] b148: `3/20` - fragment - "Every last one of you, with eyes brimming with hope."
+- [ ] b148: `3/22` - wordy, says "live" twice - "It's because our lives are limited that people can believe in tomorrow and go on living."
+- [ ] b148: `3/23` - "And we can believe in our comrades."
+- [ ] b148: `3/38` - 死ね from Yagyu; "You die too" is flat - "It is useless. You too shall die—"
+- [ ] b148: `3/41` - どけ - "Out of the way—"
+- [ ] b148: `3/57` - "I thought I too would try believing" is clunky - "And I, too, chose to believe that such a day would come."
+- [ ] b148: `13/2` - "Adding just you changes nothing." - "One more of you changes nothing."
+- [ ] b148: `13/3` - Kikyo's sultry voice - "You're the fool here, dear."
+- [ ] b148: `13/5` - "you know? You know that, right?" repeats itself, and "ain't" is rougher than Kikyo's style row - "The Kido Clan is more than one person, you know. Surely you knew that?"
+- [ ] b148: `13/8` - awkward - "The Ryusengumi and the Kido Clan joining hands—a strange tale, maybe."
+- [ ] b148: `13/9` - "this Edo" - "But I've grown awfully attached to Edo myself."
+- [ ] b148: `13/11` - "Isn't that right, {pr18}?" fits Kikyo better than "Ain't".
+- [ ] b148: `14/0` and `15/0` - "Hee hee" is Misato's device; Kikyo's うふふ would read better as "Mm-hm-hm".
+- [ ] b148: `18/2` - "shouldn't lose to ... one bit" is a calque - "but my love for this town is every bit as strong as you Ryusengumi's."
+- [ ] b148: `23/0` - dash followed by a capital - "Ruler of this world, eh? Interesting."
+- [ ] b148: `23/1` - "Fighting a stronger foe isn't half bad."
+- [ ] b148: `29/0` - 武者震い - "Ha ha ha, shaking with battle fever, are you?"
+- [ ] b148: `33/0` - "leave alone" is ambiguous - "Who cares? Just forget these guys."
+- [ ] b148: `38/1` - 筋金入りの阿呆 - "a dyed-in-the-wool idiot!"
+- [ ] b148: `43/2` - the 坊・や emphasis is lost - "Don't call me 'little boy'!!"
+- [ ] b148: Kokujo-o's katakana speech is plain formal English. That matches SC_S/132, so it is consistent; I only note it here.
+- [ ] b149: SC_S/133/53/30 - それよりも - "more important" is ungrammatical. - "Whoa, more importantly, Yuri-chan—"
+- [ ] b149: SC_S/133/53/34 - 元に戻らないの - this is Misato saying her art can't restore Yuri, and the current line is a little flat. - "I can't bring her back..."
+- [ ] b149: SC_S/133/53/41 - かけられてね - "got the same kind of curse" is loose. - "...Kikoku Village had the same kind of curse laid on it."
+- [ ] b149: SC_S/133/53/47 - どッ、どうすりゃいいんだよッ！！ - this is a question ending in "!!", and Kyogo's panic could be rougher. - "Wh-What the hell are we supposed to do?!"
+- [ ] b149: SC_S/133/53/54 - 天命か - "Is this too the will of heaven" is stiff. - "Heh. Is this, too, heaven's will..."
+- [ ] b149: SC_S/133/55/7 - 猿の分際で、人間様を馬鹿にしやがって - the line is a fragment, and the pompous 人間様 is lost. - "Kh, how dare a lousy monkey mock a human bein'!!"
+- [ ] b149: SC_S/133/56/8 - 人数は少ない方が動き易い - "fewer people makes it easier to move" is clunky. - "Well, a small group moves more freely. And that child is not necessarily our ally."
+- [ ] b149: SC_S/133/57/3 - この江戸 - "this Edo" is a calque. - "We fight to protect Edo."
+- [ ] b149: SC_S/133/57/8 - 精一杯、足掻こうじゃねェか - too neutral for Kyogo. - "Let's fight tooth and nail, for as long as we're breathin'."
+- [ ] b149: SC_S/133/57/6 - 確かにそうだな - "That is true" is flat. - "Heh... True enough."
+- [ ] b150: 0/7 正義は我にありィッ - the drawn-out ィッ is lost - "Justice is on our siiide!!"
+- [ ] b150: 0/11 - "I report to you, Master—" is stiff - "Master, I bring word—"
+- [ ] b150: 0/22 ひと泡吹かして御覧にいれましょうぞ - awkward - "We shall give the shogunate's men a nasty surprise, you shall see!"
+- [ ] b150: 0/43 - "S-Such a thing..." - "B-But that would be..."
+- [ ] b150: 0/53 - "live with smiles" - "live happily"
+- [ ] b150: 0/59 想い - "Their feelings" - "Their hopes will move the nation."
+- [ ] b150: 0/76 - grammar - "...have been safely moved to the hidden room."
+- [ ] b150: 0/90 おうおう - "Oh, oh, so he is." - "Ah, yes, so he is."
+- [ ] b150: 0/93 楽しみで御座いますなあ - "How promising." - "Something to look forward to, indeed."
+- [ ] b150: 0/101 - "is your life" could be misread - "This Ran'o's life belongs to you, Master."
+- [ ] b150: 0/106 - awkward - "It is not yet time for your child or mine to die."
+- [ ] b150: 0/122 すまぬ - here it means "thank you / I'm in your debt" - "I am in your debt."
+- [ ] b150: 15/0 ふふふッ - "Hee hee" is Aoi's device; Kikyo is sultry - "Heh heh, you're a woman's kind of man." or "Heh heh, you know how it is."
+- [ ] b151: SC_S/141/56/4 - 出《・》る《・》そうだよ (emphasis dots, "something comes out") - "they" has nothing to refer to, and the next lines ("Show up?" / "What does?") then follow awkwardly. - "Around here... they say something shows up."
+- [ ] b151: SC_S/141/56/14 - そ・う・い・う・事 (emphasis) - The emphasis is lost. She means real oni, not human ones. - "That's not the kind I mean."
+- [ ] b151: SC_S/141/56/33 - 知ってるかい？ - "You know?" reads like a filler tic. - "Did you know? They say an oni is what a person turns into"
+- [ ] b151: SC_S/141/56/9 - おにィ？ (drawn-out, incredulous) - The quirk is flattened. - "Oniii?"
+- [ ] b151: SC_S/141/53/0 - 当然って顔だな - Awkward. - "Hmph. Lookin' like it's a given, huh."
+- [ ] b151: SC_S/141/46/38 - "but me, it clicked right away" - Ungrammatical. - "...but me, I knew right away."
+- [ ] b151: SC_S/141/46/11 - とかしないとか - "They say ... or so the story goes" says the same thing twice. - "Word is oni come out in town night after night and make mischief, or so they say."
+- [ ] b151: Kikyo's ねえ/さね register is sometimes flattened: 36/5 まあ、いいさね "Well, never mind." -> "Well, suit yourself."; 46/23 なるほどねえ "I see." -> "Well, well, I see."; 46/2 ふふふ "Hee hee." -> "Heh heh." (sultrier, less girlish).
+- [ ] b151: SC_S/141/36/9 - 桔梗太夫 - "Kikyo-dayu" is opaque to most players. - "Bravo, Kikyo-dayu!!" is fine, or "Bravo, Lady Kikyo!!"
+- [ ] b151: SC_S/141/36/6 - Song line. "the moon's light~" drops the drawn-out ィ～/ェ～. - "The sky clears~ / {sbi0}{bk3}the moon peeks through the clouuuds~,"
+- [ ] b151: SC_S/141/57/9 - ね - "...you know." is weak as an ending. - "To devour us—humans... that is."
+- [ ] b151: SC_S/141/33/8 - お邪魔します - "Then, excuse me—" is stiff. - "Then, if you don't mind—"
+- [ ] b152: `68/14`: 俺でよけりゃ. "If I'll do" is stiff. Suggested EN: "I-If you'll have me—"
+- [ ] b152: `68/17`: 何《・》か《・》 carries emphasis dots that hint at oni, and that hint is lost. Suggested EN: "a wolf or... *something*". Try "a wolf or... something".
+- [ ] b152: `68/18`: 腕が立ちそう means good in a fight, not good with fists. Suggested EN: "looks a lot handier in a fight than you."
+- [ ] b152: `66/0`: 考えるまでもないだろが means "isn't it obvious". Suggested EN: "Wh-What? Ya don't even gotta think about it."
+- [ ] b152: `90/3`: ある人の大願 sounds flat as "someone's great wish". Suggested EN: "It's all for a certain someone's great ambition."
+- [ ] b152: `92/0`: 抜け駆け. Suggested EN: "You tryin' to sneak in ahead of me!?"
+- [ ] b152: `96/0`: だらしねェ面しやがって. Suggested EN: "Hmph. Look at that dopey mug."
+- [ ] b152: `104/5`: "that sis" reads oddly. Suggested EN: "How far'd that gal go?"
+- [ ] b152: `104/14`: "Wa-Wawawawa—". Suggested EN: "Wh-Wh-Whaaa—"
+- [ ] b152: `108/5`: the emphasis on あたしら is lost. Suggested EN: "For our kind... you see."
+- [ ] b152: `115/3`: まてよ？ The "?" looks odd in English. Suggested EN: "Wait a sec..."
+- [ ] b152: `120/0`: 締まりのない奴. Suggested EN: "what a slack-jawed guy."
+- [ ] b152: Kikyo's ～さね/～だねえ sultriness is a bit neutral in places (68/4, 89/2 "Well, but maybe..."). Polish pass.
+- [ ] b152: Speaker labels 桔梗の声, 妖しく光る眼 and 獣のような哭き声 show in Japanese. Check the name table handles them.
+- [ ] b153: `SC_S/141/126/3` - The speaker field still shows raw JP `{l}大柄{(}おおがら{)}な僧侶`, while the other rows say "Burly Monk". Check that this speaker tag is mapped.
+- [ ] b153: `SC_S/141/126/4` - Lowercase after the stutter: "Wh-who the hell are you?"
+- [ ] b153: `SC_S/141/126/7` - 拙僧…と申す is a formal self-introduction, and this is the place where 拙僧 is stressed. - "This humble monk is called Yukei."
+- [ ] b153: `SC_S/141/126/8` - よろしくな is casual and warm. - "...some kind of fate. Glad to know you."
+- [ ] b153: `SC_S/141/127/0` - お主、そういう趣味か？ means "so you're into that sort of thing?" - "So that is your taste?" is stiff. - "Hmm. So you are into that sort of thing?"
+- [ ] b153: `SC_S/141/129/0` - "Yes. I am counting on you." reads flat. - "Aye. I shall be in your care."
+- [ ] b153: `SC_S/141/136/1` - The thug's roughness (うるせェ…かよッ) is flattened. - "Are you monks this damn noisy even in your sleep?!"
+- [ ] b153: `SC_S/141/136/7` - なかなか、いい事をいう means "well said". "You say good things" is awkward and blunts the comic beat. - "Well said! Have you no wish to take holy orders?"
+- [ ] b153: `SC_S/141/136/13` - 糞坊主 is stronger than "lousy". - "...this damn monk, the sun'll be up."
+- [ ] b153: `SC_S/141/136/14` - 身のため is dropped. It echoes the Deep Voice line (126/1, likely Yukei half-asleep). - "You had best not go outside, for your own sake."
+- [ ] b153: `SC_S/141/138/1`–`139/4` - Kikyo is accurate but a bit neutral. She could use one sultry or teasing touch, e.g. 139/4: "Come now, quit being stubborn and at least tell me your name, hm?"
+- [ ] b154: SC_S/142/0/1, 61/5: Tenkai's ほう・・・ is an appraising "hmm / well, well". Plain "Oh..." sounds flat for him. Suggested EN: "Hmm..." / "Well, well... how things work in this village, hm?"
+- [ ] b154: SC_S/142/61/5: The sarcasm in 随分と偉くなったものだな is softened. Suggested EN: "You have grown quite high and mighty, Okitsugu."
+- [ ] b154: SC_S/142/3/10: "Skill like that is a pity to kill..." is awkward. Suggested EN: "It would be a pity to kill one with such skill..."
+- [ ] b154: SC_S/142/9/0-9/1: 相手 means Tenkai alone, not "those". 9/1 speaks to the player but says "his". Suggested EN: "You are calm, for one facing the man who tried to kill you." / "Are you a mere fool—or very sure of your skill?"
+- [ ] b154: SC_S/142/15/5: Kikyo's ふふふッ is given as "Hee hee". That is Aoi's laugh; Kikyo is sultry. Suggested EN: "Heh heh—"
+- [ ] b154: SC_S/142/27/5: The rustic なせえますだ comes out as "so ya are", which sounds stilted. Suggested EN: "Maaaster~ Welcome home to ya~"
+- [ ] b154: SC_S/142/40/1: よ―――っと is a jump-down grunt. "Up—sy-daisy" makes the tough brat sound childish. Suggested EN: "Hup—there."
+- [ ] b154: SC_S/142/40/6: Stiff wording. Suggested EN: "Bet the mountain ki was just thin, by dumb luck."
+- [ ] b154: SC_S/142/42/0: Suggested EN: "Huh? Are you stupid or somethin'?"
+- [ ] b154: SC_S/142/48/0: むかつく is flattened to "irritatin'". Suggested EN: "You're really pissin' me off. Quit actin' cool!!"
+- [ ] b154: SC_S/142/51/1, 61/17: 坊《・》や《・》 has emphasis dots. Suggested EN: "Don't call me 'little boy'!!"
+- [ ] b154: SC_S/142/51/6: Suggested EN: "...I'm the Master's right hand!!"
+- [ ] b154: SC_S/142/61/2: The logic of 怖くて喧嘩ができるか is muddled. Suggested EN: "Heh. Can't pick fights if I'm scared of the Master."
+- [ ] b154: SC_S/142/61/3: Suggested EN: "I am sure I have told you time and again not to pick pointless fights."
+- [ ] b154: SC_S/142/61/7: Suggested EN: "Then perhaps you will teach me too—these 'ways' of yours."
+- [ ] b154: SC_S/142/63/0: Suggested EN: "Sit. No need to stand on ceremony."
+- [ ] b154: SC_S/142/31/0: Suggested EN: "...I can see why you'd be happy."
+- [ ] b155: **63/10**: "What else... well." is awkward. Suggest "What else... let me see. If there is anything you wish to ask, ask."
+- [ ] b155: **69/0**: "Well, very well" repeats itself. Suggest "Heh... Only the village interests you? Well, so be it."
+- [ ] b155: **72/0**: おかしな瞳で見んじゃねェ. "Weird eyes" sounds like a description of the player's eyes; the joke is that the player is making eyes at him. Suggest "Wh-Wh-Don't go makin' eyes at me like that!!"
+- [ ] b155: **72/9**: 慌てる means getting flustered, not hurrying. Suggest "No need to get all worked up."
+- [ ] b155: **72/12**: the sentence order is awkward. Suggest "This Kikoku Village is where folks like that gather, after all."
+- [ ] b155: **74/4**: suggest "Can't the boy tell he's being teased?" to carry her teasing.
+- [ ] b155: **79/0**: the contempt in わざとらしく…やがって is softened. Suggest "Makin' a big show of thinkin' it over."
+- [ ] b155: **104/1**: for 馴れ合う, suggest "I have no intention of getting chummy. Do not mistake that."
+- [ ] b155: **118/3**: "War is only war when you win" doesn't make sense. Suggest "Only victory gives war its worth; only victory makes justice."
+- [ ] b155: **131/2**: for 罪人ども, "a pack of criminals" keeps the contempt.
+- [ ] b155: **131/6**: the grammar is clumsy. Suggest "And those whose loved ones were taken and houses destroyed for the Tokugawa's greed."
+- [ ] b156: SC_S/142/143/0#cap - 九角屋敷内 means "inside the manor" - "内" is dropped - `Inside Kozunu Manor`
+- [ ] b156: SC_S/142/131/11 - dangling modifier ("Just waiting, no one...") - `If you only wait, no one will save you.`
+- [ ] b156: SC_S/142/141/4 - "It is late today" reads oddly - `...It is late. Let us continue tomorrow.`
+- [ ] b156: SC_S/142/145/0, 147/1 - "Heh, an odd man." is a fragment - `Heh. What an odd man.`
+- [ ] b156: SC_S/142/154/1, 155/0 - 敵襲 "Enemy attack—!!" is stiff - `We're under attack—!!`
+- [ ] b156: SC_S/142/154/4, 165/0 - "Master, I report." is stiff - `Hah, hah... Master, I bring word.`
+- [ ] b156: SC_S/142/154/5, 165/2 - "village" twice, and the hedge 模様 is dropped - `Shogunate soldiers have broken through the great gate and appear to be inside the village—`
+- [ ] b156: SC_S/142/154/10 - capital letter after the em dash - `I will go. Inform Okitsugu and Kikyo as well.`
+- [ ] b156: SC_S/142/154/11 - はッ to the clan head; the style reference has retainers say "Yes, my lord." - `Yes, Master.`
+- [ ] b156: SC_S/142/156/0 - clunky passive - `Wh-Why're you lookin' at me like that, huh!?`
+- [ ] b156: SC_S/142/165/3 - 何だとォ stretch lost - `Whaaat? What're the patrols doin'?`
+- [ ] b156: SC_S/142/165/4 - ninja apologizing to a young lord - `Forgive me.`
+- [ ] b156: SC_S/142/165/8 - `Got it—Get out there and meet the enemy too.`
+- [ ] b156: SC_S/142/166/4 - `If this is not the oni's lair, what else could it be!?`
+- [ ] b156: SC_S/142/166/13 - すこ～し stretch - `just a teeeeny bit`
+- [ ] b156: SC_S/142/166/28 - "your life is not guaranteed" is awkward - `...resist, and I cannot vouch for your lives!`
+- [ ] b156: SC_S/142/166/33 - 明晰 is a boast; "clear mind" undersells it - `this brilliant mind of mine`
+- [ ] b156: SC_S/142/166/36 - 話が早い - `I see. Then that makes this simple.`
+- [ ] b157: SC_S/143/0/23 and every 馬上にいた男 row: the speaker labels are still in Japanese. The other rows have "Villager 1-4", so these look like missing name-table entries. The labels should be "Villager 5" and "Man on Horseback" (check the name table, not these rows).
+- [ ] b157: SC_S/143/0/26 - 私欲のために人を殺め…命乞いをする - line 2 runs about 51 characters against a budget of 36, and "their own" appears twice. If the check tool measures in pixels, this still looks over. Suggest: "They kill for their own greed, and / beg for their lives when in danger."
+- [ ] b157: SC_S/143/0/25 - これが腐敗した徳川の姿だ - the JP has no 真 ("true") here, and "the true face" then repeats in 0/27, where 真の姿 does appear. Suggest: "Behold the rotten Tokugawa."
+- [ ] b157: SC_S/143/0/27 - 平気で罷り通っている - the sense is "goes on unchallenged, as a matter of course"; "pass without shame" drifts from that. Suggest: "Such deeds go on unchallenged. / That is the true face of the Tokugawa shogunate."
+- [ ] b157: SC_S/143/10/2 - 歓声《こえ》 - the glossary ruling says the English carries the reading's sense, and the reading is "voices". Suggest: "Listen. / Listen to their voices—"
+- [ ] b157: SC_S/143/0/6 - 今《・》度《・》 - the JP puts emphasis dots on "next time", throwing the man's own words back at him. Suggest: "For you, there is no "next time.""
+- [ ] b157: SC_S/143/0/20 - ばんざ～いッ - the drawn-out cheer flattens. Suggest: "Hurraaah for the Master!!"
+- [ ] b157: SC_S/143/10/12 - お前と我らの宿命 - "the fate of you and us" is stiff. Suggest: "But that too— / would be the fate that binds us."
+- [ ] b157: SC_S/143/10/10 - "which side has justice." reads awkwardly. Suggest: "The Tokugawa, or us— / which of us is in the right."
+- [ ] b158: `SC_S/151/16/3` - あたしも行くから…待ってておくれよ - Kikyo sounds stiff here; her row says sultry and loose. - "I'm comin' too, so wait / right there a bit, would ya?"
+- [ ] b158: `SC_S/151/21/0` - おやおや、そいつはすまないねえ - flat. - "My, my, sorry about that, then."
+- [ ] b158: `SC_S/151/26/3` - 帯、帯は―――と (looking for her sash) - "my sash is—" is unclear. - "Let's see, / my sash, where's my sash—"
+- [ ] b158: `SC_S/151/28/6` - ん？澳継か。 - "Okitsugu, is it?" sounds like he's asking the boy's name. - "Hm? That you, Okitsugu?"
+- [ ] b158: `SC_S/151/28/9` - 澳継《あれ》 is a reading twist ("that one"). The glossary rule says to keep the reading's sense, and he says あれ again in 29/1, 30/1 and 33/0. - "You're awake, {pr17}. / So that one woke you, did he?"
+- [ ] b158: `SC_S/151/51/0`, `52/8`, `52/17` - Kikyo's 坊や for Kazamatsuri comes out as "the boy", "The little boy" and "A little boy like you". The glossary cites 風祭《ぼうや》 = "the brat", so pick one form and keep it. - e.g. "the boy" every time; 52/17 "The boy here wouldn't / have the nerve anyway."
+- [ ] b158: `SC_S/151/6/0` - wordy. - "Ugh, what's with you? Creepy. / I never signed up to be your buddy."
+- [ ] b158: `SC_S/151/12/0` - "Quit bein' half-asleep forever." is awkward. - "Quit sleepwalkin' around. / Wake up already, I'm tellin' ya."
+- [ ] b158: `SC_S/151/41/1` - the tacked-on "this guy" is clumsy. - "Finally up, and look at / the face this guy's makin'."
+- [ ] b158: `SC_S/151/52/6` - ふあ～あ is a yawn, which "Haaah." doesn't show. - "Yaaawn... / Morning, all."
+- [ ] b158: `SC_S/151/52/3` - 先に座ってよう ("let's sit down while we wait"); "sit down first" is literal. - "Let's grab a seat, {pr20}."
+- [ ] b159: `SC_S/151/64/12` - JP: 御屋形様ッ, Kazamatsuri startled when Kozunu cuts in. Problem: the full stop loses the jolt. Suggested EN: "Master!"
+- [ ] b159: `SC_S/151/64/17` - JP: 血眼になって捜してる, "searching frantically". Problem: "with bloodshot eyes" is a calque, and "That's right." flattens Kikyo's drawled そうだねェ. Suggested EN: "Mm, that's so. The Tokugawa've been / huntin' high and low for over ten years."
+- [ ] b159: `SC_S/151/64/18` - JP: あ《・》の《・》女《・》を・・・さ, with emphasis dots on "that woman". Problem: the emphasis is lost and the line is soft. Suggested EN: "For *that* woman... you see."
+- [ ] b159: `SC_S/151/64/20` - JP: 何いってんだい. Problem: "What are you saying?" is stiff for Kikyo's worldly voice. Suggested EN: "What're you on about? Finding that woman / is one of our goals too, ain't it?"
+- [ ] b159: `SC_S/151/66/3` - JP: 大地の伴侶ともいうべき宿星を持ち, "bears a destiny star that makes her the earth's consort, so to speak". Problem: as written, the star is the consort rather than the woman. Suggested EN: "...bears a destiny star that makes her, / so to speak, the earth's own consort;"
+- [ ] b159: `SC_S/151/67/1` - JP: 我ら鬼道衆. Problem: "our" is dropped. Suggested EN: "...aims of us, the Kido Clan."
+- [ ] b159: `SC_S/151/88/0` - JP: それも仕方ないってもんさ. Problem: Kikyo's wry ～ってもんさ is flattened. Suggested EN: "Can't be helped, now can it?"
+- [ ] b159: `SC_S/151/89/2` and `SC_S/151/89/10` - JP: 夜氏之杜 and 吉野森 are both read よしのもり. That shared reading is the whole kotodama point. Problem: "Yoshi Grove" vs "Yoshino Forest" hides the match. Both follow the glossary, so nothing to fix in this batch; the glossary may want to reconsider (e.g. "Yoshino Grove" for both).
+- [ ] b159: `SC_S/151/92/0` - JP: 自らの足で訪れて. Problem: "on your own feet" is a calque. Suggested EN: "go and see them for yourself."
+- [ ] b159: `SC_S/151/108/0` - JP: 危ねェ奴だなッ. Problem: "You're a dangerous guy." is stiff for Kazamatsuri. Suggested EN: "What a nutjob!"
+- [ ] b160: **156/8** - {pr18}ッ (a call) - Per the style rule ッ cry → "!" - `{pr18}!`
+- [ ] b160: **171/0, 178/0** - Mikazuchi's ふふふ as "Hee hee" sounds girlish for a calm male missionary - `Heh heh,`
+- [ ] b160: **171/1** - "The pleasure is mine, I am sure." borrows Shamon's catchphrase - `The pleasure is mine.`
+- [ ] b160: **174/0-1** - Dangling modifier: "coming from outside, Christians and padres…" makes it sound like the Christians came from outside - `As I thought, you who come from outside / are wary of Christians and padres` / `and their kind...`
+- [ ] b160: **181/1** - 歓迎しますよ as "You are welcome" reads like a reply to thanks - `You will be most welcome, {pr21}.`
+- [ ] b160: **183/1** - Person clash: "Those… are all…, are we not?" - `...are all people of the same land, are they not?`
+- [ ] b160: **197/1** - 御神槌《あいつ》: the reading's sense ("that guy") is lost - `Yeah, thanks to that guy Mikazuchi, / we're headed to the workshop now.`
+- [ ] b160: **219/8** - Kazamatsuri's switch to polite speech for Tenkai (分かりました) is flattened - `All right, / all right, I'll do it!!`
+- [ ] b160: **177/14** - Break in an odd place - `I must be off to preach now.`
+- [ ] b160: **179/0** - 切支丹の一同 - `to all of our Christian flock.`
+- [ ] b161: 222/0-1 - あたしをあてがった = he assigned *me* to *you*. "handed you to me" flips the direction. Suggest "Tenkai-sama probably / assigned me to you" + "so you wouldn't go through that."
+- [ ] b161: 240/5 - 無駄にする訳にゃいかない: "we can't" fits better than "I can't".
+- [ ] b161: 252/0 - "{pr18}, you, / that's a bit much" is clunky. Suggest "{pr18}, now that's / no way to act, is it?"
+- [ ] b161: 257/0 - Mikazuchi's ふふふ as "Hee hee" sounds girlish for a calm priest. Suggest "Heh heh," or "Ha ha,".
+- [ ] b161: 263/5 - 大仰だねえ. Suggest "Heh heh, my, that's laying it on thick." It's sultrier.
+- [ ] b161: 273/4 - 今日も始めましょうか. Suggest "shall we begin, as every day?"
+- [ ] b161: 284/4 - 代々重臣 describes the Ran'o line, not just the previous holder. Suggest "…son of the last— / the Ran'os have served the Kozunu for generations."
+- [ ] b161: 285/7 - "What, I saw that Ran'o" is awkward. Suggest "Huh? I saw Ran'o / over by the falls."
+- [ ] b161: 285/11 - "I'll do it later" → "I'll see him later."
+- [ ] b161: 302/0 - つまらない事 here means dismissive/silly, not "dull". Suggest "Honestly, what a boring answer."
+- [ ] b161: 307/4 - "the ban on the faith" → "the ban on Christianity".
+- [ ] b162: **307/16**: こいつはまた大仰だねえ - "Now that's a bit grand" flattens Kikyo's ねえ. Suggested: "My, isn't that grand."
+- [ ] b162: **307/18**: "..., it seems?" reads oddly. Suggested: "Seems you're as good as a messenger of God, hm?"
+- [ ] b162: **313/1**: The dotted ま・だ (not *yet*) is foreshadowing and gets lost in "still". Suggested: "Of course not. The you standing here / is, for now, still just a man."
+- [ ] b162: **317/14**: "Here there's the foremost..." is awkward. Suggested: "Here works the foremost loyal / retainer serving the Kozunu house,"
+- [ ] b162: **317/19**: わッ - "Wah..." -> "Whoa..."
+- [ ] b162: **330/8**: 熊手 "rake". Check whether this means Kazamatsuri's claw weapon. If it does, use "claws".
+- [ ] b162: **351/0**: The break "whenever / ya come" is clumsy. Suggested: "Always lively, this street, / whenever ya come. This place, I tell ya—"
+- [ ] b162: **352/0**: "those eyes" -> "that look"
+- [ ] b162: **361/16**: ふァ～あ (a yawn) - "Haaah." -> "Hwaaah."
+- [ ] b162: **361/21**: "ya'll" looks like "y'all". Use "ya'd" or "you'll".
+- [ ] b162: **362/7**: うおッ、俺は！？ means "what about me!?" (he's been left behind). Suggested: "Whoa, what about me!?"
+- [ ] b162: **365/0, 370/0**: 馬鹿かてめェ - "Are you stupid!!" -> "You an idiot or what!?"
+- [ ] b162: **365/2**: 拳骨 - "a fist" -> "a knuckle sandwich"
+- [ ] b162: **368/0**: "I'll punch you too!?" -> "Wanna get punched too!?"
+- [ ] b163: 151/374/2 - 危ねェ橋は渡りたかねェ - literal idiom - "Even we don't wanna go / stickin' our necks out!"
+- [ ] b163: 151/374/3 - そんな奴が香具師なんかやるかよ - the "plays it safe" logic is unclear - "That's a lie. / Guy who plays it safe don't become a peddler."
+- [ ] b163: 151/374/4 - こりゃホントで - "this is the truth" is stiff - "No, but this part's true!"
+- [ ] b163: 151/374/14 - そこまでは知らねェ - "I don't know that much" is ambiguous - "I don't know that part!"
+- [ ] b163: 151/375/4 - 頑張ろうじゃないか - flat for Kikyo - "let's get to work ourselves, shall we?"
+- [ ] b163: 151/375/7 - "the Inari shrine enshrined" says the same thing twice - "they say it began as the Inari shrine / that stood in its flower garden."
+- [ ] b163: 151/383/2 - 気が利かないね = "can't take a hint", not "slow on the uptake" - "Don't just stand there gawking! / Can't you take a hint?"
+- [ ] b163: 151/385/10 - awkward double negative - "But then, doesn't that mean this / shrine is no use against oni?"
+- [ ] b163: 151/385/15 - "some pretty loose stuff" is awkward - "Hmph, you're making it up as you go."
+- [ ] b163: 151/387/1 - "Patient enough not to get sick of it" is awkward - "Keep at it patiently, don't get fed up— / it's all in how you go about it."
+- [ ] b163: 151/395/2-3 - clunky - "At worst, it's us who get our faces / remembered as a suspicious lot."
+- [ ] b163: 151/395/6 - "head back once" is a calque of 一度 - "...And so, / let's head back for now."
+- [ ] b163: 151/396/5 - 杏花姉さん is her own self-promotion - "your big sis Kyoka's broadsheet—"
+- [ ] b163: 151/396/7, 397/3 - "Sis" reads oddly from a stranger to a vendor - "Miss".
+- [ ] b163: 151/397/6 - the title is singular: "Tales of Wonder" "is all sold out".
+- [ ] b163: 151/397/12 - "happy problem" - "that's a problem I'm happy to have."
+- [ ] b163: 151/400/6 - "Goodness..." is mild for wry Kikyo - "Good grief..."
+- [ ] b164: `421/5`: "More importantly" sounds stiff for Kikyo. Suggested: `Oh, no, it's nothing. / Never mind that, little boy, {pr18}.`
+- [ ] b164: `421/10`: "asking me back" reads awkwardly. Suggested: `Hush, you. Quit questioning / every little thing I say!`
+- [ ] b164: `421/15`: the "too" is unclear. Suggested: `That lady looked like she / knew a whole lot more!`
+- [ ] b164: `421/25`: "to the very end" is clumsy. Suggested: `The disappearances—must remain, / no matter what, the work of oni.`
+- [ ] b164: `421/26`: "It would be trouble if" sounds unnatural. Suggested: `Indeed. It would not do for the townsfolk / to grow any more watchful.`
+- [ ] b164: `421/27`: the JP ～思うが？ is a proposal, but the EN drops the question. Suggested: `Shall we turn back for now / and report to Shigehisa-sama?`
+- [ ] b164: `423/0`: いっちょまえに means "for a novice". "Like a pro after all" misses that. Suggested: `Heh, you've got a decent nose / on ya, for a rookie.`
+- [ ] b164: `425/0`: "That's total amateurs for ya" reads oddly. Suggested: `...Typical rank amateur.` (Same for `426/0`.)
+- [ ] b164: `431/1`: 鬼道衆《おれたち》 has the reading "we/us". Glossary line 28 says the English should carry the reading's sense, so "we" is missing. Suggested: `Us Kido Clan ain't that soft!!`
+- [ ] b164: `431/8`: "samurai misters" sounds odd. The JP mocks them with お家《うち》. Suggested: `Hey, samurai gents, / bit early to run on home, ain't it?`
+- [ ] b164: `431/9`: the drawn-out ァ snarl has been flattened into a neutral question. Suggested: `Whaaat? Who the devil are you lot!?`
+- [ ] b164: `431/13`: Suggested: `Hey, Kikyo, it's gotta be what they / were talkin' about earlier.`
+- [ ] b164: `435/0`: "Here, there are two books" is clunky. Suggested: `—Here are two books.`
+- [ ] b165: **0/11**: "said Kohinata a while ago" is stiff. Suggested: "If I recall, you two / mentioned Kohinata earlier."
+- [ ] b165: **0/16**: the exasperation doesn't land. Suggested: "'Did I guess right'? / You mean you just..."
+- [ ] b165: **0/21–23**: the line order is clunky ("he's that man's descendant: …Masashige's"), and 悪趣味な "for fun" is a slight addition ("sadistic" would be closer). Suggested: "…he's the descendant of that man, / Inoue Chikugo-no-kami Masashige."
+- [ ] b165: **0/27**: "Hee hee" is Aoi's device. Kikyo is sultry, so use "Heh heh."
+- [ ] b165: **0/6**: "That is right" is weak for a samurai's 左様. Use "Qu-Qu-Quite so!!"
+- [ ] b165: **2/0, 5/1**: "I am being mocked" is passive and stiff. Use "Hmph. You make light of me."
+- [ ] b165: **10/6**: "and what a coincidence I find" is awkward. Use "and what a small world it turns out to be."
+- [ ] b165: **10/9**: "Have you been well?" is too formal for jovial Kudo. Use "How've you been?"
+- [ ] b165: **10/17**: "don't say that" → "Now, now, don't be like that."
+- [ ] b165: **10/30**: 人の道 should be "a lesson in common decency."
+- [ ] b165: **10/37**: "signboard" is too literal for 看板. Use "If your dojo's good name matters to you."
+- [ ] b166: 0/17 - 泥のように濁り - "muddies... like mud" repeats itself. - "clouds your sword's ki like mud / and dulls it."
+- [ ] b166: 0/5 - 失って傷つくものもない - "Nothing to lose and be hurt by" is clunky. - "Nothing whose loss would wound you."
+- [ ] b166: 0/4 - 闘ってみて判った - "I could tell once we fought."
+- [ ] b166: 0/26 - あうッ (she is knocked out) - "Ah." is too flat. - "Ngh!"
+- [ ] b166: 0/27 - やれやれ - "Goodness" sounds prim for Kudo. - "Good grief, what a troublesome woman."
+- [ ] b166: 0/24 - 早くしろッ - "Do it now!!" fits a samurai demanding the killing blow better than "Hurry!!".
+- [ ] b166: 4/0 - {pr19}とやら - the dismissive とやら is lost. - "Well, glad to have you, / {pr19}, was it?"
+- [ ] b166: 11/1-2 - the word order is tangled. - "By seeing each other's skills, I think / we connected more than words could."
+- [ ] b166: 14/9 - 岩でもその向きを容易に変える - "a stone can change its course" reads as if the stone changes course. - "even a single dropped rock / can easily turn its course."
+- [ ] b167: `SC_S/161/30/0`: "everyone's talking about" is a contraction, and Mikazuchi's voice uses none. Suggested: "is this / the man of whom everyone speaks?"
+- [ ] b167: `SC_S/161/32/0`: ふふふッ from the calm missionary as "Hee hee..." reads as giggling. Suggested: "Heh heh..."
+- [ ] b167: `SC_S/161/7/0`: Kikyo's ふふふッ as "Hee hee." is too girlish for her sultry voice. Suggested: "Heh heh."
+- [ ] b167: `SC_S/161/28/31`: the boy's へへへッ reads better as "Heh heh heh."
+- [ ] b167: `SC_S/161/28/0`: 主は仰られました plus the proverb. "Heaven helps" sits oddly next to "the Lord said". Suggested: "God helps those who help themselves."
+- [ ] b167: `SC_S/161/28/2`: "gain a future and gain food" is clunky. Suggested: "only those who work diligently / earn a future and food on the table."
+- [ ] b167: `SC_S/161/28/15`: the emphasis dots on 豊かでない are lost, and the next line picks up the word "rich". Suggested: "But I do not believe this village / is not rich."
+- [ ] b167: `SC_S/161/28/26`: "—He wishes." trails awkwardly. Suggested: "He prays that you may live / healthy, happy lives."
+- [ ] b167: `SC_S/161/28/43`: "listened from closer by" is stiff. Suggested: "You should have come closer / to listen."
+- [ ] b167: `SC_S/161/28/39`: 随分と熱心じゃないか is flat in EN and loses Kikyo's tease. Suggested: "Quite the zealous preacher, aren't you?"
+- [ ] b167: `SC_S/161/27/2`: "—And so, the Lord said." Suggested: "—And then the Lord said:"
+- [ ] b167: `SC_S/161/2/27`: 止めろッ is escalating, so "Stop it." should be "Stop it!"
+- [ ] b167: `SC_S/161/37/5`: "The words "Kido Clan" have that." Suggested: "The name "Kido Clan" / has that."
+- [ ] b168: `161/51/0`: ふふふッ as "Hee hee" sounds giggly for calm Mikazuchi. Suggested: "Heh heh."
+- [ ] b168: `161/52/1`: "I will impose on you a little" is stiff. Suggested: "Then, {pr21}, / I will accept a little help."
+- [ ] b168: `161/63/2`: 信じさせてあげたい means "help them believe", not "make them believe". The coercive tone muddies his later doubt. Suggested: "I want to help them believe / that God exists."
+- [ ] b168: `161/69/17` (Kozunu): "Yes, now everyone is here." is flat for a lord. Suggested: "Good. / Then we are all assembled."
+- [ ] b168: `161/70/3`: "all the rage" is glib for kidnappings. Suggested: "rampant", unless the irony is meant.
+- [ ] b168: `161/71/0`: "with those eyes" is a calque. Suggested: "Don't look at me like that!!"
+- [ ] b168: `161/75/0`: おもしれェ as "Interesting," is flat for Kazamatsuri's swagger. Suggested: "Heh, / you wanna fight me!?"
+- [ ] b168: `161/80/10`: "a name of hatred" is awkward. Suggested: "the name Inoue is one / Christians have every reason to hate..."
+- [ ] b168: `161/80/27` (Ran'o): the 儂/～ですかな old retainer's register is flattened. Suggested: "Would you permit me to go as well? / —To Edo."
+- [ ] b168: `161/91/0` (Kudo): "Goodness" is prissy for him. Suggested: "Good grief, your whims are / a real handful."
+- [ ] b168: `161/92/0` (Kikyo): "yes?" is stiff for her. Suggested: "This spot should do, right? / Nobody comes by here."
+- [ ] b169: `92/11` - 坊や - "little boy" is stiff for sultry Kikyo. Use "What is it, boy?"
+- [ ] b169: `92/15` - おもしろい事をお聞きだね - flat. Use "My, that's an interesting question."
+- [ ] b169: `92/20` - 簡単でも、説明した方が - awkward. Use "Maybe I'd best explain, / if only briefly."
+- [ ] b169: `93/15` - その名前は知ってるぜ？ - Kazamatsuri's brashness is lost. Use "Oh, I know / that one!"
+- [ ] b169: `94/1` - 俺はわかんねえぞ？ - rough tone flattened. Use "Hey, / I still don't get it, y'know?"
+- [ ] b169: `95/5-6` - the JP hedges (かもしれんな), but the EN says both "perhaps" and "that is the Christian way", which is redundant. Use "But refusing to take up arms / to overturn it" / "may well be / the Christians' virtue."
+- [ ] b169: `106/5` - 一言多い means "always says one thing too many", not "has to have the last word". Use "Good grief, that one never / knows when to shut up."
+- [ ] b169: `107/5` - "Then you please take great care" is awkward. Use "Then please, all of you, / take great care as well."
+- [ ] b169: `119/14` - "before the young lord" can be read as "earlier than him". Use "in front of the young lord".
+- [ ] b169: `121/1` - "but it is one of its few good deeds": "it" has no clear referent. Use "but this is / one of its few good deeds,"
+- [ ] b169: `107/3` - ふふふ "Hee hee hee" is girlish for Kikyo. Use "Heh heh heh."
+- [ ] b170: **Punctuation**: the style rule maps ！？ to "?!", but these rows use "!?": 123/24, 125/0, 135/1, 149/2, 152/6.
+- [ ] b170: **123/22**: やれやれ is "Well, well…", not "Goodness". Suggested: "Well, well. 'The weakest dogs / bark the loudest'—"
+- [ ] b170: **123/26**: 強えって (thug bravado) came out neutral. Suggested: "We're stronger'n them, I tell ya."
+- [ ] b170: **125/5**: "'spiritings away' happen" is awkward. Suggested: "That's why folks get 'spirited away' / around here, isn't it?"
+- [ ] b170: **132/0**: 祭神 means the deity enshrined there. Suggested: "The deity enshrined at 'Kanda Myojin' is…"
+- [ ] b170: **132/1**: 確か ("if I remember right") was dropped.
+- [ ] b170: **132/5, 147/10**: ふふふ as "Hee hee" is Aoi's device. Kikyo is sultry, so "Heh heh" or "Mm-hm hm" fits better.
+- [ ] b170: **133/4**: for 馬鹿だねェ, "Silly boy," suits Kikyo's teasing better.
+- [ ] b170: **133/12**: the しまった in 生き残ってしまった (she sadly lived on) is lost, and it is what sets up the anguish in the next line. Suggested: "…was the one who, sadly, lived on."
+- [ ] b170: **135/2**: いいからいいから means "Just humor me", not "Never mind".
+- [ ] b170: **136/0**: "as expected of you" is a calque. Suggested: "Oh, look at you."
+- [ ] b170: **136/11**: "blew up at me" reads as "got angry at me". Suggested: "Somethin' came blastin' up at me!!"
+- [ ] b170: **147/4**: ～ってさ ("so they say") was dropped.
+- [ ] b170: **148/5**: 構わねえ means "To hell with it!", not "Never mind".
+- [ ] b170: **148/6**: the emphasis dots on 井上様 were lost. Kikyo picks up on the name in the next line anyway.
+- [ ] b170: **154/0**: for Ran'o's うむ, "Mm." suits an old man better than "Yes—".
+- [ ] b170: **154/12**: 劣る means "falls short of". "would be worse than" is clumsy.
+- [ ] b171: SC_S/161/154/21 - はッ――― (Ran'o answering his lord Kozunu) - "Yes, sir—" sounds military. The style reference has retainers say "Yes, my lord." - suggested: "Yes, my lord—"
+- [ ] b171: SC_S/161/154/15 - ちょっと、お待ちよ。 (Kikyo) - "Hold on a moment." is flat. Her teasing お待ちよ is lost - suggested: "Now hold on there, you."
+- [ ] b171: SC_S/161/154/16 - みんな、首を捻るばかりだよ (Kikyo) - correct but neutral. Her casual だよ could come through - suggested: "Go on about that and you'll only / leave everyone scratching their heads."
+- [ ] b171: SC_S/161/159/1 - まァ、文句は… - the drawn-out まァ becomes a plain "Well,". This is fine to keep. Optional: "Well now, I shall hear your complaints / once you have seen it take effect."
+- [ ] b172: **162/2/1**: 兄貴 from a thug to his leader is "Boss". "Big brother" reads too literal. Suggested EN: "B-Boss, they're way too strong!"
+- [ ] b172: **162/2/0, 162/47/0**: こいつら reads better as "these guys" in a thug's mouth than "these people".
+- [ ] b172: **162/24/15**: あの《大蛇屋敷》 should be "the Serpent Mansion", not "that". Suggested EN: "This is— the Serpent Mansion!!"
+- [ ] b172: **162/25/0**: 宋慶寺の連なり; "along the row of Sokeiji Temple" is awkward. Suggested EN: "near here, among the temples by Sokeiji, there once stood a bannerman's house."
+- [ ] b172: **162/36/9**: "Then I have done you a wrong." is stilted. Suggested EN: "Then I owe you an apology."
+- [ ] b172: **162/36/13**: "gain a new prospect" is stiff. Suggested EN: "No— This may open new possibilities for our present scheme."
+- [ ] b172: **162/36/16**: 念 here is the lingering malice or resentment, not "thoughts". Suggested EN: "The malice that lingers in this mansion—". The same applies to 36/20, "stagnant malice has pooled".
+- [ ] b172: **162/36/18**: "this Edo" is a calque. Suggested EN: "we could plunge all of Edo into chaos with the greatest of ease."
+- [ ] b172: **162/41/1**: Ran'o is speaking to the protagonist directly, so the EN shouldn't use third person. Suggested EN: "So you cannot grasp my intent, {pr31}?"
+- [ ] b172: **162/32/1**: "is that it?" is an addition. Suggested EN: "As if it were a weakness of mine."
+- [ ] b173: 47/13 (人間、素直が一番だ): "a man's best policy" sounds unnatural. Suggest "honesty is the best policy."
+- [ ] b173: 48/0 (何故ですッ): the ッ marks a sharp protest. Suggest "Why, {pr21}...?!"
+- [ ] b173: 48/6: the speaker tag is Kozunu, but this is Kudo's interrogation and Kozunu isn't there. The tag is probably wrong in the extracted data. Check it before release, since the name shows in the text box.
+- [ ] b173: 48/13 (雇われて): "We're hired by" is awkward. Suggest "W-We work for that gentleman,".
+- [ ] b173: 49/18 (まさか―――知らないのですか): "Surely—you do not know?" reads oddly. Suggest "Do not tell me—you do not know?"
+- [ ] b173: 62/15 (蛇足): "needless" is flat. Suggest "This may be superfluous, but".
+- [ ] b173: 62/20, 73/2, 73/14 (《神隠し》): "spiritings away" is clumsy, and 神隠し has no glossary row yet. Consider "the 'spirited away' cases" or "the disappearances", and add the term to the glossary.
+- [ ] b173: 73/7 (めちゃくちゃ弱かった): Kazamatsuri's brat voice comes out flat. Suggest "They were crazy weak, though."
+- [ ] b173: 74/15: "we will keep leaving to" is awkward. Suggest "We will leave the Koishikawa matter to {pr17} and the others, as before."
+- [ ] b173: 74/17 (はッ): the style reference gives retainers "Yes, my lord." Suggest "Yes, my lord—".
+- [ ] b173: 75/8 (殺気立つ): "so murderous" is a bit literal. Suggest "No need to bristle so."
+- [ ] b173: 75/21: "Serpent's" in quotes doesn't match the glossary's "serpent's curse". Suggest "Mikazuchi, use the giant serpent's curse."
+- [ ] b174: SC_S/162/88/4 - アンタだよ、―――坊や - ", —little boy" has stray punctuation. Suggested: "You're the one scaring him—little boy." Also check that Kikyo's 坊や for Kazamatsuri is rendered the same way elsewhere ("little boy" vs "kid").
+- [ ] b174: SC_S/162/91/8-9 - …ようには、/―――見えませんでした - the "—to me," on the second page is filler. Suggested: "Well, it did not look to me as if you were" / "—doing anything wrong,"
+- [ ] b174: SC_S/162/91/12 - こりゃ参ったな - Kudo is surprised or touched here, not embarrassed. Suggested: "Well, I'll be."
+- [ ] b174: SC_S/162/92/4 - この恰好 - means his outfit (Christian dress). Suggested: "These clothes of mine—"
+- [ ] b174: SC_S/162/92/6 - word order is awkward. Suggested: "But I could never do such a thing... could I?"
+- [ ] b174: SC_S/162/97/1 - わからなくはありません - this concedes only partly. Suggested: "I do not entirely disagree with you."
+- [ ] b174: SC_S/162/107/0 - "sayin' the truth" -> "tellin' the truth".
+- [ ] b174: SC_S/162/116/3 - the clipped line reads as broken English. Suggested: "Why should I do anything for the likes of you..."
+- [ ] b174: SC_S/162/116/6 - ～ってよ rendered as "—like that" is awkward. Suggested: "that the clinic's been hidin' Christians, see."
+- [ ] b175: `SC_S/162/147/32` - 探《・》っ《・》て《・》く《・》る《・》 has emphasis dots: Kozunu is scolding him for going past an order to only scout. The emphasis is lost. - "But I believe I ordered you only to look into the clinic."
+- [ ] b175: `SC_S/162/119/38` - emphasis dots on every kana of 切支丹の代わりの身体 are lost. - "bodies to stand in—for Christians."
+- [ ] b175: `SC_S/162/119/31-32` - "what Shigehisa Inoue does, / is hell." is a broken comma sentence. - "...what Shigehisa Inoue does..." / "That is hell. Hell itself."
+- [ ] b175: `SC_S/162/119/28`, `/30` - the doctor's old-man 儂/じゃ/のう reads a little flat. - "It is this man who has brought that hell back into this world."
+- [ ] b175: `SC_S/162/146/1` - ここが…呪いの――― means the place itself. - "So this is the place of the Serpent's curse Ran'o-dono spoke of—"
+- [ ] b175: `SC_S/162/146/7-8` - "world" twice in a row ("into this world, / to cover the accursed Tokugawa world"). - 146/8: "to blanket the accursed Tokugawa realm—"
+- [ ] b175: `SC_S/162/146/4` - glossary says 大蛇 = giant serpent. "O Serpent" works as a name used to address it; optional "O giant serpent..."
+- [ ] b175: `SC_S/162/122/0` - よおォォしッ comes out as "Riiight!", which reads sarcastic. - "Allll right!"
+- [ ] b175: `SC_S/162/147/18` - Kazamatsuri's 何だって sounds neutral. - "Whaddaya mean—?!"
+- [ ] b175: `SC_S/162/147/0` - "Has Mikazuchi still not returned?" is a more natural question than a statement with a question mark.
+- [ ] b175: `SC_S/162/119/0` - Kikyo could sound more teasing. - "None of that playing dumb, now."
+- [ ] b176: `151/19`: 何処へなりとも失せるがいい. "get out of here, wherever you like" is clumsy and loses the archaic menace. Suggested EN: "If you value your lives, begone. Go wherever you please."
+- [ ] b176: `151/21`: The punctuation "!?" should be "?!", and the line is a statement, so a plain "!" fits better: "...just any old samurai mansion!"
+- [ ] b176: `163/4`, `179/2`: ここは私一人で充分です. "I am quite enough here on my own" is unnatural. Suggested EN: "I alone will suffice here." / "Now, I alone will suffice here."
+- [ ] b176: `169/2`: 私の中には―――もう. "there is no longer." reads as broken English, not as a trail-off. Suggested EN: "Within me—there is nothing anymore."
+- [ ] b176: `179/5`: 信《・》じ《・》て《・》 is an emphasis mark, and it probably signals irony. The EN drops the stress. Suggested EN: "Please—*believe* in me." (or another emphasis device that fits the house style).
+- [ ] b176: `167/1`: ―――そうでした means "that's right, I'd forgotten". Suggested EN: "—Of course. I had forgotten."
+- [ ] b176: `190/2`: 俺には、な. "Not I..." sounds odd. Suggested EN: "Not me, at least..."
+- [ ] b176: `180/1`: 肝を冷やした. "gave me a chill" is flat. Suggested EN: "...my heart nearly stopped."
+- [ ] b176: `193/11`: Ran'o is deflecting the question of who he is. Suggested EN: "Who I am matters not."
+- [ ] b176: `193/12`: "avenge your long years of grudges" is awkward. Suggested EN: "...now is the time to settle your long-held grudge—"
+- [ ] b176: `193/25`: The comma in "I, bring down" is wrong. Suggested EN: "The Tokugawa... I am to bring down the hammer on those arrogant men...?"
+- [ ] b176: `193/29`: ほう is flat as "Oh". Suggested EN: "Hoh... look at that."
+- [ ] b176: `199/0`: "I had a faint feeling it was so." Suggested EN: "I had half suspected as much."
+- [ ] b176: `192/2–3`: Kikyo's voice is a bit neutral here; it could use more of her sultry teasing ("be a dear and..."). Optional.
+- [ ] b177: `203/9` - "I felt the Lord's presence surely" is clunky. - "In those days I felt the Lord's presence clearly—and so very near."
+- [ ] b177: `203/12` - "a picture of hell playing out there" is a calque of 地獄絵図. - "...and a living hell unfolding there."
+- [ ] b177: `203/31` - JP: この、珠の―――. The comma in "This, orb—" reads as a typo. - "This... orb—"
+- [ ] b177: `205/8` - The stutter お、俺ァ is softened into "ever, ever". - "N-Nobody's ever said that to m-meee before!"
+- [ ] b177: `205/38` - The word order is tangled. - "Torture or no torture, a guy as damn irritatin' as you, I'm gonna kill!!"
+- [ ] b177: `205/40` - 小鬼ども means "little devils" or brats. "little oni" muddles the oni theme Kozunu uses in 205/46. - "ya little runts—"
+- [ ] b177: `205/44` - 百鬼とかいったな. - "Nakiri, was it?"
+- [ ] b177: `205/46` - 貴様ら is plural. - "Can swords like yours, stained by dark desires, cut down an oni—"
+- [ ] b178: `163/11/3`: "above all else, it puts showing "power"... first" says the same thing twice. Suggest: "and above all else, it seeks to make "power" appear before your very eyes..."
+- [ ] b178: `163/11/4`: the sentence changes shape mid-way ("were loved..., sank into"). Suggest: "That's why the Jugon arts were favored by corrupt men in power, and in time sank to a mere tool of politics,"
+- [ ] b178: `163/11/6`: "is its revival, then" is stiff. Suggest: "So that man the shogunate bought with gold is the art reborn, then."
+- [ ] b178: `163/12/1`: 坊やも loses the "you too" and the tease. Suggest: "You too, kid—have {pr18} teach you later."
+- [ ] b178: `163/13/26`: "so much it saddened me" → "so much that it saddened me..."
+- [ ] b178: `163/15/12`: "from now on" and the "and to be of help" clause are clunky. Suggest: "would leave the ranks and, to be of help to the villagers,"
+- [ ] b178: `163/26/16`: the second "I" is missing. Suggest: "I— through all this, I have come to know myself."
+- [ ] b179: **SC_S/171/0/9**: JP `おおおおおお客さァァんッ！！` is a stammered "S-sir!!". "Cuuuuustomer, siiir!!" reads oddly. Suggest: "S-S-S-Siiir!!"
+- [ ] b179: **SC_S/171/0/10**: `勘弁してくださいよう` is a whiny plea. "Please, have mercy" is stiff. Suggest: "Aw, gimme a break, sir, those are my precious tools of the trade—"
+- [ ] b179: **SC_S/171/3/0**: The second sentence is stiff. Suggest: "...Once we're through here, Sensoji's right there."
+- [ ] b179: **SC_S/171/8/0**: はは～ん is a knowing "Ah-ha~". Suggest: "Ah-ha, tryin' to fudge it won't work on me, y'know?"
+- [ ] b179: **SC_S/171/16/0**: `それはそれでな` means "that's kinda awkward". "That's somethin' else" can read as praise. Suggest: "When ya say it so straight out, that's kinda... y'know..."
+- [ ] b179: **SC_S/171/19/0**: `離れて歩けよ` means "walk away from me". Suggest: "Then don't walk next to me!!"
+- [ ] b179: **SC_S/171/42/1**: The phrasing is awkward. Suggest: "Even that's just a job, for makin' a livin'."
+- [ ] b180: SC_S/171/47/2 - のぞいてみるか: he's talking to himself, "guess I'll take a peek" - "Let's" makes it sound like he's asking someone along - "Guess I'll sneak a peek, nice and quiet so nobody notices..."
+- [ ] b180: SC_S/171/48/0 - それはどういう意味だァッ！！: an angry question - ends on "!!" with no "?" - "Wh... What's that supposed to mean?!"
+- [ ] b180: SC_S/171/57/13 - タ・ダで帰れると思うなよ！？: "don't think you're getting off free" - "!?" after a statement reads oddly - "Heh, it's you lot who ain't gettin' off free!"
+- [ ] b180: SC_S/171/68/2#cap - 茶屋・巴屋: a place name, not Place—Time - the em dash makes "Tomoeya" look like the time slot - "Tomoeya Teahouse"
+- [ ] b180: SC_S/171/68/2 - へい、いらっしゃい: へい is a shopkeeper's "yessir", not "hey" - "Yessir, welcome!"
+- [ ] b180: SC_S/171/68/3 - 侍らせてどうしやした？: the owner is puzzled ("what brings you, already with a lady?"), which sets up 68/4-5 - "What'll it be?" sounds like he's taking an order - "Oh my, a pretty lady on your arm already, sir? What brings you here?"
+- [ ] b180: SC_S/171/78/8 - 頼まれてた三味線: the shamisen she was asked to fix, not one she was asked to get - "The shamisen you asked me to look at. I fixed the warp a bit, so it should sound much better."
+- [ ] b180: SC_S/171/79/0 - そいつはお熱い事で: playful "aren't you lovebirds" - "hot for each other" is cruder than the JP - "My, my, aren't you two the lovebirds."
+- [ ] b180: SC_S/171/88/0 - ちょいとした知り合い: "just someone I know" - "a bit of an acquaintance" is awkward - "This is {pn} {pm}. He's, well... just someone I know."
+- [ ] b180: SC_S/171/88/2 / 88/20 / 88/22 - "...," pileups ("Let's see...,", "That girl...,") - drop the comma after the ellipsis - "Let's see... Like I told you the other day,"
+- [ ] b180: SC_S/171/46/0 - "Damn it~": a tilde in English prose reads oddly - "Damn it, ignorin' me like that... Just you wait!"
+- [ ] b181: **99/16**: 懐紙 as "tissue paper" sounds modern. Use "your pocket paper" or "your paper".
+- [ ] b181: **99/40**: "But though I am a courtesan, now, because of this cough," reads clunky. Try "But courtesan or not, because of this cough,".
+- [ ] b181: **109/6**: 居場所《へや》 has the furigana "room". "there is no longer even a room for me at the brothel" is sharper.
+- [ ] b181: **114/2**: 気が利かないね is aimed at the player, so "you" may fit better than "he". Try "Goodness, you're not very considerate, are you."
+- [ ] b181: **119/5**: やっといい顔になったね means "you finally have a good look on your face", not "look like yourself". Try "Ah, there's a good face at last."
+- [ ] b181: **119/17**: 持ち合わせた suggests coincidence. Try "A spare string and medicine I just happened to have…"
+- [ ] b181: **130/1, 139/10**: Miroku's row in the style reference says no contractions. Use "it is" and "I have dealt with Yoshiwara a long time, but I have never seen…".
+- [ ] b181: **139/1**: The emphasis dots on あ・ん・た・も (you too, like Oyo) are lost. Try "but you, too, should stop talking about yourself that way."
+- [ ] b181: **99/7**: 大丈夫かい、あんたッ？ is Kikyo's voice but is labelled Oyo. The EN is neutral, so it does no harm. Check the speaker tag at the source.
+- [ ] b182: **SC_S/171/151/8**: "come on—." has a stray period after the em dash. Drop it: "come on—".
+- [ ] b182: **SC_S/171/151/9**: うるさいねッ is sharp. "—Oh, be quiet." is flat. Try "—Oh, pipe down."
+- [ ] b182: **SC_S/171/151/10**: "man... man" repeats. 兄さん in Kikyo's voice is "fella". Try "This fella here's a far finer man than the likes of you."
+- [ ] b182: **SC_S/171/151/14**: "Why, you woman—!!" is stiff. Try "Y-Y-Y-You little wench—!!"
+- [ ] b183: 172/1/1: 痛ェよォ is drawn out, and the "...," punctuation is odd. Suggested EN: "It hurts... It hurtsss..."
+- [ ] b183: 172/13/0: The ", so" handoff into 13/1 is fine, but "so" with no comma before the line break reads a little flat. Optional.
+- [ ] b183: 172/25/1: 意外に means "surprisingly", and "for a guy like you" is an addition. Suggested EN: "You're more patient than I figured."
+- [ ] b183: 172/27/6: Kikyo's teasing ～のかい comes out flat. Suggested EN: "What's this? Don't tell me you came 'cause you were worried about me?"
+- [ ] b183: 172/29/0: 本当に嬉しいよ is stiff as "I'm truly happy." Suggested EN: "Heh heh, that really makes me happy."
+- [ ] b183: 172/37/5: だろう？ gets a bare question. Suggested EN: "And by the look of you, you're a craftsman, right? Living by your one arm, quite literally."
+- [ ] b183: 172/37/11: The reading twist 吉《ま》原《ち》 ("town") is lost, which is acceptable. Suggested EN: "...brought together by this town,"
+- [ ] b183: 172/49/2: "that name" has no clear referent, since the samurai asked who they are. Suggested EN: "Well now. Hear our names and you'd surely regret it, you know?"
+- [ ] b183: 172/49/7: "a paradise like a dream" is clunky. Suggested EN: "For men, this place may be a dreamlike paradise,"
+- [ ] b183: 172/50/4: Suggested EN: "Here comes another noisy one..."
+- [ ] b183: 172/53/1: "b-boss" is lowercase, but 53/6 and the style reference use "Boss". Suggested EN: "Ah, B-Boss!"
+- [ ] b183: 172/53/3: "-danna" is not one of the honorifics the glossary allows, and Kyogo elsewhere just says "Hatchobori". Suggested EN: "Heh heh, working hard as always, I see, Mister Hatchobori."
+- [ ] b183: 172/53/11: "a woman who turns up who knows where" is awkward. Suggested EN: "Still, there's no telling where you'll turn up next, woman."
+- [ ] b183: 172/53/15: その方 is an official's formal "you there". Suggested EN: "You there, what is your name?"
+- [ ] b184: **57/2** - あたしも筋かと思いますけど？ - The も belongs to "I" ("I'd think so too"). The English "your name first, too" moves it onto the action. - "I'd say it's only proper you name yourself first, wouldn't you?"
+- [ ] b184: **58/2** - 取り急ぎ駆けつけた - "rushed here in haste" says the same thing twice. - "I hurried here at once, but..."
+- [ ] b184: **72/8** - 何《・》も《・》感《・》じ《・》な《・》か《・》っ《・》た《・》のか - The JP stresses the whole phrase with emphasis dots, and that stress is lost. - "Did you truly sense nothing at all?"
+- [ ] b184: **72/14** - "you, with your old martial art of honing ki," is clunky. - "I knew you would sense it, trained in an old art that hones ki as you are."
+- [ ] b184: **82/0** - 潔くない means unmanly or dishonourable, which is stronger than "gracious". - "Pretending not to hear? That is hardly honorable."
+- [ ] b184: **83/4** - からくり here means a scheme or mechanism, so "contraption" is a bit literal. - "...from the very one who set up this troublesome scheme..."
+- [ ] b184: **110/1** - "This Yoshiwara is" is stiff. - "Yoshiwara is a town of elegance, a glamorous world apart, like an ukiyo-e print..."
+- [ ] b184: **110/2** - The line is a rhetorical question but ends "—." - "...how can such a thing exist?"
+- [ ] b184: **115/0** - "Yes, that's right" flattens Kikyo's rough 壊しちまえばいい. - "Yes, that's right. A place like this ought to be torn down."
+- [ ] b184: **115/1–2** - In 115/1, "made it feel" sounds as if "it" is the place, though the target is the shogunate. The two lines together read awkwardly. - 115/1 "But not before we make them feel the bitter grief of the oppressed." / 115/2 "The Tokugawa shogunate, for giving birth to such a thing..."
+- [ ] b184: **120/2** - "I don't, at least..." - "Not me, at least..."
+- [ ] b184: **123/15–16** - "all you like" is odd in 123/15. The echo can use a more natural wording in both lines. - 123/15 "This is a brothel. You'll hear women shrieking all the time!" / 123/16 "...Then you won't be surprised to hear a shamisen, either."
+- [ ] b184: **54/0, 72/0 and others** - The "—," and "—." endings are fine under the punctuation map, but there are a lot of them in this scene. Thin them out in the polish pass.
+- [ ] b185: **SC_S/172/124/4**: The header says Oyo, but the line is Kikyo's (あたし register, she is answering Oyo about the shamisen). The speaker label in the data looks wrong. Also, "with you" is an addition. Suggest: "There, it's right here. It's right here, see."
+- [ ] b185: **SC_S/172/124/6 + 125/0**: The JP is もう一度・・・唄を・・・ then うたい・・・たい. Read together, the EN says "want to sing... once more..., I want... to sing...", which repeats itself. Suggest for 124/6: "one more time..., a song...,"
+- [ ] b185: **SC_S/172/126/0**: ふふ from a dying woman is a faint, soft laugh. "Hee hee" sounds too chirpy. Suggest: "Heh... thank... you... {pr43}..."
+- [ ] b185: **SC_S/172/138/1**: In "Back then I should've properly—" the word "properly" trips the reader. Suggest: "I was too soft, wasn't I. Back then I should've just—,"
+- [ ] b185: **SC_S/172/140/3–4**: "the job of us oni" is stiff. Suggest for 140/4: "the way to hell is what we oni do..."
+- [ ] b185: **SC_S/172/142/5**: Miroku's voice has no contractions, but this line uses "Who'd". Suggest: "Who would have thought we would meet again like this..."
+- [ ] b186: `11/24` - それ以上、汚い手で俺の面に触るな - the inverted "Touch my masks... no more." reads stilted - "...Do not touch my masks with your filthy hands again."
+- [ ] b186: `11/11` - 金はいくらでも親父が都合してくれる - flat for a spoiled brat - "My old man will pay whatever it costs."
+- [ ] b186: `11/12` - この調子で明日も吉原へ - "At this rate" is the wrong sense here (it means "keep this up") - "Let's keep it going—Yoshiwara again tomorrow—,"
+- [ ] b186: `11/25` - 貴様、今、何かいったか - "You, did you say..." is clunky - "Huh? You there, what did you just say?"
+- [ ] b186: `11/33` - 生意気な口を利きおって - "Hmph... Mouthing off to your betters."
+- [ ] b186: `1/18` - rhetorical 事か; the EN reads as a fragment ending in a period - "How many of the powerless have suffered under people like these!"
+- [ ] b186: `16/1` - あたしは歓迎するからさ - "You're welcome with me" stumbles - "I'm glad to have you, really."
+- [ ] b186: `21/1` - dangling modifier - "I neither grieved nor hated; even living was mere habit."
+- [ ] b186: `21/3` - まるで - "Just—," is a weak split before "like the girls..." - "Exactly—,"
+- [ ] b186: `23/0` - "Oyo said it." is awkward - "Oyo once told me she was no different from a shamisen with a broken string."
+- [ ] b187: `SC_S/181/0/8`: "It must live… They often show themselves": the pronoun switches from "it" to "they". Suggested EN: "…Foxes often show themselves around here."
+- [ ] b187: `SC_S/181/0/11`: "has always been… now as in the past" says the same thing twice. Suggested EN: "the fox is a mysterious creature, now as ever."
+- [ ] b187: `SC_S/181/3/12`: Kazamatsuri reads a little neutral. Suggested EN: "Is there even anythin' important up north of Edo...?"
+- [ ] b187: `SC_S/181/3/14`: Kikyo's line is stiff. Suggested EN: "Don't wanna hear that from someone like you, always chargin' in without thinkin'!"
+- [ ] b187: `SC_S/181/13/9`: missing article. Suggested EN: "…is called a land of the 'Four Gods Accord.'"
+- [ ] b187: `SC_S/181/13/19`: JP まァ、そういう事だ means "that's the idea". "That's about it" can read as "that's all". Suggested EN: "Well, that's the idea."
+- [ ] b187: `SC_S/181/14/0`: "around here" is a calque of この辺りで. Suggested EN: "All right, I'll leave my explanation there."
+- [ ] b187: `SC_S/181/14/9`: "On this name…" reads loosely. Suggested EN: "I swear on the name my father left me: I shall bring an end to the Tokugawa of Edo."
+- [ ] b187: `SC_S/181/14/30`: Suggested EN: "Ya sound like an old geezer..."
+- [ ] b187: `SC_S/181/14/36`: "What's that supposed to mean!!" is a question. Suggested EN: "…What's that supposed to mean?!"
+- [ ] b187: `SC_S/181/14/37`: loses Kikyo's teasing tone. Suggested EN: "Now, what could it mean, I wonder?"
+- [ ] b187: `SC_S/181/17/1`: "You make a better face" is awkward. Suggested EN: "My, you've got quite a look on you after all. Not bad. Only—,"
+- [ ] b187: `SC_S/181/20/1` and `SC_S/181/21/1`: Suggested EN: "With a face like that, you'll never manage it, not in a lifetime." (21/1: "With a face that pathetic, …")
+- [ ] b187: Lines throughout end in "—," and "—.". If the house style doesn't require this, leave it to the polish pass.
+- [ ] b188: **SC_S/181/66/3, 66/4**: the speaker label is still the Japanese 骨董品屋の主人. The glossary says "Antique Shop Owner", but every other line in this scene says "Antique Shop Old Man". Check whether the label map should send both to one name.
+- [ ] b188: **Oji Inari (66/7, 78/4, 78/5, 78/6)**: the glossary says 王子稲荷 -> "Oji Inari Shrine". Dialogue uses plain "Oji Inari". That reads fine, but the glossary row should allow the short form, or the dialogue should follow it.
+- [ ] b188: **25/17**: "Oji's in the north too" – fine.
+- [ ] b188: **26/2** (Kazamatsuri): 好きになれねェんだよな sounds rough, and the English is neutral. Suggested: "Anyway, that antique shop just rubs me the wrong way."
+- [ ] b188: **26/4** (Kikyo): "isn't it" is clumsy. Suggested: "That's 'cause you can't sit still, boy."
+- [ ] b188: **26/14**: "said what he did, but" is awkward. Suggested: "Come to think of it, Kazamatsuri may have said all that, but"
+- [ ] b188: **36/14**: 身よりのない罪人の子 means the *children* have no kin. The English reads as if the criminal has none. Suggested: "A criminal's brats with nobody to look after 'em got no reason to live anyway."
+- [ ] b188: **41/1**: "In the Tokugawa world" sounds like a calque. Suggested: "Under the Tokugawa, scum like that strut around in broad daylight."
+- [ ] b188: **48/1**: "quite good eyes" is unidiomatic. Suggested: "You have a keen eye, young one."
+- [ ] b188: **49/1**: "Nor" points back to a line this branch doesn't have. Suggested: "You don't seem to be asking out of mere whim, either."
+- [ ] b188: **56/14**: "lend those children your strength" is stiff. Suggested: "but won't you help those children?"
+- [ ] b188: **66/2**: "so much room that we can" is clumsy. Suggested: "We can't afford to go looking after total strangers."
+- [ ] b188: **66/4**: つまらん事 here means "a trivial or unwelcome request." Suggested: "Forgive an old man for troubling you."
+- [ ] b188: **Punctuation**: several lines end with a stray mark after the em dash ("over here—.", "Shh—.", "Wah—.", "Oh—,", "one more face—,", "with this much money...,"). The style rule says a cut-off line ends with "—". Fix these in the polish pass.
+- [ ] b188: **The old man's register**: his じゃ/のう/お主 mostly comes through as formal English with no contractions, which works. 62/1 and 64/1 use contractions and could sound a little more elderly.
+- [ ] b189: SC_S/181/86/2: tagged as Kikyo, but Kikyo isn't in this scene (Kudo says at 114/2 they should go meet up with her). The line goes on from Kudo's 86/1. The EN is fine; the speaker data should be checked.
+- [ ] b189: SC_S/181/116/0#cap: 夕七ツ刻 (the late-afternoon hour) is dropped. "Kozukappara Grounds" is the caption form the glossary allows, so the term is fine. Keeping a time won't fit: "Kozukappara—Late Day" is 20 characters but loses the place word. Leave it as it is.
+- [ ] b189: SC_S/181/116/9, 118/1: 念 means the lingering thoughts or grudges of the dead; "feelings" is weak. Suggest "many lingering grudges wander here" and "most of the grudges drifting around here share the same will as we do."
+- [ ] b189: SC_S/181/116/3–4: the list reads awkwardly ("to, lately, criminals in… cases that touched…"). Suggest "to, lately, those condemned in the Ansei Purge and Sakuradamon Incident," / "cases touching the shogunate's gravest affairs—so very many died here."
+- [ ] b189: SC_S/181/137/1: Kudo is probably handing the item to the player directly, so third person sounds odd. Suggest "I've already looked it over. Here, {pr19}, it's yours."
+- [ ] b189: SC_S/181/96/2: "I'll vouch myself that" is awkward. Suggest "I'll personally vouch that this one's not a bad sort at heart—,"
+- [ ] b189: SC_S/181/114/7, 118/0, 136/9: Kikyo's lines are a bit flat for her wry, worldly voice. Suggest 114/7 "Heard a little somethin' that caught our ear, so we came to let you know." 118/0 "Yeah, bein' here gets under my skin somethin' awful." 136/9 "Yeah, we heard a little somethin' at Kozukappara that caught our ear."
+- [ ] b189: SC_S/181/127/1: 最ッ低 has a stressed ッ. Suggest "You're the freakin' worst."
+- [ ] b190: 181/149/3 - 確かにそうだねェ - Kikyo's drawl is gone - "True enough..."
+- [ ] b190: 181/149/4 - もう少し情報が欲しいね - reads flat for her - "...we could use a bit more to go on."
+- [ ] b190: 181/149/8 - 思ってんだよ！！ is a rhetorical question - "Ya know how far we've walked today alone?!"
+- [ ] b190: 181/149/12 - Kudo: これからが動きやすい時間 - stiff - "Besides, this is the hour when folks like us move easiest, right?"
+- [ ] b190: 181/149/17 - あいつ・・・ is "that guy", not "Hey"; the "...," punctuation is odd - "That guy... ain't that the old geezer from the antique shop?"
+- [ ] b190: 181/149/26 - 規則で決まってる - "It's decided by the rules, you know!!" is clunky - "Rules are rules, you know!!"
+- [ ] b190: 181/149/29 - 泣き落とそう - "Weeping won't work" is stiff - "Wh-Wailing won't get you anywhere with me, you know!!"
+- [ ] b190: 181/149/36 - ～てあげるわッ - Sakaki's prissiness could come through more - "I'll have the lot of you arrested and questioned this instant!!"
+- [ ] b190: 181/149/42 - 俺はな・・・、 - "I...," reads oddly - "Y'know what..."
+- [ ] b190: 181/150/1 - this is a question, but it ends in "!!" - "Wh-Why're you followin' me?!"
+- [ ] b190: 181/160/0 - Kudo's やれやれ as "Goodness" sounds prissy for him - "Good grief, he really is short-tempered."
+- [ ] b190: 181/162/7 - 許さないわよ - "I won't forgive you!!" is a stock calque - "Y-You people... you won't get away with this!!"
+- [ ] b190: 181/163/7 - この俺が - "Me..., I didn't" is awkward - "I... didn't even notice her?!"
+- [ ] b190: 181/164/1, 174/3 - "the Tenjin god" sounds odd - "come to make a wish at the Tenjin shrine"
+- [ ] b190: 181/174/12 - "this Edo" is a calque - "You came to Edo looking for something."
+- [ ] b190: 181/175/2 - "No...," - "No... it is I who was rude."
+- [ ] b190: 181/177/0 - お恥ずかしい限り - "To be encouraged by a stranger—I am truly ashamed."
+- [ ] b190: 181/187/2 - "Kinda a gloomy girl." - "Kinda gloomy, that girl."
+- [ ] b190: Glossary names correct (Kudo, Kikyo, Kazamatsuri, Mohoemon Sakaki, Arson and Theft Patrol, Antique Shop Old Man).
+- [ ] b190: "little boy" for 坊や matches earlier scenes.
+- [ ] b190: Western name order on 175/0 matches the approved pair.
+- [ ] b190: Kazamatsuri's dropped g's and the Slender Girl's formal, contraction-free voice are both kept.
+- [ ] b191: 0/3 - 鬼道衆も甘く見られたもんだぜ - "sure gets looked down on" is clunky. - "Tch. Folks sure underestimate the Kido Clan."
+- [ ] b191: 10/42 - ほんのついでだ - "It was nothing, on the way" is awkward. - "No... We were passing by anyway. Don't let it trouble you."
+- [ ] b191: 16/0 - 優しいのう - the old man's のう is flattened. - "You've a kind heart, haven't you..."
+- [ ] b191: 20/2 - 家に帰るさ - "We... are going home." is stiff for Kudo. - "We're... heading home."
+- [ ] b191: 20/25 - のう、{pr31}。まさに妙案であろう？ - two tag questions in a row. - "Well, {pr31}? A splendid plan, is it not?"
+- [ ] b191: 30/8 - ははッ to 若 - retainer register. - "Yes, young lord—"
+- [ ] b191: 30/19 - 徳川に侍る者たちの血を吸わせてやれば - "Let them drink" has no clear subject (it means let the land drink). - "...if we let that land drink the blood of those who serve the Tokugawa,"
+- [ ] b191: 30/22 - 物好き - "weird guy" is a bit off. 物好き means eccentric tastes. - "Master, you sure have odd tastes..."
+- [ ] b191: 42/3 - てめェは - Kazamatsuri's rough edge is lost. - "Y-You're that geezer from the antique shop—"
+- [ ] b191: 42/18 - そう殺気立つな / 最早 - "bloodthirsty" means something else here. "Long since" adds time the JP doesn't have. - "Easy, no need for murderous looks. I have already forsaken the Hisui."
+- [ ] b191: 42/12 - an em dash followed by a space ("Nagare— I") doesn't match the dash style used elsewhere. - "My name is Nagare—I once belonged to the Hisui."
+- [ ] b191: Speaker label 鍛冶屋 is untranslated in the pairs file. The glossary has Blacksmith. Check that the name tag is wired up.
+- [ ] b192: `42/19` - passive "are destroyed by you" reads stiff. Suggested: "Even if you destroy the Tokugawa, it is no concern of mine."
+- [ ] b192: `42/20` - "What I want to ask, rather... is you" is awkward. Suggested: "What I would rather ask about is... you, {pr23}."
+- [ ] b192: `53/0` - "move to save" is a calque of 動く. Suggested: "If you mean to act to save..."
+- [ ] b192: `53/11` - "If you go that far" is a calque. Suggested: "If you insist, then let us see that skill of yours."
+- [ ] b192: `71/0` - 泣き寝入り is an idiom for "suffer a wrong in silence", so "cry myself to sleep" is a literal calque. Suggested: "So I should just grin and bear it, is that it?"
+- [ ] b192: `82/2` - Suggested: "Knock it off. I ain't *that* twisted."
+- [ ] b192: `84/3` - "But... though" says the same thing twice. Suggested: "Still, I'd rather not write it off as 'unavoidable.'"
+- [ ] b192: `84/2` and `89/2` - 89/2 has no から, so "Because" doesn't fit there. Suggested: "That's the kind of world we live in—"
+- [ ] b192: `90/0` - 意外と ("surprisingly") is lost. Suggested: "You... don't think much at all, do you? Didn't expect that."
+- [ ] b192: `91/1` - "those two, the brother and sister, have come" is clunky. Suggested: "Over there... that brother and sister have come."
+- [ ] b192: `91/6` and `91/9` - 兄《あん》ちゃん is a child's "big bro". "Big Brother" would fit the child's voice better.
+- [ ] b192: `106/5` - Suggested: "Hah, a handful like this? We'll just scatter 'em."
+- [ ] b193: **182/139/4** - お葉がいったんだ。 introduces what Oyo said next. "Oyo said it." points back to something earlier. Suggested: "Oyo told me..."
+- [ ] b193: **182/128/17** - 鍛冶屋の磔刑は今日のいつだといった？ The word order "when did you say the blacksmith's crucifixion is today?" is awkward. Suggested: "Kikyo, what time today did you say the blacksmith is to be crucified?"
+- [ ] b193: **182/134/0** - お前だから任せられる. "because it is you" is stiff. Suggested: "{pr17}, this is a task I can entrust only to you."
+- [ ] b193: **182/128/1** - 余裕がなかった. "didn't have much room to spare" is too literal. Suggested: "It was dim, and I had my hands full too."
+- [ ] b193: **182/118/13** - 余計なこというんじゃないよッ. The EN is wordy and loses her snap. Suggested: "D-Don't go blabbing what you don't need to!"
+- [ ] b193: **182/106/17** - 避けやがった. Kazamatsuri's rough やがる flattened a little. Suggested: "This thing... dodged my damn kick."
+- [ ] b193: **182/116/2** - Kikyo's "That... is nothing of the sort." is stiff for her worldly voice. Suggested: "That... ain't anything of the kind."
+- [ ] b194: **172/3**: こいつは参った means "Well, this beats all", not concession. "you've got me" misleads. → "Ha ha ha, well, I'll be. {pr19}, you know more people than I thought."
+- [ ] b194: **176/3**: the double "that's" is clunky. → "Though that's also exactly why we can clash with everything we've got."
+- [ ] b194: **185/14**: awkward word order. → "So what drives you is a grudge against the Tokugawa after all?"
+- [ ] b194: **185/11**: "this Edo" is stiff. → "all of Edo"
+- [ ] b194: **156/1**: stiff. → "Didn't have to turn up now of all times, you'd think..."
+- [ ] b194: **195/10**: それじゃあな is a goodbye. "Until then" has nothing to refer to. → "Yes. Farewell, then—"
+- [ ] b194: **196/2**: あの兄妹 means a brother and sister, and "those two kids" drops that. → "that brother and sister"
+- [ ] b194: **172/2**: わよね is a tag question, and the line could be softer. → "...with a little boy then, wasn't he?"
+- [ ] b194: **156/14**: 何が楽しい―――だ mocks Kudo's word. → "'Fun,' he says? Screw you..."
+- [ ] b194: **169/0**: 剣呑 reads better as "tense".
+- [ ] b194: **170/4**: the speaker label is still 長い髪の少女. The glossary gives "Long-Haired Girl". It's a metadata field, not the EN text.
+- [ ] b195: SC_S/183/0/0#cap - 小塚原刑場―――暮六ツ半刻 - the time (暮六ツ半, evening) is dropped. This follows the existing caption convention (SC_S/52, 53, 181, 182) and the glossary ruling, but "Kozukappara—Evening" would fit if the polish pass wants the time back.
+- [ ] b195: SC_S/183/18/0 - だよなァ (agreeing: "figures") - "...Yeah, right?" can read as sarcastic disbelief - "...Yeah, figures."
+- [ ] b195: SC_S/183/33/5 - 引いてた (was put off/creeped out) - "backed off" is vague - "...got all weirded out by that too."
+- [ ] b195: SC_S/183/33/7 - あァ、ちょいとね - "Yes, just a bit." is stiff for Kikyo's wry voice - "Yeah, nothin' much. I ran into a girl with sad eyes."
+- [ ] b195: SC_S/183/35/1 - 殺しに来た、な - the fragment "Come to kill me" sits awkwardly after "my sister." - "Here to kill me, a runaway ninja of the Hisui—"
+- [ ] b195: SC_S/183/35/6, 35/8 - Nagare is otherwise formal with no contractions ("Is that not so for you as well?") - "Would you not know that far better than I?" / "That is why, on that day— I chose my own justice."
+- [ ] b195: SC_S/183/35/49-50 - 犠牲にならない世の中を、無益な戦で…働いてきたつもりだ - the "For a world where..." clause runs into "I meant to work so that..." and the sentence breaks. "the old and women" is clunky, and "meant to" suggests an unfulfilled intent rather than つもり "believed I was" - 49: "For a world where helpless children, the old and women are not sacrificed," / 50: "where as few lives as possible are lost to pointless wars—or so I believed."
+- [ ] b195: SC_S/183/35/37 - 二人もおれば十分 - "two" has no noun - "Given that girl's skill, two men will be more than enough."
+- [ ] b195: SC_S/183/22/4 - 同じ匂いがする - literal - "He has the same smell about him as we do."
+- [ ] b196: SC_S/183/35/58: とりあえず、貴様には死んで貰う means "for starters, you die," said with cold offhandedness. "For now" sounds as if the death is temporary. Suggest: "First things first: you die. Go to hell, steeped in your greed."
+- [ ] b196: SC_S/183/35/59: ひッ is a terrified gasp, and "Hii—" is a romanized sound. Suggest: "Eek—"
+- [ ] b196: SC_S/183/35/81: "the will of you, the Kido Clan" reads clumsily. Suggest: "Is that the will of the Kido Clan... of all of you...?"
+- [ ] b196: SC_S/183/45/13: 命に賭けて means "on my life." "Staking my own life" is a bit stiff. Suggest: "but on my very life—"
+- [ ] b196: SC_S/183/46/2 and SC_S/183/47/2: どうするも何も means "what else would I do?" "Nothing different from before" is flat. Suggest: "What else? The same as always. There is nothing left that I wish for." / "What else? The same as always."
+- [ ] b196: SC_S/183/46/7: the emphasis dots on あの (marking "that") hint at the shop-owner reveal, and the English drops them. Suggest: "*That* antique shop should be of good use to you, too."
+- [ ] b196: SC_S/183/46/11: Kikyo's 何てこったい is a casual, wry exclamation. "Good grief" is neutral. Suggest: "Well, would ya look at that... This is quite the scandal, you know."
+- [ ] b196: SC_S/183/50/2: Kikyo's あァ is a relaxed "yeah." Suggest: "Yeah, he is..."
+- [ ] b196: SC_S/183/50/6: "so are we" points back to "is one who lives carrying sorrow" two lines earlier, and the link is loose. Suggest: "Yeah. As do we."
+- [ ] b196: SC_S/183/35/71: the coaxing ごらんよ ("go on, try") is lost. Suggest: "Go on, think back on what that sacred beast looks like."
+- [ ] b197: `SC_S/191/2/0`: 玉草 (tamazusa) means "love letter", and it was dropped. Song lyric, so leeway applies. Possible EN: "A love letter~ / {sbi0}{bk3}parting love's meadow path~,"
+- [ ] b197: `SC_S/191/2/18`: 擁する means "has under him". "keeps that Shinsengumi" is a bit odd. Suggest "who has that Shinsengumi under him."
+- [ ] b197: `SC_S/191/48/2`: ～目指せッ is a barked order, but the line ends with a full stop. Suggest "...make for Kyoto by way of Osaka!"
+- [ ] b197: `SC_S/191/48/5`: "the Kyoto inn—the Ikedaya Inn" says "inn" twice. Suggest "we meet in Kyoto, at the Ikedaya Inn."
+- [ ] b197: `SC_S/191/73/4`: そうだな・・・ is musing, so "Quite so..." doesn't fit. Suggest "Let me see... Shall we, {pr17}?"
+- [ ] b197: `SC_S/191/84/1`: しっかりした here means proper or well-run, not "sturdy". Suggest "Quite a respectable teahouse."
+- [ ] b197: `SC_S/191/53/4`: "that something guarded" is vague. Suggest "that some unseen power had guarded for so long."
+- [ ] b197: `SC_S/191/54/0`: Here あァ means "Yes", not "Ah". Suggest "Yes, that is right, {pr17}."
+- [ ] b197: `SC_S/191/48/4` and `48/6`: the speaker tag 桔梗・九桐・風祭 is still in Japanese. That's a mechanical or name-tag issue, not this batch's text.
+- [ ] b198: `129/11#cap`: 幕府御用船船倉 is the hold of a shogunate ship. The em dash is meant for "Place—Time" captions, and here there is no time. Suggest "Shogunate Ship's Hold".
+- [ ] b198: `128/5–128/11`: the voice from above uses katakana endings (ゾ, ダ, メロ, イケ) to sound eerie, and the English is plain. Suggest a creepier, sing-song wording, e.g. "Found ya, found ya—", "Looks human, ain't human."
+- [ ] b198: `128/9`: 御出ましという訳か means "so it has made its appearance". "To greet us" is added. Suggest "So the rumored spirits have made their appearance."
+- [ ] b198: `131/0`: Kikyo's そうさね is flattened to "Yes, that's right." Suggest "Mm, that's just so."
+- [ ] b198: `129/1`: Kikyo's ちょいと … お寄りよ is sultrier than "Hey". Suggest "Say, scoot over that way a bit more, won't you?"
+- [ ] b198: `130/0`: "You, {pr18}, can touch any time you like." is stiff. Suggest "Heh heh heh. For you, {pr18}, I'd allow it any time."
+- [ ] b198: `118/11`: Kudo addresses Kozunu as 若 (young lord), so "Yes, sir." could be "Yes, my lord." to match the retainer style.
+- [ ] b198: `118/10`: "We enter the capital of Kyoto" is clunky. Suggest "We must reach the capital as soon as we can."
+- [ ] b199: SC_S/191/160/1 - そうだね ("yeah, I wonder") - "Who knows." reads a little curt - "Good question. Then again, this ship could just be the decoy, you know."
+- [ ] b199: SC_S/191/160/5 - 一番確実だからに決まってるだろう？ - "obviously. Isn't it?" says the same thing twice and reads awkwardly - "Because it's the surest way, of course. Isn't that obvious?"
+- [ ] b199: SC_S/191/200/13 - すぐに身体を開いちまう (she gives herself to him at once, carrying on the おぼこ "maiden" image) - "gives right in" weakens Fufusai's deliberately crude image - "...the moment someone threatens her, she gives herself right up."
+- [ ] b199: SC_S/191/205/1 - 弓引く - "draw a bow against" is a literal calque - "I'd think there aren't many other reasons to take up arms against the shogunate."
+- [ ] b199: SC_S/191/200/3 - どんな法にも限りがある - "every art" works, but "any discipline" or "any way" fits 法 better - optional.
+- [ ] b200: `191/210/10`: 大人《おれ》たちができる事 means "what we grown-ups can do", with 俺 as the reading. "—see." is a weak ending. Suggest: "That's what we grown-ups can do—become the seeds of a new age like that."
+- [ ] b200: `191/210/13`: "In something so... like a dream." is awkward. Suggest: "Something so... dreamlike."
+- [ ] b200: `191/222/0`: "let's meet again" is stiff for the casual また逢おうぜ. Suggest: "See ya around. "Good-bye," my friends."
+- [ ] b200: `191/222/3`: いってくれるじゃないかい is more grudging respect than offence. Suggest: "Talks a big game, doesn't he."
+- [ ] b200: `191/222/4`: Suggest "...he's just like the rumors say. Eyes like a kid's."
+- [ ] b200: `191/222/8`: "This is no time to be saying that" is flat. Suggest: "Come on, no time for that. Work, work."
+- [ ] b200: `191/223/1`: 恨む fits "blame" better here. Suggest: "Hmph. If you wanna blame someone, blame the Tokugawa shogunate."
+- [ ] b201: `16/6` - 我ら新撰組の掟 - "the law of us, the Shinsengumi" is clumsy. -> "That is the code of the Shinsengumi."
+- [ ] b201: `16/22`, `16/32`, `13/13`, `30/3` - "—." double punctuation. Elsewhere in the batch a line just ends with "—" (`13/10`, `13/21`). Pick one.
+- [ ] b201: `16/24`, `53/23` - 新撰組《きょく》: the reading is "the corps", which matches the glossary's 局抜け. -> "before I deserted the corps".
+- [ ] b201: `2/0` - "ayakashi, you know?" has a stray question mark. -> "These things are ayakashi, you know."
+- [ ] b201: `13/18` - 何か落ちてるな - "Something's lying here" is stiff. -> "Hm? Someone dropped something."
+- [ ] b201: `21/0` - "The best thing is we're both safe." is stiff. -> "Yeah. Glad we all made it out safe."
+- [ ] b201: `24/0` - つれないねェ: Kikyo's sultry teasing goes flat. -> "My, so cold, and after we've finally met again?"
+- [ ] b201: `30/2` - 何だ、こいつはッ: Kazamatsuri's rough voice. -> "What the hell is this thing!?"
+- [ ] b201: `40/5` - comma splice. -> "The Ryusengumi will have heard that. They'll be down in the hold any minute."
+- [ ] b201: `48/1` - ほらみろ - "See!!" is thin. -> "See!? Told you!!"
+- [ ] b201: `53/38` - みたいだねえ: Kikyo's ねえ is lost. -> "...he's being hunted, looks like."
+- [ ] b202: SC_S/192/67/3, 84/3, 80/6 - ―――。 - the em dash is followed by a period ("Look—.") - drop the period: "Look—", "Kazamatsuri—", "Now then, let us go—".
+- [ ] b202: SC_S/192/79/20 - 持ち主をも祟る妖刀 - "a cursed blade that curses" says "curse" twice - "A Muramasa is a demon blade that curses even its owner. No ordinary man can wield one lightly."
+- [ ] b202: SC_S/192/79/9 - 徳《・》川《・》を《・》祟《・》る (emphasis dots) - the emphasis is lost and the line reads awkwardly - "As that Mibu fellow said, there's the legend that it 'curses the Tokugawa.'"
+- [ ] b202: SC_S/192/100/22 - 天然理心流を始め多くの手練れ - the EN makes the school sound like one of the fighters - "They say the Shinsengumi gathers many skilled fighters, starting with masters of the Tennen Rishin-ryu."
+- [ ] b202: SC_S/192/54/1 - 恩を売っておく - this means putting someone in your debt, not just doing a favor - "And putting him in our debt wouldn't be so bad, either."
+- [ ] b202: SC_S/192/82/12 - うふふ、ありがとよ - Kikyo's sultry voice comes out flat - "Hee hee, why thank you."
+- [ ] b202: SC_S/192/85/9 - 相変わらず堅いのう - "What's this, stiff as ever." is a sentence fragment - "What's this, still stiff as ever? Ya can call me Mon-chan, ya know."
+- [ ] b202: SC_S/192/101/0 - ～とちゃうで！？ - "!?" reads oddly at the end of an English statement - "Look, this ain't the time to be foolin' around!!"
+- [ ] b202: SC_S/192/100/0 - それより - "More importantly" is stiff for Montenmaru - "Anyway, you folks stayin' at the Ikedaya Inn tonight?"
+- [ ] b202: SC_S/192/96/1 - the list reads awkwardly - "This is Kudo, and these are Kikyo and Kazamatsuri."
+- [ ] b203: **192/111/1, 114/1, 116/0**: それに越した事はない. "would be best if nothing happens" mixes tenses. Use "if nothing happened".
+- [ ] b203: **192/110/4**: 大人しく見過ごすとは限らん. "will not necessarily stand by quietly" reads stiff. Try "we may not simply stand by and watch."
+- [ ] b203: **192/122/9**: 特に祇園の事はなッ means "especially about Gion". "Least of all about Gion!" is technically right after a negative, but players may read it the wrong way round. Use "Especially about Gion!"
+- [ ] b203: **192/122/12**: そないな事いうても. Try "Says you, but I don't keep track of stuff I ain't interested in." It carries the Kansai retort better.
+- [ ] b203: **192/122/16**: いい話を聞かせて貰った means useful information, not "good news". Use "And he gave us some useful information."
+- [ ] b203: **192/122/28**: 法を遣い. "by some art" is vague. Use "by some sorcery".
+- [ ] b203: **192/124/0**: "the more worth it is to bring him down" doesn't parse. Use "the more worthwhile it is to bring him down."
+- [ ] b203: **192/132/9**: "reap an unexpected harvest" calques 収穫. Use "We may find something unexpected."
+- [ ] b203: **192/132/20**: "hurry and finish up and go back to Edo~" stacks two "and"s. Use "let's wrap this up fast and head back to Edo~."
+- [ ] b203: **192/132/52**: 晴ラサデオクベキカ is rhetorical ("I will NOT leave it unavenged"). As a plain question the defiance is lost. Use "Shall This Hatred Go Unavenged...? Never..."
+- [ ] b203: **192/132/55**: "like a rocket" is anachronistic for Edo. Use "He shot off like an arrow."
+- [ ] b203: **192/132/58**: ほう―――. "Oh—." is flat for an intrigued newcomer. Use "Hoh—" or "Well, well—".
+- [ ] b203: **192/133/1**: The word order is awkward. Use "Then you are the oni who appear in Edo."
+- [ ] b203: **192/135/1**: Use "As you know, I was once one of the Shinsengumi."
+- [ ] b203: **192/135/3**: "yet you come anyway" repeats 135/2's "yet you come all the way here". Use "...a stone's throw from here. A daring man indeed."
+- [ ] b203: **192/135/5**: "means death, didn't it?" mixes tenses. Use "Deserting the corps means death, as I recall."
+- [ ] b203: **Throughout**: there are many "—." endings (120/1, 122/17, 132/32, 132/33, 134/4...). The approved style pair ends on a bare "—", so drop the period in the polish pass.
+- [ ] b203: **Speaker label (not a row fix)**: 132/35 is "Deep Voice" but 132/33 is 地の底から響く声, which the glossary makes "Voice from Deep Below". Check the name table.
+- [ ] b204: `135/15`: "If the heart be not true" is fake archaism, which the glossary rules out, even for a maxim. Suggest "If the heart is not true, neither is the sword—".
+- [ ] b204: "—." endings (135/15, 145/3, 145/39, 155/0, 165/4, 165/16, 175/1, 175/11, 178/4): check these match the house style for ―――。. The approved pair ends on a bare "—".
+- [ ] b204: `145/25`: 然るべき陰氣. "Of that kind" is vague. Suggest "I sense none of the dark ki one would expect."
+- [ ] b204: `145/31`: "the corps' men guarding him" is stiff. Suggest "we shall deal with the guards around him."
+- [ ] b204: `156/2`: 捨て置く means "leave alone", not "cast aside". "He would be a waste" is awkward. Suggest "it would be a waste to leave him be."
+- [ ] b204: `165/5#cap`: 通り (street) is dropped. It's fine if the budget forces it.
+- [ ] b204: `165/10`: "the more something seems different" is clumsy. Suggest "…the more I feel something is off about them."
+- [ ] b204: `165/24`: the や・つ・ら ruby ("those guys") is lost. Suggest "Then they—the Ryusengumi—have come from Osaka to Kyoto too."
+- [ ] b204: `165/46`: やがる roughness has gone flat. Suggest "Is that woman a Christian? She's usin' some weird art!"
+- [ ] b204: `165/55`: 普通 means "ordinary". "Plain" reads as "unattractive". Suggest "Huh, an ordinary girl like her, huh."
+- [ ] b204: `175/16`: 心外 is closer to "I take offense." Suggest "Oh? I take offense at that."
+- [ ] b204: `176/2`: the てめェ swagger is softened. Suggest "So you wanna go first, huh!! Fine, bring it on!!"
+- [ ] b204: `176/5`: 勝手な事いって means "making stuff up", not "behind my back" (they're standing right there). Suggest "Hey, you two!! Quit makin' stuff up!!"
+- [ ] b204: `177/1`: wordy. Suggest "Let's see, what's suspicious about you… first off, your face, then your clothes, your name, your moves,"
+- [ ] b205: **178/10**: 貴様等 is hostile. "You people" is too mild, and "You will not" is stiff for a shouted threat. Suggest "You bastards... You won't get away with this!!"
+- [ ] b205: **178/11**: お待ちなさい is a calm but firm command. "Wait, please—." is limp, and the "—." punctuation is odd. Suggest "Hold it right there—". The same "—." problem is in 188/5 and 188/7: drop the period.
+- [ ] b205: **178/11 speaker label**: 涼やかな男の声 is rendered "Cool-Looking Man", but it is a voice, and 涼やか means clear or refreshing. Suggest "Clear Voice of a Man".
+- [ ] b205: **178/13**: "Who's there!!" Suggest "Who goes there!?"
+- [ ] b205: **178/22**: Suggest "No—I should say *we* are lucky, eh, {pr19}?" so it clearly points back to "lucky".
+- [ ] b205: **179/0**: 素直だな means "you don't hide it". "you're honest" doesn't fit what the player just said. Suggest "{pr19}, you don't hide it, do you?"
+- [ ] b205: **180/0**: おう is an assent, "Yeah!", not "Oh". Suggest "Yeah, this alone makes…"
+- [ ] b205: **188/2**: 大人しく means "peaceably". Suggest "Will you give your names peaceably, or shall we take you to headquarters—"
+- [ ] b205: **188/5**: Kozunu's menace is flattened. Suggest "We are the Kido Clan— we who stalk the darkness of Edo."
+- [ ] b205: **188/21**: "You, that cough is..." Suggest "That cough of yours..."
+- [ ] b205: **188/25**: 妙技 is "masterful technique". "fine arts" sounds like painting. Suggest "Show me the mastery of the Tennen Rishin-ryu."
+- [ ] b206: SC_S/193/44/1 - 幕府が雇った者たち: "people the shogunate hired" - "Men" is wrong, since the Ryusengumi includes women (Aoi, Kosuzu) - "People the shogunate hired. Each of them, it seems, possesses an inhuman power."
+- [ ] b206: SC_S/193/39/1 - 死にに急ぐ馬鹿な男: "foolish men who rush to die" - "fool men" reads oddly - "...far too many foolish men rushing to their deaths."
+- [ ] b206: SC_S/193/2/1 - 下手に生かしておいて…たまんないぜ: "if we leave him alive and he gets revenge later, I couldn't stand it" - "let him live carelessly" is a calque - "Leave him alive and he comes back for revenge later? No way, man."
+- [ ] b206: SC_S/193/54/0 - 馴れ合いなどは必要ではない: "no need to be chummy" - "familiarity" is stiff - "Indeed, we have no need to be chummy."
+- [ ] b206: SC_S/193/60/0 - 尻がムズムズする: idiom for feeling bashful or ticklish - the literal "backside itch" may confuse readers - "...Though it's makin' me all squirmy."
+- [ ] b206: SC_S/193/34/2 - 自分の心配をおし: Kikyo's sultry imperative - the line is flat - "Worry about yourself, not other folks."
+- [ ] b206: SC_S/193/34/4 - ただいま、戻りました: polite report to Kozunu - "I have returned." fits her register better.
+- [ ] b206: SC_S/193/23/7, 24/0, 47/3, 59/16 - "—." doubles the punctuation. The approved pairs end on a bare "—". Drop the period (e.g. "Mibu—").
+- [ ] b207: SC_S/193/69/16: JP is 〜罪を・・・な. "...see." is a weak ending for Montenmaru's Kansai tag. Suggested EN: "For wreckin' the forests, tearin' down the mountains, threatenin' the lives of the other creatures... y'hear."
+- [ ] b207: SC_S/193/69/12: 山の護り神 reads as one guardian deity of the mountain, which ties to Montenmaru as a tengu. "Guardian gods" (plural) loosens that. Suggested EN: "...the wrath of the mountain's guardian god will not abate."
+- [ ] b207: SC_S/193/69/3, 70/6: "—." puts a period after the dash. The approved caption pair uses a bare "—", so stay consistent. Suggested EN: "How amusing—" / "At last we have met, Bodhisattva Eye—"
+- [ ] b207: SC_S/193/70/6: 巡り遭えた from a lone 俺 speaker reads better as "I" or as "found you". Suggested EN: "At last I have found you, Bodhisattva Eye—"
+- [ ] b207: SC_S/193/70/8: 待っているがいい is a lofty "wait, then". "Wait for me." adds a pleading tone. Suggested EN: "Wait, then. Soon... very soon."
+- [ ] b207: SC_S/193/70/1: Kikyo's そうですね is fine as "Yes, indeed." Her sultry voice comes through in 70/2. No change needed.
+- [ ] b208: 201/0/6 - Kikyo teasing - "That's right, isn't it." is stiff. - "Of course. Slack off, and {pr18}'ll pass you right by, huh?"
+- [ ] b208: 201/0/5 - Kazamatsuri brash - flat. - "I was training! Can't be helped!"
+- [ ] b208: 201/0/9 - question lost - "Wh-Who's gonna get passed?!"
+- [ ] b208: 201/0/11, 34/8 - 坊や - "the little boy" is clunky. - "the kid"/"our boy"
+- [ ] b208: 201/0/32 - よろしくな is casual and different from 0/31, but the EN repeats the same line. - "Take care of it—."
+- [ ] b208: 201/14/13#cap - 新宿 dropped - "Shinjuku Teahouse—11am" (22) if the style allows "11am".
+- [ ] b208: 201/14/20 - "did you." should end with "?".
+- [ ] b208: 201/24/15 - 気になる in the romance sense - "This boy's gone sweet on Misato."
+- [ ] b208: 201/24/16 - "Right, you?" is awkward. - "Isn't that right, hon?"
+- [ ] b208: 201/29/0 - "Honestly, this boy!"
+- [ ] b208: 201/35/4 - Yosuke's drawn-out ァ/ゥ is lost. - "Aw, 'hanger-on' is harsh, Kikyo-san."
+- [ ] b208: 201/14/27, 35/4 etc. - speaker tags 客の男 and 軽そうな男 are still in Japanese. That's a data/speaker issue outside these rows.
+- [ ] b209: SC_S/201/52/4 - 悪・・・おっと、違った (he nearly calls the targets crooks, then corrects himself because he's an okappiki) - "and evil..." dangles and the self-correction loses its point. - "They show up like the wind in the night streets and rob crooked... oops, no, I mean,"
+- [ ] b209: SC_S/201/53/2 - 黙っている訳にはいかん ("can't sit idly by") - "keep silent" is too literal. - "we can't just sit idly by."
+- [ ] b209: SC_S/201/53/6 - 旦那の受け売り (Kikyo's 旦那 = Mikuriya) - "the gentleman" is stiff and doesn't match how she addresses him in 55/2. 受け売り means parroting. - "You're just parroting your boss there, aren't you?"
+- [ ] b209: SC_S/201/64/18 - the double negative is hard to parse. - "Word that we were looking for Misato could easily reach the Ryusengumi."
+- [ ] b209: SC_S/201/74/1 - 罰は当たらねェ is an idiom ("won't hurt"). Kazamatsuri's rough voice reads stiff here. - "Droppin' by for a bit won't kill us, will it?"
+- [ ] b209: SC_S/201/39/4 - Yosuke's drawn-out ァ/ゥ whine is flattened. - ""Hanger-on"'s a bit harsh, Kikyo-san!"
+- [ ] b209: SC_S/201/45/0 - "You there," is a cold opener for Mikuriya talking to Kikyo, who is right in front of him. - "Have you done something you'd rather the Arson and Theft Patrol not know about?"
+- [ ] b210: 100/7: "just some real somebody from somewhere" is clunky. Suggest "If it turned out they were just ordinary people from somewhere real,".
+- [ ] b210: 109/1: Suggest "Sorry for asking you something so strange."
+- [ ] b210: 110/18: そこで、だ. Suggest "So here's the thing." instead of "And so...".
+- [ ] b210: 110/20: 怪我人になれ. Suggest "Kazamatsuri, you'll play the injured man."
+- [ ] b210: 111/0: おうッ、その通りだッ is excited. Suggest "Yes, exactly!" instead of the flat "Oh, exactly so."
+- [ ] b210: 120/4: い～や. Suggest "Nooope, no good at all."
+- [ ] b210: 120/37, 130/0, 130/6: an em dash followed by a period ("—."). Drop the period.
+- [ ] b210: 120/61: "What do they take me for?" is aimed at Kudo and the player. Suggest "What do you take me for?"
+- [ ] b210: 131/0: Kikyo's style row has "you fellas", not "you lot".
+- [ ] b210: 131/1: 捕まらなかった means "we never caught up with her", not "she wasn't there".
+- [ ] b211: **131/12**: the line loses Kazamatsuri's rough voice (ひょっとして美里じゃねェのか). Suggested: "That girlfriend of hers—ain't it Misato!?"
+- [ ] b211: **141/1**: "Proo-of?" reads oddly. Suggested: "Proof? My gut's all the proof I need!"
+- [ ] b211: **141/5**: for 坊や, "the boy" or "sonny" sounds more like Kikyo than "the little boy".
+- [ ] b211: **141/6**: 胸騒ぎ means a sense of foreboding. Suggested: "but I've got a bad feeling about this too, you know."
+- [ ] b211: **141/13**: "Well, isn't that fine?" is flat. Suggested: "Well, what's the harm in that?"
+- [ ] b211: **141/14**: the line order is clunky. Suggested: "Festivals keep getting called off for selfish excuses—'the times,' 'the shogunate'—"
+- [ ] b211: **141/33**: "My," sounds wrong for Kudo. Suggested: "Well, now—handing out charity, of all things—."
+- [ ] b211: **151/16**: あんら could be more rustic: "Well, I'll be. Ain't ya folks here for porridge?"
+- [ ] b211: **151/22**: the rustic voice is thin. Suggested: "Name's Kanon. Just a plain town girl workin' at a teahouse."
+- [ ] b211: **161/1**: the word order is awkward. Suggested: "...there was three gold ryo just lyin' scattered out front of the shop—."
+- [ ] b211: **161/20 and 171/17**: "lost" is a loose fit for 心細い. "I can't manage all by my lonesome..." fits better.
+- [ ] b212: **171/32 and 171/42**: "!?" should be "?!" per the glossary punctuation map.
+- [ ] b212: **171/31 and 171/34**: "—." is a double mark. Fine if that is the house convention for ―――。; otherwise drop the period.
+- [ ] b212: **171/38**: The reading 鬼道衆《おれたち》 means "us" and the EN loses it. "yes?" is soft for Kudo. -> "Surely you know how we of the Kido Clan do things."
+- [ ] b212: **174/1**: The constable is an older official (儂/おるか) but reads neutral. -> "Hey! What d'you think you're doing there!!"
+- [ ] b212: **174/12**: 金星を上げる -> "earn myself a fine feather in my cap!!"; ！！ should be "!!".
+- [ ] b212: **174/13**: Kikyo's teasing どうかねえ is flat as "I wonder about that." -> "Oh, I wouldn't be so sure. You really think you lot can manage it?"
+- [ ] b213: `SC_S/202/40/8`: 美里　藍《あのおんな》. The reading "that woman" is a deliberate twist and gets dropped. Suggested: "And that woman, Aoi Misato, is in the detached manor."
+- [ ] b213: `SC_S/202/61/3`: 龍閃組《わたしたち》. The reading "we/us" is lost. Suggested: "Our purpose, as the Ryusengumi, isn't to strike down the shogunate's enemies."
+- [ ] b213: `SC_S/202/30/28`: 借りてきた猫 is translated literally as "borrowed cat", a calque that will trip up readers. Suggested: "Well, if you stay meek as a lamb, that makes things easier for us too."
+- [ ] b213: `SC_S/202/12/1`: "it puts my mind at ease for asking" is awkward. Suggested: "but if that's your answer, I feel better for having asked."
+- [ ] b213: `SC_S/202/62/3`: "take people's lives" repeats "people". Suggested: "Why do you take people's lives?"
+- [ ] b213: `SC_S/202/10/1`: Kazamatsuri's line is flattened; the drawn-out よォ is lost. Suggested: "How can ya say that, huh?"
+- [ ] b213: `SC_S/202/10/11`, `20/20`, `20/28`, `30/22`, `30/32`, `61/4`, `61/8`: "—," and "—." are doubled punctuation. Per the style rule a cut-off line ends with "—", so drop the comma or period.
+- [ ] b213: `SC_S/202/30/9`: the とお (ten) / 遠 (far) counting pun is only half-carried. Suggested: "ten, far, far away—, yaaay!!"
+- [ ] b214: `202/93/1` - 九角の求めていた美里 - "the Misato the Kozunu sought" reads stiffly. - "The Misato our Kozunu line has sought has at last come back to this village."
+- [ ] b214: `202/81/3` - 正義だというの - the comma makes it clunky. - "Is that what justice means to you...?"
+- [ ] b214: `202/86/0`, `202/88/0` - 一緒に行動している - "acting together with them" is literal. - "Then why are you siding with them?"
+- [ ] b214: `202/102/1` - 離れ - this is a detached wing or annex, not a separate manor. - "You didn't go to the annex?"
+- [ ] b214: `202/117/0` - ほう、良く分かるか - "you know it well" reads oddly. - "Oh, so you know—."
+- [ ] b214: `202/126/1` - "leads to telling the enemy where we are" is wordy. - "...even this deep in the mountains, gives away our position to the enemy."
+- [ ] b214: `202/126/9` - 一歩も通すなァッ - "don't let it take one step" is weak. - "Don't let it pass—, not one step!!"
+- [ ] b214: `202/126/14` - 敵襲にございますッ - this retainer register comes out flat and the ッ urgency is lost. - "We're under attack, my lord! You're in danger here!"
+- [ ] b215: **149/3** - 隙をつかれ…導き入れてしまったとすれば - the phrase dangles. Suggest: "If they were caught off guard and let an inhuman thing into their own territory,"
+- [ ] b215: **137/9 / 149/3 / 189/10** - 《人ならざる者》 is a bracketed term, but the EN uses "inhuman being" in one row and "inhuman thing" in the others. Pick one; 人外の者 (149/3) can stay "inhuman thing".
+- [ ] b215: **189/10** - 不届きな《人ならざる者》よッ - Kudo is barking a challenge at the monster, but the EN ends with a flat period. Suggest: "You wicked inhuman thing, sowing needless slaughter!"
+- [ ] b215: **148/5** - 神の鎮座する - "where the gods sat" reads oddly. Suggest: "where the gods dwelt".
+- [ ] b215: **142/1** - いざという時 - "The moment may come." is vague. Suggest: "A time may come when it matters. Here, let me explain quickly."
+- [ ] b215: **160/1** - 胸を張れる - "puff out your chest" is too literal. Suggest: "To say that so proudly—that's quite something."
+- [ ] b215: **179/0** - Suggest: "That is the young lord as he is now—, and this village as it is..."
+- [ ] b215: **180/1-2** - お前ならば、と―――そう思っていた - Suggest: ""You, perhaps"—that's what I thought." / "That you, I could talk to..."
+- [ ] b215: **137/10-11** - The question is split awkwardly across the boxes. Suggest: "Do you know... that in the mountains, beyond human knowledge," / "there lives... something?"
+- [ ] b216: 203/2/1, 12/13, 13/18, 13/34, 33/2, 23/39 - the "—," and "—." endings are odd punctuation. Drop the comma or period after the dash: "More importantly—".
+- [ ] b216: 203/9/0 - ただならない連中 - "extraordinary" sounds like praise. - "No, you must have run into them. / Things that aren't natural, I mean."
+- [ ] b216: 203/12/11 - 恐るべき屈強な身体 - "terribly sturdy" is awkward. - "a fearsomely sturdy body that seems to mock our blades."
+- [ ] b216: 203/1/11, 13/26 - 血止め - "the stuff to stop the bleeding" is clunky. - "Where are the bandages!?" / "Hey, bring more bandages!!"
+- [ ] b216: 203/13/36 - "right? {pr20}." - name stranded after the period. - "You feel the same, right, {pr20}?"
+- [ ] b216: 203/23/7 - 離れ - "detached manor" is wrong; 離れ is an annex or outbuilding. - "...she slipped out of the annex in all the confusion!"
+- [ ] b216: 203/23/1 - 貴様ッ、なぜここにッ - "You, why are you here!!" - "You! What are you doing here!?"
+- [ ] b216: 203/23/26 - 早くッ - the sharp ッ is lost. - "Hurry!"
+- [ ] b216: 203/23/24 - Misato's request reads like a bare order. - "...Please carry him into the manor and treat his wounds."
+- [ ] b216: 203/23/36 - ふッ、愚かな…のだぞ？ - "Heh, foolish... you know?" is weak. - "Hmph, how foolish. You've just saved / the life of an enemy, do you realize?"
+- [ ] b216: 203/29/1 - というのに is lost. - "When you die, it's all over, and yet..."
+- [ ] b216: 203/36/0 - "leave a life" is ambiguous. - "Yes, I can't just abandon a life that's fading away."
+- [ ] b216: 203/39/0 - "Still saying that..." - "You're still saying that...?"
+- [ ] b216: 203/13/3 - "Thanks to you all protecting me." - "Thanks to you all for protecting me."
+- [ ] b217: **43/23, 38, 43, 57, 68, 77, 86, 102, 105**: ―――。 comes out as "—.", for example "Long ago—." The glossary maps it to a single "—", so drop the period.
+- [ ] b217: **43/109**: 誰か居るかッ！！ is a question shouted as a summons. Use "Is anyone there?!"
+- [ ] b217: **43/111**: 離れ is a detached annex or outbuilding, not a "detached manor". Use "Take this woman to the annex."
+- [ ] b217: **43/121**: "Sorry, but you and {pr17}, take Aoi back" reads awkwardly. Use "Sorry, but I need you and {pr17} to take Aoi back to town before dawn."
+- [ ] b217: **43/124**: 伝説のまま means "remaining only a legend". Use "The power of the Bodhisattva Eye will fade away, never more than a legend."
+- [ ] b217: **43/129**: 藍《あれ》 means "that girl", a distant but fond way to refer to her. Use "That girl's mother was that kind of woman too..."
+- [ ] b217: **43/81**: "ties of fate" is stiff. Use "Whatever history lies between us, fighting can't settle anything."
+- [ ] b217: **43/105**: そこで死ぬがいい reads better as "I see. Then die where you stand—"
+- [ ] b217: **43/130**: Make it "A woman of strong will, who trusted in people without a doubt—"
+- [ ] b218: `—,` / `—.` after the em dash (0/13, 3/0, 3/9, 13/0, 13/7, 15/1, 35/10): ―――、 should be a bare "—". For example "But someday—", "the River Opening on the Okawa—".
+- [ ] b218: `0/7`, `0/8`: "a single—human being" / "A single... human being" sounds stiff. Try "But she too is—a human being." / "A human being... with a strong will and precious things to protect."
+- [ ] b218: `0/20`: "For us, who aim at the shogunate" is stiff. Try "For those of us targeting the shogunate, this is a once-in-a-lifetime chance we can't let slip."
+- [ ] b218: `3/7` (Kikyo): "As outrageous as ever, this little boy..." is awkward. Try "Wild talk as usual from our little boy..."
+- [ ] b218: `3/11`: "I'll have you work to the fullest too" sounds stiff. Try "you'll be pulling your full weight too, {pr17}."
+- [ ] b218: Kikyo's ねェ / だねェ comes out neutral in 13/4, 13/12 and 23/7. Try "My, how shallow." and "...won't be anything half-hearted, I'd wager."
+- [ ] b218: `13/25`: "avenge them" has an unclear referent (the villages). Try "raring to finally get their revenge."
+- [ ] b218: `17/0`, `20/2`: Kikyo's ふふふ as "Hee hee" sounds girlish for a sultry voice. "Heh heh." fits better.
+- [ ] b218: `18/1`: "the enemy's bosom" is awkward. Try "this deep inside the enemy's guard".
+- [ ] b218: `25/3`: 末裔 means "descendant", not "the last of". Try "a descendant of a clan hiding in a mountain village...".
+- [ ] b218: `36/1`: "You, are you makin' fun of me!!" is awkward. Try "C'mon, are you makin' fun of me!?"
+- [ ] b219: `45/27`, `78/15`, `88/14`, `88/17`, `78/27` - JP ―――、 - "—," puts a comma after the em dash. Drop the comma ("Could this be—", "Master—").
+- [ ] b219: `45/2`, `45/19` - Kikyo 坊や - "little boy" is stiff for her teasing voice. Try "sonny" or "kiddo" ("Oh, sonny, what a face you're making.").
+- [ ] b219: `45/30` - Kazamatsuri でけェ - flat. Try "Damn, that thing's huge every time I see it..."
+- [ ] b219: `58/5` - Kazamatsuri 住んでんだもんなァ - neutral. Try "I mean, she lives all by herself in a place bigger'n the Master's manor."
+- [ ] b219: `78/24` - Kazamatsuri なんでコイツに - Try "Huh? Why're you askin' this guy..."
+- [ ] b219: `48/1` - 伴侶 means life partner or spouse, so "companion" undersells it. Try "One who might be called my life's partner."
+- [ ] b219: `50/2` - She is speaking to Ganryu (そなた), so "Its gears" reads better as "Your gears are ringing so merrily."
+- [ ] b219: `59/1` - 落ち着くだろう is said to the player. Try "...and quiet, so you'd find it calming."
+- [ ] b219: `63/1` - "my manor, this manor" repeats. Try "Unlike mine, this manor is filled with silence."
+- [ ] b219: `45/22` - 端々 means here and there on the body, not "at its edges". Try "you can see strings here and there on it".
+- [ ] b219: `89/8` - "a blade by the name of revenge" is clunky. Try "a blade called revenge".
+- [ ] b219: `88/18` - "left your legs never to move again" is awkward. Try "and crippled your legs for good. Do you not hate them?"
+- [ ] b220: **211/89/38**: 俺からも礼をいう ("I thank you too"). "Let me thank you... as well." reads oddly. Suggested EN: "I thank you as well..."
+- [ ] b220: **211/95/3**: お前もそれだけは覚えておけ ("you too, remember at least that"). "yourself" sounds odd here. Suggested EN: "Remember that much, at least."
+- [ ] b220: **211/99/4 (Kikyo)**: いいじゃないか is a literal calque that comes out flat in Kikyo's voice. Suggested EN: "What's wrong with that? Hyo's the star of the show this time, after all."
+- [ ] b220: **211/100/0 (Kikyo)**: 洒落てる means "romantic/charming"; "stylish" is off. "Hee hee" is Aoi's device; for Kikyo use "Heh heh" or "Mmm". Suggested EN: "Heh heh, watching fireworks alone with your sweetheart would be romantic, sure,"
+- [ ] b220: **211/104/0**: "None of that stiffness now." is stiff. Suggested EN: "Don't be such a stick-in-the-mud."
+- [ ] b220: **211/109/3**: "make a round" should be "make my rounds". Suggested EN: "I'll make my rounds and go as far as Nachi Falls."
+- [ ] b220: **211/120/1**: "That was like testing you." Suggested EN: "I spoke as if to test you."
+- [ ] b220: **211/129/10**: the question in 確か残るものがあるだろうか gets lost. Suggested EN: "that truly remains...?"
+- [ ] b220: **211/130/3**: Suggested EN: "It worries me—and yet I look forward to it."
+- [ ] b220: **211/150/2**: Ran'o starts to give the year he took over from his father. Suggested EN: "Eh...? I succeeded my father in, I believe—,"
+- [ ] b220: **211/150/10**: "more than I do" can be misread as "I know more than I do". Suggested EN: "And so, too, your burning for revenge, fiercer than mine..."
+- [ ] b220: **211/150/18**: 徳川の世 reads better as "Tokugawa reign" than "Tokugawa age".
+- [ ] b220: **211/150/19**: the conditional (〜れば) is dropped, so the line reads like an order. Suggested EN: "If we set fires wherever we please, killed people, threw all Edo into chaos—,"
+- [ ] b220: **211/158/0**: Suggested EN: "You're an honest one."
+- [ ] b220: **211/160/1**: "this much" sits in the wrong place. Suggested EN: "But even I hate the Tokugawa who killed my father this deeply."
+- [ ] b220: **General**: ―――、 is rendered "—," throughout (129/5, 129/7, 99/0, etc.) and ―――。 as "—.". Both are awkward in English; drop the trailing comma or period in the polish pass.
+- [ ] b220: **211/139/6**: the speaker label 嵐王の声 is unmapped. If it shows in-game, it should be "Ran'o's Voice".
+- [ ] b221: SC_S/211/162/0 - おう (agreeing: "Right") - "Oh," sounds like surprise - "Right, let's take them on with everything we've got."
+- [ ] b221: SC_S/211/170/2 - はッ said to the Master - "Yes, sir—!!" doesn't match the style reference's retainer reply - "Yes, Master—!!"
+- [ ] b221: SC_S/211/171/5 - 緊張感のない奴 - "no sense of tension" is a calque - "You don't take nothin' seriously, do ya?"
+- [ ] b221: SC_S/211/171/6, 186/0 - まァ、そういうなよ - "Now, don't say that." is stiff - "Come on, don't be like that."
+- [ ] b221: SC_S/211/179/0 - 何でそこで悩むんだよ - "thinkin' about it" is vague and the punctuation is off - "Why're you hesitatin' there!?"
+- [ ] b221: SC_S/211/181/14 - これは、九桐殿ッ - the stutter isn't in the JP - "Ah, Kudo-dono!"
+- [ ] b221: SC_S/211/181/16 - あいや、お恥ずかしいところを… - the apology is lost - "Forgive us, you've seen us at our worst."
+- [ ] b221: SC_S/211/186/1 - それともまさか…とでも？ - awkward wording - "Or could it be you're not sure you can win?"
+- [ ] b221: SC_S/211/191/1 - Kikyo's やれやれ、仕方ないねェ - "Good grief" is flat for her teasing, worldly voice - "My, my, no helpin' it, I suppose."
+- [ ] b221: SC_S/211/181/0 - 坊や - "little boy" works, but "kiddo" is closer to Kikyo's teasing.
+- [ ] b221: SC_S/211/161/0 - the JP ends with な？ - the line could end as a question ("...isn't it?").
+- [ ] b222: SC_S/212/4/1, 4/5, 4/13, 6/1, 15/9, 58/2, 12/... - `―――。` is rendered as `—.` and `―――、` as `—,` (14/4 "person—,", 48/7 "sea—,", 59/15). An em dash followed by a period or comma reads oddly. The style reference uses a bare dash ("indigo—"). Fix: "Hyo—", "proof that you are human—", "But as a person, you should…", "knows not the great sea— yet…".
+- [ ] b222: SC_S/212/4/9 - 無念を晴らす - "regret" is too weak for 無念, which means bitter grievance. Fix: "…and avenge the bitter grief of those who died."
+- [ ] b222: SC_S/212/4/19-20 - Hyo would fight only to repay her debt to the Master who saved her - "the Master" appears twice and the sentence is clunky. Fix: "Should I ever fight again, it would be only to repay / the Master, who saved me and welcomed me into this village."
+- [ ] b222: SC_S/212/4/22 - 問わせておくれ - Hyo's archaic わらわ/じゃ/おくれ register has flattened to plain formal English. Fix: "{pr26}... pray, let me ask you once more."
+- [ ] b222: SC_S/212/6/2 - そなたはそういうのじゃな - Fix: "So that is what you would tell me..."
+- [ ] b222: SC_S/212/15/4-5 - だがな…俺には見えぬのだ / …未来というものがな - "I cannot see" is said twice across the two rows, and "you see... I cannot see it" stumbles. Fix 15/4: "If I'm only imagining it, so be it. But... I cannot see it." Fix 15/5: "At the end of the path you would walk... a future."
+- [ ] b222: SC_S/212/15/7, 58/3 - ありがたきお言葉 - "Gracious words" is a calque. Fix: "Your words honor me..." and "Th-Thank you, my lord!"
+- [ ] b222: SC_S/212/15/8 - 雹は、そしてガンリュウは - the commas break up the subject. Fix: "With those words in my heart, Hyo and Ganryu"
+- [ ] b222: SC_S/212/26/2 - い～や、何にも - Fix: "Nooo, nothing at all."
+- [ ] b222: SC_S/212/28/0 - 戯けた事を - Fix: "What foolishness is this..."
+- [ ] b222: SC_S/212/29/0 - それでよい - Fix: "Yes... that is as it should be."
+- [ ] b222: SC_S/212/36/0 - 何をしておるッ - Ran'o is barking here, so it should be an exclamation: "What are you doing!"
+- [ ] b222: SC_S/212/37/1 - 九角に仕えて - "the Kozunu" reads oddly. Fix: "How long have you served the House of Kozunu?"
+- [ ] b222: SC_S/212/42/1 - Fix: "Forgive me. It seems I let some weakness slip."
+- [ ] b222: SC_S/212/59/6 - 鍛錬してるだけの事はある - awkward. Fix: "All that steady training every day is paying off for you lot."
+- [ ] b222: SC_S/212/59/13 - 余計な事いうんじゃないよ - Kikyo's worldly snap is lost. Fix: "Hey, don't go stirring things up, Kudo."
+- [ ] b222: SC_S/212/69/0 - やってらんねェ - Fix: "Tch, I'm outta here!"
+- [ ] b222: SC_S/212/69/4 - 風が吹きゃ枯れ葉が落ちる - probably a nod to the 風 (wind) in Kazamatsuri's name, which English can't keep. The さね tone could be warmer: "The wind blows, the leaves fall—. That's all it is, dear."
+- [ ] b222: 59/1, 59/4, 59/9, 59/10, 59/15, 69/5 - the speaker label 下忍・弍 is still in Japanese in the pairs file. Glossary line 777 maps it to "Lesser Ninja 2". This is a label-mapping problem, not a translation one: check it resolves in the build.
+- [ ] b223: **SC_S/212/130/10**: Dangling modifiers ("Asked to see their secret arts, they showed them"). It's unclear who asked and whose arts they were. Suggested: "When the guests asked to see the village's secret arts, they were shown. When they said the futons were thin, more were gathered from the whole village."
+- [ ] b223: **SC_S/212/110/3**: "scorn them as mere puppets": the line is about Ganryu (singular). Suggested: "That is why you sneer at Ganryu as a mere puppet."
+- [ ] b223: **SC_S/212/115/1**: "...to say, you!!" has a dangling てめェ. Suggested: "What the hell kind of thing is that to say, you jerk!!"
+- [ ] b223: **SC_S/212/118/0**: 悩むな means "don't agonise over it". Suggested: "Don't overthink it!!"
+- [ ] b223: **SC_S/212/80/10**: "aim ... is solely for Hyo to wipe out" is clunky. Suggested: "Our sole aim this time is for Hyo to eliminate the shogunate retainers."
+- [ ] b223: **SC_S/212/80/5**: Kikyo's 坊や as "little boy" is a bit stiff for her sultry teasing. Suggested: "That's not all, kiddo."
+- [ ] b224: SC_S/212/130/58 - 『生きよ・・・』 - the glossary maps 『』 to '...' - `A powerful voice that said, 'Live...'`
+- [ ] b224: SC_S/212/130/69 - 侍どもの手から - "the samurai's hands" reads as one samurai - "That person saved me from the samurai..."
+- [ ] b224: SC_S/212/150/7 - 恐ろしい人出 - 恐ろしい is an intensifier here ("tremendous"), not "frightening" - "Well now, what a tremendous crowd..."
+- [ ] b224: SC_S/212/150/8 - Kikyo, ～だねえ - the line is neutral and a bit flat for her sultry voice - "Like all the world's turmoil never made it this far, eh?"
+- [ ] b224: SC_S/212/151/4 - {pr17}《こいつ》もまた、俺たちの大切な身内だ - "family dear to us" is clunky - "{pr17} here is one of our own too. Family."
+- [ ] b224: SC_S/212/140/9 - 心得てございます - the deference to the Master is flattened to "I understand" - "Yes, as you command..."
+- [ ] b224: SC_S/212/138/1 - わらわには分かる - "But I know." reads more naturally than "But I understand."
+- [ ] b224: 130/40, 130/53, 130/59, 130/65 - the "—," ending is a calque of ―――、 - one polish pass should pick either "—" or "...". Hyo (わらわ, じゃ) has no row in the style reference. She is handled consistently here (formal, no contractions); add a row for her.
+- [ ] b225: 212/168/1 - まァ、ゆくゆくは・・・とは思ってるんだけどね - stiff - "Well, someday... I'd like to, anyway."
+- [ ] b225: 212/170/1 - 命あっての瓦版 (pun on 命あっての物種) - pun survives but is wordy - "Well, no life, no broadsheet—as the saying goes."
+- [ ] b225: 212/174/2 - お代はまけとく - "knock off the price" is clunky - "...so I'll knock a bit off for you."
+- [ ] b225: 212/185/3 - わかってるわよ - "I know that." sounds flat for Kyoka - "I know, I know."
+- [ ] b225: 212/185/18 - 市子の小屋 - a 小屋 at a festival is a show booth or tent, not a hut - "that medium's booth".
+- [ ] b225: 212/185/20 - 使《・》え《・》る《・》 (emphasis dots) - the calculating stress is lost - "...she may prove useful to us."
+- [ ] b225: 212/196/1, 206/2 - "—," - an em dash followed by a comma; style says a cut-off line ends with "—" (same for "—." in 196/6, 196/7, 207/5, 207/11, 207/15, 207/20, 217/1, 217/15, 217/17) - drop the trailing "," / ".".
+- [ ] b225: 212/196/8 - なんてデカい船だよ…一苦労じゃねェか - Kazamatsuri's rough voice reads neutral - "What a damn huge boat. Climbin' aboard's a real pain!"
+- [ ] b225: 212/201/0 - 乗る気にもならない - "work up the urge" is clumsy - "So you wouldn't even care to ride one, huh?"
+- [ ] b225: 212/207/9 - 幕臣も - "too" is dropped (the retainers, as well as the crew) - "We keep the retainers alive too, until..." (also check the speaker: the んだよ ending sounds like Kikyo, not Kudo).
+- [ ] b225: 212/209/1 - 本当に熱い火なのか - "hot fire" is clumsy - "Is that real fire? Is it even hot?"
+- [ ] b225: 212/217/8 - あ《・》や《・》つ《・》ら《・》 emphasis - "those people" is weak - "no one but that lot".
+- [ ] b225: 212/217/18 - "are all" with two names - "are both on the other boat."
+- [ ] b226: SC_S/212/258/18 - 表の宝蔵院に対し、裏の龍蔵院 (the hidden Ryuzoin, set against the open Hozoin) - "...the hidden Ryuzoin to the open Hozoin" is hard to parse. - "The secret spear they call the hidden Ryuzoin, shadow of the open Hozoin!?"
+- [ ] b226: SC_S/212/258/20 - 巫女というよりは武道家と呼ばねば失礼かな (perhaps it's rude not to call you a martial artist rather than a shrine maiden) - the meaning is right but the sentence is tangled. - "You know your stuff. Perhaps I ought to call you a martial artist rather than a shrine maiden."
+- [ ] b226: SC_S/212/258/16 - 我流の色も濃い (strongly coloured by his own style) - "colored heavily by my own ways" is a little stiff. - "My spear is Ryuzoin style—. Though I've added a good deal of my own."
+- [ ] b226: SC_S/212/237/22 - おかしな臭いがすると思えば (I thought something smelled off, and here you are) - the "and here you are" punch is lost. - "Hmph, I thought something smelled foul, and here you are—,"
+- [ ] b226: SC_S/212/227/13 - 確かに俺と約束した (she definitely promised me) - "promised me, without fail" reads as if the promise itself was unconditional. - "Hyo promised me, she truly did, that she would come back to the village..."
+- [ ] b226: SC_S/212/237/4 - 誰か、誰かおらぬのか (someone, is no one there) - the comma splice is weak for a panicked shout. - "Someone! Is no one there!?"
+- [ ] b226: SC_S/212/237/27 - 将軍様の御首に釣られて (lured by the shogun's head) - "the prospect of" would make the bait clearer. - "Lured by the prospect of the shogun's head, you have walked right into the net."
+- [ ] b227: **Doubled punctuation.** `268/5` "Now then—,", `268/6` "Come, {pr17}—.", `268/17` "poverty—,", `288/0`, `314/2` "—.". The punctuation map gives a bare "—" for a cut-off line, so drop the trailing "," or ".". Polish pass.
+- [ ] b227: `301/28` まだ has emphasis dots, and "For now, still..." loses the stress and reads awkwardly. Suggest "I will stay here. For now... not yet..."
+- [ ] b227: `278/21` "You are not someone who came to catch me...?" is stiff. Suggest "You have not come to catch me...?"
+- [ ] b227: `301/4` "the mountain-ki oni" is clunky. Suggest "an oni born of the mountain's ki".
+- [ ] b227: `314/11` "she was a girl a bit beyond the ordinary" is awkward. Suggest "True, there was something not quite ordinary about that girl."
+- [ ] b227: `314/10` Kazamatsuri sounds neutral here. Suggest "Figured somethin' had gotten into her."
+- [ ] b227: `299/5` "what the heck" is soft for Kazamatsuri's rough voice. Suggest "what the hell".
+- [ ] b227: `299/1` 眠っていてもらおう. Suggest "...I will have you sleep for a while."
+- [ ] b227: `325/0` Add "almost": "it almost makes me want to tell you."
+- [ ] b227: `303/1` 刻の輪 is a recurring plot term and isn't in the glossary yet. Proposed glossary term: 刻の輪 -> Wheel of Time.
+- [ ] b228: SC_S/213/0/5 - 腹を切る事もできん - "cut her belly" reads clunky - "And on top of that, she's too afraid of dying's pain to even commit seppuku!!"
+- [ ] b228: SC_S/213/0/11 - お前が愚弄されるという事は…同じ勝負に命を賭けた者同士 - the "—," split clause is wordy - "To mock you is to mock all of us who staked our lives on the same match—,"
+- [ ] b228: SC_S/213/0/15 - Kikyo, 自刃しようってのかい？下らない・・・やめときな - curt and neutral, her worldly-sultry ～かい/～な tone is lost - "Gonna take your own life, are you? How silly... Give it up."
+- [ ] b228: SC_S/213/20/2 - 心法の剣 - "mind-method swordsmanship" is a calque - "This fashionable spiritual swordsmanship or whatever it is—it's worthless."
+- [ ] b228: SC_S/213/25/1 - 得体の知れぬ奴めッ - the ッ outburst came out as a calm remark - "Strange creature!"
+- [ ] b228: SC_S/213/26/1 - …戯けがいるものかッ - rhetorical outburst ends on a flat period - "Where in the world is there a fool who tells an enemy to live and hone their skills!?"
+- [ ] b228: SC_S/213/28/0 - どうかしているのではないか - "is something not wrong with you people?" is awkward - "Hmph, are you people out of your minds?"
+- [ ] b228: SC_S/213/39/0 - 溺れ死んでも知らんぞ！？ - "!?" reads oddly in English - "...Don't come crying to me if you drown!"
+- [ ] b228: SC_S/213/61/0 - どこか打ったのか - "hit something" is ambiguous - "Did you hurt yourself somewhere!?"
+- [ ] b228: SC_S/213/68/4 - Kudo to his young lord, はッ - "Yes, sir" is too modern for 若 - "Yes, my lord—."
+- [ ] b229: **SC_S/213/78/5**: 鬼道衆がひとり、雹―――、今ここに帰還してござります = a formal, humble report: "Hyo of the Kido Clan has now returned." The current dash splits the subject from the verb and reads oddly. Suggest: "Hyo of the Kido Clan has returned, my lord—."
+- [ ] b229: **SC_S/213/78/6**: 船の幕臣 means "shogunate retainers aboard the ship". Plain "retainer on the boat" drops the shogunate. Suggest: "...every shogunate retainer aboard the ship—,"
+- [ ] b229: **SC_S/213/80/6**: "the village I would return to will not come back" repeats itself and reads stiffly. Suggest: "...the village I would go home to will not return."
+- [ ] b229: **SC_S/213/84/0**: わからぬのじゃ、わらわには means "I cannot understand it, not I". Repeating "I do not know" flattens the second clause. Suggest: "I do not understand... I simply cannot understand..."
+- [ ] b229: **SC_S/213/90/0**: わかっていたのじゃ means "I understood (all along)". "I knew it." can read as "I suspected as much!" Suggest: "I knew that already."
+- [ ] b229: **SC_S/213/93/2**: ひとつの人形として means "as a mere puppet". "As a single puppet" is a calque. Suggest: "...in that manor, as nothing more than a puppet."
+- [ ] b229: **SC_S/213/93/16**: "Such a world... I will surely make it." is stiff. Suggest: "Such a world... I swear I will make it."
+- [ ] b229: **SC_S/213/93/20**: "deep scars that shattered your heart" is close, but the scars are what the shattering left behind. Suggest: "The deep scars left when your heart was shattered—."
+- [ ] b229: **Many Kudo/Kozunu lines (69/1, 70/1, 74/1, 78/0, 80/3)**: they end in "—." but the approved pairs end on a bare "—". Check which one the house style wants and apply it everywhere.
+- [ ] b230: SC_S/221/25/5 - 何だかんだいってみんな疲れてない訳じゃないのさ (for all their talk, they're all tired too) - "it's not like nobody's tired" is a weak double negative. It sounds like only some of them are tired. - "Heh heh heh, for all their talk, they're all tired too."
+- [ ] b230: SC_S/221/36/0 - 素直にこの登り道を選ぶ (just take the uphill path, keep it simple) - "like it or not" isn't in the JP. - "Wouldn't it be best to just take this uphill path?"
+- [ ] b230: SC_S/221/62/0 - ああそうかよッ！！ (bratty "fine, be that way!!") - "Oh, is that so!!" is flat for Kazamatsuri. - "Oh yeah? Fine, then!!"
+- [ ] b230: SC_S/221/47/2 - だけど、そうしているだけでも… - "But" reads oddly after "I used to run all over them". - "And just doing that, your legs and hips get trained naturally."
+- [ ] b230: SC_S/221/43/0 / 44/0 - 単純にはできてない - "not made as simple as me" is a little stiff. - "I see, so you're not as simple a creature as me."
+- [ ] b231: **111/0, 113/0** - 妙に素直: 素直 here means meekly going along with him, not honesty. Suggested EN: "You're being weirdly agreeable. It's creepy..."
+- [ ] b231: **109/7** - JP: 木の実. Later lines call them 熟れてる (ripe), so "fruit" or "berries" fits better than "nuts". The word order is also clumsy. Suggested EN: "I was just thinking those berries up there look edible."
+- [ ] b231: **130/0** - "you Kido Clan—." is awkward. Suggested EN: "So the Kido Clan is softer than I expected—"
+- [ ] b231: **130/1** - Suggested EN: "...you'll never so much as shake the Tokugawa's footing."
+- [ ] b231: **88/0, 103/2, 130/0** - these end in "—." and many lines end in "—,". "—," appears about 300 times across the script, so this is a project-wide punctuation question for the polish pass, not something to fix in this batch.
+- [ ] b231: **89/2** - 大人しく…いいものを reads as a complaint. Suggested EN: "He should just live quietly in the village like a normal person."
+- [ ] b231: **89/14** - "it" is vague. Suggested EN: "In every age, its gleam has driven people mad..."
+- [ ] b231: **98/0** - Suggested EN: "Perhaps you can't understand..." (softer than a question).
+- [ ] b231: **109/0** - Suggested EN: "Still, Kazamatsuri's right. I am hungry..."
+- [ ] b231: **やれやれ** - "Good grief" is used for it six times by Kudo, Kikyo and Tenkai. Vary it across speakers (Kikyo: "My, my"; Tenkai: "Well, well").
+- [ ] b231: **Glossary:** all glossary terms are correct (Mount Futara, Master, Okitsugu, Shinsengumi, Okita, Kido Clan, dark ki).
+- [ ] b231: **Kikyo:** "little boy" for 坊や matches the earlier scenes.
+- [ ] b231: **Time caption:** "Mount Futara—5 p.m." matches the other 夕七ツ半刻 captions.
+- [ ] b231: **Jokes:** Kazamatsuri's "Yeah, yeah, let's hurry up and run— / Whaaat!?" and the "Well, I guess normally you couldn't..." self-correction both still land.
+- [ ] b232: SC_S/221/130/19 - 〜という訳です ("and that is how I got in") - "That is all there is to it" is added, and "was this easy for me to enter" reads awkwardly - "is how I was able to slip inside so easily."
+- [ ] b232: SC_S/221/140/1 - より高みへと近づくために ("to draw nearer to a higher plane") - "come closer to greater heights" is clunky - "So that I may climb ever higher—"
+- [ ] b232: SC_S/221/141/4 - Kikyo: あんた…こんなとこで、どうしたんだい？ - her sultry, wry ～だい tone is flattened into neutral English - "You... What brings you out to a spot like this, hm?"
+- [ ] b232: SC_S/221/141/11 - ずいぶんと、捜しましたよ - "I searched for you a great while" sounds stiff - "I have searched for you a long while."
+- [ ] b232: SC_S/221/141/34 - 徳川の狗と成り下がったか - "sunk to a Tokugawa dog" is missing "being" - "So you have sunk to being a Tokugawa dog in name and in deed, Okita..."
+- [ ] b232: SC_S/221/141/43 - どれほどの焦燥に耐えてきたか ("how much frustration I endured") - "how I endured that torment of frustration" loses the "how much" and reads awkwardly - "You cannot know how much anguish I endured... You could not."
+- [ ] b232: SC_S/221/143/0 - Mibu: あァ、それでいい - "Aye, that is well" is archaic and doesn't fit Mibu's terse plain voice elsewhere - "Yes. That will do."
+- [ ] b232: SC_S/221/151/13 - 力のみを追い求めるその先には…待っていない - "a road that seeks only power… never waits" is awkward. It echoes Kudo's line 140/3 - "What you hope for never waits at the end of a road of power alone."
+- [ ] b233: SC_S/222/1/2: どうせなら、一思いに息の根を means "might as well end it in one stroke". "If that's how it is" reads a little flat. Suggest: `Might as well finish you off in one go—`
+- [ ] b233: SC_S/222/22/17: 何いってんだよ！！ means "what are you talking about". Suggest: `Wh... What're you talkin' about!?`
+- [ ] b233: SC_S/222/22/21: どっでも嫌な事 means "it's awful for both sides / whichever side". "No matter who's doin' it" is close but drops the idea that both sides get hurt. Suggest: `But hurtin' somethin' is awful, whichever side ya're on... ain't it?`
+- [ ] b233: SC_S/222/33/0 and 34/0: ぞういっでぐれるが means "you'd say that for me". "So that's what you'll say to me" is stiff. Suggest: `{pr27}... You'd say that for me, huh?` and `I-is that so. You'd say that for me, huh?`
+- [ ] b233: SC_S/222/42/16: "entrusting... because I trust you" repeats itself, and これでも reads better as "believe it or not". Suggest: `Okitsugu, believe it or not, I am leaving this to you because I trust you.`
+- [ ] b233: SC_S/222/42/26: "like this, they're just like" uses "like" twice, and Kikyo loses her teasing tone. Suggest: `Hee hee, look at them. Just a couple of kids.`
+- [ ] b233: Names match the glossary.
+- [ ] b233: Kikyo's 坊や as "the little boy" matches the 36 other places it's used.
+- [ ] b233: Taizan's 坊主 is always "kiddo".
+- [ ] b233: 御屋形様 is "the Master".
+- [ ] b233: 郷蔵 is "storehouse".
+- [ ] b233: Kozunu stays formal with no contractions; Kazamatsuri stays rough ("y'know", "Tch", "Geez").
+- [ ] b233: Taizan's country speech comes through (dropped g's, "ya", "ain't", "I reckon").
+- [ ] b233: The 6 p.m. and 10 p.m. captions are correct for 暮六ツ and 夜四ツ.
+- [ ] b234: **55/12, 57/1, 57/3, 75/9, 76/0** (口寄せ): The term is rendered four ways: "calling up the dead", "call up a spirit", "spirit calling" and "spirit calling". The glossary says "call up (the dead)". Settle on one noun form, e.g. "spirit calling", and keep "call up" for the verb.
+- [ ] b234: **54/8, 54/9** (呪法): "his curses" and "every kind of curse" are too narrow, since 呪法 means sorcery or magic rites in general. Suggest "his sorcery" and "every kind of sorcery".
+- [ ] b234: **58/5** (鬼道《ちから》): The reading ちから ("power") is dropped. Suggest "With my Kido power, I shall surely drag him back into this world."
+- [ ] b234: **73/7** (Kazamatsuri, ～ねェだろッ): His rough voice is a bit flat here. Suggest "Left somethin'...? You ain't got nothin' to bring anyway!"
+- [ ] b234: **73/26** (きーんと鳴る): "ting-ting" sounds like a small bell, but きーん is a high, thin ringing. Suggest "where this orb went kiiing".
+- [ ] b234: **73/35**: "for sure… That's what she said" says the same thing twice. Suggest "Hyo told me straight out the Master gave it to her, sir."
+- [ ] b234: **55/8** (爺): Kikyo is wry, so "old man" could be "old geezer".
+- [ ] b234: **73/42** (妙な話): "strange story" could be "strange business, all right".
+- [ ] b234: **52/5**: The hyphen in "dark-ki" is acceptable as an adjective, but elsewhere it is "dark ki"; drop the hyphen for consistency.
+- [ ] b235: **120/2#cap**: JP 浅草芝居町―――暮六ツ刻. "Asakusa" is dropped. → "Asakusa Theaters—6 p.m." (23 chars, within 24).
+- [ ] b235: **90/1**: JP 辻斬り (a random street slashing). "street-corner killing" is clunky. → "Ugh, I wish some street slasher would just show up somewhere."
+- [ ] b235: **85/8**: JP ネタ. "news" is flat for a broadsheet seller. → "Got any juicy scoops for me?"
+- [ ] b235: **105/2**: JP 行列もできてた. "There were quite some lines" is awkward. → "She drew quite a line, too, so why not go have a look?"
+- [ ] b235: **120/33**: JP 見世物にされていた. "kept you as a show" reads oddly. → "I see. So this is where they put you on display."
+- [ ] b235: **120/35**: JP そこにいるのは・・・{pr30}? "The one there..." is stiff. → "Is that... {pr30}...?"
+- [ ] b235: **130/24**: the dash is in an odd place. → "Our lives aren't so cheap—we won't hand them over to the dead."
+- [ ] b235: **120/18**: "too" doesn't fit, since nobody else is going. → "Come on, let's go take a look."
+- [ ] b235: **110/5**: JP 生臭坊主. "worldly monk" is weak as an insult, but it matches SC_S/181. Leave it unless both are changed in the polish pass.
+- [ ] b236: SC_S/222/131/9 - 呪法 is a sorcerous technique, not a "curse". - "A soul freed from its body by sorcery can race freely through the sky,"
+- [ ] b236: SC_S/222/132/2 - 護る事をやめた - "stopped protecting" has no object and reads oddly in English. - "Because you stopped protecting anything."
+- [ ] b236: SC_S/222/132/11 - 俺にもわからん - "Even I" suggests he of all people should know. - "Who can say... I do not know that myself, not yet."
+- [ ] b236: SC_S/222/132/13 - いつかまた、私と・・・ hints at a rematch - "with me" is vague. - "Mibu-san... Someday, you and I, once more..."
+- [ ] b236: SC_S/222/132/25-26 - すまない / 許してくれ are two different apologies, but the EN says "Forgive me" twice. - 25: "I am sorry. Because of me, what is dear to you was nearly put in danger."
+- [ ] b236: SC_S/222/134/0 - そういってくれるか - "for me" is off. - "You would say that to me..."
+- [ ] b236: SC_S/222/142/1 - 鬼道衆《あたしたち》: the ruby "us" is lost, and 事情はどうあれ means "whatever the circumstances", not "his reasons". - "Whatever the circumstances, he was after us of the Kido Clan too, after all."
+- [ ] b236: SC_S/222/131/16 - 馬鹿だねェ - Kikyo's teasing, sultry tone is flattened. - "Silly thing... Even if you gain a power that isn't your own,"
+- [ ] b236: SC_S/222/132/0 - the speaker field still shows the raw JP name with ruby (`{l}沖田{(}おきた{)}…`). If the game draws it as an on-screen nameplate, it needs EN "Soji Okita". Check the mechanics.
+- [ ] b237: `SC_S/223/12/22`: 使《・》え《・》る has emphasis dots, and "we could use it" loses that stress. Suggested EN: "This girl's power... it's *useful*—", or "this power of hers could be of use to us—".
+- [ ] b237: `SC_S/223/17/2`: 鬼道衆《ウチ》 is 駆け込み寺. "Refuge temple" is a stiff calque, and the ruby ウチ ("our outfit") is lost. Suggested EN: "Our Kido Clan isn't some sanctuary for strays, you know."
+- [ ] b237: `SC_S/223/24/5`: ぼちぼち means "shall we start", not "slowly". Suggested EN: "Well then, shall we start heading back—"
+- [ ] b237: `SC_S/223/24/14`–`15`: "back to the village on my back" repeats "back". Suggested EN: "carrying her home to the village like this—"
+- [ ] b237: `SC_S/223/13/2`: "damned souls out of hell" is slightly clunky. Suggested EN: "it's exactly the power that suits damned souls of hell like us."
+- [ ] b237: `SC_S/223/12/9`: Kikyo would sound warmer with "girl". Suggested EN: "And you, girl—what's your name—?"
+- [ ] b237: `SC_S/223/24/0`: "don't you know her?" could be misread as "you don't know her?". Suggested EN: "What, isn't she a friend of yours?"
+- [ ] b238: **2/4** - "sir" was added. It's not in the JP and doesn't sound like Kikyo's sultry voice. Drop it, or "my lord".
+- [ ] b238: **2/7** - "widen the circle of the search" is a calque. Use "widen the search a little."
+- [ ] b238: **2/17** - The box starts lowercase ("s-so"). Use "S-so that's why..."
+- [ ] b238: **2/21** - "somewhere beyond my knowledge" is awkward. Use "without my knowing".
+- [ ] b238: **2/35** - お前を始め means "you among them", not an order of defeat. Use "You, Kikyo, Kudo and many others have already...".
+- [ ] b238: **2/38** - The opening "Here," is stiff. Use "So, Ran'o, let us see this plan of yours after all."
+- [ ] b238: **6/0** - "You have done well to return" is a calque. Use "Welcome back, Homura."
+- [ ] b238: **6/12** - 鬼道衆《あたしたち》の仲間さ lost "one of us". Use "He's one of us in the Kido Clan."
+- [ ] b238: **17/0** - "come… Come in" repeats. Use "Ah, there you are. Come in."
+- [ ] b238: **17/3** - After the 17/2 fix, "she" works as an aside to the protagonist. It could also be "you" for continuity.
+- [ ] b238: **39/0** - The emphasis dots on 使える are lost. Use "*works*" if markup is allowed, otherwise reword ("really does work").
+- [ ] b238: **39/3** - 投げやり means defeatist or self-deprecating, not "recklessly". Use "Do not speak of yourself so carelessly."
+- [ ] b239: 39/22 - 悪い気はしまい？ - "you cannot feel ill about it" reads stiff. Suggest: "but now that it is about to see the light of day, surely you are not displeased?"
+- [ ] b239: 47/4 - 正々堂々としていても… - "however fair and square it was" seems to describe the plan, but it means the men who fight fair. Suggest: "What if men fighting fair and square died on a plan made up as they went along?"
+- [ ] b239: 49/13 - 噂《たね》を蒔いた - "spreading rumors" drops the seed/sow image that leads into "bear fruit". Suggest: "…spent a long time sowing the seeds of rumor."
+- [ ] b239: 49/19 - Kikyo, いちいち、細かい男だねェ - wordy, and her sultry ～だねェ is flat. Suggest: "My, aren't you a stickler for details."
+- [ ] b239: 50/1 - 辛気臭い森だねェ - "huh" is flat for Kikyo. Suggest: "My, but what a dreary forest this is."
+- [ ] b239: 50/3 - 嫌な声だぜ - probably a bird call, so "voice" is odd. Suggest: "What a nasty cry..."
+- [ ] b239: 61/11 - でも、マイッタ - Suggest: "But now, big trouble for me."
+- [ ] b239: 61/22 - 助けて下さい～！！ - the drawn-out ～ is lost. Suggest: "Please, I beg. Help meee!!"
+- [ ] b239: 67/1 - Homura, うるせェ異人だな、おいッ！！ - "geez" is soft for his rough voice. Suggest: "Damn, what a noisy foreigner, hey!!"
+- [ ] b240: **81/14** - "you save my life" reads like a typo rather than an accent. Suggested: "Honoka, you are saving my life!!"
+- [ ] b240: **82/3** - 吉原顔負け: "it'd put Yoshiwara to shame" has more bite.
+- [ ] b240: **82/8** - Homura's line is clunky. Suggested: "How'm I s'posed to understand ya if ya talk in your own lingo?!"
+- [ ] b240: **82/18#cap** - The room has a canopy bed, so "Parlor" is odd. "Vlad's Mansion—Guestroom" fits exactly at 24 characters.
+- [ ] b240: **93/0** - Suggested: "Are you really keeping your eyes open?"
+- [ ] b240: **102/0** - "If I remember right" is too casual for Vlad. Suggested: "If I recall correctly".
+- [ ] b240: **102/5** - The sentence is tangled. Suggested: "We, you see, call her by a fond name, pure and undefiled as she is—"
+- [ ] b240: **102/7** - A statement ending in "?" reads oddly. Suggested: "Though perhaps that name means nothing to you?"
+- [ ] b240: **102/9** - Homura could be rougher here. Suggested: "...We only came 'cause we were told to."
+- [ ] b240: **102/11** - "So it was..." reads oddly. Suggested: "Heh. The Ryusengumi. Ah, yes..."
+- [ ] b240: **102/14** - 《食べ残し》 is marked in the JP, so mark it in EN too: "my 'leftovers'".
+- [ ] b240: **113/2** - 野郎 is rough, and "guy" is mild. Suggested: "that bearded bum".
+- [ ] b241: `123/8`: "to those who seek rest, it is good to give a bed." is clunky. Suggest: "and to those who seek rest, a bed."
+- [ ] b241: `123/17`, `123/24`: Chris speaks casually (オレ, ～さ), but these lines are stiff. Suggest: "Honoka's done nothing wrong—" and "...Got it."
+- [ ] b241: `123/32`: The ruby on あの男 reads クリス. Suggest naming him: "Chris is merely someone I picked up on a whim..."
+- [ ] b241: `124/32`: 滞りなくやっているかな means "is all going smoothly?" Suggest: "Is all going smoothly for everyone?"
+- [ ] b241: `124/39`: "Hunted by humans— was it." reads oddly. Suggest: "Hunted by humans—yes."
+- [ ] b241: `124/42`, `124/50`: "my count" sounds odd for 伯爵様. Suggest: "my lord Count" or "my lord".
+- [ ] b241: `124/46`: おお、そうであった is Vlad remembering, not confirming who she is. Suggest: "Ah, yes, so it was."
+- [ ] b241: `124/81`: Suggest: "I shall follow shortly. Now, hurry!!"
+- [ ] b241: `124/100`: 驕れ means "grow arrogant." "Be proud" is too mild for Vlad's contempt. Suggest: "Humans— wallow in your arrogance."
+- [ ] b242: 134/8: 鬼道衆《あなたがた》 drops the second-person address, and the emphasis dots on 利用 are lost. Suggest: "Even for you of the Kido Clan, who are *using* me..."
+- [ ] b242: 134/10: "What is with that man?" is flat for Kikyo. Suggest: "What's with that guy, anyway?"
+- [ ] b242: 134/13: the 反対《いや》 reading means "I won't have it". Suggest: "I won't have it, I tell you."
+- [ ] b242: 134/19: "I'm in my right mind." is stiff for Homura. Suggest: "My head's just fine."
+- [ ] b242: 144/4: Kikyo is flat. Suggest: "Hold your horses, I'm openin' it now."
+- [ ] b242: 144/11: smoother as "I know it's strange to ask this of people I just met..."
+- [ ] b242: 129/1, 131/1: いっておこうか could take Vlad's aristocratic register: "Allow me to say..."
+- [ ] b242: 133/0: "That is fine." → "That is as it should be."
+- [ ] b242: 154/10: "That man— Vlad— always had his eyes on Honoka..."
+- [ ] b242: 164/17: "Told ya, didn't I?"
+- [ ] b242: 164/16: "She just won't turn up, will she..."
+- [ ] b242: 164/31: "Y-yeah—"
+- [ ] b242: 164/38: put quotes around 《兄貴》: "your 'big brother'".
+- [ ] b242: 164/43: the emphasis dots could carry as "To-ku-ga-wa".
+- [ ] b242: 164/16#cap: 邸前 ("in front of the mansion") was dropped. Acceptable within the 24-char limit.
+- [ ] b242: 144/1 and 164/26: speaker labels 青年の声 and 異装の男 are still in Japanese.
+- [ ] b243: SC_S/231/168/0 - 何、勘違いしてんだい ("What, you've got the wrong idea") - "What are you getting the wrong idea for?" reads clumsily. - "Now don't go getting the wrong idea."
+- [ ] b243: SC_S/231/182/3 - 南蛮 - "southern barbarians" is the literal reading. Aimed at an American, "Western barbarians" reads better. Not in the glossary, so it may need a ruling. - "Built usin' the tricks of you Western barbarians—"
+- [ ] b243: SC_S/231/182/6 - ガンマンを…そんな大砲で追おう - "out in the wilderness with a cannon like that" reads as if the gunman had the cannon. - "Comin' at a gunslinger who made his name in the wilds—with a cannon like that?"
+- [ ] b243: SC_S/231/184/9 - ―――ヒッ！！ - "Eek!!" is too cartoonish for a gunman's gasp. - "—Hyk!!"
+- [ ] b243: SC_S/231/184/10 - 来るなあッ、クリス《モンスター》ッ - "you monster, Chris" is in an awkward order. - "Get back, Chris, you monster!!"
+- [ ] b243: SC_S/231/184/11 - The line is a sentence fragment. - "Heh... Imagine being called a monster by a dead man who crawled out of his grave."
+- [ ] b243: SC_S/231/184/13 - "hell" twice in one line. - "Tch, what the hell is this place? It's damp as a swamp."
+- [ ] b243: SC_S/231/184/20 - 一皮むけた ("came into your own") - "shed your skin" is the literal idiom, and the line loses Jeff's drawl. - "That business back there make a new man of ya?"
+- [ ] b243: SC_S/231/184/24 - The "!!—" order is odd. - "You ain't the only one who's changed—!!"
+- [ ] b243: SC_S/231/184/38 - 俺様のが上 - Homura's 俺様 swagger goes flat. - "but when it comes to battlefield experience, yours truly's got you beat!!"
+- [ ] b243: SC_S/231/190/0 - そんな顔して - "making that face" is stiff. - "What's with that face?"
+- [ ] b243: SC_S/231/195/6 - 昼も夜もねェ - "no day or night about it" is unclear. - "it's all prep for the war, day and night, no letup."
+- [ ] b243: SC_S/231/195/30-31 - 思い知った ("it really hit home") - "learned it the hard way" suggests Homura suffered, which the JP doesn't say. 195/30 ends a sentence, so 195/31 should start with a capital ("The anger..."). - "Yeah, it really hit home for me..." / "The anger of the people is somethin' a half-hearted shogunate army"
+- [ ] b243: SC_S/231/195/33 - 奇兵隊―――、か・・・ - "is it..." is a calque. - "The Kiheitai, driven by the people's anger... I see..."
+- [ ] b243: SC_S/231/196/1, 197/1, 198/1 - 徳川《ばくふ》め - め is an insult, not someone being addressed, and the Tokugawa aren't present. - "Serves those Tokugawa right!"
+- [ ] b243: SC_S/231/199/0 - 大手柄 - "a real big feat" is flat for Kazamatsuri. - "Yeah, that's one heck of a score!"
+- [ ] b244: **205/0**: "there is no word for such exploits but splendid" is awkward. Suggest "Truly, those exploits can only be called splendid."
+- [ ] b244: **205/9**: The rhetorical question has no "?". Suggest "…you are not one to accept it, are you, Homura?"
+- [ ] b244: **205/18**: Kikyo is sultry; "Understood, sir." is stiff. Suggest "As you wish."
+- [ ] b244: **205/19**: も ("you too") is dropped. Suggest "{pr17}, you as well. Agreed?"
+- [ ] b244: **210/0**: For そういわずに, "Do not say that." is literal. Suggest "Come now, do not be that way. Will you not help Homura and the others?"
+- [ ] b244: **201/1**: Kazamatsuri's ねえよ could be rougher. Suggest "Hmph... Those guys don't deserve one bit of pity!"
+- [ ] b244: **205/0–1**: Both lines are tagged as Ran'o. よくやってくれた / 骨を休めるといい sounds like the Master speaking, so check the speaker tag for 205/1.
+- [ ] b245: **1/0**: "Chri—," has a comma after the dash. Suggested: "Shit—!! You'll pay for this, Chri—"
+- [ ] b245: **1/3**: the "Because..." fragment reads oddly. Suggested: "After all, you sold your soul to a demon."
+- [ ] b245: **1/23**: てッ is Jeff stammering into てめェ, so "Wh...," misleads. Suggested: "Y-You..."
+- [ ] b245: **1/37**: 《氣弾》《R.I.P. shot》 is one name, and "my ki shot, my R.I.P. shot" says it twice. Suggested: "...my R.I.P. shot."
+- [ ] b245: **1/53**: "himself" and "'em" don't agree. Suggested: "anybody callin' themselves Tokugawa".
+- [ ] b245: **1/58**: 担いで means one man carrying him. "on our backs" is off. Suggested: "let's haul Chris here back to the mansion".
+- [ ] b245: **1/71**: "More important," should be "More importantly,".
+- [ ] b245: **1/80**: 地に落ちた is a calque. Suggested: "it seems my good name has sunk rather low."
+- [ ] b245: **1/87**: "How very dishonoring" is unnatural. Suggested: "How very insulting."
+- [ ] b245: **11/18**: Suggested: "La revedere—farewell, then."
+- [ ] b245: **12/0**: "Your smile is a very good smile" is a calque. Chris's foreign oddness is fine, but suggested: "...You have a fine smile, {pr29}."
+- [ ] b245: **14/1**: "even" reads as a reproach. Suggested: "And you did not come to this mansion to help me, either."
+- [ ] b245: **21/12**: Suggested: "Right. Shall we, then..."
+- [ ] b245: **22/0**: "out of nowhere" is awkward. Suggested: "My, my, we fell into quite a bit of work by chance, didn't we."
+- [ ] b245: **24/1**: Suggested: "I felt a kinship with that Chris."
+- [ ] b245: **Kikyo, 11/20 and 1/51**: her teasing, sultry tone is thin and reads close to neutral. Leave for the polish pass.
+- [ ] b246: `59/19, 59/24, 59/26, 60/0, 60/2, 60/4, 60/7, 70/1` - Heavy use of "yours truly" all through the sombre flashback. Keep it for the boasting lines (58/3, 60/15) and use "I"/"me" in the trauma lines.
+- [ ] b246: `58/10, 58/13, 59/0, 59/5, 59/26, 59/27, 70/1, 70/7` - "—," isn't standard English punctuation. Drop the comma: "But—", "This story—y'know."
+- [ ] b246: `32/18` - 戦場の心得を説かれる - "a lecture on the battlefield" sounds like the lecture took place on a battlefield. Suggest: "Heh, who'd have thought I'd get lectured on the art of war by you."
+- [ ] b246: `42/1-2` - 気にくわない / 気になる wordplay is lost. Suggest: "That Vlad rubs me the wrong way, / but this "futon" of his... now that I like. Hee hee..."
+- [ ] b246: `36/3` - しっかりやっておくれ - "Do it right." is too blunt for Kikyo's おくれ. Suggest: "Do it properly, now."
+- [ ] b246: `48/0` - てめェ is softened to "Hey". Suggest: "You punk, I'm askin' ya for real here!"
+- [ ] b246: `59/4` - 奴らを見ろ (an imperative) is lost. Suggest: "Look at 'em. Not one of 'em seemed caught off guard."
+- [ ] b246: `70/0` - あの方 is respectful, and "that man" sounds cold. Suggest: "That I'll die for him."
+- [ ] b246: `82/1` - "What's with Kikyo's legs, she's so damn fast!" reads awkwardly. Suggest: "Damn, Kikyo's fast on her feet!"
+- [ ] b246: `46/1` - 寝ちまってんのか - Suggest: "You asleep already?"
+- [ ] b246: `71/3` - "For yours truly, sendin'..." is stiff. Suggest: "If ya ask me, sendin' Kikyo..."
+- [ ] b247: SC_S/232/90/0 - 反省しなッ ("go think about what you did") - "Reflect on it!!" sounds stiff for Homura's rough voice - "This is your fault, ya know! Think about what ya did!!"
+- [ ] b247: SC_S/232/94/0, 94/3, 132/1, 132/3, 134/1 - ―――。 / ―――、 - the em dash plus "." or "," ("Ah, hey—.", "Back there—,") looks odd in English - drop the trailing punctuation: "Ah, hey—", "Back there—".
+- [ ] b247: SC_S/232/97/0 - Many thanks, 嬉しいよ - comma splice - "Many thanks. I am glad."
+- [ ] b247: SC_S/232/108/1 - 旅は道連れ、世は情け - the proverb is accurate but reads stiff - "'Travel needs a companion, and the world needs kindness,' yes?"
+- [ ] b247: SC_S/232/109/0 - 確か、こっちで良かったんだね - "This way was right, I believe?" is awkward - "This is the right way, I believe?"
+- [ ] b247: SC_S/232/120/12 - こういうヤツだがよろしく頼むよ - "treat him kindly" is a slightly odd fit - "he's like this, but bear with him."
+- [ ] b247: SC_S/232/131/3 - 俺たちと一緒に動けばいいだろう - "move with us" is a calque - "{pr19}, you can just come along with us."
+- [ ] b247: SC_S/232/132/11 - そ《・》れ《・》の何《・》か《・》 (emphasis dots) - the emphasis is lost - not worth a fix unless the font has italics.
+- [ ] b247: SC_S/232/132/12 - 自分と姿が似ていた、とか - "Because it looked like him, say, a reason like that." stumbles - "Say, because it looked like him—a reason like that."
+- [ ] b247: SC_S/232/132/13 - 《降りやすいもの》 - "easy-to-come-down-into thing" is clunky - "a 'thing that's easy to come down into.'"
+- [ ] b247: SC_S/232/132/16 - いや、それでいいんだよ (confirms Kazamatsuri's guess of "a person") - "No, that's right." reads like a contradiction - "No, you've got it right."
+- [ ] b247: SC_S/232/134/1 - あくまで…《器》 - "nothing more" adds a belittling tone that isn't in the JP; あくまで means "specifically" - "Specifically, a 'receptacle' for bringing down 'Tenkai'—"
+- [ ] b247: SC_S/232/144/7 - 人手が欲しかったところなんだ - "I was just wanting more hands" is awkward - "I was hoping for extra hands to ask around about it."
+- [ ] b247: SC_S/232/145/1 - 内藤新宿から南へずっと下 - with two "from"s it sounds like the area starts at Naito-Shinjuku - "Lately, way down south of here in Naito-Shinjuku,"
+- [ ] b247: SC_S/232/145/4 - 干からびた仏さん - "dried-out corpse" works, "shriveled-up corpse" is more natural (optional).
+- [ ] b248: `145/6`: "There's a fuss over around Hatchobori too" reads clumsily. Suggest "Even over Hatchobori way folks are in a stir, what with murders and all,"
+- [ ] b248: `147/1`, `147/15`, `148/1`, `161/1`, `173/5`, `173/7`, `165/1`, `170/0`: lines end in "—." or "—,", or have "—, " mid-line. Use a bare "—" (for example "Much obliged—").
+- [ ] b248: `147/8`: "passed out out west" stumbles. Suggest "out cold in the west today".
+- [ ] b248: `147/10`: から is "after all", not "too". Suggest "Folks said he was mighty strong, after all."
+- [ ] b248: `148/10`: dangling modifier. Suggest "Now that I hear it, he's got guts to spare."
+- [ ] b248: `148/14`: Chris says ホトケ and スズガモリ in katakana, a foreigner's pronunciation, which is lost. Optional; no change needed.
+- [ ] b248: `173/1`: "What an insane evil aura!!" is awkward. Suggest "This evil aura's insane!!"
+- [ ] b248: `173/14`: "behind the spiritings" is unnatural. Suggest "behind the people bein' spirited away...?" or "behind the disappearances...?"
+- [ ] b248: `173/12`: the speaker field is still Japanese (鈴ヶ森の大怨霊). The glossary gives "Great Vengeful Spirit"; confirm the name table covers it.
+- [ ] b248: `175/3`: も here means "even I", not "also". Suggest "Maybe I'm getting old myself, eh?" to keep the ねえ.
+- [ ] b248: `181/0`: "that makes me happy" is flat for Kikyo. Suggest "Hee hee, how sweet of you."
+- [ ] b249: **186/4, 186/11, 188/3, 191/0, 194/46 and others**: these end in "—." or "—,", copied from the JP ―――。/―――、 endings. Stacking the punctuation looks odd in English. Polish pass: drop the trailing "." or ",".
+- [ ] b249: **186/5**: かつて人間だった者の霊を降ろす. "who was once human being brought down" reads wrong at first ("human being"). Suggest: "Since what's being brought down is the spirit of someone who was once human,"
+- [ ] b249: **186/8–9**: 特別な資質. "a special nature" is stiff. Suggest "it takes special qualities." / "What those qualities are, even I don't know."
+- [ ] b249: **186/12**: 隙間. "that big a gap in their heart" is very literal. "that big an emptiness in their heart" reads better.
+- [ ] b249: **188/0**: 間口が広すぎる means the pool of candidates is still too wide. Suggest: "Even so, that alone still leaves the field far too wide."
+- [ ] b249: **188/9**: 文句はいえない means "we couldn't complain", not "no one to complain to". Suggest: "we'd have no one to blame but ourselves, but..."
+- [ ] b249: **194/8**: 相 here is a face read for fortune (physiognomy), and the old man is reading Kikyo. Suggest: "it's just that your face bears such an interesting reading."
+- [ ] b249: **194/14–15**: the word order is inverted ("to the Kamo shrine priest… he went to train"). Also, Heian names keep "no", as the glossary's "Abe no Seimei" does. Suggest 14: "The young man was ambitious, so he set off to train under the Kamo shrine priest of Yamashiro," and 15: "Kamo no Yasunori, or so they say."
+- [ ] b249: **194/20–21**: same inversion. Suggest: "The young man studied under him, and in a mere year mastered secrets meant to take ten," / "he made its deepest secrets his own, it is said."
+- [ ] b249: **194/30**: ここで means "at this point in the tale", but "here" reads as a place. Suggest: "Now, if at this point the fox had shown him a hidden stash of gold coins,"
+- [ ] b249: **194/40, 199/0**: Kikyo's ごめんよ…/よしとくれ come out flat. Suggest "Sorry, but we're in a bit of a hurry, you see." and "Quit teasing, would you? I'm not in the mood right now."
+- [ ] b249: **205/17**: 今日はまた何か変 means she's odd in a *different* way today. Suggest: "Yeah... but don't you think she's off in some new way today?"
+- [ ] b249: **205/19**: 心あらず is "her mind elsewhere", and "absent" is ambiguous. Suggest: "hasn't she seemed like her mind was somewhere else?"
+- [ ] b249: **207/10**: the clause dangles. Suggest: "with bodies nobody can identify turning up all over."
+- [ ] b250: SC_S/232/224/0 - こいつは穏やかじゃないねえ (teasing mock jealousy: "now that I can't take calmly") - "unsettling" sounds sincere, so the tease falls flat. - "Oh, is that so? My, that's not very reassuring."
+- [ ] b250: SC_S/232/234/17 - 誘《・》わ《・》れ《・》た《・》 (emphasis dots) - the stress is lost. - "Looks like we've been... *lured* here." Without italics: "Looks like we've been lured here—on purpose."
+- [ ] b250: SC_S/232/234/25 - ここは通させてもらうよ (defiant "we're getting through, like it or not") - she speaks for the party and the line is flat. - "We'll be passing through, all the same."
+- [ ] b250: SC_S/232/234/0, 234/24, 221/8, 233/2 - "...," and "—," at the end of a line are awkward punctuation. - Drop the comma: "I thought she came this way...", "But listen...", "As for the latest rumors—".
+- [ ] b250: SC_S/232/225/2 - 騒がしい江戸 - "this noisy Edo" is a calque. - "That girl's so lively because she lives in bustling Edo, I suppose."
+- [ ] b250: SC_S/232/209/0 - これあげるわ - "I'll give you this" is a bit stiff for Kyoka. - "Oh right, {pr32}, this is for you."
+- [ ] b250: SC_S/232/216/0 - う～ん、そうなの。 - "is that so." is a statement but reads like a question. - "Hmm, I see."
+- [ ] b251: SC_S/233/18/1–18/2: 霊に誘われ…とり憑かれてしまう体質の者を／ここに放ってはおけん…同感だ. The English has a dangling subject: "someone easily lured…, I agree we can't just leave her here." Suggest 18/1 "Besides, someone so easily lured and possessed by spirits—" and 18/2 "I agree we can't just leave her out here."
+- [ ] b251: SC_S/233/23/3–23/4: The same dangling construction: "someone so easily possessed by spirits, you're not the kind to abandon her…". Suggest 23/3 "Besides, you're not the kind to abandon someone so easily possessed by spirits" and 23/4 "in a place like this, are you?"
+- [ ] b251: SC_S/233/27/13: 不埒な話をしていたのを…知らぬと思うか. "talking such outrageous things" is ungrammatical, and the line closes a question with "!!". Suggest "and saying such outrageous things!?"
+- [ ] b251: SC_S/233/14/6: ―――！？ is rendered "——!?" with a double dash. Every other line uses a single em dash. Suggest "—!?"
+- [ ] b251: SC_S/233/17/0: Kikyo's これは奇遇だねえ comes out neutral, and her ～ねえ drawl is lost. Suggest "Well, now, what a coincidence. And Chris is with you, too."
+- [ ] b251: SC_S/233/27/32: Kikyo's "fellows" is stiff. The style reference gives her "you fellas". Suggest "Yes—sorry, but be a dear and haul these fellas off somewhere suitable."
+- [ ] b251: SC_S/233/16/6: Kikyo's あんたたち is "You lot—!!", which sounds British. Suggest "You fellas—!!"
+- [ ] b251: SC_S/233/12/0: いけない、こんな事してる場合じゃないよ is "No, this is no time for this." The "No" reads oddly. Suggest "Oh, what am I doing? This is no time for this."
+- [ ] b251: SC_S/233/20/1: 桧神こそ means "Hinokami is the very one". "of all people" adds an irony that isn't in the JP. Suggest "Hinokami is the very one with the nature the Kido Clan seeks—"
+- [ ] b251: SC_S/233/27/21: すわッ is an alarmed interjection. "Ha!!" reads as a scoff. Suggest "Wha—!!"
+- [ ] b251: SC_S/233/29/5: The line is a comma splice. Suggest "I am glad I fought alongside you. I felt it from my heart..."
+- [ ] b251: SC_S/233/27/29, 27/34, 27/37: The speaker header still shows the JP 鬼道衆下忍. The glossary has it as "Kido Clan Lesser Ninja", so check that the speaker-name table covers it (this is outside the batch's text).
+- [ ] b252: SC_S/233/42/8 - 絶対に負けたくない奴もいる = "and a guy I absolutely don't want to lose to" - "a guy I'll never lose to" turns his wish into a boast. Suggested EN: "There's somebody I want to be recognized by, and a guy I refuse to lose to."
+- [ ] b252: SC_S/233/42/10 - お前にもいつかわかるさ。それもまたひとつの―――幸せなんだって事がな = "Someday you'll understand that this, too, is a kind of happiness." - "That that, too," stumbles when read aloud. Suggested EN: "You'll understand someday. That even that is its own kind of—happiness."
+- [ ] b253: **241/24/23#cap:** 鬼哭村屋敷 is rendered "Kikoku Manor", but the glossary has "Kikoku Village". The full form "Kikoku Village Manor—7 p.m." is 27, over the 24 budget, so the short form can stay. Just keep it consistent with other captions for this place.
+- [ ] b253: **241/6/0, 241/11/1:** 米粒ひとつ分ずつ is the saying that the days grow shorter by one grain of rice each day. As written, "it moves along" is vague. Suggested for 11/1: "Well, they say the days shorten by a grain of rice at a time."
+- [ ] b253: **241/0/12:** Kazamatsuri's swagger is a bit neutral here, though 24/34 and 24/37 carry it well. Suggested: "Well, just leave it to us an' go do it up big, with a bang!"
+- [ ] b253: **241/29/0, 241/31/0:** Kikyo's 馬鹿だねえ is aimed at the protagonist. "Silly thing" reads oddly for an adult man. Suggested: "Silly man." or "Oh, you fool."
+- [ ] b253: **241/14/31:** "oni come out on this mountain" is stiff. Suggested: "Run if you like, but there are oni on this mountain."
+- [ ] b253: **241/24/38:** 肝っ玉の小さい奴 could keep Kudo's teasing better as "Hmph, what a little chicken."
+- [ ] b254: `44/31`: "Whatever you say with your mouth" is a calque. Suggest "No matter what anyone says, to protect what matters, you need it. Strength."
+- [ ] b254: `44/32`: "At least you must live on." is stiff. Suggest "At least you have to survive."
+- [ ] b254: `44/40`: "I have received your resolve." is a calque. Suggest "Very well. I accept your resolve."
+- [ ] b254: `44/41`: "There is no mistake in your decision?" is unnatural. Suggest "You're certain of your decision?"
+- [ ] b254: `66/5`: "What if I died" doesn't fit the scolding. Suggest "What if you'd killed me, ya damn monk?!"
+- [ ] b254: `67/2`: Clunky. Suggest "Your mother gave you that so you'd keep it, didn't she?"
+- [ ] b254: `67/3`–`67/4`: The split sentence is awkward. Suggest "A thing like that—even if you grow into a first-rate courtesan," / "is something you keep close your whole life."
+- [ ] b254: `66/8`: Kikyo's line could be more sultry. Suggest "Good grief... What a handful that boy is."
+- [ ] b255: 92/2 - 何だ・・・。〜かい = she relaxes: "oh, it's only you" - the "?" turns relief into a question. - "Oh... It's only you, {pr18}."
+- [ ] b255: 92/3, 93/0, 107/1 - ふふふ -> "Hee hee" is Aoi's giggle. Kikyo is sultry. - "Heh heh." / "Mm-hm-hm."
+- [ ] b255: 100/0 - 焦らす = to tease, hold out on someone - "Always teasing me like that. You're a wicked man, you know."
+- [ ] b255: 111/1 - ふう is a sigh here, not relief - "...Hmm. I see."
+- [ ] b255: 116/12 - 子供 covers both of them - "Ah. Those kids, Mataichiro and Omasa or whatever?"
+- [ ] b255: 127/17 - the emphasis dots make this a gloating taunt with a rising ェ？ - "Been lookin' all over for ya, y'know?"
+- [ ] b255: 127/33-34 - "a pain in the neck like ... or any of that crap no more" is clumsy, and 33 looks long for 36x2. - 33 "Means we don't gotta bother with stuff like 'take her alive'" / 34 "or any of that pain-in-the-neck crap no more."
+- [ ] b255: 127/38 - こんな女 refers to Omasa, a child, and "Stupid fool" is redundant - "Stupid kid. If you'd left this girl alone, you could've lived a long life."
+- [ ] b255: 129/4 - "a scent left that came down this road" reads awkwardly - "Hmm... Their scent's definitely still on this road, though."
+- [ ] b255: 129/13 - あたしたちも行くよ = "let's go too" (after Kudo) - "{pr18}, let's go after him!"
+- [ ] b255: 129/24 - しっかりおし, said to a dying boy - "Hey, now, hang in there!!"
+- [ ] b256: SC_S/241/139/20 - 叶わぬ願いだったが、せめて、あの世で結ばれるのだな ("it was a wish that could never come true, but at least you'll be united in the next world") - "at least be joined" reads like a garbled order and loses the "you" - "Yours was a wish never to be granted, but at least you may be united in the next world."
+- [ ] b256: SC_S/241/139/22 - 聞かないでおこう - Kudo speaks in a cold, archaic register, and the contraction softens it - "I shall not ask who you are."
+- [ ] b256: SC_S/241/139/12 - 餓鬼というな―――ってよ - the line quotes his earlier warning back at the ronin, and the dash beat is dropped - "I told ya, didn't I? \"Don't call me a brat\"—"
+- [ ] b256: SC_S/241/139/14 - この雑魚浪人がッ！！ - the bare noun phrase reads flat as an insult - "Hah! You small-fry ronin!!"
+- [ ] b256: SC_S/241/139/4 - おいッ - the ッ is a barked "Hey", so the full stop undersells it - "Hey! What's with this little runt?"
+- [ ] b256: SC_S/241/139/7 - うおッ！！ - he says this as he gets kicked, so "Whoa" sounds like surprise rather than pain - "Gwah!!"
+- [ ] b257: SC_S/242/0/6 - 可哀相な事をしちまったねえ "what a pitiful thing" - "something cruel, somehow" is stiff and suggests guilt; Kikyo's sultry ねえ is lost - "Poor things. Seems we've done 'em a sorry turn, haven't we?"
+- [ ] b257: SC_S/242/0/7 - "these two's luck ran out" is clunky - "Maybe their luck ran out the moment they strayed into these mountains."
+- [ ] b257: SC_S/242/0/17 - 限らない - "There's no telling these two want" reads awkwardly - "Stop. Who's to say these two even want to come back from the dead?"
+- [ ] b257: SC_S/242/0/18 - 何だい？…いいだすんだい？ - flat; Kikyo's ～だい lost - "What's this? Where's that coming from, all of a sudden?"
+- [ ] b257: SC_S/242/11/1 - 講談でも有名 - "even with the storytellers" is odd - "a famous tale—the storytellers tell it all the time."
+- [ ] b257: SC_S/242/12/1 - 下屋敷 - "lower residence" is a calque - "secondary residence"
+- [ ] b257: SC_S/242/14/21 - 生きておったのか - "You're alive?!" is more natural than "You were alive?!"
+- [ ] b257: SC_S/242/14/40 - 行き止まりだといっただろ？ - Kazamatsuri said "dead end", not Kudo, so "I told you" is the wrong subject - "We told you it was a dead end, didn't we?"
+- [ ] b257: SC_S/242/14/7, 14/33 - Kuramae's old-man ～のう / ～ぬか / でない come out neutral; acceptable, but could be a touch stiffer ("Hmm, merciless as ever, aren't you...").
+- [ ] b257: SC_S/242/24/6 - 覚悟おし - "Get ready!!" is weak - "Brace yourselves!!"
+- [ ] b257: SC_S/242/35/4 - なッ、何をだよッ - "Wh-Know what?" stumbles - "Wh-What's that supposed to mean?!"
+- [ ] b257: SC_S/242/44/0 - 黙りか - "silence, is it?!" is stiff - "Damn it— nothing to say?!"
+- [ ] b258: **99/6**: あんたたち鬼道衆の頭目 — "the leader of you Kido Clan" reads ungrammatical. Suggest: "\"That person\"? You mean the leader of your Kido Clan lot?"
+- [ ] b258: **99/3**: あ《・》の《・》人 has emphasis dots, and the plain "that person" loses them. Katsuno quotes it back in 99/6. Suggest: "If we don't, everything \"that person\" has done will have been a lie."
+- [ ] b258: **112/0**: この《力》 is the bracketed Power term, but the EN has a lowercase "power" with no marking. Elsewhere it's mixed: SC_S/102 has "\"Power\"" and SC_S/121 has "\"power.\"". Decide one style in the polish pass. Suggest: "If you'll walk the right path, I'll lend you this \"Power\" of mine."
+- [ ] b258: **112/1**: あたしはッ！！ is cut off mid-sentence, and "...I!!" reads oddly. Suggest: "...I—!!"
+- [ ] b258: **90/0**: 真面目に答えなッ is a rough imperative. Suggest: "Answer me straight!!"
+- [ ] b258: **47/3**: 確実に → "surely" is a bit stiff. Suggest: "The young lord, me, you... we've all begun to change. No doubt about it."
+- [ ] b258: **58/0**: "funniest" isn't in the JP, but it fits the laugh. Optional.
+- [ ] b259: **Speaker labels**: two labels are still Japanese, while "Boy's Voice" and "Young Man's Voice" are in English. Check the name table:
+- [ ] b259: 端正な顔立ちの少年 (22/58 onward) should be something like "Fine-Featured Boy".
+- [ ] b259: お政の声 (1/5) should be "Omasa's Voice".
+- [ ] b259: **1/10**: あんたたち means both of them, so "the ones who killed you two" (1/15 already uses "you two").
+- [ ] b259: **12/12**: 返してよォ is drawn out. "Send me baaack..." carries the sob.
+- [ ] b259: **22/17**: あァ、そうだよ is casual. "Yeah, it's me."
+- [ ] b259: **22/37**: "shows up when he can't" is awkward. Suggest "Mataichiro shows up when she wasn't s'posed to see him again, and then—" (check width).
+- [ ] b259: **22/54**: うき世 here is 憂き世 ("world of sorrow"), not 浮世. Suggest "this world of sorrow" in place of "floating world".
+- [ ] b259: **25/0**: "Here is one who knows his manners." reads stiffly. Suggest "Ah, here is one who knows his manners."
+- [ ] b259: **32/11**: "it makes me easier for you to fight" is clunky. Suggest "The Ryusengumi— a name like that makes me easier for you to fight, does it not?"
+- [ ] b259: **32/21**: the boy otherwise avoids contractions, so "There is no need to make such a face."
+- [ ] b259: **2/1**: the ruby そのおんな means Kudo says "that woman". "how's that woman?" would be more faithful; "Katsuno" is acceptable.
+- [ ] b260: SC_S/243/32/39 - 桔梗は・・・、私の娘です - he pauses after the topic (桔梗は), not before "my daughter". Moving the ellipsis to after "Kikyo" keeps the beat where the JP puts it. Suggested: "Kikyo... is my daughter—"
+- [ ] b260: SC_S/243/32/34 - the ね at the end of そう呼ばれていた時もありましたね is a mild, musing ending that "Yes" doesn't quite carry. Optional: "An onmyoji... Yes, I suppose there was a time I was called that."
+- [ ] b261: SC_S/251/1/5 - 私と那智山の雌狐の間にできた子供 - "the child born between me and a vixen" is stiff - "Kikyo is the child I had with a vixen of Mount Nachi, after all."
+- [ ] b261: SC_S/251/1/13, 1/15 - 《反魂》 - glossary (Kido Book row) gives lowercase "resurrection"; the capitalised term in quotes is fine as a named art, but keep it the same across scenes - no change unless other scenes use lowercase.
+- [ ] b261: SC_S/251/1/15 - 外法です - "is a Gehou" treats Gehou as a countable noun - "...is a Gehou art once attempted..."
+- [ ] b261: SC_S/251/4/9 - 息を殺して - "hiding my breath" is not idiomatic - "Every day holding my breath in the snowy mountains, hugging my knees and shivering."
+- [ ] b261: SC_S/251/4/51 - じゃあな - "Farewell." is too stiff for a boy's casual goodbye - "Don't let any humans catch you, all right? See you."
+- [ ] b261: SC_S/251/4/64 - 天戒様が望む夢の力になりたい - "be a strength for that man's dream" stumbles - "So I want to lend my strength to the dream that man— that Tenkai-sama— is chasing."
+- [ ] b261: SC_S/251/9/0, 10/0, 12/0 - 所詮、自分の身が一番かわいい - "they" has no antecedent inside a choice branch - "...in the end, people cherish themselves most."
+- [ ] b261: SC_S/251/14/31 - 晴明とやら - the dismissive とやら is lost - "You heard him, 'Seimei.' We can't hand Kikyo over."
+- [ ] b261: SC_S/251/14/32 - 常世 - "eternal world" is a little opaque - "I'll have to ask you to quietly return to the world beyond."
+- [ ] b261: SC_S/251/19/0 - 怒りに任せて―――ですか？ - "Driven by anger— is it?" is awkward - "Acting on anger— is that it?"
+- [ ] b261: SC_S/251/20/1 - 悲しみなどは不要 - "sorrow is unneeded" is stilted - "there is no need for sorrow."
+- [ ] b261: SC_S/251/21/0-2 - ほう、頼もしい言葉 / 良いのですがね - the sarcasm is soft and "that would be well" is stiff - "My, how reassuring." / "...that would be well indeed." could be "I do hope so."
+- [ ] b261: SC_S/251/24/13 - 後は、任せたぜ - Kazamatsuri's rough ぜ goes neutral - "Well, I'm outta here. Rest is all yours!"
+- [ ] b262: SC_S/251/30/0 - 想い出すがいい。どうやって、闘ってきたかをな。 = "Remember how we have fought (to get here)." - Splitting it into "Remember. How we have fought until now." leaves the second half as a sentence fragment, and it reads stiffly. - "Remember how we fought our way here."
+- [ ] b262: SC_S/251/29/0 - そうでなけば…立っている事もなかっただろう - Kudo speaks in an archaic-stiff register (～ぬ, ～がいい). The contraction "wouldn't" softens it a little next to his other lines. Kudo has no row in the style reference yet, so this is only a note. - "Otherwise, we would not be standing here now."
+- [ ] b262: SC_S/251/25/0 - 愛といえるかもしれぬな - The meaning is right. A more measured phrasing would match his ～ぬ register better. - "Ha ha ha! Perhaps what binds us could even be called love."
+- [ ] b262: Style reference - there is no row for Kudo, the leader of the Kido Clan (archaic ～ぬ, ～がいい, はははッ) or for Kazamatsuri (rough ～ぜ, ～なッ). Add both so later batches keep these voices consistent.
+- [ ] b263: `0/24`: あたし。 → "...I." reads like a typo. Suggest "...I just..."
+- [ ] b263: `0/16`: あ・・・ああ → "Ah... right."
+- [ ] b263: `22/10`: 甦った means "came back to life", and "returned" is vague. Suggest "Did I not say? I came back to life to see you."
+- [ ] b263: `22/16`: "answered my expectations" → "lived up to my expectations splendidly."
+- [ ] b263: `27/1`: the emphasis dots on 彼女 are a hint, and plain "about her." loses the stress. Suggest "about *her*, at least." in whatever emphasis style the project uses.
+- [ ] b263: `31/1`: "It seems I have been disliked." is awkward. Suggest "It seems I have earned your dislike."
+- [ ] b263: `32/2`: the ruby 鬼道衆《あなたたち》 means "you, the Kido Clan", and that "you" is dropped. Suggest "…to make you of the Kido Clan fight those called the Ryusengumi."
+- [ ] b263: `33/2`, `34/2`: "lead your battles toward good" → "guide your battles to a good end."
+- [ ] b263: `35/18`: それじゃあな is casual, and "Farewell" is too formal for Kudo. Suggest "So long, Kikyo—"
+- [ ] b263: `37/12`: 誰にだい → "By who?", which fits Kikyo's casual voice better.
+- [ ] b263: `37/10`: Kikyo's ねえ is flat here. Suggest "Quite something, making it all the way here when you can't even see."
+- [ ] b264: SC_S/252/38/11 - 等々力《ここ》: the ruby reads "here", so she means Todoroki, this very spot - "on Todoroki" loses the "here" - suggest "I'm going to lay that Eight Gates of Concealment spell on this place, Todoroki."
+- [ ] b264: SC_S/252/38/12 - ちょいと、どいといで: a casual, teasing "out of the way, you" - reads a bit flat for Kikyo's sultry voice - suggest "Be dears and step aside a bit—"
+- [ ] b264: SC_S/252/40/2 - 待つだけさね: Kikyo's さね ending - fine, but her style row asks for teasing warmth - suggest "There, that'll do... Now all that's left is to wait for our prey to bite, hm?"
+- [ ] b264: SC_S/252/40/8 - 我らだけでも: "even if it's only us" - "even if only ourselves" reads awkwardly - suggest "Hmm... It cannot be helped. We shall press on, even if it is just us."
+- [ ] b264: SC_S/252/40/14 - よォ。: a cocky drawn-out greeting - "Hey." is a little flat - suggest "Yo."
+- [ ] b264: SC_S/252/40/15 - 何だ、貴様はッ: a rude, rattled "what the hell are you" - "What are you?!" is a bit mild - suggest "Wh-What the devil are you?!"
+- [ ] b265: 253/1/4 - 万歳ィィィィ: a drawn-out dying cry - the stretch is lost - "Long live the Tokugawa shogunaaate—"
+- [ ] b265: 253/1/7 - 暑苦しい means stifling or over-intense, not "overbearing" - "Tch, why're shogunate guys always so damn stuffy and intense?"
+- [ ] b265: 253/1/9 - 懐 is the fold of a kimono, not a coat - "Lemme see what's tucked in your kimono. You got somethin' good on ya, right?"
+- [ ] b265: 253/22/9 - 例の…龍閃組とかいう連中 - stiff - "That bunch... the so-called Ryusengumi."
+- [ ] b265: 253/27/2 - "the name called "Tokugawa."" is clunky - "We strike down the name "Tokugawa.""
+- [ ] b265: 253/32/5 - "the feelings of you who were made to suffer by the Tokugawa" reads like a calque - "So that all you suffered at the Tokugawa's hands won't be for nothing,"
+- [ ] b265: 253/42/2 - "wish for is for you to" is clumsy - "All we in Kikoku Village wish is to see you smiling, Tenkai-sama."
+- [ ] b265: 253/42/3 - 俺に？ ("me, smiling?") - "For me?" shifts the meaning slightly - "Me?"
+- [ ] b265: 253/42/5 - The fragment is awkward - "To see you smiling at everyone, enjoying your days, Tenkai-sama."
+- [ ] b265: 253/42/8 - The colloquial 喜びゃしませんよ came out flat - "Nobody'd be glad of that, I tell you."
+- [ ] b265: 253/42/9 - そうだよね？ is Kikyo dropping into casual speech with the player - "Right, {pr18}?"
+- [ ] b265: 253/52/13 - "this Edo" - "I don't think that means destroying Edo."
+- [ ] b265: 253/52/35 - "insect user" is a calque of 蟲使い - "You're a bug charmer, aren't you?" (fix it in the glossary if it comes back)
+- [ ] b265: 253/57/3 - "—Really, it is." is weak - "—Truly, I mean it."
+- [ ] b265: 253/62/0 - 返答次第では、死んでもらう: flat - "Woman— what are you? Answer wrong, and you die."
+- [ ] b265: Em dash spacing ("welcome— truly", "True— there") doesn't match the approved "Place—Time" style with no spaces. Leave it for the polish pass.
+- [ ] b266: SC_S/261/0/9 - 江戸《まち》 - "this Edo" sounds odd - "I came to this city of Edo..."
+- [ ] b266: SC_S/261/3/8 - Kazamatsuri's っすか/っすよ come out a little neutral - "Ain't she just some nutjob? Worry about every one of those and you'll never be done."
+- [ ] b266: SC_S/261/3/20 - そうだね。そうした方がいいね - flat for Kikyo's teasing voice - "Yes, let's do that. And you're coming too, boy, you hear?"
+- [ ] b266: SC_S/261/3/21 - おッ、俺もかよッ - the "Wh-Me" stutter is odd - "M-Me too?!"
+- [ ] b266: SC_S/261/4/1 - 調子のいい野郎だぜ - too mild for 野郎だぜ - "...Tch, smooth-talkin' bastard."
+- [ ] b266: SC_S/261/24/12-13 - いっただろう？間もなく闇が…って - the split "That soon, darkness will..." is ungrammatical - "Didn't I tell you?" / "That darkness would soon cover this world..."
+- [ ] b266: SC_S/261/25/1 - 頭の中、湧いちまってる - "You all right, you?" is awkward - "You all right there? Looks like your brain's gone rotten."
+- [ ] b266: SC_S/261/39/1 - "change them to" - "turn them" reads better - "I'd love to turn them the color of dark despair."
+- [ ] b266: SC_S/261/44/10 - 亡者たちよ - "you dead" is stiff - "Now, you restless dead. Devour them."
+- [ ] b267: **12/1** – 蟲毒: "insect poison" is flat. Better: "my kodoku curse".
+- [ ] b267: **12/2** – 生憎 as "unfortunately" is a calque. Better: "Heh, sorry to disappoint, but it is you who will die. Prepare yourself."
+- [ ] b267: **12/8** – は――― to his master. Better: "Yes, my lord—".
+- [ ] b267: **12/25** – "this Edo" is awkward. Better: "it became easy to disturb the dragon veins running beneath Edo."
+- [ ] b267: **22/1** – あれ means the Gehou they applied, not the book. Better: "That thing you worked on a whim, never grasping the Kido Book's true power—".
+- [ ] b267: **22/5** – "The Kido" alone reads oddly. Better: "The Kido art Himiko left behind...".
+- [ ] b267: **34/1** – Kikyo's ～のさ is flattened. Add ", you know."
+- [ ] b267: **48/24** – Better: "Hmph. And did any of you ever notice?"
+- [ ] b267: **49/8** – Stutter style. Better: "Th-this is the Koshu Road!!"
+- [ ] b267: **49/14** – ニンゲンヨ speaks to the whole group. Better: "Die, Humans—".
+- [ ] b267: **50/7** – Better: "For that, one thing was needed: the power to destroy this rotten age—".
+- [ ] b267: **50/27** – The emphasis dots on 誰もが are lost. Consider "EVERYONE".
+- [ ] b267: **60/18** – 懐: "inside my robes" fits better than "coat".
+- [ ] b267: **60/25** – 小僧 is contemptuous. Better: "that brat {pm}".
+- [ ] b267: **60/37** – Better: "Ugh... Uwaah!!"
+- [ ] b268: SC_S/263/3/42: JP 柳生とかいってたな means "(they) were calling you Yagyu". "ya said" makes it sound like Yagyu gave his own name, but Kozunu was the one who named him. Suggest: "I heard everything. Name's Yagyu, was it?"
+- [ ] b268: SC_S/263/3/3: JP 観念するがいい means "accept your fate". "Resign yourself quietly" is stiff. Suggest: "Munetaka Yagyu. You have lost. Accept your fate."
+- [ ] b268: SC_S/263/3/33: JP お前も死ね is archaic menace. "You die too—" is flat for this voice. Suggest: "It is useless... You too shall die—"
+- [ ] b268: SC_S/263/3/52: JP 元に戻してもらうぜ…てめェを斃してな means "you'll restore her, by me beating you". Suggest: "You're gonna change her back, Yagyu. Right after I beat you down."
+- [ ] b268: SC_S/263/14/2: JP おなじ人間 means "the same, just human". "the same humans" is awkward. Suggest: "we're all just human, the same—"
+- [ ] b268: SC_S/263/23/0: JP 時代を憂える means "to lament or worry for the times". "grief" is slightly off. Suggest: "...our concern for these times should be no different."
+- [ ] b268: SC_S/263/53/3: JP 黒蝿翁か is a recognition question. Suggest: "Kokujo-o, is it?"
+- [ ] b268: SC_S/263/53/40: Kozunu speaks formally, but "We'll" is a contraction. Suggest: "We need only defeat Yagyu, once we seek out this Mount Konron where he is said to dwell."
+- [ ] b269: **271/11/1**: The JP 昼だというのに means "even though it's daytime", not "at noon". Suggested: "Since that hour, dark days have gone on, even by day."
+- [ ] b269: **271/11/25**: The JP 憂えていた心 is "his concern for the times", not grief. Suggested: "Perhaps his worry for the times was no different from ours."
+- [ ] b269: **271/11/15**: The JP 彼奴《きゃつ》 is archaic and scornful, and "he" loses that. Suggested: "Munetaka Yagyu— that wretch must know all of it."
+- [ ] b269: **271/11/27/0**: The JP お前が来てくれれば、心強い. "It will be reassuring" sounds stiff. Suggested: "With you along, I feel far stronger."
+- [ ] b269: **271/11/71**: The JP 起こしたって起きなかったのはお前だろ. Suggested: "What are you talking about? I tried. You're the one who wouldn't get up."
+- [ ] b269: **271/11/73**: The JP 龍閃組の事いえない means "we can't poke fun at the Ryusengumi" (Kazamatsuri is just as scatterbrained as they are). Suggested: "Good grief, we're hardly ones to laugh at the Ryusengumi."
+- [ ] b269: **271/11/57**: The emphasis dots on こ・ん・な are lost. Suggested: "Are you lot always like *this*?" (or put the stress some other way).
+- [ ] b269: **271/45/0**: Kyogo's voice comes out flat. Suggested: "Aw, don't be so cold. Ain't we pals?"
+- [ ] b269: **271/50/0**: The sentence ends before the name, which reads awkwardly. Suggested: "Won't you come with me, {pr18}?"
+- [ ] b269: **271/53/0**: The space is on the wrong side of the dash. Suggested: "Hee hee, thanks— {pr18}."
+- [ ] b270: **58/0** (構やしないよ): Kikyo sounds flat. Suggested EN: "Well, if you don't want to go, it's no skin off my nose."
+- [ ] b270: **63/7** (あたしとあんたたち): "you and I" drops the plural. Suggested EN: "you guys and me really must be fated, huh?"
+- [ ] b270: **73/5** (早速なのだけれど): "Then, right away—" reads abruptly. Suggested EN: "Then, if I may ask right away—"
+- [ ] b270: **75/6**: The sentence is a fragment and too long. Suggested EN: "Yep! Near Meguro Fudo—a kid in a fix because folks took him for a monkey trainer."
+- [ ] b270: **75/18 vs 75/20**: "That orb" and "those orbs" are inconsistent. Pick one ("those orbs" in both).
+- [ ] b270: **81/4**: The tag question doesn't fit the sentence. Suggested EN: "ended up joining forces to take down Yagyu... right...?"
+- [ ] b270: **88/11**: "stuff like that too!" is clunky. Suggested EN: "we want you to tell us everything you know about it, Ryu-kun!"
+- [ ] b270: **89/8** (あ、あれを見て): The あ is an interjection, not a stutter. Suggested EN: "Ah, look at that, Kosuzu-chan."
+- [ ] b270: **89/16** (駄目だろッ): Suggested EN: "Tanki, you know better than that!"
+- [ ] b270: **89/33** (あるわ): "You do gain." is stiff. Suggested EN: "You would."
+- [ ] b271: `90/0` - こんなに暗いってのに: "Huh, even this dark," reads awkwardly. → "Huh, dark as it is,"
+- [ ] b271: `99/0` - 大丈夫かって？: "Am I sure?" is loose. → "You askin' if it'll be okay?"
+- [ ] b271: `101/8` - 剣一筋の俺: the EN sentence is clunky. → "What about me, a guy who lives for the sword, leaves room for suspicion?"
+- [ ] b271: `112/10-11` - 剣《コイツ》 means "this sword of mine". In 112/11, "a sword can't cut" turns it into any sword. → "That there ain't nothin' it can't cut." 112/10 could also read better: "But I trust it that much."
+- [ ] b271: `113/9, 113/13, 113/22` - Miroku's row in the style reference says no contractions, but these lines use "I've" and "I'm". → "I have made", "I am not short", "Once I have finished... I shall tell you."
+- [ ] b271: `113/37` - "How's this Koro-whatever got anything to do with" is ungrammatical even for Kyogo's slang. → "What's this Koro-whatever got to do with the Konron we asked about?"
+- [ ] b271: `113/55` - ・・・・・・？ is 6 dots, which elsewhere in this batch is two ellipses ("......?"). The EN has 9 dots. → "......?"
+- [ ] b271: `112/24` - Kikyo's 馬鹿だねッ: "Idiot," is flatter than her teasing voice. → "Silly boy, being early isn't all that matters!"
+- [ ] b272: **113/60**: the subject reads oddly ("it can't put 'em"). Suggested: "then tryin' to see if they can't put it to good use themselves..."
+- [ ] b272: **113/65**: Miroku's row says no contractions. Suggested: "But— I am a mere craftsman. That much is beyond me."
+- [ ] b272: **113/74**: 《見立て》 rendered as "likening" is obscure. This is the key idea (one place standing in for another, as Edo for Kyo). Suggested: "Feng shui— True, if we use its 'mitate,' one land standing for another,"
+- [ ] b272: **127/2-3**: "a back that hardly suits Asukayama in winter walking along" stumbles. Suggested: 2 "I thought I saw a familiar figure walking—" / 3 "one that, what's more, hardly suits Asukayama in winter."
+- [ ] b272: **127/34**: 今日はいったいどうしてしまったのか. "What on earth has gotten into today..." is ungrammatical. Suggested: "What on earth is going on today..."
+- [ ] b272: **129/2**: the emphasis dots on や・ら・れ・た are lost. The style reference handles this pattern as "Of. Course. Not!!". Suggested: "Ngh... We've. Been. Had!!"
+- [ ] b272: **129/9**: the emphasis dot on 奴 is lost. Suggested: "Whose doing could this be but HIS?!"
+- [ ] b272: **129/3**: the final ッ is dropped. Suggested: "Look at this, {pr17}!"
+- [ ] b272: **120/3**: Kozunu is a lord, so drop the contraction. Suggested: "We cannot cut corners."
+- [ ] b273: **130/4** - Kikyo's うふふ is "Hee hee...", which is Aoi's laugh. Kikyo is sultry. Use "Heh heh..." or "Mm-hm...".
+- [ ] b273: **130/5** - Clunky: "In Edo, overflowing with people, here we are glad to find a crowd." Better: "Here we are in Edo, packed with people, and we're tickled to find a crowd."
+- [ ] b273: **132/6-7** - "the ones your shrine is said to protect—" dangles with nothing to refer to. Better: "At least, those ki channels of Edo your shrine is said to protect— / we've stopped disturbing them."
+- [ ] b273: **133/0** - よろしく・・・な is shy, not reluctant, so "I guess" adds hesitation the JP doesn't have. Better: "Ah, sure. Likewise... yeah."
+- [ ] b273: **Katsuno overall** - Her rough あたい / ねェ / さ voice mostly reads neutral, e.g. 132/9 "Hearing that much is enough to put my mind at ease." Better: "That's all I needed to hear to rest easy." Also "you lot ain't enemies anymore, huh."
+- [ ] b273: **143/0** - "Hey there, miss, passin' by!" is awkward. Better: "Hey there, miss! Yeah, you passin' by!"
+- [ ] b273: **143/4** - "Kyo" for 京 may confuse readers. Use "Kyoto".
+- [ ] b273: **147/0** - "That's kinda fake." Better: "You're bein' kinda phony."
+- [ ] b273: **152/0** - "ya can't decide it's that from this alone" reads clumsily. Better: "Sure, this alone ain't enough to say for certain."
+- [ ] b273: **154/4** - "more or less" sits awkwardly at the end. Better: "that bastard Yagyu ain't in Japan or Qing, near as I can tell."
+- [ ] b273: **155/0** - ぼちぼち means "so-so", not "getting somewhere". Better: "Well, for our part, it's been so-so—"
+- [ ] b273: **155/14#cap** - 御門 is dropped. "Hitotsubashi Gate—8 p.m." is exactly 24 characters and fits.
+- [ ] b274: 155/23 - 元々、話す内容は決まってる - "is already decided" is a calque - "I already know what I'm going to say."
+- [ ] b274: 157/5 - 九桐殿の姿が見えないが - a statement written as a question - "Hm—? Where is Kudo-dono?"
+- [ ] b274: 157/17-18 - 柳生と黒蝿翁以外に…できるはずもない - the split reads redundant - 17 "Nobody but Yagyu and Kokujo-o" / 18 "could ever lay a finger on Kudo!!"
+- [ ] b274: 157/24 - 話は今しておいた方がいい - stiff - "I think we'd better talk now."
+- [ ] b274: 157/26 - 九桐を見捨てよう - "this Kudo" was added and reads oddly - "I'm not saying we abandon Kudo."
+- [ ] b274: 157/28 - みくびった事になる - clunky - "that would really be selling Kudo short."
+- [ ] b274: 157/32 - なおさら…話さなければ遅い - convoluted - "then I have to tell you about Konron now, or it'll be too late."
+- [ ] b274: 158/21 - 推測で話せる事じゃない - "I can't tell you what he's plotting on guesswork alone."
+- [ ] b274: 158/30 and 158/39 - the 《・》 emphasis dots are lost. Acceptable, since the font has no italics.
+- [ ] b274: 158/37 - "this Japan too" is awkward - "here in Japan too..."
+- [ ] b274: 161/18 - "right?!!" vs 157/22 "right?!": pick one.
+- [ ] b274: 162/1 - Kikyo's ありがとうよ is casual - "Thanks, Ryu."
+- [ ] b274: 164/2 - すぐにでも九桐を the cut-off object stumbles in EN - "then we can get Kudo back right away—"
+- [ ] b274: 164/17 - Kozunu's lordly 案内していただこうか - "Then I'll ask you to lead the way."
+- [ ] b275: `165/19`: お褒めいただいて光栄だね is Kyogo being sarcastic, and the EN is too stiff. Suggested: "Why, I'm flattered."
+- [ ] b275: `165/15`: 無理なのさ、そいつァ loses Kyogo's rough voice. Suggested: "Ain't gonna happen, that."
+- [ ] b275: `164/71`: 抜刀るのか means "can you even draw?" Suggested: "can you even draw your blade?"
+- [ ] b275: `164/69`: 二歩と動かぬ means "I won't move even two steps." Suggested: "I shall not move so much as two steps from here."
+- [ ] b275: `165/73`: "stealing a march" sounds odd from a ghost. Suggested: "Going on ahead... is unforgivable..."
+- [ ] b275: `165/76`: The EN flattens Musashi's contempt (うぬ、亡者め…出て来おったか). Suggested: "Hmph. So you dead have crawled out, drawn by my ki..."
+- [ ] b275: `165/34`: The EN still says "she's". It can stay, since ってんだ reads as Kyogo explaining to the others. Switch it to "you're" only if line 30/31 should keep him talking to Musashi.
+- [ ] b276: SC_S/271/165/90 - JP: 「この武蔵が奥義、止める自信あらば、ヌシにくれてやるとしようか」 - "it" comes before the thing it refers to. くれてやる means both "hand it over" and "let you have it" as a blow, and Kyogo answers to the "hand it over" sense. "give you" keeps only one of the two. - "This Musashi's secret art—if you are confident you can stop it, I shall let you have it."
+- [ ] b276: SC_S/271/165/96-97 - The line switches from "ya" to "you" across the two rows. The joke (thanking him while cutting him down) still works. - 97: "and I'm cuttin' ya down!! You and Yagyu both!!"
+- [ ] b276: SC_S/271/165/88 - 「なかなか見上げた魂を持ち合わせておるな」 - Reads a little flat for Musashi's archaic おる register. - "You possess a rather admirable soul."
+- [ ] b277: **0/1**: 吹っかける奴があるか is a rebuke ("who in their right mind does that?"). "Who else would" sounds like grudging praise. Suggested: "What kind of fool picks such a flashy fight with Musashi?"
+- [ ] b277: **0/2**: "Watching it froze my spine." is awkward. Suggested: "Just watching sent chills down my spine."
+- [ ] b277: **0/13**: "Not right away, I can't!" is stilted. Suggested: "Whoa, whoa! Not right now, I'm in no shape for it!"
+- [ ] b277: **0/34**: "that was so!" is awkward. Suggested: "Even with all of my Kido, that is how it went!"
+- [ ] b277: **11/1**: 柳生《や　つ》 has a contemptuous ruby ("that guy"), and plain "Yagyu" loses it. Suggested: "is what that man Yagyu called— the true power of Kido."
+- [ ] b277: **11/10**: "Able to call back..." opens with a modifier whose subject only arrives in 11/12. It works in-game, but "He can call back..." would read more smoothly. Optional.
+- [ ] b278: `0/14` - ッだァろォッ: the shouted end of "(I told you) didn't I!" - "Dammiiit!!" swaps in a curse. - "I told ya, didn't I!!"
+- [ ] b278: `0/23` - 幕府も鬼ではない is an idiom meaning "they aren't heartless" - "not made of oni" reads oddly literal. - "Don't worry. The shogunate is not without mercy."
+- [ ] b278: `0/38` - わざわざ (he went out of his way to name it) is lost. - "...that he went outta his way to bring up 'Konron'..."
+- [ ] b278: `0/58` - それが分からなければな = "if only we knew that / that's what we can't tell" - "Unless we know that..." trails off as a broken sentence. - "That's what we don't know."
+- [ ] b278: `0/67` - The shop owner turns Kikyo's 八方塞がり ("boxed in") back on them. "My shop's boxed in" reads as if the building is hemmed in. - "Um. I'm boxed in here myself, y'know."
+- [ ] b278: `0/77` - 何だ、このジジィ - "What's with this old geezer—!?"
+- [ ] b278: `1/11` - The old man's じゃ register goes flat. - "Tossed that big lug, I did, and the wall he slammed into gave way."
+- [ ] b278: `1/24` - ひっひっひ is an old man's cackle; "Hee hee hee" sounds girlish. - "Heh heh heh."
+- [ ] b278: `1/38` - 馬鹿め、なァにが…じゃ - "Fool. 'Before we knew it,' my foot."
+- [ ] b278: `4/2` - "what kind of suspicious he is" is awkward. - "We must find out just what sort of suspicious he is."
+- [ ] b279: **12/35**: 宗祟の剣と何も変わらん. The JP compares their swords with Munetaka's sword, not the people themselves. Suggested EN: "Then they're no different from Munetaka's sword, the man you call your enemy."
+- [ ] b279: **22/0 and 22/1**: The grammar slips: "Won't lend an ear… and just lets your…". Suggested EN: "You won't hear out an old codger, / and just let your "killing sword" do the talkin'— is that it?!"
+- [ ] b279: **28/37**: "and the fist fighter, your fists!" mixes third person with "your". Suggested EN: "Not just swords. You, ask your bow— and the fist fighter, his fists!"
+- [ ] b279: **28/5**: "the third son of us brothers" is clunky. Suggested EN: "Munetaka Yagyu is the youngest of us three brothers." Or "the third of us brothers."
+- [ ] b279: **12/10**: "Forgive me, when you are being so considerate," reads stiffly. Suggested EN: "Forgive me, when you've been so kind,"
+- [ ] b279: **7/5**: "after that" repeats. Suggested EN: "Save that anger for afterward, won't you?"
+- [ ] b279: **18/1**: 大層な気概じゃのゥッ is old-man のゥ, and "What spirit!" flattens it. Suggested EN: "Mighty fine spirit ya got there!"
+- [ ] b279: **16/0**: 物騒なこった is gruff, and "how dangerous" is flat. Suggested EN: "Hmph, what a violent bunch."
+- [ ] b279: **12/39**: "are you gonna do it?" is vague. Suggested EN: "Then you're gonna fight, are ya?"
+- [ ] b279: **23/0**: "take away the freedom of those nimble limbs" is wordy. Suggested EN: "We'll just make sure those nimble limbs can't move!"
+- [ ] b279: **23/17**: Could be punchier. Suggested EN: "No do-overs, ya hear?"
+- [ ] b279: **8/2**: Optionally keep the tiger image: "Can't catch the tiger's cub without entering its den."
+- [ ] b280: **28/33/1**: 斬らば斬れッ means "If you'll cut, then cut!", a dare and not a doubt. Suggest: "Then cut me down!! And Munetaka too while you're at it!!"
+- [ ] b280: **28/34/1**: the JP has just 宗祟, but the EN uses the full name "Munetaka Yagyu". "Munetaka" alone is enough.
+- [ ] b280: **28/37/2 and 38/1**: the dash in "you'll— be cut down" falls in an awkward place. Suggest: "As you are now, you— you'll be cut down by me right here."
+- [ ] b280: **28/39/4**: 面白いのでいっちまおうかァ is Jubei toying with the idea. Suggest: "but it'd be fun, so maybe I'll just spill it."
+- [ ] b280: **28/39/22**: the trailing "say," repeats and reads clumsily. Suggest: "sayin' you'll stop cuttin' just 'cause I won't fight back"
+- [ ] b280: **28/39/42**: 首を傾げる is an idiom. Suggest: "Heh heh, puzzled, are ya?"
+- [ ] b280: **28/39/55**: "one kinda that divine ki" is awkward. Suggest: "it's one form of that divine ki, right?"
+- [ ] b280: **28/39/65**: the "which is divine ki" clause is clunky. Suggest: "...the life-giving sword, true divine ki, will never rot."
+- [ ] b280: **Jubei's voice** across the batch: 儂, じゃ and わい come through as a folksy "ya" and "ain't". That keeps the roughness but gives him no old-man colour. Leave it for the polish pass, and add a Jubei row to the style reference.
+- [ ] b281: 0/4 – Kyogo, stiff → "Usin' the sword to give people life..."
+- [ ] b281: 0/7 – "mustn't" too formal for Kyogo → "We can't fight just to take down Yagyu..."
+- [ ] b281: 0/19 – "let's head home too already" → "Hey, we should head home already, too."
+- [ ] b281: 0/23 – Kikyo is flat → "My, you just don't get it, do you?"
+- [ ] b281: 0/39 – Kikyo → "Oh, hush, you."
+- [ ] b281: 0/45 – "For that," is awkward → "For a man of leisure, you seem to have the Ryusengumi's deep trust."
+- [ ] b281: 0/57 – 事件《ネタ》 is a scoop → "the story you're chasin' right now"
+- [ ] b281: 2/2 – "For this Edo" → "For Edo's sake— and yours, too!"
+- [ ] b281: 11/0 – "you" twice → "Since you're so generous with your help, this is for you!"
+- [ ] b281: 13/19 – Enku → "I see... Mind how you go, now."
+- [ ] b281: 13/23 and 13/24 – fragment → "Ah, that's just it." / "It concerns these very black clouds—..."
+- [ ] b281: 18/0 – 感じ悪ィな → "What's with that attitude?!"
+- [ ] b281: 19/0 – "What's with that creepy face?"
+- [ ] b281: 23/6 – "starts things" → "sets things in motion"
+- [ ] b282: SC_S/282/23/8 - 人の踏み入った事のない樹海が広がっていると聞く (they say an untrodden sea of trees spreads around it) - "spreads out there" at the end is clunky - "They say an untrodden sea of trees spreads around it..."
+- [ ] b282: SC_S/282/23/11 - 方法がない訳ではない (it's not that there's no way) - stiff double negative for an old monk - "Still, it is not without a way."
+- [ ] b282: SC_S/282/23/31 - 龍泉寺《ここ》を当然の選択として選んだ (she chose *here* as the natural choice) - "chose... as the natural choice" says choose twice, and the reading ここ ("here") is lost - "Rather, you could say choosing this place was only natural for her..."
+- [ ] b282: SC_S/282/23/33-34 - 氣を視る (perceive ki) - "Yuri, you see, can see ki." repeats "see" - 33: "Yuri, you see, can perceive ki." / 34: "Perceive ki... you say?"
+- [ ] b282: SC_S/282/23/38 - 大地を覆う自然 (the natural world covering the earth) - "the nature covering the earth" reads oddly - "The stars in the heavens and the forests and fields of the earth are congealed ki."
+- [ ] b282: SC_S/282/23/48 - 江戸の未来《あす》 (Edo's tomorrow) - the reading's sense could carry - "...who will build Edo's tomorrow,"
+- [ ] b282: SC_S/282/23/54 - 覚えておったかのう (do you recall?) - "Did you remember" is the wrong tense - "Do you recall my words, {pr48}—?"
+- [ ] b282: SC_S/282/28/0-1 - 集いし者は皆…引き寄せられて集まった者たちじゃ (all gathered here were drawn beneath your star) - "is one drawn together" is awkward - 28/1: "were drawn here beneath the star that is you."
+- [ ] b282: SC_S/282/33/12 - 日を縮める (cut the number of days the journey takes) - "shorten the days" is ambiguous - "If there is a road that can cut short the days of travel, defying the very course of sun and moon,"
+- [ ] b282: SC_S/282/33/17 - Kikyo ふふ、そうだね - flat for her sultry voice - "Heh heh, I'd say so."
+- [ ] b282: SC_S/282/33/20 - 分かろう、この意味が？ (surely you grasp it?) - "Surely you see what that means?"
+- [ ] b282: SC_S/282/33/25 - みんなも爺さんも、顔色が悪ィぜ - comma chain is clunky - "Heh, so what? You all look pale, old man included."
+- [ ] b283: 0/12 - 風祭クンに―――！？ - "To you" reads oddly - "Leave it to you, Kazamatsuri-kun—!? Y-You're awfully confident, aren't you?!"
+- [ ] b283: 0/17 - 独活 - "udo" means nothing to most English readers. Gloss it once: "It's udo—mountain asparagus! An udo seedling."
+- [ ] b283: 2/17 - まァ、そういうな…一刻後に - "until two hours from now" is stiff - "Now, now, don't be like that. Well then— see you in two hours."
+- [ ] b283: 2/11 - 一度村へ - "once" is awkward - "So we of the Kido Clan stop by the village first?"
+- [ ] b283: 19/8 - うるさいだけ - "would just be noisy" stumbles - "Even if I asked, someone like me would just be a loudmouth tagging along."
+- [ ] b283: 19/11 - あたしだって - "with you too" is ambiguous - "But— I want to go. I want to go with you, too—me!"
+- [ ] b283: 29/1 - 六番目くらいに嫌い - "being worried about is about the sixth thing I hate most" muddles the joke - "being worried over is about number six on my list of things I hate most in the world!"
+- [ ] b283: 38/0 - たまらんな。人の迷惑顧みず - "Insufferable. No thought for the trouble you cause others, eh?"
+- [ ] b283: 30/6-7 - Inugami's voice is curt and uses few contractions: "Well, well. I wondered who it was. It is you..." / "Normally I would turn you away..."
+- [ ] b284: **50/6**: 江戸《ここ》 means "here". Suggested: "Your place to rest is here, in Edo..."
+- [ ] b284: **51/13–14**: "flickering between going out and not" and "sways with all its might" are clumsy. Suggested: "wavers on the edge of going out—" / "on that brink, it still struggles on."
+- [ ] b284: **57/0**: "despair alone" can read as "despairing by yourself". Suggested: "This is no time to dwell only on despair."
+- [ ] b284: **66/1**: やめておくがいい is advice before the act. "Stop that" implies the player is already doing it. Suggested: "I would advise against it, {pr48}."
+- [ ] b284: **82/11**: "That that motion" stumbles. Suggested: "That this motion— the circle—"
+- [ ] b284: **82/14**: Awkward. Suggested: "That is why a hakkei built on this circular motion becomes a secret art."
+- [ ] b284: **82/15**: Suggested: "Let your ki ride the circular motion…"
+- [ ] b284: **82/18**: Drop the comma: I call it "Enku Blast."
+- [ ] b284: **93/1**: "is two things" → "comes down to two things."
+- [ ] b284: **93/2**: The ruby きゃつ is contemptuous. Suggested: "Thwart the ambitions of Yagyu and his ilk."
+- [ ] b284: **42/0**: Suggested: "Hmph. Getting rather familiar, aren't you."
+- [ ] b284: **51/19, 56/0**: 分かるか here means "do you know". Suggested: "Do you know—?" and "I see, you do not know..."
+- [ ] b284: **Enku overall**: he uses a lot of contractions ("let's see", "I'll", "you'd"). Polish pass: reduce them and lean on わい/のう.
+- [ ] b285: `95/16`, `106/2` - うふふ is rendered "Hee hee", which is Aoi's laugh. Orin is wry and worldly, so use "Heh heh."
+- [ ] b285: `95/17` - 飛んで火にいる虫 is the stock idiom. "bug flying into the flame" reads awkwardly. Use "How's it feel, being likened to a moth to the flame?"
+- [ ] b285: `96/0` - 満更でもなさそうだ: "one bit" overstates it. Use "You don't seem to mind it much."
+- [ ] b285: `106/0` - 待っておくれな: "Wait." loses her soft register. Use "Hold on, now."
+- [ ] b285: `106/1`, `168/1`, `168/2` - the emphasis dots (今《・》度《・》, 何《・》か《・》) are lost. Add quotes: "Until 'next time.'" and "'Something' happened again..."
+- [ ] b285: `107/0` - 爽やか here means a clean break with no clinging, and "refreshing" reads oddly. Use "My, aren't you the clean-cut sort, {pr50}."
+- [ ] b285: `116/5` - the speaker column shows raw 真由の声 while the other voice tags show English. Check the tag maps to "Mayu's Voice" (it is in the glossary).
+- [ ] b285: `137/1` - "ya'll" reads like a misspelled "y'all". Use "Go to Bentendo and you're bound to catch him."
+- [ ] b285: `137/5` - the かしら is flattened. Use "Oh, is that a customer? Coming~!"
+- [ ] b285: `137/7` - 休ませてくれ means time off work, not rest. Use "He asked for some time off..."
+- [ ] b285: `157/3` - "If you're a man" is a calque of 男なら. Use "Be a man and go nail it! I'm rooting for you!!"
+- [ ] b285: `158/7` - awkward. Use "Dreadful weather, but are you keeping well?"
+- [ ] b285: `168/5` - 真打 means "the real one". Use "We've finally sniffed out which Yoshiwara brothel is the gamblers' real den!"
+- [ ] b286: **179/0#cap**: 龍泉寺裏手 means the back of the temple, and 裏手 is dropped. "Behind Ryusenji—1 p.m." fits in 22 chars but conflicts with the binding term, so the controller should decide.
+- [ ] b286: **178/4**: "Right now, it's the Yoshiwara." reads awkwardly. Suggest "Right now, we've got the Yoshiwara to deal with."
+- [ ] b286: **178/15**: The reading on 捕物《しごと》 is "job", and the glossary says the EN follows the reading. Suggest "the job in front of us comes first."
+- [ ] b286: **178/3**: Yosuke's "Boss" device is missing. Suggest "Is that for real, Boss?! Why on earth—"
+- [ ] b286: **186/0**: The reading on 柳生《て　き》 is "enemy". Suggest "Your enemy Yagyu will laugh at you."
+- [ ] b286: **179/20**: 各々…かじっているなら assumes each of them has dabbled. Suggest "each of you, having dabbled in feng shui, should understand."
+- [ ] b286: **179/30**: 《道》 is emphasised. Suggest "this 'path'".
+- [ ] b286: **190/2**: "purify this Edo" should be "purify Edo".
+- [ ] b286: **192/8**: Suggest "Oh, by all means."
+- [ ] b286: **192/9**: Suggest "Oof, there we go..."
+- [ ] b286: **192/10**: Suggest "'Shall we go'...? Wait..."
+- [ ] b286: **192/11**: Suggest "Isn't it obvious?"
+- [ ] b286: **193/9**: 素直ではない here means contrary rather than dishonest. Suggest "Contrary as ever, eh?"
+- [ ] b286: **193/12**: Suggest "Things have certainly gotten big..."
+- [ ] b286: **193/20–21**: "I heard…is said" is redundant. Drop "is said".
+- [ ] b286: **193/25**: Suggest "…should it fall into Yagyu's hands—"
+- [ ] b286: **193/27**: Suggest "we press on, step by step!"
+- [ ] b287: **207/3**: 術中にはまった reads oddly as "fallen into someone's art". Suggested: "fallen under someone's spell."
+- [ ] b287: **205/0**: Kikyo's voice goes flat here. Suggested: "Sure, that'd weigh on anyone's mind. But hold on a spell, now."
+- [ ] b287: **222/6**: The trailing "—." is odd punctuation, and Kyogo is too formal. Suggested: "Pipe down... I'm— still sleepin'—"
+- [ ] b287: **222/61**: "serviiiants" looks like a typo. Suggested: "One of the toooop servaaants of the great Munetaka Yaaagyu!"
+- [ ] b287: **222/70 and 222/72**: お手本 means "example", and "model" is awkward. Suggested: "...to set an example for ya!" and "...the Honnoji Incident's our example?"
+- [ ] b287: **222/66**: "Next up's your turn" says the same thing twice. Suggested: "Next, it's yer turrrn!"
+- [ ] b287: **222/67**: "the great me's— Jugon" is clunky. Suggested: "What brought ya here was— the great me's own Jugon!!" (acceptable as is).
+- [ ] b287: **222/76**: The emphasis dots are lost. Suggested: "to. En. Ter. Tain. Meee."
+- [ ] b287: **222/79**: "this time's enemy" is clunky. Suggested: "S-So that's who we're up against..."
+- [ ] b287: **218/0**: Suggested: "You think only we wouldn't vanish—?" and **218/1** "Hmph, hardly likely."
+- [ ] b288: SC_S/291/235/3 - 出てくるな = "don't come out" (she is pushing down the dark self that just spoke through her) - "Get out!!" points the other way - "Stay down!! You're— not me!!"
+- [ ] b288: SC_S/291/222/88 - いくらなんでも = "that's going too far" - "even for you" is added - "Th-That's goin' a bit far, ain't it?"
+- [ ] b288: SC_S/291/222/115 - the ruby on 百鬼《やろう》 reads "that bastard" - EN drops the insult - "S-Stop it, you two. This is that Nakiri bastard's—"
+- [ ] b288: SC_S/291/227/3 - とかいって = "or so I say" - "Says me," reads oddly - "—Or so I say,"
+- [ ] b288: SC_S/291/233/2 - ふざけやがって = "quit messin' with us" - "You bastard..." is generic - "Q— Quit screwin' with us..."
+- [ ] b288: SC_S/291/247/16-17 - each kana of 柳生様の気にかけてらした野郎 carries emphasis dots and the line ends on an exclamation (思わなんだァァッ) - EN loses both - "...the guy *Yagyu-sama* had his eye on / would really be all that!!" (italics or caps if the font allows)
+- [ ] b288: SC_S/291/222/86 - ends with ッ, an angry jab - flat period - "This useless, sleepyhead swordsman!"
+- [ ] b289: `252/18`, `268/29`: "serviiiants" reads as a typo; "servaaants" is better. "topnotch" should be "top-notch".
+- [ ] b289: `252/20`: "The assassin after Musashi and Jubei" could read as an assassin hunting them. Suggested: "So you're the next assassin after Musashi and Jubei, huh..."
+- [ ] b289: `252/26`: 呪禁ン》よォッ is drawn out, so "Juuugon!!" fits.
+- [ ] b289: `252/28`: 本領発揮 means showing real ability, not hidden nature. Suggested: "So now you're showing what you can really do, huh."
+- [ ] b289: `258/0`: "Ooh, how scary." is more mocking.
+- [ ] b289: `263/19`: ぬかした carries "you had the nerve". Suggested: "Nakiri!! You had the nerve to say 'absolutely,' didn't you!"
+- [ ] b289: `263/32`: せぬぞ is formal. Suggested: "We will not yield to the likes of you!!"
+- [ ] b289: `263/34`: "yer" here vs. "your" everywhere else in Nakiri's lines. Pick one.
+- [ ] b289: `268/2`: Suggested: "Heh, you're safe, as expected. That leaves this one, then."
+- [ ] b289: `268/4`: Suggested: "How long are you gonna lie there out cold, you big lug?! This is no time for that!"
+- [ ] b290: `268/35` だがァ、次ァ、テメエらの番よォ: the drawl is lost. Suggested EN: "Kekukukuku... But nexxt, it's your turn, yaaa."
+- [ ] b290: `268/38`: the "—," punctuation is awkward. Suggested EN: "Jugon—you say?"
+- [ ] b290: `268/56` どうしちまいやがったんだ: "heck" is soft for Kyogo. Suggested EN: "...What the hell happened here?"
+- [ ] b290: `268/61` な、百鬼ッ: Suggested EN: "Wh-What, Nakiri?!"
+- [ ] b290: `268/81` 幻聴: "just in your ears" is awkward. Suggested EN: "Real, or just in your head?!"
+- [ ] b290: `268/89`: the 呪禁/禁呪 reversal pun is lost. Acceptable as is; an option is a note in the glossary.
+- [ ] b290: `270/1` 苦しゅうない: mock-lordly phrase. Suggested EN: "Be at ease, be at ease—"
+- [ ] b290: `271/1` 見かけによらず: "for all your looks" is unclear. Suggested EN: "ya know when to quit, more'n ya look it."
+- [ ] b290: `278/2` 大嫌《でえきれ》ェ: the slurred pronunciation is flattened. Suggested EN: "The great me can't staaand folks like that!!"
+- [ ] b291: 292/3/7, 5/46, 5/70: "!?" goes against the ?! map. 5/46 ホントだろうねッ！？ → "You'd better mean it!!"
+- [ ] b291: 292/5/70: Kagero's はァ―――！？ is a disbelieving "Huh?", but "Hah" reads as a laugh. → "Huh—?!"
+- [ ] b291: 292/2/3: バサラダンセン is split oddly as "basaradan sen-". → "basaradansen-"
+- [ ] b291: 292/2/12, 3/12: "This mantra iiiis!!" is clumsy. → "Th-This mantraaaa!!"
+- [ ] b291: 292/2/26: Yukei's ほほう → "Oho..." reads better than "Ho ho...".
+- [ ] b291: 292/5/11: the irony that a 禁 user is himself 禁じて縛られ is blurred. → "A Jugon master of all people, forbidden and bound himself— now that's a laugh, Nakiri."
+- [ ] b291: 292/5/16: なら、教えてやろうじゃないか comes out flat for Kikyo. → "Then let me teach you, shall I?"
+- [ ] b291: 292/5/30: "nature...," has stray punctuation. → "Forbidding a nature...? What does that mean?"
+- [ ] b291: 292/5/45: "nooo" doesn't read as a whine. → "I-I won't ever do it agaaain."
+- [ ] b291: 292/5/74–75: Kagero's rage (ボケがァァ, 泥を塗りやがって) is a little tame. → "You stupid moron!!" / "Dragging Munetaka-sama's name through the mud, damn you!"
+- [ ] b291: 292/5/84: the JP おお has no stutter. → "Ohh, I owe ya one!!"
+- [ ] b291: 292/5/108: げェるゥ is a garbled "Kagero". → "G-Geh-rooo?!"
+- [ ] b292: SC_S/292/7/13, 7/25, 7/30, 7/36 - lines ending ―――。 - glossary punctuation map says a trailing ――― becomes "—", but these end in "—.". Fix: "Maybe so—" / "I was thinking I had to apologize too—" / "Ehehe—" / "Hahahahaha—".
+- [ ] b292: SC_S/292/7/12 - 大した曲者 means "quite the sly, slippery one", with some grudging respect in it - "nasty piece of work" is harsher than the JP. Fix: "In that sense, he sure was one slippery bastard."
+- [ ] b292: SC_S/292/7/19 - 俺だって、…本心じゃねェやッ - "Me too, I didn't…" repeats 7/18 awkwardly. Fix: "I didn't mean any of that crap either!"
+- [ ] b292: SC_S/292/7/38 - 何があったのやらな - "back there" is added. Fix: "Wonder what happened with them..."
+- [ ] b293: `SC_S/301/1/0` - やっぱり{pr04}とは気が合うよね (said to the player) - "Me and {pr04}" talks about the player in third person, and the やっぱり is dropped - "Ehehe. I knew it, {pr04}. You and me really click."
+- [ ] b293: `SC_S/301/20/42` - おっと、くくく (she dodges Yukei's exorcism) - "Oops" reads like a mistake rather than a smug dodge - "Whoa there, heh heh heh..."
+- [ ] b293: `SC_S/301/20/53` - ～友人の背中に―――ね。 - "see?" is a weak way to carry the menacing ね - "...on your friend's back— you hear?"
+- [ ] b293: `SC_S/301/20/8` - 妬みの視線っていった感じかね - Kikyo comes out a bit flat; her row calls for sultry and worldly - "This is... yes. The gaze of envy, I'd say."
+- [ ] b293: `SC_S/301/20/69` - 上着を少し脱がしてやるんだ - "Loosen" is softer than 脱がす (take off) - "Get Misato's outer robe off a little."
+- [ ] b294: 20/134 - あ《・》の《・》方 (dotted for stress, honorific "that person" = Tenkai) - the stress and respect are lost. - "This mark is— the same as *his*... that one's?" or "the same as that honored one's?"
+- [ ] b294: 20/189 - 特に何をする訳ではない - "I shall do nothing in particular." reads stiff and odd. - "I only wish to look in on her. I intend nothing more."
+- [ ] b294: 20/200 - 心配なのはわかるがね - a dangling "but." at the end of a sentence. - "Right— I know you're worried, mind you."
+- [ ] b294: 20/93 - 診てやってくれ = examine/treat her medically. "look after" is weak. - "I want you to examine her."
+- [ ] b294: 32/13 - 大丈夫か―――お前に任せたぞ？ - the question mark is gone, so the line runs on. - "Can I count on you? I leave her to you."
+- [ ] b294: 30/5 - はいッ、ここに (a retainer answering her lord) - "Yes, I'm here." is flat. - "Yes, my lord. Here."
+- [ ] b294: 32/1 - 俺も残るんですか - "I'm staying too— Master?" is clumsy. - "I have to stay too— Master?"
+- [ ] b294: 30/7 - 小鈴《あのむすめ》 - the "that girl" sense from the reading is dropped (glossary line 28). - "Let me see— that girl Kosuzu, {pr17}, Okitsugu—"
+- [ ] b294: 20/168 - ・・・良くないねえ - Kikyo's drawn-out ねえ is flattened. - "...Not good, I'm afraid."
+- [ ] b295: 32/16 - おかしいぞ？ - "You seem strange" is stilted. - "—You're not yourself."
+- [ ] b295: 32/22 - あたしらも美里の所へ戻ろう - "too" is ambiguous (it could mean Misato as well). - "Well, let's head back to Misato ourselves."
+- [ ] b295: 32/28 - 看護さ - "We stay here" is flat. - "We're staying here to nurse her."
+- [ ] b295: 32/34 - だいじょうぶ - In reply to "can you do it?", "I'll be fine" shifts the meaning. - "It's okay. I've got this."
+- [ ] b295: 32/38 - アザ - this means birthmark or bruise, and "mark" is vague for a plot clue. - "A birthmark of the same shape—"
+- [ ] b295: 32/39 - そんな事があるんだろうか - stiff. - "Coincidence—? Can that really be?"
+- [ ] b295: 32/57-58 - こんな目に―――／藍をこんな目にあわせずにすんだのに - 57 "you wouldn't be—" then 58 "I wouldn't have put you through this" is a mismatched restart. - 57 "this wouldn't have—" / 58 "you wouldn't have had to go through this, Aoi..."
+- [ ] b295: 42/73 - まったく・・・ガキどものままごとにもこまったモンだ - clunky. - "Honestly... brats playing house. What a pain."
+- [ ] b295: 42/96 - 俺も感服したぞ - "even me" adds condescension the JP doesn't have. - "Okitsugu especially, I am truly impressed by your resolve."
+- [ ] b296: **0/3**: そんな事がある―――もんかッ is a defiant denial. "No way— could that happen." reads flat. Try "Like that— could ever happen!"
+- [ ] b296: **0/35**: 口惜しい. "H-how galling—" is stiff for a dying scream. Try "D-damn you all—".
+- [ ] b296: **0/39**: the rough やがった is lost. Try "H-her whole damn body rotted and fell apart."
+- [ ] b296: **0/43**: "Telling us that—" is a fragment that doesn't land. Try "Easy for her to say, but—".
+- [ ] b296: **0/50**: 隣国 means "neighbouring country", which answers Kazamatsuri's "next door". "Across the sea" is an addition. Try "Our neighbour Qing might have it."
+- [ ] b296: **10/5–10/8**: the dot emphasis on ドコか, ここ and 誰か is lost. Consider caps or another emphasis device if the font allows.
+- [ ] b296: **10/72**: "Waaaah!" reads as crying, and ありがと is casual. Try "Yaaay! Thanks!!"
+- [ ] b296: **10/14**: Kyogo's line is a bit plain. Try "Y-yeah, I heard it too!!"
+- [ ] b297: `SC_S/302/31/19` - 柳生―――宗崇 (pause between family and given name) - "Munetaka—Yagyu" puts the dash in the wrong place in Western order and reads oddly - "That man's name is Yagyu—Munetaka Yagyu."
+- [ ] b297: `SC_S/302/35/15` - same as above - "Yagyu—Munetaka Yagyu."
+- [ ] b297: `SC_S/302/31/22` - ―――俺よ - "—was I." is correct but stiff - "—was none other than I."
+- [ ] b298: SC_S/303/1/11 - どれぐらいの時が経った頃だろう (no pronoun, still third-person story) - "I cannot say" gives Konron's own voice away before the 1/26 reveal - "Who knows how much time had passed."
+- [ ] b298: SC_S/303/1/26 - 崑《・》崙《・》 has emphasis dots: the adept was Konron himself - the reveal loses its punch - "The adept's name was Konron... and what he stole is this very Magatama."
+- [ ] b298: SC_S/303/1/42 - 城塞の中で行われるのは…陰謀 - the line has no verb - "Within the great castle walls were hatched plots far too clumsy to be called strategy."
+- [ ] b298: SC_S/303/1/89 - 俺が弔ってやろう (Konron gives the rites himself) - "see you properly mourned" suggests someone else does the mourning - "...Pitiful. At least, when you die, I shall give you a proper burial."
+- [ ] b298: SC_S/303/1/70 - 汚い格好だな - "such filthy garb" reads stiff - "What, you are filthy. A ronin?"
+- [ ] b298: SC_S/303/1/118 - ～な filler - "you see" is padding - "Into the depths of this cavern..."
+- [ ] b298: SC_S/303/0/4 - 作られた世界の俺 - "me in a fabricated world" is slightly off - "The one you just fought was a me from a fabricated world—"
+- [ ] b299: SC_S/303/12/126 - こいつだ・・・、 (he presents the Magatama: "This, here...") - "This is it..." sounds like a climax, not someone showing an object - "This..."
+- [ ] b299: SC_S/303/24/1 - 龍閃組《おまえたち》 (ruby "you all") - Kozunu is speaking to them directly, which gets lost - "We must think further on working with you of the Ryusengumi."
+- [ ] b299: SC_S/303/24/3 - みんなきっとうまく (things will go well) - "make it" sounds like surviving - "I'm sure everything will work out for all of us—"
+- [ ] b299: SC_S/303/23/3 - word order is clumsy: "where Yagyu is... is" - "Then Yagyu is... at the peak of this mountain?"
+- [ ] b299: SC_S/303/12/113 - 《玉》 "the stone": check whether the glossary has a fixed term for 玉 (orb?) and use it.
+- [ ] b300: SC_S/311/16/1 - あおおおおぉぉん (a beast howling) - "Ahooooooo" doesn't read as a howl in English - "Awoooooooo..."
+- [ ] b300: SC_S/311/16/2 - 肉・・・ダ・・・。 (halting, katakana monster speech) - the broken "...ダ..." rhythm is gone - "Flesh... it is..."
+- [ ] b300: SC_S/311/16/4 - うひひひ… (a creepy giggle) - "Hee hee" sounds light and cute, not eerie - "Uhihihihihihi..." or "Heeheeheehee..."
+- [ ] b300: SC_S/311/0/12 - 寒いのなんのといっていられるのも、今のうちだけだぞ (the point is "enjoy it while it lasts") - "You can only fuss about the cold for now" is stiff - "Grumble about the cold while you still can, Okitsugu."
+- [ ] b300: SC_S/311/0/5 - お坊っちゃん - "little rich boy" works, but "young master" fits the period better - "Ya still need a lot more training, young master." (and 0/6 "Who're you calling 'young master'?!"). Optional.
+- [ ] b301: SC_S/312/9/8: 吹雪になるわ. "There's sure to be a blizzard" sounds stiff. Suggested EN: "The sky is so dark... A blizzard's coming, I'm sure."
+- [ ] b301: SC_S/312/9/14: 少し・・・寒いけれど. Suggested EN: "Though it is... a little cold."
+- [ ] b301: SC_S/312/12/1: The line is missing "for". Suggested EN: "I'm sorry for saying something so strange..."
+- [ ] b301: SC_S/312/20/1 and 20/2: "being like this" and "alone with just you" say the same thing twice. Suggested EN for 20/2: "this is the first time I've spent time alone with you, {pr02}..."
+- [ ] b301: SC_S/312/20/11: "that back of yours" is a literal calque. Suggested EN: "To me, the sight of you walking ahead was so very—"
+- [ ] b301: SC_S/312/35/2: The grammar hangs on the previous line. Suggested EN: "And... courage, too."
+- [ ] b301: SC_S/312/46/3: "I become so very happy" is awkward. Suggested EN: "it makes me so very happy too..."
+- [ ] b301: SC_S/312/55/0 and 55/1: The fragments of 起きて don't clearly rebuild "wake up". Suggested EN: "—wa—" and "—ke—u—p!!" (or "—wa—ke—up!!").
+- [ ] b302: SC_S/312/65/1 - 真面目に寒いよ、このままじゃ凍えちゃう - "freezing" and "freeze solid" in back-to-back sentences - "I'm seriously cold. At this rate, we'll freeze solid."
+- [ ] b302: SC_S/312/65/20 - 殺伐《ぎらぎら》 = harsh, edgy, glaring - "bloodthirsty" is stronger than the JP - "Over there in Kyoto... everyone seemed kinda fierce and on edge, didn't they?"
+- [ ] b302: SC_S/312/65/24 - いろんな事があった―――よね - "didn't it?" after "stuff happened" sounds stiff - "and all kinds of stuff happened—huh?"
+- [ ] b302: SC_S/312/66/1 - キミが楽しかったのは… = "the reason you had fun was…" - "What you had fun with" is clunky - "So the reason you had fun was..."
+- [ ] b302: SC_S/312/77/3 - ボクもキミをとても大切に思ってる - "I think you're really precious to me" copies 思ってる word for word; it's the scene's emotional peak line - "I care about you a lot, too."
+- [ ] b302: SC_S/312/77/5 - キミを――― (object of the unsaid 大切に思ってる) - "You're—" sets up a different sentence - "You—"
+- [ ] b302: SC_S/312/87/1 - ちょっと has no stutter - "H-Hey" adds one; harmless - "Hey, {pr04}!! Come on, let go!!"
+- [ ] b302: SC_S/312/95/3 - 今夜だけは…ずっと、こうしていて - "tonight… all night" repeats itself - "Just for tonight... stay like this, the whole time—"
+- [ ] b302: SC_S/312/96/9 - よかったと―――思う: the pause falls before 思う - EN moves the hesitation to the front - "I'm glad you were here—I really think so."
+- [ ] b302: SC_S/312/98/13 - よかったですね。吹雪く前に… is one thought - EN splits it into two flat sentences - "How fortunate that we could settle in before the blizzard struck..."
+- [ ] b302: SC_S/312/101/2 - それではやはり: the "after all" is dropped - "Then after all, this can only be called chance."
+- [ ] b303: SC_S/312/102/2 - 奇跡、と…そう呼ばなくてはならないかもしれませんね = "perhaps we must call it a miracle" - adding the tag "must we not?" right after "perhaps we must" reads awkwardly and turns a soft guess into a question - "...a miracle."
+- [ ] b303: SC_S/312/131/5 - 譲れない何かを、自分から勝ち取りに行く強さ = "the strength to go out and win something you can't give up" - "win, oneself, something" reads clumsily - "but the strength to go out and win for oneself what one cannot yield..."
+- [ ] b303: SC_S/312/142/25 - あらためてこんな事をいうのも = "saying this again, now, after everything" - "so formally" slightly misreads あらためて - "Heh heh, it feels odd, somehow. Saying such a thing anew, like this..."
+- [ ] b303: SC_S/312/142/35 - あなたの進む道の先を = "what lies ahead on the path you walk", the object of 見せてください in the next line - "Down the path ahead of you—" has no grammatical link to the next line - "What lies down the path ahead of you—"
+- [ ] b303: SC_S/312/149/3 - やっぱりひとりよりふたりのがぬっくいわァ - Mana's dialect drops to neutral English here, unlike the rest of her lines - "Two's warmer'n one, after all..."
+- [ ] b303: SC_S/312/145/0 - speaker 元気な声 is still in Japanese in the speaker column. The glossary has it as "Cheerful Voice". Check that the name tag gets its English name. It is not row text, so it has no fix line.
+- [ ] b303: Note: Mana's Kansai dialect (うち, やないか, おおきに) is done as rustic English ("I done caught a cold", "ya", "ain't"). That works, but neither the glossary nor the style reference has a Mana row. Add one so later batches stay consistent.
+- [ ] b304: SC_S/312/150/1 - はよ来て、はよ来てッ: an eager, bouncy invitation. "Hurry, come here, come here." is flat and drops the ッ. Suggested EN: "Hurry, c'mere, c'mere!"
+- [ ] b304: SC_S/312/151/3 - やっぱり風邪やわァ: "I must have a cold after all". "I gotta" can be read as "I have to". Suggested EN: "Guess I got a cold after all."
+- [ ] b304: SC_S/312/163/1 - そんなつもりでした訳じゃない: "you didn't do it with that in mind", i.e. not expecting thanks. "Didn't do it meanin' to" suggests the help was an accident. Suggested EN: "Maybe ya didn't do it lookin' for thanks, {pr09},"
+- [ ] b304: SC_S/312/165/2 - "all I can do is still just say thanks" is clunky. Suggested EN: "is say thanks, for now."
+- [ ] b304: SC_S/312/167/21-22 - "the most ... could give us" and "the best luxury they could manage" say the same thing twice. Suggested EN for 22: "when they left us, the one luxury they could manage,"
+- [ ] b304: SC_S/312/175/1, 176/1 - うちを捨てたんもその親や: "those same parents (who gave us life) also abandoned us". "them parents" loses "the same ones". Suggested EN: "It was them same parents that abandoned me!!" / "Sure, it was them same parents that abandoned us."
+- [ ] b304: SC_S/312/177/2 - うちらだけの事やもん means "it only concerns us (don't worry about it)". "That's just our business." can sound like a brush-off. Suggested EN: "It's just about us, anyway."
+- [ ] b304: SC_S/312/178/7 - "beat that scary Yagyu guy good" is awkward. っちゅう means "called". Suggested EN: "If we beat that scary fella called Yagyu fair and square,"
+- [ ] b305: SC_S/312/184/0, 186/0 - 駄目やの / 駄目なんか ("so it's a no?", said after he turns her down) - "Wh-What, I can't...?" works, but it puts the refusal on her. - "Wh-What, it's a no...?" / "S-So it's a no..."
+- [ ] b305: SC_S/312/186/3 - 口約束 means a spoken promise, not an empty one. - "This ain't somethin' ya settle with just a spoken promise..."
+- [ ] b305: SC_S/312/186/6 - 目一杯甘えてまう ("I'd end up leaning on you all I could") - "spoil myself on ya" reads oddly. - "I'd end up clingin' to ya all I could..."
+- [ ] b305: SC_S/312/189/4 - "have you be my big brother" is stiff. - "I'm gonna make you my big brother, {pr09}!"
+- [ ] b305: SC_S/312/189/9 - ええなァ here is wistful ("that'd be so nice"), not "great". - "That'd be so nice, so nice..."
+- [ ] b305: SC_S/312/189/18 - 《お熱》 plays on fever and having a crush. "All hot for ya" keeps both, but the fever half is faint. Optional: "I'm runnin' a real fever for ya..."
+- [ ] b305: SC_S/312/191/17 - 火がつくもの means something that will catch fire, so "nothing to light" is slightly off. - "I wondered what we would do if there was nothing that would burn,"
+- [ ] b306: **213/5** – こう思うのです. "Of late, I have come to think this." is stiff. Suggest "Of late, I have come to wonder..."
+- [ ] b306: **216/1** – そうでした. She is agreeing with the player, and "That is so..." reads flat. Suggest "You are right..."
+- [ ] b306: **224/7** – 差別. "make such a distinction" is weak. Suggest "would never favor some over others like that."
+- [ ] b306: **225/0** – "In what besides God should I believe as I fight?" is awkward. Suggest "What else but God am I to believe in as I fight?"
+- [ ] b306: **229/1** – 嬉しい事だと. The line may mean the player is glad, not that it is a good thing. Check the choice line. Suggest "You say you are glad that I am troubled...?"
+- [ ] b306: **235/1** – "and now I live, here like this." has a clumsy comma. Suggest "and now here I am, alive."
+- [ ] b306: **261/1** – もう、寝ちまっただか。 has no question mark, so she is musing to herself, and "Ya fall asleep already." reads as broken grammar. Suggest "Fell asleep already, huh..."
+- [ ] b307: SC_S/273/4 - ふああッ・・・！！ (a startled sound as the shouting voices wake her) - "Whoa" reads like surprise at something she sees, not like waking up - "Hwaah...!!"
+- [ ] b307: SC_S/312/262/18 - そんな臆病もんのおらが、ここさいる (and yet a coward like me is here now) - the contrast with the mask lines is weak - "And yet a coward like me... is here now."
+- [ ] b307: SC_S/312/264/3 - 江戸へ出てきで、はじめてできた、大切な… - "precious... ones" is clumsy - "The first precious... friends I ever made since comin' to Edo..."
+- [ ] b307: SC_S/312/271/4 - なんぼ、きれいな雪っこだなや (rustic exclamation) - the line is close to neutral, with only "My" carrying the dialect - "My, ain't that pretty snow..."
+- [ ] b307: SC_S/312/272/1 - 今日は寝るべ (let's turn in) - "let's sleep for today" sounds stiff - "I-It's late already, so let's turn in."
+- [ ] b307: SC_S/312/274/3 - あの人が、いるのね (Misato, soft のね) - "That man is there..." is flat and loses the gentle check - "He's up there, isn't he..."
+- [ ] b307: SC_S/312/274/6 - とっとと登ろうぜッ (rough ぜ) - this is fine, but could sound rougher - "Heh, quit yappin' and let's get climbin'."
+- [ ] b307: SC_S/312/274/7 - すべてにケリをつけなきゃ (Kikyo) - "settle everything" is a bit bare - "We climb— and put an end to all of it."
+- [ ] b308: SC_S/313/23/0 - ばッ・・・ (the start of 馬鹿 cut off) - "Y-You..." loses that she's stammering out "idiot" before 23/1 says it - "Y-You id—"
+- [ ] b308: SC_S/313/32/7 - お前は、その・・・ - "Are you, um..." followed by "A-Are you sure..." in 32/8 repeats "are you" - "H-Hey, {pr12}. You, um..."
+- [ ] b308: SC_S/313/14/1 - 本当にわかってんのかねえ - "do you really get it, I wonder" reads stiff - "Good grief, I wonder if you really get it."
+- [ ] b308: SC_S/313/24/3 - 少し・・・休むとしようかね - "Guess I'll" doesn't match 46/3 "Let's..." in the same situation (both of them are sheltering) - "Guess we'd better... get a little rest."
+- [ ] b308: SC_S/313/34/1-2 - あッ、あたッ―――あたいの事をッ - this is her stuttering あたい; "y-you— / mean me—?!" works but is a bit choppy - "D-Does that mean... maybe... y-you— / you mean m-me—?!"
+- [ ] b309: SC_S/313/56/2 - 本当によかッ――― (she cuts herself off partway through the word) - the EN finishes the word, so the cut-off is lost. 70/7 gets it right ("Thank goo—"). - "Thank goodness... you are safe. I am truly gla—"
+- [ ] b309: SC_S/313/56/7 - お前の他には誰もおらぬ - "but... but" repeats awkwardly. - "but I have found no one save you."
+- [ ] b309: SC_S/313/56/29 - 行火 (anka, a bed/foot warmer) - "foot warmer" works; "bed warmer" reads better for sleeping. - "...holding her in place of a bed warmer."
+- [ ] b309: SC_S/313/56/40 - この線よりは、我が領地 - "Beyond" is ambiguous: it can read as the far side of the line from her. - "This side of the line is my territory."
+- [ ] b309: SC_S/313/65/2 - 今だけでは・・・駄目なのだよな (the present alone isn't enough) - "Now alone" is stilted. - "The present alone... is not enough, is it?"
+- [ ] b309: SC_S/313/65/4 - 素直に受け入れる (accept openly, without resistance) - "honestly" is slightly off. - "Now I can accept even your passionate words without resisting."
+- [ ] b309: SC_S/313/66/4 - ありがとう、―――{pr14} - the stray ", —" reads oddly. - "thank you... {pr14}."
+- [ ] b309: SC_S/313/83/1 - お互いの胸の上に - "each other's heart" should be plural. - "we draw a single line across each other's hearts."
+- [ ] b309: SC_S/313/89/4-5 - お前が教えてくれたのだぞ、この線《こと》を (ruby こと: "this thing", the concept the line stands for) - "taught me this line" is odd English. - 89/4 "To begin with, you are the one who taught me" / 89/5 "what this line means!!"
+- [ ] b309: SC_S/313/93/19 - 静かに・・・ (hush) - "Quietly..." doesn't work as a command. - "Hush... You will wake Mifuyu."
+- [ ] b309: SC_S/313/89/3 - ええいッ - "Oh, enough!!" is fine; "Argh!!" would carry more of her flustered energy. Optional.
+- [ ] b310: SC_S/313/93/42 - 自らの痛みなどものともせず - "heeds not" is fake archaism, which the Register ruling bans. "O knight" is fine because it carries 生まれし. - "who cares nothing for his own pain and walks on, staking even his soul..."
+- [ ] b310: SC_S/313/93/28 - 張り裂けんばかりに恥じている - "fit to burst" sounds comic in a solemn speech. - "so ashamed it nearly tears her apart."
+- [ ] b310: SC_S/313/94/5 - もう少し木を燃やそう (Mifuyu in context) - "I'll" breaks her no-contractions voice. - "I shall add more wood to the fire."
+- [ ] b310: SC_S/313/96/10 - "It seems... or so it would appear" says the same thing twice. - "So last night's worries were for nothing— or so it would seem."
+- [ ] b310: SC_S/313/97/8 - いけないねェ - flattened, lost the ねェ drawl. - "...This won't do, no."
+- [ ] b310: SC_S/313/99/1 - ふふッ / お姉さん - "Hee hee" is Aoi's device, and "big sis" sounds a bit childish for Kikyo. - "Heh heh, you can't hide a thing from me, you know."
+- [ ] b310: SC_S/313/105/1, 109/1 - わかんない子だねェ - the 子 ("kid") teasing is lost. - "...You're as strange a kid as ever."
+- [ ] b310: SC_S/313/121/10 - 凍えちまう means "we'll freeze", not "freeze to death". - "At this rate we'll freeze, won't we?"
+- [ ] b310: SC_S/313/123/5-6 - あんたが一番―――あったかい―――よ - "of all— you know." is an awkward split. - "You're the—" / "warmest thing here— you know."
+- [ ] b311: **SC_S/313/126/13** - 足の具合 - The JP says leg/foot. "Ankle" is too specific unless the scene shows the ankle. - "{pr18}, how's your leg?"
+- [ ] b311: **SC_S/313/126/14** - もう、～聞いてるのさ - Her gentle exasperation (もう) is dropped. - "Honestly, I'm asking if you can stand yet."
+- [ ] b311: **SC_S/313/126/18** - これからずっとだって - "Even forever after..." is awkward at the scene's tender peak. - "Even for the rest of our days..."
+- [ ] b311: **SC_S/313/125/18** - うふふ - Kikyo is sultry, not cute, so "Hee hee" (Aoi's laugh in the style reference) is off for her. - "Mm hm hm... Did you notice?"
+- [ ] b311: **SC_S/313/125/23** - "We gotta" is slangier than Kikyo's worldly voice. - "We'd best show everybody we're alive and kicking... right?"
+- [ ] b311: **SC_S/313/127/5** - The EN is clunky and it is unclear whose body is held up. - "I shall have Ganryu plant his hands and brace himself."
+- [ ] b311: **SC_S/313/127/8** - よもや～とはな - A question mark would carry the disbelief. - "Who would have thought we'd be caught in an avalanche?" (or keep it with no contraction for Hyo)
+- [ ] b311: **SC_S/313/138/1** - 不便なもの - "Inconvenient creatures" is a literal calque. - "Humans are troublesome creatures, are they not, {pr26}?"
+- [ ] b311: **SC_S/313/140/2-3** - "I know full well." followed by "I know others..." repeats "I know". Changing 140/3 is enough. - "That others look upon me as something strange..."
+- [ ] b311: **SC_S/313/148/2** - "your face lying about your heart" is awkward. - "For I do not wish to see your face belie your heart..."
+- [ ] b311: **SC_S/313/149/5** - 人間への絶望 - "Despair of humans" is stilted. - "Despair at humankind, and envy of dolls."
+- [ ] b311: **SC_S/313/149/6-7** - The sentence order is stilted. - "Until the Kido Clan took me in, / those things left me living my days like an empty husk..."
+- [ ] b311: **SC_S/313/149/12** - 肉で動く - "moves by flesh" is awkward. - "Clockwork that bleeds and runs on flesh."
+- [ ] b311: **SC_S/313/149/21** - くく is a darker chuckle than ふふ (138/18), but both are rendered "Heh heh". - "Heh..." or "Hm hm hm..."
+- [ ] b311: **SC_S/313/127/0-1** - "Hallo" is acceptable. "Halloo" or "Hey there" would read more cleanly. Optional.
+- [ ] b312: SC_S/313/156/0 - 何故そんな顔をするのじゃ: "why do you look like that?" - "make such a face" is a calque - "Why do you look at me so...?"
+- [ ] b312: SC_S/313/157/1 - これで、諦めもつく: "now I can resign myself" - "give up on it" is flat and the "it" is vague - "Now I can let it go."
+- [ ] b312: SC_S/313/160/4 - 気味が悪い: "creepy, unsettling" - "ghastly" is an odd word for a person - "Why do you not call me eerie and push me away!?"
+- [ ] b312: SC_S/313/160/7 - やりようがなかったのだぞ！？: emphatic "you know!", not a real question - "!?" reads as a question in English - "that... was all anyone could do, you know!"
+- [ ] b312: SC_S/313/160/9 - 深入りするのはよせ: "don't get any more involved with me" - "delve into me" sounds strange - "Do not get any more involved with me, {pr26}!"
+- [ ] b312: SC_S/313/166/6 - 許しておくれ: a heartfelt "please forgive me" - "Pardon me" is too light, like a bump in a hallway - "Please forgive me, {pr26}."
+- [ ] b312: SC_S/313/171/11 - 楽しみに待っているぞ: "I'll be waiting eagerly" - "wait for it, and look forward to it" is clunky - "I shall be waiting eagerly."
+- [ ] b312: SC_S/313/172/1 - そうなるとわらわは踏んだ: "so I judge" - "reckon" is folksy and wrong for Hyo's princess register (わらわ/じゃ) - "So I judge from the strength of this wind and the thickness of the clouds."
+- [ ] b312: SC_S/313/176/1 - あなたに会えて: "that I could meet you" - "I got to see you" is casual, and odd if Hirasaka is blind (she feels his face in 197) - "Thank goodness... I've found you..."
+- [ ] b312: SC_S/313/184/7 - 空が、哭いてる: 哭 means wail - "weeping" is fine, but "wailing" fits the wind better - "The sky is wailing."
+- [ ] b312: SC_S/313/195/4 - the JP has わかっていたから only once, at the end of 195/5 - "I knew" appears in both 195/4 and 195/5 - "Because someday, I would surely meet someone who'd give me light..."
+- [ ] b312: SC_S/313/197/2 - 輪郭: the shape of the face - "the outline" sounds clinical - "This is... the shape of your face. And here... your ear."
+- [ ] b313: **SC_S/313/208/1** - 我侭をいっても、いいの - "just this once" is an addition. It also differs from the same JP at 214/1 and 215/3. - "May I... be selfish...?"
+- [ ] b313: **SC_S/313/217/11** - だからもう、離さないで - "again" is an addition; もう here means "ever". - "So please, don't ever let go of me..."
+- [ ] b313: **SC_S/313/217/24** - 早く―――行かなくちゃ - The dash in "We have to— go quickly." splits the phrase oddly. - "They're looking for us. We have to go— quickly."
+- [ ] b313: **SC_S/313/217/31** - 灯火 - "lamplight" is a little flat. - "Because you are the light that guides me..."
+- [ ] b313: **SC_S/313/226/1** - 馬鹿だな - "Dummy" is soft for Kyogo. - "Idiot, like that was ever gonna happen."
+- [ ] b313: **SC_S/313/226/3** - ありがとよッ、心配してくれて - Stray comma. - "Thanks for worryin' about me."
+- [ ] b313: **SC_S/313/230/12** - Comma splice after 230/11. - "and I guess all we can do is kick back and wait for dawn, huh..."
+- [ ] b313: **SC_S/313/230/3** - 命の保証はねェ - Wording is stiff. - "If it turns into a blizzard, we might not make it this time..."
+- [ ] b313: **SC_S/313/237/0** - Comma is odd. - "What's up? What's with that face?"
+- [ ] b314: SC_S/313/246/0 - そうか！？ (Really?! / Is that so?!) - "Yeah!?" reads as if Kyogo is agreeing - "Really!?"
+- [ ] b314: SC_S/313/247/0 - そうかッ - same problem - "Is that right!"
+- [ ] b314: SC_S/313/246/1 - お前がそういってくれんなら (if you'll say that for me) - stiff - "If you say so—"
+- [ ] b314: SC_S/313/253/0-1 - いつ頃から…考えるようになったのか、自分でもよくわからねェ - "When I started thinkin' like this, / I dunno myself." doesn't parse well - 253/0 "When I started thinkin' like this," -> keep; 253/1 "I couldn't tell ya myself. But—"
+- [ ] b314: SC_S/313/264/27 - それより - "More important" sounds clumsy coming from Kyogo - "Anyway, there's voices outside. That's them lookin' for us."
+- [ ] b314: SC_S/313/268/1 - 確かに…暖かいかもしれんな - "certainly… perhaps" is a mixed hedge - "Indeed, it may well be far warmer than being alone..."
+- [ ] b314: SC_S/313/280/3 - ～とな・・・ (…is what I feel) - "I think..." is weak - "'Ah, so it was true after all—' That is what I feel..."
+- [ ] b314: SC_S/313/287/0 - お前自身にもわからぬか (you yourself don't know either) - "Even you" suggests others don't know too - "You do not know yourself?"
+- [ ] b314: SC_S/313/292/1 - お前らしい答えだな - "an answer just like you" is a calque - "Ha ha ha, that is just the answer you would give."
+- [ ] b314: SC_S/313/292/3 - 遠い刻の向こうで - "beyond distant ages" is awkward - "Somewhere other than here— far across the ages..."
+- [ ] b314: SC_S/313/292/5 - 柳生の手から - "Yagyu's clutches" reads more naturally than "hands"
+- [ ] b315: **302/1, 302/2**: The 《》 terms are rendered in quotation marks ("Kido Clan", "Yin"), which reads oddly in English. Drop the quotes: `The Kido Clan and the Ryusengumi—` / `in other words, Yin and Yang in harmony...`
+- [ ] b315: **302/3**: The JP is 龍閃組の者たちの姿に ("in the sight of the Ryusengumi"). "in the Ryusengumi who stood..." is vague. Suggested: `Back then— in the Ryusengumi standing against Yagyu,` or `in the figures of the Ryusengumi...`
+- [ ] b315: **324/6–7**: "we are only trying to escape the cold, and have merely stepped in here..." is clunky. Suggested: `Like you, we are only seeking shelter from the cold,` / `and have merely wandered in here...`
+- [ ] b315: **324/17**: わかってくれるか means "Will you understand us?", a plea rather than a quiz. Suggested: `Will you understand?`
+- [ ] b315: **334/10**: The soft trailing な is lost. Suggested: `But now— you are here... so.` or keep the current line.
+- [ ] b316: **0/1**: 不思議な話 here means "strange thing", not "story". Suggested: "...that's one strange thing, isn't it?"
+- [ ] b316: **0/22**: the emphasis dots on あいつら are lost. Suggested: "And *them*... I wonder if they're all right."
+- [ ] b316: **0/20**: "still like stone" could read "still turned to stone".
+- [ ] b316: **6/1**: Kyogo's おさらばしてェ is a bit flat. Suggested: "I'd sure love to ditch this cold dump too."
+- [ ] b316: **24/0**: "you can still smile" reads better than "you still smile".
+- [ ] b316: **30/8**: 死ネタモノヲ means "could have died". Suggested: "Could Have Died Knowing Nothing".
+- [ ] b316: **35/1**: Kokujo-o's old-man ～じゃて becomes modern "You know". Suggested: "Bluster While You Still Can..."
+- [ ] b317: SC_S/322/0/1 - 御主ガ、我ラノ前ニ立チ塞ガッタカ - "It Is You Who Has" is ungrammatical, and the カ means "so it was you" - "So It Is You Who Have Stood In Our Way... {pn} {pm}."
+- [ ] b317: SC_S/322/0/13 - 山頂へ急ぐぞッ (ぞ: "we'll hurry", leading the group) - reads as a bare order - "...We hurry to the summit!"
+- [ ] b317: SC_S/322/0/15 - あらゆる氣 = all the ki - "Every ki" is awkward - "All the ki of the earth is swirling together..."
+- [ ] b317: SC_S/322/0/19 - よくぞ…というべきか is a rhetorical, condescending aside - the literal question reads as a calque - "I suppose I should commend you for making it this far."
+- [ ] b317: SC_S/322/3/1 - 褒めてやろう (talking down) - "I shall praise you" is stiff - "Heh... You have earned a word of praise."
+- [ ] b317: SC_S/322/10/3 - 所詮…脆き存在よ - the comma-split fragment reads choppily - "In the end, she is but a fragile thing born into the human world."
+- [ ] b317: SC_S/322/20/0 - 《菩薩眼《きさま》》の心 (your heart, you the Bodhisattva Eye) - "the heart of you" is clunky - "I see. So the dragon veins' ki answered your heart, Bodhisattva Eye."
+- [ ] b317: SC_S/322/20/6 - 行きます―――ッ！！ (Misato's battle cry as the fight starts) - "Here I come" feels off for her gentle voice - "Here we go—!!"
+- [ ] b318: SC_S/323/0/2 - 永遠に眠るがいいぜ - Kyogo's ぜ swagger is a little flat. - "Now go sleep forever in Fuji's snow, ya hear?"
+- [ ] b318: SC_S/323/0/42 - 全ての流れよ、我を巡れ - "All you flows" sounds awkward. - "All currents of the earth— course through me!!"
+- [ ] b318: SC_S/323/0/28 - この陰之勾玉の片割れ - "the other half of the Yin Magatama" is fine, but tying it to the stone he holds reads more clearly. - "To think you would go to the trouble of bringing me this Yin Magatama's other half..."
+- [ ] b318: SC_S/323/0/3 - くっくっくっ・・・愚かな - "Fools." is clipped; 愚かな here is more of a scoff. - "Heh heh heh... How foolish."
+- [ ] b319: **0/2**: 鎮まっていく. "calming" reads flat. Use "The ki is settling..."
+- [ ] b319: **0/12**: "It's going back to being a power entrusted to nature like that." is clunky. Use "It's returning to a power left in nature's hands, like those."
+- [ ] b319: **0/45**: "That is what is called the fate of humans." is stiff. Use "Such is the fate of humans."
+- [ ] b319: **10/5**: "that power of people" is awkward. Use "the power of people".
+- [ ] b319: **11/5**: "truly undying" already says what 11/6 says (本当の意味での―――な), so the payoff is spent early. Use "…that person becomes one of the undying."
+- [ ] b319: **0/29**: the speaker label 柳生　宗崇の声 is untranslated in the pairs file. The glossary has "Munetaka Yagyu's Voice". Check that the label map is applied.
+- [ ] b320: SC_S/331/4/0: どうだい…元気にやってるかい. "How about it" reads stiffly. Suggest: "So, {pr12}, how've you been? Keepin' well?"
+- [ ] b320: SC_S/331/14/1: あたしゃそこまで暇じゃない. Katsuno's rough あたしゃ register is lost in "I'm not that idle". Suggest: "Sorry, but I ain't got that kind of time to kill."
+- [ ] b320: SC_S/331/40/1 and SC_S/331/43/3: Honoka is talking directly to the player and uses their name. In EN, "thanks to {pr11}" and "Because {pr11} doesn't think…" sound like she's talking about someone else. Suggest: "But thanks to you, {pr11}, I feel much lighter now." and "Because you don't think it's strange, do you, {pr11}?"
+- [ ] b320: SC_S/331/50/9: 藍ねえちゃん comes out as "Aoi big sis", which is awkward. Suggest: "Big Sis Aoi made me..."
+- [ ] b320: SC_S/331/0/13: 姫様方 is Kyogo teasing. "The young ladies" loses the joke. Suggest: "Looks like Their Highnesses have arrived too."
+- [ ] b320: SC_S/331/66/0: お前たち is plural. Suggest: "{pr14}— are you all here for the first shrine visit too?"
+- [ ] b321: SC_S/331/83/4 - "I came out on a hunch, and sure enough, I've met you" - "I got to meet you all" is stiff for a refined poet - "I came out on a hunch, and sure enough, here you all are."
+- [ ] b321: SC_S/331/102/0-1 - the comma between subject and verb ("…happy about it, / makes me…") reads as broken grammar - "Hee hee, {pr08} bein' that happy about it / makes me happy too."
+- [ ] b321: SC_S/331/108/1 - 聞こえてねえだか is a muttered "can't (they) hear me?". The listener is unclear, so "He" may name the wrong person - "...Ain't nobody listenin'...?"
+- [ ] b321: SC_S/331/120/1 - 待ってくださいよォ～ has a drawn-out whine that the EN drops - "W-Wait for meee..."
+- [ ] b321: SC_S/331/155/4 - 見失っちゃったじゃないのよッ blames the person she ran into. The EN loses that dig - "Oh, great!! Now I've lost them, thanks to you!!"
+- [ ] b321: SC_S/331/155/9 - "Something about it is suspicious, and my instincts are screaming it!!" is wordy for snappy Kyoka - "Something's fishy, and my gut's screaming it!!"
+- [ ] b321: SC_S/331/159/0 - teasing かしら. "huh?" is fine, but it could be more playful - "Hee hee, so you'd believe anything I say, would you?"
+- [ ] b321: 89/2: the さわらぬ龍に祟りなし pun works as "Let sleeping dragons lie".
+- [ ] b321: Names are right: Ohana/Kanon, Horaiji-san, Okyo, and "those four" (Shido plus the trio).
+- [ ] b321: Jurota's quoted loanwords and Kanon's dialect hold steady.
+- [ ] b321: Shido gets "I'm sure" / "I'd wager", and Kyogo's swagger comes through.
+- [ ] b322: 331/171/0 - どうしたもこうしたもないよ - can read as Ryu asking the question - `"What's the matter?" Don't even ask!`
+- [ ] b322: 331/195/2 - 最後のお勤め - "chore" undersells it - "Think of it as your last duty here, and off you go."
+- [ ] b322: 331/195/3 - しっかりおやり - "Do it right." is stiff - "Give it your all. ...See you later."
+- [ ] b322: 331/195/5 - 戻ってるぜ - Kyogo's ぜ comes out flat - "We'll head on back to our rooms first, then."
+- [ ] b322: 331/212/1-2 - まるで…時のようにな - the split "Just as— / on the day" is clunky - "Just like— / the day you first came to this village."
+- [ ] b322: 331/236/1 + 236/3 - これは used twice in a row - "Why" repeats - make 236/1 "...Yes? Oh, it's—"
+- [ ] b322: 331/236/5 - 皆の顔も見ていこう - "see everyone's faces" is a calque - "we figured we'd drop in on everyone."
+- [ ] b322: 331/247/0 - せっかく来ていただいたのに - "since you went to the trouble" reads awkwardly - "Now, I am sorry, when you have gone to the trouble of coming,"
+- [ ] b322: 331/255/0 - 無事ではない・・・と？ - "Not safely... you say?" is awkward - "It has not been safe... you say?"
+- [ ] b322: 331/260/4 - そりゃあいい - "that's great" is a bit flat for Kudo - "Ha ha ha, good for you."
+- [ ] b323: 271/0 - Hyo: 〜かえ flattened to neutral. -> "Is something weighing on you, then?"
+- [ ] b323: 272/0 - 難儀な事じゃの. -> "...I see. How trying for you."
+- [ ] b323: 276/1 - Kudo: 探して廻る means the two of them making rounds. -> "we'll end up…"
+- [ ] b323: 278/0 - "no sooner said than" is awkward. -> "And—speak of the devil, there's a familiar face."
+- [ ] b323: 297/0 - "Is that... not so...?" is stiff. -> "That's... not true...?"
+- [ ] b323: 320/5 - "that's it from me" repeats 320/4's "I'm off." -> "Okay then... See ya, {pr25}!"
+- [ ] b323: 355/1 - "If I'll do" is awkward. -> "If I can help, I'll hear you out."
+- [ ] b323: 335/0#cap - 村外れ -> "Village-Edge Training Ground".
+- [ ] b324: `SC_S/331/376/1` - 感謝しているのは確かだよ - "it is certain that I am grateful" is stiff. - "Even so, I truly am grateful to you."
+- [ ] b324: `SC_S/331/384/15` - お前の故郷なのだから - "homeland" sounds like a nation. - "is your home as well."
+- [ ] b324: `SC_S/331/384/16` - じゃあな・・・ - this is a casual goodbye, and "Farewell" is too grand. - "Until next time..."
+- [ ] b324: `SC_S/331/385/2` - 洞窟の様子がおかしいのじゃ - Enku's old-man じゃ is flattened to neutral English. - "...the cave's been acting mighty strange, I tell you."
+- [ ] b324: `SC_S/331/385/3`, `/4` - 次元の歪み - "warp in dimensions" is clunky. - "...has always held a dreadfully unstable / distortion of space, on account of the powerful dragon veins."
+- [ ] b324: `SC_S/331/385/7` - "my boy" is added, and it assumes the protagonist's gender. It's acceptable as old-man flavour; drop it if that's unwanted.
+- [ ] b324: `SC_S/331/385/12` - この二つの念珠 - each 念珠 is a whole string of beads, so "two prayer beads" means two single beads. - "These two rosaries draw each other close and resonate together."
+- [ ] b324: `SC_S/331/443/0` - 危ない危ない - she means she almost forgot something, not that she escaped danger. - "Oops, almost forgot! I've gotta give you this!"
+- [ ] b325: SC_S/332/0/6, 0/7 - そのまま means "stay as you are / hold it there". "Just like that" reads as "focus in this way", and Enku's old-man じゃ comes out neutral. Suggest: "Hold still, now, and focus your ki." / "Hold it there—"
+- [ ] b325: SC_S/332/5/1 - 一人寂しく ("alone and lonely") - "all lonesome by yourself" says the same thing twice. Suggest: "Yo, gonna eat soba all by your lonesome?"
+- [ ] b325: SC_S/332/5/8 - へい、毎度 - "Hey" is a calque of へい, which means "yes, sir". Suggest: "Comin' right up, thanks as always—"
+- [ ] b325: SC_S/332/6/0#cap - 診察室 - "Exam" on its own reads cut off, and "Exam Room" would go over 24. Suggest checking whether another fitting term exists. If none does, leave it.
+- [ ] b325: SC_S/332/9/1 - まだ咲いてるわね - the soft わね is dropped. Suggest: "The cherry blossoms... are still blooming, aren't they."
+- [ ] b325: SC_S/332/20/11 - "I'd still not know" is stiff. Suggest: "I'm sure I still wouldn't know what truly matters, even now."
+- [ ] b325: SC_S/332/20/18 - いてくれたから - "were here" loses the "for me" in くれる. Suggest: "Because you... were there for me..."
+- [ ] b325: SC_S/332/21/0 - "From now on too..." as an opener is awkward. Suggest: "May I... stay by your side, from now on too...?"
+- [ ] b325: SC_S/332/26/1 - 私は―――― - "I am——" adds a verb, and the line no longer matches 22/4. Suggest: "I... I——"
+- [ ] b325: SC_S/332/32/5 - 一緒にいたい - after "With you...", the line "I want to be together..." is clunky. Suggest: "...I want to be with you, always..." or "I want us to be together..."
+- [ ] b325: SC_S/332/37/0 - う～ん is a stretch, and "Mmmh" doesn't read as one. Suggest: "Nnngh, what a long day again!"
+- [ ] b325: SC_S/332/47/18 - 夢じゃありませんように ("may it not be a dream") - needs the wish form. Suggest: "That what happened back then... wouldn't turn out to be a dream."
+- [ ] b326: SC_S/332/55/4 - だって・・・ボク、{pr04}の事が・・・、 ("Because... I... you, {pr04}...", trailing off before the confession) - "about you" without a verb reads like a fragment cut short - "'Cause... I... I feel this way about you, {pr04}..." or "'Cause... I... you, {pr04}..."
+- [ ] b326: SC_S/332/74/2 - そうやって、あなたはいつも私にくれるのですね (one sentence running on into 74/3-4: "...the most precious thing... courage") - "so much" is added, and the full stop breaks the run-on, so "Courage..." is left on its own - "That is how you always give me..." / "the thing that matters more than anything..." / "courage..."
+- [ ] b326: SC_S/332/83/4 - ふふふ - "Hee hee" is Aoi's device, too bubbly for the cold, formal Suzuri - "Heh..." or "Fufu."
+- [ ] b326: SC_S/332/73/0 - きいていただけますか - "listen to it" sounds stiff - "Will you hear me out...?"
+- [ ] b326: SC_S/332/88/1 + 88/2 - two lines in a row lean on "so" ("...so..." / "So I'll...") - 88/2: "I'll just head back on my own."
+- [ ] b326: SC_S/332/97/0 - そうだか - "I see—" is neutral, and Kanon's dialect drops out - "That so—"
+- [ ] b326: SC_S/332/86/0 - へば、さいなら～ - "bye-bye" is a little flat for her dialect - "Well, see ya~"
+- [ ] b327: `SC_S/332/117/27`: 隣でコツを教えるさかい ("I'll coach you from beside you"). "tell ya the trick right next to ya" is clumsy. Suggested EN: "I'll coach ya from right here, so"
+- [ ] b327: `SC_S/332/129/24`–`129/25`: "nice to me … treatin' me so kind" says the same thing twice. Suggested EN: `129/24` "So when you treated me, {pr09}, like a real big brother would," and `129/25` "so kind and gentle,"
+- [ ] b327: `SC_S/332/129/31`: 嫌いなんてちっともいいとうない ("I don't want to say I dislike you at all"). "not one bit" can be read as "I don't like ya one bit". Suggested EN: "That don't mean I dislike ya, {pr09}—not at all!"
+- [ ] b327: `SC_S/332/117/17`: "spring done come" is Southern US. Mana's Kansai speech is otherwise rendered with mild "ain't" and dropped g's, so this is a little heavier than the rest. Suggested EN: "Feels like spring's come already."
+- [ ] b327: Mana's voice (Kansai うち/や/おおきに, "Nyahah!") holds steady through the batch and is ready to become a row in the style reference: "Thanks a bunch" for おおきに, "ain't", dropped g's.
+- [ ] b328: SC_S/332/141/5 - うちの傍にいて、う、うちの事――― (stay by my side, and... m-me...; the sentence breaks off) - "and, and me—" reads like a typo - "Stay by my side, and... and m-me, I—"
+- [ ] b328: SC_S/332/156/15-16 - 彼らの一生はなんのためにあったのか―――、その意味を失ってしまう (what their lives were for would lose its meaning) - "what was their whole life for— / I feel it would lose all its meaning" is clunky - 15: "what their lives were for—" / 16: "would lose all meaning, I feel."
+- [ ] b328: SC_S/332/160/1 - そう信じるがゆえに…与えられたものだと思う (because I believe this, I think my flame was given...) - "I believe ... because I believe this" doubles the verb - "Because I believe this, I feel my power of flame, too, was given to me"
+- [ ] b328: SC_S/332/163/2 - 涙が彼らの死を悼むもの - "are in mourning for their deaths" is stiff - "If those tears of yours mourn their deaths—"
+- [ ] b328: SC_S/332/164/0 - あなたは―――違うというのですか？ - "You—say it is not so?" is stiff - "Are you—saying it is not so?"
+- [ ] b328: SC_S/332/167/0 - かつての私 (the person I used to be) - EN drops "former", so the line reads as if she is still like that - "The old me, who could only cower before their menace"
+- [ ] b329: SC_S/332/195/14 - 《疲れている時こその修練！！》とおっしゃったと思う = "I think you'd have said 'training matters most when you're tired'" - "I thought, would have said" reads garbled across 195/13-14 - `would have said, I think, "Tired is exactly when you must train!!"`
+- [ ] b329: SC_S/332/195/27 - 心優しゅうなる = grows kind-hearted - "turns kind of heart" is stiff - `When a woman suddenly grows kind-hearted, it is because she loves a man.`
+- [ ] b329: SC_S/332/195/23 - 《恋》 is emphasis brackets, not a quotation - the quotes around "love" look odd - `Sensei, you are in love, are you not?`
+- [ ] b329: SC_S/332/195/1 - 勝負あり／それまで = referee call, "the match is decided / stop" - "Match!!" is weak - `—The match is decided!! That is all!!`
+- [ ] b329: SC_S/332/196/3 - ではないか = surprised "why, it's you" - "is it?" is flat - `—Why, {pr14}! Why are you here!?`
+- [ ] b329: SC_S/332/201/0 - くれるというのか = "you're giving this to me?" - "to give this to me" is clunky - `You mean—you are giving this to me?`
+- [ ] b329: SC_S/332/204/0 - 私《・》に《・》 stresses "me" (it's for Mifuyu, not Pisel) - the stress is lost - `I see, so this is for me... for me...`
+- [ ] b329: SC_S/332/205/2 - 今《・》度《・》こ《・》そ《・》 = "this time, at last" (Pisel failed her homeland before) - the stress is softened - `That city, which this time, at last, we protected with our own hands...`
+- [ ] b329: SC_S/332/186/0 - いい顔する = "you make such a nice face" - "make a good face" is a calque - `Ahahahaha, you sure got a great look on your face.`
+- [ ] b329: SC_S/332/193/3 - これからもずっと = "always, from now on" - two lines in a row start with "'Cause" (193/2, 193/3) - `I'll be... from now on, forever...`
+- [ ] b329: SC_S/332/203/7 - Ｍｅｒｃｉ《ありがとう》 - the "(thank you)" gloss in parentheses is clunky - `Merci... thank you, Mifuyu... my sister in soul—`
+- [ ] b330: `205/14` あれは、あの光は: "That light..." loses the self-correction. Try "That—that light was..."
+- [ ] b330: `208/0` 立ち話もなんだし: "It is no good standing here talking" is stiff. Try "We should not stand about talking here."
+- [ ] b330: `210/3` 今の、私の: the line is cut off, and "feelings" was added. Try "the me of now—"
+- [ ] b330: `222/3` "the person most precious... to me..." is awkward. Try "my... most precious person..."
+- [ ] b330: `226/0` ダメだよ: "No, you mustn't—" is too prim for Kikyo. Try "No, I can't take this—"
+- [ ] b330: `227/0` こりゃあ、あんた: あんた is dropped. Try "Why, you... this is...!!"
+- [ ] b330: `227/7` "weren't acquaintances or anything at all" is clunky. Try "were nothin' to each other at all."
+- [ ] b330: `228/1` そう、いってくれるのかい: "for me" is off. Try "You'd really say that?"
+- [ ] b330: `239/1` The line is muddy. Try "Even so, it's enough for me—would you laugh if I said that?"
+- [ ] b330: `247/4` あたしはね: the stutter "I—I" isn't in the JP. Try "You know—I love you."
+- [ ] b330: `250/1`, `250/2` Hyo's わらわ/じゃ register comes out a little plain. Try "What brings you here?" and "Could it be—you have come to call on me?"
+- [ ] b330: `206/6` The French line plus the English gloss is far over 36x2. Mechanical checks should catch this, but if the ruby can't carry the French, cut it.
+- [ ] b331: SC_S/332/256/0 - さすがは{pr26} (that's {pr26} for you) - "as expected of" is a stock calque - "Heh heh, just like you, {pr26}."
+- [ ] b331: SC_S/332/253/14 - 無碍に埋めてしまう (carelessly fill the scars in) - "fill these scars away" reads awkwardly - "I cannot bring myself to carelessly fill in these scars."
+- [ ] b331: SC_S/332/264/2 - 撫でさすりながら (while stroking) - repeats "Each time" with 264/4 - "As I stroke these scars one by one,"
+- [ ] b331: SC_S/332/271/5 - 誰よりも知らぬわらわ - grammar: "I, who knows" should be "I, who know" - "I, who know less than anyone what it is to love someone—"
+- [ ] b331: SC_S/332/267/3 - 思い過ごし (imagining things) - "delusion" is too strong - "were these feelings only my imagination...?"
+- [ ] b331: SC_S/332/273/3 - 甘ったれた幻 (naive, self-indulgent illusion) - "foolish" is added - "was nothing but a naive, self-indulgent illusion...?"
+- [ ] b331: SC_S/332/258/1 - そんなにはしゃいで (teasing: look how giddy you are) - flat - "Look at you, so giddy."
+- [ ] b331: SC_S/332/260/0 - よい、よい (soothing) - stiff - "There, there. It is fine."
+- [ ] b331: SC_S/332/253/17, 256/0 - ふふ from Hyo, a noble lady who uses わらわ - "Heh heh" sounds a little sly - "Hee hee..." / "Fufu..."
+- [ ] b331: SC_S/332/280/6 - とっておきの場所 - "favorite place" loses the sense of a secret, special spot - "Hee hee, I'll take you to my special place."
+- [ ] b331: SC_S/332/285/0 - 友だち・・・ですか？ - "Friends... you mean?" is awkward - "Friends...?"
+- [ ] b331: SC_S/332/277/1 - "It is {pr30}, isn't it?" mixes no-contraction and contraction in one line, and Hirasaka uses contractions elsewhere - "{pr30}...? It's {pr30}, isn't it?"
+- [ ] b332: `SC_S/332/296/3` - この想いを、あなたに… - repeats "I can tell you" from 296/2, which reads stiffly - "this feeling of mine... to you......"
+- [ ] b332: `SC_S/332/294/4` - いってもいいんですね - a quiet relieved statement, but the EN asks a question - "So I'm allowed to say it, then."
+- [ ] b332: `SC_S/332/318/0` - いいかい…！？ - "Listen here...!?" is clumsy - "Now listen...!"
+- [ ] b332: `SC_S/332/318/6-8` - 理解したうえで…くれるっていっているのかい = "knowing full well what this is, you're saying you'd give it to me?" - starts a question, then continues it, so it reads muddled - "You know what this is— / you understand it fully— / and still you say you'll give it to me?"
+- [ ] b332: `SC_S/332/328/0` - {pm}―――{pn} - the dramatic dash between the names was dropped - "{pn}—{pm}."
+- [ ] b332: `SC_S/332/328/3` - 聞き逃さないで - "Don't miss it." is flat - "So listen closely."
+- [ ] b332: `SC_S/332/329/4-5` - "this Edo" is awkward, and 329/5 ends 救った。 (a full stop) but the EN has "—" - "you saved Edo—" / "you saved this world."
+- [ ] b332: `SC_S/332/331/10` - 《桜》が舞振るって天下の大事件 - "danced and the biggest incident" puts two unrelated things side by side - "after that realm-shaking incident with the "cherry blossoms" dancing,"
+- [ ] b332: `SC_S/332/329/23` - 戯れ言さね - could sound a bit more like her (wry, worldly) - "...No, just foolish talk. Pay it no mind."
+- [ ] b333: **SC_S/332/333/8**: どこかにやっちゃったみたい ("seems I've misplaced it"). "Put them somewhere" guesses a plural object the JP doesn't give, and "put somewhere" reads flat. Suggested: "Ha ha—no good. Looks like I misplaced it."
+- [ ] b333: **SC_S/332/346/1**: 帰ってちょうだい. Kyoka is in her own room, so English would say "leave", not "go home". Suggested: "Sorry, but I'd like you to leave. Bye—"
+- [ ] b333: **SC_S/332/347/38, 347/39, 357/0**: 帰って / 帰ってよ / 帰ってってば. Same point. Suggested: "Leave..." / "Leave, just leave!!" / "Leave. I said leave."
+- [ ] b333: **SC_S/332/347/13**: しらッとしてる means nonchalant or unbothered. "Cool" could be read as stylish. Suggested: "Why are you acting so nonchalant about it?!"
+- [ ] b333: **SC_S/332/347/19, 347/32**: the JP stresses 他の誰か and 他の人 with emphasis dots, and 334/5 already uses caps for that. Suggested: "off seeing somebody ELSE," / "Why do I have to hear about you from OTHER people?!"
+- [ ] b333: **SC_S/332/347/25-26**: "I said it. / … —I said." repeats itself. Suggested: "When we parted, I told you." / "\"See you again\"—I said."
+- [ ] b333: **SC_S/332/389/1**: the JP pause (私の事・・・、) was dropped. Suggested: "I want you... to take me outside."
+- [ ] b333: **SC_S/332/389/8**: the grammar clashes with the plural "They're" in the next line. Suggested: "So these are... cherry blossoms..."
+- [ ] b333: **SC_S/332/379/10**: "Will you... hear it?" is stiff. Suggested: "Will you... listen?"
+- [ ] b333: **SC_S/332/390/3, 390/8, 390/9**: the speaker field says Mayu, but はよ帰れ is Kansai dialect, so the speaker is Mana. The English text is right; only the speaker label in the data needs checking.
+- [ ] b334: SC_S/332/391/0#cap - 弁天堂・仕事場前 - "By" is a loose fit for 前. - "Bentendo Workshop" (or "Outside Bentendo" if it fits the 24 limit)
+- [ ] b334: SC_S/332/400/1-2 - 素直にあやまれば / 女の腐ったのみたいに - The gendered jab ("acting like a rotten woman", meaning a sissy) has moved to an added "like a man" in 400/1, and "wet rag" is weaker. - 400/1 "If you feel bad, just say sorry straight out, won't you?" / 400/2 "Instead you're sniveling and whimpering like some sissy—!!"
+- [ ] b334: SC_S/332/441/0 - おや―――、そ・う・か・い - This is where Orin drops the act. The rough, emphasised そうかい reads as polite "Oh my—is that so—". - "Well, well—so THAT's how it is—"
+- [ ] b334: SC_S/332/416/1 - 今・宵・も - The emphasis dots are lost. 444/7 calls back to this line. - "I beg your pardon, but THIS evening, too, I have a prior engagement." (if it fits)
+- [ ] b334: SC_S/332/440/3 - それでもかまいませぬか - "Would you still not mind?" is stiff. - "Is that still all right with you?"
+- [ ] b334: SC_S/332/441/17 - おかしいねえ - The ". " after "isn't it" is clunky. - "H-How strange, ain't it... I'm happy, and yet,"
+- [ ] b334: SC_S/332/444/5 - 贈る言葉 - She is giving advice here, not saying goodbye. - "Take this as a word of advice from Orin."
+- [ ] b335: SC_S/332/448/3: 戻ってきていたのか means "so you'd come back". "So you were back" uses the wrong tense. Suggest: `{pr33}—so you've come back.`
+- [ ] b335: SC_S/332/456/1: 呆れた餓鬼 is exasperation ("hopeless", "unbelievable"), not "absurd". Suggest: `...Hmph. What a hopeless brat.`
+- [ ] b335: SC_S/332/458/12–14: "I thought" appears in both /12 and /14, so the passage reads clumsily. Suggest:
+- [ ] b335: /12: `The mistakes of one's past pile up as regrets—`
+- [ ] b335: /13: `and can only be atoned for by suffering amid them—`
+- [ ] b335: /14: `that is what I believed.`
+- [ ] b335: SC_S/332/463/1: 教えられた身だ. "I am one who has been taught" is stiff. Suggest: `I am the one being taught here.`
+- [ ] b335: SC_S/332/470/5: 水くさい. "That's cold of you" works, but `—Don't be such a stranger.` sounds more natural for this friendly scolding.
+- [ ] b335: SC_S/332/483/17: 人聞きの悪い事 means "don't make it sound like I did something", not "nasty things". Suggest: `Don't you go makin' it sound like I did somethin'.`
+- [ ] b335: SC_S/332/483/20: the "wasn't it!!" tag at the end of a two-line clause is awkward. Suggest: `and were staggerin' all over the place!!`
+- [ ] b335: SC_S/332/483/35: なあ、与助 is a lead-in to the question in /36. "Right, Yosuke?" reads as asking him to agree before anything has been said. Suggest: `...Say, Yosuke.`
+- [ ] b335: SC_S/332/449/1: suggest the more natural `Those words—are you sure you are not saying them to the wrong man?`
+- [ ] b335: **Inugami:** curt, almost no contractions, "Heh" and "Hmph" used consistently.
+- [ ] b335: **Mikuriya:** gruff and measured, and the dry Edo-folk "eyes and ears go bad" joke works.
+- [ ] b335: **Yosuke:** dropped g's, "ya", "Boss".
+- [ ] b335: **Samurai:** pompous archaic register.
+- [ ] b335: **Woman:** feisty Edo voice.
+- [ ] b336: SC_S/332/497/1 - 私が本校―――真神學舎の学長の時諏佐百合です - the two dashes leave the name hanging at the end ("...—Magami Academy—Yuri Tokisuza.") - "I am Yuri Tokisuza, principal of this school—Magami Academy."
+- [ ] b336: SC_S/332/497/10 - 外国の文化が取り入れられ、目まぐるしい進歩を遂げる - "it" has no clear subject (the country is meant) - "Foreign culture will be taken in, and this nation will make dizzying progress."
+- [ ] b336: SC_S/332/497/13 - 漕ぎ出したばかりです。 - the JP ends with a full stop, but the EN ends with a dash and the next line starts with a capital letter - "You have only just rowed out onto a vast, unknown ocean."
+- [ ] b336: SC_S/332/497/21 - 豊かな心を養って下さい - "a rich heart" sounds odd addressed to a crowd - "And cultivate rich hearts."
+- [ ] b336: SC_S/332/497/25 - 幸せに暮らせる世の中を創りたい - the sentence is split ("...may live happily. I wish to build such a world—"), which reads choppy - "and their children after them, can live happily—that is the world I wish to build—"
+- [ ] b336: SC_S/332/494/10 - 改めてこういうのはなんだが - "outright" slightly misses 改めて ("formally, now") - "Well... it feels odd to say this now, but..."
+- [ ] b337: 333/8/2: 蕎麦でも食いに行くとすっか is an invitation to go together. "I'll ... go grab some soba" sounds like he is going alone. Suggested: `I'll call it quits on the practice swings. Let's go grab some soba.`
+- [ ] b337: 333/10/0 and 20/0: この江戸 → "this Edo" is a calque. Use plain "Edo": `...like Edo?` / `Y'know, {pr01}, I love Edo.`
+- [ ] b337: 333/39/2: こうは思わないか means "don't you think this:", which sets up the next line. "Don't you think so?" asks for agreement with something already said. Suggested: `Don't you ever think...`
+- [ ] b337: 333/40/3–6: the order "You see, {pr03}— / that we were raised to accomplish it, / here in this mortal world— / that is how I feel" reads muddled. Suggested: 40/4 `I feel that we were raised to accomplish it,`, 40/6 `that is my sense of it.`
+- [ ] b337: 333/36/13: 高野聖 → "Koya holy man" is a bit opaque. Suggested: `Not that I'd become a Koya wandering priest at this late date, but`
+- [ ] b337: 333/24/0: "You'd say that for me?" is slightly off. Suggested: `Heh heh! You mean that?`
+- [ ] b338: **47/8** - 面白かろう means "would be interesting." "what a fine pair that would make" is fine, but "now there's an interesting pair" is closer.
+- [ ] b338: **49/0, 51/0** - おう rendered "Ho" reads odd. Suggest "Aye—" / "Aye, then let us go!"
+- [ ] b338: **58/11** - "A journey like that is not so bad." Suggest "A journey like that isn't half bad."
+- [ ] b338: **58/13** - い、いかんッ (Misato catches them sneaking off). "N-Not good!!" is flat. Suggest "Wh-Whoops!! We've been spotted!!" or "Uh-oh!!"
+- [ ] b338: **60/0#cap** - 前 here means "outside," not "before." "Ryogoku—Outside Bentendo" is exactly 24 characters, so it fits.
+- [ ] b338: **60/4** - いきなりッ (bumped out of nowhere). "s-so sudden?!" is awkward. Suggest "Whoa, o-outta nowhere?!"
+- [ ] b338: **64/4** - Tense: "Once I'm done with this errand,"
+- [ ] b338: **75/4** - "and that'd be a fine fix to land in" works, but it's a bit stiff. Suggest "and I'd be in a real fix."
+- [ ] b338: **77/2** - Missing article after "No—". Suggest "the cool, razor-sharp 'Shirokage' suits you better than anyone!!"
+- [ ] b338: **79/2** - 苦みばしった means rugged and manly. Suggest "ruggedly handsome strongman" in place of "stern-faced".
+- [ ] b338: **81/0** - "Kuuu—!!" is a romanized grunt of being moved. Suggest "Man—!!" or "Ohhh—!!"
+- [ ] b338: **Speaker tags, not text rows** - The headers of 60/0 (武流の声) and 75/6 (聞き覚えのある笑い声) show Japanese. The glossary has "Takeru's Voice" and "Familiar Laughter" (glossary.md:882, 899). Check that the name-tag mapping resolves for these two rows.
+- [ ] b338: *Voices:**
+- [ ] b338: Yukei's earnest, slightly formal tone holds.
+- [ ] b338: Takeru's おいら speech, with dropped g's and "ain't", holds.
+- [ ] b338: Akakage's ねェ/でェ swagger comes through well ("Whaddaya say", "Countin' on ya, partner").
+- [ ] b339: `SC_S/333/94/10` - 一里 - "a whole ri" will stop most players. - "Whoops, I could've run a couple miles while I was talking."
+- [ ] b339: `SC_S/333/95/17` - 罰はあたらないだろ (idiom: "no harm in it") - "won't bring down any curse on me" reads as a word-for-word copy of the idiom. - "Surely there's no harm in chatting with you a bit."
+- [ ] b339: `SC_S/333/95/20` - 他でもない - "It's nothing else but this:" is stiff. - "It's this:"
+- [ ] b339: `SC_S/333/95/31`, `95/33`, `106/19`, `110/3` - てれほん / れぼりうしょん are mispronounced loanwords, like あんびり. Putting them in correct English ("telephone", "revolution") loses the joke. - "tele-phon" / "revolushon"
+- [ ] b339: `SC_S/333/95/12` - せんきゅうッ - '"Thank you"!!' is flat, and the mangled loanword is the joke. - '"Sankyu"!!' or '"Thank-yoo"!!'
+- [ ] b339: `SC_S/333/103/0` - 西洋文化に触れた事がない - "never touched Western culture" is too literal. - "'cause you've never had a taste of Western culture!"
+- [ ] b339: `SC_S/333/104/1` - 日本人の悪いところ - "the Japanese people's bad side" is clunky. - "That wishy-washiness is what's wrong with us Japanese!"
+- [ ] b339: `SC_S/333/106/13` - 見参 - "at your service" is weaker than a hero's entrance. - "Kurokage of the Great Cosmos Squad—has arrived!!"
+- [ ] b339: `SC_S/333/106/18` - ってなあ！！ (tag after "Thunder—!!": "…as they say!!") - "And how!!" doesn't fit. - "As they say!!"
+- [ ] b339: `SC_S/333/94/2` - そいつは嬉しいが - "That makes me happy" is flat for a cocky voice. - "Glad to hear it, but—"
+- [ ] b340: `113/3`, `114/3` - 《れぼりうしょん》 is a loanword misspelled in hiragana, which is the joke. "revolution" in quotes loses it. Could be "revolooshun" if earlier batches haven't already settled on "revolution".
+- [ ] b340: `144/5` - 一度 ("for a while / at least once"): "return home once—to the Akizuki family" stumbles. Suggest `I think I'll go back after all—just once—to the Akizuki house.`
+- [ ] b340: `123/0`-`123/1` - "don't mind it" / "Much less is there any need to be tactful" sound stiff. Suggest `Ah, no... think nothing of it.` / `And there's certainly no need to spare my feelings.`
+- [ ] b340: `147/2` - 手が離せない is the idiom "tied up / busy". Suggest `I'm a bit tied up just now, you see.`
+- [ ] b340: `145/0`, `147/6-8` - the speaker label 支奴の声 is still Japanese. If labels are shown in-game, it should be "Shido's Voice" (this batch already has "Man's Voice").
+- [ ] b340: `117/2` - "it's frustratin' that the symbol of our blazin' souls…" runs long and the clause order is clunky. Could be `Argh, the symbol of our blazin' souls, the "Shining Sunset,"` + `117/3` `still ain't due to show—it's maddenin',`.
+- [ ] b341: `SC_S/333/172/3` (Joigin!!) and `SC_S/333/173/2` (M goi, {pr16}.) - the JP gives both the meaning and the Cantonese reading. Bare romanization hides the meaning. The glossary and earlier scenes (SC_I/2725) use "Joigin—see ya" and "M goi—thanks". SC_I/2820 also uses the bare forms, so it's already inconsistent. Suggested: `Joigin—see ya!!` and `M goi—thanks, {pr16}.`
+- [ ] b341: `SC_S/333/160/2` - "I'd wager" doesn't fit when Shido describes his own feeling. Suggested: `Feels like a long-held wish come true, I must say.`
+- [ ] b341: `SC_S/333/165/2` - the emphasis dots on 次の候補 hint at "the next subject". Plain "the next candidate" loses that. Could use caps or a dash, e.g. "the *next* candidate".
+- [ ] b341: `SC_S/333/169/3` - 庶民的発明 means an everyday invention for ordinary folk. Suggested: `A humble invention for the common folk, yet fitted with an edge from the famed blade Masamune that cuts even iron—`
+- [ ] b341: `SC_S/333/173/20` - "We Hakka," has a comma between subject and verb. Suggested: `We Hakka` with no comma.
+- [ ] b341: `SC_S/333/164/3` - "Very well, you take up science as well." is stiff, with "well" repeated. Suggested: `Very well, then you shall take up science too!`
+- [ ] b342: `183/0` - 華僑 - "huaqiao" is obscure and unexplained - "Truth is, most overseas Chinese are Hakka who fled their homeland."
+- [ ] b342: `183/9` - The joke is that Hakka numbers sound like Japanese ones (イチ、ニ、サ、シ、ウー、ロッ). Real Hakka romanization weakens the likeness. Consider "Ichi, ni, sa, shi, u, ro—" to match the katakana.
+- [ ] b342: `183/3` - 長けてるんだそうだ - the subject shifts from "the Hakka" to "we're" - "they say Hakka are good at that sort of thing."
+- [ ] b342: `183/5` - tense - "I thought the Hakka and the people of this country were alike."
+- [ ] b342: `188/4` - よろしくなッ - "take care of me then" is a calque - "If I ever stop by Japan again, let's meet up then!"
+- [ ] b342: `189/4` - そうだよな - "...Yeah, of course."
+- [ ] b342: `189/6` - 自由になった俺とは違って - the "now that I'm free" clause reads ambiguously - "Unlike me, footloose as I am now,"
+- [ ] b342: `192/2` - 無理にとは――― - "Not force you—" is clumsy - "I won't push—"
+- [ ] b342: `195/1` - よく分かったな - "You did well to figure out" is stiff - "So you figured out I'd be here."
+- [ ] b342: `208/4-5` - the inverted object across the two boxes stumbles - 208/4 "and at long last we hold the first thread" / 208/5 "of the reform Kishu himself must have envisioned..."
+- [ ] b343: 211/1 - 父もお前のように満面の笑みで喜んでくれているのならば means "If Father is rejoicing with a beaming smile, as you are" - "as pleased as your beaming smile" compares a feeling to a smile. - "If Father is rejoicing with a beaming smile like yours,"
+- [ ] b343: 212/5 - いや、父はいうだろうというのだな means "no, you're saying Father would say so" - stiff wording. - "no, you mean Father would say so..."
+- [ ] b343: 216/1 - 俺は思うのだ leads into the next line - "I think this." reads stilted. - "{pr17}, I find myself thinking."
+- [ ] b343: 216/3 - 喝を入れたのではないか - the JP has no "by now". - "he might well have given me a stern talking-to."
+- [ ] b343: 221/2 - お前と手合わせできるとも考えられる means "you could say I can spar with you any time" - the EN is roundabout and loses the joke that 221/3 then waves off. - "I could spar with you, you might say—"
+- [ ] b343: 227/0 - そんな顔 can be any look - "long face" assumes sadness, but here the player is more likely puzzled. - "Why that look?"
+- [ ] b343: 231/24 - "Fight me— One on one" - the capital O after the dash breaks the punctuation style. Also 勝負しよう is an invitation ("let's settle it"). - "Let's have a match— one on one... no holding back!!"
+- [ ] b344: **265/0** はじめて会った時から…気に入らなかった: "Ever since we first met, I didn't like you" mixes tenses. Suggested: "I never liked you, right from the day we met."
+- [ ] b344: **267/2** それにしても here means "But my...", not a contrast. Suggested: "...But my,"
+- [ ] b344: **267/3** "what has happened to you, dressed like that?" is clunky. Suggested: "heh heh— whatever has happened to your clothes?"
+- [ ] b344: **268/1** 貴方らしいお答えだ: "an answer just like you" reads stiff. Suggested: "Heh heh— how very like you."
+- [ ] b344: **272/2** 聖餅《パン》: "bread" loses the communion nuance. Suggested: "some water and blessed bread, perhaps..."
+- [ ] b344: **267/0#cap** drops 前広場 (the square in front of the church). "Church Square" goes over 24, so leaving it is fine.
+- [ ] b345: `SC_S/333/290/15` - 常に《心《ここ》》にあって: the 心/ここ ("heart"/"here") wordplay is gone, and the bare "here" is vague. Suggested: "but will always be here, in their hearts, and go on supporting them all."
+- [ ] b345: `SC_S/333/291/1` - 蓬莱寺じゃあるまいし: means "it's not as if you were Horaiji (who'd turn up anywhere)". The current line reads like a logical inference. Suggested: "It is not as if you were Horaiji—what brings you to a place like this...?"
+- [ ] b345: `SC_S/333/296/3` - 神代の神々: "the gods of the age of gods" is clumsy. Suggested: "he unmistakably becomes the gods of the divine age,"
+- [ ] b345: `SC_S/333/298/2` - 俺など…そら恐ろしくなる: 俺など sets him against the protagonist, so it means "I, by contrast". "Even I" makes him sound brave. Suggested: "I, for one, sometimes find it rather frightening..."
+- [ ] b345: `SC_S/333/300/2`-`300/3` - "there are times…often" says the same thing twice. Suggested: "Only that even for me, a craftsman, / there are often times a mask's "power" feels rather frightening..." (spread over the two rows).
+- [ ] b345: `SC_S/333/304/1` - 嫌な面はつけなくてよし: this gives permission ("you needn't wear it"), not a prohibition. Suggested: "Swap one for another— no need to wear a mask you dislike."
+- [ ] b345: `SC_S/333/305/2` - 感情《おもい》をぶつけてきた: "poured your feelings into" comrades reads oddly. Suggested: "The comrades you have bared your heart to all this time..."
+- [ ] b346: SC_S/333/328/2 - 富士の影響で (because of Fuji's influence) - "Thanks to Fuji" is vague, and readers may take it for a person. - "Thanks to Mt. Fuji's influence, the cherry tree in our inner garden is still in bloom."
+- [ ] b346: SC_S/333/328/17 - 飛水を…戻して - "the Hisui" on its own is a short form. The glossary has Hisui School. - "I wanted her to restore the Hisui School to what it rightly should be..."
+- [ ] b346: SC_S/333/328/20 - 江戸の護りとなるべく (so as to become Edo's guard) - "So I became" states as fact something the JP only gives as an aim. - "Meaning to be Edo's guard, I went on waiting for my sister here."
+- [ ] b346: SC_S/333/328/28 - 汚名を…絶ってくれる - "sever... the stain" is a mixed metaphor. - "That she would wipe away, by her own hand, the disgrace of betrayal..."
+- [ ] b346: SC_S/333/339/9 - ちょうどいいところに来てくれた - "I was thinking you came at" is clunky. - "Truth be told, you've come at just the right time."
+- [ ] b346: SC_S/333/343/6-8 - Chushingura / Oishi / Asano - "the Chushingura" doesn't need the article, and "loyal retainers" followed by "loyal ronin" is redundant. JP: the ronin led by Oishi (the loyal retainer famous from Chushingura) and their lord rest here. - 6: "Here rest Kuranosuke Oishi, the loyal retainer made famous by Chushingura," / 7: "the other loyal ronin with him,"
+- [ ] b346: SC_S/333/345/0 - お前らしい答え - "An answer just like you" reads stiffly. - "Heh. Just the sort of answer I'd expect from you."
+- [ ] b346: SC_S/333/353/3 - 俺は――― - "What—" drops the 俺 beat that matches 353/15. - 353/3 "I—" / 353/4 "what should I be living for...?"
+- [ ] b346: SC_S/333/353/9/11 - 初めて気付いた…人を斬るのか、と - The lines say "I realized" and then "I asked", so the verbs don't agree. - 353/11 "just what it is I cut people down for..."
+- [ ] b346: SC_S/333/353/12 - 抜けてから、今もまだ考えている - "Since leaving..., I am still thinking" uses the wrong tense. - "I've been thinking about it ever since I left the Shinsengumi, and I still am."
+- [ ] b347: SC_S/333/362/0 - お前には関係のない話だったな ("that was talk that didn't concern you") - "It had nothing to do with you" is flat, and "it" is unclear - "...I see. That was none of your concern, was it."
+- [ ] b347: SC_S/333/364/4-5 - 護るために刀を振るう術がある事を…教えてくれた - Mibu's line works, but "you taught me and this sword alike" after a long clause reads stiff - "That this blade can be wielded to protect— / that is what you taught me, and this sword."
+- [ ] b347: SC_S/333/367/1 - わいは受け取れへん - "take it off ya" reads British/odd for Montenmaru's folksy voice - "I can't go acceptin' it."
+- [ ] b347: SC_S/333/400/2 - ほんどに、いいのがっで・・・ ("I was wonderin' if it's really okay") - "r-really, is it okay, I..." is a broken clause, the drawn-out stammer loses its sense - "I was jus' wonderin' if it's r-really okay..."
+- [ ] b347: SC_S/333/379/23-24 - 本当に良かったと思うてる was moved into row 23, so row 24 is only "...I mean it." That's acceptable, but row 23 is long with {pr25}. Confirm in-game that the 2-line box doesn't overflow.
+- [ ] b348: SC_S/333/411/0 - ど、どうじで: after the stutter the second word should be lower case. Suggest: "Wh-why ya makin' that face?"
+- [ ] b348: SC_S/333/415/0-1 - おでには明日がある。これは、{pr27}、おめが教えでぐれだ事だ ("I have a tomorrow; this is something you taught me"): "That's somethin'," can be read as "that's impressive". Suggest: "I got a tomorrow. And that, {pr27}—" / "is somethin' you taught me."
+- [ ] b348: SC_S/333/406/0 - ぞんな風にいってぐれるなんで: the line is a bit awkward. Suggest: "A-ha ha ha ha! Hearin' ya say somethin' like that,"
+- [ ] b348: SC_S/333/423/2-3 - 期待と役割の重さに身震いが登ってきやがる: the sentence doesn't hold together ("what's ahead... it's sendin' shivers right up me"). Suggest: "But now, thinkin' 'bout what's ahead and how heavy my part is—" / "I got shivers crawlin' right up my spine!"
+- [ ] b348: SC_S/333/429/9 - 長州軍は一気に駆け上る: "surges up" is unclear. Suggest: "...the Choshu army charges on in one great rush."
+- [ ] b348: SC_S/333/429/11 - この日本に居座り続けた: "this Japan" copies この too literally. Suggest: "...the shogunate that's squatted on Japan all that time!"
+- [ ] b348: SC_S/333/429/22 - 民の国に育まれた新たな政府: "raised up by the people's nation" reads stiffly. Suggest: "and hands it over to a new government born of a nation of the people..."
+- [ ] b348: SC_S/333/432/1 - 人のための世だ: Suggest: "It's s'posed to be a world for the people."
+- [ ] b348: Homura's dropped letters vary: "ta keep ya" (416/1) next to "for a bit" and "to tell" elsewhere. Leave for the polish pass.
+- [ ] b349: SC_S/333/436/0 - そう簡単に行くか―――とでもいいてェのか - "You wanna say" is stiff for Homura. - "You sayin' it won't go that easy—that it?"
+- [ ] b349: SC_S/333/444/1 - 大切な人のいる場所 - "a place where someone precious to you is" ends awkwardly. - "I bet it's... a place where someone precious to you lives."
+- [ ] b349: SC_S/333/468/12-13 - 志士の群れに加わる - "will go to the bands of patriots... and join their ranks" says "join" twice. - 12: "will look to the bands of patriots watching like hawks for a chance to topple the shogunate," / 13: "and throw in with them, no doubt..."
+- [ ] b349: SC_S/333/468/16-17 - 然らば儂は、 - the comma in "That being so, I, / mean to remain" breaks the sentence. - 16: "That being so, I" (drop the comma)
+- [ ] b349: SC_S/333/468/18 - 九桐の奴 - "that Kudo" loses the old man's gruff 奴. - "No doubt the same goes for that fellow Kudo."
+- [ ] b349: SC_S/333/468/6, 468/24 - 喃《のう》 - "Eh," is acceptable, but "I say," would carry his old-man register better.
+- [ ] b350: **471/0**: 作用 is a typo for 左様 ("Indeed"). "Just so" works. Optional: "Indeed, we are clumsy."
+- [ ] b350: **478/19**: 儂も変わったものよのゥ. The old-man よのゥ is flattened. Suggested EN: "My, how I have changed..."
+- [ ] b350: **480/3**: awkward wording. Suggested EN: "Do not tell me that by 'comrades' you mean coming with me."
+- [ ] b350: **486/2**: 見出せ has no object in English. Suggested EN: "Think it through well, and find your answer."
+- [ ] b350: **488/5**: 必ず is dropped. Suggested EN: "I shall surely live to see the purge of the patriots through to its end."
+- [ ] b351: SC_Y/311/0/9: JP いやはや、参ったよ is a rueful "goodness, I'm stumped." "Well, well, I'm at a loss." is a bit stiff. Suggested EN: "Goodness, what a fix I'm in."
+- [ ] b351: SC_Y/311/4/0: JP やはりそれか means "so it comes down to that." "So it is that after all..." is awkward. Suggested EN: "So it comes down to that after all..."
+- [ ] b351: SC_Y/311/5/5: In ―――すまん。 the word すまん means "thanks," and "I appreciate it" is fine. "—Thanks." would be terser and closer.
+- [ ] b351: SC_Y/410/1/3: JP この一覧を片づけておくれ means "get this ledger done." "clear this list" sounds like deleting it. Suggested EN: "work through this ledger for me."
+- [ ] b351: SC_Y/410/2/5: JP 嬉しいねえ. "That makes me happy, you know..." is flat for Tokisuza's wry voice. Suggested EN: "Now that warms my heart..."
+- [ ] b351: SC_Y/410/3/4–3/5: The JP そうやってのけるようになったら is translated twice: "just like that—" and then "if you could pull it off like that." Suggested EN: 3/4 "If you and Kyogo ever learned to whip through sums like these, just like that—" and 3/5 "—if you ever managed it,"
+- [ ] b351: SC_Y/318/3/2: 親父 to the teahouse owner. "Old man" is fine, but "Pops" fits Kyogo's swagger better.
+- [ ] b352: `SC_Y/512/1/1` - こんな喋りじゃいけないかい？ "I shouldn't talk like this, huh?" - "is that no way to talk?" reads a little stiff. - "—oh, guess I shouldn't talk like that, huh?"
+- [ ] b352: `SC_Y/514/2/1` - 大変―――だった？ - The dash breaks the line at an odd spot. - "Was it— hard for you?"
+- [ ] b352: `SC_Y/516/3/0` - 視線か - In archery this means her line of sight. "My eyes..." is vague. - "My aim... I thought I was keeping my eyes on the target, though."
+- [ ] b352: `SC_Y/415/2/0` - なんだ、そうなのか？ (said after the player answers no) - "What, really?" is a bit flat for Kyogo. - "What, you ain't?"
+- [ ] b352: `SC_Y/511/0/0` - よお。 - "Hello there." is slightly stiffer than Yukei's casual よお. - "Hey there."
+- [ ] b352: `SC_Y/514/0/5` - 姉ちゃん - "lady" works, but "miss" may suit a kid talking to a young woman better. - "Sorry, miss!! We're playin' tag!!"
+- [ ] b353: SC_Y/618/0/0 - んだと、こらァァッ = "What did you say?!" - "Whaddya say" usually means "how about it?", so this reads as an offer, not a threat - "Wha'd you say, ya bastard?!"
+- [ ] b353: SC_Y/618/0/6 - 八丁堀の旦那 - "Hatchobori sir" is stiff and in the wrong order - "...that's all, Mister Hatchobori, sir!"
+- [ ] b353: SC_Y/618/0/10 - Yosuke, おととい来やがれッてんだ - his rough voice goes flat - "Heh, and don't ya ever come back!"
+- [ ] b353: SC_Y/618/2/5 - たっぷり絞ってやろう = "I'll grill them" - "a good wringing" is an odd calque - "I'll grill them good in your stead."
+- [ ] b353: SC_Y/618/3/2 - 拳に…いい聞かせておけ (have a word with your fists) - the playful personification is lost - "Have a good talk with those dangerous fists of yours."
+- [ ] b353: SC_Y/618/4/2 - 袖の下 - "a bribe under the sleeve" says the same thing twice - "and slip them something under the table?"
+- [ ] b353: SC_Y/614/0/2 - 流行病 - "the epidemic" sounds too clinical - "the sickness going around,"
+- [ ] b353: SC_Y/614/3/0 - あなたらしい答えね - "an answer just like you" is awkward - "Hee hee. How very like you."
+- [ ] b353: SC_Y/613/3/3 - とはいえ - "Besides" is the wrong link word - "Still, me lookin' good in somethin' like this? I dunno."
+- [ ] b353: SC_Y/613/10/0 - え、笑顔とは - "A-A smile" stutters awkwardly - "A s-smile, you say—"
+- [ ] b353: SC_Y/613/2/1 - 赤銅ごしらえ - "shakudo" is obscure for players - "A shakudo-bronze fittin', ..." (only if it fits the budget)
+- [ ] b354: SC_Y/712/2/2 - 忙しい時はいつでもあるからねえ (everyone has their busy times) - EN reads stiffly - "Everybody's got their busy spells, after all."
+- [ ] b354: SC_Y/712/1/3 - 姐さん (big sis, as a courtesan says it) - "Big Sister" sounds stiff and formal for Orin - "Your big sis'll show you a good time."
+- [ ] b354: SC_Y/714/2/3 - Enku, old man, お主 - his old-man voice goes flat here - "Well now, my boy, why not come up / and have some tea?"
+- [ ] b354: SC_Y/811/1/2 - 等しく同じ色しか纏うことができない - "can wear no color but the same as all else" makes the reader stop - "can only be cloaked in one and the same color..."
+- [ ] b354: SC_Y/717/0/5 - 散歩―――というには (the pause before "stroll" is lost) - "A stroll— would be a bit far, wouldn't it?"
+- [ ] b354: SC_Y/811/3/2 - 俺は思うぞ - weak ending - "is important for a person. I truly believe that."
+- [ ] b355: SC_Y/812/1/0 - 俺も大好きだぜェェッ - the drawn-out ending is lost. - "Ah ha ha ha!! I love it toooo!!"
+- [ ] b355: SC_Y/813/9/2 - 散々店を眺めていた - 店 most likely means this shop's goods, not "the shops". - "He spent ages looking over the wares for anything to help with his fireworks,"
+- [ ] b355: SC_Y/818/2/0 - 夏といやあ、それだが - "summer means that" reads oddly. - "Sure, come summer, that's the one, but..."
+- [ ] b355: SC_Y/818/4/2 - こっち、頼むぜッ - "please" is too soft for Kyogo. - "Hey! Over here, if ya would!"
+- [ ] b355: SC_Y/910/4/7 - 遊んでるようにしか見えない - a bit stiff for Tokisuza. - "Do it like that and all it looks like is playing, you know."
+- [ ] b355: SC_Y/910/11/2 - みっちりみてやる - "going-over" can mean a beating or an inspection. - "Just for you, I'll drill you good and proper."
+- [ ] b356: SC_Y/911/1/5–6: その試しをやってるんですよ means "that's the test I'm running". The current "…even higher, / that's what." reads clumsily. Suggest "I'm running tests on how to launch fireworks even higher," / "you see. So, how'd you like the way that one went up?"
+- [ ] b356: SC_Y/916/5/0: あなたらしい答え means "an answer just like you". The current "That is an answer just like you." is stiff. Suggest "Heh. That is just the sort of answer I expected from you."
+- [ ] b356: SC_Y/918/7/3: いくらなんでも寄り過ぎか means "surely that's too many stops?". The current "even for me" is added. Suggest "so is that one stop too many, no matter how ya slice it?"
+- [ ] b356: SC_Y/916/2/1: after landing every throw dead center, こんなものですか is Suzuri talking herself down. "Is this the best I can do..." works. "I suppose this is about it..." also fits her coldness. Optional.
+- [ ] b356: SC_Y/918/12/0: the speaker label 花音の声 is still in Japanese. It should be "Kanon's Voice", like 武流の声 → "Takeru's Voice" in the glossary. This is outside the EN text, so it needs its own fix.
+- [ ] b356: Not a translation issue: the style reference lists アタシ for Kosuzu, but she uses ボク in this batch and everywhere else here. The style row needs updating. The EN text is fine.
+- [ ] b356: **Kyogo:** brash, dropped g's, "ain't", "ya".
+- [ ] b356: **Yukei:** plain 俺 register.
+- [ ] b356: **Suzuri:** formal, no contractions.
+- [ ] b356: **Misato:** soft.
+- [ ] b356: **Kanon:** rustic.
+- [ ] b356: **Jurota:** loanwords kept in quotes ("Hot Heart", "Pride", "Thunder").
+- [ ] b357: `SC_Y/1010/4/3`: キバるで → "Time to give it my all!!" carries キバる better than "here I go".
+- [ ] b357: `SC_Y/1010/7/1-2`: "thoughts of people of the past that I know" is clunky. Suggested: "what I know of the thoughts of people long past".
+- [ ] b357: `SC_Y/1011/0/4`: "the immature one is me" is stiff. Suggested: "No—perhaps it is I who am still green, for not sensing you."
+- [ ] b357: `SC_Y/1011/1/3`: "To drive them away as well— you sit there too." Suggested: "And to drive them off— you, sit there as well."
+- [ ] b357: `SC_Y/1011/2/4`: "Forgive me. I'm sorry, but…" apologises twice. Suggested: "Forgive me, but leave me be for now."
+- [ ] b357: `SC_Y/1012/1/1`: the capital "Joke" in quotes is wrong here. 冗談 is ordinary Japanese, not the English loanword ジョーク. Suggested: 'call what I just said a joke, 'kay?'
+- [ ] b357: `SC_Y/1012/3/0`: "Wh-What!!" → "Wh-What?!"
+- [ ] b357: `SC_Y/1015/1/0`: the speaker field 屋台の主人 is still Japanese (should it be mapped to "Stall Owner"?).
+- [ ] b357: `SC_Y/1018/1/6`, `2/1`, `2/6`: "piping" → "pipin'" to match Kanon's dropped g's.
+- [ ] b357: `SC_Y/1018/2/3-4`: す～ッ means refreshing. "Then ya feel all refreshed, / refreshed right from inside yer belly." reads better than "coolin'".
+- [ ] b357: `SC_Y/1018/7/2`: そ、そうそう！！ is a flustered change of subject, but "Y-Yes, that's right!!" reads like agreement. Suggested: "O-Oh, that's right!!"
+- [ ] b358: `SC_Y/1018/10/1-2` - Line 1 already asks "how long has it been", so 10/2 ("How long, I wonder?") repeats it. Suggested: 10/1 "I-I... someone speaking such kind words to me..." / 10/2 "When was the last time, I wonder?"
+- [ ] b358: `SC_Y/1110/2/5` - 手習い: "practice lessons" is clunky. Suggested: "...so it's lessons for just me again."
+- [ ] b358: `SC_Y/1110/4/4` - 縁の下 is the crawlspace under the veranda. Suggested: "under the porch!"
+- [ ] b358: `SC_Y/1110/8/6` - The JP 居たのかい is casual, but "you are here too?" reads stiff for Baigetsu's gentle 僕/～さ/～かい voice. Suggested: "Oh, Mana, you're here too? Practicing, are we?"
+- [ ] b358: `SC_Y/1110/8/7`, `8/9` - Mana's Kansai せんせ is flattened to "sensei". Optional: "Baigetsu-sensei" is fine, or "Baigetsu-sense".
+- [ ] b358: `SC_Y/1110/10/1` - "stretched my stroll out this far" is awkward. Suggested: "so I let my stroll bring me out this way."
+- [ ] b358: `SC_Y/1110/14/0` - 理屈 here means theory or reasoning. Suggested: "In the end, explanation is mere theory."
+- [ ] b358: `SC_Y/1111/0/6` - "shameful for a person" is unnatural. Suggested: "...is shameful for anyone..."
+- [ ] b358: `SC_Y/1111/4/2` - The trailing "is what I mean." is awkward. Suggested: "What I mean is, it is wrong to neglect the effort to keep one."
+- [ ] b358: `SC_Y/1113/4/2` - よろしくお願いします gets the same "I would be grateful" already used in 2/5. Suggested: "...so I expected it to take a while... I appreciate it."
+- [ ] b359: **1114/12/0** - なに、頭髪で - "What, with your hair!?" reads better.
+- [ ] b359: **1114/12/2** - "did that have that kind of meaning" is clunky. Use "is that what it was about...?"
+- [ ] b359: **1114/12/4** - "do" is unclear on its own. Use "a huge, towering hairdo".
+- [ ] b359: **1114/14/0** - "Something happy happened" is clunky. Use "Something wonderful happened today."
+- [ ] b359: **1116/2/0** - よォ is casual, so "Hello." is a bit flat. "Well, now." would also suit Mifuyu's stiff voice.
+- [ ] b359: **Em-dash spacing is uneven.** "presence—that" has no space, but 1116/4/2 "edge— that" and 1221/9/0 "Yes— gazing" do. Drop the space.
+- [ ] b359: **1116/11/4** - "a real one" would be clearer as "a real blade".
+- [ ] b359: **1116/12/2** - Use "Serves you right—" (same あんた problem as above).
+- [ ] b359: **1116/12/5** - "for that" is vague. The point is that the player shielded the cat: "D-Don't tell me... to protect it,"
+- [ ] b359: **1116/15/2** - 先客 here means another cat, not a person. Use "another cat might've already claimed it."
+- [ ] b359: **1116/16/2** - Use "Okay, training time!"
+- [ ] b359: **1116/21/1** - 防具 means kendo gear. Use "protective gear", not "armor".
+- [ ] b359: **1118/2/0, 3/0, 3/4** - Kanon's rustic voice is a bit flat in these lines:
+- [ ] b359: "Just wait a spell."
+- [ ] b359: "Well, I'll be~ Mister, don't ya like sweet things?"
+- [ ] b359: "Ya'll have to forgive me, it's just tea."
+- [ ] b360: SC_Y/1227/0/12 - こんな時こそ取り乱しちゃ駄目ですよね - the line is a question but ends in a period - "No, this is exactly when I mustn't lose my composure, right?"
+- [ ] b360: SC_Y/1227/0/14 - どれを頼りにしますか - "what" loses the "which one" that leads into the choice - "Faced with worry and suffering, which would you rely on?"
+- [ ] b360: SC_Y/1228/14/0 - そうか！！なら、よかったで～ - "Yeah!?" sounds unsure, but he's reacting happily to "I'm eating" - "Is that so!! Then that's a relief!"
+- [ ] b360: SC_Y/1310/1/3 - いくらだって、喜んでやる - "as much as ya like" reads oddly (he means however much it takes) - "I'd gladly do as much as it takes,"
+- [ ] b360: SC_Y/1310/4/2 - それよりも - "Instead—" is stiff - "Better yet—"
+- [ ] b360: SC_Y/1223/1/0 - そう・・・なのですね - "So... it is." is clipped - "So... that is how it is."
+- [ ] b361: **SC_Y/1311/2/2**: 甲斐あってか、それほど堪えはしない is cause and effect, so "but" is the wrong link. Use "so the cold doesn't bother me much either."
+- [ ] b361: **SC_Y/1311/1/2**: "Mito ronin who had fled their domain" says the same thing twice. Use "ronin who had fled Mito".
+- [ ] b361: **SC_Y/1313/4/1**: …犯していたのでは is a doubting question. Use "Could it be that I have been making a grave mistake all this time...?"
+- [ ] b361: **SC_Y/1313/3/0**: "A mirror... is it?" reads stiffly. Use "A mirror...?"
+- [ ] b361: **SC_Y/1315/12/0**: "Neither like nor dislike... is it?" reads awkwardly. Use "You neither like nor dislike them...?"
+- [ ] b361: **SC_Y/1314/0/3**: "talked with the children from the row house so much" reads awkwardly. Use "I had so many talks with the row house children!"
+- [ ] b361: **SC_Y/1312/2/1, 3/0**: Orin's ふふ comes out as "Hee hee", which is girlish. Her wry voice fits "Heh heh" better.
+- [ ] b361: **SC_Y/1315/7/2**: Mana's Kansai flavour is flattened. Use "Honestly, I just can't believe it, y'know."
+- [ ] b362: **SC_Y/1316/3/1**: JP いや、…極めて自然な事か is Mifuyu correcting herself in mid-thought. The EN drops the musing.
+- [ ] b362: Suggested EN: "No—I suppose it is only natural for you to come here."
+- [ ] b362: **SC_Y/1316/3/2**: JP 私がここにいる方が珍しい means "it's me being here that is unusual". "Rarer" reads oddly.
+- [ ] b362: Suggested EN: "It is my being here that is unusual."
+- [ ] b362: **SC_Y/1316/3/3**: JP それよりも、最近、何だか. "More to the point, lately, somehow" is a stack of commas.
+- [ ] b362: Suggested EN: "But lately, for some reason, even when I sleep I do not feel rested."
+- [ ] b362: **SC_Y/1316/5/2**: JP それは―――すまなかった means "Then I apologise." "That is—I am sorry" reads like a broken sentence.
+- [ ] b362: Suggested EN: "I see—I apologize."
+- [ ] b362: **SC_Y/1316/5/3**: JP 実戦で. "In real battle" is stiff.
+- [ ] b362: Suggested EN: "...I shall make amends on the battlefield."
+- [ ] b362: **SC_Y/1316/6/2**: JP つまらん事 here means "pointless", not "dull".
+- [ ] b362: Suggested EN: "There is no point in thinking too hard."
+- [ ] b362: **SC_Y/1316/6/7**: JP おもしろい物言い. The clause order is clunky.
+- [ ] b362: Suggested EN: "Truly, I have begun saying amusing things. Even I can tell."
+- [ ] b362: **SC_Y/1316/7/0 and 10/0**: the ruby glosses are kept as parentheses. That works, but "Merci (thank you)—." leaves a stray "—." at the end.
+- [ ] b362: Suggested EN for 10/0: "Merci (thank you)—"
+- [ ] b362: **SC_Y/1318/0/4**: JP ね？ is a "say" that turns to the listener. "—Hey?" is a dangling question.
+- [ ] b362: Suggested EN: "Oh, right! Hey—"
+- [ ] b362: **SC_Y/1318/5/1**: JP お疲れさま. "Thank you for your hard work" is a stiff calque for Misato.
+- [ ] b362: Suggested EN: "You work so hard. But... please be careful."
+- [ ] b362: **SC_Y/1318/10/1**: JP 何だか、お客さんさ多くて. The EN is clumsy.
+- [ ] b362: Suggested EN: "Seems like there's awful many customers today..."
+- [ ] b362: **SC_Y/1318/11/1**: JP …頼まれてたっけか？ asks "did they really?" The EN is flatter.
+- [ ] b362: Suggested EN: "Did they really order somethin' that sweet...?"
+- [ ] b363: SC_Y/2720/1/0: そう思うんか！！ is just "you think so?!". "too" is added. Suggested EN: "Nyahahahaha!! Oh yeah? Ya really think so?!"
+- [ ] b363: SC_Y/2720/3/0: 歯切れ悪い means wishy-washy or noncommittal, not mumbling. Suggested EN: "What's this, what's this? Quit hemmin' and hawin'."
+- [ ] b363: SC_Y/2722/1/2: In 燃えてきたぜええええッ the drawn-out ending is lost. Suggested EN: "Whoooa, I'm all fired uuup!!"
+- [ ] b363: SC_Y/2723/2/1: The JP says things lined up neatly on the shelves, not the shelves themselves lined up, and ですよね asks for agreement. Suggested EN: "When things sit in neat rows on the shelves like this, it feels very pleasant, does it not?"
+- [ ] b363: SC_Y/2723/4/1: The tag "am I not" needs a question mark. Suggested EN: "...I am the strange one, am I not?"
+- [ ] b363: SC_Y/2723/8/3: Nagare just said he knows who did it, so "Someone" sounds wrong. Suggested EN: "Right, nothing was taken. She just tore the place up."
+- [ ] b363: SC_Y/2724/1/2: "timely" is repeated from 0/4. Suggested EN: "Ah, what luck. I was hoping someone would test it for me, you see."
+- [ ] b363: SC_Y/2724/1/4: "I'd wager" is forced in here. すごいんですよ is plain enthusiasm. Suggested EN: "It's marvelous, you see! It holds everything from medicine to smoke bombs to small explosives!!"
+- [ ] b363: SC_Y/2724/1/5: ささ urges someone on ("come now"). "There, there" is what you say to comfort someone. Suggested EN: "Now then, I'll fit it on for you right away."
+- [ ] b364: SC_Y/2726/2/7 - 許してくれ = "forgive me" - "Please excuse me" reads as leaving, and the next line (2/8) already is "...I take my leave." - "I am sorry for such a foolish invitation. Forgive me."
+- [ ] b364: SC_Y/2726/3/2 - 伊達や酔狂で = "for show or on a whim" - "against one's grain on a whim" is clunky - "To take up a weapon that goes against one's nature, for show or on a whim, is not to be done."
+- [ ] b364: SC_Y/2726/14/0 - Mibu's ふッ is a soft scoff, not irritation - "Hmph" is a bit harsh - "Heh... What eccentrics."
+- [ ] b364: SC_Y/2727/1/5 - それこそ滑稽 = "that is what's truly comical" - the punchline is buried in the sentence - "Now it's called refined, an art. Don't you think that itself is comical?"
+- [ ] b364: SC_Y/2727/3/2 - 心が晴れた = "my spirits lifted" - "cleared my heart" is too literal - "...your words somehow lifted my spirits."
+- [ ] b365: `SC_Y/2820/4/0`: やっぱり！？ is her eager reaction to the player's answer. "I knew it?!" reads like a typo. Suggest "Thought so?! I know all about it, see."
+- [ ] b365: `SC_Y/2820/4/1`, `5/1`: 《冬眠》 is a word she has learned. Dropping the g inside the quotes ("hibernatin'") looks odd. Suggest "hibernation".
+- [ ] b365: `SC_Y/2728/10/1`: "About what if something happened to you..." is broken grammar. Suggest "Thinkin'... what if something happened to you..." or "In case something happens to you..."
+- [ ] b365: `SC_Y/2728/11/6`: the けど is not a contrast. Suggest "This time it's a handheld one, and compared to the reed fireworks we've had,"
+- [ ] b365: `SC_Y/2728/11/1`: clunky. Suggest "I left something at the shop where I bought what you asked for..."
+- [ ] b365: `SC_Y/2728/8/1`: いっときますけどね has no "But". Suggest "J-Just so you know!"
+- [ ] b365: `SC_Y/2728/12/1`: 身近 means part of everyday life, not "familiar". Suggest "...fireworks will become part of people's everyday lives."
+- [ ] b365: `SC_Y/2728/5/0`: Kanon's line is flattened. Suggest "Well, I'm in the middle of work, so I'd best be goin'."
+- [ ] b365: `SC_Y/2820/12/1`: 挙げてみた refers to all three options he listed. Suggest "I listed them as they came to mind, but"
+- [ ] b365: `SC_Y/2820/11/1`: 俳人 means haiku poet. Suggest "my haiku poet's heart stirs as well."
+- [ ] b365: `SC_Y/2821/1/7`: Suggest "Really, what do you think is wrong with me?"
+- [ ] b365: `SC_Y/2821/3/2`: Takeru calls her "Miss" in 2728, here "the young miss". Suggest "Miss tells me so, too—" or keep "the young miss" everywhere.
+- [ ] b365: `SC_Y/2821/7/4`, `8/2`: "this baby" for 剣《コイツ》 may not read as the sword. Suggest "this blade here".
+- [ ] b366: `SC_Y/2823/4/0` - よく分かりましたね - "You saw it well." is unnatural. - "Well spotted." or "You saw through it."
+- [ ] b366: `SC_Y/2823/5/2` - 叩き付けられては - "him" has nothing it refers back to. - "True, if one were struck with this, even a grown man would be knocked flat, but..."
+- [ ] b366: 暗器 is "concealed weapon" in 2/3 and 6/2 but "hidden weapon" in 2/4. Pick one.
+- [ ] b366: `SC_Y/2823/11/1` - 一歩も退かない - "To not give a single step" is awkward. - "You do not yield a single step, even before a piece such as this."
+- [ ] b366: `SC_Y/2822/12/1` - 甘いがゆえの最中 - the line is stiff. - "Sweetness is what makes a monaka, and what makes the "Monaka Moon.""
+- [ ] b366: `SC_Y/2825/4/0` - 一緒なら・・・？ (she repeats the player's "if we're together") - "If it's together...?" is unclear. - "If we're together...?"
+- [ ] b366: `SC_Y/2825/4/1` - "My, aren't you saying something tantalizing." is wordy. - "My, what a tantalizing thing to say."
+- [ ] b366: `SC_Y/2825/2/0` - そうだね - "that's right" is flat for Kikyo. - "Heh heh heh, isn't it, though?"
+- [ ] b366: `SC_Y/2824/0/1` - Inugami's row asks for few contractions, but this line has "I've". - "I have had craftwork jobs pushed on me..."
+- [ ] b367: SC_Y/2826/8/1 - 胸を張って答えられる = "can answer proudly" - "with your chest out" is a literal calque of the idiom - "I envy you, able to answer so proudly like that."
+- [ ] b367: SC_Y/2826/6/7 - 教えるのが得意な方か = "are you good at teaching" - stiff even for Mifuyu - "Are you any good at teaching others?"
+- [ ] b367: SC_Y/2826/9/0 - 私と同じだな = "same as me, then" - "The same as I..." reads oddly - "I see. Just as it is for me..."
+- [ ] b367: SC_Y/2826/18/1 - 縁のない感情 = "a feeling foreign to you" - "little meaning for" shifts the nuance, and "people like you" can sound condescending for あなたがた - "Yes, perhaps it is a feeling foreign to all of you."
+- [ ] b367: SC_Y/2826/19/4 - "—." is an odd pairing; it mirrors the JP ―――． but looks like a typo in English - "Dieu vous soit en aide (may God help you)—"
+- [ ] b367: SC_Y/2827/4/3 - 同じ意味合いを持つ = "carries the same significance" - "holds the same meaning" is slightly vague - "might be seen as Fudo Myoo, who carries the same significance..."
+- [ ] b367: SC_Y/2827/5/4 - 蘇ってなお = "even after being revived" - "even revived" is clipped - "He prided himself as the strongest, and even after reviving, still sought strength..."
+- [ ] b367: SC_Y/2827/9/1 - 信じるように生きる = "live as I believe I should" - "the way I believe in" is awkward - "I'll live as I believe I should—"
+- [ ] b368: `SC_Y/2828/9/0` - いうてはみたものの ("easy to say, but") - "I said it, but" reads oddly, because the player is the one who picked the hairpin. Suggest "A hairpin, huh. Hmmm... Easy to say, but".
+- [ ] b368: `SC_Y/2828/11/0` - さすがはあんさんや ("just what I'd expect of you") - "that's ya all over" is a bit muddy. Suggest "Oh, knew I could count on ya, pal."
+- [ ] b368: `SC_Y/2920/4/1` - 五体満足でとはいわんが ("I won't ask for you in one piece") - "I will not say in one piece" is clumsy. Suggest "I will not ask that you come back in one piece, but come back, at least."
+- [ ] b368: `SC_Y/2920/3/0` - "I'll give you that" has a contraction, and Inugami mostly speaks without them. Suggest "you are an honest one, I will grant you."
+- [ ] b368: `SC_Y/2920/4/3` - 食い扶持にありつく ("get to live off this new income") - "enjoy" is weak. Suggest "before I could cash in on this new livelihood."
+- [ ] b368: `SC_Y/2828/5/4` - おめさんの分まで ("in your place too") - "for your share too" is stiff. Suggest "I'll clear snow twice as hard to make up for you!!"
+- [ ] b369: SC_Y/2923/3/2 - そうもいってられない: "I can't afford to be picky" - the literal "say that" is unclear - "But I suppose I can hardly afford to be choosy..."
+- [ ] b369: SC_Y/2923/6/1, 15/2 - Nagare uses contractions here ("it's", "you're") but nowhere else in the scene ("I cannot", "I shall") - "Now that it is decided, I must start preparing at once." / "If you are in no hurry, you should stay and relax awhile."
+- [ ] b369: SC_Y/2923/7/0 - ふふ - "Heh." sounds smug for Suzuri's quiet laugh - "Hm hm. Still fretting, Brother?"
+- [ ] b369: SC_Y/2923/8/2 - ～ませんから gives the reason for clearing the storehouse, and the "since" link is lost - "Since we must leave this place empty for a while."
+- [ ] b369: SC_Y/2924/1/2 - 余計な装飾など無用なだけかもしれない - "Needless decoration may be of no use" repeats itself - "Fancy decoration may just be pointless there."
+- [ ] b369: SC_Y/2926/1/1 - "too" appears twice in one line - "You here to train too? We've got a rare face here today."
+- [ ] b369: SC_Y/2926/2/3 - 技は千葉、位は桃井、力は斎藤 - the saying's parallel structure breaks - "Like they say: Chiba for technique, Momoi for poise, Saito for power—that sorta thing."
+- [ ] b369: SC_Y/2926/4/5 - the JP is a statement, but the EN ends in a question mark ("their secret art?") - "makin' it their secret art—I'll admit that impressed me some."
+- [ ] b369: SC_Y/2926/6/7 - さっきの蓬莱寺の話じゃないが - "not to echo" reads stiff - "Well, kinda like what Horaiji was sayin' just now,"
+- [ ] b369: SC_Y/2926/10/0 - 三竦み is a three-way, rock-paper-scissors deadlock - "Hmm, sounds like the three of us are a three-way standoff, then."
+- [ ] b370: SC_Y/2927/1/0 - ほう、さすがだな (he's impressed the player knew) - "Oh, impressive." is a bit flat - "Hoh, as expected of you."
+- [ ] b370: SC_Y/2927/2/2 - お前にはあまり関係のない話 - the phrasing is stiff - "Well, I doubt it concerns you much."
+- [ ] b370: SC_Y/2927/5/3 - 数が多すぎて吃驚 - "I'm shocked" reads oddly - "but there's so many, it's crazy!!"
+- [ ] b370: SC_Y/2928/5/5 - ほな、これで～ - "that's it from me" sounds like a broadcaster signing off - "Well, I'll be off~ See ya!"
+- [ ] b370: SC_Y/2928/17/1 - なんか駄目なんだよなあ (she can't cope with it) - "no good at it" is ambiguous - "Me, I just can't handle it somehow."
+- [ ] b370: SC_Y/2928/22/2 - 気のおけない友達 - "you can be easy around" is awkward - "sometimes it's better with friends you can relax around."
+- [ ] b370: SC_Y/2928/28/3 - そういって一体何皿食うのだ - "saying that" is clunky - "...And just how many plates will that make, then?"
+- [ ] b370: SC_Y/2928/33/0 - とにかくお団子だってば - "I said it's dango" is slightly off - "Geez! Dango, and that's final!!"
+- [ ] b371: SC_I/1618/2/2–2/3 - 概念 sits on the second page. The EN split reads oddly ("…rich and poor— / notions, nothing more.") and "nothing more" is added. - "Such things are mere notions, valid only at the shogunate's feet," / "where high and low, rich and poor, are kept apart."
+- [ ] b371: SC_I/1715/4/0 - 分からない、か - "is it?" is a calque. - "You do not know, then."
+- [ ] b371: SC_I/1710/1/1 - grammar: "Neither I nor my spear is anything so grand."
+- [ ] b371: SC_I/1710/0/4 - clunky. - "Watching me try to cut this—Nachi Falls..."
+- [ ] b371: SC_I/1610/2/6 - 不様 means disgraceful, and "sorry" is weak. - "…anything as disgraceful as catching a cold through carelessness."
+- [ ] b371: SC_I/1715/0/5 - "after all" is odd here. - "What of you? Do you think one needs time alone?"
+- [ ] b371: SC_I/1715/3/1 - 考え here means views. - "Everyone sees things their own way, after all."
+- [ ] b371: SC_I/1711/3/2 - 短絡的 means simplistic, not short-sighted. - "That's awful simple-minded of you..."
+- [ ] b371: SC_I/1710/3/4–3/5 - 見極める here means coming to accept. - "…to accept that it can't be cut..."
+- [ ] b371: SC_I/1618/8/5 - "ease" is flat for 余裕. - "Well, maybe we could use a little of that breeziness, though."
+- [ ] b371: SC_I/1711/4/4 - the JP is a coaxing question. - "C'mon, let's go, yeah?"
+- [ ] b372: SC_I/1716/1/0, SC_I/1716/3/0 - ふふふ / ふふふッ (Mikazuchi) - "Hee hee" is Aoi's girlish device; on a calm male missionary it reads as giggling - "Heh heh," / "Hm hm,"
+- [ ] b372: SC_I/1810/0/0 - おう (Kudo greeting the player) - "Oh." is flat - "Hey."
+- [ ] b372: SC_I/1811/0/1, 0/3, 1/0, 1/1 - Kikyo - dropped g's plus "ain't" push her toward rustic speech; her row is sultry and worldly ("you fellas", "My, how bold."). Keep a few contractions and drop "ain't": "You really are dependable, aren't you?"
+- [ ] b372: SC_I/1811/7/2 - あたしはか弱い女だからいいのさ - "so it's fine" kills the joke - "I'm just a frail little woman, so I'm excused."
+- [ ] b372: SC_I/1817/0/6 - 面白いもの right after 面 (masks) is a small pun - "Nothing here to amuse you, surely." (the pun can't really be kept; acceptable as is)
+- [ ] b372: SC_I/1818/1/0 - そうか。ならばよかった。 - "Then good." is stiff - "I see. Good, then."
+- [ ] b372: SC_I/1911/5/1 - やはり dropped; "Kamigata" may be obscure - "As I thought, next to Kamigata, Edo's history is still shallow."
+- [ ] b372: SC_I/1911/8/2 - 手段は選ばねェ - "I ain't pickin' my methods" is a calque - "At this point, I'll use any means I gotta."
+- [ ] b373: SC_I/1911/13/1 - 人の集まる所で情報収集 - "gatherin'… where folks gather" repeats the word - "Truth is, I was thinkin' of pickin' up some news where folks crowd together."
+- [ ] b373: SC_I/1915/0/1 + 0/2 - 《気配》 (aura/presence) vs 空気 (air) - both lines say "air", so the contrast between the site's aura and the air he breathes is lost - "…the aura of Mount Futara is clear."
+- [ ] b373: SC_I/1915/3/1 - 足腰を鍛える - "legs and hips" is a literal calque - "…a fine place to strengthen the legs."
+- [ ] b373: SC_I/1915/2/4 - 何、だからといって気を張る事はない - "Still, that is no reason to be tense." reads stiff - "Now, that's no reason to be on edge."
+- [ ] b373: SC_I/2010/0/0, 1915/0/0 - よう、お前か - Kozunu never uses contractions, so a casual よう greeting comes out stilted ("Hey, it is you.") - "Hey, it's you." Allow light contractions in his casual lines.
+- [ ] b373: SC_I/2010/2/2 - ましてや、お前の言葉だ - "Above all" is off: ましてや means "all the more since" - "And from you, no less. I will accept them gratefully."
+- [ ] b373: SC_I/1916/0/7 - いらしてたんですね - "So you had come." is unnatural - "Good day. I didn't notice you'd arrived." (or "…I had not noticed you arrive." to keep his no-contraction voice)
+- [ ] b373: SC_I/1916/3/5 - この場をお貸しします - "lend you this place" is a calque - "This place is always open to you."
+- [ ] b373: SC_I/1917/0/5 - 試しに君にも見てもらう - "as a test" is clunky - "Perhaps I will have you look them over too."
+- [ ] b373: SC_I/1917/4/2 - 神楽などで道化た素振りで舞う - "It dances" makes the mask the dancer - "It is worn for clownish dances in kagura and the like, but"
+- [ ] b373: SC_I/2010/6/2 - その恩恵、ちゃんと受ける事ができる - "fair and square" is added - "Now ya get to reap the reward—"
+- [ ] b374: **SC_I/2012/0/1, 2/1 and 3/2-3/3**: Kikyo says "ain't" and drops g's here too ("considerin'", "don'tcha"). Polish toward wry and worldly: "isn't it", "considering".
+- [ ] b374: **SC_I/2016/0/1**: ふふ is rendered "Hee hee", which is Misato's giggle. For a calm male missionary, "Heh heh" or a quiet "Hm hm" fits better.
+- [ ] b374: **SC_I/2016/1/2-1/3**: "for people to judge people— or at least, to do so lightly—must not be." is stilted. Better: "The Lord teaches that people judging people— / or at least doing so lightly—is not to be done."
+- [ ] b374: **SC_I/2016/3/1**: 示した言葉 is rendered "the words you have shown". Better: "the words you offered".
+- [ ] b374: **SC_I/2017/2/6**: そうだ is rendered "Yes.", which is a calque. Better: "Ah, that's right."
+- [ ] b374: **SC_I/2011/8/3**: 俺はいいんだよ！！ is rendered "I'm fine!!", which is ambiguous. It means "It doesn't apply to me!!" Better: "That's different for me!!"
+- [ ] b374: **SC_I/2011/10/0**: "conversation you are having" is stiff. "you're having" reads better. Nagare can keep his formal register elsewhere.
+- [ ] b375: SC_I/2111/1/1, 1/2, 3/1, 3/2, 4/1, 5/0: Nagare's Japanese is relaxed (〜んだ, 〜かい, 〜でね, 〜んでな). The English has no contractions anywhere, so it sounds stiff and close to Suzuri's cold register. Suggestions: "I've already closed up shop and I'm heading back to the village." / "Oh, right. Tomorrow I'm heading a fair way out to buy stock," / "I'm off to look for a tea set tomorrow, as it happens." / "Well, I've got to get home and get ready."
+- [ ] b375: SC_I/2115/3/2: 妖刀《こいつ》がお前に危害を加えんとも限らない means "this cursed blade may well harm you." "There is no telling this cursed blade will not do you harm" is awkward. Suggest "For there is no telling when this cursed blade of mine might harm you." The reading こいつ could also come through as "this thing at my side."
+- [ ] b375: SC_I/2115/3/0: いい心がけ → "That is commendable." reads better than "a good attitude."
+- [ ] b375: SC_I/2116/3/1: "If you like, would you try telling me?" is a calque. Suggest "If you like, would you care to tell me about it?"
+- [ ] b375: SC_I/2110/0/2: 古武術 → "ancient martial arts" sounds more natural than "the old martial arts."
+- [ ] b375: SC_I/2110/8/2: "still… somehow" says the same thing twice. Suggest "I still find a way to have fun in it."
+- [ ] b375: SC_I/2111/11/3 vs 12/1: The same line (さあさあ / さァさァ、急がないと日が暮れる) is translated two ways, "Come on, come on" and "Come along now." Pick one.
+- [ ] b376: SC_I/2211/17/3 - 猫にでも借りる, the idiom 猫の手も借りたい ("so busy I'd borrow the cat's paws") - "a cat's" leans on the earlier "hands" and the joke lands faintly - "If I need more hands, I will borrow the cat's paws."
+- [ ] b376: SC_I/2211/14/6, 17/1 - Nagare's JP is relaxed (どうだい？, ～さ, いえんさ) - the English has no contractions anywhere and reads stiffer than the JP - allow a few: "I can't press you." / "What do you say?"
+- [ ] b376: SC_I/2212/0/6 - うむ―――、そうだな, a thinking pause before he passes the question on - "I suppose so" reads as agreeing he is weak - "Mm—let me see."
+- [ ] b376: SC_I/2212/4/1 - 仲が悪いように見えて, "you two seem not to get along" - "at odds" has no object, so it's unclear who with - "You two seem to clash, yet you think just like Okitsugu."
+- [ ] b376: SC_I/2212/3/2-3/4 - the split sentence is clunky - 3/2 "Ready plan after plan," / 3/3 "and stay flexible—that this is the key to victory" / 3/4 "is something I agree with too."
+- [ ] b376: SC_I/2211/21/2-21/3 - "how grateful / I am for that, I really see it now" is awkward across the split - 21/2 "we never go hungry—and how lucky that is" / 21/3 "is somethin' I really see now."
+- [ ] b376: SC_I/2212/0/0 - 御屋形様ァ, a child's drawn-out call - the stretch is lost - "Hey, Masterrr,"
+- [ ] b376: SC_I/2210/3/1 - 山は山でも上下《かみしも》が違うと - the 山 ("mountain") framing from the tengu is dropped for "Same country and all". The Kamigata/down-here sense survives, so this is acceptable. Optional: "Mountains or not, up in Kamigata and down here the heat's just different, huh."
+- [ ] b376: SC_I/2211/7/5 - "frustration— somethin'" puts a space after the em dash, which is inconsistent with other lines. Optional: "frustration—somethin' like that."
+- [ ] b377: SC_I/2213/3/1 - 試してみるか (Kudo deciding to try it himself) - "Should I" turns it into a question to the player - "Guess I'll give it a try—"
+- [ ] b377: SC_I/2215/8/0 - ええがあ～？ (いいか, "listen up / got it?") - "Get it?" reads like a joke setup - "Got it? See, like this,"
+- [ ] b377: SC_I/2215/11/3 - ぶきっちょ with emphasis dots - the hyphen spelling "c-l-u-m-s-y" reads like a stammer - "and when a real clumsy guy like me eats 'em,"
+- [ ] b377: SC_I/2217/2/0 - では頼もうかの (asking for help) - "Then I shall ask you." is stiff - "Then I shall rely on you."
+- [ ] b377: SC_I/2311/5/0 - だよなあ―――、《打ち壊し》 - "Right?—" punctuation is clumsy - "Right—a "rice riot.""
+- [ ] b377: SC_I/2311/9/4, 10/0, 10/1 - Nagare uses casual 俺/～だな/～かな - no contractions ("was it not?", "it is business") makes him stiffer than the JP; he has no style-reference row, so check against his other scenes - e.g. "Oops, that was a little tactless of me, huh?"
+- [ ] b377: SC_I/2311/11/2 - 一輪挿しもないだろう - rhetorical question has no "?" - "when you can't even eat, who needs a bud vase?"
+- [ ] b377: SC_I/2311/14/3 - "what— times" - space after the em dash, unlike the other rows - "Tell ya what—times like these, let's laugh. Right?"
+- [ ] b377: SC_I/2311 Kikyo - dropped g's (runnin', comin', depressin', thinkin') aren't in her style row (sultry, teasing). Fine as Edo flavour; check it matches her other scenes.
+- [ ] b378: SC_I/2312/2/4: 闘い以外の事に、このような事をするなど. Hyo means using Ganryu for something other than battle. "doing such a thing for something other than battle..." stumbles and loses the puppet. Suggested: "using it like this, for something other than battle..."
+- [ ] b378: SC_I/2312/0/6: あ・・・ああ・・・. Here ああ is a flustered "yes" to the villagers' thanks. Suggested: "Ah... y-yes..."
+- [ ] b378: SC_I/2315/1/5 and SC_I/2315/3/4: すまんが、また後でな. "Forgive me—later." is clipped and odd. Suggested: "Forgive me, but I will see you later."
+- [ ] b378: SC_I/2315/5/5: 山とは・・・いいものだとは思わないか. "do you not think they are good?" is stilted. Suggested: "Mountains... are they not a fine thing?"
+- [ ] b378: SC_I/2315/5/0: お前か・・・. Suggested: "Oh, it is you... I was just looking at the mountain."
+- [ ] b378: SC_I/2315/7/0: お前にはわからないか. This is a rueful question, not a flat statement. Suggested: "So you do not understand..."
+- [ ] b378: SC_I/2315/12/4: 一緒に寝るど. "If ya sleep with him" gives an unintended innuendo. Suggested: "Snuggle up with him at night, he's real warm and cozy, see?"
+- [ ] b378: SC_I/2315/12/1: いねえのがあ is a sympathetic question. Suggested: "Ya ain't got no mountain friends, huh."
+- [ ] b378: SC_I/2316/2/0: どのようにも変わることができる. Suggested: "People can become anything at all."
+- [ ] b378: SC_I/2316/3/1: Mikazuchi is echoing the player's answer. Suggested: "You say people... cannot change..."
+- [ ] b378: SC_I/2316/8/1: "a good country" is said twice. Suggested: "This country is sure to become a good one."
+- [ ] b378: SC_I/2311/16/2: this is a rhetorical question, so end it with "?" ("...who's got Yoshiwara money anyway?").
+- [ ] b378: SC_I/2311/16/1: 余裕 here means being relaxed. Suggested: "If ya don't loosen up a bit, you'd just stick out at Yoshiwara, I reckon."
+- [ ] b378: Ganryu, Ran'o, Okitsugu, Kido Clan, Hyo-sama and Mon-chan are correct.
+- [ ] b378: "America" in SC_I/2316/6/1 is allowed: the glossary row is 米国 / アメリカ -> America / US, with "US" only in the squadron name.
+- [ ] b378: **Montenmaru:** Kansai banter comes out folksy and jokey.
+- [ ] b378: **Hyo:** her わらわ/じゃ princess register stays formal with no contractions.
+- [ ] b378: **Taizan:** his rustic accent stays.
+- [ ] b378: **Mikazuchi:** keeps his sermon cadence.
+- [ ] b378: **Chris:** stays bright and full of loanwords.
+- [ ] b379: **SC_I/2317/0/2**: the dash is in an odd place. Suggest "If there is— look at this mask."
+- [ ] b379: **SC_I/2317/3/2**: 心の持ち様 comes out stiff as "set your heart". Suggest "That is what a frame of mind is."
+- [ ] b379: **SC_I/2318/0/3–4**: the negation is used up on page 3, so 「というものではない」 lands flat on page 4 as "nothing like that." Suggest 0/3 "It's not like going to some set place will tell me what I want to know right away—" and 0/4 "it doesn't work that way."
+- [ ] b379: **SC_I/2410/1/1**: reads awkwardly. Suggest "Are you out for a walk too? I am fetching water and wandering a little."
+- [ ] b379: **SC_I/2410/9/1**: suggest "...Asking you to find something in it is asking too much."
+- [ ] b379: **SC_I/2411/2/1, 5/0**: Nagare's casual 〜かい/〜てるんでな comes out a bit stiff with no contractions. Suggest "I wasn't always fond of it myself." and "I've got a client waiting."
+- [ ] b379: **SC_I/2411/2/3**: the hedge (〜かもしれない) is lost. Suggest "Perhaps... it's partly a reaction to that."
+- [ ] b379: **SC_I/2411/9/2**: clunky. Suggest "Nothin' beats a season you can just laze through."
+- [ ] b379: **SC_I/2411/14/1**: missing question mark. Suggest "...you won't need supper, will you?"
+- [ ] b379: **SC_I/2411/14/2**: in あたした《・》ち《・》 the dots stress "we, not you", which is why Kazamatsuri protests. "The two of us" is unclear about who is going. Suggest "It's about suppertime, so the rest of us will be headin' home now."
+- [ ] b380: SC_I/2415 (Taizan, many rows) - 〜 is rendered as "~". The style rule says 〜 becomes a repeated letter, used sparingly. Suggest dropping most of them ("That sound's just real nice." / "makes good wood for a house.") and repeating a letter in a few ("Geee, I'm real happy...").
+- [ ] b380: SC_I/2415/2/0 - そうがあ、おでも葉は好ぎだあ - comma splice. - "Is that so? I like leaves too."
+- [ ] b380: SC_I/2415/4/0 - おーおーおー - "Oh-ho-ho" reads like a haughty laugh. - "Ooh, ooh, roots are nice~, I like 'em too~."
+- [ ] b380: SC_I/2415/7/0 - や～れやれ is relief or exasperation, not surprise. - "Sheesh, the noisy one finally left."
+- [ ] b380: SC_I/2414/2/0 - すまんな here means gratitude more than apology. - "Thank you. I did not know you cared so much for this village."
+- [ ] b380: SC_I/2416/2/4 - the opening is slightly awkward. - "When it comes to fighting for what you believe in, I agree completely."
+- [ ] b380: SC_I/2416/4/1 - "whatever the times" is stiff. - "By believing God is the light and the hope, no matter what,"
+- [ ] b380: SC_I/2416/8/0 - これは――― - "Why—" is odd here. - "Ah— Welcome."
+- [ ] b380: SC_I/2417/0/7 - そなたにわかるかえ - "Do you understand?" flattens Hyo's soft, archaic かえ. - "Can you understand that, I wonder?"
+- [ ] b381: **SC_I/2520/1/1**: いやはや、あかん。ほんまにあかんわあ is about being worn out from overtraining. "no good" reads stiff. Try: "Man oh man, I'm beat. Really, truly wiped out."
+- [ ] b381: **SC_I/2521/4/1**: "In this Edo" reads like a calque of この江戸では. Try: "Here in Edo, ..."
+- [ ] b381: **SC_I/2521/6/1**: 座敷遊び means parlor entertainments. "and pleasure houses" is added. Try: "for parlor amusements."
+- [ ] b381: **SC_I/2521/11/2**: The こそ nuance is lost: he puts up with the touting only because it is the price of fine antiques. Try: "I only bear it because it's the hard road to fine antiques."
+- [ ] b381: **SC_I/2525/6/1**: 大禍時 is the same reading (Omagatoki) written with different kanji. The EN loses that it is the same word. Try: "In olden times, they say it was also written "Omagatoki," the hour of great calamity."
+- [ ] b381: **SC_I/2525/8/1, 10/4, 11/0**: Homura's swaggering 俺様 comes out as a plain "my" or "me". Use "yours truly" once or twice, e.g. 11/0 "Explosive firepower's what suits yours truly!!"
+- [ ] b381: **SC_I/2525/10/0**: なんだ, 狙撃かァ means "so it's sniping, huh". "what's this" reads oddly. Try: "Ohh, so you're sayin' sniping, huh!?"
+- [ ] b381: **SC_I/2525/14/4**: "gets a turn... take turns" says the same thing twice. Try: "Gwa ha ha ha!! I'll give everybody a ride, one at a time~."
+- [ ] b381: **SC_I/2525/19/1**: Coming from Taizan, 兄ちゃん fits better as "fella" than "mister": "this fella's gonna play with us too!!"
+- [ ] b382: SC_I/2527/1/1: 人形の村 means the puppet-makers' village (Hyo's home, see Ganryu). "village of puppets" reads as if the villagers were puppets. Suggest: "If I had not been born in a puppeteers' village, if the village had not been destroyed,"
+- [ ] b382: SC_I/2527/1/4: そんな事ばかりを考える means "I think of nothing but such things." "Such thoughts are all I have" shifts the sense. Suggest: "I think of little else. Especially on rainy days like this..."
+- [ ] b382: SC_I/2527/3/1: "of no need to you" is awkward. Suggest: "You surely have no need of such things."
+- [ ] b382: SC_I/2611/0/0: おや…のかい has Kikyo's wry lilt, and "Well, so you came here too." is flat. Suggest: "Oh my, so you came here too?"
+- [ ] b382: SC_I/2611/1/3: 他人のような気がしなくて is about the unseen flute player, not the sound. Suggest: "Somehow whoever it is doesn't feel like a stranger anymore."
+- [ ] b382: SC_I/2611/2/0: "Is that so." with a period reads stiff. Suggest: "Is that so? If you can't hear it, then this—"
+- [ ] b382: SC_I/2611/10/3: 懐が暖かい is a calque as "purse is still warm". Suggest: "I'm thinking of having a drink while my purse is still full."
+- [ ] b382: SC_I/2611/12/3: 幸運を分けてもらえる is the "rub off" idiom. Suggest: "Perhaps a bit of your luck will rub off on me."
+- [ ] b383: SC_I/2614/1/0 - 里の方々の―――、生活の歌が "the villagers'—their daily lives' song" - the possessive "villagers'" followed by "of their" reads clumsily - "You hear it, don't you? The song of the villagers—of their daily lives."
+- [ ] b383: SC_I/2614/1/1 - 子供の鳴き声 (meant as 泣き声, children crying) - 子供 means children, not babies - "Happy voices, working voices, children crying."
+- [ ] b383: SC_I/2616/2/5 - ふふふ from a calm male priest - "hee hee" sounds giggly and girlish for Mikazuchi - "And that, heh heh..."
+- [ ] b383: SC_I/2616/2/6 - やはり貴方のお蔭だと、私は思っているんですよ - the tail "after all, I believe" is clunky - "is thanks to you, after all. That is what I believe."
+- [ ] b383: SC_I/2616/3/1 - the sentence opens with a dangling modifier ("Seeing you…, the idea…") - "Seeing how full of vigor you are, the thought that winter's cold might slow you down—"
+- [ ] b383: SC_I/2616/8/0 - そ、そうかい？ after the player disagrees - "Is that so?" is stiff for Chris - "Y-You think so? But—"
+- [ ] b383: SC_I/2616/7/1 - さっそく描くぞ～ is a first-person resolve, and the long ～ was dropped - "I'll get painting right away~!!"
+- [ ] b383: SC_I/2617/0/4 - "Carving masks, one comes to…" is a dangling modifier - "When one carves masks, one comes to understand the weather."
+- [ ] b383: SC_I/2617/3/0 - 雪が降れば―――それはわかる - "that will tell" is odd - "Indeed. When the snow falls—we will know."
+- [ ] b383: SC_I/2615/8/5 - 手前の事は手前ですっか is wordy in English - "Can't be helped. Guess I'll handle it myself."
+- [ ] b383: SC_I/2615/9/2 - 俺様 swagger is a little flat - optional: "So the great Homura can just sit back easy and leave the whole thing to you, huh?" (check width)
+- [ ] b384: **SC_I/2618/8/1** - "...by anyone, could he not?" - "he" for the listener addressed as お前 sounds stiff. -> "could be challenged anytime, anywhere, by anyone, no?"
+- [ ] b384: **SC_I/2618/8/3** - 俺の相手**も** - the "too/as well" is missing. -> "Now then—next, you'll spar with me as well."
+- [ ] b384: **SC_I/2725/7/2-3** - 捕まえ―――たッ！！ splits one word across the pause. "gotcha— / —got it!!" says it twice and loses the gag. -> "There, got—" / "—cha!! ...Huh?"
+- [ ] b384: **SC_I/2721/8/3** - 悪かったなッ is an indignant, sarcastic comeback. "Sorry... then..." comes out limp. -> "W-Well, excuse me for bein' like this!!"
+- [ ] b384: **SC_I/2721/7/1** - "they make 'em look pretty" is unclear about who "'em" is. -> "They ain't pretty, but they make themselves look it to hook good-lookin' guys..."
+- [ ] b384: **SC_I/2722/1/1** - Clunky. -> "Once, I could not even have imagined such a thing."
+- [ ] b384: **SC_I/2725/10/0** - "I don't think it's good" -> "I don't think it's okay like this."
+- [ ] b384: **Kikyo, 2721** - No dropped g's here, while SC_I/1811 and 2111 use "wonderin'" / "leavin'". Make this consistent in the polish pass.
+- [ ] b385: SC_I/2726/7/0: ふふふ is rendered as "Hee hee". That is Aoi's laugh in the style reference. Mikazuchi is calm and courteous, so "Heh heh" or "Hm hm" fits better: "Heh heh, I am glad as well that you like it so much."
+- [ ] b385: SC_I/2726/7/9: 貴方のお蔭 means "thanks to you". "your doing" can read as blame. Suggest "and thanks to you as well, I should think..."
+- [ ] b385: SC_I/2726/17/0: The JP is Ｍａｎｙ　ｔｈａｎｘ. Normalising it to "thanks" loses Chris's slangy English. Suggest "Many thanx!! You're a lifesaver."
+- [ ] b385: SC_I/2728/1/0, 2/0, 3/0: Three そうね lines in a row all open with "That's right". Each one replies to a different choice, so the repetition sounds robotic. Vary them: "Yes, the children must all know the nursery songs," / "Oh, I did bring along some karuta cards." / "Hmm, beanbag juggling is fun too, but..."
+- [ ] b385: SC_I/2728/12/0: 戒め here means a guard or caution kept up against the Tokugawa. "a warning against" is vague. Suggest "This village's closed nature could be called our guard against the Tokugawa."
+- [ ] b385: SC_I/2727/1/1, 2/1: "curse power" for 呪力 is a bit clunky. "mystic power" is smoother, but keep "curse power" if the glossary rules it.
+- [ ] b386: `SC_I/2821/2/4` - 鑿をあてれば: "if I put a chisel to them" - "set to them a chisel" reads stiffly - "Should I put a chisel to them bearing even the slightest worldly desire or ill thought,"
+- [ ] b386: `SC_I/2821/3/2` - 仏像《ほとけ》の仕事をしてみたい: "I want to try work on a Buddha" - "try my hand at the Buddha" is ambiguous - "...I want to try carving a Buddha."
+- [ ] b386: `SC_I/2822/2/3` - あなたも気をつけてね: soft "you take care too" - "so you be careful as well" sounds folksy for Misato - "...so please take care, too."
+- [ ] b386: `SC_I/2822/8/5` - 名乗りをあげる: "volunteer" - "offer myself" is odd - "...take the plunge and volunteer."
+- [ ] b386: `SC_I/2823/2/0` - なくす事ができる: "can eliminate" - "can be rid of all that" is ungrammatical - "...a simple repair such as this can do away with all that."
+- [ ] b386: `SC_I/2824/2/1`-`2/2` - 《心の炎》を書き封じた: "something I wrote my 'heart's flame' into and sealed" - the split clause is clunky - "...That thing's got my—" / "'burning heart' written down and sealed inside."
+- [ ] b386: `SC_I/2826/5/0` - 喜ばしい事: "That is a joyful thing." is flat - "I see. That is cause for joy."
+- [ ] b386: `SC_I/2826/16/3`, `17/1` - 使徒: "apostles" is literal; in context it means "believers" - consider "one of the faithful" if the glossary has no ruling.
+- [ ] b387: `SC_I/2827/3/2` - 少し残念じゃが - "sad" is too strong; 残念 here means a pity. - "That is a pity, but if you hold your mind still,"
+- [ ] b387: `SC_I/2828/1/2` - 恐怖とは無縁の人 - "had nothing to do with fear" is clunky. - "I thought you were someone untouched by fears like that..."
+- [ ] b387: `SC_I/2921/2/1-2/2` - 来ればいいと思ってる - this is a hope, not a belief. - "But I'd like to hope— / that day will come someday."
+- [ ] b387: `SC_I/2921/4/0` - 別働隊 - Kikyo's mock-military word for Kazamatsuri sent off to buy the heavy goods is lost in "other party". - "Well, now... Looks like our detachment's back."
+- [ ] b387: `SC_I/2921/4/1` - ひっでえよ - "That's cruel" sounds stiff for him. - "That's harsh, Kikyo. Makin' me go buy all the heavy stuff—"
+- [ ] b387: `SC_I/2921/7/0` - 何だよ、はっきりしねェなあ - reads as a command. - "What's with you? Make up your mind already."
+- [ ] b387: `SC_I/2921/8/3` - それより桔梗 - "More importantly" is flat for a bratty boy. - "Forget that, Kikyo, let's head back already."
+- [ ] b387: `SC_I/2922/4/1` - 本当に・・・、そう思っているのよ - the second "truly" is added. - "Truly... I really do mean that."
+- [ ] b387: `SC_I/2922/4/7` - もうすぐ今年も終わりだ - "This year too" is a calque. - "The year is nearly over."
+- [ ] b387: `SC_I/2922/8/0` - 回らねばならぬ場所 - "make the rounds of" is awkward. - "I still have rounds to make, so I am off."
+- [ ] b387: `SC_I/2922/8/2` - もう少し様子を見に行ってくるわ - the word order is clumsy. - "I'll go check on the villagers a little more too."
+- [ ] b387: `SC_I/2923/2/2` and others - 俺様 - Homura's swagger flattens to plain "my flame". Consider "the great me" or "my mighty flame" once in the scene.
+- [ ] b388: `SC_I/2925/2/0` - そうか！！やっぱりそう思うんか！！ = "Really?! I knew you'd think so!" - "Yeah!!" loses the surprised delight. - "Ya do?! I knew ya'd think so!!"
+- [ ] b388: `SC_I/2926/1/1` - ふふふ from the calm missionary - "Heh heh" sounds sly, which doesn't fit Mikazuchi's sermon voice. - "Hm hm, something amusing happened yesterday."
+- [ ] b388: `SC_I/2926/3/1` - 必ず―――、ここに帰ってこれると - the dash in "surely— come back" splits the verb awkwardly. - "Please believe with me. That we will—without fail—come back here."
+- [ ] b388: `SC_I/2926/4/3` - 貴方も私と一緒に - the "you too" is dropped. - "You too, please, believe with me."
+- [ ] b388: `SC_I/2926/12/3` - "If you want, you come along too!" reads clumsily. - "If you'd like, come along with me!"
+- [ ] b388: `SC_I/2926/14/2` - 案外、生き残れるものさ - "how you manage to survive" is a bit flat. - "you'd be surprised how often you pull through."
+- [ ] b388: `SC_I/2926/11/0`, `11/1`, `12/1` - Chris's katakana foreign accent (ナカナカ, チョウド, オレとした事が) becomes plain fluent English. Some accent flavour could be added in the polish pass, for example "Pretty good, no?"
+- [ ] b388: `SC_I/2924/4/0` - 手くらい合わせていけ - "put your hands together" could read as clapping. - "At least put your hands together in prayer."
+- [ ] b389: SC_I/2927/1/1 - わらわの荷物など、ほんの少ししかない ("my own things are only a few") - "but a tiny bit" sounds clunky - "My own things amount to very little."
+- [ ] b389: SC_I/2927/2/2 - 手間のかかる奴じゃからのう - the warmth of 奴 and the old-fashioned のう is lost - "All the more so, for Ganryu is a fellow far more trouble to tend than any person."
+- [ ] b389: SC_I/2928/0/4 - あなたには、たくさんありますか？ (asking about things to take) - "a lot of things" is vague - "Do you have a lot to take?"
+- [ ] b390: `@16F9`, `@1869`, `@1AEC`: JP is 複数の毒/麻痺を治す. "(multi)" is ambiguous, since "Cures poison (multi)" can be read as curing several kinds of poison. @1AEC's JP (複数の仲間) shows it means several allies. Suggest "Cures poison, several allies." (and the same for paralysis and blindness).
+- [ ] b390: `@17A1`: JP is just 治す。, so "One ally." is added. It contrasts usefully with the multi items, but @1651 (麝香丸, also single-target) doesn't say it. Make them match, or keep it as filler for the stub line.
+- [ ] b390: `@1A27`–`@1A61`: the gist is "the feather of the crow Kamo Taketsunumi became to guide Jimmu". As written, "…became this crow… / A feather." reads awkwardly. Suggest "Feather of the crow Kamo / Taketsunumi became to lead / Jimmu. Cures blindness."
+- [ ] b390: `@1AEC` area, `@1ACF`: JP 山海経にある霊草の実 means the fruit of a sacred herb from the Shan Hai Jing. "Holy fruit of Shan Hai Jing" drops "the" and the herb. Suggest "Fruit of a holy herb in the / Shan Hai Jing." (split across lines).
+- [ ] b390: `@E91`: "Dry Persimmon" reads off. "Dried Persimmon" is 15b, so use "Hoshigaki" (9b).
+- [ ] b390: `@117F` vs `@3AD`: 団子 is "Dumplings" in one row and "Herb dango" in the other. Pick one ("Herb dumplings").
+- [ ] b390: `@18F4`: drops 右手に持つ (the pomegranate she holds in her right hand). The omission is harmless and the space is tight.
+- [ ] b390: `@333`: 竹の皮 is the bamboo sheath. "bamboo bark" is passable.
+- [ ] b391: `@1C3C`: The JP 霊笛 ("spirit flute") is dropped. The name row probably covers it. Suggest "Spirit flute a Satomi princess / played." if a line is free.
+- [ ] b391: `@1D6F–1DA9`: "...blended in alchemical rites; a liquid." The tacked-on "a liquid" reads stiffly. Suggest "Liquid of minerals and gold" / "mixed in alchemical rites."
+- [ ] b391: `@20D7`: "Flute gagaku master Hiromasa got..." The missing relative pronoun makes it read as "flute-gagaku master". Suggest "Flute that gagaku master Hiromasa…" if it can be fitted in.
+- [ ] b391: `@2A44`: The JP 寵妃 means the emperor's favourite consort. "Konoe's lover" loses that Konoe is an emperor. Suggest "consort", within the bytes.
+- [ ] b391: `@2D6F–2D8C`: "rope binds all at a spell" is vague. The JP means it binds anything once the spell is chanted. Suggest "rope binds anything when its spell is chanted", rebroken to fit the 28-byte lines.
+- [ ] b391: `@2E34`: "the treasures given Zhou" needs a "to" or "King": "given to King Zhou", if it fits.
+- [ ] b391: Multi-target effects are worded two ways:
+- [ ] b391: "(multi)" for poison, paralysis and curse.
+- [ ] b391: "many foes" for charm and petrify.
+- [ ] b391: Status names are capitalised unevenly: "Cures Stun." vs "Cures sleep/confusion". The glossary only rules on Stun's form, not on capitalising statuses. Check against earlier batches.
+- [ ] b391: Buff names are mixed: Rasetsu, Kongo and Kujaku are romanized, but 祝福 is translated as "Blessing". Kongo is a binding term; check the others against the in-game status names.
+- [ ] b392: `@40A9` 福禄寿の霊水 "Fukuroku Water" vs `@4541` "Fukurokuju Dew": the same god is spelled two ways. "Fukuroku Dew" would match the other short forms (Benten, Bishamon, Daikoku).
+- [ ] b392: `@3A44` 九面の毒大蛇: "great serpent" (大蛇) is dropped. It could be "blood of the 9-faced serpent" if the god's name moves to an earlier row. Low priority.
+- [ ] b392: `@4C59` "Freezes many foes." The rest of the set uses "(multi)". "Freezes foes (multi)." would match.
+- [ ] b392: `@4AEC` 国譲りを成功させた: "won the land's transfer" is stiff. Better: "secured the land's cession."
+- [ ] b392: `@404C` Daikoku Water drops "spirit water" (霊水), unlike its siblings. Fine if the bytes don't allow it.
+- [ ] b392: `@4AA1` "Takemikazuchi" has no "Orb", unlike the other orbs. It's the byte limit, so accepted.
+- [ ] b393: `DAT/ITEM/ITEM_U.MTP@582F`…`@6617` - 【瓦版N号】 description headers - The headers say "Broadsheet No. N" but the item names say "Broadsheet N", so the same item is labelled two ways. "No." can't go into the 14-byte name ("Broadsheet No.1" is 15 bytes), so make the headers match the names instead: `Broadsheet 1` … `Broadsheet 22`. The other way to get one label is to keep the 【】 brackets in the header, as the JP does: `[Broadsheet 1]`. Optional; no other problems.
+- [ ] b393: `@5767/@5784/@57A1` - 記憶した映像を投影する不思議な紙。式神の素となる。 - The meaning is right: it's a mysterious paper that projects stored images and is the base material for shikigami. "Mystic" is a slight stretch for 不思議な ("strange" or "mysterious"), but it's fine. Don't change it.
+- [ ] b393: The dummy rows (`@51F9`…`@5691`) are unused placeholders, and "N Dummy" is fine for them.
+- [ ] b394: `@2BF4`/`@2C1C` - 入手した未鑑定装備品の鑑定 means appraising unappraised gear you picked up. "have found gear appraised" is ambiguous - `Buy/sell gear and items, appraise` / `unidentified finds, or barter.`
+- [ ] b394: `@2B9C`/`@2BAC`/`@2BB8` - 装備するには総討数があと N人必要です ("to equip it you need N more total kills"). "To equip it, / Kills / Need N more." reads choppy - `To equip it,` / `you need` / `     more kills.` (check the number still lands in the gap)
+- [ ] b394: `@3714` - [N]合目へ進む: " Station" shows as "5 Station". The real meaning is "5th station" up the mountain. No ordinal fits after a number placed in front, so leave it unless the number can go after the word ("Stn 5").
+- [ ] b394: `@3708` - "F ahead" gives "3F ahead". Fine, but "to 3F" would be clearer if the format allows.
+- [ ] b394: `@365C` - 板額の弓 "Hangaku": the name alone hides that the item is a bow. Allowed in a data row; "Hngk Bow" is an option.
+- [ ] b394: `@2D84` - "9 hues" in prose; "nine" doesn't fit 36 bytes, so keep it.
+- [ ] b395: `@D41E8`: 芭蕉扇 is the palm-leaf fan, but "Basho" reads as the poet. Suggest **Fan** (fits 6b).
+- [ ] b395: `@D3F00`: 商品 means goods or merchandise, so as a column header **Item** or **Ware** fits better than "Shop".
+- [ ] b395: `@D403C`: 嵐王 "Ran" is fine. Could be "Rano" if the game shows Ran'o in full elsewhere.
+- [ ] b395: `@D40D4`, `@D40F4`: 梅月 "Bai" and 紅影 "Aka" are 3 letters with room for 4. Could be "Baig" and "Akak", but the cuts are fine as they are.
+- [ ] b396: **CN2@51F**: JP お兄ちゃん. "Mister" loses the "big brother" warmth of the address. If the byte limit allows, "Big Bro" or "Onii-chan" is better. Check who says it in-game before changing it.
+- [ ] b396: **CN2@530**: JP `{pn1}の字`, a rough Edo-style nickname. "Mister {pn1}" sounds too polite. Something like "Good ol' {pn1}" fits better, if bytes allow.
+- [ ] b396: **CN2@510**: JP `{pn}{y1}ー兄ちゃん`. "-nii" works. "-nii-chan" is closer if bytes allow.
+- [ ] b396: **CN2@491 / CN2@498**: JP サン in katakana, which hints at a foreign-sounding speaker. "-san" drops that. Fine for a data row.
+- [ ] b397: `@828` - 名前 (given name, paired with 苗字 "Last") - "Last" next to "Name" is unclear on the name-entry screen. - **First**
+- [ ] b397: `@278` - 梅月 (Baigetsu) - "Bai" uses 3 of 6 bytes, and the rest of the table fills all 6. - **Baiget**
+- [ ] b397: `OV_MEM.BIN@58` - 第０１話 - "Ep" is an abbreviation, and the D4 ruling asks for full terms. "...File 0 Episode 01 Lv 00" is 52 bytes, within 54. Only change it if the code doesn't write the digits at fixed offsets; moving "01"/"00" could break the save title.
+- [ ] b397: `@14` - 龍斗 "Tats" - this is the hero's default given name, cut to fit 4 bytes. It's allowed for data rows, but if it shows as the default in name entry, D4 says fix it in the engine first.
+- [ ] b398: `DATY/OV/OV_DTL.BIN@20C` - 全句詠み "all verses composed" - "x4" works only if there are exactly four verses. The 壱番–四番 rows suggest four, but nobody has checked this in-game. - Keep "Haiku x4" if the count is right, or use "AllHaiku" (8b).
+- [ ] b398: `DATY/OV/OV_DTL.BIN@428` - あと[N]個持てます "can hold N more" - "Hold     more" is fine as long as the number is drawn in the space gap. The spacing needs checking on screen; the text itself is fine.
+- [ ] b398: `DATY/OV/OV_DTL.BIN@3F8` - 取消 "cancel" - "Back" works in 4b. Note that @41C uses "Cancel" for 取り消し; the two forms are allowed by the byte limits.
+- [ ] b399: `@100`: JP を忘れ、そこに写せ身します means "forget X and mirror into that slot". " is forgotten, mirror here" is a comma splice. Suggested EN: ` forgotten; mirror here`.
+- [ ] b399: `@130`/`@140`: "By Mirroring" uses a capital M, but every other line has lowercase "mirror". Also, if the prefix of `@140` is the character rather than the skill, " learned!!" leaves out the object. Check the concat order in-game.
+- [ ] b399: `@42C`: "Movement position:" is stiff. Suggested EN: `Move to where?`.
+- [ ] b399: 写せ身 is a game mechanic and isn't in the glossary. Add 写せ身 = Mirror so later batches stay consistent.
+- [ ] b400: DATS/ADV/NAME.MFP@455C and @46EC: 安房 and 阿波 both come out as "Awa". Both readings are right, but the same word appears twice in the list and players can't tell them apart. If there's room, "Awa (Boso)" and "Awa (Shikoku)" would separate them. If not, leave both as "Awa", which is historically accurate.
+- [ ] b400: DATS/ADV/NAME.MFP@4734: the JP says 大隈, an error for 大隅 in the original game. "Osumi" is the correct reading for the intended province, so leave it.
+- [ ] b401: DATS/MEM/SAVELOAD.MFP@464 - 初期化中です "formatting in progress" - ends in one period, while the other progress rows use "..." ("Loading...", "Saving..."). "Formatting..." is 13 bytes, over the 12b limit. - suggested EN: `Formatting` (no period), or `Formatting…` if the table can encode the single ellipsis character.
+- [ ] b401: DATS/MEM/SAVELOAD.MFP@48C - 引き続き、外法帖をプレイできます。 "you can still go on playing" - accurate. In context it means "play on without saving". The English could say so, but it fits as is. - optional EN: `You can still play Gehouchou.`
+- [ ] b402: `30776`–`3083E` (Kosuzu): 最近、髪を伸ばし始めた means she recently started growing her hair out. "Lately she grew her hair." is awkward. Suggest "dojo she teaches. Lately" / "growing her hair." (17).
+- [ ] b402: `34B56`–`34C1E` (Kikyo): "the onmyoji Nachi" reads like one person, but 那智家 is a family line. Suggest "Adopted by the onmyoji" / "Nachi clan, she passes" / "on Onmyodo arts."
+- [ ] b402: `30D02` (Suzuri): 道を見失う means she loses her way. "she is lost" could be read as dead or missing. Suggest "she's adrift, yet guards".
+- [ ] b402: `311E6` (Takeru): 噂 is lost; it's only a rumour that he'll take over Bentendo. "He may run Bentendo." is close but could be "Word is he'll get Bentendo."
+- [ ] b402: `3513A` (Shoun): 本家 (the main temple) is dropped: "the Ryuzoin" vs "the Ryuzoin head temple". It's fine within the budget.
+- [ ] b402: `34272`: 平穏に (peacefully) is dropped. Acceptable.
+- [ ] b402: `32F0A` (Katsuno): "evils, ever busy." is weak. 奔走 means she's running around doing it. Something like "she hurries to purge Edo's / lingering evils."
+- [ ] b402: `3562A`: プログラム in credits reads better as "Programming".
+- [ ] b402: `338CE` / `3254E`: both say "regime" for 新政府, which sounds slightly negative for the Meiji government. It's consistent between the two rows, so it's OK.
+- [ ] b402: `35A8E` (Mikazuchi): ends on "His", which carries into the next batch (悪夢…). The next batch needs to finish that sentence.
+- [ ] b403: **36436/3649A**. JP: 《黒衣の宝探し屋》として裏の世界で名を馳せる. Problem: "As Black Treasure Hunter" has no article. The glossary renders 黒衣 as "Black-Robed" (黒衣の宰相 → Black-Robed Chancellor). "famed in shadow" is vague for 裏の世界 (underworld). Suggested: "As the Black-Robed one / he's the underworld's own" or similar within budget.
+- [ ] b403: **36856–3691E**. JP: 新政府に追われる旧幕府軍を救うため、北上. Problem: 北上 ("heads north") is omitted. Suggested: "Going north to save the / shogun's hunted troops, / he's lost at Goryokaku."
+- [ ] b403: **37BBA–37C82**. Problem: "In the regime-shogunate war he fights" is clunky. Suggested: "He joins the war of new / regime and old shogunate, / front to front." (keep within budget).
+- [ ] b403: **377FE**. JP: 時折、村に山の食べ物を置いていく. Problem: "at the village" (村に) is lost. Suggested: "leaves mountain food".
+- [ ] b403: **3861E**. Problem: "she's" repeats across 385BA/3861E, which reads choppy. Suggested: "At Hyo's manor / she's a frequent guest" if the budget allows.
+- [ ] b403: **3F26A**. JP: 「風詠みて水流れし都」. Problem: the title is loose and drops its quote marks. It is acceptable within the 22b budget.
+- [ ] b403: **3F3B6**. Problem: 弦一徹 is usually credited in English as "Gen Ittetsu Strings/Group" (it's a stage name). Suggested: "Gen Ittetsu Group".
+- [ ] b404: 3FE46 - 挿入曲 (insert songs) - "Music" is vague as the heading over the track list - "Insert Songs"
+- [ ] b404: 4025A - 春日志士 (spring-day loyalist patriots) - "Shishi" reads as the lion dance - "Dog Chase  Spring Patriots"
+- [ ] b404: 403B6 - 星霧笛 (star foghorn) - "Horn" loses the 霧笛 foghorn sense - "Cosmos Hymn  Star Foghorn"
+- [ ] b404: 3F63A - 「万葉之花」 - "Manyo Flower" is stiff - "Flower of Manyo"
+- [ ] b404: 3FADA - 風詠みて水流れし都～終劇 - "End" is flat for 終劇 - "City of Wind and Water: Finale"
+- [ ] b404: 411C6 - 新宿区立新宿歴史博物館 - not the museum's official name - "Shinjuku City Museum of History"
+- [ ] b404: 4131A - シャウトデザインワークス - the studio styles its name "Shout! Designworks" - "Shout! Designworks"
+- [ ] b404: 40B66 - エム・クリエイト - the company is written "M-Create" - "M-Create"
+- [ ] b405: `@174129E`: 破邪顕正 ("crush evil, reveal truth") and 陣 are dropped because of the budget. The ruby line keeps the reading, so this is acceptable.
+- [ ] b405: `@174380E`: 玄道に伝えられし、泥丸の力よ means "O Deigan power handed down in the Gendo". "Handed down" is lost, and "of the Gendo" is stiff. Option: "Deigan power of Gendo lore,".
+- [ ] b405: `@175301A` / `@1753C22` / `@1754822`: the three regalia lines are parallel in JP (魔を〜は、X…) but not in EN, where the first is "Yata, seer of evil..." and the other two are "X does it...". Option: "Yata sees evil..." / "Yasaka purges it..." / "Kusanagi cuts it...".
+- [ ] b405: `@1760AEE`: ファイトーッ！イッパーツッ！ is the Lipovitan D ad catchphrase. "One shot!!" keeps the words but loses the joke. Option: "Power up!!".
+- [ ] b405: `@175DC0A`: これも宿星か means "This too is my destiny star". "Destiny star, eh—" is clipped, but the budget is 18b.
+- [ ] b405: `@175069E`: Kosuzu's line mirrors Misato's "That is... my heart." Option for the parallel: "That's... my heart."
+- [ ] b405: `@176F01A` / `@176FB72`: 退治てくれよう ("we'll slay them") is softened to "strike". Acceptable.
+- [ ] b405: `@17509A2`: ろうおう came out as "roo". Option: "ro-o".
+- [ ] b406: 1787EC2 - 里見、八方陣 (Satomi eight-directions formation) - the "eight" is lost, and it is the payoff of the eight virtue shouts just before it; the menu says "Satomi Eightfold Array" - "Satomi Eightfold" (16b)
+- [ ] b406: 178A01A / 178A33A - 天昇る龍の爪 / 星閃く龍の牙 (claw of the dragon rising to heaven / fang of the star-flashing dragon) - "dragon" is dropped from both, so the claw/fang image has no owner before "the dragon art" line - "Yin: rising dragon claw" / "Yang: star dragon fang.."
+- [ ] b406: 178B11E - 双龍螺旋脚 - menu says "Twin Dragon Drill Kick" - "Twin Dragon Drill!!"
+- [ ] b406: 1791E66 - 黄泉冥府陣 - "Underworld" doesn't match the menu ("Hades of Yomi") - "Yomi Hades" (10b)
+- [ ] b406: 1791BFE - その道を…照らすがよい (light *that road*) - "it" reads as the gate - "Let Kagutsuchi light the way." if it fits, else "Kagutsuchi, light the way."
+- [ ] b406: 179D42A - 生死を司るは金鬼 (the Metal Oni rules life and death) - "Fate" is loose - "Death: Metal Oni..."
+- [ ] b406: 17A4712 - 天の息吹、地の息吹 - "Breath of sky, land." is clunky - "Breath of sky, earth."
+- [ ] b406: 17A47AE - 陰陽五行の脈々 - the capitalized "Yin-Yang Phases" reads like a proper name - "Yin-yang veins, flow to my hand!!"
+- [ ] b406: 17A4A52 / 17A99B6 / 17AE0F6 - cut-in names drift from the menu ("Kido Gehou Array", "Kido: Demon Fox Form", "Yomi Demonfall Array") - "Kido Gehou Array" (16b) / "Kido: Fox Form!!" / "Yomi Demonfall" (14b). "Fox Change" is also awkward.
+- [ ] b406: 17A8886 - 理から外れ (straying from the law) - "past" is weak - "outside the world's law.."
+- [ ] b406: 178407A / 1787BD2 - 礼 = propriety, 悌 = fraternal duty - "Grace" and "Respect" are loose; acceptable within the byte limit
+- [ ] b406: 1791B2E - EN moved Kagutsuchi to the next line, so the reading "hinokagutsuchi" now sits over "gate."; check placement under D21 in-game
+- [ ] b407: `17B1F8A` "Then, at once, a verse—" sounds stiff. Try "Now then, a haiku—".
+- [ ] b407: `17BBB62` "Rise, storm!" has one "!" where the two rows beside it have "!!". This is budget-forced, so it's fine.
+- [ ] b407: `17BE81E` drops 第七 ("seventh"). Try "Lamb broke the 7th seal," (24).
+- [ ] b407: `17C2B72` drops 無双 ("peerless"). Try "Peerless sky-rend blade—".
+- [ ] b407: `17DC01A` / `17DCC02` are not parallel: "Mitsujaku!!" vs "East, Naraen!!". Try "Naraen!!" for the second.
+- [ ] b407: `17E6356` でへへへ is a lecherous giggle. "Dehehehe~" fits better than "Heh-heh-heh~".
+- [ ] b407: `17E6F32` "Such a slack face..." could be "What a dopey face...".
+- [ ] b407: `17E98B2` 遅い、遅すぎるで here means "about time" (they're slow to notice his charm), not physical speed. Try "Took ya long enough!!" (21).
+- [ ] b407: `17F2866` "the Accord's law" uses the glossary's 四神相応 short form, but in mid-chant it reads like an unexplained proper noun. Try "reveal the land's order...".
+- [ ] b407: `17CE09A` "Blood in dead seas," is vague. It's acceptable, given it's an Orochi incantation.
+- [ ] b408: `17FFD1E`/`17FFDC2`: Kyogo's お前ら―――ッ！！ as "you guys" is soft for him. Suggest "Talk so I can understand, / you lot—!!"
+- [ ] b408: `1802C3A`: 応え (answering) is dropped. Suggest "heeding a smith's soul in a blade," if it fits.
+- [ ] b408: `1803866`: 示さん is the speaker saying "I shall show". "show your might" turns it into an order to the blades. Suggest "Three blades' might—behold!"
+- [ ] b408: `180F01A`: よござんすか has an old gambler/showman flavour, flattened to "All set, everyone?" Suggest "Ready, one and all?"
+- [ ] b408: `180904A`: "Supreme Ultimate" drops 名の下に ("in the name of"). The 16b budget is tight.
+- [ ] b408: `18B543A` vs `18B555A`: "(the Five Phases)" and then "Elements" in the next line. Fine, but pick one wording if space allows.
+- [ ] b408: `18BA522`: "shown when choosing" doesn't say what is chosen. Suggest "shown on skill select."
+- [ ] b408: `18C0CD2`: drops 各属性 ("each element and class").
+- [ ] b409: **Same tutorial, different names because of column width:**
+- [ ] b409: 凍結 is Ice / Freeze. The project uses Freeze.
+- [ ] b409: 麻痺 is Paralysis / Numb. The project uses Paralysis.
+- [ ] b409: 暗闇 is Darkness / Dark.
+- [ ] b409: 呪詛 is Hex / Curse. The project uses Curse.
+- [ ] b409: 蘇生 is Rise / Revive.
+- [ ] b409: **Knock vs Knockback.** The icon rows (18C7A16, 18D80BA) say "Knock", but 18DA0FE and 18DA412 say "Knockback", which is also the project term. 18C7A16 has room: "  Awaken  Knockback Burst     Mimic".
+- [ ] b409: **18D8BB6 - 体勢を崩す - "Upsets a foe's stance".** The glossary says "unbalance". Suggest "Unbalances the foe."
+- [ ] b409: **18D28DA - 精神力 - "mental power".** This isn't a stat name. The stat page uses Ki (氣力) and Spirit (霊力). Suggest "Briefly raises a unit's Ki." once someone confirms which stat Kujaku raises.
+- [ ] b409: **18DA046 / 18DA0FE** reads awkwardly. Suggest "The Skill Window also shows the / knock distance by its icon."
+- [ ] b410: 18EC6AA - "2 less AP" -> "2 fewer AP".
+- [ ] b410: 18F2AA2/18F2B5A - "follows Onmyodo's / Five Phases overcoming." reads awkwardly -> "【Overcome】 follows Onmyodo's / Five Phases theory." (JP: 五行相剋説).
+- [ ] b410: 18FCCFE-18FD45E - "an Earth skill Overcomes Water / and its / [caption] / attack deals heavy damage." The sentence wraps around the caption and is hard to follow. Something like "an Earth skill, which Overcomes / Water, deals" would read better if it fits the budget.
+- [ ] b410: 190300A - "Likewise, 　Evade users": a full-width space in the middle of English text. Check in game whether it's an icon gap. If not, use "Likewise, Evade users".
+- [ ] b411: `EFCSLG.MFP@1918896` - 　ボタンを押すと "press [btn]" - "　press, and" puts the button icon before "press", so it reads "[O] press, and". The fixed icon slot limits the options. Suggest "　: press it, and" or keep as is if that doesn't fit.
+- [ ] b411: `EFCSLG.MFP@191D74A` - の【技の選択】を参照 - the line starts with a dangling "'s". Suggest "→ 【Choosing Skills】." or "(see 【Choosing Skills】)." with the line above shortened to "Skill Window: 【Tactics Guide】".
+- [ ] b411: `EFCSLG.MFP@192046A` - 自動的に味方のターンに戻ってきます "automatically returns to your turn" - "it is your turn again by itself." is clumsy. Suggest 203AE "After all enemies act, play" / 2046A "returns to your turn." (or "goes back to your turn.").
+- [ ] b411: `EFCSLG.MFP@190F66E` - 次のような行動をする時に "when doing the following" - after the icon line, "and is used up as you" leaves "and" with nothing to join. Suggest "It's used up when you".
+- [ ] b411: `OMIT_SK.MTP@408` - 式神羅写 - "Shiki Rasha" is the short form that 14b forces, and the rulings allow it. The glossary note says the phase 7 menus must match, so that short form has to be the one used everywhere.
+- [ ] b412: DATY/COMP/OMIT_SK.MTP@1DF5/@1E12 - 超広範囲に火攻撃で / 反撃 - with the two lines joined it reads "Huge-area Fire attack counter". @D19/@D36 use the shorter split "Wide-area horizontal Fire / counter". Suggest "Huge-area Fire" / "counter".
+- [ ] b412: DATY/COMP/OMIT_SK.MTP@7DE, @866, @1DF5 and others - after a clause that ends in a comma, the effect line starts with a capital ("if attacked, / Wide-area Water counter"). Rows like @9D5 ("if attacked, wide-area") and @1049 ("then wide-area") use lowercase. Pick one convention for the polish pass.
+- [ ] b412: Every deity name and the flavour lines (@B17/@B34, @162F, @164C, @17AC) match the shikigami shop list `DATY_SHOP_SIKI.MTP`: Nikko/Gakko Bosatsu, the Yasha names, Taimo/Toda/Tenko/Daion, the Eight Generals.
+- [ ] b412: The binding term 金剛 = Kongo is right at @8EA and @1402.
+- [ ] b412: Stat terms follow the glossary list: AP, HP, Break.
+- [ ] b412: Black Tortoise and Azure Dragon match the glossary's Four Gods row.
+- [ ] b412: Conditions are correct: 以上 = "or more", 以下 = "or less", 偶数/奇数 = even/odd, 男性/女性から = "If a man/woman attacks".
+- [ ] b413: DATY/COMP/OMIT_SK.MTP@3E96 - 小範囲に縦直線火攻撃 - this is the only area-size row that drops "-area", while the batch otherwise uses "Small-area …" - suggested: `Small-area vert. Fire attack` (28b)
+- [ ] b413: DATY/COMP/OMIT_SK.MTP@3108/3125 vs @3D54 - both are ５０以下のダメージを受け… but split differently ("If hit for 50 or less" / "damage, then" against "If hit for 50 damage or less" / "then huge-area"). The rows break the JP at different places, so the wording is acceptable; it could be made uniform in the polish pass.
+- [ ] b413: DATY/COMP/OMIT_SK.MTP@2764/3AC0 - ３/５の倍数ダメージを受けたら - "If damage is a multiple of 3" doesn't say the damage is taken (受けたら). With the next row ("then …") it still reads clearly, so leave it unless there's room.
+- [ ] b413: Binding terms are right: 晴明 = Seimei, 金剛 = Kongo.
+- [ ] b413: Deity and yokai readings are sound: Magoraka (the 摩Е羅迦 row has a garbled JP character), Kanadama, Tenka, Kekkai, Jubokko, Totetsu, Kin'u.
+- [ ] b413: The shortened long names (Jiro Shinkun, Taiotsu Tenson) are allowed for 14b rows.
+- [ ] b413: The lowercase reading line `niirupitu` follows D21.
+- [ ] b413: Element, area and status terms (Break, Drain, Stun, AP, HP, KO'd, disabled) are used the same way throughout.
+- [ ] b413: The Southern Dipper description is accurate.
+- [ ] b414: `@6EFD` - 小範囲に呪詛攻撃で + `@6F1A` 反撃 "counter" - the full description reads "If a woman attacks, / Small-area Curse attack / counter", which doubles up "attack ... counter". Every other row uses "X counter" - suggested EN: `Small-area Curse` (the next row stays `counter`)
+- [ ] b414: `@4CA4` - 物忌鬼 - 物忌 is read "monoimi", so "Monoiki" looks like a typo - suggested EN: `Monoimi-ki` or `Monoimi`
+- [ ] b414: `@66B4` - 六兵衛狸 - the usual romanization is "Rokubei" (fits at 14b) - suggested EN: `Rokubei Tanuki`
+- [ ] b414: `@4A10` - 狗神 "Inugami" - this is a different being from the character Inugami (犬神). It's fine as a romanization, but the polish pass should note it could confuse players.
+- [ ] b415: `HEN_DAT.MFP@10D1/10EE` (Busho's bracers): 梁山泊の行者 ("Pilgrim of Ryozanpaku") is dropped. The colon also makes the bracers sound like the tiger-slayer. Fix it if the polish pass can find a way within the 2×28 rows.
+- [ ] b415: Bracer names in the 14b rows are inconsistent. "Kasuga/Shino/Ninja/Sukune Bracers" carry "Bracers", but "Ensei", "Busho", "Gakuhi" and "Raiden" drop it even though "Ensei Bracers" (13), "Busho Bracers" (13), "Gakuhi Bracers" (14) and "Raiden Bracers" (14) all fit. Pick one rule.
+- [ ] b415: `@1463` desc: "secret" is added. The JP only says 忍術の伝書 (ninjutsu manual). This is harmless.
+- [ ] b415: `@13F1–142B`: 土俵 ("in the ring") is dropped. This is harmless.
+- [ ] b415: `@8151`: 魅了攻撃で ends in で, so the next row carries the "counter". Check that "Mid-area Charm attack" plus the next row reads as "…Charm counter".
+- [ ] b416: `@198E` (かなり汗臭い): "Very sweaty-smelling." is awkward. Suggest "Reeks of sweat."
+- [ ] b416: `@1CAE`/`@1CCB` (二尺ほどの打刀): "uchigatana sword" says sword twice, and "about" (ほど) is lost. Suggest "An uchigatana with a blade" / "of about two shaku."
+- [ ] b416: `@1F11` (鬼丸): the line has no subject ("Slew the oni…"). Suggest "The blade that slew the oni".
+- [ ] b416: `@22B1`–`@22EB` (童子切): "said used by Raiko" is broken grammar. Suggest "…blade Raiko / is said to have used to slay / Shuten-doji on Mt. Oe."
+- [ ] b416: `@20D1` (大般若): "Said given by" has the same problem. "Said to be Nobunaga's gift…" reads better.
+- [ ] b416: `@222E` (身延山を開いた): "founded Minobu" should be "opened Mt. Minobu".
+- [ ] b416: `@24CB` (斬れば水が滴る): the EN loses the "when it cuts" condition. Suggest "Drips water when it cuts."
+- [ ] b416: `@272E` (妖怪・火車): "yokai" is dropped. A player may not know what a Kasha is.
+- [ ] b416: `@2A4B` (《義》): the Hakkenden virtue 義 is usually rendered "Duty" or "Righteousness", not "Justice".
+- [ ] b416: `@30D1`–`@310B`: "Yokihi" and "Genso" are Japanese readings of Chinese names. English readers know them as Yang Guifei and Xuanzong. This should follow a glossary ruling on Chinese names.
+- [ ] b416: `@25D1`: "got" is casual for a description of a holy blade. Budget is tight, so leave it if nothing better fits.
+- [ ] b417: `@3AEB`: 梓弓, the string is braided from women's hair and hemp. "woven of women's hair, hemp." The comma in place of "and" reads oddly. Suggested: `braided of women's hair+hemp` or reflow.
+- [ ] b417: `@3EAB`: 与一. "At Yashima, on Heike challenge, it shot the fan." reads like a telegram. Suggested: `challenge, shot down the fan.` with "At Yashima, at the Heike's" on the line before.
+- [ ] b417: `@3F11`: 俵藤太秀郷. "Toda Hidesato" leaves out 俵; he is usually "Tawara Toda" or "Hidesato". Suggested: `Tawara Toda's bow: it shot` (26).
+- [ ] b417: `@4B6E`: 宿禰. "kick-broke a foe's hip" is clunky. Suggested: `who broke a foe's hip by kicking` if it can be reflowed into the budget, otherwise leave it.
+- [ ] b417: `@4BF1`–`@4C2B`: 鐘馗. The JP says he is a great oni who slays evil spirits and yokai and serves the realm (国に仕える). The EN drops the "serves the realm" part. It's a small omission, and the budget is full.
+- [ ] b418: 52EB - 暗殺未遂 - "try on Nobunaga's life" reads clunky - "bid on Nobunaga's life."
+- [ ] b418: 56AB - 幻術と軽い身のこなしに長け - "master of illusions, nimble." is a choppy tail - "master of illusion and agility."
+- [ ] b418: 574B - 戸沢白雲斎 - surname dropped - "of Hakuunsai Tozawa of Koga." (28)
+- [ ] b418: 5971/598E - 伊賀の忍びで、公儀隠密として徳川に仕えた - "Iga's shogunate secret agent" makes him sound like Iga's agent, not an Iga ninja serving the Tokugawa - rephrase as "an Iga ninja who served the Tokugawa as shogunate secret agent", in the line budget
+- [ ] b418: 606B - 但州法城寺流 - 流 (school) dropped, so it reads as one person - "the Tanshu Hojoji school."
+- [ ] b418: 60D1 - "Naginata said used by" isn't grammatical - "Naginata said to be used by" (then rework the next row)
+- [ ] b418: 6211 - 舎人 is a court-attendant title, not a surname - "Naginata of the attendant Onitake" if it fits, otherwise leave it
+- [ ] b418: 654E - 鎌倉時代の dropped - fine if it doesn't fit
+- [ ] b418: 65EE - 葦原中つ国 cut to "Ashihara" - acceptable for the space, "the Central Land of Reeds" is clearer if it fits
+- [ ] b418: 6711/672E - "Sweeping up trash and dust is what this tool is for." is a stilted inversion - "A tool for sweeping up / trash and dust."
+- [ ] b418: 68A3 - 老眼鏡 "Old-Age Specs" is odd for an item name - "Reading Specs" (13b)
+- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@6D4E` - 呪禁道の…五法 - The glossary calls 呪禁道 "the Jugon arts" or "the Way of Jugon". Bare "of Jugon" is close but not exact. - "of the Jugon arts; Eimoku uses"
+- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@6E0B` - 《智》の力の宿る眼鏡 - The necklace and bell descriptions in the same set say "lives in this…". "Wisdom, in these glasses." is awkward without the verb. The lead-in line is not in this batch, so I couldn't confirm the context. - "Wisdom, is in these glasses."
+- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@72B1`-`72EB` - Himiko …の霊力が宿る首飾り - The word "necklace" (首飾り) is dropped. That's OK, because the item slot makes it clear. "the Kido" follows the glossary ruling.
+- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@85A3`/`85D1` - 胡桃 - The name is plural ("Walnuts") but the description is singular ("A nut"). - "Hard-shelled nuts."
+- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@80D1`-`810B` - 妾 - "lover" softens "mistress". This is acceptable for flavour text.
+- [ ] b420: `@9531`/`@954E`/`@956B` - 鼠小僧次郎吉 - "Jirokichi" is dropped, but the glossary gives the full name as "Nezumi Kozo Jirokichi". Possible fit: "Tabi of the thief Nezumi" / "Kozo Jirokichi: 3000 ryo" / "from 99 manors in 10 years." This version loses "noble" from 大義賊, so it is a trade-off.
+- [ ] b420: `@9643`/`@9671` - 活閃婆 王定六 - Wang Dingliu's nickname uses the Japanese reading (Kassenba) while his name and Dai Zong use Chinese. The Water Margin names are mixed. Option: "Huo Shanpo" or the English nickname "Living Lightning", e.g. "Shoes of 'Living Lightning'" / "Wang Dingliu, fast as a bolt."
+- [ ] b420: `@8BF1`–`@8C2B` - 散弾 means scattershot. "fire shot" loses the scatter. Option: "fire scattershot that blasts".
+- [ ] b420: `@9B51` - 一足しかない靴下 means a one-of-a-kind pair. "The one pair of socks a foreigner wore out" reads as if the foreigner only wore out one pair. Option: "One-of-a-kind socks worn" / "out by a foreigner. Smells".
+- [ ] b420: `@9DEE`/`@9E0B` - 子別れの詩 is a farewell poem, and "write goodbye" loses the poem. Option: "a farewell poem to her son".
+- [ ] b420: `@9DA3` - 虎蹲炮 is the "crouching tiger cannon". "Tiger Cannon" is fine; "Crouching Tiger" fits in 14 bytes if wanted.
+- [ ] b420: `@9003` - ウルバン: "Urban" alone may read as the English word. "Orban Cannon" is an option if the budget allows.
+- [ ] b420: The short name forms (Sakimitama, En no Gyoja, Kotoshironushi, Nezumi Kozo) fall under the 14b data limits, so they are not flagged.
+- [ ] b421: `A211`/`A22E` (蒼頡の筆) - 霊力が宿った ("imbued with Cangjie's spiritual power") is dropped. "Brush of Cangjie" is acceptable.
+- [ ] b421: `AD6B` (鳳凰扇) - "grant bearer virtue" is missing an article. "Said to give its holder virtue" would fit at 30 chars if the polish pass allows it; otherwise reword.
+- [ ] b421: `B0EE` (素槍) - "ten feet long, straight tip." is a clunky tack-on. Try "A straight-tipped, mass-made / spear about ten feet long."
+- [ ] b421: `B42B` (長俊) - "a Shizugatake Seven Spear" is stiff. 賤ヶ岳七本槍 were seven warriors, so "counted among the Seven Spears' arms" is closer if there's room.
+- [ ] b421: `B4CB` (日本号の槍) - 日本号と呼ばれた ("and came to be called Nihongo") is dropped. The item name covers it.
+- [ ] b421: `BACE` (伏姫の槍) - the EN starts with "had 8 orbs", so it depends on a previous description line (likely `@BAB1`) that names Fusehime. That row isn't in the pairs file, and my grep didn't confirm it. Check it exists and is translated.
+- [ ] b421: `AF2E`/`AF4B` (銀杏の葉) - the original pun is いちょう ginkgo / 胃腸 gut. Swapping it for a fall/autumn pun works and keeps the joke.
+- [ ] b422: C211-C24B: 蘇我入鹿 is given only as "Iruka". Reads better with the full name, and the fox gift is clearer. Suggested: `Fujiwara no Kamatari's fox` / `gift that beheaded Soga no` / `Iruka, now a chain sickle.`
+- [ ] b422: D711: 汪無別が…食べた玉の斧 means the jade axe *that* Wang Wubie used. "Jade axe Wang Wubie, a fiend…" can be read as an axe named Wang Wubie. Suggested: `Jade axe that Wang Wubie, a` (rest unchanged).
+- [ ] b422: CC0E-CC2B: 確実に相手の武器を止め means it reliably stops the enemy's weapon. "surely stops foes' weapons, good for defense" is stiff. Suggested: `stabs and reliably catches` / `foes' weapons; aids defense.`
+- [ ] b422: C031: 水軍 is "naval clan". "pirates" is acceptable for the Noshima Murakami, so no change needed.
+- [ ] b422: CB6E: "Bichuwa means scorpion's tail" never says that Bichuwa is this weapon's name, so it reads a little detached. Optional: `assassins. Its name, bichuwa,` / `means scorpion's tail.`
+- [ ] b423: D8A3 / DBC3 / DC0E: 轟天雷 is usually rendered as "Heaven-Shaking Thunder" in English versions of *Water Margin*. "Sky Thunder" is fine for the 14-byte name row. The description could say "Thunderclap" or "Heaven-Shaker" if you want the standard reading.
+- [ ] b423: DD31–DD6B: "gun" appears twice ("A gun made in Ming China. / A multi-barrel gun with five barrels."). Possible fix: "Made in Ming China. A / multi-barrel gun with / five barrels."
+- [ ] b423: DF11–DF4B: the line break makes this read badly ("Gold-inlaid pistol gunsmith…"). Possible fix: "A gold-inlaid pistol that / gunsmith Nicolas-Noel Boutet / made for Napoleon." The middle line is 28 bytes, so check the budget.
+- [ ] b423: E40E: Arges is a Cyclops, not a god. 雷光を司る means "who rules lightning". Possible fix: "Arges, Greek lord of lightning." Check the budget.
+- [ ] b423: F06B: 天から ("from heaven") was dropped. Possible fix: "came from heaven with seeds."
+- [ ] b423: EE43: the name row says "Gouge" but the description says "chisel" for the same 鑿. This is acceptable, because "Fusehime Chisel" is 15 bytes and the limit is 14.
+- [ ] b424: `@F463` 柳葉飛刀 means "willow-leaf flying knife". "Willow Knife" drops the leaf. Possible fix: `Willow Leaf` (11b).
+- [ ] b424: `@F831/F84E` 〜という陳桐の宝貝 means it is "said to" flash and explode. The hedge is dropped. Fine within the budget.
+- [ ] b424: `@F8D1` "Zhentianlei" is an opaque romanization. Suggest "thunderclap bomb": `A thunderclap bomb packed`.
+- [ ] b424: `@F971` "7.5-sun" is obscure. Possible fix: `A 9-inch needle treasure` (24b).
+- [ ] b424: `@FAB1-FAEB` 取れずに (the food won't come out) is lost. Possible fix: `What you jab with till you` / `bleed when food stuck in your` / `teeth won't come out.`. Line 2 is 29b, over the 28b budget, so it needs a shorter rework.
+- [ ] b424: `@FB6E` ある意味凶器 means "a deadly weapon, in a way". "Kind of lethal" drops the word "weapon", which is the joke since this is a weapon slot. Possible fix: `sea critter. A weapon, kinda.` (29b, over budget, so trim to `sea life. A weapon, sort of.` at 27b).
+- [ ] b424: `@101E3` 慈悲の剣 is rendered as "Curtana". Its neighbours 魂の剣 and 不敗の剣 are translated literally ("Soul Sword", "Unbeaten Sword"). For consistency: `Mercy Sword`.
+- [ ] b424: `@103F1-1042B` "Demon sword of Fergus, known as the worthy rival…" can read as if the sword is the rival. Possible fix: `Demon sword of Fergus, the` / `famed worthy rival of the` / `hero Cu Chulainn.`.
+- [ ] b424: `@104AE` "Dvergar" is obscure. "dwarves" is clearer: `A Norse demon sword made by` / `dwarves. It thirsts for` / `blood and eats away life.`.
+- [ ] b424: `@108D1-1090B` "Spirit sword of the dragon … for infinity" mis-parses the JP, which says the sword holds the power of the infinity-symbol dragon. Possible fix: `Spirit sword with the power` / `of the tail-swallowing` / `infinity dragon. Double EXP.` (27/22/28b).
+- [ ] b424: `@10971/1098E` "the feelings of someone" is unnatural. Possible fix: `A sword holding a certain` / `person's feelings. Weak.`.
+- [ ] b425: `@11171-111AB` (迦陵頻伽): 妙音鳥, "bird of wondrous voice", was dropped. That epithet is the reason a shamisen carries its power. Suggested: "...the Kalavinka, sweet-voiced / bird with a bodhisattva's torso", if it fits.
+- [ ] b425: `@11463` (蠱繭糸): the cocoon (繭) is lost in "Ko Thread". Acceptable within 14b.
+- [ ] b425: `@1160B`: "holding cursing power" reads stiffly. Suggested: "it, and curses lie within."
+- [ ] b425: `@12AE3` 火伏符 "Fire Charm": 火伏 means fire-warding, and "Fire Charm" reads like a fire-element item. Suggested: "Fireward Charm" (14b).
+- [ ] b425: `@12B83`: the name "Cassowary Wing" doesn't match the description, which says "Feather" (羽). It fits the budget, so it can stay.
+- [ ] b425: `@12D0E`: 入水 is self-sacrifice (she threw herself into the sea), and the place name 走水海 was dropped. "drowned to calm the sea god" just about carries it. Optional: "gave herself to the sea god."
+- [ ] b425: `@118EE`: "Minamoto no Raiko" here, but SHOP_SIKI uses "Minamoto no Yorimitsu". The inconsistency spans files and is older than this batch. Pick one in the polish pass.
+- [ ] b425: `@1236E`: the single quotes in 'Piety,' should be checked against the house quote style.
+- [ ] b426: 133F1/1340E: says the charm "depicts the founder of the Five Pecks of Rice sect, Zhang Daoling". "Charm of Five Pecks founder" reads clumsily and drops "of Rice". Suggest "Charm with Zhang Daoling," / "Five Pecks founder. ..." if the next row has room.
+- [ ] b426: 1418E/141AB: means "blocks every ailment except curse". "Blocks ailments but curse." reads oddly. Suggest "Blocks all but curse."
+- [ ] b426: 1410B: "confuse" here but "confusion" in 1406B and 13E0B. Make it match if the 28-byte budget allows.
+- [ ] b426: 1322E: "white, black, Golden Dragon." mixes plain colour words with the bound name. It's allowed by the binding, but "...black, and gold (黄龍)" can't fit, so leave it unless a polish pass finds room.
+- [ ] b426: 1372E: "after death" (死後) is dropped. "but damn one to Muken Hell" still implies it, so this is acceptable.
+- [ ] b427: `@1506B` - 石・呪・暗を反射 - slash list with no period, while `@1524B` uses commas ("confusion, charm."). Same idea, two styles. It is exactly 28 chars, so it can't gain a period. Fine to leave, or unify in the polish pass.
+- [ ] b427: `@15531` - 秘術書 - "Arcana by alchemy's founder" reads a little oddly. Could be "Occult text by alchemy's / founder Hermes Trismegistus." (check the budget).
+- [ ] b427: `@15171`/`@1518E` - 聖母像が投影される - the JP says the image is projected (cast onto a wall), but "the Virgin on its back shows" suggests the image just shows on the mirror. Could be "...casts the Virgin on its / back onto the wall." if it fits.
+- [ ] b427: `@154AE` - 相手の武器を止める花 - "to halt arms" is vague. "to stop foes' weapons" is clearer if it fits.
+- [ ] b427: `@15F2E` - 何でも吸い込む袋 - "swallows all" is a comma splice. Could be "that sucks in anything."
+- [ ] b427: `@161AB` - 敵の吹飛防止 - the JP is ambiguous (stops you being knocked back by enemies, or stops your hits knocking enemies away?), and the EN is ambiguous the same way. Check in-game what the effect does when the menus are QA'd.
+- [ ] b428: `DATY/FIVE_BG/HEN_DAT.MFP@16CCB` - 崩し状態を無効化 - the glossary says 崩し = "Break", but this row says "guard break". The other accessory and item files use the same wording, so this is consistent with them; fix it across all files in the polish pass. - "Stone. Blocks Break."
+- [ ] b428: `@1640E` - 三島の老人 - "3 isles" uses a digit where a word reads better. - "old man of Three Isles."
+- [ ] b428: `@16831` - 幽氣を帯びた石見銀 - "Ghost-ki-laden" reads clumsily. - "Iwami silver full of ghost-ki." or "Spirit-charged Iwami silver."
+- [ ] b428: `@16D03`/`@16D4E` - 血布, 刀を手に縛り付けた - the item name drops 血 ("blood"), and the description drops "to his hand". Both are tight on budget, so this is acceptable. - name "Mataemon Rag" is an option; the description could be "bound sword to hand with it."
+- [ ] b428: `@16A4B` - 朝廷に屈しなかった - "bowed to court" is missing its article. - "to the court. Blocks Stun." (26 characters)
+- [ ] b428: `@16643`/`@166E3` - these names point to books (Bayley's *The Garments of Caean*, Sturgeon's *The Dreaming Jewels*). Using "Dreaming Jewel" would match the book title. Optional.
+- [ ] b428: `@1638B` - 呪詛を反射 - "Reflects curse." reads better as "Reflects curses." The same wording is in other files, so change them together.
+- [ ] b429: 18DEE: 巾着 "The name sounds kinda tasty." Players who don't know kinchaku (a fried-tofu pouch dish) miss the joke. Possible fix: "Named like a tofu dish. Yum." (only if it fits the budget)
+- [ ] b429: 18A2E: 朝顔 "withers unnoticed" is slightly off. Better: "is withered before you know it."
+- [ ] b429: 19463 / 1A143: "Wood Board?" and "Wood Stick?" read better as "Wooden Board?" (13 bytes) and "Wooden Stick?" (13 bytes).
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@184B - くず入れの中 - inconsistent with @ABE 屑入れの中 "In a Trash Bin" (same word, different spelling) - "In a Trash Bin"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@A41 - 大食い = an eating contest - "Soba Contest" doesn't say what kind of contest - "Soba Eating Prize"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@243A - 強敵 is often used to mean "rival" (強敵と書いて「とも」) - "Strong Foe" sounds stiff - "Gift from a Rival"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@143A - あやしい壷 - "Shady" fits a person, not an object - "Suspicious Jar"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@13D6 - 謎の人物 - "Mystery Person" is clunky - "Mysterious Figure"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@E7B - 踏み抜いた = stepped through the floor - "Broke" misses how it happened - "Floor I Stepped Through"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@23EF - 南町奉行所 - a full form fits the budget, so no abbreviation is needed - "Southern Magistracy"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@195E - 忘れ物 = something left behind, not lost - "Item a Customer Left"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@107D - クマちゃん is a cute "little bear"; "cub" isn't in the JP - "Little Bear in the Woods"
+- [ ] b430: DATY/FIVE_BG/PLAN_DAT.MFP@2281 - 予想外の実験結果 - "experiment" was dropped, and the label is vague without the context of the rows around it - "Unexpected Test Result"
+- [ ] b431: `PLAN_DAT@2A4F` / `@2E0C` - 襲ってきた虎/熊の腹 - "Attacking tiger's belly" reads awkwardly. "Belly of the tiger that attacked" won't fit in 24b. If a reword fits, use it; otherwise leave it.
+- [ ] b431: `PLAN_DAT@2BD6` - 山村入口 - 山村 means mountain village, so "Hill village" is a bit off. - "Mountain village gate" (21b)
+- [ ] b431: `SKILL.MFP@B11-B32` - 睡蓮 is a water lily, not a lotus. Both images work, but "water lily" is more exact if it fits.
+- [ ] b431: `SKILL.MFP@C5E` - "from divine fire on a miko." The word "miko" has no glossary entry. "shrine maiden" would be clearer if it fits the budget.
+- [ ] b431: `SKILL.MFP@E0E` - This row is cut off: the JP continues past the end of the pairs file, so the three-row description it starts was not reviewed.
+- [ ] b431: Glossary names are correct: Kozunu, Kozukappara Grounds (the caption ruling allows the short form), Suzugamori, Enku, Todoroki, Four Gods, Mount Futara, Yoshi Grove, Ran'o, Nachi Falls and Asukayama.
+- [ ] b431: No "ki" or "hakkei" inconsistencies.
+- [ ] b431: The location rows are accurate and stay within budget.
+- [ ] b432: `@1190`: 伝説の秘拳 means "legendary secret fist". "A legend fist" reads like broken English. Suggest: `A legendary fist found only in` (30b).
+- [ ] b432: `@11B1`: 四神龍 is the dragons of the Four Gods, and the glossary has 四神 = Four Gods. "Four dragons" drops that tie. If it fits, suggest: `the chosen. With the Four Gods,` (31b).
+- [ ] b432: `@1D67`: 剣掌最大奥義 means "the greatest secret art of Kensho". "the top art" loses both "secret art" and the series name, so the line is vague. Suggest: `is loosed in waves: its top art.` or name the series if the skill names use Kensho.
+- [ ] b432: `@1C1C`: 刃ではなく鋒側 literally means "the tip, not the edge", so "tip" is faithful. But knocking someone out with almost no wound sounds like a blow with the back of the blade (峰打ち), so the JP may be a typo for 峰. No change unless the skill's animation shows a back-of-blade strike.
+- [ ] b433: `@3897` - 無双投げの応用 - "応用" (an applied form of the throw) is dropped, so the text reads as if it were the base throw. - e.g. "Developed in live randori from / the peerless throw; fells a line"
+- [ ] b433: `@39C3`/`@3EF8` - 高めた氣を…に乗せ - "Ki rises onto … legs" is awkward. - "Raised ki is channeled into…"
+- [ ] b433: `@3B52` - 諸天救勅印 - the mudra name is cut. This is fine within the budget, but other rows name their mudras (Vajra Fence, Wisdom Fist).
+- [ ] b433: `@4021` - "a kick fells it" - uses "it" for the foe, while the other rows use "them". - "in; a kick fells them. A throw"
+- [ ] b433: `@40C8` - 宿命の星、四神白虎 - drops "Four Gods" (glossary 四神), and "Fated star, the White Tiger: awaken it" is choppy. - e.g. "Awakens the fated star within, / the Four Gods' White Tiger, to / draw out all your power."
+- [ ] b433: `@491B` - 強靱な一撃 → "a tough shot" reads weakly. - "a mighty shot"
+- [ ] b433: `@5AEF` - 飛水家 → "the Hisui" leaves out the noun ("clan"/"house"). There's no room in the budget, so leave it as is.
+- [ ] b434: @5D04: 家が改良したもの. "by the Hisui" is vague. "Hisui clan" or "Hisui family" would be clearer, if the previous row allows it.
+- [ ] b434: @5F3C: 内に眠る ("sleeping within") is dropped, so "Fated star, the Black Tortoise:" reads choppy. Suggest "The Black Tortoise, fated star within:". Check against the continuation row.
+- [ ] b434: @6120: "Reach swiftly" is an imperative, but the other descriptions use third person ("Gulps", "Cheers"). Suggest "Reaches swiftly into a foe's robe".
+- [ ] b434: @6B11: "a just flash that sweeps evil" is missing "away". Suggest "…that sweeps evil away."
+- [ ] b434: @6B53: 状箱 is better as "dispatch box" than "letter box", which suggests a mailbox.
+- [ ] b434: @6BB6-6BF8: 繰り出す (the strike itself) is lost, so the row never says he attacks. Suggest "His pole strikes with courier fire / and the mercy of Jizo…".
+- [ ] b434: @6F1A: 叩きのめす (beats them down) is dropped. Only toying with foes remains.
+- [ ] b434: @7CC2: "knocking away all around" has no object. Suggest "knocking away all nearby."
+- [ ] b435: `@8354`-`@8396` frogs: 周囲を大混乱に陥れる. "throw all around into chaos" is awkward. Suggested: "throw the area into chaos."
+- [ ] b435: `@8160`: 合図の元に ("on a signal") became "all at once". Suggested: "nearby to pounce at a signal."
+- [ ] b435: `@8E38`/`@8F78`/`@90A8` (うめ一輪 いちりんほどの あたたかさ): "one bloom's / of warmth" doesn't read as a phrase. Suggested: "a bloom's worth" (14b).
+- [ ] b435: `@8D90` 春の夢: "Spring nap" is a compromise; "Spring dream" is 12b and won't fit. Acceptable.
+- [ ] b435: `@9E52`: "from wings" is missing "his". Suggested: "blasts fire, heat from his wings" (needs a byte count) or "his wings blast fire and heat."
+- [ ] b435: `@AB54`: "Flip the naginata" is a command, out of step with the other descriptions. Suggested: "Flips the naginata; its butt end".
+- [ ] b435: `@AA6A`: the tag "A combo." is clunky. Suggested: "rising reverse cut combo."
+- [ ] b435: `@7F7E`: drops 華麗な技 ("a graceful art"). Not needed.
+- [ ] b436: **ADCC** - 手首の捻りと合氣でもって瞬時に投げ打つ: "a wrist twist and aiki throw it at once" has a dangling subject. Better: "then a wrist twist and aiki throw".
+- [ ] b436: **BA27** - 第弐號による攻撃: "Shido's crossbow Mk. II attacks." is clunky. Better: "Attacks with Shido's crossbow Mk. II".
+- [ ] b436: **BD8A/BDED** - 主人の生命力に還元: "feed it to their master's life" is awkward. Better: "restore their master's life".
+- [ ] b436: **BBF9** - 一定範囲の敵: the area-of-effect sense is lost ("sweeps foes away"). Better: "sweeps away foes in an area".
+- [ ] b437: DB74/DB95 - 遠方のものをも魅了、術者のもとへ引き寄せる ("charms even distant ones and draws them to the caster") - the verb for "draws" is missing, so "charming even those afar to the caster" doesn't parse - `songs, sings out, luring` / `even those afar to the caster.`
+- [ ] b437: DBB8/DBD9 - 癒しと若者の保護を司る ("angel of healing and the protection of the young") - "angel of healing and youth" drops "protection" - `Summons St. Raphael, guardian` / `of healing and the young, to aid.`
+- [ ] b437: DCE3-DD25 - 祖国を守護する祖霊 ("ancestral spirits who guard the homeland") - "guard the homeland" is dropped; acceptable at 32 bytes.
+- [ ] b437: DDAC/DDCD - 精神 ... 邪霊 - "spirit" and "spirits" in the same row - `A blow from a mind honed`.
+- [ ] b437: E18E-E1D0 - 聖ミカエルの加護を受けた一撃 ("a strike blessed by St. Michael") - the head noun "A blow" is lost, so "Blessed by St. Michael... its golden flash" is a dangling modifier - `A blow blessed by St. Michael,` / `God's first and mightiest. Its` / `golden flash dispels all dark.`
+- [ ] b437: E855 - "a basic taught by..." reads oddly - `a basic of all Chinese schools.`
+- [ ] b437: E897 - 衝捶 is the name of the earlier skill; "Basic punch" loses that link. Fine if that skill's name is translated "Basic Punch".
+- [ ] b437: F898/F8FB/FB54 - 《鬼道》によって得た - "gained by the Kido" makes the Kido sound like the clan doing the gaining. The glossary has the Kido as the art, so use "through": `Demon sword: Power gained through`.
+- [ ] b437: F9A0 / F93D - "destroys any who block it" appears in two neighbouring skills. Vary one, e.g. `annihilates all in its way.`
+- [ ] b437: 1012C - 九角家 ("the Kozunu family") - "The Kozunu's" reads as one person - `The Kozunu family's one-heir art.`
+- [ ] b437: 100E7 - 鬼神・阿修羅 is the demon god Asura, not a "war god" - `inner dark plus demon god Asura's`.
+- [ ] b437: EF7E - 立ちふさがる敵 means foes blocking the way; "all foes" overstates it slightly.
+- [ ] b438: `@109A2`: 人本来の生命力 is the person's own innate vigour. In "their own life force", "their" can be read as the spirits. → `heals by one's own life force.`
+- [ ] b438: `@1112C`/`@1114D`: the comma after "evil aura," wrongly splits the pair 妖氣、鬼氣. → `Jugon rite: stills evil aura` / `and oni ki, purging all horrors.`
+- [ ] b438: `@11876`: "winding off" is unclear. → `winding the foe's weapon away.`
+- [ ] b438: `@10EB6`: 呪術 after 敵の放つ術 means sorcery in general, so "spells" fits better than "curse". → `string negates every spell.`
+- [ ] b438: `@12332`: まさに奥義 means a true secret art, and "A true secret." loses that. → `least motion. A true secret art.`
+- [ ] b438: `@12718`: その様はまさに鬼神 is a fragment. → `it down. Truly a fierce god.`
+- [ ] b438: `@11B11`/`@11B74`: the epithets 除疫 (plague-dispelling) and 破邪 (evil-breaking) are left out. That's acceptable for space.
+- [ ] b439: @131E5 - 斬る一撃。その一旋回が水車の姿を - "foe's mask" isn't in this row's JP. Possibly carried over from the previous row (not shown). Check it against @131C4.
+- [ ] b439: @1491B - …連撃で相手を臥す - the result "fells the foe" is dropped - "applied: steal in; a flurry fells all" (or keep it, but it's a loss).
+- [ ] b439: @14D25 - 立ちふさがる敵を貫き通す - "runs foes in its path through." is clumsy - "pierces clean through foes ahead."
+- [ ] b439: @14480 - 仙人 - "hermit" works. "sage" or "immortal" fits Konron lore better - "Mask of a sage of Mt. Konron."
+- [ ] b439: @150E7/@15108 - 最大奥義の真の姿。絶対なる水技 - "true top art" is awkward - "true form of its top art: water."
+- [ ] b439: @141E5/@14206 - 神に人々が喜んでいることを伝える - "tells gods of their joy" is ambiguous (whose joy?) - "tells the gods people rejoice."
+- [ ] b439: @134E2 - 心に架した戒めを解き - "Unbinding the heart," is vague - "Freeing the heart's bonds,"
+- [ ] b439: @14ED8/@14EF9 - 自分の周囲 is "you" here, but other descriptions use the user or the body. Keep one style per description pass.
+- [ ] b440: 15B10/15B31 - 柔術の発展技 = "advanced form of jujutsu" - "high jujutsu" reads as a made-up rank - "...and throwing them. Adv. jujutsu."
+- [ ] b440: 15AEF - 《氣の流れ》を読み = "reads the ki flow". "flow" is dropped here but kept in 15A8C and 15B52 - "Reads the ki flow of foes closing".
+- [ ] b440: 16000/16063/160C6 - 勁力 rendered as "kei" - a reader without martial-arts background won't know this jargon. If it isn't a glossary term, "inner force" or "power" is clearer, e.g. "Ki-honed force in". Defer to a glossary ruling.
+- [ ] b440: 160C6 - 砕之技・奥義 - "Crush Art, Secret." reads clipped next to "Crush Art I./II." - "Crush Art: Secret. Ki-honed kei".
+- [ ] b440: 16E10/16E31/16E52 - 高められた氣は、他者を助ける力となる = "the heightened ki becomes power that aids others" - "becomes help for others" is clumsy - "ki becomes strength to aid others."
+- [ ] b440: 17000 - 謎の言葉 = "mysterious words" - "A riddle word" is odd - "A mysterious word. Those marked".
+- [ ] b440: 17021 - 三文字 = "three characters" - "letters" is acceptable but loose for kanji - "its three characters lose their".
+- [ ] b440: 17960 - 水の刃を乗せて放つ = "loads blades of water onto the strings and casts them" - "loose" can be misread as the adjective - "Puppet strings cast blades of".
+- [ ] b440: 15ACE - "...in an instant. Jujutsu." - the tag sentence is abrupt - "them in an instant: jujutsu."
+- [ ] b441: @18BD7 - 雄熊 (male bear) - "bull bear" is odd English - "Not even a great bear"
+- [ ] b441: @19000 - 幻の剛打 here means a legendary, rarely seen blow - "phantom" reads as ghostly - "A fabled blow so mighty that"
+- [ ] b441: @1A95F - "All focus on one chosen" has no verb - "Focuses all on one chosen"
+- [ ] b441: @1AC80 / @1ACE3 - 《開拓者魂》 is in quotes in one row ("Frontier Spirit") but not the next, and 《風の心》 has none - use one style for all 《》 names
+- [ ] b441: @19A28 - "loads the gun / within with lead" is clunky - "loads its hidden gun with lead"
+- [ ] b441: @18C80 - 一声 is a shout, and "cannon roar" loses that a little - "A cannon-like shout shakes the ki"
+- [ ] b442: `1B0E7`: "wrecks all of yang" reads oddly. Use "wrecks all things of yang".
+- [ ] b442: `1BDAC`: 干渉 means "interferes with", not "Pleads with". Use "Intervenes with Izanami, lady of".
+- [ ] b442: `1C2CE`: "drags it to you": "it" grammatically means the arm, but the foe gets pulled. Use "drags them to you by force."
+- [ ] b442: `1C3B8`: dangling modifier "Holding the chain's middle, attacks…". Tolerable in a data row.
+- [ ] b442: `1BBB7`: 未練 (lingering attachment) is dropped from "Grudging dead".
+- [ ] b442: `WINNER.MTP@14E`: 剣の道の果て is "the end of the sword's path". Use "I just wanna see the sword path's end."
+- [ ] b442: `WINNER.MTP@2C4`: あり (Kisaragi "is there") is dropped, so the line trails off as a fragment. Acceptable as a cryptic line.
+- [ ] b442: `WINNER.MTP@3A4`: グレイト is a loanword quirk. Per the Jurota row, mark it: "Now THAT'S what I call GREAT!!"
+- [ ] b442: `WINNER.MTP@4F4`: the haiku form is lost, though the meaning holds. Could use "Die afield? See the field; think: grass flowers."
+- [ ] b442: `WINNER.MTP@564`: "Lord, save that soul—" reads smoother than "that one's soul".
+- [ ] b442: `WINNER.MTP@800–84A`: the Cantonese flavour has gone neutral. Fine for now; could add a light touch ("lah") in polish.
+- [ ] b443: `@92A` - 女だと思って油断すると、火傷するよ？ means "Let your guard down because I'm a woman and you'll get burned, you know?" - The teasing question is lost. - "Think I'm just a woman? You'll get burned."
+- [ ] b443: `@C60` - そなたは、すでに傀儡だったのじゃ - The archaic じゃ/そなた register is flattened. - "Thou wert a puppet all along." or "You were my puppet all along, child."
+- [ ] b443: `@E20` - 聴こえますか？ - "Can you hear?" is clipped. - "Hear it? The song of new life."
+- [ ] b443: `@B80` - 今宵の村正 - "Tonight my Muramasa thirsts for blood..." reads better.
+- [ ] b443: `@DD5`/`@DFA` - 南部 could mean the American South or the Nanbu domain (there are Nanbu folk songs). Check against the character before polish.
+- [ ] b443: `HOUJIN@B8` - 菩薩 is a bodhisattva, not a buddha. Acceptable within the 22-byte limit; "Golden Dragon Bodhi" fits if you want it.
+- [ ] b444: `@6C58` - 雷々圏 "Thunder Ring", but 圏 is "Circle" in `@656C`/`@6626` (Circle, Flowing Circle) - "Thunder Circle" (14) would match.
+- [ ] b444: `@3CE6` - 降三世明王印: "Trailokya" is a cut-down form of Trailokyavijaya - "Trailokyavijaya Mudra" (21) fits. Or keep it to match "Peacock King Mudra".
+- [ ] b444: `@5B3E` - 鬼哭飛燕: 鬼哭 is the wailing of ghosts or demons, and "Wailing" loses that - "Ghost-Wail Swallow" (18).
+- [ ] b444: `@8488` - 無刻山越蹴り: the "mountain-crossing" sense (山越) is lost. This is acceptable within 22b.
+- [ ] b445: WAZA_Y@E03A - 雷帝, "Thunder Emperor" - "Storm King" breaks the pattern of the other names in the group (Raijin, Fujin, Fuma) - "Shock Gun: Thunder Czar"
+- [ ] b445: WAZA_Y@EF84 - 陰陽進退, "yin-yang advance and retreat" - the "retreat" half is lost - "Muso: Yin-Yang Ebb-Flow"
+- [ ] b445: WAZA_Y@F03E - 替業, "variant technique" - "Shift" is loose - "Muso: Yin-Yang Variant"
+- [ ] b445: WAZA_Y@103E0 - 戒め, "admonition / restraint" - "Commandment" sounds like Moses - "Gabriel's Admonition"
+- [ ] b445: WAZA_Y@11270 - 暗勁, "hidden / concealed force" - "Dark" hints at evil - "Palm Heel: Hidden Force"
+- [ ] b445: WAZA_Y@1132A - 浸透勁, "penetrating force" - "Deep" is vague - "Palm Heel: Pierce Force"
+- [ ] b445: WAZA_Y@1183E - 瑞光霊撃掌, "auspicious-light spirit-strike palm" - 霊撃 is dropped - "Holy Light Spirit Palm"
+- [ ] b445: WAZA_IN@293C - 輔星, the Big Dipper's helper star (Alcor) - "Helper Star" is a calque - "Alcor Seal"
+- [ ] b445: WAZA_Y@B8E8 - 天の騎兵の燃える蹄, "burning hooves of heaven's cavalry" - the riders are dropped - "Heaven Rider's Hooves"
+- [ ] b446: `@57D8` - 手を差し伸べ雷を呼ぶ ("stretch out a hand and call thunder") - "Hand Out" reads like handing something out. Suggest "Hand Raised: Thunder" or "Outstretched Hand".
+- [ ] b446: `@67E4` / `@6C4C` / `@6D08` - 鬼神面・飛出, 女面・霊女, 狂言面・猿 - The mask-type prefixes mix styles. Most stay romanized (Gigaku, Okina, Gyodo, Kyogen, Bugaku), but these use English words ("Demon God:", "Woman:", "Monkey"). Suggest "Kishin: Tobide", "Onna: Ryo-no-Onna", "Kyogen: Saru". Or pick one style for all the masks.
+- [ ] b446: `@6FB0` - 崑崙八仙 - Half the name is translated ("Konron Eight"), half romanized. Suggest "Bugaku: Konron Hassen" (21 bytes).
+- [ ] b446: `@56E8` - 秘拳・五龍殺 - The "kill" (殺) is dropped. Suggest "Five Dragon Slayer" or "Secret: 5 Dragon Kill".
+- [ ] b446: `@5572` - 裏・龍神翔 - 裏 means reverse or hidden, not dark. Suggest "Hidden Dragon God Soar" (22 bytes).
+- [ ] b446: `@5CF4` - そは我が血我が肉である ("this is my blood, my flesh") - It loses the Eucharist wording. Suggest "This Is My Blood, Flesh" (23 bytes, over by 1) or "This, My Blood & Flesh" (22).
+- [ ] b446: `@4A04` - 反身 (bending the body back) - "Recoil" is loose. Suggest "Sway Back".
+- [ ] b446: `@AFF2` - 逆地生独妙剣 - The 逆地生 part is dropped. That's fine within the budget. Optional: "Ganryu: Rev. Lone Blade".
+- [ ] b446: `@7D88` / `@81E0` / `@829C` - 玄武 is cut from the glossary's "Black Tortoise" to "Tortoise". Byte limits make this acceptable; I'm noting it only for the record.
+- [ ] b447: `DATY/SHOP/EQUIP2.MFP@38D` - 梅月 (given name, 6b slot) - "Baig" uses only 4 of the 6 bytes, while the other 6b given-name rows use the full width (Kyogo, Kosuzu, Mifuyu). - "Baiget"
+- [ ] b447: `DATY/SHOP/EQUIP2.MFP@405` - 葛乃 (6b) - "Katsu" could fit one more letter, but it reads better than "Katsun". Optional.
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@ED18` - 吼エ猛ル修羅ノ唄 - "the" is missing, unlike its siblings "Song of the Firm Guard" and "Song of the Motherless". - "Song of the Raging Asura" (24) is over budget, so either leave it or drop "the" from every song. Same issue in `@EF4C` "Song of Hazy Butterfly" (→ "Song of the Hazy Moth"?).
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@F0C4` - 月ニ哭ク鬼ノ唄 - "Moon-Wailing Oni Song" breaks the "Song of X" pattern the other seven songs use. - "Song of Moon-Wept Oni" (21) or "Song of the Oni's Wail" (22)
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@FC60` - 瑞鳥寄せ・鸞 - "Call Fair Bird: Luan" has a "Call" verb that its siblings 化鳥寄せ "Monster Bird: …" and 巨鳥寄せ "Giant Bird: …" don't. - "Holy Bird: Luan"
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@104E8` - 閻婆 - "Enba" is a Japanese reading, while the other summoned birds (Luan, Bifang, Suanyu, Peng) use Chinese readings. - "Giant Bird: Yanpo", or keep it on purpose.
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@102B8` - 奥義・爆圧風破弾 - "Blast-Force Wind Shot" no longer matches its base name "Wind Burst Shot" (風破弾), so the skill family gets lost. - "Blast Wind Burst Shot" (21)
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@F4E4` - 九重泉招腕々 - "Netherworld Arms" loses 招 ("beckoning"). - "Beckoning Hell Arms" (19)
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@F658` - 闇嗤巫神 - 嗤 means "sneer" or "mock" more than plain "laugh". - "Dark Sneering God"
+- [ ] b447: `DATY/FONT/WAZA_IN.MFP@CB9A` - 重裂爪 - 重 here reads better as "heavy" or "layered" than "double". - "Heavy Rending Claw" (18)
+- [ ] b447: `DATY/SHOP/EQUIP2.MFP@1ADC` - 未鑑定品 ("items not yet appraised") - "Unknown" is vague when the shop has an appraisal service. No glossary term exists yet. - "Unappraised Qty", if the number column still lines up.
+- [ ] b448: `EQUIP2.MFP@1DB1` - あと　　人必要です means "N more people needed". - "more men" brings in a gender the JP doesn't have. - "　Need　　 more people"
+- [ ] b448: `EQUIP2.MFP@1FE1` - 下取購入しますか？ is "buy by trade-in?". - "this by trade-in?" only works if the line before it says "Purchase". Check that pairing in-game.
+- [ ] b448: `SIKI.MTP@4C8` - 式神の素となる means "becomes the base material of shikigami". - "The stuff of shikigami." is loose. - "The basis of shikigami."
+- [ ] b448: `SIKI.MTP@B62-B9C` - 竜宮に至り means "reached the Dragon Palace". - The reaching is dropped, and "won Dragon Palace jewels" is vague. - "...he went to the Dragon / Palace and gained its jewels." Rebalance the lines to fit the budget.
+- [ ] b448: `SIKI.MTP@A6E-AA8` - 弟 means younger brother. - "met revenge" is stiff. - "...his younger brother... / and suffered his revenge."
+- [ ] b448: `SIKI.MTP@2C56-2C90` - JP: a guardian deity from China who satisfies worldly desire and pleasure and leads people to enlightenment. - "fulfills desire and pleasure toward awakening" is awkward. - "A guardian god from China / who sates desire and pleasure / to lead one to awakening." Trim to fit 28 bytes.
+- [ ] b448: `SIKI.MTP@2E3E/2E5B` - JP: a hermit sage said to dwell in Konron. - Putting the colon first reads oddly. - "A hermit sage said to / dwell in Konron."
+- [ ] b448: `SIKI.MTP@3456` - 一年中の万の徳 means "all the virtues of the whole year". - "of the year" is lost. Also, "Goddess" is not in the JP line (it says only 神), so check it against the continuation. - "Rules every virtue all year".
+- [ ] b448: `SIKI.MTP@126E` - The row has no final period and no article ("Mightiest guardian of Dharma"). It is at the 28-byte budget, so this is acceptable.
+- [ ] b449: SIKI.MTP@354A-3584 - 黄帝や宋江など - the list "like Huangdi, Song Jiang." has no "and" - "...alter history, like / Huangdi and Song Jiang. Aide / to Xiwangmu." (rebalance the three lines)
+- [ ] b449: SIKI.MTP@3F4F - 多面の毒大蛇。 - no full stop, so it runs into the next line ("serpent Deadly venom...") - "a many-headed venom serpent."
+- [ ] b449: SIKI.MTP@4997 - 狂暴な武神。 - no full stop before "He was banished" - "not tame this wild war god."
+- [ ] b449: SIKI.MTP@4B9C - 勧請師と巫女の霊。 - no full stop, and the subject only arrives at the end, which reads awkwardly - "Spirits of a priest and maiden / who fought evil ki beside the / local god." (or keep the order and add a full stop)
+- [ ] b449: SIKI.MTP@50A3 - 最初の皇帝となった、 - no full stop before "Ancestor..." - "became China's first emperor;" or shorten it to "became the first emperor."
+- [ ] b449: SIKI.MTP@417A-41B4 - 安珍に裏切られ - dangling modifier: "Betrayed by Anchin..., her obsession made her..." - "Betrayed by her lover, monk / Anchin, she became a serpent / demon out of obsession."
+- [ ] b449: SIKI.MTP@6086 - 四天王 - "Four Kings" is an odd label for Raiko's retainers - "Four Guardians" (or "Four Heavenly Kings" if it fits)
+- [ ] b449: SIKI.MTP@617A-61B4 - 平家滅亡時 / 源氏に祟る - missing articles - "at the Heike's fall", "cursing the Genji"
+- [ ] b449: SIKI.MTP@526E-528B - 北斗七星を… - only two of three lines are in this batch, so the EN stops at "The Big Dipper". Check that @52A8 exists and is translated.
+- [ ] b449: SIKI.MTP@4E5B - 三人の武士の生首 - "three samurai's severed heads" is clumsy - "the flying severed heads of three samurai"
+- [ ] b450: `DATY/SHOP/SIKI.MTP@6E3E-6E78`: 安倍晴明が使役した、人語を解し喋る鼠の式神 means "a mouse shikigami used by Abe no Seimei that understands and speaks human language". The EN is chopped up by a colon and a semicolon and reads choppy. Suggest: "Abe no Seimei's mouse / shikigami. It understands / and speaks human speech."
+- [ ] b450: `@6F32`: 頼豪が変化した大鼠 means "the great rat that Raigo turned into". "Raigo, a Mii-dera monk, as / a great rat" has no verb. Suggest: "Raigo, a Mii-dera monk, now / a great rat. With countless / rats he ravages temples."
+- [ ] b450: `@70C0`: 極端に短命 means "extremely short-lived". "dies soon" undersells it. Suggest: "prophecies but dies young."
+- [ ] b450: `@8B9C`: 桃太郎の原型 means "the prototype of Momotaro". "became the Momotaro tale" overstates it. Suggest: "inspired the Momotaro tale."
+- [ ] b450: `@9886`: the JP says 醍醐天皇, but the history (Yase Doji, Ashikaga Takauji) is Emperor Go-Daigo. The EN follows the source faithfully. Optional fix: "Go-Daigo", which also avoids the clash with Daigo's name. Also "on Hiei" -> "They live in Yase, Mt. Hiei." (28).
+- [ ] b450: `@9997`: 五大明王の化身 means "an incarnation of the Five Wisdom Kings". "said to be the Five Wisdom Kings" drops 化身. In `@99B4`, 梵字 is Sanskrit (Siddham) letters, so "runes" is off. Suggest: "Sanskrit letters cover it."
+- [ ] b450: `@9D84`: the line has no final period, and the pronoun switches from "his" (previous line) to "Its". Suggest: "Hard scales block bullets." (26).
+- [ ] b450: `@9A8B`: "with her own eyes" isn't in the JP (見る事ができる = can see). It's harmless; could cut to "and oni."
+- [ ] b450: Spelling of 童子 names isn't consistent: "Shuten-doji" vs "Kengai Doji". Pick one style.
+- [ ] b451: `AAA8`: 糸で姿を変える means "changes its form with its silk". "cloaked in its silk" loses the shape-shifting. Suggest "ground; its silk changes it." (28)
+- [ ] b451: `9F6C`: "Has fire spear." is too clipped. Suggest "Rasetsu-nyo. Fire spear."
+- [ ] b451: `A456`: 黒雲 is "black clouds". Suggest "Wreathed in fire, black cloud," (30, over the 28b budget; only if a shorter form fits)
+- [ ] b451: `B63E`/`B65B`: "skin so clear." dangles. Suggest "Snow spirit with skin like" / "glass. On snowy peaks she"
+- [ ] b451: `C490`/`C584`: for 化身, "Truly a mosquito." / "Truly a gentian flower." read oddly. Suggest "A mosquito incarnate." / "A gentian incarnate."
+- [ ] b451: `C76C`/`D26E`: the hearsay ～という ("it is said") is dropped. That is acceptable at this budget.
+- [ ] b451: `D584`: 髑髏を被って化ける means "puts on a skull to transform". "shifting in a skull" is unclear. Suggest "Dipper, then dons a skull." (loses "shift"; take it if no better fit)
+- [ ] b452: `SIKI@D8C0` - 五人の王子 - here 王子 means "princes" (the Five Princes of Izanagi-ryu), not the place Oji the glossary entry covers, so the binding term doesn't apply. Lowercase "oji" is fine, but the line is clunky. - "five divine princes, the oji."
+- [ ] b452: `SIKI@DAA8` - 姫の霊 - tacking "A ghost." on the end reads oddly. - "Eight Dogs: her spirit."
+- [ ] b452: `SIKI@EA6E` - no full stop before the next sentence, and adding one would go over 28b. - "A butterfly shikigami."
+- [ ] b452: `SIKI@EB9C` - つつき荒らした means "pecked and ravaged". - "It ravaged even the palace."
+- [ ] b452: `SIKI@ED84` - 天帝に通じ means "report to the Heavenly Emperor". - "tell Heaven's Lord, cut life." (or keep as is)
+- [ ] b452: `SIKI@EE3E` - 二柱神 says two gods. "Twin" is added (they're brothers, not stated to be twins). - "Two gods guarding the demon"
+- [ ] b452: `SIKI@F8A3` - "mirror" appears twice across F886 and F8A3. - "a tsukumogami: the Shomakyo,"
+- [ ] b452: `SIKI@FC90` - 復活 means resurrection. "Rebirth" in a Buddhist entry suggests reincarnation. - "Seen in vile revival rites."
+- [ ] b452: `SIKI@FE3E` - no full stop, and plain "Wukong" while 10086/1017A say "Sun Wukong". - "Sun Wukong, Journey West."
+- [ ] b452: `SIKI@FE5B` - 蟠桃 are the peaches of immortality. "Flat peaches" is too literal. - "Xiwangmu's holy peaches have"
+- [ ] b452: `SIKI@100C0` - 天の川水軍の元帥 means marshal of the Heavenly River navy. "Admiral of the Milky Way" leaves out the navy. - "marshal of Heaven's River navy." (if it fits, otherwise keep)
+- [ ] b452: `SIKI@1039C`/`1037F` - 七尾 could be the fish counter ("seven great sharks") rather than "seven-tailed". Check against the card art or name before changing.
+- [ ] b452: `WEAPON@1BF1` - 岡崎正宗 became just "Masamune". OK for the budget, noted only.
+- [ ] b453: `WEAPON.MTP@6CCB`: the JP 神鏡 means "sacred mirror". "Her mirror" loses "sacred". The budget is tight; "Her holy mirror. Rflx curse" would fit but is worse. Leave it for the polish pass.
+- [ ] b453: `WEAPON.MTP@AF4B` / `@F06B`: 宝貝 (paope) is "treasure" in one row and "relic" in the other. Pick one: "relic" is fine in both.
+- [ ] b453: `WEAPON.MTP@938B`: 臭がする gives "Smells of foreigner.", which reads oddly. Better: "Smells of foreigners." or "Has a foreign smell."
+- [ ] b453: `WEAPON.MTP@10E8E`/`@10EAB`: "Keukegen; thread spun from / its hair." is clumsy. Better: "Thread spun from the hair / of a keukegen. Holds disease."
+- [ ] b453: `BATTLE.MFP@3F5E`: 浪人 is "Thug" here but "Ronin" at `@1050A`. The 4-byte limit forces this, so it is acceptable. Just noting the inconsistency.
+- [ ] b453: `BATTLE.MFP@16B76`: 尚雲 is cut to "Shou" (glossary: Shoun) to fit the 4-byte limit. The rulings allow this; noted only.
+- [ ] b454: `DAT/MAP/BATTLE.MFP@25956` - 御神槌を斃せ！！ - "Beat Mikazuchi!" breaks the "Defeat X!!" pattern of the other three objective rows. "Defeat Mikazuchi" (16) fits.
+- [ ] b454: `DAT/MAP/BATTLE.MFP@26372`, `@2DB02`, `@3BACA`, `@630EA`, `@595DE` - shortened readings "mikazuc)", "magatsu)", "nozaras)", "kazamatsu)", "shibitogara)". In these reading rows the longest English seems to be budget minus 1, so the full forms only fit if the ")" is dropped, and the gain is small. Fine to leave.
+- [ ] b454: `DAT/MAP/BATTLE.MFP@6C03A` - 百姓 - "Serf" sounds European-feudal. 百姓 means a farmer or peasant. "Peon" or "Hick" would also fit 4b. Optional.
+- [ ] b454: `DAT/MAP/BATTLE.MFP@5911E` - 郷蔵 - "Barn" instead of the binding term "storehouse". The 4b budget is too short for it, so the short-form ruling allows this. No change.
+- [ ] b455: `@DA57E`: つきかげ, written "tsukika)". The reading is cut short and reads as a different word. "tsukikage" is 9 letters, which looks one over this 9-byte field (the rows that dropped their ")" suggest the limit is the byte count minus one). Either keep it or widen the field in Phase 7.
+- [ ] b455: `@95156`, `@9C15A`, `@DA15A`, `@E0956` end in "!" but `@CE94E` and `@F1156` end in "!!". "Defeat Homura!!" won't fit in 14 bytes, so pick one ending for all of them: "!" everywhere.
+- [ ] b455: `@C7046` "Hoshin Twin Kurama" and `@C7382` "Hoshin: Snow" punctuate the Hoshin prefix differently. Make them match, e.g. "Hoshin Snow".
+- [ ] b455: `@C691E` 竹林 (bamboo grove) is "Cane", which reads as a walking stick or sugar cane. "Wood" fits the 4 bytes.
+- [ ] b455: `@8D516` 人魂 (ghost fire) is "Soul". "Wisp" fits and is closer.
+- [ ] b455: `@AFFC6` 捕方 (Edo-era constables) is "Cop", which sounds modern. Low priority, there's little else that fits 4 bytes.
+- [ ] b456: `@122CC6` - ヴァーチャーのみどり - the word split is off ("virtue nomidori") - `virtue no midori)`
+- [ ] b456: `@152952` / `@186152` / `@193952` - の名前を斃せ！！ - the three end in a single "!", while other titles in this batch keep "!!" via "Beat" - `Beat Seimei!!` / `Beat Kagero!!` / `Beat Konron!!`
+- [ ] b456: `@1943FE` - 仙道・法縄 (xiandao binding rope) - the "rope" is lost, so the skill has the same name as the art itself - `Bind Rope`
+- [ ] b456: `@13611E` - 呉服問屋前 (in front of the kimono wholesaler) - "Drapery" reads oddly - `Silk Shop`
+- [ ] b456: `@15AC5A` - 蝦蟇仙 (toad sage) - "Sage" loses the toad - `Toad`
+- [ ] b456: `@16F43A` - じゅうべえ - "jubee)" is valid Hepburn, but the name row says Jubei - `jubei)` (optional)
+- [ ] b456: `@11E7BE` - 隊士 (squad member) - "Man" is vague. Acceptable at 4 bytes.
+- [ ] b457: `REI_ENEM.MFP@2B62` - しびとがらす - the reading is cut to "shibitogara)". The full "shibitogarasu)" is 14 bytes, 1 over the budget. Options: "shibitogarasu" without the paren (13), or leave as is. Controller's call.
+- [ ] b457: `BATTLE.MFP@1D458E` - ベルボグのそうれつ - "belbog nosoretsu)" puts the space in the wrong place. Use "belbog no soretsu)" (18/23) or join it all like the other rows.
+- [ ] b457: `BATTLE.MFP@1D48BE` - カナンへのよげん - "canaan henoyogen)": へ as a particle is read "e". Suggest "canaan enoyogen)".
+- [ ] b457: `BATTLE.MFP@1D4576` - ベルボグの葬列 = "Belbog's funeral procession". "Belbog Funeral" reads flat. Suggest "Belbog Cortege" (14).
+- [ ] b457: `BATTLE.MFP@1FCD9E` - 剣士 = swordsman, but "Masked / Man" loses the sword. Nothing better fits in 4 bytes. Leave unless the name rows can be widened.
+- [ ] b457: `BATTLE.MFP@38211E` - 鬼岩窟 - "Grotto" drops the glossary's "Oni Cave" (8 bytes, over the 6 limit). Acceptable as a short form, but "Oni" is the part that identifies the place. Consider "OniCav".
+- [ ] b457: `BATTLE.MFP@1D010E` 大蛇 "Boa" and `@19D9EE` 白蛇 "Asp" name foreign snakes in an Edo setting. They work within 4 bytes. Fine unless the polish pass has a better idea.
+- [ ] b457: `BATTLE.MFP@1D4152` - "Beat Kokujo-o!!" vs "Defeat X!!" elsewhere. Forced by the budget, so fine.
+- [ ] b458: `DAT/MAP/REI_ENEM.MFP@2D372`, `@34042`, `@3D042`, `@3F362`: these readings are 12 letters and have no closing `)` ("taimatsumaru", "kuwadenaguru", "hiyodorigake", "teratsutsuki"). Every other reading row ends with `)`. The budget seems to include a terminator byte, so 12 letters plus `)` is over by one. If the row layout permits, shorten the reading, or move the paren into the name row. This is a polish pass item.
+- [ ] b458: `@5034A` / `@50362`: the name is 魍魎 "Moryo", but the source reading is もう…き, given as "moki". The English mirrors the source, so the name and its reading look mismatched. Either keep "moki" because it is faithful, or check whether the JP reading is a truncation in the original data.
+- [ ] b458: `@86356` 蝦蟇仙 "Sage": the name loses the toad. "Toad" (4 bytes) fits, but "Frog" is already used for 弥六蛙. It's acceptable as it is.
+- [ ] b458: `@38832` 猛毒の息 "Poison": "Venom" would make it clearer that this is a breath attack, but "Poison" is fine.
+- [ ] b458: "Maid Attack" / "Meido" keep the 冥土/maid pun.
+- [ ] b458: "Peeper" for 精螻蛄 and "Psyche" for 蝶化身 are good finds.
+- [ ] b458: The Romanian names "Colt Rosu", "Lungesc Aripi" and "Drac Negru" are transliterated correctly.
+- [ ] b459: REI_ENEM@146EA6 - カナンへのよげん - the particle へ is romanized "e", and the word split is wrong - `canaan e no yogen)`
+- [ ] b459: REI_ENEM@146B76 - ベルボグのそうれつ - the word split is off - `belbog no soretsu)`. In the name row, 葬列 means a funeral procession - `Belbog Cortege` (14b).
+- [ ] b459: REI_ENEM@236832 - 半チャンラーメン = ramen with a half portion of fried rice (chahan) - `Ramen & Fried Rice!!` (exactly 20b).
+- [ ] b459: REI_ENEM@1DF352 - 雪女郎 "Yuki" collides with the reading "yuki" under 幽鬼 (Spook) - `Yukijo`.
+- [ ] b459: REI_ENEM@CA666 - the binding term is Taro-bo, but 7 letters will not fit in 6b. The short form "Tarobo" is allowed; just noting it.
+- [ ] b460: Romanization mixes Kunrei and Hepburn: tukuyomi, yomotukudari and siomitutamasiohirutama sit next to tsukikage and shishi-style lines. Some lines only fit as Kunrei with ")" (tsukuyominomikoto) is 18b against a 17b budget), so decide on one rule in the polish pass.
+- [ ] b460: SIKI_SCR@102E 黄龍 "Ryu" - drops "Golden". The 4b limit can't hold the glossary term and the glossary has no short form for it. Worth a ruling: "Ryu", or "Gold"?
+- [ ] b460: SIKI_SCR@202E 月読命 "Moon" - vague but OK at 6b.
+- [ ] b460: HOUJIN@8702 四神方陣 "Cardinal" - meaning is unclear; "4 Gods" (6b) is plainer.
+- [ ] b460: SIKI_SCR@D34E 甘い抱擁 "wide Blessing" - 支援 (buff) is dropped; "wide Bless buff" would fit if the term allows it.
+- [ ] b461: `@1C356`: 帝王の賭場 means "the emperor's gambling den". "Emperor's Den" loses the gambling idea, which ties in with Indra's drain move. Possible: `Emperor's Dice: vast drain` (26b).
+- [ ] b461: `@1F34E`: 心中 means a lovers' double suicide, from the Kiyohime and Dojoji bell legend. "Lovers' Bell" softens it. Possible: `Love-Death Bell: small Fire` (27b).
+- [ ] b461: Reading rows switch between Kunrei and Hepburn: sittonokutizuke, utidenokozuti, hosinomatataki, hyakuretukamituki, sisinotategami. The others are Hepburn. Most of these look forced by the byte budget. `hosinomatataki` (15b) could be `hoshinomatataki` and still fit.
+- [ ] b461: The closing ")" is dropped on many reading rows where it would fit, for example yorozunofukutoku (17b), takamagaharanokaze, takemikazuchinookami. This might be an off-by-one at the byte limit, so check the encoder before changing them.
+- [ ] b462: **2A82E**: 晴明 is "Abe", but the binding term is "Seimei". Seimei needs 6 bytes and the field is 4. "Abe" (from Abe no Seimei) is the clearest name that fits, but the check tool may reject it. The controller should allow it or widen the field.
+- [ ] b462: **34B72**: "motituki" isn't Hepburn. Hepburn "mochitsuki" needs 10 bytes and the budget is 9. Leave it, or use `motituki)` to keep the ")".
+- [ ] b462: **2982E**: 蚩尤 is "Siyu" but its reading line says "shiyu". "Shiyu" is 5 bytes and doesn't fit the 4-byte field. Note it only.
+- [ ] b462: **3582E**: 萱鼠 is a harvest mouse, not a vole. Within 4 bytes, "Vole" is the closest fit.
+- [ ] b462: **32356**: In "Jet Flame", "jet" reads like an engine. Suggest `Black Flame: small confuse` (26 bytes).
+- [ ] b462: **27B56**: 北斗 is the Big Dipper. Suggest `Dipper Drops: wide Water`.
+- [ ] b462: **2735A**: 照魔光 is a light that reveals demons. "Truth Light" is vague. Suggest `Demon Glare: wide Water`.
+- [ ] b463: 3AB4E - 雷雲 means "thundercloud" - "Thunder" is loose, but "Thundercloud" goes over the 22b budget - keep it.
+- [ ] b463: 4234E / 42B52 - 羅刹で支援 / 孔雀で支援 - "buff" is dropped here but kept in 46B4A / 3DB56. The budget forces it. A polish pass could make all four the same.
+- [ ] b463: Elemental rows sometimes end in "attack" ("mid Fire attack") and sometimes don't ("small Fire"). Make them consistent in the polish pass.
+- [ ] b463: 4202E - 夜行 means "night procession" - "Wisp" is loose, but acceptable at 4b.
+- [ ] b464: `@4CB4A` 尻子玉抜き - "Soul Snatch" loses the joke: in folklore a kappa pulls a ball out of your backside. Possible: "Butt-Ball Grab: small Water" (27, over 26), so it needs a tighter wording.
+- [ ] b464: `@4DB52` 刃渡り - "Edge" misses the meaning. 刃渡り is walking on sword blades, so something like "Blade Walk", if it fits.
+- [ ] b464: `@5234E` 僵屍ジャンプ - "Jiangshi Jump" while the name row says "Kyon" and the reading says kyoshi. "Kyonshi Jump: small drain counter" (33/36) would be consistent.
+- [ ] b464: Some descriptions end in "attack" and some don't ("Shriek: small Fire attack" vs "Fire Samadhi: wide Fire"). Leave for the polish pass.
+- [ ] b465: **Mixed romanization.** Some readings use the older Kunrei spelling (si/tu/ti) instead of Hepburn (shi/tsu/chi): hatune, mitumusi, fumimusi, suitukusita, tiko, totimori, sirasagi, kusinada. Each Hepburn form is over its byte budget, so this can stay. Note it once in the glossary rules.
+- [ ] b465: **@64352** - 車輪大回転 - this is the only row that says "attack", which no sibling row does - suggest "Wheel Spin: small Water".
+- [ ] b465: **@67B52** - 首集会 - "Head Meeting" sounds like an office meeting - suggest "Head Gathering: small Fire" (26 of 26 bytes).
+- [ ] b465: **"buff" dropped** on @5EB4A, @5F34A and @6134E (Rasetsu/Kongo) but kept on similar rows. It doesn't fit the budget on those three, so it's fine.
+- [ ] b466: Readings drop the `)` for no reason, though `)` fits the budget (D21 says keep it): 6F03E `magora)`, 7003E `shindara)`, 7203E `bigara)`, 7237A `fukutsunotoshi)`, 7303A `namazugami)`, 7336E `bishin)`, 74B7A `togabitononawa)`, 7503A `sanshi)`, 7783A `aburatsubo)`, 78376 `nomikurabe)`, 7903E `biwabokuboku)`, 7937E `karamitsukugen)`, 7983E `honekarakasa)`, 7B83A `haganemaru)`, 7C83E `bidara)`, 7F37E `dokuronokawa)`, STAT 3DA `yakumo)`.
+- [ ] b466: 7483E `tunemotomusi`: Hepburn `tsunemotomushi` (14) doesn't fit in 13. Pick one option and use it in every row like this: `tsunemotomusi` (13) or keep it as it is.
+- [ ] b466: 7002E "Shinda": a truncation forced by the budget, but it reads like the Japanese for "died". Leave it, or try another 6-letter cut.
+- [ ] b466: 7382E 胡蝶 means butterfly, so "Moth" is a substitute forced by the 4-byte limit. OK.
+- [ ] b467: Reading lines without the ")", against D21 ("keep the original punctuation"): miyuki @19AA, kamuro @22FA, kagami @3C06, sunshiha @3F1E, nukiuchi @6CB2, misato @E6AA, iyashinohikari @9E1A, kisekinohikari @A13A, tenshinohikari @A45A, seibonoshizuku @AAA2. With the ")" each one exactly fills its budget. The name fields show exact fits are allowed (Hiyu, Misa, Snow are 4/4), so it can probably be added back. Confirm the check tool accepts an exact fit before changing them.
+- [ ] b467: The 秘拳 four-gods set mixes beasts and colours: Tortoise and Tiger are beasts, Vermilion, Azure and Golden are colours. "Golden" alone also loses 黄龍 = Golden Dragon. Pick one scheme. Colours: Black / Vermilion / Azure / White / Golden. Beasts: Tortoise / Phoenix / Dragon / Tiger, but then the 黄龍 slot needs something like "Gold Dragn" (that abbreviation would need sign-off).
+- [ ] b467: The name "Peerless" is used twice: 無双投げ @EB56 is "Peerless" and 天地無双 @95F6 is "Kensei: Peerless". "Kensei:" is also the only skill that keeps its school prefix. Suggest @95F6 → `Heaven & Earth` (14/18).
+- [ ] b467: The light and wind sets don't mirror each other (Heal Ray / Miracle / Halo against Soothe / Marvel / Zephyr). Acceptable under the byte limits.
+- [ ] b467: 聖女の想い "Saint Love" reads a bit awkwardly; "Saint Heart" (11) is over the 10b budget, so leave it.
+- [ ] b468: `@1D24E`: 牡丹 is "peony", a firework shell type. "Bud" is off, but "Peony" is 5 bytes and the budget is 4. Keep "Bud" unless a better 4-letter word turns up.
+- [ ] b468: `@13842` / `@13B6A`: 三がけ / 四つがけ are three- and four-finger archery gloves, not counts. "Recoil III/IV" works as a tier name but loses that sense. Leave it.
+- [ ] b468: `@12D22` / `@1BA96`: the skill list says "Awaken: White Tiger" and "Awaken: Black Tortoise". Here they're "Tiger" and "Tortoise". That's within the 16-byte limit and allowed for data rows.
+- [ ] b468: `@14E4A`: 相射ち "Mutual" reads as a fragment. "Trade" (6 bytes) might read better.
+- [ ] b469: **317EA** - the ・ is dropped. Other rows use "-" (hissatsuogi-mukokuyamagoegeri), so: shijinkakusei-suzakuhen).
+- [ ] b469: **317D2** - 朱雀 is "Vermilion Bird" in the glossary. "Awaken: Bird" is an allowed short form; keep it unless an older row already set a pattern.
+- [ ] b469: **2937E** - 空中三回転 is a triple spin, but "Air Flip" loses the "three". Could be "3x Air Flip" (11b, over the 10b budget) or "Air Spin x3" (11b); "Triple" (6b) also works.
+- [ ] b469: **2A63A** - 山童 "Waro" is a clipped yamawaro and reads oddly. "Yama" (4b) could be an option, but it clashes with 山神 "Peak", so leave as is.
+- [ ] b469: The Kunrei spellings (tukusiyari, matubanotatumaki, mabusikitensinonagayari, tukusihyakuretu) are forced by the budget. No action.
+- [ ] b470: `@3F592` "hinokami", `@3F5A6` "mifuyu", `@35F1A` "katuno", `@3B672` "tukikage" - the stored EN starts with `[28]` (an open paren), and the budget leaves no room for the closing paren. "katuno" and "tukikage" also break the Hepburn rule (tu instead of tsu). The budget forces this; fixing it needs more room in the field.
+- [ ] b470: `@3B97E` 当刀 "Ato" - this cut of "atarito" means nothing in English. "Hit" would read better.
+- [ ] b470: `@40082` 洗礼 (baptism) "Font" - in a menu, players will read it as a typeface. "Holy" or "Bless" would be clearer.
+- [ ] b470: `@335B2` 天地八相 "Sky-Land" - reads oddly. "Heavens" or "Cosmos" would be better.
+- [ ] b470: `@3AB6A` 洒門 "Sham" - "sham" is an English word (a fake), which may get an unintended laugh. It matches how the other names are shortened, so leave it unless there's room.
+- [ ] b470: `@3810E` 噴水砲 "Cannon: Kahaku" and `@3A822` 放電型大砲 "Cannon: Raijin" - two items both called "Cannon:", and nothing says Kahaku shoots water. "Water Gun: Kahaku" (17 of 18 bytes) would fix it.
+- [ ] b470: `@3B346` 勢中刀 "Seichu" - only the reading, while the moves around it are translated. Acceptable.
+- [ ] b471: `4573E`/`45A56` - 周天 / 大周天 (small and grand orbit) - "Flow" / "Orbit" hides that one is the bigger form of the other - "Orbit" / "Grand Orb" (or keep as is).
+- [ ] b471: 鬼道 skills come out three ways: "Kido: Daze/Will/Star", "Hexcut/Hexray", and dropped entirely ("Cleanse", "Demonshift"). `4C0BE` has room for "Kido:Shift" (10b), which would match its pair "Kido: Star". The 6b/8b rows can't fit "Kido", so "Hex" is fine there.
+- [ ] b471: `50AE2` - 橋姫ノ舞 - "Maiden" loses the Hashihime reference, while its sibling dances keep their names (Kuzunoha, Tamamo). 8b leaves little room; "Bridge" is another option. Low priority.
+- [ ] b471: `4F1F2` - "goohoin" follows the ou->o rule but reads like "goo". Leave it unless a hyphen is allowed.
+- [ ] b472: `@54592` - かんのんおうげん - glossary says ん before a vowel becomes n' (as in `in'ei` at @53F3A) - `kannon'ogen)`
+- [ ] b472: `@5EA86` / `@5D6F2` - へ is written "he" in `chihe` but "e" in `chie` - pick one for the particle: `ryuwachietonageotosaren)`
+- [ ] b472: `@5DD7A` - には - other rows romanize the particle は as "wa" (`kamadowa`, `hakowa`) - `nanokameniwakokoroyasuman)`
+- [ ] b472: `@58BFE`, `@61C0A`, `@5AB7A`, `@5F112`, `@5AB66` - these readings drop the ")" or a letter, but every reading row stops 1 byte short of its budget, which looks like a limit the check tool enforces. If the full budget is allowed: `shidan)`, `miroku)`, `okitsugu)`, `mikazuchi`, `kazamatsuri`. If not, leave them.
+- [ ] b472: `@5E73E` - 畏れよ、裁きの時は来た (Rev 14:7, "Fear God… the hour of his judgment is come") - "Fear," reads as the first item of a list - `Fear! Judgment Comes` (20b)
+- [ ] b472: `@60F2E` - 狂言面・猿 - the only mask given an English name where the rest keep the Japanese one - `Saru Mask` (9b)
+- [ ] b472: `@54BCA` - 聖応現 - "Holy" doesn't match the Kannon/Senju naming of the rows next to it - `Sho` would match; "Holy" is acceptable as is
+- [ ] b473: `@66DEA`: 連掌 means "palms in a row", so "Palms" (5b) is closer than "Slap".
+- [ ] b473: `@6B7EE`: 扇返し means "fan return". "Return" alone loses the fan. Could use "Fanback" (7b).
+- [ ] b473: `@70B3A`: for 燕返し, the familiar English name is "Swallow Return" (14b). "Swallow Reversal" works but is the less common form.
+- [ ] b473: `@727F6`: in 玉水蓮 the main noun is the lotus (蓮), so "Lotus" (5b) beats "Jade".
+- [ ] b473: I'm not flagging Naga (4b) or Monten (6b). The byte limits force the short forms and the brief allows them.
+- [ ] b474: DAT/SYSTEM/STAT_SCR.MFP@83BD2 - 黄泉比良坂 (Yomotsu Hirasaka, the slope to the underworld) - the EN "Hirasaka" is the same as the name row 比良坂 just after it, so the skill reads like the character's name. Suggested EN: `Yomi Slope` (10b).
+- [ ] b474: @82F22 - ここのえのいずみへまねく… - the particle へ is romanized "he"; Hepburn uses "e". Suggested EN: `kokonoenoizumiemanekuudeude)`.
+- [ ] b474: Several reading rows drop the closing `)`: ishiwatari, kubikari, homura, hirasaka, masakarikudaki, yaminiwaraishimikogami, arashi, kodamayamakuzure. Three are cut mid-word: marutanagash, gakekuzush, nichiget. D21 says to keep the original punctuation. This looks like a cap of budget minus 1 byte on reading rows, so a terminator byte may be the cause. If that cap is real, leave them. If not, restore the `)`.
+- [ ] b474: @8071E - 四神覚醒・青龍変 - the glossary has 青龍 as "Azure Dragon". "Dragon Awakened" loses "Azure". Optional: `Azure Awakening` (15b).
+- [ ] b474: @81F2E - 月ニ哭ク鬼ノ唄 - "oni" is gone. Optional: `Oni Moon Song` (13b).
+- [ ] b474: @79C02 - 烈火毯 (a carpet of raging fire) - "Flames" is generic. Optional: `Blaze`.
+- [ ] b474: The name rows "Taiz", "Homu" and "Hirasa" are cut to fit the byte limit, which the data-row ruling allows. D4 still prefers engine work before cutting names. These are names on the stat screen, so they're worth restoring if that field ever gets wider.
+- [ ] b475: `@875FE`: 巨鳥寄せ・閻婆. "Yanpo" is the Chinese reading, but the reading line next to it shows "enba", the game's own reading. The romanisation ruling follows game readings, so "Summon Enba" would match the line below. The batch also mixes styles: the next skill translates 大鵬 as "Roc". Either is fine, but pick one.
+- [ ] b475: `@87C66`: 風裂鎌鼬 is a "kamaitachi" (sickle-weasel wind). "Wind Cut" drops the creature, but 8b leaves no room. Acceptable.
+- [ ] I16: SC_I/1618/2/2–2/3 - 上下や貧富の差のある幕府の膝元でのみ通用する / 概念 - The sentence is split across two rows, and "rich and poor— / notions, nothing more." reads choppy for Tenkai's measured voice. - 2/2 "Such notions only hold sway at the / shogunate's feet, where rank and wealth / divide people—", 2/3 "and nowhere else."
+- [ ] I16: SC_I/1618/0/6 - 気楽に構えておく事だ - "Take it easy." is a little too casual for Tenkai's formal register in the lines around it. - "Be at ease."
+- [ ] I16: Several 3-line EN rows (1610/2/2, 2/6, 0/2; 1618/2/2, 3/3, 4/1, 7/1) have 【Kudo】/【Kozunu】/【Kikyo】 in the middle of the text, and their JP rows don't. This is probably the chapter tool marking a box page break that repeats the name. Worth one in-game look to confirm the tag isn't actually in the EN data.
+- [ ] I16: **Kudo:** keeps his voice: plain, confident, teasing (the bucket and clothes-soaking gag lands), "young lord" for 若.
+- [ ] I16: **Kazamatsuri:** rough brat voice holds the whole way (dropped g's, "Tch", "get lost").
+- [ ] I16: **Kikyo:** sultry, teasing voice holds. The Zhang Liang / Zhuge Liang line works, and adding Ikkyu helps the bridge riddle make sense. The pratfall callback keeps the すッ転ぶ → ずっこける punchline.
+- [ ] I16: **Names:** Nachi Falls, Mount Futara and Tenkai-sama match the glossary.
+- [ ] I17: SC_I/1710/0/4 - 那智滝(こいつ)を斬ろうとしてた - the word order is clumsy ("trying to cut this / thing—Nachi Falls"), and こいつ treats the falls almost like a person - "Watching me try to cut this fella— / Nachi Falls..."
+- [ ] I17: SC_I/1710/1/2-1/3 - the two rows say "answer… saying" and then "is that what you meant", which repeats itself - "Or was that answer of yours / saying you could do it yourself—" / "is that it?"
+- [ ] I17: SC_I/1715/0/5 - やはり - "after all" is stiff and could be misread - "Do you think one needs time / alone, as I do?"
+- [ ] I17: SC_I/1715/3/1 - 考えとは人それぞれ - "Thinking differs" reads oddly - "Everyone thinks differently, / after all."
+- [ ] I17: SC_I/1711/3/2 - 短絡的 - "short-sighted" is slightly off; she is calling the choice too simple - "That's awful simple-minded of you..."
+- [ ] I18: SC_I/1810/0/0 - おう (Kudo's greeting on arrival) - "Oh." sounds like surprise, but he is greeting someone who just walked up. - "Nachi Falls【Kudo】 / Hey."
+- [ ] I18: SC_I/1811/0/1, 0/3, 1/0, 7/0 - Kikyo's ～さね/～だねえ - she drops her g's and says "ain't", which pushes her toward the rustic Ohana register. Her style-reference row is sultry and worldly ("you fellas", "you know"). Polish pass: keep "y'know", drop "ain't", restore the g's (e.g. 7/0 "Easy when you split it / between two, isn't it?").
+- [ ] I18: SC_I/1811/7/2 - か弱い女だからいいのさ (her excuse for carrying nothing) - "so it's fine" flattens the punchline. - "Ah ha ha ha! I'm a delicate woman, / so I'm excused."
+- [ ] I18: SC_I/1817/0/3 - ・・・・・・？ - this row has 9 dots; every other row in the chapter has 6. - "......?"
+- [ ] I18: SC_I/1818/1/0 - ならばよかった - "Then good." is stiff. - "I see. Good, then."
+- [ ] I18: SC_I/1818/2/2 - じゃあな (Kozunu leaving after a refusal) - "Until then—" points to a later meeting that nobody set up. - "Farewell, then—"
+- [ ] I19: SC_I/1910/0/7 - 衰えてしまいやしないかと思ってな - the tense mixes with 0/6 ("if I train... I thought it might") - "I worried it might wither / away."
+- [ ] I19: SC_I/1910/4/1 - 意味のある事なのかも - "does have some meaning" sounds stiff - "Maybe learning holy power is worth / something after all."
+- [ ] I19: SC_I/1915/3/1 - 足腰を鍛える - "legs and hips" is too literal - "fine place to build up the legs."
+- [ ] I19: SC_I/1916/0/7 - いらしてたんですね - "So you had come." is awkward - "Good day. I did not see you there."
+- [ ] I19: 1911 Kikyo rows - her style-reference row is "sultry, teasing", but here she drops g's (thinkin', comin', goin') like the rustic voices. She does it the same way all chapter and the JP is casual, so this is not drift. Check that it matches her rows in other chapters.
+- [ ] I19: Several rows have 【Name】 in the middle of the EN (1910/0/12, 1910/3/1, 1911/9/1, 1911/13/1, 1911/14/1, 1911/15/2, 1915/0/1, 1915/2/5, 1915/3/1, 1916/0/1, 1917/3/1, 1917/4/4). I read these as the project's box-break marker, not an error. The glossary has no note on it. If it is not a known convention, it shows up on screen.
+- [ ] I20: SC_I/2011/0/0 - おう (greeting) - "Oh." sounds like surprise, not a hello. - `Naito-Shinjuku【Kudo】 / Hey.`
+- [ ] I20: SC_I/2010/1/3, 2/4, 3/6 - もうすぐ夕餉だ - this says it's nearly suppertime, not that the meal is "almost ready". - `It is almost suppertime. Be back in / time yourself.`
+- [ ] I20: SC_I/2010/2/2 - ましてや、お前の言葉だ - "Above all" misses the sense of ましてや ("all the more so"). - `All the more so, since these are your / words. I will accept them gratefully.`
+- [ ] I20: SC_I/2012/0/1, 2/1, 3/2-3/3 - Kikyo's ～だねえ / ～かい - "ain't it", "considerin'" and "don'tcha" push her toward rustic speech. Her style row is sultry and worldly ("you fellas", "My, how bold."). It's consistent across this chapter, but compare it with her main-story lines in the polish pass. - e.g. 0/1 `It's dusk already, isn't it? I often / tell fortunes here and such,`
+- [ ] I20: SC_I/2011/10/0 - 面白そうな話をしてるじゃないか - "conversation you are having" reads stiff, even for Nagare's measured voice. - `Heh, that sounds like a rather / interesting conversation.`
+- [ ] I20: SC_I/2011/8/3 - 俺はいいんだよ！！ - the comic deflection after the ...... pause is a bit flat. - `Me, I'm different, okay?!`
+- [ ] I20: SC_I/2016/3/1 - 貴方が示した言葉 - "the words you have shown" is an awkward literal rendering. - `But the words you have spoken carry / weight.`
+- [ ] I20: SC_I/2017/2/6 - そうだ (interjection) - it means "Oh, right", not agreement. "Yes." reads as if he is answering someone. - `Ah, right. If you like, stay and eat.`
+- [ ] I21: SC_I/2115/3/2 - 妖刀(こいつ)が危害を加えんとも限らない - "There is no telling this cursed blade will not do you harm" reads awkwardly - "There is no telling whether this / cursed blade might do you harm."
+- [ ] I21: SC_I/2111/10/5 - Kikyo says "dig into it good" and "somethin' funny... goin'". That is rougher than her sultry, teasing row in the style reference. It still fits her calling Kazamatsuri a brat, so it can stay. Polish pass could change it to "dig into it properly".
+- [ ] I21: SC_I/2111/11/3 vs 12/1 - the same さあさあ is "Come on, come on" in one branch and "Come along now" in the other. Harmless, but could be made the same.
+- [ ] I22: SC_I/2211/9/5 - 風流だなんだ - Kazamatsuri called them "aesthetes" in 7/4 and 9/1, but here it becomes "refinement", so the jab back at the word loses its link - "Next time ya go on to me about / aesthete crap or whatever, I'm punchin' ya!"
+- [ ] I22: SC_I/2215/11/3 - ぶ(・)き(・)っ(・)ち(・)ょ(・) emphasis dots - the dots stress the word; they don't spell it. "c-l-u-m-s-y" reads like spelling it out for the kids - "and when a big CLUMSY guy like me / eats 'em,"
+- [ ] I22: SC_I/2217/* - Hyo: わらわ, ～のう, ～じゃ (archaic, noble) - her lines read as plain formal English with no period flavour. She has no style-reference row yet. Add one and give her a light archaic touch in polish (e.g. 2217/3/2 "Forgive me for detainin' you so." or "I have kept thee—forgive me.").
+- [ ] I22: SC_I/2211/17/3 - 猫の手も借りる - "a cat's" is a bit flat; "a cat's paws" makes the idiom clearer - "If I need more hands, I will borrow / a cat's paws."
+- [ ] I22: SC_I/2211/2/0-6/6 - Miroku: he says "That helps. My thanks." in 4/4 but only "Thanks." in 5/4. This fits his terse voice; just flagging it as consistent.
+- [ ] I23: SC_I/2315/0/0 - よう、お前か - "Hey, it is you." sounds stiff and odd for a casual greeting from the clan leader - "Ah, so it is you."
+- [ ] I23: SC_I/2315/1/1 - 敵もさるもの、なかなか掛からん - "a crafty one... they" mixes singular and plural - "but the foe is crafty, and the rats / will not take the bait."
+- [ ] I23: SC_I/2315/1/5, 2/4, 3/4 - すまんが、また後でな - "Forgive me—later." reads clipped - "Forgive me. Until later."
+- [ ] I23: SC_I/2311/9/4 - おっと、少し不謹慎だったかな - Nagare speaks casually (俺, ～な, やあ), but all chapter his English has no contractions ("it is", "I will take my leave", "was it not?") and "Oh dear" sounds fussy. He reads more formal than the Japanese. He has no style-reference row, so the polish pass should set his voice. E.g. "Whoops, that was a bit tactless / of me, wasn't it?"
+- [ ] I23: SC_I/2315/5/5 - 山とは、いいものだとは思わないか - "they are good?" is flat - "Mountains... do you not think they / are fine things?"
+- [ ] I23: SC_I/2316/8/1 - この国はきっといい国になる - "a good country" repeats the word "country" - "This country is sure to become a / fine place."
+- [ ] I23: SC_I/2311/4/1 etc. - 《打ち壊し》 - "rice riot" already says what happens, which slightly undercuts Kazamatsuri's gag in 5/2 (he has no idea what you do in one). The gag still works. There is no glossary row for 打ち壊し; consider adding one.
+- [ ] I23: Note, not a defect: every 3-line EN row has a 【Name】 tag before its third line (0/3, 9/1, 15/1, 16/1, 7/2, 1/3, 3/2, 9/1, 2318 rows). I take these as box-break speaker tags added by the tools. Worth one in-game check that they don't show up as literal text.
+- [ ] I24: SC_I/2411/2/3 - その反動もあるのかもしれない (it may partly be a reaction to that) - EN drops the "partly" hedge and reads as a flat claim - "Perhaps... it is partly a backlash / against that."
+- [ ] I24: SC_I/2411/9/2 - のんびり過ごせるいい季節が一番 - "a nice one you can take easy" is clumsy - "Give me a season I can laze / through any day."
+- [ ] I24: SC_I/2411/10/0 - おい、桔梗――― - stray period after the em dash - "Hey, Kikyo—"
+- [ ] I24: SC_I/2416/10/1 - 貴方には敵いませんね (an admiring concession) - "I am no match for you" sounds like he lost a fight - "I cannot argue with that."
+- [ ] I24: SC_I/2416/2/0 - 聖書にも、こんなクダリがある - the "too" makes no sense here - "Let's see. There's a passage in / the Bible that goes like this."
+- [ ] I24: SC_I/2414/4/3 - 半分は散歩のようなもの (callback to 0/1, "a walk that doubles as a patrol") - "it is half a walk" is awkward - "As I said at the start— half of it / is just a walk, after all."
+- [ ] I24: SC_I/2415/10/1 - ちんたらやんのは (dawdling) - "Fartin' around" is cruder than the JP - "Dawdlin' around in a place like / that ain't my style."
+- [ ] I24: SC_I/2417 - Hyo's archaic わらわ/～じゃ/～えー comes across only as formal English with no contractions. That is acceptable, but she has no style-reference row; add one for consistency (archaic, no contractions, "-dono").
+- [ ] I25: SC_I/2521/2/0 - 君か――― - Miroku's style row says no contractions, and "Oh, it's you" sounds casual for a terse, aloof character - "It is you—"
+- [ ] I25: SC_I/2521/11/2 - 苦難の道と思えばこそ - The point is lost that he puts up with the touting *because* it's the road to fine antiques; "after all" is vague - "I endure it only as the hard road / to fine antiques."
+- [ ] I25: SC_I/2525/2/2 - 《逢魔が時》という言葉を知っているか - The question already explains the term, so the "no" branch (5/x), where he explains it, repeats it - "Do you know the word "Omagatoki"?"
+- [ ] I25: SC_I/2525/14/4 - 順番で乗っげでやるど～ - "gets a turn" and "take turns" say the same thing twice - "Gwa ha ha ha!! Everybody gets a turn / up top, one at a time~."
+- [ ] I25: SC_I/2527/1/4 - そんな事ばかりを考える - "Such thoughts are all I have" pushes it past the JP ("I think of little else") - "I think of little else. / Especially on rainy days like【Hyo】 / this..."
+- [ ] I25: SC_I/2526/11/1 - アメリカの州 - "US states" reads modern for the period - "In some American states, selling / liquor is a crime right now."
+- [ ] I26: SC_I/2616/2/5, 3/6, 4/5 - ふふふ (Mikazuchi) - "hee hee" is Aoi's giggle and sounds girlish on a calm male priest. Kikyo and Yuri use "Heh heh". - "And the reason, heh heh..."
+- [ ] I26: SC_I/2616/2/6, 3/7, 4/5 - やはり貴方のお蔭だと - "thanks to you, after all, I believe." is clunky after "And that is". - "is you, after all, I believe."
+- [ ] I26: SC_I/2610/1/1 - 俺も―――、変わるのだな - "can change" turns a realisation into a possibility. - "So I, too—am changing."
+- [ ] I26: SC_I/2611/10/3 - 懐が暖かいうちに - "purse is still warm" is a literal idiom that falls flat. - "I'm thinking of having a drink while / my purse is still full."
+- [ ] I26: SC_I/2611/0/0 - おや、あんたも来てたのかい - stiff for Kikyo. - "Well now, so you came here too, did you?"
+- [ ] I26: SC_I/2611/5/6, 6/6, 7/5 - 是非あんたも手伝っとくれ - "you must" is formal for her. - "Next time, be sure you lend us a / hand too, won't you?"
+- [ ] I26: SC_I/2614/1/0 - 里の方々の―――、生活の歌が - the dash breaks the sentence awkwardly. - "You hear it, don't you? The / villagers'—the song of their lives."
+- [ ] I26: SC_I/2614/1/1 - 子供の鳴き声 - "babies" narrows 子供. - "Happy voices, working voices, / children crying."
+- [ ] I26: SC_I/2616/7/1 - さっそく描くぞ～ - "Let's" pulls the player in, but Chris paints alone. - "I'll start painting right away~!!"
+- [ ] I26: SC_I/2618/8/1 - …不思議ではないだろう？ - "could he not?" switches person mid-address. - "...anytime, anywhere, by anyone, / would you not agree?"
+- [ ] I26: SC_I/2615/9/2 - 俺様 - Homura's swagger is flattened. Could be "yours truly", optional.
+- [ ] I27: SC_I/2721/2/1 - 子(・)供(・) has emphasis dots - the stress on "child" is lost, and the jab works less well next to 8/0, where 坊(・)や(・) is stressed - "Maybe that question was a bit hard / for a *child*, hm?" (or use italics if the font has them)
+- [ ] I27: SC_I/2722/1/1 - 以前のわらわであれば、考えもつかなかった - the sentence is clumsy ("In the past, it is something...") - "The me of old could never even / have imagined such a thing."
+- [ ] I27: SC_I/2725/3/2 - continues 3/1 after a comma - "It's" is capitalised mid-sentence - "it's all warm, and it's spring / already, ya know?"
+- [ ] I27: SC_I/2725/10/2 - continues 10/1 after a comma - "So..." is capitalised mid-sentence - "so... that's why I was training him / like this."
+- [ ] I27: SC_I/2726/16/0 - follows 14/3 or 15/3, which end with a full stop - the row starts with a lowercase "if" - "If you don't mind, would you show me / how?"
+- [ ] I27: SC_I/2726/7/0 - 御神槌 says ふふふ - "Hee hee" is Misato's and Honoka's girlish laugh, which is off for the calm male missionary - "Heh heh, I am glad as well that you / like it so much."
+- [ ] I27: SC_I/2728/12/0 - 徳川に対する戒め - "a warning against the Tokugawa" reads oddly; 戒め here means a guard or precaution the village keeps up against them - "This village's closed nature could / be called a guard against the【Kozunu】 / Tokugawa."
+- [ ] I27: SC_I/2726 Chris - he drops contractions in some rows ("I am in a fix", "I did not know") but uses them in others ("You're a lifesaver") - pick one register for him in the polish pass.
+- [ ] I28: SC_I/2821/0/0 - 君か - Miroku uses a contraction ("it's"); his voice avoids them - "So, it is you—"
+- [ ] I28: SC_I/2821/3/2 - 仏像(ほとけ)の仕事をしてみたい - "try my hand at the Buddha" reads oddly - "I want to try my / hand at a Buddha statue."
+- [ ] I28: SC_I/2822/5/3 - 今年はそうもいっておれん - "cannot keep to that" is stiff - "but this year that cannot be / helped."
+- [ ] I28: SC_I/2825/2/0 - いいなあ、いいなあ - "Lucky, lucky." sounds flat; JP is envious admiration - "Must be nice, must be nice."
+- [ ] I28: SC_I/2826/11/1 - 敵に銃口を向ける事はしない - the subject "It" (the gun) is vague; JP means the gunman's code - "We never point a muzzle at an / enemy recklessly."
+- [ ] I28: SC_I/2820/2/0, 3/3, 4/2 - Ryu's Cantonese romanization (M goi / M hou yi si / Joigin) follows the glossary ruling. Note only: a player who doesn't know Cantonese won't see that 3/3 is an apology. 4/0 ("ain't like me") partly covers it. No change.
+- [ ] I29: `SC_I/2921/11/1` - 何、面などどこでも彫れる - "Bah" is gruffer than Miroku's terse, aloof voice - "Hmph. Masks can be carved anywhere. / Right now, for me,"
+- [ ] I29: `SC_I/2922/8/1` - じゃあな――― - "Until then—" is weak as a sign-off - "Farewell—"
+- [ ] I29: `SC_I/2922/8/2` - 村の人の様子を見に行ってくる - "how the villagers are doing a little longer too" reads awkwardly - "I'll go check on the villagers a / little more too."
+- [ ] I29: `SC_I/2923/2/2` - この俺様の炎 - 俺様 is stressed, but "my flame" flattens Homura's swagger - "I wanna see if my mighty flame can / hold up against the sun!"
+- [ ] I29: `SC_I/2926/12/3` - キミも一緒に行こうッ - "If you want, you come along too!" is stilted - "If you want, come along with me!"
+- [ ] I29: `SC_I/2926/24/4` - 失礼します――― (said while leaving) - "Excuse me—" sounds like she is interrupting someone - "Pardon me—"
+- [ ] I29: `SC_I/2928/3/3` - ・・・・・・ - written with 9 dots here, but every other silent row in the chapter uses 6 (`2922/2/1`, `2927/1/4`) - "......"
+- [ ] I29: `SC_I/2921` (Kikyo) - the dropped g's ("bein'", "thinkin'", "gettin'") aren't in her style-reference row. They suit her worldly register; either add them to the row or drop them, and keep it consistent across chapters.
+- [ ] S01: SC_S/13/0/69 - さかのぼる事ひと月前―――大坂城大坂城城内【若い男】 / 鬼か - The ` / ` break falls inside "Osaka / Castle" and not after 【Young Man】, so "Oni, you say—" starts with a space on the caption's line. Every other caption row (11/0/0, 11/3/4, 13/0/45) puts the break after the speaker tag. Check it in-game. Suggested: `One Month Earlier—Osaka CastleInside Osaka Castle【Young Man】 / Oni, you say—`, if the caption width allows it.
+- [ ] S01: SC_S/11/159/6 vs SC_S/11/46/6 - 西郷が征長軍を誑かした - The same rumour reads two ways: "Satsuma bumpkin Saigo pulled the wool over the army's eyes" and "Satsuma yam Saigo sweet-talked the army sent against Choshu". The JP differs only in the ruby (西郷(イモ) vs 西郷隆盛(さつまのイモ)). Pick one wording for both.
+- [ ] S01: SC_S/11/101/13 - 剣に生き、剣に死す―――。 - There is a stray period after the dash: "sword—." should be "sword—".
+- [ ] S01: SC_S/11/0/32 - 昔日の怨み忘れたとはいわさぬぞ - The first Kido Clan threat reads stiffly. Suggested: `Tokugawa... Do not dare claim you / have forgotten the grudge of old...`
+- [ ] S01: SC_S/11/38/0, 39/0, 40/0 - 遠慮しないで - "Please, don't hold back." sounds odd when she is offering medicine. Suggested: "Please, go ahead."
+- [ ] S01: SC_S/13/0/146 - よいではないか - The shogun uses a contraction in "What's the harm?", which breaks the lord register. Suggested: "Where is the harm?"
+- [ ] S01: SC_S/13/0/109 - 京(こちら)とて - "Kyoto's skilled men": こちら means "here in the west", where they are speaking. Suggested: "even our skilled men here in the west".
+- [ ] S01: SC_S/11/111/10 - ――――――ッ！！ - It reads "——!!" here but "——————!!" in 11/0/31. Make them the same.
+- [ ] S01: The forehead wound (11/24/1) and Kudo's "I've heard that name somewhere" (12/21/1) are both set up.
+- [ ] S01: The ronin's slip about chasing a woman, Kyogo's love-at-first-sight joke and the "Master" callback in 12/0/8 all connect.
+- [ ] S01: The dumpling gag works three times: the "After that!!" exchange, "we shared dumplings" and the skewer.
+- [ ] S01: The teahouse girl's oni rumours line up with the opening attack.
+- [ ] S01: Kudo's aside naming the Kido Clan (12/10/14) is in the JP.
+- [ ] S02-1: SC_S/21/0/1, 0/5, 0/6, 0/7, 0/9, 0/11, 0/13, 0/15, 0/17, 0/21, 0/23, 0/26, 0/28 - prologue scroll - words run together with no space ("IndiaSquadron", "twohundred", "theroad", "theshogun's", "theBarbarians", "grow:the", "washedwith", "killingsin", "anideology", "toquestion", "andcommand", "theland", "ofupheaval"). Probably a hidden wrap code that the chapter dump drops. Check one prologue screen in the game; if the words really are joined, add the spaces back.
+- [ ] S02-1: SC_S/22/5/2 (and 6/2, 7/2, 8/2, 9/2) - 仲間だろ？ - the row before ends with a comma ("...teahouse on the pass,"), but this row starts a new capitalised sentence. 22/2/2 uses "but we came down…". -> "but we came down the same road. / That makes us friends, right?"
+- [ ] S02-1: SC_S/22/11/3 - 宵五ツ刻 - the caption says "8 p.m.", but SC_S/21/3/0 renders 暮六ツ刻 as "Nightfall". Two time styles in one episode. Pick one (e.g. "Ruined Temple—Late Evening"), and add the choice to glossary rulings.
+- [ ] S02-1: SC_S/21/154/0, 161/3, 161/4, 161/16 - Inugami (不精髭の男) - his row says few contractions, but here he uses "I've got", "haven't got", "you've no" and the soft "Sorry for the bother." -> "I have no business with you." / "I have no time to waste on brats / like you." / "I'll be going."
+- [ ] S02-1: SC_S/21/145/3 - 鬼(・)は(・)い(・)る(・)よ - the emphasis dots are lost. -> "Oni do exist— / Make no mistake."
+- [ ] S02-1: SC_S/21/125/0 - それがいいよ (said after the hero agrees to go home) - "That's the spirit." praises boldness, which doesn't fit agreeing to go home. -> "That's for the best."
+- [ ] S02-1: SC_S/21/132/0, 132/2 - Yuri あァ -> "Yes." is stiff for her wry voice. -> "Mm."
+- [ ] S02-1: SC_S/21/83/26 - 待ってて - "Wait—" could read as said to Kyogo, but she is speaking to the dying samurai. -> "Hold on— / I'll save you now."
+- [ ] S02-1: SC_S/21/36/2, 37/3, 38/2, 39/3, 40/3 - Kyogo says "C'mon" in two lines in a row. -> "Let's take her up on the free / grub."
+- [ ] S02-1: SC_S/21/161/24 - the soba owner says "something awful", but he drops his g's everywhere else. -> "somethin' awful".
+- [ ] S02-1: SC_S/22/24/37 - 期待に添う事はできかねる - Yukei's formal-ish register goes flat. -> "Sorry, but I'm still in training. / I fear I can't meet your hopes."
+- [ ] S02-1: SC_S/22/14/15 - "!?" here, but "?!" is used everywhere else.
+- [ ] S02-2: SC_S/23/44/14 - 聞かなきゃ良かっただろ？ - the question tag doesn't match the verb ("Wish you hadn't asked, don't you?") - "Well? / Bet you wish you hadn't asked, huh?"
+- [ ] S02-2: SC_S/23/0/13 - こいつらは、鬼なんだぞッ！？ - "!?" after a flat statement reads oddly in English - "These guys are oni, damn it!!"
+- [ ] S02-2: SC_S/23/10/11, 10/13, 10/14 - 陰の氣 / 陰と陽 - the glossary makes this "dark ki", but Yukei's very next line is about "yin and yang". The player loses the link that the dark ki is the yin side of the balance. This follows the glossary ruling, so no change; leave it for the polish pass if anyone wants a "dark (yin) ki" gloss once.
+- [ ] S03-1: SC_S/31/0/0 - 夜九ツ刻 - this is midnight, but the caption says "Night", which is vaguer than the JP. - `Koishikawa Clinic—Midnight【Man's Voice】 / Hah, hah, hah—`
+- [ ] S03-1: SC_S/31/3/49 - 望むところだッ！！ - the line both men shout together reads flat as "Just what I wanted!!" - `You're on!! / Step outside!!`
+- [ ] S03-1: SC_S/31/3/37 - 寝起きで足を滑らせたか？ - the English is awkward. - `What's the matter? / Slip, did you? Still half asleep?`
+- [ ] S03-1: SC_S/31/199/18 - 事件でなくて良かった - "glad it wasn't an incident" sounds stilted. - `Well, at least it was nothing / serious.`
+- [ ] S03-1: SC_S/31/228/1 - ご苦労様 - "You must be tired" here repeats Misato's 疲れたでしょ line three lines later (228/8). - `Welcome back. Thank you for all your / hard work.`
+- [ ] S03-1: SC_S/31/238/33 - 立てるか？蓬莱寺。 - the comma splice reads oddly. - `C-Can you stand, Horaiji?`
+- [ ] S03-1: SC_S/31/249/23 - 蛇の様な・・・ - "the one like a snake's" is unclear. - `Don't tell me... the one with marks / like a snake's...`
+- [ ] S03-1: SC_S/31/256/0 - 怪異に血が騒ぐか？ - this is the only Kyogo line in the chapter that keeps the full g's; everywhere else he drops them. - `Spooky goin's-on get your blood / pumpin'? You really love this stuff.`
+- [ ] S03-1: SC_S/31/263/11 (also 276/1, 289/11) - 患者が今際の際に - "the patients... on their deathbeds" is plural, then "That is what he said" is singular. Kyoka's version (168/17) has one patient. - `What's more, from what I heard, the / words a patient spoke on his【Yukei】 / deathbed...`
+- [ ] S03-1: SC_S/31/275/26 - 何だ、貴様らは？ - 貴様ら reads too neutral; it could be more archaic and contemptuous. - `Who are you wretches?`
+- [ ] S03-1: SC_S/31/276/29 - 地獄絵図 - "scroll painting of Hell" is literal and stiff. - `It's like... a living hell.`
+- [ ] S03-1: **Callbacks kept:**
+- [ ] S03-1: "The oni's coming" runs from the boy in scene 0 through Kikyo, Kyoka, Kyogo and Yukei.
+- [ ] S03-1: Kyogo echoes Shido's "Has somethin' happened" back at him (209/0).
+- [ ] S03-1: The Kikyo "gawkin'" jab lands (253/1).
+- [ ] S03-1: "Yuri-chan" goes from 130/1 to "Yuri-cha— I mean, Sensei" at 238/15.
+- [ ] S03-1: **No early reveals:** Inugami's "for the sake of humans" and the woman in the white kimono hint no more than the JP does. Kikyo's silences stay neutral.
+- [ ] S03-1: **Voices match the style reference:** Kyogo, Yukei, Tokisuza, Kikyo, Kyoka (tsundere and "Of. Course. Not!!"), Shido, Inugami, Misato, Kosuzu and the masked men.
+- [ ] S03-1: **Gags work:** the morning brawl mirror laughs, Kyogo's "gettin' burned right now" jab at Tokisuza, the townsfolk pitying Kyogo, Shido's "temperament" put-down, and Kosuzu's punch.
+- [ ] S03-2: SC_S/32/1/20 - 噛むのは、猫にあらず (a twist on 窮鼠猫を噛む, "a cornered mouse bites the cat") - the proverb behind the riddle doesn't come through, so the threat is a little muddy - "Five mice have crept into the / serpent's lair. And it is no cat / they face—"
+- [ ] S03-2: SC_S/32/3/0 - お前な・・・ (Kyogo exasperated by the hero's pick) - "You know..." reads as the start of a sentence, not a groan - "Geez, you..."
+- [ ] S03-2: SC_S/32/12/12 / SC_S/32/178/12 - 人(・)間(・)狩(・)り(・) has emphasis dots - the stress is lost in EN - "That was—a hunt for *people*, / borrowing the name of a purge." (or keep as is if the box can't do emphasis)
+- [ ] S03-2: SC_S/32/23/12 - えェ (answering "So this is the Koishikawa Clinic") - "All right." doesn't answer him - "Yes."
+- [ ] S03-2: SC_S/32/47/5, SC_S/32/140/2, SC_S/32/141/2 - えッ、えェ - "Oh, w-well, yes." stumbles more than Misato's soft voice needs - "Oh— Y-yes."
+- [ ] S03-2: SC_S/32/145/10 - 口の訊き方を知らぬ男 - "hold his tongue" means keeping quiet; the JP means he has no manners when speaking - "He's a man who doesn't / know how to speak to his betters."
+- [ ] S03-2: SC_S/32/168/0 vs SC_S/32/171/0-174/1 - 幕府の狗 here, but the follow-ups say 手先 "lackey" (the word in the hero's choice options) - fine as is; or bridge it with "So you, too, are dogs of the / shogunate—its lackeys?"
+- [ ] S03-2: SC_S/32/167/35 - "——————!!" is longer than the "——!!" used everywhere else for ――――――ッ - make it "——!!"
+- [ ] S03-2: Both routes hold together: route A goes altar → clinic confession → Inoue alive. Route B goes snake → doctor's request → Kohinata → Inoue dead.
+- [ ] S03-2: Callbacks work: 《愚行》 (32/23/1 → 32/34/5), "persecution" (167/44 → 178/5), the Koshu Road ronin and "Master" (113/8).
+- [ ] S03-2: The 峰打ち gag pays off three times: 61/9 → 72/22 "You cut him" → 144/1.
+- [ ] S03-2: The もごもーごお gag lands.
+- [ ] S03-2: Mikazuchi stays contraction-free until he turns oni, then curses raw.
+- [ ] S03-2: Inoue's "widdle me / huh-pfff" and Yosuke's legs line match the style reference.
+- [ ] S03-2: 128/1 "Tokisuza-sensei" correctly tells her apart from the doctor.
+- [ ] S03-3: SC_S/33/56/6 - 死んじまったら、何にもならねェだろうが - The next row (56/7) also ends in "mean anything", so the two lines end the same way and the echo is flat. - "Once you're dead, it don't get you / nowhere, damn it."
+- [ ] S03-3: SC_S/33/33/4, SC_S/33/45/4 - 触らないで下さいッ - Mikazuchi uses a contraction here, but he uses none anywhere else in the chapter (style row: no contractions). - "Please do not touch me!!"
+- [ ] S03-3: SC_S/33/31/16-17 - あの男の様な人間を出さぬ世が来る事を、俺たちは夢見て闘う - The sentence is spread over two rows, and "let us fight, dreaming of it" reads awkwardly as the close of Yukei's speech. - 31/16 "And so, dreaming of the day a world / comes that makes no more men like【Yukei】 / him—" ; 31/17 "let us fight on toward it."
+- [ ] S03-3: SC_S/33/31/13 - 俺には、そう思えて仕方ないのだ - "I can't help but think so." uses a contraction in Yukei's earnest formal speech. Acceptable, optional: "I cannot help but think so."
+- [ ] S03-3: **Kyogo's line about fighting:** his "You do it to protect what you wanna protect" (1/38) is quoted back by Yukei (31/5) and echoed by Mikazuchi (21/35 "fight to protect what is precious to me").
+- [ ] S03-3: **Heaven callback:** "My voice will never reach Heaven" (21/12) is answered by Misato's "Your voice... still reaches Heaven" (21/21).
+- [ ] S03-3: **Voices:** Kyogo stays brash all the way through. Misato stays soft. Mikazuchi stays formal and his despair stays strong.
+- [ ] S03-3: **Running gag:** the "report to Yuri-chan" joke lands in every choice branch.
+- [ ] S03-3: **Branches:** the death branch (33/33, 33/45) and the spared branch (33/21) each hold together on their own.
+- [ ] S04-1: SC_S/41/186/32 - 不思議な事に、その噂の妓楼ってのはいつも同じ妓楼でね - The game data tags this line 京梧, but it's Orin's ghost story (ね ending, mid-story). The bug is in the original game. If the name box can be edited, tag it Orin; otherwise leave it.
+- [ ] S04-1: SC_S/41/152/0 - 二人なら、私を救ってくれる…そんな気がするの - "I feel... that's what I think" says the same thing twice. Suggest "You two could save me... / I just have that feeling."
+- [ ] S04-1: SC_S/41/226/24 - 男だてらに、軟弱な輩が多過ぎる - The だてら comeback lands awkwardly. Suggest "who have far too many / weaklings—weak "for men," is it not?" → "who are the soft ones—far too many / weaklings "for men," are there not?"
+- [ ] S04-1: SC_S/41/150/4 - あなたたちといると不愉快ですッ - Sakaki's line is flat for a prissy voice. Suggest "B-Being around you two is simply / insufferable!!"
+- [ ] S04-1: SC_S/41/10/1 - いっちょまえに照れてやがんな - "like a grown man" is a little off. Suggest "You're actin' all / bashful, like you're all grown up!"
+- [ ] S04-1: SC_S/41/259/0, 268/0 - Yukei (〜ぬか) - He uses contractions ("Don't", "don't", "I'm") here, softer than the formal-ish voice he keeps elsewhere. Suggest "Do you not think so too, / {pr03}?" and "You do not understand what I am / saying..."
+- [ ] S04-2: SC_S/42/25/1 - 妙な場所に妙な面々 (Mikuriya, voice only) - "My, what an odd bunch" sounds prissy, not like Mikuriya's gruff official voice - "Well, well. An odd bunch, gathered in / an odd place."
+- [ ] S04-2: SC_S/42/10/0 - お葉ちゃんが可哀相だ - "Oyo-chan's got it rough" loses some of the pity - "Yeah. At this rate, it ain't fair / to Oyo-chan."
+- [ ] S04-2: SC_S/42/14/6 - 気さえしてくる - "I can't help feeling it" has a contraction, which is off for Yukei in a formal report - "may be under way... I cannot help / feeling it."
+- [ ] S04-2: SC_S/42/93/0 - 返す言葉もない (Kikyo answering the player's choice) - "Nothing to say back." is clumsy before "I thought not!" - "No answer, huh?"
+- [ ] S04-2: SC_S/42/94/10 - 桔梗、てめェッ！！ - "you bitch" is stronger than てめェ. It's acceptable for Kyogo, but "Kikyo, you—!!" would be closer.
+- [ ] S04-2: SC_S/43/13/13 - 気付いてやれなかった - "see it for her" is awkward - "Why couldn't I / see it, for her sake..."
+- [ ] S04-2: SC_S/43/14/13 - えェ (Misato agreeing with Yukei) - "All right." reads like consent to an order - "Yes."
+- [ ] S04-2: SC_S/42/62/9, 42/14/45 - "No— perhaps", "Eye— properly": the space after the em dash is inconsistent with "One thing—" elsewhere. Polish pass.
+- [ ] S04-2: The callbacks work. "where I belong" ties 94/26 to 106/16, and "darkness in their heart" ties 94/17 to 43/14/26.
+- [ ] S04-2: The Oyo-death reveal builds well: guide, then sickness, then curse.
+- [ ] S04-2: Kyogo's denial-to-grief arc stays intact on both route branches.
+- [ ] S04-2: "power of our love" keeps its gag, and the mononoke/tsukumogami speech is clear.
+- [ ] S04-2: Every glossary term checked matches.
+- [ ] S05-1: SC_S/51/166/8 - 人(・)の(・)気配 only from Suzuri - The 2nd line is too long and wraps after "can't", so the box shows a stray one-word line ("…one I / can't / sense a single…"). Players will see this. - "That Suzuri girl's the only one I / can't sense any human presence from."
+- [ ] S05-1: SC_S/51/64/0 - さすがは公儀隠密 (said to the hero) - Plural "the shogunate secret agents" reads as if she means a group. It's aimed at the hero. - "Still, to wake at so slight a / sound... As expected of a shogunate secret agent."
+- [ ] S05-1: SC_S/51/0/24 - 何をいうか (Yukei's retort) - "What are you saying?" is flat for a scolding monk. - "Nonsense. I am telling / you this for your own good."
+- [ ] S05-1: SC_S/51/123/24 - 何を勘違いされているかは存じかねますが - "what you all may have mistaken" is clumsy. - "I do not know what you all / may be imagining,"
+- [ ] S05-1: SC_S/51/197/20, 197/22 - Yukei uses contractions ("Don't tell me", "Don't you dare") where he's uncontracted elsewhere in the chapter. That's fine in anger. For 197/20, consider "Surely Enku-sensei has not / come to Edo—?"
+- [ ] S05-1: SC_S/51/25/8 - この女は？ - Kyogo asks about a 細身の少女 (slender girl), so "woman" is a bit off. - "Yuri-chan, who's this girl?"
+- [ ] S05-1: SC_S/51/145/7 - Kosuzu says "bein'", which is Kyogo's dropped-g device. Light drift. - "Okay, okay, quit being / such a greedy pig already."
+- [ ] S05-1: SC_S/51/144/17 - この女(アマ) - "witch" softens the thug's slur. Optional: "ya bitch!!"
+- [ ] S05-1: Callbacks: Oyo/Yoshiwara, fox wedding → harvest god → fox lore, "twin brothers" → Suzuri's "Brothers...", Kisaragi name list → antique shop, "human's sword" taunt.
+- [ ] S05-1: Tokisuza's emphasised cover-up lines ("me? I didn't hear a thing").
+- [ ] S05-1: Voices: Inugami, Enku and Mifuyu are consistent all chapter.
+- [ ] S05-1: No reveal is given away early.
+- [ ] S05-2: SC_S/52/87/1 - 如月は… / 名乗り得る姓のひとつ - the sentence starts in 87/0 "Kisaragi is..." and 87/1 restarts it with "It is one of", so the line stutters - "One of the surnames the one / I seek might go by—"
+- [ ] S05-2: SC_S/52/140/2 - あの老人のいっていた裏口 - "back gate", but the old man said "back door" (108/2), so the callback is weaker - "Let us go and see. To the back door / the old man spoke of."
+- [ ] S05-2: SC_S/52/150/39, 154/8 - あの手の傷 - in 109/12 Suzuri noticed a "scar"; here it is a "wound", which loosens the link - "So that scar on his hand was..."
+- [ ] S05-2: SC_S/52/1/18 - い(・)つ(・)も(・)の(・)事 - the emphasis dots mark Yukei's deadpan lie, matching his "Isn't. That. Right?" in 1/10; the EN reads flat - "What do you say, then? / As. Usual. Of course, but—"
+- [ ] S05-2: SC_S/53/3/20 - 『忍び』という字 - "the word", but 3/22 says "the character", and the whole bit is about the character - "Suzuri. / Do you know the character for "shinobi"?"
+- [ ] S05-2: SC_S/53/9/2 - ふふふ - "Hee hee" is Misato's tic; give Suzuri's first laugh its own sound - "...Heh."
+- [ ] S05-2: SC_S/53/20/33 - 行って参ります - this phrase means she will come back, and Kosuzu's "she'll be back... soon, right?" depends on it; "I shall be going" drops that - "Well then, / I shall go, and return..."
+- [ ] S05-2: SC_S/53/20/8 - 将軍様 - "the shogun-sama" is awkward - "rewards from the shogun again."
+- [ ] S05-2: SC_S/52/52/x, 53/20/x - 鍛冶屋 - the glossary says "Blacksmith"; the chapter says "swordsmith", then "smith" in 53/1/10, 53/4/0 and 53/23/9. "Swordsmith" fits the plot, but pick one: use "swordsmith" in those 53 rows too, or add a waiver.
+- [ ] S05-2: SC_S/52/70/1 - "because you are like that that I feel" - the "that that" is clunky - "But perhaps it is because you are / who you are that I feel this way."
+- [ ] S05-2: SC_S/52/148/0 - あなたにも、わからない - "You too do not know...?" is stiff - "You do not know / either...?"
+- [ ] S06-1: SC_S/61/87/13 (and 120/13, 153/13, 186/13) - 何でも、そいつはな――― - "Word is, the thing is—" reads clumsily, and "Word is" already opens 87/18 - "From what I hear, it's—"
+- [ ] S06-1: SC_S/61/85/0 (and 118/0, 151/0, 184/0) - 俗物だろうと - "worldly" is softer than 俗物, which is a dig at the hero - "Well, however shallow / you might be, I won't blame you."
+- [ ] S06-1: SC_S/61/99/2 (also 102/1) - あの、良かったらこれ・・・ - "this is..." sounds unfinished in an odd way - "Um, if you'd like, here..."
+- [ ] S06-1: SC_S/61/120/46 - えッ、えェ。 - "Oh, w-well, yes." is wordy for a flustered reply - "Y-Yes."
+- [ ] S06-1: SC_S/61/131/8 - こういう事もなかった - "this would never have happened" is vague - "I would never have known / this feeling, {pr03}." (or keep as is)
+- [ ] S06-1: The wordplay was carried across. 31/1-3 力/カ/刀 became "might/night/knight". 185/5 あめんぼ→アメリカ became "A miracle?"/"A-me-ri-ca!!", which keeps the punchline.
+- [ ] S06-1: Callbacks hold. Kyogo's おっさん at 16/7 ("old geezer") pays off at 174/6.
+- [ ] S06-1: The hints at Fufusai's real identity stay hints and give nothing away early: "Ryoma"/"Sakamoto" at 29/1 and 30/1, the crate splinters at 194/2.
+- [ ] S06-1: Each character keeps their voice through every branch: Fufusai's laid-back Edo-uncle tone, Kyogo's dropped g's, Yukei's formality, Misato's softness, Kosuzu's quick replies.
+- [ ] S06-1: Times are consistent: midnight in 2/9 matches the midnight caption at 6/0.
+- [ ] S06-1: Names match the glossary: Fufusai Sokoyama, Fukagawa Docks/boathouses, evil aura.
+- [ ] S06-2: SC_S/62/43/3 - JP labels this line 京梧, but it is the end of Yukei's sentence (という話でな). The speaker label comes from the source and the EN rightly keeps the line as a continuation. Note it for QA if the box really shows "Kyogo" here. No change.
+- [ ] S06-2: SC_S/62/141/4 - 京(こっち)にいた - "used to live in Kyoto" slightly clashes with 43/0 and 57/0, where Yukei says he was at Mount Koya, which is not in Kyoto. こっち means "this region". - "Ah... w-well, yes. I-I used / to be out this way, you see."
+- [ ] S06-2: SC_S/62/2/3 - 今までの鬼と同じ - "Same as the oni up to now." is stiff for Kyogo. - "Just like the oni we've / been fightin'."
+- [ ] S06-2: SC_S/62/90/7, SC_S/63/24/30, SC_S/63/25/2 vs SC_S/62/80/2, SC_S/63/24/1 - the same ――――――ッ！！ gasp is written "——!!", "——————?!" and "—!!". Pick one form for the whole chapter.
+- [ ] S06-2: SC_S/62/81/0 - "Ha ha ha, what a funny person you / are." leaves "are" alone on line 2. - "Ha ha ha, you are / a funny one."
+- [ ] S06-2: SC_S/62/95/18 - 壬生さ(・)ん(・) has emphasis dots on "-san". This is Okita slipping into respect, and it sets up Yukei's next line. In EN the switch from "Mibu" to "Mibu-san" still carries it, so nothing is needed unless an emphasis device exists.
+- [ ] S06-2: **Callbacks kept:**
+- [ ] S06-2: Fufusai's "Kyoto's mountains ain't bad" comes back as Kyogo's "my foot" (39/4).
+- [ ] S06-2: Misato's "rumors alone" line comes back in Matsudaira's (177/6).
+- [ ] S06-2: Yukei's one-eyed tengu story sets up Montenmaru.
+- [ ] S06-2: Kosuzu picks up the "good-bye" gag (38/2).
+- [ ] S06-2: **Running gags work:** the "piece of crap" loop and the "you said that to Matsudaira" gag.
+- [ ] S06-2: **Okita's cough is foreshadowed:** Misato's patient who died half a year later.
+- [ ] S06-2: **Voices hold:** Yukei is formal with no contractions, and 拙僧 is stressed only at 63/25/7. Kyogo is brash. Okita is courteous. Matsudaira is lordly. Montenmaru keeps the Kansai swagger. Kikyo is wry and sultry.
+- [ ] S07-1: SC_S/71/141/3 - 待ち合わせた場所に現れねェとは… - The JP data gives this row's speaker as 雄慶, but the line is Kyogo going on from 141/2. The name box may show the wrong speaker. That's a JP label/data issue, not an EN text issue. Check it in-game, and if it's an engine label, fix it there.
+- [ ] S07-1: SC_S/71/315/7 - そうだ。 - Yukei uses a contraction here; his voice avoids them. -> "That is right."
+- [ ] S07-1: SC_S/71/378/20 - ほう、そいつは頼りになる。 - Yukei uses a contraction ("you're"), and the line reads stiff. -> "Oh? Then you will be a great help."
+- [ ] S07-1: SC_S/71/378/32 - 攫う、だと・・・？ - Kyogo's line keeps its g's and reads neutral. -> "Snatchin' 'em, ya say...?"
+- [ ] S07-1: SC_S/71/13/0 - 何いってやがんだ、お前は。 - "what're ya sayin', you?" sounds clumsy. -> "Ha ha ha, what're ya on about, you?"
+- [ ] S07-1: SC_S/71/419/11 - ―――はずの、弁天堂ッ。 - "or so it's supposed to: Bentendo!" is clunky, which blunts Miya's self-deprecating punchline. -> "—or should, anyway: Bentendo!"
+- [ ] S07-1: SC_S/71/428/6 - その、まさかでね・・・ - 'that "surely not" is exactly it' is awkward. -> "Oh, you know that much? Yeah... / it's exactly what you're thinking..."
+- [ ] S07-1: SC_S/71/242/7 - 隠密というには余りにも・・・ - "secret agents" is the same phrase the party uses for themselves (公儀隠密), so it could read as if Suzuri thinks the Squad work for the shogunate. -> "Still, for anyone working covertly, / that getup is far too..."
+- [ ] S07-1: SC_S/71/488/160 - 頭数がそろいやがったな - "now the numbers are even" misreads the line; it means "now you're all here at once," and the sides aren't even. -> "Perfect, now you're all here in one / place! Let's go, Kurokage, Momokage!!"
+- [ ] S07-1: SC_S/71/488/154 - 先生方、お願いしますッ。 - "Sensei" for hired ronin can be confused with Tokisuza-sensei. Optional fix -> "Gentlemen, if you please!"
+- [ ] S07-2: SC_S/72/31/15 (also 72/62 route has no twin) - 上等だぜ、この似非坊主 - "that suits me fine" sounds too calm for Kyogo picking a fight - "Heh, bring it on, you phony / monk."
+- [ ] S07-2: SC_S/72/26/0, 72/57/0 - ご挨拶じゃないか (sarcastic "how rude") - "quite a greeting" loses some of the sarcasm - "Well, well, that's a fine / greeting."
+- [ ] S07-2: SC_S/73/0/6 - 相手になるぜッ？ - the trailing "though" is odd, and Kyogo would say "ya" - "If you still wanna go, I'll take ya / on."
+- [ ] S07-2: SC_S/73/10/27 - 仲間・・・か。 - "is it?" is stiff for Kudo, who has been plain-spoken all chapter - "Comrades... huh."
+- [ ] S07-2: SC_S/73/20/4-5 - さて―――っと / それじゃ - "Well, now." then "Well then" back to back - 20/4 "Right—".
+- [ ] S07-2: SC_S/73/20/7 - よく腹の減る男だ - the hungry-Kyogo gag lands flat - "That again...? You are forever / hungry."
+- [ ] S07-2: SC_S/72/1/1 vs 72/32/2 - same catchphrase, but one has "world— and" and the other "world—and" - pick one spacing.
+- [ ] S07-2: SC_S/73/0/3 - ――――――ッ！？ is "——————?!" here but "——!!" in other rows - make the dash length the same.
+- [ ] S08-1: SC_S/81/143/6 - 家茂公の・・・ですか？ - Yukei says "Lord Iemochi" everywhere else in the chapter (0/39, 133/3). Here he switches to Enku's "-sama", which reads as a voice slip. - "Lord Iemochi's...?"
+- [ ] S08-1: SC_S/81/0/47 - 幕府は…噂を、 - The row ends on a dangling "— the / shogunate" before the box break, which reads awkwardly. - "The shogunate took the rumor that the / shogun is returning from Osaka for the / River Opening fireworks,"
+- [ ] S08-1: SC_S/81/23/4 - あたしたち人(・)間(・)はね - The JP emphasis dots on 人間 hint that Inugami isn't human. The EN drops them, though the setup still lands through 33/11 and Yukei's quoted "humans" in 33/89. - "We *humans*, you see—" (or keep as is)
+- [ ] S08-1: SC_S/81/33/63 - Nihon Shoki quote - It has a closing quote in 64 but no opening quote in 63. - "\"They tore down the house of Konoha, / ancestor of the Asuka Kinunui no Miyatsuko," (check the budget)
+- [ ] S08-1: SC_S/81/305/0 - 傾かないで - "Do not lean..." is opaque. In context it means don't tip toward light or shadow. - "Do not waver..." or "Do not tip the balance..."
+- [ ] S08-1: SC_S/81/105/3, 112/4, 114/5, 116/2, 116/9, 116/13, 43/4 - Spelling is mixed: Shido and Misato use "rumour/theatre/parlour/offence", while Tokisuza and Yukei use "rumor" (0/33, 0/47, 0/49). Pick one spelling project-wide in the polish pass.
+- [ ] S08-1: SC_S/81/214/8 - てめェの大事なもんを馬鹿にされても - This is an echo of Inugami's 大切なものを馬鹿にされて (8/0). Using the same wording would tighten the callback. - "...while somebody mocks what you / cherish!?"
+- [ ] S08-1: SC_S/81/3/8 - あたしだよ。 - "Me." is a bit bare for Tokisuza's wry voice. - "That'd be me."
+- [ ] S08-1: SC_S/81/213/7 - 京梧くん - Misato calls him "Kyogo-kun" here but "Horaiji-san" everywhere else. The JP really does have 京梧くん, so it's faithful. Flagging it only so nobody "fixes" it.
+- [ ] S08-1: **Setups and callbacks:** the stray-dog and dog-of-the-shogunate motif, the "human's sword" barb, the puppet setup paying off in Enku's tale, Kyogo quitting and Enku pulling him back, the fake oni's "Your domain?" slip, and Takeru's fireworks.
+- [ ] S08-1: **Voices:** Hyo's archaic わらわ register, Sakaki, Yosuke's choking gag, and the Momotaro joke all land.
+- [ ] S08-2: SC_S/82/0/2 - ほう・・・ (Kamui is intrigued that he was touched) - "Oh..." sounds surprised and flattens the beat - "Hoh..."
+- [ ] S08-2: SC_S/82/10/15 - ようやく始まりやがったな (the fireworks have started) - "They" has nothing to refer to right after the scene cut - "Finally gettin' started."
+- [ ] S08-2: SC_S/82/10/19 - 何両って金がかかってんだろ - "goes into one of these instants" is clunky, though it still sets up the 壱両 haiku callback - "But still, every flash costs a fortune / in ryo, right?"
+- [ ] S08-2: SC_S/82/31/22 - 我が名において許すまじ - the sentence switches subject partway through - "Whoever fouls the waters of Edo / shall have no mercy in my name—"
+- [ ] S08-2: SC_S/83/8/10 - 魂のない人形の様に・・・な - the closing "yes." reads oddly in Hyo's archaic register - "Just like a puppet with no soul... / indeed."
+- [ ] S08-2: SC_S/83/18/6 - ――――――ッ！？ - "?!" while the rest of the chapter uses "!?" - "——————!?"
+- [ ] S09-1: `SC_S/91/0/1` - は～、旨かった、旨かった - the repeat wraps and leaves "spot." alone on the last line, which reads clumsily - `Ryogoku—9 a.m.【Kyogo】 / Ahh, that was good. Real good.`
+- [ ] S09-1: `SC_S/91/58/2`, `SC_S/91/60/2` - あ(・)た(・)し(・)は そんなに安くない - the dot-stressed あたし is one of Kyoka's signature beats (style ref "Of. Course. Not!!") and it comes out flat - `Oh, but just so you know, I. Don't. / Come. Cheap!`
+- [ ] S09-1: `SC_S/91/71/13` - ボクを知ってるキミは誰？ - "I know you know me" is muddled - `...Um. You know me, but who are / you?`
+- [ ] S09-1: `SC_S/91/163/2` - 本来は本所七不思議のひとつだが - "properly," at the end of the clause is unclear (it means "originally") - `Mm. It is called the tale of the / "Leave-It-Behind Canal," originally【Yukei】 / one of the Seven Wonders of Honjo,`
+- [ ] S09-1: `SC_S/91/128/5` - 僕の住む世界よりは随分と物騒な生き方 - the comparison is broken ("a life than in the world") - `you seem to lead a far more / dangerous life than one in the world【Baigetsu】 / I live in.`
+- [ ] S09-1: `SC_S/91/117/16` - 俳諧だか何だか知らねェが - this reads as if Kyogo doesn't know what haiku is. He means "haiku or whatever you call it" - `Haiku or whatever, I dunno, but a / pasty weakling who can only【Kyogo】 / play with words`
+- [ ] S09-1: The setups and callbacks all land: the girl from the earlier chapter, the bite that Baigetsu later knows about, "pain in the neck" coming back as "speak of the devil", the manju gag, the Oiteke-bori payoff in both branches, the Taizan mention, and Misato being sick.
+- [ ] S09-1: Enku's line about the deity being "enshrined only in recent years" sets up Katsuno's reveal and doesn't give it away early.
+- [ ] S09-1: Every character sounds like their style-reference row all chapter: Inugami, Shido, Kyoka, Katsuno's あたい voice, Baigetsu's aloof no-contraction register, and Yukei calling Kyogo "Horaiji".
+- [ ] S09-2: SC_S/92/1/35 - ボウズじゃねェ - this is the start of Kazamatsuri's "I'm not a kid" gag. Later rows (223/6, 225/2) say "child", so the wording drifts, and "boy" reads a little oddly on its own - "I ain't no kid!!", and make 223/6 and 225/2 "I ain't a kid!!" / "I told ya I ain't a kid!!" to match
+- [ ] S09-2: SC_S/92/112/9 - お前にいわれたくはないと思うが - Yukei uses contractions here, which goes against his formal-ish voice - "I do not think you are one to talk..."
+- [ ] S09-2: SC_S/92/150/4 - 近くへ行ってみるか - Yukei says "let's" where he says "let us" elsewhere (1/42, 148/30) - "Right, let us take a closer look—"
+- [ ] S09-2: SC_S/92/115/0 - 心にもない事を - Baigetsu says "don't", but he avoids contractions everywhere else - "Hmph, you do not mean a word of it."
+- [ ] S09-2: SC_S/92/226/2 - お(・)前(・)ら(・) - the emphasis dots are lost. Kosuzu's "you know who we are!?" still follows, but it lands softer - keep as is, or "...or the likes of you lot have her just yet."
+- [ ] S09-2: SC_S/92/226/20 - あの真那って餓鬼の家まで - the EN is a bit clumsy - "Anyway, let's head over to that brat Mana's place."
+- [ ] S09-2: SC_S/92/271/9 - 俺は知らないぞ - "Nobody told me nothin'" hints that the Clan kept something from him, which the JP doesn't quite say - "I ain't never felt nothin' like this!?"
+- [ ] S09-3: SC_S/93/1/17 - 「てめェら、鬼道衆について…な」 - "you lot" hangs at the end of the line and reads like a separate thought. - `About you lot... / the Kido Clan, that is.`
+- [ ] S09-3: SC_S/93/11/12 - 「この江戸を護る」 - "this Edo" sounds stiff. - `The Ryusengumi's duty / is to protect Edo.`
+- [ ] S09-3: SC_S/93/32/6 - 「一度、円空先生に話を聞いてみるか」 - "ask Enku-sensei about it once" is awkward. - `Let us talk it over with / Tokisuza-sensei and【Yukei】 / go ask Enku-sensei about it.`
+- [ ] S09-3: SC_S/93/73/41 - continues from 73/40, which ends "Heaven—" - the line starts with a capital "It"; the matching row 46/5 has lowercase "it". - `it seems I could not deceive the / star that is called a destiny star.`
+- [ ] S09-3: SC_S/93/21/17 - 「何をいってんだッ」 - the line has no end punctuation (the JP has none either). Its twin 11/18 has "!?". - `Wh-What are you talkin' about!?`
+- [ ] S09-3: SC_S/93/31/14 - the speaker tag is 真由, but the line is Kansai-dialect and finishes Mana's sentence from 31/13. Mayu is sick in bed and only comes out at 56/0, so the original data probably has the wrong tag. The EN is fine; flag it only if the speaker plate shows on screen.
+- [ ] S10-1: SC_S/101/17/3, 18/3 - 本物の鬼だという事だろう - the row starts with a capital "It" but carries on the sentence from the row before ("If this truly is / the Kido Clan's doing,"). - "it would mean they are true oni, / with no human hearts at all."
+- [ ] S10-1: SC_S/101/195/5 - これはこれは、お揃いで - only Kyogo and the hero are there, so "the whole gang" is wrong. - "Well, well, the pair of you. / Is there something you need of me?"
+- [ ] S10-1: SC_S/101/274/9 - なァ、{pr01}。 - "Right, {pr01}?" reads as agreeing with Kosuzu, then Kyogo asks a new question. 147/1 has "Hey, {pr01}—". - "Hey, {pr01}."
+- [ ] S10-1: SC_S/101/304/14 vs 307/3 - 無粋な刀 / 無粋な《人》の血 - on this route Samael says "crude swords" but later "tasteless blood". Kyogo's comeback "'Tasteless blood,' huh?" works best when both use the same word, as route 1 does (177/13 "tasteless sword"). - "Against women such as us, / there is no need for tasteless swords."
+- [ ] S10-1: SC_S/101/48/0 - こいつは、随分とひどい有り様だな - "This is quite a terrible state" is awkward. - "This is / a terrible sight."
+- [ ] S10-1: SC_S/101/48/8 - 仏は仏でも - "a body as it may be" is clumsy. - "Something like that. But body or no, / this one is no ordinary one..."
+- [ ] S10-1: SC_S/101/48/14 - 干(・)か(・)ら(・)び(・)て(・)る - the JP stresses "dried up" with emphasis dots; the EN is flat. - "It's all dried up, you see."
+- [ ] S10-1: SC_S/101/64/1, 66/1 - 続行しない手はねェ - "no way we ain't keepin' up" is a hard-to-parse double negative. - "Then we'd be fools not to keep / up the patrol."
+- [ ] S10-1: SC_S/101/102/3, 259/3 - いわれていま～す！！ - Kemuel's bubbly echo comes out stiff as "So it is said~!!". - "That's what they saaay~!!"
+- [ ] S10-1: SC_S/101/177/20 - 静かに、静かに - Kemuel is echoing Samael's "calm yourself". - "Calm down, calm down~."
+- [ ] S10-1: SC_S/101/29/0, 248/6, 237/0 - contractions ("don't", "Don't you", "sun's") in Enku's elder register and Yukei's formal one.
+- [ ] S10-1: SC_S/101/58/0, 177/3, 304/3 - "More importantly" is stiff for Kyogo. - "Anyway," / "Never mind that,"
+- [ ] S10-1: SC_S/101/321/6 - punctuation "Wh-What!..." - "Wh-What?! / It's nothing like that!"
+- [ ] S10-1: SC_S/101/178/7, 179/8 - "——!!" while the rest of the chapter uses "——————!!" for ――――――ッ！！.
+- [ ] S10-1: SC_S/101/179/3 - the speaker field is empty in the source (it is Kemuel's line). This is a data issue, not the EN.
+- [ ] S10-2: SC_S/102/25/1 - 龍閃組の諸君 - "gentlemen" leaves out Aoi and Kosuzu - "Buna seara—good evening—. Welcome, / my friends of the Ryusengumi!!"
+- [ ] S10-2: SC_S/102/46/10 - 遅れを取る - "fall behind" is weak for being beaten in a fight - "I should be bested by / mere Humans—"
+- [ ] S10-2: SC_S/103/1/26 - 若の命 - "young lord" doesn't clearly point to the same person as Homura's "The Master's...?" in the next row - "...so the young Master commands."
+- [ ] S10-2: SC_S/103/1/20 - 御初に御目にかかる - "honored" is too warm for a cold enemy - "...we meet for the first time."
+- [ ] S10-2: SC_S/103/15/2, 103/19/4 - Honoka - she speaks without contractions everywhere else; "I'm sure" and "It's all right" break that - "I am sure I can live on" / "It is all right."
+- [ ] S10-2: SC_S/102/2/4 - 嫌な感じ - "really bad feeling" is a bit casual for Aoi - "Yes, I had a terribly / ominous feeling..."
+- [ ] S10-2: SC_S/104/51/0 - 笑えん冗談だ - "A joke that is no laughing matter" sounds stiff and roundabout - "That is no joke I can laugh at. / —I take my leave."
+- [ ] S10-2: SC_S/104/53/0 - "...Would that be a bother? / {pr14}." - the name stranded after a full stop reads oddly - "...Would that be a bother, / {pr14}?"
+- [ ] S10-2: SC_S/104/60/1, 61/2, 62/1 - 消えるとしよう - "I shall disappear" reads too literally - "I shall take my leave."
+- [ ] S10-2: SC_S/102/12/19, 24/19 - "Anyhow, we are going too." - "Anyhow" is a slack opener for Yukei - "Regardless, we are going too."
+- [ ] S11-1: SC_S/111/3/9 - 礼をいわせてもらうよ。ありがとう - this is Tokisuza's quiet thank-you, and it foreshadows trouble (see 47/3). "Let me thank you. / Thank you..." reads flat and repeats itself. - "I want to thank you for it. / Thank you..."
+- [ ] S11-1: SC_S/111/169/18, 169/28 - Yukei's lecture on senburi - contractions ("It's a flower", "don't say that") break his formal, no-contraction voice. - "This is called senburi. It is a / flower that blooms in early autumn." and "Now, do not say that. / Just try some of this senburi."
+- [ ] S11-1: SC_S/111/169/55 - 拙僧が、成敗してくれるッ - here 拙僧 is stressed for comic pomp, so the style rule allows "this humble monk". - "Such conduct is outrageous!! / This humble monk shall smite you!!"
+- [ ] S11-1: SC_S/111/413/9 - キミ―――と来たかよッ - Homura is mocking Kosuzu's polite キミ. "Ain't we polite!" works, but the joke would be sharper if he threw her word back at her. - "Hmph!! / "Mister," is it!"
+- [ ] S11-1: SC_S/111/326/33 - こいつはいいぜ - the Kido Clan has been snatching shrine maidens, and one just introduced herself. "Now that's just fine" undersells his glee. - "Hmph, a shrine maiden... / Now ain't that perfect."
+- [ ] S11-1: SC_S/111/342/0-1 (and 343, 429, 430) - "you'd look at me like that, / with eyes like that" - says "like that" twice. - 0: "Y-You—, you'd dare / look at me," 1: "with eyes like that, / {pm}!?"
+- [ ] S11-1: SC_S/111/252/0 - 気味の悪い奴だ - "Creepy one." is clumsy. - "Glad to be told to move, are you? / What a creep."
+- [ ] S11-1: SC_S/111/316/6 - 「・・・な。」 rendered as a trailing "...indeed." - this sounds odd. - drop the word: "...Tenkai, who raised Edo's barrier."
+- [ ] S11-1: SC_S/111/147/24 - 外法箱 - the glossary has lowercase "gehou box"; the row has "Gehou box".
+- [ ] S11-1: SC_S/111/80/14-16 - 《氣》 is written "ki" in quotes in one line and plain ki in the next. Small inconsistency.
+- [ ] S11-1: SC_S/111/91/21, 96/0, 147/39 - Kongo uses contractions here ("Don't", "that's", "I'd best"). It is acceptable where his Japanese turns casual (147/39 ちまったわい), but the rest of his voice avoids them.
+- [ ] S11-1: SC_S/111/248/13-15 - Inugami's "I'll / You're" contractions. Fine, but his row in the style reference says "no contractions much".
+- [ ] S11-2: SC_S/113/14/0, 113/15/0 - そうだ、目を覚ますがいい - Kozunu uses no contractions anywhere else in the chapter, so "That's right" stands out - "Yes, open your eyes."
+- [ ] S11-2: SC_S/114/42/12 - 今回は、どうもありがとうござんした - "for this time" reads stiff, and Shido's fussy-polite voice goes flat - "Much obliged to you / for your help."
+- [ ] S11-2: SC_S/114/0/45 - 長屋(ここ)よりも大事な人の屋敷 - comparing a person to "a row house" sounds odd; the JP means the people who live here - "But they said it's the mansion of / someone more important than folks here—!?"
+- [ ] S11-2: SC_S/114/10/32-33 - Yosuke - two neutral lines with none of his dropped g's - "...carryin' vases and whatnot out of" (optional).
+- [ ] S11-2: SC_S/114/0/24 - 御厨さんッ。 - Sakaki calls out over a fire, but the EN ends in a flat period - "Mikuriya-san!"
+- [ ] S11-2: SC_S/114/65/44 - caption says "Patrol HQ" but 114/21/1 says "Patrol Headquarters" - make them match if the 24-letter caption limit allows.
+- [ ] S11-2: SC_S/112/2/13 and similar rows - Homura's 俺様 is "me" everywhere except "yours truly" in 84/3. That's fine, just noting it.
+- [ ] S12: SC_S/123/20/9 - 円空's entrance line: 古寺も随分と賑やかになったものじゃな - "this old temple's gotten mighty lively" sounds folksy, close to Fufusai's voice, while every other Enku line is formal and ceremonial - "My, this old temple has become / quite lively, has it not?"
+- [ ] S12: SC_S/122/25/34 - 所詮、ニ(・)ン(・)ゲ(・)ン(・)よ (emphasis dots hint Katamori isn't human, a setup for the possession reveal) - the plain "merely human" loses the hint - "Strong you may be, but in the end / you are mere 'humans.'" (the quote marks match "those who are not human" in the next row)
+- [ ] S12: SC_S/121/26/4 - Pisel's first line - the contraction "They're" breaks her formal voice; she uses none elsewhere - "They are not the only / reinforcements!"
+- [ ] S12: SC_S/121/16/8 - 小鈴ちゃん、大丈夫ッ comes right after Kosuzu's "Whoa!!" and before her "Y-Yeah." - JP reads as a question; EN as reassurance - "Kosuzu-chan, are you all right!?"
+- [ ] S12: SC_S/123/10/18 - Sakaki's row wraps to 4 lines; every other row is 3 at most - "That's right! It's our justice—the / very reason the Patrol is the Patrol, / I'll have you know!"
+- [ ] S12: SC_S/122/25/43 - the wrap leaves "scattered" alone on line 2 - "Splinters of wooden crates all over / the floor. Don't tell me—"
+- [ ] S12: SC_S/121/26/7 - "This body of the one called Mifuyu— / we may be well matched" reads clumsily - "This body, the one called Mifuyu's—"
+- [ ] S12: SC_S/122/25/48 - "?!" here; the rest of the chapter uses "!?" - "Wh-What the hell / is this thing!?"
+- [ ] S12: SC_S/123/50/35 - 上様 as "His Highness" is a European title - "Talking that way / to the shogun—"
+- [ ] S12: The dog motif runs all the way through: stray dog → 狗 → training → "learn a trick" → Mikuriya's "pack of fierce dogs".
+- [ ] S12: The Fufusai = Katsu reveal is kept back; "'em" stays vague, so Iemochi's arrival isn't spoiled.
+- [ ] S12: Iemochi's "be a sword to protect" calls back to Mifuyu's line (122/39/3).
+- [ ] S12: Both Pisel branches are coherent.
+- [ ] S12: Katamori's switch to crude speech when possessed comes through well.
+- [ ] S12: Yukei, Kyogo, Aoi, Kosuzu, Yosuke and Katsu stay in voice.
+- [ ] S13: SC_S/132/58/25 - まさか、式神を遣って - Yukei uses a contraction ("Don't"). In the rest of the chapter he speaks without them ("I do not", "Do you not"). - "Can it be—using the shikigami..."
+- [ ] S13: SC_S/132/59/2 - まさか、黒蝿翁…貴様がッ - the same "Don't tell me" drift. - "Can it be, Kokujo-o... this is / your doing!"
+- [ ] S13: SC_S/131/14/2 - 漠然とだが、そんな気がしてくるよ - awkward fragment. - "I cannot say why, but that is how / I feel."
+- [ ] S13: SC_S/131/69/1 - 何だよ、無事じゃねェか - "What the, it's fine." reads badly. - "Huh, everything's fine."
+- [ ] S13: SC_S/131/123/22 - なッ、ここは――― - "Wh-This place is—" is garbled. - "Wh-What is this place—"
+- [ ] S13: SC_S/133/23/0 - この世の覇者か―――。面白い。 - the line break splits "is / it". - "Ruler of this world, eh— / Interesting."
+- [ ] S13: SC_S/131/62/1, 64/1, 66/0 - 時諏佐も良く、こんな連中を集めたものだ - "sure" is too chatty for curt Inugami, and he uses contractions throughout the chapter (63/0, 68/4, 68/14) against his style row. - "Tokisuza has gathered quite a / bunch."
+- [ ] S13: SC_S/133/14/0, 15/0, 16/0, 17/0 - うふふ - Kikyo gets Aoi's "Hee hee". A sultrier laugh would fit her better. - "Mm-hm hm, that's right."
+- [ ] S13: SC_S/132/46/19 - 憤ッ！！ - this is an attack shout, and "Hmph!!" reads as a scoff. - "Hah!!"
+- [ ] S13: SC_S/132/60/0 - あちきは・・・ - "I daresay I..." adds meaning while Shido is breaking down. - "I... I..."
+- [ ] S13: SC_S/131/98/31 - あァ。 - "Of course." is stiff for Tokisuza. - "Right."
+- [ ] S13: SC_S/131/37/0, 39/0 - はいはい、清々しい事ね - the sarcasm is flattened. - "Yes, yes, how refreshingly blunt. / Why answer that seriously?"
+- [ ] S13: SC_S/132/59/0, 59/4, 59/8 - possessed Shido is in ALL CAPS, while Kokujo-o's and the boy's katakana speech stays in normal case. Check this against the convention used in earlier chapters.
+- [ ] S14-1: **SC_S/141/0/36**: JP ならぬ、ならぬ、ならぬッ！！ is the third ならぬ in a row (0/30, 0/32). Switching to "I forbid it" breaks the build-up. Suggest `You will not! You will not! / You will not!!`
+- [ ] S14-1: **SC_S/141/14/0, 33/4, 69/0 vs 15/0, 46/2, 70/0, 78/1, 104/17, 105/1…**: Kikyo's ふふふッ is "Heh heh." in some rows and "Hee hee." in others. "Hee hee" is Aoi's laugh and also the girl in red's (36/4). Make Kikyo's laugh "Heh heh." everywhere.
+- [ ] S14-1: **SC_S/141/0/9**: 罪、とくと思い知るが良い. "Learn well the crime of" reads stiff. Suggest `Kozunu. Now know the full weight / of your crime against the shogunate!!`
+- [ ] S14-1: **SC_S/141/0/33, 0/47**: the retainer says "my lord" here but "Master" (御屋形様) elsewhere. Use one term for him.
+- [ ] S14-1: **SC_S/141/68/17**: 狼か何(・)か(・). The emphasis dots are a menacing hint that gets lost. Suggest `...attacked by a wolf or... / something...`
+- [ ] S14-1: **SC_S/141/81/1, 83/2, 84/2–88/2**: いい仲間 is "comrades", which sets up the hero's later tie to the Kido Clan. "good friends" weakens that. Suggest `…we might've been good / comrades.`
+- [ ] S14-1: **SC_S/141/89/2**: "Well, but maybe" is clunky. Suggest `Then again, maybe the unluckiest / one here is you.`
+- [ ] S14-1: **SC_S/141/90/3, 114/0**: "for someone's great wish" is flat. Suggest `It's all for a certain someone's / great ambition.`
+- [ ] S14-1: **SC_S/141/57/9**: "To devour us—humans... you know." is awkward. Suggest `To devour us humans... you see.`
+- [ ] S14-1: **SC_S/141/136/7**: "taking holy orders" blunts the joke. Suggest `…Ever thought of becoming a / monk?`
+- [ ] S14-2: SC_S/142/15/5 - ふふふッ - Kikyo laughs "Heh heh." everywhere else in the chapter (and per style ref); "Hee hee" is Aoi's laugh - "Heh heh—"
+- [ ] S14-2: SC_S/142/0/1, 61/5 - ほう - "Oh..." loses the impressed/sardonic tone - "Well, well..." / "Well, well... how things work in this village, is it?..."
+- [ ] S14-2: SC_S/142/3/10 - 殺すには惜しい腕だ - "Skill like that is a pity to kill" is clumsy at the beat where Kozunu spares the hero - "It would be a pity to kill such skill..."
+- [ ] S14-2: SC_S/142/27/5 - お帰りなせえますだ - "so ya are~" reads odd - "Master~ Welcome home, sir~"
+- [ ] S14-2: SC_S/142/40/1 - よ―――っと - "Up—sy-daisy." awkward for a cocky boy - "Hup—there."
+- [ ] S14-2: SC_S/142/63/0 - 屋敷内 - caption says "Mansion"; everywhere else 屋敷 is "manor" (incl. 143/0 "Kozunu Manor") - "Inside the Manor【Crimson-Haired Man】 / Sit, do not be shy."
+- [ ] S14-2: SC_S/142/101/10, 112/11 - 堅気じゃない - "ordinary citizen" sounds modern - "...she's no ordinary woman."
+- [ ] S14-2: SC_S/142/101/8, 112/9 - ああ - Kikyo's "Yes." is stiff - "Yeah."
+- [ ] S14-2: SC_S/142/31/0 - 判らないではないよ - flat for Kikyo - "...hut. Can't say I blame you for being happy."
+- [ ] S14-2: SC_S/142/118/3 - 勝ってこその戦、勝ってこその正義 - "War is only war when you win" is muddled - "A war means something only if won; justice is justice only if you win."
+- [ ] S14-2: SC_S/142/131/11 - 待っているだけでは… - dangling modifier - "Wait, and no one will ever save you."
+- [ ] S14-2: SC_S/142/141/4 - 今日は、もう遅い - "It is late today" is awkward - "...It grows late. Let us continue tomorrow."
+- [ ] S14-2: SC_S/142/165/4 - 申し訳ありません - ninja retainer too casual - "My apologies."
+- [ ] S14-2: SC_S/143/10/10 - どちらに、義があるのか - the question doesn't read as one - "The Tokugawa, or us— / which side is in the right?"
+- [ ] S14-2: Cross-chapter (not this chapter): Kazamatsuri's 坊や gag is "little boy" here and in 133/192/241, but "brat" in 92/171 and "kiddo" in 222. Pick one wording for the whole game. The glossary currently says "the brat" for 風祭《ぼうや》.
+- [ ] S15-1: `SC_S/151/307/18` - 神の遣いにも等しいらしいよ？ - This row continues the sentence from 307/17, so it shouldn't start with a capital. The matching pair at 263/7 is lowercase. - "you're as good as a messenger of / God, it seems?"
+- [ ] S15-1: `SC_S/151/187/4`, `SC_S/151/374/17` - 坊や、{pr18}ッ。 - Kikyo calls them from off-screen, and "Little boy, {pr18}." reads oddly as a call. - "Boy! {pr18}!"
+- [ ] S15-1: `SC_S/151/431/13` - そりゃさっきの話だよ - Kazamatsuri is steering Kikyo back to what the samurai were saying, and the current EN reads stiffly. - "Hey, Kikyo, this is about what / they were sayin' before."
+- [ ] S15-1: `SC_S/151/350/7` - 会わなくて良かったぜ - He hasn't crossed paths with Mikazuchi today, so "meet" suggests they've never met. - "The guy who grabs ya and goes on and / on? Good thing I didn't run into him."
+- [ ] S15-1: `SC_S/151/397/6` vs 402/1 and on - 綺傳讀賣 - The title has quotes here but none in later rows. Pick one style for the polish pass.
+- [ ] S15-1: `SC_S/151/64/11` - 尚雲の事なら - Kazamatsuri just said "Kudo" and Kozunu answers with "Shoun". The JP does the same and the glossary has both names, so no change. The polish pass should just check the player has seen the full name "Shoun Kudo" before this line.
+- [ ] S15-1: Checked and fine:
+- [ ] S15-1: "Yoshi Grove" vs "Yoshino Forest" (89/2, 89/10, 320/3) follows the glossary ruling.
+- [ ] S15-1: Callbacks hold: the babysitting complaint (219/4 → 351/10), the shrine cleaning and rake (219/5 → 330/8), and the "Why don't you" gag (93/5-7).
+- [ ] S15-1: Gags hold: the name-calling kotodama demo (90/3-5), the bad food pairings (350/8-9), the shrimp and "teeny-tiny mister" bit (361/22, 363/1), and the "choose whom" retort (431/23-25).
+- [ ] S15-1: The spear-monk hint (374/9) and the "for now" hint (313/1) are kept.
+- [ ] S15-1: Each character's voice stays steady all chapter.
+- [ ] S15-2: SC_S/152/0/5 - かっさばいちゃまずいだろッ - "it!" sits alone on the second line, which reads badly - "Hey, we can't have 'em / actually slittin' it open!"
+- [ ] S15-2: SC_S/152/0/16 - 当たっちまったかい、って、お前… - Kazamatsuri's disbelief at Kikyo's bluff comes out flat, so the comic beat is weak - "'Did I guess right?' / Are you serious..."
+- [ ] S15-2: SC_S/152/0/27 - うふふ - Kikyo says "Hee hee", which is Misato's laugh. Kikyo is sultry and should laugh differently - "Heh heh, looks like we've / picked up something interesting."
+- [ ] S15-2: SC_S/152/10/41 - 何も失うものなどない - Kudo's lecture at 153/0/10 ("who say they have nothing to lose") throws this line back at her. The echo is only loose now - "Even should I fall, / I have nothing to lose."
+- [ ] S15-2: SC_S/153/0/17 - 剣氣が泥のように濁り - "muddies… like mud" says the same thing twice - "clouds your sword's ki like / mud and dulls it."
+- [ ] S15-2: SC_S/153/0/26 - あうッ - She is knocked out here, and "Ah." is too soft - "Ugh—!"
+- [ ] S15-2: SC_S/152/2/0 etc. - なめられたものだ - なめる here means being underestimated, and "mocked" misses that slightly. It's fine as it stands; optionally "Hmph, you take me lightly."
+- [ ] S16-1: SC_S/161/132/3 - あの―――黒衣の宰相 - the "the" from the glossary is missing, so the line reads as broken English. This also sets up a later reveal. - "was that—the Black-Robed / Chancellor."
+- [ ] S16-1: SC_S/161/32/0, 33/0, 34/0, 35/0, 51/0 - 御神槌 ふふふッ - "Hee hee" sounds giggly for a calm male priest. In 28/46 he laughs "Ha ha ha." - "Heh heh..." (51/0: "Heh heh. More importantly, did you...")
+- [ ] S16-1: SC_S/161/2/27 - 止めろッ。 - the ッ step in the build-up (23/25 "Stop it..." → 27 → 29 "Stop iiiiit!!") is lost because "Stop it." is flat. - "Stop it!"
+- [ ] S16-1: SC_S/161/80/12 - そういう事だ、御神槌 - Kozunu means "this is why I said it concerns you" (a callback to 69/20). "That is how it is" is flat. - "That is why, Mikazuchi—"
+- [ ] S16-1: SC_S/161/91/0, 106/5, 123/22 - 九桐 やれやれ - "Goodness" sounds prim for Kudo, who is breezy and uses 俺/お前. - "Good grief, ..."
+- [ ] S16-1: SC_S/161/135/2 - いいからいいから - "Never mind, never mind" is the wrong sense. - "Just humor me, humor me."
+- [ ] S16-1: SC_S/161/136/11 - 何か吹き上げてきやがった - "blew up at me" reads as an explosion. - "Bwah! / Somethin' came blowin' up at me!!"
+- [ ] S16-1: SC_S/161/92/18 - 風祭 - "doesn't" slips out of his "don't"/"ain't" grammar (see 73/1). - "{pr20} don't neither, I bet—"
+- [ ] S16-1: SC_S/161/75/0, 77/0 - おもしれェ - "Interesting," is mild for Kazamatsuri's challenge. - "Oh yeah? / You wanna fight me!?"
+- [ ] S16-1: SC_S/161/119/12 vs 119/18 - the name is given as "Inoue Chikugo-no-kami Masashige" and then as "Masashige Inoue". Keeping the court title is fine, but the polish pass should pick one name order.
+- [ ] S16-1: Add Kudo, Kazamatsuri, Kozunu (Tenkai) and Ran'o rows to style-reference.md. Their voices here are consistent but have no row yet.
+- [ ] S16-2: SC_S/162/48/6 - あいつは何者だ？ - The speaker tag is 九角, but only Kudo and Mikazuchi are in this scene. The parallel 49/x route gives the line to Mikazuchi. This is an error in the original data, so the EN can stay as it is. Note it in case the name box shows "Kozunu".
+- [ ] S16-2: SC_S/162/36/16 and 36/20 - 籠もる念 / 淀んだ念 - "thoughts" is weak for 念, so the grudge behind Ran'o's plan reads blandly. Suggest "The rancor that lingers in this / "mansion"—" and "...where stagnant / rancor has pooled."
+- [ ] S16-2: SC_S/162/36/14 - 今回の―――策？ - Kazamatsuri echoing "Our current—plan?" is odd, since he knows nothing of the plan. Suggest "This plan—of yours?"
+- [ ] S16-2: SC_S/162/36/9 - それは悪い事をしたな - "Then I have done you a wrong." is stiff. Suggest "Then that was wrong of me."
+- [ ] S16-2: SC_S/162/49/18 - まさか―――知らないのですか？ - "Surely—you do not know?" reads as if he expects a yes. Suggest "Do not tell me—you do not know?"
+- [ ] S16-2: SC_S/162/73/8 - 《井上様》 - "Lord Inoue" clashes with "Inoue-sama" used everywhere else (honorifics are kept). Suggest "...somethin' about / "Inoue-sama.""
+- [ ] S16-2: SC_S/162/74/13 - 御意に - "—As you say." is flat as an answer to "You seem to think it can succeed?". Suggest "—Indeed, young lord."
+- [ ] S16-2: SC_S/162/74/15 - 引き続き任せよう - "we will keep leaving to" is clunky. Suggest "The Koishikawa matter stays with / {pr17} and the others."
+- [ ] S16-2: SC_S/162/91/12 - こりゃ参ったな - "Well, this is awkward." misses the pleased surprise. Suggest "Well, how about that."
+- [ ] S16-2: SC_S/162/146/1 - ここが…大蛇の呪いの――― - He is naming a place, not a curse. Suggest "So this is where the "Serpent's" / curse Ran'o-dono spoke of—"
+- [ ] S16-2: SC_S/162/147/18 - 何だって―――！？ - "What did you say—?!" sounds neutral for Kazamatsuri. Suggest "Whaddaya mean—?!"
+- [ ] S16-2: SC_S/162/151/21 - 思うなよッ！？ - The punctuation map gives ！？ -> "?!", so the row should end "mansion?!" not "mansion!?".
+- [ ] S16-2: SC_S/162/52/2, 63/2, 163/1/14 - Kozunu's lines use contractions ("I'm glad", "he's"), while the rest of his chapter has none. Suggest "I am glad" and "he is".
+- [ ] S16-2: SC_S/163/11/3 - 最優先させる - "above all else ... first" says the same thing twice. Suggest "and above all, it puts showing / "power" before your very eyes..."
+- [ ] S16-2: SC_S/163/11/4 - 成り下がり - "sank into a tool of politics" is clumsy. Suggest "sank to a tool of politics".
+- [ ] S16-2: SC_S/162/2/1, 47/1 - 兄貴 - "Big brother" can read as real siblings. Suggest "B-Boss, they're way too / strong!"
+- [ ] S17-1: SC_S/171/99/7 and SC_S/172/124/4: the speaker field says お葉, but the lines are Kikyo's (大丈夫かい、あんたッ？ / あァ、ここだよ。ちゃんとここにあるよ。). The English reads as Kikyo and is fine. This comes from the JP data, so nothing to change in the translation. It's only worth a check if the in-game name box shows "Oyo" for these lines.
+- [ ] S17-1: SC_S/172/115/1 (and its copies at 116/1, 117/1): 無念を思い知らせてから…徳川幕府にね. "made it feel" reads as if "it" is the place, and 115/2 has to correct it. Suggest: "But only after we've made them feel / the bitter regret of the oppressed."
+- [ ] S17-1: SC_S/172/53/10: Kikyo's ふふふ is "Heh heh" everywhere else, but here it's "Hee hee hee." ("Hee hee" is Orin's). Suggest: "Heh heh heh."
+- [ ] S17-1: SC_S/171/130/1 (and its copies at 131/1, 133/1, 172/14/1, 15/1, 17/1): Miroku is meant to speak without contractions, but this line has "it's". Suggest: "That is only because it is a / curiosity."
+- [ ] S17-1: SC_S/172/72/5: Kazamatsuri says "should've" here, but "shoulda" elsewhere (171/20/1). Suggest: "Sh-Shut up! Then ya shoulda gone / yourself!!"
+- [ ] S17-1: SC_S/171/151/9: うるさいねッ comes out a little soft as "Oh, be quiet." Suggest: "—Oh, shut it."
+- [ ] S17-1: SC_S/171/13/3: the JP marks 坊(・)や(・) for emphasis, and the English drops it. If the font can't show emphasis, this could be a reworded jab instead.
+- [ ] S17-1: Old things and tsukumo lead into the broken-shamisen talk, then to the line that Yoshiwara won't accept old things.
+- [ ] S17-1: "you've still got one left" carries over between both of Miroku's meetings.
+- [ ] S17-1: 面 as both face and mask runs to "This mask—my true face."
+- [ ] S17-1: タダ is a pun in both fights.
+- [ ] S17-1: Both samurai routes have "My father is a high shogunate official—".
+- [ ] S17-1: "I never did tell you my name" pays off with "We are the Kido Clan."
+- [ ] S17-1: The dazed constable connects to "you pulled somethin'".
+- [ ] S17-2: SC_S/173/11/24 - 汚い手で俺の面に触るな - "Touch my masks with your filthy hands no more" sounds stilted for Miroku's terse warning - "...Do not touch my masks again / with those filthy hands."
+- [ ] S17-2: SC_S/173/16/1 - あたしは歓迎するからさ - "You're welcome with me" reads oddly, and Kikyo's wry ～さ is lost - "It's fine, don't worry about it. / I'm glad to have you, you know."
+- [ ] S17-2: SC_S/173/23/0 - お葉はいってた - "Oyo said it." is awkward - "Oyo told me once. She said she was / no different from a broken-stringed shamisen."
+- [ ] S17-2: SC_S/173/21/1 - 悲しむ事も憎む事もなく… - the opening phrase has no subject to attach to - "I neither grieved nor hated; even / living was mere habit."
+- [ ] S17-2: SC_S/173/11/52 - 刃を振るったのだとしても、ね - Kikyo's soft "ね" tag is dropped - "...swung a blade to win back your / own pride, you know."
+- [ ] S18-1: SC_S/181/86/2 - 特にこの辺りじゃ・・・な - Kikyo isn't at Oji Inari in Kudo's branch. The JP has a `【桔梗】` tag on this line, so the original game names the wrong speaker. The line ends Kudo's 86/1 sentence and the ・・・な is his speech. EN copies the tag (`【Kikyo】`). Optional fix: change the en tag to `【Kudo】`. That needs a ruling, so it's not in the fixes block.
+- [ ] S18-1: SC_S/181/116/0 - 小塚原刑場―――夕七ツ刻 - caption drops the time and breaks the "Place—Time" pattern - "Kozukappara—4 p.m.【Kikyo】 / We're here at last. This is / Kozukappara."
+- [ ] S18-1: SC_S/181/78/12 - いわゆる、人を化かし - starts lowercase although 78/11 ends with a full stop - "Namely, the kind that bewitches people—,"
+- [ ] S18-1: SC_S/181/3/14 - あんたみたいに…いわれたくないよッ - Kikyo's snap is flat and has none of her teasing - "Rich, coming from someone who always / acts without thinking, like you!"
+- [ ] S18-1: SC_S/181/17/1 - 意外といい顔するじゃないか - "make a better face" reads as grimacing - "That's a better look than I expected. / Not bad. Only—,"
+- [ ] S18-1: SC_S/181/163/7 - この俺が・・・気付かなかっただと - Kazamatsuri's pride in この俺が is lost - "Me, of all people... I didn't notice / her!?"
+- [ ] S18-1: SC_S/181/149/26 - 駄目っていったら駄目なのよ - Sakaki goes plain here; his prissy voice is missing - "No means no!! Rules are rules, / I'll have you know!!"
+- [ ] S18-1: SC_S/181/187/2 - なんか陰気な女だったな - "Kinda a" is clunky - "Kind of a gloomy girl, huh."
+- [ ] S18-1: SC_S/181/106/0 - なんだよ・・・ - "What..." is weak - "What's that supposed to mean..."
+- [ ] S18-1: Note, no fix: the ronin say the father dies 明日 (36/8), while the dealer and the villagers say 三日後 (56/7, 126/14). The JP itself disagrees, and EN follows it faithfully.
+- [ ] S18-2: SC_S/182/106/13 - は・・・ははッ (the Lesser Ninjas answer Kikyo's order) - "sir" is wrong because Kikyo gave the order - "Y-Yes, ma'am—"
+- [ ] S18-2: SC_S/182/94/3-5 vs 93/3-5 - the same JP shadow chant - the two route branches have different EN, and 94/3 breaks oddly at "a thing / that comes" - use the 93 wording in both branches.
+- [ ] S18-2: SC_S/183/45/2-ish, 183/35/6, 183/35/8, 182/42/18 - Nagare uses contractions ("Wouldn't you", "That's", "Don't") - this drifts from his formal voice elsewhere (no contractions) - "Would you not know that far better than I?" / "That is why, on that day— I chose my own justice."
+- [ ] S18-2: SC_S/182/145/2 - あんなに、安らかな笑顔で逝っちまうなんて - this row continues the sentence after a comma, so it should not start with a capital - "to go off with such a peaceful / smile..."
+- [ ] S18-2: SC_S/183/46/7 - あ(・)の(・)骨董品屋 (emphasis dots on "that", a hint at the disguise reveal) - the emphasis is lost - "That very antique shop should be of / good use to you, too."
+- [ ] S18-2: SC_S/182/176/3 - だからこそ…確かだがな - "that's true too" repeats the point - "Though that's also exactly why we can / clash with all our strength."
+- [ ] S18-2: SC_S/182/84/3 - けど…いいたくないもんだけどな - "But… though" says the same thing twice - "But I'd rather not just call it / 'unavoidable.'"
+- [ ] S18-2: SC_S/182/10/42 - ほんのついでだ - "It was nothing, on the way" reads stiffly - "No... we were headed that way anyway. / Don't let it trouble you."
+- [ ] S18-2: SC_S/182/160/2, 161/1, 162/1 - ま、九桐(コイツ)の連れだ, said to the hero's face - Kyogo switches from "you" to "he" mid-line - "Well, you're Kudo's buddy. You're no / ordinary guy, that's for sure."
+- [ ] S18-2: SC_S/183/33/7, 34/6 - あァ、ちょいとね - "Yes, just a bit." reads oddly as a reply to a question about scouting - "Yeah, briefly. I met a girl with / sad eyes."
+- [ ] S18-2: SC_S/182/139/4 - お葉がいったんだ - "Oyo said it." is flat - "Oyo told me."
+- [ ] S18-2: SC_S/183/22/1 - あの男、無事だといいけど (means Nagare) - right after the blacksmith walks back, "that man" reads as the blacksmith - optional: "I hope that ninja's all right."
+- [ ] S18-2: SC_S/182/30/22 - 御屋形様もホント、物好きだよなァ - saying "weird guy" straight to the Master is a little too far - "Master sure has some odd tastes, / huh..."
+- [ ] S18-2: Repeated "More to the point" for それより (182/0/8, 10/44, 183/11/1, 22/16) - it is becoming a tic shared by several speakers - vary it in polish.
+- [ ] S19-1: SC_S/191/210/10 - 大人(おれ)たちができる事 - the ruby reads おれたち ("we"), so Fufusai counts himself among the grown-ups. "What grown-ups can do" loses that, and the glossary rule says the English should carry the ruby's sense - "What we grown-ups can do is sow the / seeds of a new age like that—see."
+- [ ] S19-1: SC_S/191/186/16 - 《鬼》の諸君 - "Oni" is capitalised here but lower-case "oni" at 191/52/5 and 191/104/3 - "Isn't that right... my oni friends?"
+- [ ] S19-1: SC_S/191/223/0 - 江戸を壊滅させるたあ - Fufusai drops a g only here ("Wipin'"). Everywhere else he uses full forms ("Dragging", "going") - "Wiping out Edo? Now that's a nasty / bit of business."
+- [ ] S19-1: SC_S/191/210/1 - 駄目なのと潰れてるってのは違うよ - "ain't" appears only here for Fufusai, who otherwise says "aren't" and "isn't" - "...hopeless and it being finished aren't / the same thing."
+- [ ] S19-1: SC_S/191/48/5 - 京の旅籠―――池田屋 - "the Kyoto inn—the Ikedaya Inn" says "inn" twice - "After following the cargo, we meet / at a Kyoto inn—the Ikedaya."
+- [ ] S19-1: SC_S/191/78/1 (and 79/1-82/1) - ～ありがたいが、 - the line ends on a bare "but", and the next line starts with a capital ("One cannot fight..."), so the run-on looks off - end it with "but—".
+- [ ] S19-1: SC_S/191/222/3 - いってくれるじゃないかい - Kikyo is wry and half-admiring here, and "He's got some nerve" reads a little hostile. Optional: "He sure talks big."
+- [ ] S19-2: SC_S/192/16/35 - 来ないのなら、俺は消える - "I shall vanish" reads oddly, as if he means to disappear by magic. The other copy (53/35) says "I am leaving". Suggested: `You will not come at me? If you will / not, I shall take my leave.`
+- [ ] S19-2: SC_S/192/176/5 - 何、勝手な事いってんだよッ - "behind my back" is wrong, because Kudo and Kikyo are betting right in front of him. Suggested: `Hey, you two!! What're you going on / about!!`
+- [ ] S19-2: SC_S/193/36/0, 37/0, 38/1 - 死人に口なし - In English, "dead men tell no tales" means the dead can't give away secrets. Kikyo means the dead can't stand up for their pride. Suggested for 36/0: `That's right... They know the dead / can't speak for themselves,`
+- [ ] S19-2: SC_S/192/122/16 - いい話を聞かせて貰った - "good news" is a little off for a tip about Matsudaira's movements. Suggested: `Mm. And he told us something useful.`
+- [ ] S19-2: SC_S/193/2/1 (and 3/1, 4/1, 5/1) - 下手に生かしておいて - "let him live carelessly" is clumsy. Suggested: `If we let him live and he comes / back for revenge, we'll be sorry.`
+- [ ] S19-2: SC_S/192/16/0 vs 56/0, 81/0 - 池田屋前 - The time captions drop 前 ("Ikedaya Inn—4 p.m.", also 175/2), while the captions without a time say "Before the Ikedaya Inn". Pick one form in the polish pass.
+- [ ] S19-2: Name-tag form `【Shinsengumi's Soji Okita】` (188/2 etc.) reads awkwardly. `Shinsengumi Soji Okita` would match the glossary's style for the 新撰組の男 tags. This is a speaker-table change, not a script fix.
+- [ ] S20-1: SC_S/201/0/6 - 鍛えておかないと{pr18}に抜かれちまう (Kikyo teasing) - "That's right, isn't it… after all" is stiff, so the tease that sets off Kazamatsuri's outburst at 0/7-0/9 lands soft. Suggest: "Sure, sure. Gotta keep training, or / {pr18}'ll leave you in the dust." with 0/9 -> "Wh-Who's gettin' left in the / dust?!"
+- [ ] S20-1: SC_S/201/36/0 - {pm}　{pn}―――か - The punctuation "—, is it." is awkward. Suggest: "{pn} {pm}—is it?"
+- [ ] S20-1: SC_S/201/110/20 - 怪我人になれ - "you become the patient" is stiff wording for the setup of the comedy bit. Suggest: "Kazamatsuri, you play the injured / man."
+- [ ] S20-1: SC_S/201/111/0 / 112/0 - おうッ、その通りだッ - "Oh, exactly so." is flat for Kudo's eager agreement right before his deadpan denial. Suggest: "Right you are!"
+- [ ] S20-1: SC_S/201/131/6 - 何だかおかしいねえ - "funny" can be misread as amusing; the JP means odd. Suggest: "Oh my, now that's odd."
+- [ ] S20-1: SC_S/201/141/14 - 時代が幕府が… - The two quoted fragments break up the rant. Suggest: ""The times," "the shogunate"—they've / gone and canceled every festival on a【Kikyo】 / whim,"
+- [ ] S20-1: SC_S/201/141/33 - 何と、恵んでやっているとは - The opener "My," sounds like Kikyo, not Kudo. Suggest: "Well, now, handing out charity like / this—."
+- [ ] S20-1: SC_S/201/151/16 - あんら？ - "Oh my?" doesn't sound rustic. Suggest: "Well, now? Ain't ya folks here for / porridge?"
+- [ ] S20-1: SC_S/201/161/20, 171/17 - 心細い - "feelin' lost" reads as confused, but the JP means uneasy or overwhelmed. Suggest "I'm feelin' a mite overwhelmed..." (and the same word at 171/17, to keep the callback).
+- [ ] S20-1: SC_S/201/174/4 - 平らな道へ出るまで - "until we reach level ground" is an odd literal. Suggest: "A pity, but you'll sleep a while, / till we're out on the open road."
+- [ ] S20-1: SC_S/201/174/10 - へェ・・・ - A bumbling constable has stumbled onto the truth: Kikyo really did the Following Lantern kidnappings (0/18). Her neutral "Hmm..." drops her knowing amusement. Suggest: "Heh... Is that so."
+- [ ] S20-1: SC_S/201/174/12 - 金星を上げる - "score a great victory" is stiff. Suggest: "…and earn myself a feather in my / cap!"
+- [ ] S20-1: Kikyo's laugh is "Hee hee" all chapter (0/8, 34/3, 55/3). The style row calls her sultry, and "Hee hee" is Misato's device. Check what earlier chapters use for Kikyo before changing it.
+- [ ] S20-2: SC_S/202/30/38 - caption 鬼哭村―――夜九ツ半刻 / 屋敷内 + Kazamatsuri sleep-talk - "1 a.m.Inside" runs together with no space or dash, and the ` / ` break sits in a different place from the JP. Check in-game. Suggested: `Kikoku Village—1 a.m. Inside the Manor【Kazamatsuri】 / Mmm... mumble mumble... Water... wateeer...` (keep whatever caption break the engine needs)
+- [ ] S20-2: SC_S/202/93/1 - 九角の求めていた美里が…帰ってきました - "The Misato the Kozunu sought" can read as if "the Kozunu" were one person. This line is the first hint that Aoi belongs to the family, so it should read cleanly. Suggested: `The Misato our house of Kozunu sought / has at last come back to this village.`
+- [ ] S20-2: SC_S/202/30/28 - 借りてきた猫 - "as meek as a borrowed cat" is a literal idiom and reads oddly. Suggested: `Well, if you stay meek as a lamb, / that makes things easier for us too.`
+- [ ] S20-2: SC_S/203/1/11 - 血止めはまだかッ - "the stuff to stop the bleeding" is clumsy. It is shouted again at 203/13/26. Suggested: `Where are the bandages!?` and at 203/13/26 `Hey, bring more bandages!!`
+- [ ] S20-2: SC_S/202/30/8 - かかや勝栗 counting song - the number wordplay is lost ("mommy and chestnuts"). That's fine for background children; leave it for the polish pass.
+- [ ] S20-2: SC_S/202/176/2, 177/2 - "But—," followed by "How can a hall…" with a capital letter; the sentence continues, so make it lowercase "how".
+- [ ] S21-1: SC_S/211/162/0, 163/0: おう、存分に受けて立とう means "Right, let's take them on". The "Oh," at the start sounds like surprise, but Kozunu is eagerly agreeing. Suggested: "Right, let's take them on with / everything we've got."
+- [ ] S21-1: SC_S/211/167/0: まァ、そういうな is rendered "Now, do not say that." "Do not" is stiffer than Kozunu's contracted voice in the rest of the chapter, and Kudo says the same line as "Now, don't say that." (171/6, 186/0). Suggested: "Now, don't say that."
+- [ ] S21-1: SC_S/211/88/28: Hyo's は・・・ answers being called, so it means "Yes...". "Ah..." can read as dismay. Her other replies to Kozunu are rendered "Yes..." (68/5, 89/30). Suggested: "Yes..."
+- [ ] S21-1: SC_S/211/50/2, 51/2: Hyo is speaking to Ganryu ("are you pleased as well?"), so "Its gears" breaks the address. Suggested: "Your gears are ringing so merrily."
+- [ ] S21-1: SC_S/211/48/1: 伴侶 means a life partner or spouse. "Companion" weakens Hyo's devotion to Ganryu, which the chapter builds on ("Ganryu alone is everything"). Suggested: "One who might be called my / partner in life. Be sure you remember."
+- [ ] S21-1: SC_S/211/95/3, 97/3: In "Remember that much / yourself.", the word "yourself" is clumsy. お前も here means "you too". Suggested: "you gain nothing. You'd do well to / remember that."
+- [ ] S21-1: SC_S/211/171/5: 緊張感のない奴 is too literal as "no sense of tension". Suggested: "Fireworks again!? You ain't takin' / this seriously at all."
+- [ ] S21-1: SC_S/211/179/0: 何でそこで悩む means "why are you hesitating over that". Suggested: "Why're you even hesitatin'!?"
+- [ ] S21-1: SC_S/211/45/32: The ruby joke 人形(おんな) ("puppet" read as "woman") is lost. That's acceptable; it could be rescued as "Forgive my puppet girl's rudeness."
+- [ ] S21-1: SC_S/211/191/6: "Wh-Whaaat?!" uses ?!, while the rest of the chapter uses !?. Make it "Wh-Whaaat!?" for consistency.
+- [ ] S21-2: `SC_S/212/155/1` - 今年は上ばかり見てると… - this row was copied from 154/2, but here the row before ends with a full stop, so the lowercase "this year" is wrong - "But this year, if you only look up, / you might just miss out, you know?"
+- [ ] S21-2: `SC_S/212/16/10` - 俺たちは何をすればいいんすか？ - this continues 16/9 after "—,", so it shouldn't start with a capital - "what should we do?"
+- [ ] S21-2: `SC_S/212/140/25` - うむ。 (Kozunu, after Okitsugu says "I... don't really know.") - "Yes." reads as if he agrees the boy knows nothing. He means "I hear you". Elsewhere his うむ is "Mm." - "Mm."
+- [ ] S21-2: `SC_S/212/4/19`-`20` - 再びわらわが闘うとすれば…御屋形様への恩義に応えるためだけと - "for one reason: the Master saved me… and I would repay that debt to the Master" is a run-on and says "the Master" twice. This is the motive Kozunu rejects at 15/2, so it should read cleanly - 19: "Should I ever fight again, it would / be only to repay my debt to the Master," 20: "who saved me and welcomed me into / this village."
+- [ ] S21-2: `SC_S/212/237/22` - どうもおかしな臭いがすると思えば - she means it figuratively ("something smelled fishy"). The literal "strange smell" can be mistaken for the burning-boat smell at 227/2, and the figurative sense is what sets up 237/26 "Just as I suspected" - "Hmph, I thought something smelled / fishy—,"
+- [ ] S21-2: `SC_S/212/301/28` - 今は、ま(・)だ(・)・・・ - the emphasis on まだ means "not yet". "For now, still..." loses that - "I will stay here. For now... not / yet..."
+- [ ] S21-2: `SC_S/212/278/0`,`2`,`4` - 傾かないで - "Do not lean" has no object and is vague. The balance idea at 278/3 makes it clear - "Do not lean to one side..."
+- [ ] S21-2: `SC_S/212/217/18` - 内藤殿や米倉殿は皆 - "all" for two people - "...are both on the other boat."
+- [ ] S21-2: Kazamatsuri's dropped g's come and go ("What're you talking about" 150/13, "talking to the puppet" 100/9, "What's this woman talking about" 301/13, "picking fights" 95/0). His style-reference row doesn't exist yet, so this can wait for the polish pass.
+- [ ] S21-3: SC_S/213/0/8 - うおおおォォォォッ！！ (Retainer 4 being cut down mid-sentence) - "Uoooooohhh!!" sounds like a battle cry or a cheer, not a death scream - "Gwaaaaaahhh!!"
+- [ ] S21-3: SC_S/213/0/15 - やめときな - "Leave it be" is weak for Kikyo's curt brush-off - "...Gonna kill yourself, are you? How / stupid... Knock it off."
+- [ ] S21-3: SC_S/213/28/0, 29/0 - どうかしているのではないか - "is something not wrong with you people?" is clumsy - "Hmph, are you people not out of / your minds?"
+- [ ] S21-3: SC_S/213/25/1 - 得体の知れぬ奴めッ - "inscrutable creature" is stiff - "What a strange one you are."
+- [ ] S21-3: SC_S/213/92/2 - は・・・。 (Hyo's respectful acknowledgment) - "Ah..." reads as surprise - "Yes..."
+- [ ] S21-3: SC_S/213/93/16 - そんな世を・・・必ず作ってやる - "I will surely make it." is flat for Kozunu's vow - "Such a world... I swear I will make / it."
+- [ ] S21-3: SC_S/213/0/13 - 一度ならず、二度までも - fine as it is. Keep it as the setup for 20/11 "I have lost to you twice!"
+- [ ] S22-1: SC_S/221/109/7: 木の実. Called "nuts" here, but SC_S/221/119/2 says "this ripe one" (熟れてる), and a ripe nut reads oddly. Suggest: `Those berries growing up there look / like you could eat 'em, I was / thinking.`
+- [ ] S22-1: Kikyo's ふふふ changes within the chapter: "Heh heh heh" in SC_S/221/19/0, 25/1 and 25/5, then "Hee hee hee" in 25/11, 26/2 and 29/2. Pick one for her. "Heh heh" fits her wry voice better.
+- [ ] S22-1: SC_S/222/76/1 and 77/2 say "Spirit calling isn't always safe", but the same JP line in the 78/1 branch says "calling up the dead". Same JP, different term depending on the branch. Use one wording in all of them.
+- [ ] S22-1: Kozunu's register: in S221 he uses contractions all the time ("there's no need", "let's", "I haven't told"). From the cave night in S222 he has almost none ("there is no need", "We will raid", "It is late today"). This can pass as him being more serious, but SC_S/221/14 and SC_S/222/43/0 are near-identical "Ha ha ha, there's/there is no need…" lines in different registers. Settle his voice and add a style-reference row for him.
+- [ ] S22-1: SC_S/221/36/0: 素直に → "like it or not" is off. It means "just go the obvious way". Suggest: `Wouldn't it be best to just take / the obvious way, this uphill path?`
+- [ ] S22-1: SC_S/221/0/5: "I'm leaving to you." doesn't hold up on its own after the box break. Suggest: `is yours to handle.`, with 0/4 ending "…the next job, Okitsugu—".
+- [ ] S22-1: SC_S/221/111/0 and 113/0: 素直 → "weirdly honest". The hero just agreed, so "weirdly agreeable" fits better.
+- [ ] S22-1: SC_S/222/120/8: "—?!" while every other ――――――！？ in the chapter is "——————!?". Make it match.
+- [ ] S22-1: Speaker 涼やかな男(の声) → "Cool-Looking Man's Voice" (glossary ruling). A voice can't look cool. Consider "Cool-Voiced Man" in the glossary.
+- [ ] S22-2: SC_S/223/12/22 - 使(・)え(・)る emphasis dots - the emphasis is lost, and "we could use it" reads flat for Kikyo's calculating beat - "This girl's power... it's *usable*—" or "This girl's power... could be / of use to us—"
+- [ ] S22-2: SC_S/223/17/1, 18/0 - 本当に甘いんだから - "Goodness" is too prim for Kikyo - "...My, my, you really are a / softie."
+- [ ] S22-2: SC_S/223/17/2, 18/1 - 駆け込み寺じゃない - "refuge temple" is a stiff literal - "The Kido Clan's no shelter for / strays, you know."
+- [ ] S22-2: SC_S/223/22/2 - そりゃまあ・・・ね - "Well, I suppose... yes." is stiff for her - "Well... I suppose so."
+- [ ] S22-2: SC_S/223/24/5, 25/0 - ぼちぼち戻るとしようか - "slowly head back" is too literal - "Well then, shall we start heading / back—"
+- [ ] S22-2: SC_S/223/24/15, 25/10 - 背負って村へ帰る - "back... on my back" repeats the word - "carrying her home to the village / like this—"
+- [ ] S23-1: SC_S/231/2/21 - 俺の預かり知らぬところで (somewhere I didn't know about) - "beyond my knowledge" reads stiffly - "I hear you too were defeated by the / Ryusengumi, without my knowing?"
+- [ ] S23-1: SC_S/231/2/34 - 御屋形様ッ (a protest) - a bare "Master." loses Kazamatsuri's pushback - "Master!"
+- [ ] S23-1: SC_S/231/6/12 - 鬼道衆(あたしたち)の仲間さ (one of us) - "A comrade of the Kido Clan." drops "us" and sounds neutral for Kikyo - "This is Homura. One of us in the / Kido Clan."
+- [ ] S23-1: SC_S/231/49/9 - この国の人(・)にあらず (stress on 人, "person/human") - "no 'man'" sets up Vlad not being human only weakly; it pays off at 92/14 and 124/14 - "And its master, too, is no 'human' of / this country."
+- [ ] S23-1: SC_S/231/82/18 vs 134/10 - the same room (客室) is "Parlor" in one caption and "Guest Room" in the other; the room has a bed, so it's a guest room - 82/18 "Vlad's Mansion—Guestroom" (24 letters, within the caption limit).
+- [ ] S23-1: SC_S/231/92/9, 102/11 - ランオー / キドーシュー / リューセングミ in katakana show Vlad's foreign accent; the EN loses this. Acceptable, polish only.
+- [ ] S23-1: SC_S/231/184/24 - "that's what!!—" has odd punctuation - "You ain't the only one who's / changed, that's what—!!"
+- [ ] S23-1: SC_S/231/195/30 - 思い知ったぜ (it hit me) - "learned it the hard way" implies Homura suffered, which he didn't - "Yeah, it really hit me..."
+- [ ] S23-1: Ran'o refers to the hero in the third person ("{pr31} is far too serious", 18/0, 25/1, 44/1...). This follows the JP name-as-address, but in English it can sound like he's talking about someone who isn't there. It does suit his archaic register, so I left it alone.
+- [ ] S23-2: SC_S/232/1/87 - これは不名誉ですね - "How very dishonoring." reads ungrammatical for Vlad's polished register - "How very insulting to my honor."
+- [ ] S23-2: SC_S/232/1/80 - 信用も地に落ちた - the literal "fallen to the ground" is flat - "it seems my credibility has / sunk rather low."
+- [ ] S23-2: SC_S/232/11/18 - ラ・レヴェデレ(それでは) - there is a stray space after the dash - "La revedere—until then—"
+- [ ] S23-2: SC_S/232/11/20 - 後ろめたいとこはないみたいだね - "ain't" is off-voice for Kikyo, who uses no "ain't" anywhere else - "Looks like he hasn't got anything to / feel guilty about."
+- [ ] S23-2: SC_S/232/32/5 - ヴラドとの作戦を了解した時点で - "had the plan with Vlad down" is ambiguous - "once yours truly signed on to the / plan with Vlad,"
+- [ ] S23-2: SC_S/232/32/18 - 戦場の心得をあんたに説かれる - "a lecture on the battlefield" reads as a lecture given on a battlefield - "Heh, who'd have thought I'd get a / lecture on fightin' wars from you."
+- [ ] S23-2: SC_S/232/42/2, 43/2, 175/2 - 《布団》 (the exotic Western bed, which leaves her sore the next morning) - "futon" in a Western mansion hides why she is curious and why she aches - "but this 'bed' of his is quite / something. Hee hee..." / "that bed—seems that's what did me / in."
+- [ ] S23-2: SC_S/232/175/3 - あたしも、もう歳かねえ - "too" has nothing to refer to - "Maybe I'm getting on in years."
+- [ ] S23-2: SC_S/232/160/3 - シンキンカン (Chris says the word he just stumbled on, mispronounced in katakana) - the smooth "affinity" loses the stumble - "Yes, why do I feel such af-fin-i-ty / for you all?"
+- [ ] S23-2: SC_S/232/134/3 - 《天海》を降ろす - a bare "Tenkai" sits right next to "Tenkai-sama" (Tenkai Kozunu) and could confuse the player - "Bringin' down the High Priest... huh."
+- [ ] S23-2: SC_S/232/145/2, 234/16 - 品川宿 - "Shinagawa Station" reads like a railway station - "Shinagawa post town" (or check the glossary).
+- [ ] S23-2: SC_S/232/205/12 vs 205/13 (and 233/9 vs 233/10) - both disciples say お嬢さん - one gets "Miss", the other "Young mistress" - use "Young mistress" for both.
+- [ ] S23-2: SC_S/232/192/0, 194/x - 柔和な老人 (儂, じゃ) - he uses contractions ("I'm much obliged", "I'm quite all right"), but the elder style has none - "I am much obliged. But I am quite all / right, I assure you."
+- [ ] S23-3: SC_S/233/23/2, 24/2, 25/2 - 若に黙っている手はない - each continues the previous row's sentence ("But having seen ... with our own eyes,"), so it shouldn't start with a capital - "we can't keep it from the young / lord." (25/2: "we can't keep this from the young / lord.")
+- [ ] S23-3: SC_S/233/42/10 - それもまたひとつの幸せ - "That that, too" is clunky in Kudo's closing beat, and "それも" (having someone to win recognition from, and a rival) is vague - "You'll see someday. Havin' those, too, / is a kind of—happiness." with no dropped g's for Kudo: "You'll see someday. Having those, too, / is a kind of—happiness."
+- [ ] S23-3: SC_S/233/13/2 - 九桐たちじゃないか！！ - reads as a question but ends "!!" - "That girl—and isn't that Kudo and / the others!?"
+- [ ] S23-3: SC_S/233/16/6 - 桔梗の声 あんたたち - "You lot" is British and not in Kikyo's voice - "You fellas—!!"
+- [ ] S23-3: SC_S/233/27/21 - すわッ - this is an alarmed "Here it comes!", not a laugh, and "Ha!!" reads as one - "Wha—!!"
+- [ ] S24: SC_S/241/92/3, 93/0, 107/1, 108/1 (Kikyo's laughs at 241/25/0 and 242/13/5 use "Heh heh") - ふふふ(ッ) - in the bath scene Kikyo laughs "Hee hee", which is Aoi's giggle; she says "Heh heh" in the rest of the chapter, and a sultry voice wants that - change "Hee hee." to "Heh heh." in these four rows.
+- [ ] S24: SC_S/242/35/4 - なッ、何をだよッ - "Wh-Know what?" reads like a typo - "K-Know what?!"
+- [ ] S24: SC_S/241/44/0 - 又一郎(あんた)たちの気持ち - the ruby reads あんた, so Kikyo is speaking to the pair, but the EN names them in third person - "Not that I don't understand how / you two feel."
+- [ ] S24: SC_S/241/129/2 - あんな得体の知れない餓鬼 - he means both kids, but the EN says "some brat" - "Pickin' up brats nobody knows / nothin' about."
+- [ ] S24: SC_S/242/0/6 - 可哀相な事をしちまったねえ - Kikyo means "poor things", but "we've done something cruel" sounds as if the Kido Clan did it - "Poor things. What a shame it came / to this."
+- [ ] S24: SC_S/242/14/6 (and 242/58/6) - 猫いらずを与えておきました - the pun is lost: he has just called her a cat, and 猫いらず (rat poison) leads into the ghost cat that comes for him. Keep the current line, or use "She bit my money-making hand, so I / set out some poison for the cat."
+- [ ] S24: SC_S/242/14/36 (and 242/68/8) - 嫌～だよん - "No way~": the glossary says a stretch becomes a repeated letter - "Nooo way!"
+- [ ] S24: SC_S/241/44/17, 242/26/1 - Kazamatsuri's voice goes neutral ("looking out", "haven't you both") where the rest of his chapter drops g's and says "ya" - "This guy's / just lookin' out for himself..."; "haven't ya both / been swayed by them Ryusengumi?"
+- [ ] S24: SC_S/242/26/1-29/1 against 30/1-33/1 - the same word 感化 is "swayed" in one branch and "influenced" in the other; pick one.
+- [ ] S24: SC_S/242/99/6 - あんたたち鬼道衆の頭目 - "the leader of you Kido Clan" is awkward - "You mean the leader / of your Kido Clan?"
+- [ ] S24: SC_S/242/99/3 - あ(・)の(・)人(・) is stressed in the JP but plain in the EN - put it in quotes: "everything "that person" / has done will become a lie."
+- [ ] S25: SC_S/251/34/4 - このクソ鬼共ッ (said to the shikigami) - Kudo has just called it 式鬼, and a few lines later he says "we are oni". "You damn oni" makes it sound like Kazamatsuri is cursing his own side - "You damn demons!! I'll take you all / down at once!!"
+- [ ] S25: SC_S/251/4/64 - 天戒様が望む夢の力になりたい - "be a strength for that man's dream" reads stiffly in her emotional climax - "So I want to lend my strength to that / man's— to Tenkai-sama's dream."
+- [ ] S25: SC_S/251/14/26 and SC_S/251/24/14 - 命を賭けてでも / 命を賭けるんじゃないのか - Kudo's comeback quotes Kazamatsuri's vow, but "costs me my life" and "stake your life" don't match, so the echo is weaker - 14/26: "So I'm gonna protect her. I'll stake / my life on it!"
+- [ ] S25: SC_S/252/0/16, SC_S/252/36/2 - あ・・・ああ / ああ・・・ - "yes" is too formal for Kikyo talking to her comrades - "Ah... right." / "Yeah..."
+- [ ] S25: SC_S/252/31/1 - 嫌われてしまいましたかね - "I have been disliked" is clunky - "It seems I have earned your dislike."
+- [ ] S25: SC_S/252/27/1 (and 28/1, 29/1) - 彼(・)女(・)の事はね - the JP stresses "her" with emphasis dots, and "that girl" loses it - "about *her*." if the font has an emphasis device, otherwise leave it.
+- [ ] S25: SC_S/251/1/13 and similar lines - 《反魂》 - the glossary entry is lowercase "resurrection", but here it is a capitalized term in quotes. That's fine as the name of an art; just keep it consistent with SC_S/151.
+- [ ] S26: SC_S/261/24/13 - 間もなく闇がこの世を覆う…って - "That soon, darkness…" is a fragment that hangs off 24/12. Suggest: `That darkness would soon cover this / world...`
+- [ ] S26: SC_S/261/25/1 (and 28/1) - 大丈夫かい？アンタ - "You all right, you?" reads clumsy. Suggest: `You feeling all right, dear? Looks / like your brain's gone to mush.`
+- [ ] S26: SC_S/261/14/1 (and 17/1, 23/1) - 14/0 says "My, my..." and the next box starts "My, I never knew..." again. Suggest: `I never knew you were so taken with / that broadsheet girl.`
+- [ ] S26: SC_S/262/22/0 - 鬼道衆(われら)の外法 - the ruby われら makes it personal ("our"). Suggest: `Our Gehou... half-baked...?!`
+- [ ] S26: SC_S/262/12/2 - 生憎だが、死ぬのはお前だ - "Heh, unfortunately" is flat for Kozunu's comeback. Suggest: `Heh. Sorry to disappoint, but it is / you who will die. Prepare yourself.`
+- [ ] S26: 《力》/《龍脈》 marking is uneven inside this chapter. 262/22/7 and 22/10 have plain "power" and "dragon veins", but 262/36/31, 46/0-6 and 263/43/4 put them in quotes. Make them match in the polish pass.
+- [ ] S26: SC_S/263/53/* - Kokujo-o's katakana speech is in normal case, but Zenon's katakana (262/49/*) is in Title Case. Check how Kokujo-o was rendered in earlier chapters and match it.
+- [ ] S26: SC_S/262/49/14 - 死ネ、ニンゲンヨ - he is talking to the whole party. Suggest: `Die, Humans—`
+- [ ] S26: SC_S/262/60/36 - `—!!` here, but 262/49/1 and 261/24/5 use `——!!` for the same ――――――ッ！！. Pick one form.
+- [ ] S26: SC_S/263/56/6 - "a man called Konron" right after Yagyu's "Mount Konron" (53/23) may confuse players. The JP says the same (崑崙という男), so leave it unless the RE notes say otherwise.
+- [ ] S26: SC_S/263/28/1-2 (to 31) - "alongside you ... because you were here" uses one "you" for the Kido Clan and the next for the hero. Suggest: `That we could resolve to fight / alongside you all`.
+- [ ] S27-1: SC_S/271/165/19 - お褒めいただいて光栄だね (mock-polite) - Kyogo sounds too neutral and stiff here, just before he gets brash again - "Well, ain't I flattered."
+- [ ] S27-1: SC_S/271/164/63 - 貴様、柳生の手の者だな - "You are one of Yagyu's!" reads like the line got cut off - "Nonsense!! You serve Yagyu!"
+- [ ] S27-1: SC_S/271/164/31-32 - 傷を負う暇もなく、あしらわれちまった - "without even gettin' the chance to take a wound" is awkward. The point is that Kudo was beaten too fast to be wounded - "got handled so fast / he didn't even get a scratch."
+- [ ] S27-1: SC_S/271/132/6-7 - 神社が護ってるっていう、江戸の氣脈を乱す事はやめた - it's unclear what "the ones your shrine is said to protect" refers to - "At least we've quit messin' with / the Edo ki channels your shrine guards." (rebalance across the 2 rows)
+- [ ] S27-1: SC_S/271/11/11 - 人は逆に眠る事さえ出来ず - the irony in 逆に is lost: the dark should help people sleep, but it stops them instead - "In the dark night, people can't even / sleep, of all things—"
+- [ ] S27-1: SC_S/271/89/33 - あるわ - "You do gain." is stiff for Misato - "You would."
+- [ ] S27-1: SC_S/271/113/13, 19, 22 - Miroku is meant to use few contractions, but these lines have "I'm"/"I'll" - "I am not short of funds…", "I am not entirely ignorant of it.", "I will tell you."
+- [ ] S27-1: SC_S/271/113/55 - ・・・・・・？ - the EN has 9 dots where the JP has 6 - "......?"
+- [ ] S27-1: SC_S/271/271/53/0 → SC_S/271/53/0 - the spacing in "thank you —{pr18}" is odd - "Hee hee, thank you— {pr18}."
+- [ ] S27-1: SC_S/271/81/4, 82/4, 83/4 - "…to take down Yagyu, isn't it...?" - the tag doesn't fit grammatically after "ended up…" - "…Yagyu, didn't they...?"
+- [ ] S27-2: SC_S/272/0/1 - 武蔵相手にあれほど派手に吹っかける奴があるか (a scolding: who picks a fight that flashy with Musashi?) - "Who else would" makes it sound like "only you would" and loses the scolding. - "What fool picks such a flashy / fight with Musashi?"
+- [ ] S27-2: SC_S/272/0/2 - 見ていて背筋が凍った - "froze my spine" reads stiff. - "Just watching sent a chill down / my spine."
+- [ ] S27-2: SC_S/272/0/13 - すぐにはちょいと無理だぜ！？ - "Not right away, I can't!" has stilted word order, so Kyogo's brash voice goes flat. - "Whoa, whoa! Not right now, / I ain't up for it!?"
+- [ ] S27-2: SC_S/272/0/41 - 俺の目からしてもそれは間違いないッ - "there's no mistake" is the only contraction in a run of formal lines from Kozunu. - "Even to my eyes, there is no / mistaking it!"
+- [ ] S27-2: SC_S/272/11/1 - 柳生(や　つ) (ruby やつ, roughly "that bastard") - the scornful ruby is dropped. - "is what that one, Yagyu, called— / the true power of Kido."
+- [ ] S27-2: SC_S/272/11/5 - ま(・)だ(・)い(・)る(・) (dots stress "still are") - the stress is gone, so the dread beat goes flat. - "there may STILL be more of them...?"
+- [ ] S28: SC_S/282/33/5 - 穴ぼこ: Kyogo makes fun of the 穴 in 龍穴 - in English, "dragon points" has no "hole" in it, so "some hole in the ground" comes from nowhere. Enku (33/7) and Kazamatsuri (33/9) then pick up a word nobody said. - "I get what the old man said, but / even if we crawl through some【Kyogo】 / dragon hole in the ground,"
+- [ ] S28: SC_S/282/0/37 - 仲間ァ―――？ - Enku says "comrades" just before, but Kazamatsuri answers in the singular. - "Comrades—?"
+- [ ] S28: SC_S/281/12/35 - 宗祟の剣と何も変わらん - the old man's argument is about swords, and the EN drops "sword". - "Then them swords ain't no different / from Munetaka's, the one【Old Man】 / you see as your enemy."
+- [ ] S28: SC_S/281/28/5 - 儂ら兄弟の三男 - "third son of us brothers" is clumsy. - "That's right. Munetaka Yagyu is the / third of us brothers."
+- [ ] S28: SC_S/281/0/23 - 幕府も鬼ではない - "not made of oni" is odd English. - "Don't worry. The shogunate is not / heartless."
+- [ ] S28: SC_S/281/0/50-51 - 武蔵をかませておいて - dangling modifier. - 50 "He set Musashi on us," / 51 "so how can you say he hasn't fled to / Qing in the meantime?"
+- [ ] S28: SC_S/281/39/22 - 例えば儂が闘わぬから斬るのをやめる - the trailing "say," is clumsy. - "say, stoppin' your cuttin' just / 'cause I won't fight"
+- [ ] S28: SC_S/282/11/0 - 協力を惜しまないあなたには - stiff for Kyoka. - "You helped me out so much, so / here, this is for you!"
+- [ ] S28: **Callbacks:** these hold:
+- [ ] S28: "My own house threw me out" (1/62 → 27/3)
+- [ ] S28: "only catch ronin" (1/40 → 1/44)
+- [ ] S28: Konron in Qing (0/38 → 282/13/66)
+- [ ] S28: the soba-shop "nest" (282/0/26)
+- [ ] S28: "You lot beat Musashi. So now it's my turn."
+- [ ] S28: **Gags:** Yukei's "Namu" prayer and Yukei's slow "Yagyu, you say?!" double-take both land.
+- [ ] S28: **Jubei reveal:** nothing gives it away early. "That I am" (12/20) works both before the reveal and after it.
+- [ ] S28: **Voices:** all match their style-reference rows: Kozunu formal, Kyogo brash, Jubei a rough old man who turns grand for the 活人剣 speech, Kyoka snappy, Enku an old man.
+- [ ] S29-1: SC_S/291/0/12 - 風祭クンに―――！？ (leave it to *you*?) - "To you" is unclear on its own - `Leave it to you, Kazamatsuri-kun—!? / Y-You're awfully confident, aren't / you?!`
+- [ ] S29-1: SC_S/291/2/17 - また、一刻後に - "until two hours from now" is stiff - `Now, don't say that. Well then— / see you in two hours.`
+- [ ] S29-1: SC_S/291/30/7, 31/1, 40/2, 41/2, 43/2, 45/2, 50/1–3 - Inugami's farewell scene - it has many contractions ("I'd", "doesn't", "you'd", "I've", "It's"). His row says curt, with few contractions, so trim some, e.g. 50/0 `I do not say farewells.` and 43/2 `...you would do better to try / somewhere else.`
+- [ ] S29-1: SC_S/291/51/9, 77/0, 83/1, 84/0, 87/2 - Enku - he switches between formal no-contraction lines ("you will understand", "I shall") and casual ones ("I'm glad", "you'll master", "There's no need"). Pick one register for him.
+- [ ] S29-1: SC_S/291/82/11 - その動き―――、《円》こそが - "That that motion" reads like a typo - `That this motion— the circle—`
+- [ ] S29-1: SC_S/291/84/2 / 82/18 - 円空破 = 円 (circle) + Enku's own name - "Enku Blast" loses the link to "the circle" that 82/3 set up, so 84/2 "where the name came from" only half lands. Optional: 82/18 `I call it "Enku Blast"—for the / circle, and for me.`
+- [ ] S29-1: SC_S/291/179/27–28 - 龍脈 → 本流から枝分かれした支流 - the split across rows makes it read as if the dragon vein *is* the tributary. Fine as is, could be clearer.
+- [ ] S29-1: SC_S/291/193/14 - 灯台下暗し - "Darkest under the lamp" is a literal proverb and reads foreign in Kyogo's mouth - `Yeah. Right under our noses, huh— / even us, who were stayin'【Kyogo】 / there,`
+- [ ] S29-1: SC_S/291/222/104 - {pr20}ともども - "pin it on Nakiri, and {pr20} along with 'em" can read as framing the hero rather than killing him - `I can pin it on Nakiri, and do in / {pr20} along with 'em—`
+- [ ] S29-1: SC_S/291/268/61 - な、百鬼ッ！？ - "Wh-, Nakiri?!" looks broken - `Wh-What, Nakiri?!`
+- [ ] S29-1: SC_S/291/268/81 - 本物かァ、幻聴かァ - "just in your ears" is odd - `Hi, hi, hi. Real, or just in your / head?!`
+- [ ] S29-2: SC_S/292/2/26, SC_S/292/3/25 - 雄慶 ほほう - "Ho ho..." reads like a jolly laugh, not a monk sizing up the culprit - "Oho..."
+- [ ] S29-2: SC_S/292/5/70 - 蜉蝣 はァ―――！？ (scornful "excuse me?") - "Hah—!?" can read as a laugh, and 5/65 (Nakiri) uses the same word for a different sound - "Huh—?!"
+- [ ] S29-2: SC_S/292/5/58 - 美里 はい (answering "let us go") - "I will." is a stiff answer to "let us go" - "Yes."
+- [ ] S29-2: SC_S/292/2/22 - 風祭 おうッ！！ (an interjection, not an answer to Kudo's "who is this?") - "Yeah!!" reads as a reply to that question - "Hah!! On your feet, Nakiri, damn / you!!"
+- [ ] S29-2: SC_S/292/2/11, SC_S/292/3/11 - mantra continuation - lowercase "untarata" while 2/4 and 3/5 use "Untarata"; the row before ends in "-", so either works, but pick one - "Untarata kanman—"
+- [ ] S29-2: SC_S/292/5/16 - 桔梗 教えてやろうじゃないか - "Then I'll teach you." is flat for Kikyo - "Then allow me to enlighten you."
+- [ ] S30: SC_S/303/1/26 (and copy 303/12/26) - 崑(・)崙(・)という名のその仙道士 - the emphasis dots that mark "the adept in the story is me" are lost. The chapter uses caps for dot-emphasis elsewhere (STARTERS, HERE, KIND). - "The adept named KONRON stole it, and / this... is that Magatama."
+- [ ] S30: SC_S/301/20/134 - あ(・)の(・)方(・)と同じ - the emphasis that sets up 20/143 (Tenkai's mark) is flattened. - "This mark is— the same as THAT / person's?"
+- [ ] S30: SC_S/302/10/5-8 - Kosuzu's dot-stressed ドコか / ここ / 誰か / ここ - her plea loses its stress pattern. - "...cure for the poison / SOMEWHERE—", "then why can't it be HERE?!", "If SOMEONE in the world has it,", "then why can't that someone be / HERE?!"
+- [ ] S30: SC_S/302/0/32 - こ(・)の(・)世(・)界(・)の(・)ど(・)こ(・)か(・) - emphasis lost. - "SOMEWHERE out there in the world..."
+- [ ] S30: SC_S/301/20/89 - 九角 - the contraction "that's" breaks his formal no-contraction register. - "That woman called it kodoku. If / that is true—"
+- [ ] S31-1: SC_S/311/16/1, SC_S/311/17/1 - あおおおおぉぉん (a howl) - "Ahooooooo" reads like the Japanese word "aho" (idiot), not a howl - "Awoooooooo..."
+- [ ] S31-1: SC_S/311/0/12 - 今のうちだけだぞ ("enjoy it while it lasts") - slightly flat for Kozunu's teasing laugh - "Fuss about the cold while you still / can, Okitsugu."
+- [ ] S31-1: SC_S/311/0/13, 16/4, 16/5 (and 17/4, 17/5) - the EN rows add a mid-row 【Kozunu】 / 【Eerie Voice】 box break that the JP rows don't have. It follows the 0/0 convention and looks deliberate for overflow. Check it in-game in the polish pass.
+- [ ] S31-2: SC_S/312/65/20 - 殺伐(ぎらぎら) - "bloodthirsty" goes too far. ぎらぎら here means everyone in Kyoto was tense and on edge, not out for blood. - "Over there in Kyoto... everyone / seemed kinda on edge, didn't they?"
+- [ ] S31-2: SC_S/312/55/1 - て―――き―――て (pieces of 起きて) - "—ke—u—p!!" reads as noise. - "—ke—up!!"
+- [ ] S31-2: SC_S/312/79/0 - えへへッ - Kosuzu says "Tee hee!" here but "Eh heh heh—" at 65/13. Pick one. - "Eh heh heh!"
+- [ ] S31-2: SC_S/312/153/2, 172/3, 173/4, 174/5, 175/4, 176/3 - continuation rows - the row before ends in a comma, but these start with a capital ("It'd" / "If" / "No matter"). They copy the wording of rows that open a sentence, so the capital came along. Lowercase the first word.
+- [ ] S31-2: SC_S/312/173/7, 174/8, 175/6 - うちらはそういって頑張ってこれたさかい - "tellin' ourselves that is how we kept goin'" is awkward. In 175/6 it also starts lowercase after the "!" in 175/5. - "tellin' ourselves that's what kept / us goin'—"
+- [ ] S31-2: SC_S/312/186/3 - 口約束 - "empty promise" makes Mana sound like she thinks the hero isn't sincere. She only means a promise made in words. - "This ain't somethin' ya settle with / just a promise..."
+- [ ] S31-2: SC_S/312/190/9 - (少し暗い) - a staging note left in the original, kept on purpose. Title case makes it look like a caption. - "(A little dark)【Mana】 / Mm... nn."
+- [ ] S31-2: Honoka (191-237) - her polite voice is mostly kept, with no contractions. A few slip in: "I'm so glad", "I'm sorry", "don't mind me". They're soft enough to fit her, but the polish pass could make them consistent.
+- [ ] S31-3: SC_S/313/0/0 vs SC_S/313/9/4 - 富士山 captions - "Mount Fuji—Mountainside" and "Mt. Fuji—Next Day" spell the name two ways in the same chapter - "Mount Fuji—Next Day" (19 letters, fits the caption).
+- [ ] S31-3: SC_S/313/23/0 - ばッ・・・ (the start of 馬鹿) - "Y-You..." followed by "You idiot!" repeats "You" and loses the stammer into the insult - "Y-You id—..."
+- [ ] S31-3: SC_S/313/56/40 - この線よりは、我が領地だ - "Beyond this line" reads as the hero's side of the line, which flips who owns what - "This side of the line is my territory."
+- [ ] S31-3: SC_S/313/66/4 - ありがとう、―――{pr14} - the dash sits in an odd place - "thank you— {pr14}."
+- [ ] S31-3: SC_S/313/89/5 / 91/5 - この線(こと)を - "taught me this line!!" is stiff; the ruby こと means "this" - "this!!" or "what this line means!!"
+- [ ] S31-3: SC_S/313/93/22 - まるで親に抱かれた子のような… - starts with a lowercase "a" after a full stop - "A peaceful sleep, like a child held / in a parent's arms."
+- [ ] S31-3: SC_S/313/197/2 (and 199/2, 200/1, 201/1) - 輪郭 - "the outline" sounds clinical in a tender face-touching scene - "This is... the shape of your face. And here... / your ear."
+- [ ] S31-3: SC_S/313/217/17, 218/2 - 比良坂さ―――ん - "Hirasaka-sa—n!!" doesn't match "Katsuno-saaan!!" at 54/16 and 55/2 - "Hirasaka-saaan!!"
+- [ ] S31-3: SC_S/313/226/1 - そんな事あるわけねェだろ - "like that was ever gonna happen" leaves unclear what "that" refers to - "Dummy, like I'd ever kick it that easy."
+- [ ] S31-3: SC_S/313/242/12 - continues 242/11 "just a / little bit—" - the capital "It feels" breaks the sentence - "different, somehow, from the / strength I wanted before."
+- [ ] S31-3: SC_S/313/270/0 / 271/0 - さすがだな - "Well done" is the wrong register when the hero only said he isn't cold - "I see. As I would expect of you."
+- [ ] S31-3: SC_S/313/171/11 - わらわは楽しみに待っているぞ - "wait for it, and look forward to it" is padded - "I shall be looking forward to it."
+- [ ] S31-3: SC_S/313/301/5, 302/6 - the em dash has no space ("nothing—that"), unlike the "— " used everywhere else - "Revenge creates nothing— that is what".
+- [ ] S31-3: SC_S/313/335/3 - あの人が、いるのね - "That man is there..." is flat for Aoi's soft voice - "He is up there... / isn't he..."
+- [ ] S31-3: Katsuno's "hope" (21/1) comes back in Hirasaka's "everyone's 'hope'" (206/16).
+- [ ] S31-3: Katsuno's "isn't there a girl you oughta be looking for" (33/0) and Kyogo's "somebody else you'd rather have met up with" (231/0) mirror each other.
+- [ ] S31-3: Mifuyu's boundary-line gag is set up at 56/39, paid off when she crosses the line first (70/9) and turned into the line on the heart (83/1, 93/2).
+- [ ] S31-3: The Ogin cat joke keeps its misunderstanding beat (56/26 to 56/28).
+- [ ] S31-3: The "distant ages" lines match between Hirasaka (217/10) and Kozunu (292/3).
+- [ ] S31-3: Every route ends with the same search-party call, with the right name in each.
+- [ ] S32: SC_S/322/20/6 - 行きます - "Here I come" sounds like a game of hide-and-seek, and it's off-voice for gentle Aoi right after she says "We will fight" - "Here we go—!!"
+- [ ] S32: SC_S/324/0/12 - 自然に委ねられた《力》へと戻っていく - a flat, clumsy end to her poetic run of flowers, waves, wind and snow - "It's returning to a power entrusted / to nature, to all those things."
+- [ ] S32: SC_S/323/0/34, 0/36, SC_S/324/0/14, 0/15, 0/33 - 王の器 / 器 - in JP, Kozunu's 王の器 (fit to be king) and the later 器 (vessel) are the same word. EN splits it into "caliber" and "receptacle", so the echo is lost. Using "vessel" in all five rows would keep it ("whether you are a vessel fit for a king" / "never a vessel fit to hold" / "A vessel, is it..."). The direct 324/0/14 -> 0/33 callback already works.
+- [ ] S32: SC_S/322/0/1 - grammar: "It Is You Who Has Stood" - "It Is You Who Have Stood In Our / Way... {pn} {pm}."
+- [ ] S32: SC_S/321/40/5 - Kokujo-o's chant 竜攘虎搏 無幻泡影 is in sentence case; every other line of his is in Title Case - "Dragon And Tiger Clash; Dream, / Illusion, Bubble, Shadow—"
+- [ ] S32: SC_S/323/0/28 - この《陰之勾玉》の片割れ - "the other half of the Yin Magatama" can read as half of the Yin stone itself - "...bringing me this Yin Magatama's / other half..."
+- [ ] S32: SC_S/323/0/16 - 懐 - "in your breast" reads oddly - "Show me what you hide inside your / robes!!"
+- [ ] S32: Yagyu's silent rows (324/0/41, 10/0, 20/0, 23/0, 24/0, 27/0) use "........." (9 dots); everyone else uses "......" (6). Make them all 6.
+- [ ] S32: SC_S/324/10/3 - stiff - "Over ages far longer than / you have ever lived..."
+- [ ] S32: SC_S/321/25/1 - stiff - "but if you are like this already, / your body will not last."
+- [ ] S33-1: SC_S/331/110/0: はっぴー、にゅー、いやー (broken English written in hiragana). The clean "Happy, New, Year" makes the follow-up "ya didn't get what I just said?" (115-119) fall flat. Suggest `Ah, "Hap-pee, nyoo, yee-ah"!!`
+- [ ] S33-1: SC_S/331/81/5 and SC_S/331/109/5: 雄慶 says "Yeah, that's true enough." and "you mean those guys." These are a casual drift for his earnest, formal-ish voice. Suggest "Yes, that is true enough." and "Ah, you mean those two."
+- [ ] S33-1: SC_S/331/50/9: 藍ねえちゃん comes out as "Aoi big sis made me..." in the wrong order. Suggest "Big Sis Aoi made me..."
+- [ ] S33-1: SC_S/331/71/2 vs SC_S/331/75/2 to 78/2: both JP lines have も, but the EN differs ("you have an unfortunate nature." / "You too have an unfortunate nature."). "You too" is also unclear (too, like whom?). Pick one, e.g. "you have an unfortunate nature" for all.
+- [ ] S33-1: SC_S/331/355/1 and 357/1: 俺でよければ相談に乗る comes out as "If I'll do, I'll hear you out." which is awkward. Suggest "If you'd have my ear, I'll / hear you out."
+- [ ] S33-1: SC_S/331/296/1, 297/1, 301/1 to 304/0: 比良坂's silence rows use nine dots "........." while every other silence row uses six "......". Make them six.
+- [ ] S33-1: SC_S/331/283/1: 壬生 says "I'm truly glad." His other three versions say "I am truly glad." Make it "I am".
+- [ ] S33-1: SC_S/331/324 to 333: 泰山's heavy おで/dakuten dialect is mostly flattened to plain "real glad ya came". Could add a little rustic slur, e.g. "Me's real happy to see ya too!!" The style reference has no row for him yet.
+- [ ] S33-1: SC_S/331/172/0 and 181/2: the Cantonese "M goi" and "San nin hou" have no gloss, where the JP gives the meaning in ruby. Optional: "San nin hou—Happy New Year!! See ya!!" if it fits the budget.
+- [ ] S33-2: SC_S/332/204/0 - 私(・)に(・)これを: the dots stress "to *me*", meaning Mifuyu rather than Pisel - the stress is lost. Context still carries it, but the chapter already shows stress in caps ("YOU'RE", "THAT day") - "I see, so this is for ME..."
+- [ ] S33-2: SC_S/332/205/2 - 今(・)度(・)こ(・)そ(・): the stress sets up 205/7, the homeland Pisel couldn't protect - "That city, which THIS time we were / able to protect with our own【Pisel】 / hands..."
+- [ ] S33-2: SC_S/332/458/9 - 俺(・)た(・)ち(・)ではない: stress lost - "You people will be the ones to / change it. —Not US."
+- [ ] S33-2: SC_S/332/331/10-11 - 《桜》が舞振るって天下の大事件のあとじゃ: "after the cherry blossoms danced and the biggest incident in the land" doesn't parse - "after the "cherry blossoms" went wild— / the biggest incident in the land—"
+- [ ] S33-2: SC_S/332/26/1 - 私・・・、私は――――――: "I am——" reads as a different sentence from the parallel lines 22/4 and 24/3 - "I... I——"
+- [ ] S33-2: SC_S/332/329/17, 330/6 - ちょうどいいから: there is a capital letter after the comma that ends the row before (329/16, 330/5) - "so this works out nicely. I'll have / you mind the place while I'm gone, eh?" (same form as 314/6)
+- [ ] S33-2: SC_S/332/405-413/x - 桜の咲き始めたあの日―――、―――{pr35}、あなたが帰ってきた日: the split rows give "That day ...—/—{pr35}, was the day you came back", which reads a little ungrammatically. It holds up as broken speech, so leave it or polish it later.
+- [ ] S33-2: SC_S/332/390/3, 390/8-9 - the JP speaker tag is 真由, but these are Mana's lines (Kansai はよ帰れ). The EN correctly uses Mana's voice. This is a source-data quirk; no text change needed.
+- [ ] S33-3: SC_S/333/58/13 - い、いかんッ！！ (Yukei sees Misato coming as he tries to slip away) - "N-Not good!!" is flat and blunts the comic exit - "Uh-oh!!"
+- [ ] S33-3: SC_S/333/106/13 vs 75/9 - 見参 is the squad's shared catchphrase - Akakage's line says "has arrived!!" and Kurokage's says "at your service!!", so the gag doesn't repeat - pick one, e.g. "Kurokage of the Great Cosmos / Squad—has arrived!!"
+- [ ] S33-3: SC_S/333/473/3 - 儂は不器用じゃ。だが、不器用がゆえに迷わぬ (Ran'o about himself only) - EN switches from "I" to "we" because it copies 471/1 - "But because I am clumsy, I do not / waver."
+- [ ] S33-3: SC_S/333/450/1 - それは・・・、変える場所を... - the row before already ends "You mean...", so "You mean" appears twice in a row - "you've lost the place you'd go home / to?" (same as 449/1)
+- [ ] S33-3: SC_S/333/165/2 - 次(・)の(・)候(・)補(・) is marked with emphasis dots, a hint at the test-subject gag that pays off in 168/9 - the emphasis is lost - "the *next* candidate" in quotes or caps, if the font allows
+- [ ] S33-3: SC_S/333/492/1 - principal's self-introduction - the name lands at the end after two dashes and reads awkwardly - "I am Yuri Tokisuza, principal of / this school, Magami Academy."
+- [ ] S33-3: SC_S/333/429/1 - 柳生も鬼道衆も龍閃組も - "the Yagyu" makes him sound like a clan; everywhere else Yagyu is one man - "Now that Yagyu, the Kido Clan and / the Ryusengumi are all gone,"
+- [ ] S33-3: SC_S/333/473/3 and 39/7 - stray capitals after a comma ("To accomplish it" following "And—if I believe that,") - lowercase "to".
+- [ ] S33-3: SC_S/333/231/19, 232/2, 235/0 - "{pr19}—." has a period after the dash, unlike every other "{prNN}—" row - drop the period.
+- [ ] S33-3: SC_S/333/173/20 - "We Hakka, are rootless drifters" has a stray comma - "We Hakka are rootless drifters, / oppressed..." merged across 173/20-21, or "We Hakka—"
+- [ ] S33-3: SC_S/333/467/1 - "would you be so kind as to leave" is too courtly for gruff Ran'o - "Forgive me, but leave for today, / would you?"
+- [ ] S33-3: SC_S/333/416/1 - Homura's "ta" ("Sorry ta keep ya waitin'") is Taizan's rustic marker; Homura says "to" everywhere else - "Sorry to keep ya waitin'."
+- [ ] Y03: SC_Y/311/0/9 - いやはや、参ったよ (exasperated: "what a fix") - "Well, well" sounds amused, but Yukei is fed up here. - "Ugh, I'm at my wit's end."
+- [ ] Y03: SC_Y/311/5/0 - うむッ (a firm, decided grunt) - "Mm..." with the ellipsis sounds unsure, yet the next line is his decision. - "Right."
+- [ ] Y03: SC_Y/311/5/5 - ―――すまん (closing thanks/apology) - fine as it is. "—Thanks." would be plainer and closer to his clipped sign-off, since 5/3 already apologised.
+- [ ] Y03: **Continuity:**
+- [ ] Y03: The comic opening (the old man takes Yukei for a begging monk and starts chanting) leads straight into his complaint about his monk's garb.
+- [ ] Y03: All three branches return to the same decision (keep the garb, change his manner), so it holds whichever the player picks.
+- [ ] Y03: Misato's three time-of-day branches each fit her spring and cherry-blossom framing.
+- [ ] Y03: In Kyogo's tea-stalk scene, both branches land: the old man's rule then "Ya coulda said that sooner!!", or the stalk falling over then him ordering a new cup with one in it.
+- [ ] Y03: **Voice:**
+- [ ] Y03: Yukei uses "I" for 俺 and "this humble monk" isn't forced.
+- [ ] Y03: Misato stays soft, with "Hee hee" and caring questions.
+- [ ] Y03: Kyogo has his dropped g's, "Ya" and brash tone.
+- [ ] Y03: The shopkeeper says "fella", which matches his row.
+- [ ] Y03: **Jokes:**
+- [ ] Y03: "Alms in the form of a brawl" (喧嘩の布施) keeps the joke.
+- [ ] Y03: The "hair like Horaiji" callback works.
+- [ ] Y04: SC_Y/410/3/6 - 引退―――って事になるかねえ - the dash is in the wrong place ("that'd be— time"), so the pause comes before "time" when it should come before "retire" - "well now, I suppose it'd be time / for me to—retire."
+- [ ] Y04: SC_Y/410/3/5 - そうやってのけるようになったら - "if you could pull it off like that" says 3/4's "just like that" again and drags - "if you ever pulled that off,"
+- [ ] Y04: SC_Y/410/2/5 - 嬉しいねえ・・・ - "That makes me happy, you know..." is flat for her wry voice - "Well, isn't that nice..."
+- [ ] Y04: SC_Y/414/0/8 - そうだわ - "Oh, I know." sounds like she is answering something; she is changing the subject - "Oh, that reminds me. Have you ever / had a serious illness?"
+- [ ] Y04: SC_Y/416/2/1 - 女の子にもてないぞ - "girls won't like you" - "you'll never be a hit with girls, / y'know!"
+- [ ] Y05: SC_Y/512/1/1: JP says "Oops, I shouldn't talk like that, should I?" The EN "is that no way to talk?" reads oddly, and it should set up 2/0, "It just slipped out." Suggested EN: "—oops, shouldn't talk like that, / should I?"
+- [ ] Y05: SC_Y/516/4/8: Kosuzu's えへへ is "Hee hee", but "Hee hee" is Misato's うふふ device. Kosuzu should have her own giggle. Suggested EN: "Ehehe... Let's go—"
+- [ ] Y05: SC_Y/511/0/0: Yukei's よお comes out as "Hello there.", which is a bit stiff for an easy greeting. Suggested EN: "Riverbank【Yukei】 / Ah, there you are."
+- [ ] Y05: SC_Y/512/2/2: なんどすえ is a put-on Kyoto courtesan accent. "most refined, don't you know?" only half carries the affected-accent joke. It works, so this can wait for polish.
+- [ ] Y05: SC_Y/516: Kosuzu says ボク here, but her style-reference row lists アタシ. The EN is fine. The style-reference row should note that she uses both.
+- [ ] Y06: SC_Y/613/10/5 - お代としてなにかひとつ買っていってくださいね - "as payment" is flat. Suzuri is naming a price for her smile. - "you must buy something as my fee."
+- [ ] Y06: SC_Y/616/2/1 - 駄目駄目 - "No good, no good" sounds stiff for bright Kosuzu. - "Nope, nope, not with that / wobbly stance."
+- [ ] Y06: SC_Y/618/0/6 - 八丁堀の旦那 - "Hatchobori sir" is on-glossary but reads awkwardly. - "P-Piggies! Little boar piggies, / that's all, Mr. Hatchobori!"
+- [ ] Y07: SC_Y/716/2/2 - 食べるのかわいそうになっちゃうじゃないかッ (Kosuzu playfully blames the hero) - the line loses the "you made me feel this" blame, so the gag lands softer - "now you've made me feel too sorry / to eat it!"
+- [ ] Y07: SC_Y/712/2/2 - 忙しい時はいつでもあるからねえ (everyone gets busy) - "There's always a time when you're busy" reads stiffly and doesn't sound like Orin's easy, wry voice - "Everybody's got their busy days, / you know."
+- [ ] Y07: SC_Y/716/0/0 - よッ！！ - "Hiya!!" works, but "Yo!!" fits Kosuzu's quick tomboy greeting better (optional).
+- [ ] Y07: SC_Y/710/4/2, 710/4/4, 711/4/0, 714/1/1, 714/1/7, 714/3/2 - 3-line rows whose last word spills into a second box with the speaker tag repeated (e.g. "by【Kyogo】 / feel."). Not a voice issue, but a box broken on one word reads poorly. Check in-game, and trim where it shows.
+- [ ] Y08: SC_Y/813/9/2 - 散々店を眺めていた - Suzuri is at Kisaragi Antiques, a single shop, so "looking over the shops" is wrong - "He spent ages looking over the shop / for anything to help with his fireworks,"
+- [ ] Y08: SC_Y/811/3/1 - 綺麗なものを見て綺麗だと思える心 - the third line pushes "beautiful" alone into a new box, which breaks Yukei's line at its key word - "Still, a heart that sees beauty / and knows it as beautiful"
+- [ ] Y08: SC_Y/812/0/2, 813/1/4, 818/3/1 - these rows also run to three lines and spill one or two words into a second box ("own?!", "firework...", "workin' up a sweat,"). Shortening them is a job for the polish pass.
+- [ ] Y08: **Yukei:** earnest, uses 俺 and "I", no 拙僧 here.
+- [ ] Y08: **Jurota:** cocky, dropped g's.
+- [ ] Y08: **Takeru:** shy おいら, then gets excited about red.
+- [ ] Y08: **Suzuri:** cold and formal, no contractions.
+- [ ] Y08: **Misato:** soft, "Hee hee".
+- [ ] Y08: **Kosuzu:** bright.
+- [ ] Y08: **Kyogo:** "ya", "ain't", "damn".
+- [ ] Y08: **Kanon:** rustic.
+- [ ] Y09: SC_Y/910/11/2 - みっちりみてやる (I'll tutor you closely) - "a real thorough going-over" can read as a beating or a once-over, which blurs Tokisuza's teasing teacher line - "Just for you, I'll drill you / real thorough."
+- [ ] Y09: SC_Y/916/2/1 - こんなものですか (said after a perfect score; the next lines play the kunai down to console Kosuzu) - "Is this the best I can do..." sounds like self-criticism rather than modest calm - "I suppose this will do..."
+- [ ] Y09: SC_Y/910/5/0 - お腹で覚える (learn it in your gut / by heart) - "with our bellies" works, and the next line's "gobble ya up" lands, but "in our guts" would make the setup clearer - "So folks like me oughta learn it / in our guts, right?"
+- [ ] Y10: SC_Y/1011/0/4 - 気配に気づかなかった俺こそが未熟 - "the immature one is me" reads clunky for Yukei's earnest voice - "No, rather it is I who am still green, / for failing to sense your presence."
+- [ ] Y10: SC_Y/1011/1/3 - それらを打ち払うためにも、―――お前もそこに。 - the switch to telling the hero to sit is hard to follow - "To drive them off— here, you sit / there too."
+- [ ] Y10: SC_Y/1011/2/4 - すまん。悪いが… - "Forgive me. I'm sorry" apologises twice - "Forgive me, but leave me alone for / now."
+- [ ] Y10: SC_Y/1012/1/1 - 冗談―――ってヤツ - 冗談 is not a loanword, so the capital J and the loanword quotes look like a misapplied Jurota device - "But hey, call what I just said a / joke, okay?"
+- [ ] Y10: SC_Y/1018/1/6, 2/1, 2/6 - あっつい - "piping" keeps its g in Kanon's dropped-g voice - "pipin' hot".
+- [ ] Y10: SC_Y/1018/7/2 - そ、そうそう！！ - this is a flustered change of subject, but "Yes, that's right!!" answers nothing - "O-Oh, r-right!!"
+- [ ] Y10: SC_Y/1018/10/1-2 - どれくらいぶりだろう？ - the same question is asked in two rows in a row - 10/1 "I-I— it's been so long since someone / said such kind words to me." and 10/2 "How long has it been, I wonder?"
+- [ ] Y10: SC_Y/1016/1/4 - 赤い服のおじさん - the Santa gag comes through weakly - "Some old guy in red gave 'em to me / just now." (optional)
+- [ ] Y11: SC_Y/1110/8/6 - おや、真那も居たのかい - Baigetsu's ～かい/～さ register is relaxed, but with no contractions the line sounds stiff. - "Oh, Mana, you're here too? / Practicing, I see?"
+- [ ] Y11: SC_Y/1110/8/5 - 粗野ないい感じの凡兆 - The JP says crude but nice. "Delightfully rustic" softens the teasing about Mana's delivery. - "Mm, from out of nowhere, a crude yet / rather fine Nozawa Boncho—"
+- [ ] Y11: SC_Y/1110/2/5 - 手習い - "Practice lessons" says the same thing twice. - "Tokisuza-han caught me, so it's / lessons for just me again."
+- [ ] Y11: SC_Y/1113/4/2 - よろしくお願いします - This repeats "I would be grateful" from 2/5 word for word. - "so I expected it to take a while... / Thank you for your help."
+- [ ] Y11: SC_Y/1114/7/1 - 失礼します (leaving) - "Excuse me." sounds like an apology, not a goodbye. - "I'll be going now."
+- [ ] Y11: SC_Y/1114/12/4 - でッかい奴 (hairstyle) - A bare "do" is easy to misread. - "Like, some huge, towering 'do, you / know."
+- [ ] Y12: SC_Y/1224/0/2 - とっとと寺へ戻れ - the English loses the push of とっとと, so Inugami's dismissal sounds mild - "There is nothing I can do for you. / Get back to the temple. Now."
+- [ ] Y12: SC_Y/1224/3/0 - じゃあな - "So long." sounds too chirpy for Inugami's curt voice - "...Later."
+- [ ] Y12: SC_Y/1228/6/0 - あれえ！！ - "Oh my!!" sounds neutral and genteel, not rustic Kanon - "Well, I'll be!!"
+- [ ] Y12: SC_Y/1228/10/1 - へ、へえ - "Yes'm" makes 店の主人 a woman, which the JP doesn't say - "Y-Yessir. Comin'!" or "Y-Yeah! Comin'!"
+- [ ] Y12: SC_Y/1228/14/0 - そうか！！ - "Yeah!?" doesn't work as a reply to "I'm eating fine" - "That so!? Then that's a relief!"
+- [ ] Y12: SC_Y/1228/4/0 - 隠密みてェ - "secret agent" sounds modern for Edo - "Kinda like a spy on a secret job. / That's cool."
+- [ ] Y12: SC_Y/1227/2/0 - そうですよねっ - "That's right." is flat for Honoka's bright agreement - "Yes, you're right!"
+- [ ] Y13: SC_Y/1312/1/4 vs 2/1, 3/0 - ふふ - Orin's ふふ comes out as "Heh heh..." once, then as "Hee hee..." twice. Her wry, sultry voice suits "Heh heh" in every row (Tokisuza style).
+- [ ] Y13: SC_Y/1311/2/1-2 - 行を積まされた甲斐あってか、それほど堪えはしない - "Perhaps it's thanks to... but it doesn't bother me" is ungrammatical. Fix: 2/2 "that it doesn't bother me much / either."
+- [ ] Y13: SC_Y/1310/4/2 - それよりも - "Instead—" reads stiffly. Fix: "Never mind that—".
+- [ ] Y13: SC_Y/1310/0/7 - 良いところに来てくれたぜッ - "You came at a good time." is flat for Kyogo. Fix: "Ya showed up at just the right time. / I can't do nothin' about this alone."
+- [ ] Y13: SC_Y/1316/6/2 - 考え過ぎるのもつまらん事だ - the gag is that Mifuyu says something breezy she picked up from the hero, and "a dull thing to do" is still stiff. Fix: "Overthinking things is no fun / at all." (no contraction, keeps her register).
+- [ ] Y13: SC_Y/1315/12/0 - 好きでも嫌いでもない・・・ですか？ - "Neither like nor dislike... is it?" is awkward. Fix: "Neither like it nor dislike it...?"
+- [ ] Y13: SC_Y/1314/3/0 - そうですね - "You are right..." has no contraction, but Honoka says "You're right." at 1/0. Fix: "You're right...".
+- [ ] Y13: SC_Y/1318/3/3 vs 1/2 - えへへ - Kosuzu's えへへ is "Tee hee!" here and "Hee hee!" at 1/2. Pick one.
+- [ ] Y13: SC_Y/1314/0/3 - たくさんお話したんですよっ - "But I talked with the children from the row house so much!" is clumsy. Fix: "But I got to talk so much with / the row-house children!"
+- [ ] Y13: **Pisel setup:** Mifuyu says she wakes up tired, as though she'd been awake all along (3/3-3/4). That plants Pisel well, and no reveal comes early.
+- [ ] Y13: **Callbacks:** Katsuno's "nearly dropped it again" pays off when she drops the plate at 4/x. Kyogo's soba plan leads into the soba-shop scene, and Honoka's supper links to Kosuzu's suppertime line.
+- [ ] Y13: **Takeru's gag:** his blurted "It's not ninjutsu" still lands.
+- [ ] Y13: **Voices:** Aoi, Suzuri (no contractions), Mifuyu, Kanon's rustic speech and Mana's Kansai speech stay steady all chapter.
+- [ ] Y13: **Names:** they match the glossary.
+- [ ] Y27: SC_Y/2723/6/1, SC_Y/2723/11/1: では――― becomes "Good night—", but nothing in the scene says it is night. Suzuri is just closing the talk. Suggest "Excuse me—" or "Well then—".
+- [ ] Y27: SC_Y/2724/1/5: ささ becomes "There, there", which reads as soothing someone. Shido means "Come, come" or "Now then". Suggest "Now then, I'll fit it on for you / right now."
+- [ ] Y27: SC_Y/2724/1/4: "It's marvelous, I'd wager!" is a clumsy fit for すごいんですよ, since the tic is attached to a plain statement. Suggest "It's marvelous, you see! It holds / everything from medicine to smoke / bombs to small explosives!!" (this keeps the row's 【Shido】 marker).
+- [ ] Y27: SC_Y/2726/2/7: the JP apologises once (すまなかった。許してくれ。), but "Forgive me… Please excuse me." says sorry twice. Suggest "I am sorry for such a foolish / invitation. Forgive me."
+- [ ] Y27: SC_Y/2723/2/1: "the shelves are lined up in good order" says the shelves are in rows, not the goods on them. Suggest "When things sit in neat rows on the / shelves like this, it feels very / pleasant." (this keeps the 【Suzuri】 marker).
+- [ ] Y27: Mana and Montenmaru keep their Kansai voice.
+- [ ] Y27: Jurota is cocky and keeps "my road" in quotes.
+- [ ] Y27: Suzuri stays formal with no contractions, and her love of tidiness contrasts with Nagare's rant about the "four-legged brat". That pays off Mana wrecking the shop.
+- [ ] Y27: Mifuyu stays stiff.
+- [ ] Y27: Kyogo is rough, and his "training first…fifth" gag gets the same wording in all three branches.
+- [ ] Y27: Kanon is rustic, and Miya has her tsundere denial.
+- [ ] Y27: The repeated branch lines (Jurota's rooftops, Kudo's sword speech, Kanon's winter speech) match word for word.
+- [ ] Y27: All names and places match the glossary.
+- [ ] Y28: SC_Y/2820/4/0 - やっぱり！？ - "I knew it?!" reads oddly: she's confirming her guess, not questioning it - "I knew it!! I know all about it, / see."
+- [ ] Y28: SC_Y/2822/6/2 - 惜しむらくは―――これが - there's a stray space after the em dash ("is— it"). It also shows in 2822/11/0 "don't— want" and 2825/9/0 "Pura-pura-pura-pura— like". Check these against house style.
+- [ ] Y28: SC_Y/2823/4/0 - よく分かりましたね - "You saw it well." is stiff - "Well spotted."
+- [ ] Y28: SC_Y/2823/5/2 - 叩き付けられては - "him" has no antecedent - "True, if this were smashed over / someone, even a grown man would be【Suzuri】 / knocked flat, but..."
+- [ ] Y28: SC_Y/2823/11/1 - 一歩も退かないとは - "To not give a single step" is awkward - "Not yielding a single step, even / before a piece such as this."
+- [ ] Y28: SC_Y/2825/2/0 - そうだね - "that's right" is a flat way to agree that she'd like a spring stroll - "Heh heh heh, wouldn't it, though."
+- [ ] Y28: SC_Y/2825/4/0 - 一緒なら・・・？ - "If it's together...?" is clunky - "Together, you say...?"
+- [ ] Y28: SC_Y/2826/18/1 - あなたがたには縁のない感情 - "little meaning for people like you" sounds more dismissive than Pisel's gentle voice - "Yes, perhaps it is a feeling that / has little to do with you all."
+- [ ] Y28: SC_Y/2828/11/0 - さすがはあんさんや - "that's ya all over" is a slightly odd idiom here - "Oh, ya sure know your stuff, pal. / Pickin' a futon of all things!"
+- [ ] Y29: `SC_Y/2920/4/3` - 食い扶持にありつく前に (before I get to live off my new meal ticket) - "livelihood" is too formal and loses Inugami's gruff way of brushing off his concern. - `before I got a taste of this new / meal ticket.`
+- [ ] Y29: `SC_Y/2924/1/0` - そうだな・・・ (Baigetsu thinking it over) - "Yes, that is so..." is stiffer than his relaxed "I'm" and "I'll" lines around it. - `Hmm, let me see...`
+- [ ] Y29: `SC_Y/2926/10/0` - 三竦み (three-way deadlock, each beating one and losing to another) - "at a standoff" drops the three-way sense that follows from the spear/sword/fist debate. - `Hmm, sounds like the three of us are / in a three-way standoff, then.`
+- [ ] Y29: `SC_Y/2927/7/0` - やっぱりそうなのか (so even you don't know) - "So it's true after all" points at nothing; Ryu means "I figured even locals don't know." - `Figured as much...`
+- [ ] Y29: `SC_Y/2922/2/5` - いつまでも遊んでんじゃねえぞ (said in Yoshiwara, so the "play" is pleasure-quarter play) - the location's wink is mostly lost. - `Don't you go foolin' around here / forever either!`
+- [ ] Y29: The running "how many plates" joke works both times: Katsuno at `SC_Y/2928/21/2`, Mifuyu at `SC_Y/2928/28/3`.
+- [ ] Y29: The sunset/black-sky thread carries from Montenmaru (`SC_Y/2928/1`) to Kosuzu (`SC_Y/2928/15`).
+- [ ] Y29: Every character keeps a steady voice: Mifuyu's stiff stammer, Suzuri's formality, Kanon's and Takeru's dropped g's, Jurota's "Thank yooou!!", Ryu's Chinese words.
+- [ ] Y29: No reveal comes early. The "will we come back from Fuji" worry builds the same way across every side scene.
