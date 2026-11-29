@@ -224,7 +224,7 @@ clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy, 
 | 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
 | 公儀隠密 | shogunate secret agent | | what Tokisuza calls the Ryusengumi | |
 | 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
-| 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match | |
+| 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match; 14-letter item-name fields (ITEM_U, SIKI, OMIT_SK, HEN_DAT) use the D23 short form "Shiki Rasha" | |
 | 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
 | 呪禁 | Jugon | | Nakiri's art (SC_S/163); 呪禁道 -> the Jugon arts | |
 | 太極 | Supreme Ultimate | | 陰陽相交わり太極となる -> "Yin and yang unite to become the Supreme Ultimate" (golden-haired girl, SC_S/81) | |
