@@ -453,7 +453,7 @@
   {
    "id": "SC_S/114/0/74",
    "jp": "【火附盗賊改長官】{r}{l}市井{(}しせい{)}の者と一緒にするでない。{w}{c}",
-   "en": "【Arson and Theft Patrol Chief】{r}Do not lump him in with common folk.{w}{c}",
+   "en": "【Arson and Theft Patrol Chief】{r}Do not lump him in with common{r}folk.{w}{c}",
    "tl": "Do not lump him in with common folk."
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "SC_S/114/0/83",
    "jp": "{ef18x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}おいッ、何やってんだよッ！！{r}早く、長屋の連中を救けるぞッ！！{w}{c}",
-   "en": "{ef18x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Hey, what are you doin'!! Let's{r}hurry and save the row house folks!!{w}{c}",
+   "en": "{ef18x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Hey, what are you doin'!!{r}Let's hurry and save the row house{w}{c}【Kyogo】{r}folks!!{w}{c}",
    "tl": "Hey, what are you doin'!! / Let's hurry and save the row house folks!!"
   },
   {
@@ -749,7 +749,7 @@
   {
    "id": "SC_S/114/10/18",
    "jp": "【火附盗賊改長官】{r}{l}火盗改{(}かとうあらため{)}を続けたくば、{r}儂の命に逆らわぬ事だ。{w}{c}",
-   "en": "【Arson and Theft Patrol Chief】{r}If you wish to stay in the Arson and{r}Theft Patrol, do not defy my orders.{w}{c}",
+   "en": "【Arson and Theft Patrol Chief】{r}If you wish to stay in the Arson and{r}Theft{w}{c}【Arson and Theft Patrol Chief】{r}Patrol, do not defy my orders.{w}{c}",
    "tl": "If you wish to stay in the Arson and Theft / Patrol, do not defy my orders."
   },
   {
@@ -1645,7 +1645,7 @@
   {
    "id": "SC_S/114/21/71",
    "jp": "【御厨】{r}誰もが平和に、穏やかに暮らせる{r}町を創る事だと思っています。{w}{c}",
-   "en": "【Mikuriya】{r}I believe it is to build a town{r}where{w}{c}【Mikuriya】{r}everyone can live in peace and calm.{w}{c}",
+   "en": "【Mikuriya】{r}I believe it is to build a town{r}where{w}{c}【Mikuriya】{r}everyone can live in peace and{r}calm.{w}{c}",
    "tl": "I believe it is to build a town where / everyone can live in peace and calm."
   },
   {
@@ -1711,7 +1711,7 @@
   {
    "id": "SC_S/114/21/82",
    "jp": "【御厨】{r}我々は、何を理想とし、何を目指して{r}闘っていけば良いのでしょうか？{w}{c}",
-   "en": "【Mikuriya】{r}What ideal should we hold, and{r}toward what should we keep fighting?{w}{c}",
+   "en": "【Mikuriya】{r}What ideal should we hold, and{r}toward{w}{c}【Mikuriya】{r}what should we keep fighting?{w}{c}",
    "tl": "What ideal should we hold, and toward / what should we keep fighting?"
   },
   {
@@ -2311,7 +2311,7 @@
   {
    "id": "SC_S/114/40/1",
    "jp": "【支奴】{r}意志だけでは水を汲むどころか、{r}水面にさざ波すら立ちませんよ。{w}{c}",
-   "en": "【Shido】{r}Will alone can't draw water, let{r}alone raise a ripple on its surface.{w}{c}",
+   "en": "【Shido】{r}Will alone can't draw water, let{r}alone{w}{c}【Shido】{r}raise a ripple on its surface.{w}{c}",
    "tl": "Will alone can't draw water, let alone / raise a ripple on its surface."
   },
   {
@@ -2328,7 +2328,7 @@
   {
    "id": "SC_S/114/41/1",
    "jp": "【支奴】{r}意志だけでは水を汲むどころか、{r}水面にさざ波すら立ちませんよ。{w}{c}",
-   "en": "【Shido】{r}Will alone can't draw water, let{r}alone raise a ripple on its surface.{w}{c}",
+   "en": "【Shido】{r}Will alone can't draw water, let{r}alone{w}{c}【Shido】{r}raise a ripple on its surface.{w}{c}",
    "tl": "Will alone can't draw water, let alone / raise a ripple on its surface."
   },
   {
@@ -2465,7 +2465,7 @@
   {
    "id": "SC_S/114/42/21",
    "jp": "【火盗改同心】{r}それを{l}以{(}も{)}って、反幕の徒を育成せんと{r}{l}不穏{(}ふおん{)}なる集団を組織した罪、{l}明白{(}めいはく{)}。{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}and with them forming a dangerous{r}band to train anti-shogunate rebels.{w}{c}",
+   "en": "【Arson and Theft Patrol Constable】{r}and with them forming a dangerous{r}band{w}{c}【Arson and Theft Patrol Constable】{r}to train anti-shogunate rebels.{w}{c}",
    "tl": "and with them forming a dangerous band / to train anti-shogunate rebels."
   },
   {
@@ -3205,7 +3205,7 @@
   {
    "id": "SC_S/114/65/49",
    "jp": "【火附盗賊改長官】{r}控えいッ！！この御方は{r}京都守護職の松平　容保様なるぞッ！！{w}{c}",
-   "en": "【Arson and Theft Patrol Chief】{r}On your knees!! This is the{r}Protector{w}{c}【Arson and Theft Patrol Chief】{r}of Kyoto, Katamori Matsudaira-sama!!{w}{c}",
+   "en": "【Arson and Theft Patrol Chief】{r}On your knees!! This is the{r}Protector{w}{c}【Arson and Theft Patrol Chief】{r}of Kyoto, Katamori{r}Matsudaira-sama!!{w}{c}",
    "tl": "On your knees!! This is the Protector / of Kyoto, Katamori Matsudaira-sama!!"
   },
   {
@@ -3283,7 +3283,7 @@
   {
    "id": "SC_S/114/65/62",
    "jp": "【京都守護職・松平容保】{r}あの女を捕えれば、龍閃組の連中が{r}黙ってはいないと思ったのだがな。{w}{c}",
-   "en": "【Lord Katamori Matsudaira】{r}I thought that if we seized that{r}woman,{w}{c}【Lord Katamori Matsudaira】{r}the Ryusengumi would not keep quiet.{w}{c}",
+   "en": "【Lord Katamori Matsudaira】{r}I thought that if we seized that{r}woman,{w}{c}【Lord Katamori Matsudaira】{r}the Ryusengumi would not keep{r}quiet.{w}{c}",
    "tl": "I thought that if we seized that woman, / the Ryusengumi would not keep quiet."
   },
   {
@@ -3534,7 +3534,7 @@
   {
    "id": "SC_S/114/66/4",
    "jp": "【火附盗賊改長官】{r}はッ、申し訳御座いません。{w}{c}",
-   "en": "【Arson and Theft Patrol Chief】{r}Y-Yes, my lord. I am terribly sorry.{w}{c}",
+   "en": "【Arson and Theft Patrol Chief】{r}Y-Yes, my lord. I am terribly{r}sorry.{w}{c}",
    "tl": "Y-Yes, my lord. I am terribly sorry."
   },
   {

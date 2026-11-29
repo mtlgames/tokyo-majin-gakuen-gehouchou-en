@@ -37,7 +37,7 @@
   {
    "id": "SC_S/151/0/5",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5009}{r}これにより、日本の{l}二百余年{(}にひゃくよねん{)}の{r}長きに渡る{l}鎖国{(}さこく{)}に終止符が打たれ、{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5009}{r}With it came the end of Japan's long{r}seclusion, which had lasted over two{w}{c}hundred years,{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5009}{r}With it came the end of Japan's long{r}seclusion, which had lasted over{w}{c}two hundred years,{w}{c}",
    "tl": "With it came the end of Japan's long / seclusion, which had lasted over two hundred years,"
   },
   {
@@ -73,7 +73,7 @@
   {
    "id": "SC_S/151/0/11",
    "jp": "{r}諸外国と貿易して、国を発展させるべき{r}だという《{l}開国{(}かいこく{)}》派に分かれた。{w}{c}",
-   "en": "{r}into those who said Japan should{r}trade with foreign nations and grow:{w}{c}the{r}\"Open Country\" faction.{w}{c}",
+   "en": "{r}into those who said Japan should{r}trade with foreign nations and{w}{c}grow: the{r}\"Open Country\" faction.{w}{c}",
    "tl": "into those who said Japan should / trade with foreign nations and grow: the / \"Open Country\" faction."
   },
   {
@@ -1527,7 +1527,7 @@
   {
    "id": "SC_S/151/62/0",
    "jp": "【桔梗】{r}苦手だったらはっきりおいい。{r}ご飯はおいしく食べなくちゃね。{w}{c}",
-   "en": "【Kikyo】{r}If you don't like it, just say so.{r}Food ought to be enjoyed, after all.{w}{c}",
+   "en": "【Kikyo】{r}If you don't like it, just say so.{r}Food ought to be enjoyed, after{w}{c}【Kikyo】{r}all.{w}{c}",
    "tl": "If you don't like it, just say so. / Food ought to be enjoyed, after all."
   },
   {
@@ -1538,7 +1538,7 @@
   {
    "id": "SC_S/151/63/0",
    "jp": "【桔梗】{r}苦手だったらはっきりおいい。{r}ご飯はおいしく食べなくちゃね。{w}{c}",
-   "en": "【Kikyo】{r}If you don't like it, just say so.{r}Food ought to be enjoyed, after all.{w}{c}",
+   "en": "【Kikyo】{r}If you don't like it, just say so.{r}Food ought to be enjoyed, after{w}{c}【Kikyo】{r}all.{w}{c}",
    "tl": "If you don't like it, just say so. / Food ought to be enjoyed, after all."
   },
   {
@@ -1561,7 +1561,7 @@
   {
    "id": "SC_S/151/64/2",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}天戒様がね、{pr18}を{r}鬼道衆の仲間にするつもりなのさ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}Tenkai-sama, you see, means to make{r}{pr18} one of the Kido Clan.{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}Tenkai-sama, you see, means to make{r}{pr18} one of the Kido{w}{c}【Kikyo】{r}Clan.{w}{c}",
    "tl": "Tenkai-sama, you see, means to make / {pr18} one of the Kido Clan."
   },
   {
@@ -1585,7 +1585,7 @@
   {
    "id": "SC_S/151/64/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}九桐か・・・そういや、今頃、{r}何処で何してんだろうねえ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Kudo, huh... Come to think of it, I{r}wonder{w}{c}【Kikyo】{r}where he is and what he's up to now.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Kudo, huh... Come to think of it, I{r}wonder{w}{c}【Kikyo】{r}where he is and what he's up to{r}now.{w}{c}",
    "tl": "Kudo, huh... Come to think of it, I wonder / where he is and what he's up to now."
   },
   {
@@ -2178,7 +2178,7 @@
   {
    "id": "SC_S/151/89/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}鬼岩窟を除く他の三つに関しては、{r}その名に聞き覚えがあるやもしれん。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Apart from Oni Cave, you may have{r}heard{w}{c}【Kozunu】{r}the names of the other three before.{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Apart from Oni Cave, you may have{r}heard{w}{c}【Kozunu】{r}the names of the other three{r}before.{w}{c}",
    "tl": "Apart from Oni Cave, you may have heard / the names of the other three before."
   },
   {
@@ -2232,7 +2232,7 @@
   {
    "id": "SC_S/151/89/12",
    "jp": "【九角】{r}つまり、《{l}言霊{(}ことだま{)}》という{l}呪{(}しゅ{)}によって、{r}この地に結界を張っているのだ。{w}{c}",
-   "en": "【Kozunu】{r}In other words, a barrier is laid on{r}this{w}{c}【Kozunu】{r}land by the spell called \"kotodama\".{w}{c}",
+   "en": "【Kozunu】{r}In other words, a barrier is laid on{r}this{w}{c}【Kozunu】{r}land by the spell called{r}\"kotodama\".{w}{c}",
    "tl": "In other words, a barrier is laid on this / land by the spell called \"kotodama\"."
   },
   {
@@ -2651,7 +2651,7 @@
   {
    "id": "SC_S/151/103/7",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}俺は、村を案内するだけだからな。{r}別にお前を紹介するつもりはないぞ。{w}{c}",
-   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}I'm just showin' you the village. I{r}ain't gonna introduce ya to anybody.{w}{c}",
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}I'm just showin' you the village.{r}I ain't gonna introduce ya to{w}{c}【Kazamatsuri】{r}anybody.{w}{c}",
    "tl": "I'm just showin' you the village. / I ain't gonna introduce ya to anybody."
   },
   {
@@ -3153,7 +3153,7 @@
   {
    "id": "SC_S/151/136/1",
    "jp": "【風祭】{r}そこで、幕府の連中を斃すための{r}いろんな武器を創ってんだぜ。{w}{c}",
-   "en": "【Kazamatsuri】{r}He makes all kinds of weapons there{r}for takin' down the shogunate's men.{w}{c}",
+   "en": "【Kazamatsuri】{r}He makes all kinds of weapons there{r}for takin' down the shogunate's{w}{c}【Kazamatsuri】{r}men.{w}{c}",
    "tl": "He makes all kinds of weapons there / for takin' down the shogunate's men."
   },
   {
@@ -3281,7 +3281,7 @@
   {
    "id": "SC_S/151/146/5",
    "jp": "【嵐王】{r}{pr31}よ。お主も気が向いたら{r}儂の工房に来てみるがいい。{w}{c}",
-   "en": "【Ran'o】{r}{pr31}. Should the mood take{r}you, come visit my workshop as well.{w}{c}",
+   "en": "【Ran'o】{r}{pr31}. Should the mood take{r}you,{w}{c}【Ran'o】{r}come visit my workshop as well.{w}{c}",
    "tl": "{pr31}. Should the mood take you, / come visit my workshop as well."
   },
   {
@@ -3342,7 +3342,7 @@
   {
    "id": "SC_S/151/151/0",
    "jp": "【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -3365,7 +3365,7 @@
   {
    "id": "SC_S/151/152/0",
    "jp": "【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -3388,7 +3388,7 @@
   {
    "id": "SC_S/151/153/0",
    "jp": "【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -4872,7 +4872,7 @@
   {
    "id": "SC_S/151/231/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}それは・・・どういう意味だい？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}And... what's that supposed to mean?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}And... what's that supposed to{r}mean?{w}{c}",
    "tl": "And... what's that supposed to mean?"
   },
   {
@@ -5261,7 +5261,7 @@
   {
    "id": "SC_S/151/252/1",
    "jp": "【黒服の男】{r}良いのですよ、桔梗さん。{r}名など知らなくても話はできます。{w}{c}",
-   "en": "【Man in Black】{r}It is all right, Kikyo-san.{r}One can talk without knowing a name.{w}{c}",
+   "en": "【Man in Black】{r}It is all right, Kikyo-san. One can{r}talk without knowing a name.{w}{c}",
    "tl": "It is all right, Kikyo-san. / One can talk without knowing a name."
   },
   {
@@ -6020,7 +6020,7 @@
   {
    "id": "SC_S/151/285/11",
    "jp": "【桔梗】{r}いいんだ、実験の邪魔に{r}なっちゃいけない。後でにするよ。{w}{c}",
-   "en": "【Kikyo】{r}It's fine, I mustn't get in the way{r}of his experiment. I'll do it later.{w}{c}",
+   "en": "【Kikyo】{r}It's fine, I mustn't get in the way{r}of his experiment. I'll do it{w}{c}【Kikyo】{r}later.{w}{c}",
    "tl": "It's fine, I mustn't get in the way / of his experiment. I'll do it later."
   },
   {
@@ -6257,7 +6257,7 @@
   {
    "id": "SC_S/151/306/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}難しく考える事は何もないさ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}There's nothing to think hard about.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}There's nothing to think hard{r}about.{w}{c}",
    "tl": "There's nothing to think hard about."
   },
   {
@@ -6280,7 +6280,7 @@
   {
    "id": "SC_S/151/307/1",
    "jp": "【桔梗】{r}この村で切支丹の教えを{r}毎日説いてるのさ。{w}{c}",
-   "en": "【Kikyo】{r}He preaches the Christian{r}teachings in this village every day.{w}{c}",
+   "en": "【Kikyo】{r}He preaches the Christian teachings{r}in this village every day.{w}{c}",
    "tl": "He preaches the Christian / teachings in this village every day."
   },
   {
@@ -6483,7 +6483,7 @@
   {
    "id": "SC_S/151/315/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}考え込む事じゃないと思うよ。{r}ま、人それぞれの見方ってもんさ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Nothing to brood over, I'd say.{r}Well, everyone sees things their own{w}{c}【Kikyo】{r}way.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Nothing to brood over, I'd say.{r}Well, everyone sees things their{w}{c}【Kikyo】{r}own way.{w}{c}",
    "tl": "Nothing to brood over, I'd say. / Well, everyone sees things their own way."
   },
   {
@@ -6494,7 +6494,7 @@
   {
    "id": "SC_S/151/316/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}考え込む事じゃないと思うよ。{r}ま、人それぞれの見方ってもんさ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Nothing to brood over, I'd say.{r}Well, everyone sees things their own{w}{c}【Kikyo】{r}way.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Nothing to brood over, I'd say.{r}Well, everyone sees things their{w}{c}【Kikyo】{r}own way.{w}{c}",
    "tl": "Nothing to brood over, I'd say. / Well, everyone sees things their own way."
   },
   {
@@ -6988,7 +6988,7 @@
   {
    "id": "SC_S/151/345/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -7011,7 +7011,7 @@
   {
    "id": "SC_S/151/346/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -7034,7 +7034,7 @@
   {
    "id": "SC_S/151/347/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}儂の世話にはならんというのか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of me?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}You say you will need nothing of{r}me?{w}{c}",
    "tl": "You say you will need nothing of me?"
   },
   {
@@ -7139,7 +7139,7 @@
   {
    "id": "SC_S/151/350/8",
    "jp": "【風祭】{r}{l}鰻{(}うなぎ{)}に梅干、{l}天麩羅{(}てんぷら{)}に{l}西瓜{(}すいか{)}、{r}この俺に説教ってとこだッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Eel and pickled plum, tempura and{r}watermelon—me and sermons don't mix!{w}{c}",
+   "en": "【Kazamatsuri】{r}Eel and pickled plum, tempura and{r}watermelon—me and sermons don't{w}{c}【Kazamatsuri】{r}mix!{w}{c}",
    "tl": "Eel and pickled plum, tempura and / watermelon—me and sermons don't mix!"
   },
   {
@@ -7761,7 +7761,7 @@
   {
    "id": "SC_S/151/365/2",
    "jp": "【風祭】{r}同情の前に、{l}拳骨{(}ゲンコ{)}くれて―――{w}{c}",
-   "en": "【Kazamatsuri】{r}Before any pity, ya give 'em a fist—{w}{c}",
+   "en": "【Kazamatsuri】{r}Before any pity, ya give 'em a{r}fist—{w}{c}",
    "tl": "Before any pity, ya give 'em a fist—"
   },
   {
@@ -7840,7 +7840,7 @@
   {
    "id": "SC_S/151/370/1",
    "jp": "【風祭】{r}同情の前に、{l}拳骨{(}ゲンコ{)}くれて―――{w}{c}",
-   "en": "【Kazamatsuri】{r}Before any pity, ya give 'em a fist—{w}{c}",
+   "en": "【Kazamatsuri】{r}Before any pity, ya give 'em a{r}fist—{w}{c}",
    "tl": "Before any pity, ya give 'em a fist—"
   },
   {
@@ -8148,7 +8148,7 @@
   {
    "id": "SC_S/151/375/16",
    "jp": "{mi3}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}鬼の難を避けたいんだけど、{r}お稲荷様を拝めば効果はあるかい？{w}{c}",
-   "en": "{mi3}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}I want to ward off oni trouble.{r}Would praying to the Inari god help?{w}{c}",
+   "en": "{mi3}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}I want to ward off oni trouble.{r}Would praying to the Inari god{w}{c}【Kikyo】{r}help?{w}{c}",
    "tl": "I want to ward off oni trouble. / Would praying to the Inari god help?"
   },
   {
@@ -8420,7 +8420,7 @@
   {
    "id": "SC_S/151/385/14",
    "jp": "【神主】{r}そうじゃ、家内安全・商売繁昌も兼ねた{r}このお護りはいかがな―――{w}{c}",
-   "en": "【Shrine Priest】{r}Why, how about this charm, also good{r}for{w}{c}【Shrine Priest】{r}a safe household and thriving trade—{w}{c}",
+   "en": "【Shrine Priest】{r}Why, how about this charm, also good{r}for{w}{c}【Shrine Priest】{r}a safe household and thriving{r}trade—{w}{c}",
    "tl": "Why, how about this charm, also good for / a safe household and thriving trade—"
   },
   {
@@ -8432,7 +8432,7 @@
   {
    "id": "SC_S/151/385/16",
    "jp": "【桔梗】{r}確かに{l}宇迦之御霊神{(}うかのみたまのかみ{)}は{r}庶民の味方だけど―――、{w}{c}",
-   "en": "【Kikyo】{r}Sure, Uka-no-Mitama{r}is a friend to the common folk, but—{w}{c}",
+   "en": "【Kikyo】{r}Sure, Uka-no-Mitama is a friend to{r}the common folk, but—{w}{c}",
    "tl": "Sure, Uka-no-Mitama / is a friend to the common folk, but—"
   },
   {
@@ -8508,7 +8508,7 @@
   {
    "id": "SC_S/151/387/1",
    "jp": "【桔梗】{r}嫌にならないように根気良く―――、{r}何事も、やり方さ。{w}{c}",
-   "en": "【Kikyo】{r}Patient enough not to get sick of{r}it— it's all in how you go about it.{w}{c}",
+   "en": "【Kikyo】{r}Patient enough not to get sick of{r}it—{w}{c}【Kikyo】{r}it's all in how you go about it.{w}{c}",
    "tl": "Patient enough not to get sick of it— / it's all in how you go about it."
   },
   {
@@ -8525,7 +8525,7 @@
   {
    "id": "SC_S/151/388/1",
    "jp": "【桔梗】{r}嫌にならないように根気良く―――、{r}何事も、やり方さ。{w}{c}",
-   "en": "【Kikyo】{r}Patient enough not to get sick of{r}it— it's all in how you go about it.{w}{c}",
+   "en": "【Kikyo】{r}Patient enough not to get sick of{r}it—{w}{c}【Kikyo】{r}it's all in how you go about it.{w}{c}",
    "tl": "Patient enough not to get sick of it— / it's all in how you go about it."
   },
   {
@@ -8704,7 +8704,7 @@
   {
    "id": "SC_S/151/395/12",
    "jp": "【桔梗】{r}どうやら{l}内藤新宿{(}こ　　　こ{)}でも《鬼》は{r}引っ張りだこみたいだって事くらいさ。{w}{c}",
-   "en": "【Kikyo】{r}Seems \"oni\" are in high demand in{r}Naito-Shinjuku too, that's about it.{w}{c}",
+   "en": "【Kikyo】{r}Seems \"oni\" are in high demand{r}in Naito-Shinjuku too, that's about{w}{c}【Kikyo】{r}it.{w}{c}",
    "tl": "Seems \"oni\" are in high demand / in Naito-Shinjuku too, that's about it."
   },
   {
@@ -8840,7 +8840,7 @@
   {
    "id": "SC_S/151/397/6",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03202}【切れ長の目の女】{r}本日の《{l}綺傳讀賣{(}きでんよみうり{)}》、{r}これにて{l}完売御礼{(}かんばいおんれい{)}にござい！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03202}【Almond-Eyed Woman】{r}Today's \"Tales of Wonder\"{r}are all sold out, thank you kindly!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03202}【Almond-Eyed Woman】{r}Today's \"Tales of Wonder\" are all{r}sold out, thank you kindly!!{w}{c}",
    "tl": "Today's \"Tales of Wonder\" / are all sold out, thank you kindly!!"
   },
   {
@@ -9584,7 +9584,7 @@
   {
    "id": "SC_S/151/421/25",
    "jp": "【人相の悪い武士・弐】{r}神隠しは―――、あくまで{r}鬼の仕業であってもらわねばならん。{w}{c}",
-   "en": "【Mean-Looking Samurai 2】{r}The spiriting away—must,{r}to the very end, be the work of oni.{w}{c}",
+   "en": "【Mean-Looking Samurai 2】{r}The spiriting away—must, to the very{r}end, be the work of oni.{w}{c}",
    "tl": "The spiriting away—must, / to the very end, be the work of oni."
   },
   {
@@ -9838,7 +9838,7 @@
   {
    "id": "SC_S/151/431/14",
    "jp": "【風祭】{r}あんたたち、随分と面白そうな{r}話をしてたじゃねェか。{w}{c}",
-   "en": "【Kazamatsuri】{r}You guys were talkin' about{r}somethin' real interesting just now.{w}{c}",
+   "en": "【Kazamatsuri】{r}You guys were talkin' about{r}somethin'{w}{c}【Kazamatsuri】{r}real interesting just now.{w}{c}",
    "tl": "You guys were talkin' about somethin' / real interesting just now."
   },
   {

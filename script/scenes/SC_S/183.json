@@ -50,7 +50,7 @@
   {
    "id": "SC_S/183/0/7",
    "jp": "【風祭】{r}くそッ、どこまでも{r}胸糞悪い奴らだぜッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Damn it, they're rotten to the core.{w}{c}",
+   "en": "【Kazamatsuri】{r}Damn it, they're rotten to the{r}core.{w}{c}",
    "tl": "Damn it, they're rotten to the core."
   },
   {
@@ -441,7 +441,7 @@
   {
    "id": "SC_S/183/11/5",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi0}{mu25}{ef01x+000y+000w+000h+000s3bi3}{bg4210}【鍛冶屋】{r}もとはといえば、すべて私の{r}弱さが招いた事・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi0}{mu25}{ef01x+000y+000w+000h+000s3bi3}{bg4210}【Blacksmith】{r}When it comes down to it, it was my{r}weakness that brought all this on...{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w20}{mi0}{mu25}{ef01x+000y+000w+000h+000s3bi3}{bg4210}【Blacksmith】{r}When it comes down to it, it was my{r}weakness that brought all this{w}{c}【Blacksmith】{r}on...{w}{c}",
    "tl": "When it comes down to it, it was my weakness that brought all this on..."
   },
   {
@@ -507,7 +507,7 @@
   {
    "id": "SC_S/183/11/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}幕府の全部が悪じゃない・・・？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Not all of the shogunate is evil...?{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Not all of the shogunate is{r}evil...?{w}{c}",
    "tl": "Not all of the shogunate is evil...?"
   },
   {
@@ -580,7 +580,7 @@
   {
    "id": "SC_S/183/16/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}俺に怒ったってしょうがねェだろッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Gettin' mad at me ain't gonna help!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Gettin' mad at me ain't gonna{r}help!!{w}{c}",
    "tl": "Gettin' mad at me ain't gonna help!!"
   },
   {
@@ -1215,7 +1215,7 @@
   {
    "id": "SC_S/183/35/7",
    "jp": "【奈涸】{r}今の徳川がいかに護る意味も{r}仕える価値もない張子の虎であるかを。{w}{c}",
-   "en": "【Nagare】{r}How the Tokugawa of today are a{r}paper tiger, not worth protecting or{w}{c}【Nagare】{r}serving.{w}{c}",
+   "en": "【Nagare】{r}How the Tokugawa of today are a{r}paper tiger, not worth protecting{w}{c}【Nagare】{r}or serving.{w}{c}",
    "tl": "How the Tokugawa of today are a paper tiger, not worth protecting or serving."
   },
   {
@@ -1263,7 +1263,7 @@
   {
    "id": "SC_S/183/35/15",
    "jp": "【里長】{r}幕府よりも、事を急かす様、{r}何度も使いが参っておる。{w}{c}",
-   "en": "【Village Elder】{r}The shogunate has sent messengers{r}time and again, pressing us to hurry{w}{c}【Village Elder】{r}matters.{w}{c}",
+   "en": "【Village Elder】{r}The shogunate has sent messengers{r}time and again, pressing us to{w}{c}【Village Elder】{r}hurry matters.{w}{c}",
    "tl": "The shogunate has sent messengers time and again, pressing us to hurry matters."
   },
   {
@@ -1581,7 +1581,7 @@
   {
    "id": "SC_S/183/35/68",
    "jp": "【桔梗】{r}公儀隠密飛水流っていったら、{r}{l}玄武{(}げんぶ{)}を守護と仰ぐ一族だろう？{w}{c}",
-   "en": "【Kikyo】{r}The Hisui School of shogunate secret{r}agents—that's the clan that looks to{w}{c}【Kikyo】{r}the Black Tortoise as its guardian,{r}isn't it?{w}{c}",
+   "en": "【Kikyo】{r}The Hisui School of shogunate secret{r}agents—that's the clan that looks{w}{c}【Kikyo】{r}to the Black Tortoise as its{r}guardian, isn't it?{w}{c}",
    "tl": "The Hisui School of shogunate secret agents—that's the clan that looks to the Black Tortoise as its guardian, isn't it?"
   },
   {
@@ -1635,7 +1635,7 @@
   {
    "id": "SC_S/183/35/77",
    "jp": "【桔梗】{r}どんな理由があろうと、親兄弟が引き{r}裂かれる事などあっちゃいけないんだ。{w}{c}",
-   "en": "【Kikyo】{r}whatever the reason, parents and{r}siblings should never be torn apart.{w}{c}",
+   "en": "【Kikyo】{r}whatever the reason, parents and{r}siblings should never be torn{w}{c}【Kikyo】{r}apart.{w}{c}",
    "tl": "whatever the reason, parents and siblings should never be torn apart."
   },
   {

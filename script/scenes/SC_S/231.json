@@ -252,7 +252,7 @@
   {
    "id": "SC_S/231/2/39",
    "jp": "【嵐王】{r}ははッ、では早速―――。{w}{c}",
-   "en": "【Ran'o】{r}Yes, young lord! Then without delay—{w}{c}",
+   "en": "【Ran'o】{r}Yes, young lord! Then without{r}delay—{w}{c}",
    "tl": "Yes, young lord! Then without delay—"
   },
   {
@@ -380,7 +380,7 @@
   {
    "id": "SC_S/231/6/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}・・・そうだ、{pr18}は{r}初めて会うんだったね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}...That's right, {pr18},{r}this is your first time meeting him.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}...That's right, {pr18},{r}this is your first time meeting{w}{c}【Kikyo】{r}him.{w}{c}",
    "tl": "...That's right, {pr18}, this is your first time meeting him."
   },
   {
@@ -876,7 +876,7 @@
   {
    "id": "SC_S/231/27/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}おお、すまぬな。{r}どれ、見せてみろ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Ah, forgive me. Come, let me see it.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Ah, forgive me. Come, let me see{r}it.{w}{c}",
    "tl": "Ah, forgive me. Come, let me see it."
   },
   {
@@ -888,7 +888,7 @@
   {
    "id": "SC_S/231/27/4",
    "jp": "{sbi0}{bk3}{w20}{sbo0}{bk3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}接合部が随分と固くなっておるな。{r}撃ちすぎだ、これは。{w}{c}",
-   "en": "{sbi0}{bk3}{w20}{sbo0}{bk3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}The joints have stiffened up quite a{r}lot. You have fired it far too much.{w}{c}",
+   "en": "{sbi0}{bk3}{w20}{sbo0}{bk3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}The joints have stiffened up quite a{r}lot. You have fired it far too{w}{c}【Ran'o】{r}much.{w}{c}",
    "tl": "The joints have stiffened up quite a lot. You have fired it far too much."
   },
   {
@@ -1296,7 +1296,7 @@
   {
    "id": "SC_S/231/39/16",
    "jp": "【嵐王】{r}志がどうあろうとも、{r}やつらのその実力は侮りがたく、{w}{c}",
-   "en": "【Ran'o】{r}Whatever their ideals may be, their{r}strength is not to be taken lightly,{w}{c}",
+   "en": "【Ran'o】{r}Whatever their ideals may be, their{r}strength is not to be taken{w}{c}【Ran'o】{r}lightly,{w}{c}",
    "tl": "Whatever their ideals may be, their strength is not to be taken lightly,"
   },
   {
@@ -1332,7 +1332,7 @@
   {
    "id": "SC_S/231/39/22",
    "jp": "【嵐王】{r}こうして日の目を見ようとしておる事、{r}悪い気はしまい？{w}{c}",
-   "en": "【Ran'o】{r}but you cannot feel ill about it now{r}that it is about to see the light of{w}{c}【Ran'o】{r}day?{w}{c}",
+   "en": "【Ran'o】{r}but you cannot feel ill about it now{r}that it is about to see the light{w}{c}【Ran'o】{r}of day?{w}{c}",
    "tl": "but you cannot feel ill about it now that it is about to see the light of day?"
   },
   {
@@ -1464,7 +1464,7 @@
   {
    "id": "SC_S/231/45/2",
    "jp": "【嵐王】{r}これを卑怯と{r}考えておるのだろう？{w}{c}",
-   "en": "【Ran'o】{r}You think this cowardly, do you not?{w}{c}",
+   "en": "【Ran'o】{r}You think this cowardly, do you{r}not?{w}{c}",
    "tl": "You think this cowardly, do you not?"
   },
   {
@@ -1511,13 +1511,13 @@
   {
    "id": "SC_S/231/46/2",
    "jp": "【嵐王】{r}これを卑怯と{r}考えているのだろう？{w}{c}",
-   "en": "【Ran'o】{r}You think this cowardly, do you not?{w}{c}",
+   "en": "【Ran'o】{r}You think this cowardly, do you{r}not?{w}{c}",
    "tl": "You think this cowardly, do you not?"
   },
   {
    "id": "SC_S/231/46/3",
    "jp": "【嵐王】{r}そしてその卑怯を行う儂を{r}仲間として{l}蔑{(}さげす{)}む―――と。{w}{c}",
-   "en": "【Ran'o】{r}And you scorn this old man, comrade{r}though he is, for doing the cowardly{w}{c}【Ran'o】{r}deed— is that it?{w}{c}",
+   "en": "【Ran'o】{r}And you scorn this old man, comrade{r}though he is, for doing the{w}{c}【Ran'o】{r}cowardly deed— is that it?{w}{c}",
    "tl": "And you scorn this old man, comrade though he is, for doing the cowardly deed— is that it?"
   },
   {
@@ -1558,7 +1558,7 @@
   {
    "id": "SC_S/231/47/2",
    "jp": "【嵐王】{r}これを卑怯と{r}考えているのだろう？{w}{c}",
-   "en": "【Ran'o】{r}You think this cowardly, do you not?{w}{c}",
+   "en": "【Ran'o】{r}You think this cowardly, do you{r}not?{w}{c}",
    "tl": "You think this cowardly, do you not?"
   },
   {
@@ -1676,7 +1676,7 @@
   {
    "id": "SC_S/231/49/13",
    "jp": "【嵐王】{r}儂はこの男と接触し、話をつけ、{r}長き時をかけて、{l}噂{(}たね{)}を{l}蒔{(}ま{)}いた。{w}{c}",
-   "en": "【Ran'o】{r}This old man made contact with him,{r}came to terms, and spent a long time{w}{c}【Ran'o】{r}spreading rumors.{w}{c}",
+   "en": "【Ran'o】{r}This old man made contact with him,{r}came to terms, and spent a long{w}{c}【Ran'o】{r}time spreading rumors.{w}{c}",
    "tl": "This old man made contact with him, came to terms, and spent a long time spreading rumors."
   },
   {
@@ -1838,7 +1838,7 @@
   {
    "id": "SC_S/231/50/9",
    "jp": "【火邑】{r}なあ、お前はどうだ、{r}{pr28}？{w}{c}",
-   "en": "【Homura】{r}Hey, what about you, {pr28}?{w}{c}",
+   "en": "【Homura】{r}Hey, what about you,{r}{pr28}?{w}{c}",
    "tl": "Hey, what about you, {pr28}?"
   },
   {
@@ -1964,7 +1964,7 @@
   {
    "id": "SC_S/231/56/0",
    "jp": "【火邑】{r}ん―――？{r}こいつは見当違いだったか？{w}{c}",
-   "en": "【Homura】{r}Hm—? Was I off the mark on this one?{w}{c}",
+   "en": "【Homura】{r}Hm—? Was I off the mark on this{r}one?{w}{c}",
    "tl": "Hm—? Was I off the mark on this one?"
   },
   {
@@ -1992,7 +1992,7 @@
   {
    "id": "SC_S/231/58/0",
    "jp": "【火邑】{r}ん―――？{r}こいつは見当違いだったか？{w}{c}",
-   "en": "【Homura】{r}Hm—? Was I off the mark on this one?{w}{c}",
+   "en": "【Homura】{r}Hm—? Was I off the mark on this{r}one?{w}{c}",
    "tl": "Hm—? Was I off the mark on this one?"
   },
   {
@@ -2193,7 +2193,7 @@
   {
    "id": "SC_S/231/61/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch04200}【異装の男】{r}待って、待って、{r}怪しいもんじゃないよ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch04200}【Oddly Dressed Man】{r}Wait, wait, I'm not suspicious man!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch04200}【Oddly Dressed Man】{r}Wait, wait, I'm not suspicious{r}man!!{w}{c}",
    "tl": "Wait, wait, I'm not suspicious man!!"
   },
   {
@@ -2785,7 +2785,7 @@
   {
    "id": "SC_S/231/81/18",
    "jp": "【ほのか】{r}お屋敷に亜米利加の方をお招きするのは{r}初めてではないのです。{w}{c}",
-   "en": "【Honoka】{r}this is not the first time we have{r}welcomed an American to the mansion.{w}{c}",
+   "en": "【Honoka】{r}this is not the first time we have{r}welcomed an American to the{w}{c}【Honoka】{r}mansion.{w}{c}",
    "tl": "this is not the first time we have welcomed an American to the mansion."
   },
   {
@@ -2797,7 +2797,7 @@
   {
    "id": "SC_S/231/81/20",
    "jp": "【ほのか】{r}その方は今も事情があって{r}お屋敷で療養されているのですが、{w}{c}",
-   "en": "【Honoka】{r}For certain reasons, that person is{r}still recovering at the mansion even{w}{c}【Honoka】{r}now,{w}{c}",
+   "en": "【Honoka】{r}For certain reasons, that person is{r}still recovering at the mansion{w}{c}【Honoka】{r}even now,{w}{c}",
    "tl": "For certain reasons, that person is still recovering at the mansion even now,"
   },
   {
@@ -2839,7 +2839,7 @@
   {
    "id": "SC_S/231/81/27",
    "jp": "【火邑】{r}あんまり時世にそぐわねェ話なんで、{r}驚いたは驚いたけどよ。{w}{c}",
-   "en": "【Homura】{r}It's a story that don't fit the{r}times much, so I was surprised, I'll{w}{c}【Homura】{r}give ya that.{w}{c}",
+   "en": "【Homura】{r}It's a story that don't fit the{r}times much, so I was surprised,{w}{c}【Homura】{r}I'll give ya that.{w}{c}",
    "tl": "It's a story that don't fit the times much, so I was surprised, I'll give ya that."
   },
   {
@@ -2911,7 +2911,7 @@
   {
    "id": "SC_S/231/82/7",
    "jp": "【異装の男】{r}ン、あ、あァ、ｓｏｒｒｙ．{r}Ｉ’ｍ　ｖｅｒｙ　ｔｉｒｅｄ・・・．{w}{c}",
-   "en": "【Oddly Dressed Man】{r}Hn, ah, ah, sorry. I'm very tired...{w}{c}",
+   "en": "【Oddly Dressed Man】{r}Hn, ah, ah, sorry. I'm very{r}tired...{w}{c}",
    "tl": "Hn, ah, ah, sorry. I'm very tired..."
   },
   {
@@ -2923,7 +2923,7 @@
   {
    "id": "SC_S/231/82/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01102}【ほのか】{r}うふふ、{r}疲れていらっしゃるのですよね？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01102}【Honoka】{r}Hee hee, you are tired, are you not?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01102}【Honoka】{r}Hee hee, you are tired, are you{r}not?{w}{c}",
    "tl": "Hee hee, you are tired, are you not?"
   },
   {
@@ -3220,7 +3220,7 @@
   {
    "id": "SC_S/231/92/5",
    "jp": "【男の声】{r}遅くなりました皆さん―――、{w}{c}",
-   "en": "【Man's Voice】{r}Sorry to keep you waiting, everyone—{w}{c}",
+   "en": "【Man's Voice】{r}Sorry to keep you waiting,{r}everyone—{w}{c}",
    "tl": "Sorry to keep you waiting, everyone—"
   },
   {
@@ -3380,7 +3380,7 @@
   {
    "id": "SC_S/231/100/0",
    "jp": "【桔梗】{r}悩むような事じゃないだろ？{w}{c}",
-   "en": "【Kikyo】{r}It's nothing to agonize over, is it?{w}{c}",
+   "en": "【Kikyo】{r}It's nothing to agonize over, is{r}it?{w}{c}",
    "tl": "It's nothing to agonize over, is it?"
   },
   {
@@ -3420,7 +3420,7 @@
   {
    "id": "SC_S/231/102/2",
    "jp": "【ヴラド】{r}ミカエルに名乗りませんでしたかな？{r}あなた方のお名前を？{w}{c}",
-   "en": "【Vlad】{r}Did you not give Michael your names?{w}{c}",
+   "en": "【Vlad】{r}Did you not give Michael your{r}names?{w}{c}",
    "tl": "Did you not give Michael your names?"
   },
   {
@@ -3564,7 +3564,7 @@
   {
    "id": "SC_S/231/103/2",
    "jp": "【ヴラド】{r}この地の材料とこの地の職人の{r}手によって造られたものです。{w}{c}",
-   "en": "【Vlad】{r}was built with this land's{r}materials, by this land's craftsmen.{w}{c}",
+   "en": "【Vlad】{r}was built with this land's{r}materials, by this land's{w}{c}【Vlad】{r}craftsmen.{w}{c}",
    "tl": "was built with this land's materials, by this land's craftsmen."
   },
   {
@@ -4529,7 +4529,7 @@
   {
    "id": "SC_S/231/124/31",
    "jp": "【村の男】{r}こりゃあヴラド様、{r}{l}ブナ・ズィワ{(}こ　ん　に　ち　は{)}。{w}{c}",
-   "en": "【Village Man】{r}Why, Vlad-sama, buna ziua— good day.{w}{c}",
+   "en": "【Village Man】{r}Why, Vlad-sama, buna ziua— good{r}day.{w}{c}",
    "tl": "Why, Vlad-sama, buna ziua— good day."
   },
   {
@@ -4991,7 +4991,7 @@
   {
    "id": "SC_S/231/124/108",
    "jp": "【ヴラド】{r}闇という名の{r}{l}艶{(}つや{)}やかなる世界で生き、{w}{c}",
-   "en": "【Vlad】{r}the highest of names, granted to{r}those who live in the alluring world{w}{c}【Vlad】{r}called darkness{w}{c}",
+   "en": "【Vlad】{r}the highest of names, granted to{r}those who live in the alluring{w}{c}【Vlad】{r}world called darkness{w}{c}",
    "tl": "the highest of names, granted to those who live in the alluring world called darkness"
   },
   {
@@ -6279,7 +6279,7 @@
   {
    "id": "SC_S/231/164/37",
    "jp": "【ジェフ】{r}俺のどてッ腹に風穴開けて{r}荒野に置き去りにしやがるなんてよ。{w}{c}",
-   "en": "【Jeff】{r}Blowin' a hole clean through my gut{r}and leavin' me out in the wilderness{w}{c}【Jeff】{r}like that.{w}{c}",
+   "en": "【Jeff】{r}Blowin' a hole clean through my gut{r}and leavin' me out in the{w}{c}【Jeff】{r}wilderness like that.{w}{c}",
    "tl": "Blowin' a hole clean through my gut and leavin' me out in the wilderness like that."
   },
   {
@@ -6805,7 +6805,7 @@
   {
    "id": "SC_S/231/184/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w5}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w20}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg6554}{mi3}{mu47}{w50}【ジェフ】{r}ばッ、馬鹿な―――！！{r}俺の{l}銃弾{(}ブリッド{)}を撃ち落としただとッ！？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w5}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w20}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg6554}{mi3}{mu47}{w50}【Jeff】{r}N-no way—!! He shot down my bullet!?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w5}{ef47s1bn}{w1}{sbi0}{bk1}{w5}{ef10s1bn}{w20}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg6554}{mi3}{mu47}{w50}【Jeff】{r}N-no way—!! He shot down my{r}bullet!?{w}{c}",
    "tl": "N-no way—!! He shot down my bullet!?"
   },
   {
@@ -7148,7 +7148,7 @@
   {
    "id": "SC_S/231/190/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}どうしたんだい、そんな顔して。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that face?{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that{r}face?{w}{c}",
    "tl": "What's the matter, making that face?"
   },
   {
@@ -7188,7 +7188,7 @@
   {
    "id": "SC_S/231/192/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}どうしたんだい、そんな顔して。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that face?{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that{r}face?{w}{c}",
    "tl": "What's the matter, making that face?"
   },
   {
@@ -7211,7 +7211,7 @@
   {
    "id": "SC_S/231/193/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}どうしたんだい、そんな顔して。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that face?{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's the matter, making that{r}face?{w}{c}",
    "tl": "What's the matter, making that face?"
   },
   {
@@ -7449,7 +7449,7 @@
   {
    "id": "SC_S/231/195/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}へへへッ、{r}こいつはどうも照れますね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh heh heh, that's makin' me blush.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Heh heh heh, that's makin' me{r}blush.{w}{c}",
    "tl": "Heh heh heh, that's makin' me blush."
   },
   {
@@ -7585,7 +7585,7 @@
   {
    "id": "SC_S/231/197/1",
    "jp": "【風祭】{r}へへッ、{r}{l}徳川{(}ばくふ{)}め、いい気味だッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Heh heh, serves you right, Tokugawa!{w}{c}",
+   "en": "【Kazamatsuri】{r}Heh heh, serves you right,{r}Tokugawa!{w}{c}",
    "tl": "Heh heh, serves you right, Tokugawa!"
   },
   {
@@ -7602,7 +7602,7 @@
   {
    "id": "SC_S/231/198/1",
    "jp": "【風祭】{r}ヘヘッ、{r}{l}徳川{(}ばくふ{)}め、いい気味だッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Heh heh, serves you right, Tokugawa!{w}{c}",
+   "en": "【Kazamatsuri】{r}Heh heh, serves you right,{r}Tokugawa!{w}{c}",
    "tl": "Heh heh, serves you right, Tokugawa!"
   },
   {

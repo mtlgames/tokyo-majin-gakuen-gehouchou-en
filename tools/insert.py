@@ -111,12 +111,30 @@ class Encoder:
         """Fix the pair -> code map from every English text, sorted (stable across builds)."""
         need = set()
         for t in texts:
-            for chunk in (c for run in CMD_TOKEN.split(t)[::2] for c in self.chunks(run)):
-                if isinstance(chunk, str):
-                    need.update(font.pairs(chunk))
-        for p in sorted(need - set(self.map)):
+            for run, rot in self.runs(t):
+                for chunk in self.chunks(run):
+                    if isinstance(chunk, str):
+                        need.update(self.keys(chunk, rot))
+        for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = next(self.free)
-        self.glyph = {c: font.digraph(*p) for p, c in self.map.items()}
+        self.glyph = {c: font.digraph_rot(*p[1]) if isinstance(p, tuple) else font.digraph(*p)
+                      for p, c in self.map.items()}
+
+    @staticmethod
+    def runs(text):
+        """Page text -> [(text between {cmd} tokens, in the {fi}..{fo*} vertical location caption)]."""
+        out, rot = [], False
+        for i, s in enumerate(CMD_TOKEN.split(text)):
+            if i % 2:
+                rot = s == "fi" or (rot and not s.startswith("fo"))
+            else:
+                out.append((s, rot))
+        return out
+
+    @staticmethod
+    def keys(chunk, rot):
+        """Letter pairs -> map keys: ('r', pair) for turned caption glyphs (a blank pair is the same either way)."""
+        return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
     @staticmethod
     def chunks(run):
@@ -135,15 +153,15 @@ class Encoder:
                 out.append(("jp", m[2]))
         return out + ([buf] if buf else [])
 
-    def run(self, text, english, drawn):
-        """One text run -> bytes; adds the codes it draws to `drawn`."""
+    def run(self, text, english, drawn, rot=False):
+        """One text run -> bytes; adds the codes it draws to `drawn`. `rot`: caption text (turned glyphs)."""
         if not english:
             drawn.update(c for c in map(code_of, RAW.sub("", text)) if c)
             return TBL.encode(text)
         out = bytearray()
         for c in self.chunks(text):
             if isinstance(c, str):
-                for p in font.pairs(c):
+                for p in self.keys(c, rot):
                     out += self.map[p].to_bytes(2, "big")
                     drawn.add(self.map[p])
             elif c[0] == "raw":
@@ -156,13 +174,14 @@ class Encoder:
     def page(self, text, english, drawn):
         """Page text with {cmd} tokens -> bytes; codes drawn in the main font go to `drawn` (not ruby readings,
         which use the RPK subset, nor the lists after {_})."""
-        out, pos, quiet = bytearray(), 0, False
+        out, pos, quiet, rot = bytearray(), 0, False, False
         for m in list(CMD_TOKEN.finditer(text)) + [None]:
-            out += self.run(text[pos:m.start() if m else len(text)], english, set() if quiet else drawn)
+            out += self.run(text[pos:m.start() if m else len(text)], english, set() if quiet else drawn, rot)
             if m:
                 out += m[1].encode("ascii")
                 pos = m.end()
                 quiet = m[1] in ("(", "_") or (quiet and m[1] != ")")
+                rot = m[1] == "fi" or (rot and not m[1].startswith("fo"))
         drawn.discard(None)
         return bytes(out)
 

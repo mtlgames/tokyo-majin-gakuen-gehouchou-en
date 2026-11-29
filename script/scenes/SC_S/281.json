@@ -104,7 +104,7 @@
   {
    "id": "SC_S/281/0/16",
    "jp": "【浪人の声】{r}おらァやってねェって{r}いってるだろがァァ！！{w}{c}",
-   "en": "【Ronin's Voice】{r}I'm tellin' ya I didn't do nothin'!!{w}{c}",
+   "en": "【Ronin's Voice】{r}I'm tellin' ya I didn't do{r}nothin'!!{w}{c}",
    "tl": "I'm tellin' ya I didn't do nothin'!!"
   },
   {
@@ -266,7 +266,7 @@
   {
    "id": "SC_S/281/0/43",
    "jp": "【京梧】{r}{l}柳生{(}やつ{)}は大笑いしながら{w}{c}",
-   "en": "【Kyogo】{r}Yagyu might be laughin' his head off{w}{c}",
+   "en": "【Kyogo】{r}Yagyu might be laughin' his head{r}off{w}{c}",
    "tl": "Yagyu might be laughin' his head off"
   },
   {
@@ -739,7 +739,7 @@
   {
    "id": "SC_S/281/1/41",
    "jp": "【番衆】{r}な、何だとッ！？{r}いわせておけば―――！！{w}{c}",
-   "en": "【Guardsman】{r}Wh-What?! I've had enough of your—!!{w}{c}",
+   "en": "【Guardsman】{r}Wh-What?! I've had enough of{r}your—!!{w}{c}",
    "tl": "Wh-What?! I've had enough of your—!!"
   },
   {
@@ -1220,7 +1220,7 @@
   {
    "id": "SC_S/281/12/8",
    "jp": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}新宿郊外―――昼八ツ刻{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【老人】{r}ここが儂の住処だ。{r}小汚ェとこだが、住めば都ってモンよ。{w}{c}",
-   "en": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}Outer Shinjuku—2 p.m.{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}This is where I live. It's a grubby{r}place, but home is where ya make it.{w}{c}",
+   "en": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}Outer Shinjuku—2 p.m.{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}This is where I live. It's a grubby{r}place, but home is where ya make{w}{c}【Old Man】{r}it.{w}{c}",
    "tl_cap": "Outer Shinjuku—2 p.m.",
    "tl": "This is where I live. It's a grubby place, but home is where ya make it."
   },
@@ -1275,7 +1275,7 @@
   {
    "id": "SC_S/281/12/17",
    "jp": "{mo1}【老人】{r}何せ多くの人間がおっ{l}死{(}ち{)}ぬかもしれん{r}という物騒な話じゃけな。{w}{c}",
-   "en": "{mo1}【Old Man】{r}It's a dangerous business, see,{r}where a whole lotta people might end{w}{c}【Old Man】{r}up dead.{w}{c}",
+   "en": "{mo1}【Old Man】{r}It's a dangerous business, see,{r}where a whole lotta people might{w}{c}【Old Man】{r}end up dead.{w}{c}",
    "tl": "It's a dangerous business, see, where a whole lotta people might end up dead."
   },
   {
@@ -1588,7 +1588,7 @@
   {
    "id": "SC_S/281/23/4",
    "jp": "{w40}{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch00111}【京梧】{r}本性を現しやがったな！！{w}{c}",
-   "en": "{w40}{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}So you're showin' your true colors!!{w}{c}",
+   "en": "{w40}{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu12}{ef14x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}So you're showin' your true{r}colors!!{w}{c}",
    "tl": "So you're showin' your true colors!!"
   },
   {
@@ -1925,7 +1925,7 @@
   {
    "id": "SC_S/281/28/14",
    "jp": "【柳生　十兵衛】{r}さらにはそれが死んだはずの{r}弟めの仕業だという。{w}{c}",
-   "en": "【Jubei Yagyu】{r}and on top of that, they tell me{r}it's the doin' of my little brother,{w}{c}【Jubei Yagyu】{r}who should be dead.{w}{c}",
+   "en": "【Jubei Yagyu】{r}and on top of that, they tell me{r}it's the doin' of my little{w}{c}【Jubei Yagyu】{r}brother, who should be dead.{w}{c}",
    "tl": "and on top of that, they tell me it's the doin' of my little brother, who should be dead."
   },
   {
@@ -2242,7 +2242,7 @@
   {
    "id": "SC_S/281/35/2",
    "jp": "【柳生　十兵衛】{r}まさかそのような覚悟もできておらず{r}宗祟に挑むつもりではあるまいな？{w}{c}",
-   "en": "【Jubei Yagyu】{r}Surely you ain't plannin' to{r}challenge Munetaka without even that{w}{c}【Jubei Yagyu】{r}much resolve?{w}{c}",
+   "en": "【Jubei Yagyu】{r}Surely you ain't plannin' to{r}challenge Munetaka without even{w}{c}【Jubei Yagyu】{r}that much resolve?{w}{c}",
    "tl": "Surely you ain't plannin' to challenge Munetaka without even that much resolve?"
   },
   {
@@ -2496,7 +2496,7 @@
   {
    "id": "SC_S/281/39/29",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se089}{sbr1}{se214}{sbr2}{se207}{ef16x+000y+000w+000h+000s3ci3}{ch03800}【柳生　十兵衛】{r}年ごとに、咲くや{l}吉野{(}よしの{)}の{l}山桜{(}やまざくら{)}、{r}木を割りてみよ花の{l}在処{(}ありか{)}は。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se089}{sbr1}{se214}{sbr2}{se207}{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}\"Year after year the mountain{r}cherries of Yoshino bloom; split the{w}{c}【Jubei Yagyu】{r}tree, and where are the flowers?\"{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se089}{sbr1}{se214}{sbr2}{se207}{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}\"Year after year the mountain{r}cherries of Yoshino bloom; split{w}{c}【Jubei Yagyu】{r}the tree, and where are the{r}flowers?\"{w}{c}",
    "tl": "\"Year after year the mountain cherries of Yoshino bloom; split the tree, and where are the flowers?\""
   },
   {
@@ -2580,7 +2580,7 @@
   {
    "id": "SC_S/281/39/43",
    "jp": "【柳生　十兵衛】{r}ま、確かに、《神氣》ってもんは{r}目に見えるもんではないからな。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Well, true, divine ki ain't{r}somethin' ya can see with your eyes.{w}{c}",
+   "en": "【Jubei Yagyu】{r}Well, true, divine ki ain't{r}somethin' ya can see with your{w}{c}【Jubei Yagyu】{r}eyes.{w}{c}",
    "tl": "Well, true, divine ki ain't somethin' ya can see with your eyes."
   },
   {
@@ -2682,7 +2682,7 @@
   {
    "id": "SC_S/281/39/60",
    "jp": "【柳生　十兵衛】{r}《活人剣》なんて剣は、{r}どこを捜そうが出て来はせん。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Ya could search anywhere, and a{r}sword called the \"life-giving sword\"{w}{c}【Jubei Yagyu】{r}would never turn up.{w}{c}",
+   "en": "【Jubei Yagyu】{r}Ya could search anywhere, and a{r}sword called the \"life-giving{w}{c}【Jubei Yagyu】{r}sword\" would never turn up.{w}{c}",
    "tl": "Ya could search anywhere, and a sword called the \"life-giving sword\" would never turn up."
   },
   {
@@ -2712,7 +2712,7 @@
   {
    "id": "SC_S/281/39/65",
    "jp": "【柳生　十兵衛】{r}十兵衛が十兵衛である以上は、{r}《神氣》たる《活人剣》は朽ちぬ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}as long as Jubei is Jubei, the{r}\"life-giving sword,\" which is divine{w}{c}【Jubei Yagyu】{r}ki, will never rot.{w}{c}",
+   "en": "【Jubei Yagyu】{r}as long as Jubei is Jubei, the{r}\"life-giving sword,\" which is{w}{c}【Jubei Yagyu】{r}divine ki, will never rot.{w}{c}",
    "tl": "as long as Jubei is Jubei, the \"life-giving sword,\" which is divine ki, will never rot."
   },
   {

@@ -112,7 +112,7 @@
   {
    "id": "SC_S/212/4/14",
    "jp": "【雹】{r}まるで故郷にいた頃のように・・・。{w}{c}",
-   "en": "【Hyo】{r}Just as when I was in my homeland...{w}{c}",
+   "en": "【Hyo】{r}Just as when I was in my{r}homeland...{w}{c}",
    "tl": "Just as when I was in my homeland..."
   },
   {
@@ -486,7 +486,7 @@
   {
    "id": "SC_S/212/14/21",
    "jp": "【九角】{r}たとえ目的を果す事ができなくとも{r}必ず生きてここへ戻れ。{w}{c}",
-   "en": "【Kozunu】{r}Even if you cannot achieve your{r}goal, you must come back here alive.{w}{c}",
+   "en": "【Kozunu】{r}Even if you cannot achieve your{r}goal, you must come back here{w}{c}【Kozunu】{r}alive.{w}{c}",
    "tl": "Even if you cannot achieve your goal, you must come back here alive."
   },
   {
@@ -743,7 +743,7 @@
   {
    "id": "SC_S/212/22/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}情けない面してんじゃねェよ。{r}その根性、俺が叩き直してやろうか！？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Don't make that pathetic face. Want{r}me to beat some guts back into you!?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Don't make that pathetic face. Want{r}me to beat some guts back into{w}{c}【Kazamatsuri】{r}you!?{w}{c}",
    "tl": "Don't make that pathetic face. Want me to beat some guts back into you!?"
   },
   {
@@ -1790,7 +1790,7 @@
   {
    "id": "SC_S/212/59/15",
    "jp": "【下忍・弍】{r}いやはや、風祭殿だって―――、{w}{c}",
-   "en": "【Lesser Ninja 2】{r}Well now, Kazamatsuri-dono is also—,{w}{c}",
+   "en": "【Lesser Ninja 2】{r}Well now, Kazamatsuri-dono is{r}also—,{w}{c}",
    "tl": "Well now, Kazamatsuri-dono is also—,"
   },
   {
@@ -1911,7 +1911,7 @@
   {
    "id": "SC_S/212/64/1",
    "jp": "【風祭】{r}せいぜいひとりで空回りしてな。{w}{c}",
-   "en": "【Kazamatsuri】{r}Go spin your wheels all by yourself.{w}{c}",
+   "en": "【Kazamatsuri】{r}Go spin your wheels all by{r}yourself.{w}{c}",
    "tl": "Go spin your wheels all by yourself."
   },
   {
@@ -2256,7 +2256,7 @@
   {
    "id": "SC_S/212/80/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}今回の目的は、あくまで雹による{r}幕臣たちの抹殺にある。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Our aim this time is solely for Hyo{r}to wipe out the shogunate retainers.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Our aim this time is solely for Hyo{r}to wipe out the shogunate{w}{c}【Kozunu】{r}retainers.{w}{c}",
    "tl": "Our aim this time is solely for Hyo to wipe out the shogunate retainers."
   },
   {
@@ -2456,7 +2456,7 @@
   {
    "id": "SC_S/212/90/0",
    "jp": "【九桐】{r}策の詳細は俺たちで打ち合わせておく。{r}半刻後に山門で落ち合うとしよう。{w}{c}",
-   "en": "【Kudo】{r}We'll work out the details of the{r}plan. Let's meet at the main gate in{w}{c}【Kudo】{r}an hour.{w}{c}",
+   "en": "【Kudo】{r}We'll work out the details of the{r}plan. Let's meet at the main gate{w}{c}【Kudo】{r}in an hour.{w}{c}",
    "tl": "We'll work out the details of the plan. Let's meet at the main gate in an hour."
   },
   {
@@ -3461,7 +3461,7 @@
   {
    "id": "SC_S/212/130/12",
    "jp": "【雹】{r}山を包んだ霧は幾日も晴れる事なく、{r}そうして、ある日―――。{w}{c}",
-   "en": "【Hyo】{r}For many days the fog around the{r}mountain did not lift, and then, one{w}{c}【Hyo】{r}day—.{w}{c}",
+   "en": "【Hyo】{r}For many days the fog around the{r}mountain did not lift, and then,{w}{c}【Hyo】{r}one day—.{w}{c}",
    "tl": "For many days the fog around the mountain did not lift, and then, one day—."
   },
   {
@@ -3485,13 +3485,13 @@
   {
    "id": "SC_S/212/130/16",
    "jp": "【雹】{r}人の良い村人は、もてる技術を尽くして{r}その男のために人形をこしらえた。{w}{c}",
-   "en": "【Hyo】{r}The kindly villagers used every{r}skill they had to craft a puppet for{w}{c}【Hyo】{r}the man.{w}{c}",
+   "en": "【Hyo】{r}The kindly villagers used every{r}skill they had to craft a puppet{w}{c}【Hyo】{r}for the man.{w}{c}",
    "tl": "The kindly villagers used every skill they had to craft a puppet for the man."
   },
   {
    "id": "SC_S/212/130/17",
    "jp": "【雹】{r}片方は、心を持たぬ木偶人形。{r}もう片方は、血肉と心を持った、人。{w}{c}",
-   "en": "【Hyo】{r}One, a wooden puppet with no heart.{r}The other, a man of flesh, blood and{w}{c}【Hyo】{r}heart.{w}{c}",
+   "en": "【Hyo】{r}One, a wooden puppet with no heart.{r}The other, a man of flesh, blood{w}{c}【Hyo】{r}and heart.{w}{c}",
    "tl": "One, a wooden puppet with no heart. The other, a man of flesh, blood and heart."
   },
   {
@@ -3563,7 +3563,7 @@
   {
    "id": "SC_S/212/130/29",
    "jp": "【厳めしい男】{r}どうじゃ、{r}最早、生きている者はおらぬな？{w}{c}",
-   "en": "【Stern-Looking Man】{r}Well? No one is left alive, I trust?{w}{c}",
+   "en": "【Stern-Looking Man】{r}Well? No one is left alive, I{r}trust?{w}{c}",
    "tl": "Well? No one is left alive, I trust?"
   },
   {
@@ -3809,7 +3809,7 @@
   {
    "id": "SC_S/212/130/70",
    "jp": "【雹】{r}燃え盛る炎よりも、尚、{l}紅{(}あか{)}い髪を{r}わらわはただ、{l}呆然{(}ぼうぜん{)}と見上げておった。{w}{c}",
-   "en": "【Hyo】{r}I could only gaze up, dazed, at hair{r}redder still than the raging flames.{w}{c}",
+   "en": "【Hyo】{r}I could only gaze up, dazed, at hair{r}redder still than the raging{w}{c}【Hyo】{r}flames.{w}{c}",
    "tl": "I could only gaze up, dazed, at hair redder still than the raging flames."
   },
   {
@@ -3893,7 +3893,7 @@
   {
    "id": "SC_S/212/130/84",
    "jp": "【雹】{r}{pr26}、心を持たぬ事は人形が{r}人より劣る事の証明だといえるか？{w}{c}",
-   "en": "【Hyo】{r}{pr26}, can you say that having no{r}heart proves a puppet is lesser than{w}{c}【Hyo】{r}a human?{w}{c}",
+   "en": "【Hyo】{r}{pr26}, can you say that having no{r}heart proves a puppet is lesser{w}{c}【Hyo】{r}than a human?{w}{c}",
    "tl": "{pr26}, can you say that having no heart proves a puppet is lesser than a human?"
   },
   {
@@ -4566,13 +4566,13 @@
   {
    "id": "SC_S/212/154/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【杏花】{r}あら、そんなに花火が好きなの？{r}意外に子供みたいなのね。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【Kyoka】{r}My, you like fireworks that much?{r}You're more of a kid than I thought.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【Kyoka】{r}My, you like fireworks that much?{r}You're more of a kid than I{w}{c}【Kyoka】{r}thought.{w}{c}",
    "tl": "My, you like fireworks that much? You're more of a kid than I thought."
   },
   {
    "id": "SC_S/212/154/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【杏花】{r}確かに今年は変り種もあるっていうから{r}あたしも楽しみにはしてるけど、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}They say there'll be some novel ones{r}this year, so I'm looking forward to{w}{c}【Kyoka】{r}it too, but{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}They say there'll be some novel ones{r}this year, so I'm looking forward{w}{c}【Kyoka】{r}to it too, but{w}{c}",
    "tl": "They say there'll be some novel ones this year, so I'm looking forward to it too, but"
   },
   {
@@ -4623,13 +4623,13 @@
   {
    "id": "SC_S/212/157/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【杏花】{r}あら、そんなに花火が好きなの？{r}意外に子供みたいなのね。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【Kyoka】{r}My, you like fireworks that much?{r}You're more of a kid than I thought.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03202}【Kyoka】{r}My, you like fireworks that much?{r}You're more of a kid than I{w}{c}【Kyoka】{r}thought.{w}{c}",
    "tl": "My, you like fireworks that much? You're more of a kid than I thought."
   },
   {
    "id": "SC_S/212/157/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【杏花】{r}確かに今年は変り種もあるっていうから{r}あたしも楽しみにはしてるけど、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}They say there'll be some novel ones{r}this year, so I'm looking forward to{w}{c}【Kyoka】{r}it too, but{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}They say there'll be some novel ones{r}this year, so I'm looking forward{w}{c}【Kyoka】{r}to it too, but{w}{c}",
    "tl": "They say there'll be some novel ones this year, so I'm looking forward to it too, but"
   },
   {
@@ -4761,13 +4761,13 @@
   {
    "id": "SC_S/212/163/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03205}【杏花】{r}あら、まさか{r}知らない訳じゃないでしょ？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03205}【Kyoka】{r}Oh, don't tell me you haven't heard?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03205}【Kyoka】{r}Oh, don't tell me you haven't{r}heard?{w}{c}",
    "tl": "Oh, don't tell me you haven't heard?"
   },
   {
    "id": "SC_S/212/163/2",
    "jp": "【杏花】{r}花火をご覧になりに、将軍家茂公が{r}大坂からいらっしゃるって話・・・。{w}{c}",
-   "en": "【Kyoka】{r}The talk that the shogun, Lord{r}Iemochi, is coming from Osaka to see{w}{c}【Kyoka】{r}the fireworks...{w}{c}",
+   "en": "【Kyoka】{r}The talk that the shogun, Lord{r}Iemochi, is coming from Osaka to{w}{c}【Kyoka】{r}see the fireworks...{w}{c}",
    "tl": "The talk that the shogun, Lord Iemochi, is coming from Osaka to see the fireworks..."
   },
   {
@@ -4918,7 +4918,7 @@
   {
    "id": "SC_S/212/168/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03203}【杏花】{r}あたしを買かぶってくれるのは{r}嬉しいけど、無理なもんは無理よ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03203}【Kyoka】{r}I'm glad you think so highly of me,{r}but what's impossible is impossible.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03203}【Kyoka】{r}I'm glad you think so highly of me,{r}but what's impossible is{w}{c}【Kyoka】{r}impossible.{w}{c}",
    "tl": "I'm glad you think so highly of me, but what's impossible is impossible."
   },
   {
@@ -5081,7 +5081,7 @@
   {
    "id": "SC_S/212/185/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あんたの瓦版は確かに{r}よく調べてるだけあって面白いけどね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Your broadsheets are well{r}researched, sure, and they're fun to{w}{c}【Kikyo】{r}read.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Your broadsheets are well{r}researched, sure, and they're fun{w}{c}【Kikyo】{r}to read.{w}{c}",
    "tl": "Your broadsheets are well researched, sure, and they're fun to read."
   },
   {
@@ -5093,7 +5093,7 @@
   {
    "id": "SC_S/212/185/2",
    "jp": "【桔梗】{r}西国も幕府も、鬼も―――、{r}事が{l}公{(}おおやけ{)}になるのを嫌うだろうからねェ。{w}{c}",
-   "en": "【Kikyo】{r}The western domains, the shogunate,{r}the oni—none of 'em want things made{w}{c}【Kikyo】{r}public.{w}{c}",
+   "en": "【Kikyo】{r}The western domains, the shogunate,{r}the oni—none of 'em want things{w}{c}【Kikyo】{r}made public.{w}{c}",
    "tl": "The western domains, the shogunate, the oni—none of 'em want things made public."
   },
   {
@@ -5189,7 +5189,7 @@
   {
    "id": "SC_S/212/185/18",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}桔梗、澳継。その市子の小屋の様子を{r}見てきてはくれぬか？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Kikyo, Okitsugu. Would you go see{r}how things are at that medium's hut?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Kikyo, Okitsugu. Would you go see{r}how things are at that medium's{w}{c}【Kozunu】{r}hut?{w}{c}",
    "tl": "Kikyo, Okitsugu. Would you go see how things are at that medium's hut?"
   },
   {
@@ -5673,13 +5673,13 @@
   {
    "id": "SC_S/212/206/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5231}【桔梗】{r}恐らくこの船は、{r}かつて大川一と{l}謳{(}うた{)}われ、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5231}【Kikyo】{r}This boat must rank alongside the{r}one once hailed as the finest on the{w}{c}【Kikyo】{r}Okawa,{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5231}【Kikyo】{r}This boat must rank alongside the{r}one once hailed as the finest on{w}{c}【Kikyo】{r}the Okawa,{w}{c}",
    "tl": "This boat must rank alongside the one once hailed as the finest on the Okawa,"
   },
   {
    "id": "SC_S/212/206/1",
    "jp": "【桔梗】{r}その名も《川一丸》といったドでかい{r}屋形船と肩を並べる代物だろうね。{w}{c}",
-   "en": "【Kikyo】{r}that whopping pleasure boat actually{r}named the Kawaichi-maru, \"Number One{w}{c}【Kikyo】{r}on the River.\"{w}{c}",
+   "en": "【Kikyo】{r}that whopping pleasure boat actually{r}named the Kawaichi-maru, \"Number{w}{c}【Kikyo】{r}One on the River.\"{w}{c}",
    "tl": "that whopping pleasure boat actually named the Kawaichi-maru, \"Number One on the River.\""
   },
   {
@@ -5726,7 +5726,7 @@
   {
    "id": "SC_S/212/207/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}雹から合図があり次第、{r}これを乗っ取って救出に向かう。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}As soon as Hyo gives the signal, we{r}take this boat and go to her rescue.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}As soon as Hyo gives the signal, we{r}take this boat and go to her{w}{c}【Kozunu】{r}rescue.{w}{c}",
    "tl": "As soon as Hyo gives the signal, we take this boat and go to her rescue."
   },
   {
@@ -5920,7 +5920,7 @@
   {
    "id": "SC_S/212/211/1",
    "jp": "【風祭】{r}ま、まあ、楽しいのはわかるけどよ。{w}{c}",
-   "en": "【Kazamatsuri】{r}W-Well, I get that it's fun, though.{w}{c}",
+   "en": "【Kazamatsuri】{r}W-Well, I get that it's fun,{r}though.{w}{c}",
    "tl": "W-Well, I get that it's fun, though."
   },
   {
@@ -6136,7 +6136,7 @@
   {
    "id": "SC_S/212/217/19",
    "jp": "【幕臣の声・弐】{r}今宵の策が事無きを得た暁には、{r}あの人形遣いの娘を捕らえて―――、{w}{c}",
-   "en": "【Retainer's Voice 2】{r}Once tonight's plan has gone off{r}without a hitch, we shall seize that{w}{c}【Retainer's Voice 2】{r}puppeteer girl—,{w}{c}",
+   "en": "【Retainer's Voice 2】{r}Once tonight's plan has gone off{r}without a hitch, we shall seize{w}{c}【Retainer's Voice 2】{r}that puppeteer girl—,{w}{c}",
    "tl": "Once tonight's plan has gone off without a hitch, we shall seize that puppeteer girl—,"
   },
   {
@@ -6456,7 +6456,7 @@
   {
    "id": "SC_S/212/227/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5258}【風祭】{r}燃えてる・・・。{r}船が、燃えてやがるッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5258}【Kazamatsuri】{r}It's burning... The boat's on fire!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5258}【Kazamatsuri】{r}It's burning... The boat's on{r}fire!!{w}{c}",
    "tl": "It's burning... The boat's on fire!!"
   },
   {
@@ -6855,7 +6855,7 @@
   {
    "id": "SC_S/212/237/29",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01402}{xa30211}【美冬】{r}どの道、貴様らの思い通りには{r}ならぬ仕組みだ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01402}{xa30211}【Mifuyu】{r}Either way, things are arranged so{r}that you will not get what you want.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01402}{xa30211}【Mifuyu】{r}Either way, things are arranged so{r}that you will not get what you{w}{c}【Mifuyu】{r}want.{w}{c}",
    "tl": "Either way, things are arranged so that you will not get what you want."
   },
   {
@@ -7101,7 +7101,7 @@
   {
    "id": "SC_S/212/249/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【大柄な女】{r}あははははッ、{r}あんた、いつもそうなのかい？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【Big Woman】{r}Ahahahaha! Are you always like that?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【Big Woman】{r}Ahahahaha! Are you always like{r}that?{w}{c}",
    "tl": "Ahahahaha! Are you always like that?"
   },
   {
@@ -7164,7 +7164,7 @@
   {
    "id": "SC_S/212/252/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【大柄な女】{r}あははははッ、{r}あんた、いつもそうなのかい？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【Big Woman】{r}Ahahahaha! Are you always like that?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01202}【Big Woman】{r}Ahahahaha! Are you always like{r}that?{w}{c}",
    "tl": "Ahahahaha! Are you always like that?"
   },
   {
@@ -7187,7 +7187,7 @@
   {
    "id": "SC_S/212/253/1",
    "jp": "【大柄な女】{r}人の交差する往来だ。あんたが{r}トロ臭いのだって悪いんだよ。{w}{c}",
-   "en": "【Big Woman】{r}It's a crowded street. You bein' so{r}slow is partly to blame too, y'know.{w}{c}",
+   "en": "【Big Woman】{r}It's a crowded street. You bein' so{r}slow is partly to blame too,{w}{c}【Big Woman】{r}y'know.{w}{c}",
    "tl": "It's a crowded street. You bein' so slow is partly to blame too, y'know."
   },
   {
@@ -7204,7 +7204,7 @@
   {
    "id": "SC_S/212/254/1",
    "jp": "【大柄な女】{r}人の交差する往来だ。あんたが{r}トロ臭いのだって悪いんだよ。{w}{c}",
-   "en": "【Big Woman】{r}It's a crowded street. You bein' so{r}slow is partly to blame too, y'know.{w}{c}",
+   "en": "【Big Woman】{r}It's a crowded street. You bein' so{r}slow is partly to blame too,{w}{c}【Big Woman】{r}y'know.{w}{c}",
    "tl": "It's a crowded street. You bein' so slow is partly to blame too, y'know."
   },
   {
@@ -7272,7 +7272,7 @@
   {
    "id": "SC_S/212/258/2",
    "jp": "【葛乃】{r}名前くらい{l}訊{(}き{)}いたっていいだろう？{r}それとも何か都合でも悪いかい？{w}{c}",
-   "en": "【Katsuno】{r}Can't hurt to ask your names, can{r}it? Or is that inconvenient somehow?{w}{c}",
+   "en": "【Katsuno】{r}Can't hurt to ask your names, can{r}it? Or is that inconvenient{w}{c}【Katsuno】{r}somehow?{w}{c}",
    "tl": "Can't hurt to ask your names, can it? Or is that inconvenient somehow?"
   },
   {
@@ -7344,7 +7344,7 @@
   {
    "id": "SC_S/212/258/14",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【葛乃】{r}あァ、あたしはこう見えても{l}巫女{(}み　こ{)}でね。{r}{l}草薙{(}くさなぎ{)}流を{l}免許皆伝{(}めんきょかいでん{)}してる。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Yep. I may not look it, but I'm a{r}shrine maiden. Fully licensed master{w}{c}【Katsuno】{r}of the Kusanagi style.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01200}【Katsuno】{r}Yep. I may not look it, but I'm a{r}shrine maiden. Fully licensed{w}{c}【Katsuno】{r}master of the Kusanagi style.{w}{c}",
    "tl": "Yep. I may not look it, but I'm a shrine maiden. Fully licensed master of the Kusanagi style."
   },
   {
@@ -7356,7 +7356,7 @@
   {
    "id": "SC_S/212/258/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}俺の槍は{l}龍蔵院{(}りゅうぞういん{)}流―――。{r}ただし少々、我流の色も濃いがな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}My spear is Ryuzoin style—. Though{r}it's colored heavily by my own ways.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}My spear is Ryuzoin style—. Though{r}it's colored heavily by my own{w}{c}【Kudo】{r}ways.{w}{c}",
    "tl": "My spear is Ryuzoin style—. Though it's colored heavily by my own ways."
   },
   {
@@ -7380,7 +7380,7 @@
   {
    "id": "SC_S/212/258/20",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}詳しいな。これは巫女というよりは{r}武道家と呼ばねば失礼かな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}You know your stuff. It'd be rude to{r}call you a shrine maiden rather than{w}{c}【Kudo】{r}a martial artist.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}You know your stuff. It'd be rude to{r}call you a shrine maiden rather{w}{c}【Kudo】{r}than a martial artist.{w}{c}",
    "tl": "You know your stuff. It'd be rude to call you a shrine maiden rather than a martial artist."
   },
   {
@@ -7652,7 +7652,7 @@
   {
    "id": "SC_S/212/268/2",
    "jp": "【九桐】{r}さすがに江戸は広いな。{r}あんな遣い手が隠れてるとは。{w}{c}",
-   "en": "【Kudo】{r}Edo really is a big place. To think{r}a fighter like that was hiding here.{w}{c}",
+   "en": "【Kudo】{r}Edo really is a big place. To think{r}a fighter like that was hiding{w}{c}【Kudo】{r}here.{w}{c}",
    "tl": "Edo really is a big place. To think a fighter like that was hiding here."
   },
   {
@@ -7765,7 +7765,7 @@
   {
    "id": "SC_S/212/269/1",
    "jp": "【九角】{r}そうだな、俺はそう信じて{r}闘わねばならんのだ。{w}{c}",
-   "en": "【Kozunu】{r}Yes, I must believe that, and fight.{w}{c}",
+   "en": "【Kozunu】{r}Yes, I must believe that, and{r}fight.{w}{c}",
    "tl": "Yes, I must believe that, and fight."
   },
   {
@@ -8537,7 +8537,7 @@
   {
    "id": "SC_S/212/301/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}お・・・思い出したッ、{r}この男だよッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}I... I remember now! It's this man!!{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}I... I remember now! It's this{r}man!!{w}{c}",
    "tl": "I... I remember now! It's this man!!"
   },
   {
@@ -8597,7 +8597,7 @@
   {
    "id": "SC_S/212/301/13",
    "jp": "【風祭】{r}な、何いってんだ、この女ッ！？{w}{c}",
-   "en": "【Kazamatsuri】{r}Wh-What's this woman talking about!?{w}{c}",
+   "en": "【Kazamatsuri】{r}Wh-What's this woman talking{r}about!?{w}{c}",
    "tl": "Wh-What's this woman talking about!?"
   },
   {
@@ -8710,7 +8710,7 @@
   {
    "id": "SC_S/212/302/1",
    "jp": "【金髪の少女】{r}きっとまた・・・、{r}すぐに遭える・・・。{w}{c}",
-   "en": "【Golden-Haired Girl】{r}Surely we will... meet again soon...{w}{c}",
+   "en": "【Golden-Haired Girl】{r}Surely we will... meet again{r}soon...{w}{c}",
    "tl": "Surely we will... meet again soon..."
   },
   {
@@ -8734,7 +8734,7 @@
   {
    "id": "SC_S/212/302/5",
    "jp": "{w30}{ef10x+000y+000w+000h+000s3bi3}{bg4093}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03000}【金髪の少女】{r}陰陽{l}相交{(}あいまじ{)}わり{l}太極{(}たいきょく{)}となる。{r}太極{l}以{(}も{)}って、邪を討ち{l}祓{(}はら{)}わん―――。{w}{c}",
-   "en": "{w30}{ef10x+000y+000w+000h+000s3bi3}{bg4093}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03000}【Golden-Haired Girl】{r}Yin and yang unite to become the{r}Supreme Ultimate. By the Supreme{w}{c}【Golden-Haired Girl】{r}Ultimate, evil shall be struck down—{w}{c}",
+   "en": "{w30}{ef10x+000y+000w+000h+000s3bi3}{bg4093}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch03000}【Golden-Haired Girl】{r}Yin and yang unite to become the{r}Supreme Ultimate. By the Supreme{w}{c}【Golden-Haired Girl】{r}Ultimate, evil shall be struck{r}down—{w}{c}",
    "tl": "Yin and yang unite to become the Supreme Ultimate. By the Supreme Ultimate, evil shall be struck down—"
   },
   {

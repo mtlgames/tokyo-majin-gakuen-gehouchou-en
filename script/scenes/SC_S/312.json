@@ -486,7 +486,7 @@
   {
    "id": "SC_S/312/20/2",
    "jp": "【美里】{r}{pr02}と二人だけで{r}過ごすのは、初めてね・・・。{w}{c}",
-   "en": "【Misato】{r}it's the first time I've spent time{r}alone with just you, {pr02}...{w}{c}",
+   "en": "【Misato】{r}it's the first time I've spent time{r}alone with just you,{w}{c}【Misato】{r}{pr02}...{w}{c}",
    "tl": "it's the first time I've spent time alone with just you, {pr02}..."
   },
   {
@@ -1214,7 +1214,7 @@
   {
    "id": "SC_S/312/42/8",
    "jp": "【美里】{r}あなたに逢う事ができたから、{r}私―――、{w}{c}",
-   "en": "【Misato】{r}Because I was able to meet you, I'm—{w}{c}",
+   "en": "【Misato】{r}Because I was able to meet you,{r}I'm—{w}{c}",
    "tl": "Because I was able to meet you, I'm—"
   },
   {
@@ -1659,7 +1659,7 @@
   {
    "id": "SC_S/312/53/22",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【美里】{r}ふふふ。{r}おはよう、{pr02}。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}Hee hee. Good morning, {pr02}.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00210}【Misato】{r}Hee hee. Good morning,{r}{pr02}.{w}{c}",
    "tl": "Hee hee. Good morning, {pr02}."
   },
   {
@@ -2651,7 +2651,7 @@
   {
    "id": "SC_S/312/75/18",
    "jp": "【小鈴】{r}ねェ、{pr04}。{r}ボクは、どうだった・・・？{w}{c}",
-   "en": "【Kosuzu】{r}Hey, {pr04}. What about me...?{w}{c}",
+   "en": "【Kosuzu】{r}Hey, {pr04}. What about{r}me...?{w}{c}",
    "tl": "Hey, {pr04}. What about me...?"
   },
   {
@@ -2779,7 +2779,7 @@
   {
    "id": "SC_S/312/79/2",
    "jp": "【小鈴】{r}ボクをここまで{r}連れてきてくれたんだ。{w}{c}",
-   "en": "【Kosuzu】{r}is what brought me all the way here.{w}{c}",
+   "en": "【Kosuzu】{r}is what brought me all the way{r}here.{w}{c}",
    "tl": "is what brought me all the way here."
   },
   {
@@ -3295,7 +3295,7 @@
   {
    "id": "SC_S/312/97/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00410}【小鈴】{r}みんなが待ってる。{r}キミの事を―――。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00410}【Kosuzu】{r}Everyone's waiting. Waiting for you—{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00410}【Kosuzu】{r}Everyone's waiting. Waiting for{r}you—{w}{c}",
    "tl": "Everyone's waiting. Waiting for you—"
   },
   {
@@ -3354,7 +3354,7 @@
   {
    "id": "SC_S/312/98/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef01x+000y+000w+000h+000s3bo3}{ef02x+0y+0w+0ie}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{sbi0}{bk2}【涼浬】{r}空が雨と風を呼んでいます。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef01x+000y+000w+000h+000s3bo3}{ef02x+0y+0w+0ie}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{sbi0}{bk2}【Suzuri】{r}The sky is calling up rain and wind.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef07ie}{w20}{ef01x+000y+000w+000h+000s3bo3}{ef02x+0y+0w+0ie}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{sbi0}{bk2}【Suzuri】{r}The sky is calling up rain and{r}wind.{w}{c}",
    "tl": "The sky is calling up rain and wind."
   },
   {
@@ -3604,7 +3604,7 @@
   {
    "id": "SC_S/312/106/1",
    "jp": "【涼浬】{r}それは・・・、{r}偶然ではないという事ですか？{w}{c}",
-   "en": "【Suzuri】{r}Do you mean... it was not by chance?{w}{c}",
+   "en": "【Suzuri】{r}Do you mean... it was not by{r}chance?{w}{c}",
    "tl": "Do you mean... it was not by chance?"
   },
   {
@@ -3779,7 +3779,7 @@
   {
    "id": "SC_S/312/111/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00516}【涼浬】{r}どうして、そんな・・・。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00516}【Suzuri】{r}Why would you... say such a thing...{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00516}【Suzuri】{r}Why would you... say such a{r}thing...{w}{c}",
    "tl": "Why would you... say such a thing..."
   },
   {
@@ -4058,7 +4058,7 @@
   {
    "id": "SC_S/312/120/3",
    "jp": "【涼浬】{r}私にとって主命と一族は{r}絶対だったはず、それなのに―――、{w}{c}",
-   "en": "【Suzuri】{r}My master's orders and my clan were{r}meant to be absolute to me, and yet—{w}{c}",
+   "en": "【Suzuri】{r}My master's orders and my clan were{r}meant to be absolute to me, and{w}{c}【Suzuri】{r}yet—{w}{c}",
    "tl": "My master's orders and my clan were meant to be absolute to me, and yet—"
   },
   {
@@ -4122,7 +4122,7 @@
   {
    "id": "SC_S/312/122/2",
    "jp": "{xa30072}【涼浬】{r}・・・ふふふ。{r}何だか、不思議な気分です。{w}{c}",
-   "en": "{xa30072}【Suzuri】{r}...Hee hee. I feel strange, somehow.{w}{c}",
+   "en": "{xa30072}【Suzuri】{r}...Hee hee. I feel strange,{r}somehow.{w}{c}",
    "tl": "...Hee hee. I feel strange, somehow."
   },
   {
@@ -4522,7 +4522,7 @@
   {
    "id": "SC_S/312/136/1",
    "jp": "【涼浬】{r}私たちは、大切な仲間・・・、{r}なのですものね・・・。{w}{c}",
-   "en": "【Suzuri】{r}We are dear comrades... after all...{w}{c}",
+   "en": "【Suzuri】{r}We are dear comrades... after{r}all...{w}{c}",
    "tl": "We are dear comrades... after all..."
   },
   {
@@ -4882,7 +4882,7 @@
   {
    "id": "SC_S/312/142/23",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg4496}{ef15s3cn}{w120}【涼浬】{r}あの、起きてください、{r}{pr05}・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4496}{ef15s3cn}{w120}【Suzuri】{r}Um, please wake up, {pr05}...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg4496}{ef15s3cn}{w120}【Suzuri】{r}Um, please wake up,{r}{pr05}...{w}{c}",
    "tl": "Um, please wake up, {pr05}..."
   },
   {
@@ -4978,7 +4978,7 @@
   {
    "id": "SC_S/312/142/39",
    "jp": "【涼浬】{r}それでは、{r}皆さんのところへ・・・、{w}{c}",
-   "en": "【Suzuri】{r}Now then, let us go to the others...{w}{c}",
+   "en": "【Suzuri】{r}Now then, let us go to the{r}others...{w}{c}",
    "tl": "Now then, let us go to the others..."
   },
   {
@@ -5077,7 +5077,7 @@
   {
    "id": "SC_S/312/145/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{w20}{ef07x+158y+106w+0is}【真那】{r}良かった、ほんに良かったァ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{w20}{ef07x+158y+106w+0is}【Mana】{r}Thank goodness, oh, thank goodness!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00902}{w20}{ef07x+158y+106w+0is}【Mana】{r}Thank goodness, oh, thank{r}goodness!!{w}{c}",
    "tl": "Thank goodness, oh, thank goodness!!"
   },
   {
@@ -5095,7 +5095,7 @@
   {
    "id": "SC_S/312/145/5",
    "jp": "【真那】{r}{pr09}と会えたんやもん！！{w}{c}",
-   "en": "【Mana】{r}'Cause I found you, {pr09}!!{w}{c}",
+   "en": "【Mana】{r}'Cause I found you,{r}{pr09}!!{w}{c}",
    "tl": "'Cause I found you, {pr09}!!"
   },
   {
@@ -5997,7 +5997,7 @@
   {
    "id": "SC_S/312/167/7",
    "jp": "【真那】{r}あれの他にうちらの家はない。{w}{c}",
-   "en": "【Mana】{r}We ain't got no other home but that.{w}{c}",
+   "en": "【Mana】{r}We ain't got no other home but{r}that.{w}{c}",
    "tl": "We ain't got no other home but that."
   },
   {
@@ -6692,7 +6692,7 @@
   {
    "id": "SC_S/312/180/2",
    "jp": "【真那】{r}ずっとそうなってくれたら、{r}思ってたんや。{w}{c}",
-   "en": "【Mana】{r}I been wishin' you would, all along.{w}{c}",
+   "en": "【Mana】{r}I been wishin' you would, all{r}along.{w}{c}",
    "tl": "I been wishin' you would, all along."
   },
   {
@@ -6961,7 +6961,7 @@
   {
    "id": "SC_S/312/187/3",
    "jp": "【真那】{r}あんまり深く考えんといてェな。{w}{c}",
-   "en": "【Mana】{r}Don't go thinkin' too hard about it.{w}{c}",
+   "en": "【Mana】{r}Don't go thinkin' too hard about{r}it.{w}{c}",
    "tl": "Don't go thinkin' too hard about it."
   },
   {
@@ -7187,7 +7187,7 @@
   {
    "id": "SC_S/312/189/30",
    "jp": "【真那】{r}みんなが呼んでるような{r}気がする・・・。{w}{c}",
-   "en": "【Mana】{r}Feels like everybody's callin' me...{w}{c}",
+   "en": "【Mana】{r}Feels like everybody's callin'{r}me...{w}{c}",
    "tl": "Feels like everybody's callin' me..."
   },
   {
@@ -7372,7 +7372,7 @@
   {
    "id": "SC_S/312/190/12",
    "jp": "【真那】{r}みんなが呼んでるような{r}気がする・・・。{w}{c}",
-   "en": "【Mana】{r}Feels like everybody's callin' me...{w}{c}",
+   "en": "【Mana】{r}Feels like everybody's callin'{r}me...{w}{c}",
    "tl": "Feels like everybody's callin' me..."
   },
   {
@@ -8640,7 +8640,7 @@
   {
    "id": "SC_S/312/224/7",
    "jp": "【ほのか】{r}そのような差別を{r}なさるはずはないのです。{w}{c}",
-   "en": "【Honoka】{r}would never make such a distinction.{w}{c}",
+   "en": "【Honoka】{r}would never make such a{r}distinction.{w}{c}",
    "tl": "would never make such a distinction."
   },
   {

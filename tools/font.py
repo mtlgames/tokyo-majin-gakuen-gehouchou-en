@@ -65,6 +65,20 @@ def digraph(a, b):
     return bytes(out)
 
 
+def digraph_rot(a, b):
+    """Two letters turned 90 degrees clockwise -> one glyph (a in rows 0-7, b in 8-15): the vertical location
+    caption stacks cells top to bottom, so the English reads down like a book spine."""
+    L = letters()
+    out = bytearray()
+    for y in range(16):
+        rows = L[a if y < 8 else b]
+        v = 0
+        for x in range(16):  # cell (x, y) = letter pixel (column y % 8, row 15 - x)
+            v = (v << 2) | (INK if rows[15 - x] & (0x80 >> (y % 8)) else BG)
+        out += v.to_bytes(4, "big")
+    return bytes(out)
+
+
 # DATS/SYSTEM/EXTFONT.MFP: entry k = a TIM, 256x256 4bpp sheet of the 256 codes with lead byte EXT_LEADS[k] (EXE
 # table 0x80011008), cell = low byte (x low nibble, y high nibble); EXE 0x80034244 copies a cell back to 2bpp (the
 # nibble's low 2 bits) for the player name and the staff roll. Nibbles hold 0-3 only.

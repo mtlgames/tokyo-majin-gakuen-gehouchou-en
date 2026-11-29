@@ -116,7 +116,7 @@
   {
    "id": "SC_S/171/0/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}あァ、脚が一本折れちまってる。{r}すまなかったねェ、主人。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Ah, one of the legs has snapped{r}clean off. Sorry about this, mister.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Ah, one of the legs has snapped{r}clean off. Sorry about this,{w}{c}【Kikyo】{r}mister.{w}{c}",
    "tl": "Ah, one of the legs has snapped clean off. Sorry about this, mister."
   },
   {
@@ -402,13 +402,13 @@
   {
    "id": "SC_S/171/3/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}坊や坊やって、{r}馬鹿にすんなッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Quit callin' me \"little boy,\"{r}\"little boy\"! Don't make fun of me!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Quit callin' me \"little boy,\"{r}\"little boy\"! Don't make fun of{w}{c}【Kazamatsuri】{r}me!!{w}{c}",
    "tl": "Quit callin' me \"little boy,\" \"little boy\"! Don't make fun of me!!"
   },
   {
    "id": "SC_S/171/3/15",
    "jp": "【風祭】{r}女と坊主が吉原に入るには{r}奉行が出した手形が必要だって、{w}{c}",
-   "en": "【Kazamatsuri】{r}For women and monks to get into{r}Yoshiwara, they need a pass from the{w}{c}【Kazamatsuri】{r}magistrate.{w}{c}",
+   "en": "【Kazamatsuri】{r}For women and monks to get into{r}Yoshiwara, they need a pass from{w}{c}【Kazamatsuri】{r}the magistrate.{w}{c}",
    "tl": "For women and monks to get into Yoshiwara, they need a pass from the magistrate."
   },
   {
@@ -470,7 +470,7 @@
   {
    "id": "SC_S/171/7/1",
    "jp": "【風祭】{r}まったく餓鬼みてェな奴だな。{w}{c}",
-   "en": "【Kazamatsuri】{r}Geez, you're just like a little kid.{w}{c}",
+   "en": "【Kazamatsuri】{r}Geez, you're just like a little{r}kid.{w}{c}",
    "tl": "Geez, you're just like a little kid."
   },
   {
@@ -767,7 +767,7 @@
   {
    "id": "SC_S/171/22/0",
    "jp": "【風祭】{r}嫌な奴だな、お前・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}You're a real pain, you know that...{w}{c}",
+   "en": "【Kazamatsuri】{r}You're a real pain, you know{r}that...{w}{c}",
    "tl": "You're a real pain, you know that..."
   },
   {
@@ -778,7 +778,7 @@
   {
    "id": "SC_S/171/23/0",
    "jp": "【風祭】{r}嫌な奴だな、お前・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}You're a real pain, you know that...{w}{c}",
+   "en": "【Kazamatsuri】{r}You're a real pain, you know{r}that...{w}{c}",
    "tl": "You're a real pain, you know that..."
   },
   {
@@ -1179,7 +1179,7 @@
   {
    "id": "SC_S/171/38/0",
    "jp": "【風祭】{r}・・・ちッ、{r}まったく悪趣味な野郎だなッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}...Tch, you've got real lousy taste.{w}{c}",
+   "en": "【Kazamatsuri】{r}...Tch, you've got real lousy{r}taste.{w}{c}",
    "tl": "...Tch, you've got real lousy taste."
   },
   {
@@ -1424,7 +1424,7 @@
   {
    "id": "SC_S/171/47/22",
    "jp": "【風祭】{r}大体、こんな仕事を俺に任す{r}御屋形様が悪いよな？{w}{c}",
-   "en": "【Kazamatsuri】{r}Anyway, it's the Master's fault for{r}givin' a job like this to me, right?{w}{c}",
+   "en": "【Kazamatsuri】{r}Anyway, it's the Master's fault for{r}givin' a job like this to me,{w}{c}【Kazamatsuri】{r}right?{w}{c}",
    "tl": "Anyway, it's the Master's fault for givin' a job like this to me, right?"
   },
   {
@@ -1435,7 +1435,7 @@
   {
    "id": "SC_S/171/48/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}そ・・・、{r}それはどういう意味だァッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh... What's that supposed to mean!!{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh... What's that supposed to{r}mean!!{w}{c}",
    "tl": "Wh... What's that supposed to mean!!"
   },
   {
@@ -1642,13 +1642,13 @@
   {
    "id": "SC_S/171/57/8",
    "jp": "【派手な羽織の侍】{r}どうした？{r}ほら、見せてみろ。{w}{c}",
-   "en": "【Samurai in a Flashy Haori】{r}What's the matter? Come on, show us.{w}{c}",
+   "en": "【Samurai in a Flashy Haori】{r}What's the matter? Come on, show{r}us.{w}{c}",
    "tl": "What's the matter? Come on, show us."
   },
   {
    "id": "SC_S/171/57/9",
    "jp": "【派手な羽織の侍】{r}吉原で女が待ってんだからよ、{r}さっさとしろよこの餓鬼―――、{w}{c}",
-   "en": "【Samurai in a Flashy Haori】{r}There's a woman waiting for me in{r}Yoshiwara, so hurry it up, you brat—{w}{c}",
+   "en": "【Samurai in a Flashy Haori】{r}There's a woman waiting for me in{r}Yoshiwara, so hurry it up, you{w}{c}【Samurai in a Flashy Haori】{r}brat—{w}{c}",
    "tl": "There's a woman waiting for me in Yoshiwara, so hurry it up, you brat—"
   },
   {
@@ -1756,7 +1756,7 @@
   {
    "id": "SC_S/171/58/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}いや、後を歩いて{r}来いってんじゃないよ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}No, no, I don't mean walk behind me.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}No, no, I don't mean walk behind{r}me.{w}{c}",
    "tl": "No, no, I don't mean walk behind me."
   },
   {
@@ -1951,7 +1951,7 @@
   {
    "id": "SC_S/171/68/4",
    "jp": "【茶屋の主人】{r}ご存知の通り、うちはお客に{r}望みの遊女を呼ぶのが仕事ですが、{w}{c}",
-   "en": "【Teahouse Proprietor】{r}As you know, our trade is calling{r}the courtesan a customer wants, but,{w}{c}",
+   "en": "【Teahouse Proprietor】{r}As you know, our trade is calling{r}the courtesan a customer wants,{w}{c}【Teahouse Proprietor】{r}but,{w}{c}",
    "tl": "As you know, our trade is calling the courtesan a customer wants, but,"
   },
   {
@@ -2010,7 +2010,7 @@
   {
    "id": "SC_S/171/69/1",
    "jp": "【桔梗】{r}こんな場所には、{r}もってこいの台詞だよ。{w}{c}",
-   "en": "【Kikyo】{r}Just the line for a place like this.{w}{c}",
+   "en": "【Kikyo】{r}Just the line for a place like{r}this.{w}{c}",
    "tl": "Just the line for a place like this."
   },
   {
@@ -2043,7 +2043,7 @@
   {
    "id": "SC_S/171/72/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}あはは、{r}そんな風にいってくれるのかい？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Ahaha, you'd really say that for me?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Ahaha, you'd really say that for{r}me?{w}{c}",
    "tl": "Ahaha, you'd really say that for me?"
   },
   {
@@ -2071,7 +2071,7 @@
   {
    "id": "SC_S/171/74/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}そ、そんな顔、おしでないよ。{r}周りが変に思うだろう？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}D-Don't make that face. People{r}around us will think it's odd, won't{w}{c}【Kikyo】{r}they?{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}D-Don't make that face. People{r}around us will think it's odd,{w}{c}【Kikyo】{r}won't they?{w}{c}",
    "tl": "D-Don't make that face. People around us will think it's odd, won't they?"
   },
   {
@@ -2157,7 +2157,7 @@
   {
    "id": "SC_S/171/78/7",
    "jp": "【桔梗】{r}なに、あたしらも{r}今来たところさ。{w}{c}",
-   "en": "【Kikyo】{r}Oh, we only just got here ourselves.{w}{c}",
+   "en": "【Kikyo】{r}Oh, we only just got here{r}ourselves.{w}{c}",
    "tl": "Oh, we only just got here ourselves."
   },
   {
@@ -2405,7 +2405,7 @@
   {
    "id": "SC_S/171/88/4",
    "jp": "【お凛】{r}{l}気概{(}きがい{)}のあるお侍もいなけりゃ{r}{l}懐{(}ふところ{)}を{l}膨{(}ふく{)}らました商人も来ない、{w}{c}",
-   "en": "【Orin】{r}No samurai with any spirit, no{r}merchants with fat purses coming by,{w}{c}",
+   "en": "【Orin】{r}No samurai with any spirit, no{r}merchants with fat purses coming{w}{c}【Orin】{r}by,{w}{c}",
    "tl": "No samurai with any spirit, no merchants with fat purses coming by,"
   },
   {
@@ -2737,7 +2737,7 @@
   {
    "id": "SC_S/171/98/2",
    "jp": "{w30}{sbi0}{bk1}{w30}{sbi0}{bk2}{w10}{sbi0}{bk1}{w30}【桔梗】{r}長い年月を経て尚、こうして{r}いい音を奏でるものもあるってのにね。{w}{c}",
-   "en": "{w30}{sbi0}{bk1}{w30}{sbi0}{bk2}{w10}{sbi0}{bk1}{w30}【Kikyo】{r}Even though some things, after long{r}years, still play a lovely tune like{w}{c}【Kikyo】{r}this.{w}{c}",
+   "en": "{w30}{sbi0}{bk1}{w30}{sbi0}{bk2}{w10}{sbi0}{bk1}{w30}【Kikyo】{r}Even though some things, after long{r}years, still play a lovely tune{w}{c}【Kikyo】{r}like this.{w}{c}",
    "tl": "Even though some things, after long years, still play a lovely tune like this."
   },
   {
@@ -2940,7 +2940,7 @@
   {
    "id": "SC_S/171/99/24",
    "jp": "【桔梗】{r}あんた、大事に使ってるね。{w}{c}",
-   "en": "【Kikyo】{r}You take good care of it, don't you.{w}{c}",
+   "en": "【Kikyo】{r}You take good care of it, don't{r}you.{w}{c}",
    "tl": "You take good care of it, don't you."
   },
   {
@@ -3042,7 +3042,7 @@
   {
    "id": "SC_S/171/99/41",
    "jp": "【お葉】{r}声がつぶれて唄も唄えず、{r}{l}病{(}やまい{)}がうつると客も避けます。{w}{c}",
-   "en": "【Oyo】{r}my voice is ruined and I cannot{r}sing, and customers shun me for fear{w}{c}【Oyo】{r}of catching it.{w}{c}",
+   "en": "【Oyo】{r}my voice is ruined and I cannot{r}sing, and customers shun me for{w}{c}【Oyo】{r}fear of catching it.{w}{c}",
    "tl": "my voice is ruined and I cannot sing, and customers shun me for fear of catching it."
   },
   {
@@ -3212,7 +3212,7 @@
   {
    "id": "SC_S/171/109/4",
    "jp": "【お葉】{r}何の役にも立たないもの。{r}この吉原には必要のない―――、{w}{c}",
-   "en": "【Oyo】{r}Something of no use at all.{r}Something this Yoshiwara has no need{w}{c}【Oyo】{r}for—,{w}{c}",
+   "en": "【Oyo】{r}Something of no use at all.{r}Something this Yoshiwara has no{w}{c}【Oyo】{r}need for—,{w}{c}",
    "tl": "Something of no use at all. Something this Yoshiwara has no need for—,"
   },
   {
@@ -3640,7 +3640,7 @@
   {
    "id": "SC_S/171/119/19",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01803}【桔梗】{r}それにあの娘は、{r}もう・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}And besides, that girl is already...{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}And besides, that girl is{r}already...{w}{c}",
    "tl": "And besides, that girl is already..."
   },
   {

@@ -261,7 +261,7 @@
   {
    "id": "SC_S/202/10/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}それじゃ、村に戻るとしよう。{r}人が来ると厄介だ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Well then, let's head back to the{r}village. It'll be trouble if someone{w}{c}【Kudo】{r}comes.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Well then, let's head back to the{r}village. It'll be trouble if{w}{c}【Kudo】{r}someone comes.{w}{c}",
    "tl": "Well then, let's head back to the village. It'll be trouble if someone comes."
   },
   {
@@ -1035,7 +1035,7 @@
   {
    "id": "SC_S/202/30/38",
    "jp": "{sbi0}{bk2}{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se44}{sbr1}{se212}{fz}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg5160}{w20}{fi}鬼哭村―――夜九ツ半刻{focw20}{sbi0}{bk0}{w80}{sbo3}{bk1}{w30}{sbr0}{se105}{sbr1}{se107}{sbr2}{se31}{sbr3}{se212}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4359}{w30}{fi}屋敷内{focw60}【風祭】{r}うう～ん・・・むにゃむにゃ。{r}水が・・・水がァ・・・。{w}{c}",
-   "en": "{sbi0}{bk2}{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se44}{sbr1}{se212}{fz}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg5160}{w20}{fi}Kikoku Village—1 a.m.{focw20}{sbi0}{bk0}{w80}{sbo3}{bk1}{w30}{sbr0}{se105}{sbr1}{se107}{sbr2}{se31}{sbr3}{se212}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4359}{w30}{fi}Inside the Manor{focw60}【Kazamatsuri】 Mmm...{r}mumble mumble... Water... wateeer...{w}{c}",
+   "en": "{sbi0}{bk2}{mo3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se44}{sbr1}{se212}{fz}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi5}{bg5160}{w20}{fi}Kikoku Village—1 a.m.{focw20}{sbi0}{bk0}{w80}{sbo3}{bk1}{w30}{sbr0}{se105}{sbr1}{se107}{sbr2}{se31}{sbr3}{se212}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4359}{w30}{fi}Inside the Manor{focw60}【Kazamatsuri】{r}Mmm... mumble mumble...{w}{c}Water... wateeer...{w}{c}",
    "tl_cap": "Kikoku Village—1 a.m.",
    "tl": "Inside the Manor{focw60}【Kazamatsuri】 / Mmm... mumble mumble... / Water... wateeer..."
   },
@@ -1260,7 +1260,7 @@
   {
    "id": "SC_S/202/40/8",
    "jp": "【九角】{r}離れの屋敷には、{r}{l}美里　藍{(}あのおんな{)}がいる。{w}{c}",
-   "en": "【Kozunu】{r}Aoi Misato is in the detached manor.{w}{c}",
+   "en": "【Kozunu】{r}Aoi Misato is in the detached{r}manor.{w}{c}",
    "tl": "Aoi Misato is in the detached manor."
   },
   {
@@ -1313,7 +1313,7 @@
   {
    "id": "SC_S/202/41/1",
    "jp": "【九角】{r}では、これを持っていけ。{r}お前も用心するようにな。{w}{c}",
-   "en": "【Kozunu】{r}Then take this. Be careful yourself.{w}{c}",
+   "en": "【Kozunu】{r}Then take this. Be careful{r}yourself.{w}{c}",
    "tl": "Then take this. Be careful yourself."
   },
   {
@@ -1330,7 +1330,7 @@
   {
    "id": "SC_S/202/42/1",
    "jp": "【九角】{r}では、これを持っていけ。{r}お前も用心するようにな。{w}{c}",
-   "en": "【Kozunu】{r}Then take this. Be careful yourself.{w}{c}",
+   "en": "【Kozunu】{r}Then take this. Be careful{r}yourself.{w}{c}",
    "tl": "Then take this. Be careful yourself."
   },
   {
@@ -1347,7 +1347,7 @@
   {
    "id": "SC_S/202/43/1",
    "jp": "【九角】{r}では、これを持っていけ。{r}お前も用心するようにな。{w}{c}",
-   "en": "【Kozunu】{r}Then take this. Be careful yourself.{w}{c}",
+   "en": "【Kozunu】{r}Then take this. Be careful{r}yourself.{w}{c}",
    "tl": "Then take this. Be careful yourself."
   },
   {
@@ -1637,7 +1637,7 @@
   {
    "id": "SC_S/202/61/3",
    "jp": "【美里】{r}{l}龍閃組{(}わたしたち{)}の目的は、{r}幕敵を斃すためではないと。{w}{c}",
-   "en": "【Misato】{r}The Ryusengumi's purpose isn't to{r}strike down the shogunate's enemies.{w}{c}",
+   "en": "【Misato】{r}The Ryusengumi's purpose isn't to{r}strike down the shogunate's{w}{c}【Misato】{r}enemies.{w}{c}",
    "tl": "The Ryusengumi's purpose isn't to strike down the shogunate's enemies."
   },
   {
@@ -1649,7 +1649,7 @@
   {
    "id": "SC_S/202/61/5",
    "jp": "【美里】{r}そのために、この江戸を―――{r}大切なものを護りたいだけなんです。{w}{c}",
-   "en": "【Misato】{r}and for that, we only want to{r}protect this Edo—the things that are{w}{c}【Misato】{r}precious.{w}{c}",
+   "en": "【Misato】{r}and for that, we only want to{r}protect this Edo—the things that{w}{c}【Misato】{r}are precious.{w}{c}",
    "tl": "and for that, we only want to protect this Edo—the things that are precious."
   },
   {
@@ -2562,7 +2562,7 @@
   {
    "id": "SC_S/202/102/1",
    "jp": "【九角】{r}離れには、行かなかったのか？{w}{c}",
-   "en": "【Kozunu】{r}You didn't go to the detached manor?{w}{c}",
+   "en": "【Kozunu】{r}You didn't go to the detached{r}manor?{w}{c}",
    "tl": "You didn't go to the detached manor?"
   },
   {
@@ -2597,13 +2597,13 @@
   {
    "id": "SC_S/202/103/4",
    "jp": "【九角】{r}お前には、兄弟はいるか？{w}{c}",
-   "en": "【Kozunu】{r}do you have any brothers or sisters?{w}{c}",
+   "en": "【Kozunu】{r}do you have any brothers or{r}sisters?{w}{c}",
    "tl": "do you have any brothers or sisters?"
   },
   {
    "id": "SC_S/202/103/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}何、深く考えずともよい。{r}兄でも、妹でも―――、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Now, don't think too hard about it.{r}An older brother, a younger sister—,{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Now, don't think too hard about it.{r}An older brother, a younger{w}{c}【Kozunu】{r}sister—,{w}{c}",
    "tl": "Now, don't think too hard about it. An older brother, a younger sister—,"
   },
   {
@@ -2694,7 +2694,7 @@
   {
    "id": "SC_S/202/108/1",
    "jp": "【九角】{r}確かに、そういう事もあろうな。{r}自分に近いものだからこそ、{w}{c}",
-   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to oneself,{w}{c}",
+   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to{w}{c}【Kozunu】{r}oneself,{w}{c}",
    "tl": "Yes, that can happen too. Precisely because they're so close to oneself,"
   },
   {
@@ -2734,7 +2734,7 @@
   {
    "id": "SC_S/202/110/1",
    "jp": "【九角】{r}確かに、そういう事もあろうな。{r}自分に近いものだからこそ、{w}{c}",
-   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to oneself,{w}{c}",
+   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to{w}{c}【Kozunu】{r}oneself,{w}{c}",
    "tl": "Yes, that can happen too. Precisely because they're so close to oneself,"
   },
   {
@@ -2809,7 +2809,7 @@
   {
    "id": "SC_S/202/113/5",
    "jp": "【九角】{r}しかし一方で{r}この村の住人たちを見渡せば、{w}{c}",
-   "en": "【Kozunu】{r}Yet on the other hand, when I look{r}out over the people of this village,{w}{c}",
+   "en": "【Kozunu】{r}Yet on the other hand, when I look{r}out over the people of this{w}{c}【Kozunu】{r}village,{w}{c}",
    "tl": "Yet on the other hand, when I look out over the people of this village,"
   },
   {
@@ -2967,7 +2967,7 @@
   {
    "id": "SC_S/202/117/1",
    "jp": "【九角】{r}お前もこの村の下忍たちと同じ、{r}純朴な心を持っているのだな・・・。{w}{c}",
-   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this village...{w}{c}",
+   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this{w}{c}【Kozunu】{r}village...{w}{c}",
    "tl": "You have the same simple heart as the lesser ninjas of this village..."
   },
   {
@@ -3018,7 +3018,7 @@
   {
    "id": "SC_S/202/120/1",
    "jp": "【九角】{r}お前もこの村の下忍たちと同じ、{r}純朴な心を持っているのだな・・・。{w}{c}",
-   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this village...{w}{c}",
+   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this{w}{c}【Kozunu】{r}village...{w}{c}",
    "tl": "You have the same simple heart as the lesser ninjas of this village..."
   },
   {
@@ -3150,7 +3150,7 @@
   {
    "id": "SC_S/202/126/6",
    "jp": "【九角】{r}ここに鬼道衆が根付いてすぐ、{r}彼ら自らが始めた事なのだ―――。{w}{c}",
-   "en": "【Kozunu】{r}It's something they started{r}themselves, as soon as the Kido Clan{w}{c}【Kozunu】{r}took root here—.{w}{c}",
+   "en": "【Kozunu】{r}It's something they started{r}themselves, as soon as the Kido{w}{c}【Kozunu】{r}Clan took root here—.{w}{c}",
    "tl": "It's something they started themselves, as soon as the Kido Clan took root here—."
   },
   {
@@ -4472,7 +4472,7 @@
   {
    "id": "SC_S/202/174/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}若は頼ってくる者を拒みはしないし、{r}彼らの信頼に応えようと必死だ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}The young lord never turns away{r}those who rely on him, and he's{w}{c}【Kudo】{r}desperate to live up to their trust.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}The young lord never turns away{r}those who rely on him, and he's{w}{c}【Kudo】{r}desperate to live up to their{r}trust.{w}{c}",
    "tl": "The young lord never turns away those who rely on him, and he's desperate to live up to their trust."
   },
   {
@@ -4501,7 +4501,7 @@
   {
    "id": "SC_S/202/175/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}若は頼ってくる者を拒みはしないし、{r}彼らの信頼に応えようと必死だ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}The young lord never turns away{r}those who rely on him, and he's{w}{c}【Kudo】{r}desperate to live up to their trust.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}The young lord never turns away{r}those who rely on him, and he's{w}{c}【Kudo】{r}desperate to live up to their{r}trust.{w}{c}",
    "tl": "The young lord never turns away those who rely on him, and he's desperate to live up to their trust."
   },
   {
@@ -4611,7 +4611,7 @@
   {
    "id": "SC_S/202/179/2",
    "jp": "【九桐】{r}それがたとえ、どんな立場に{r}ある者でもな・・・。{w}{c}",
-   "en": "【Kudo】{r}No matter what position they hold...{w}{c}",
+   "en": "【Kudo】{r}No matter what position they{r}hold...{w}{c}",
    "tl": "No matter what position they hold..."
   },
   {
@@ -4799,7 +4799,7 @@
   {
    "id": "SC_S/202/189/2",
    "jp": "【九桐】{r}庇護する対象としてではなく、{r}また{l}命{(}めい{)}を下す部下としてだけでなく、{w}{c}",
-   "en": "【Kudo】{r}Not as someone to protect, and not{r}only as a subordinate to give orders{w}{c}【Kudo】{r}to,{w}{c}",
+   "en": "【Kudo】{r}Not as someone to protect, and not{r}only as a subordinate to give{w}{c}【Kudo】{r}orders to,{w}{c}",
    "tl": "Not as someone to protect, and not only as a subordinate to give orders to,"
   },
   {

@@ -50,7 +50,7 @@
   {
    "id": "SC_S/211/0/7",
    "jp": "【九角】{r}ですが、{r}あれも一人の―――人間です。{w}{c}",
-   "en": "【Kozunu】{r}But she too is a single—human being.{w}{c}",
+   "en": "【Kozunu】{r}But she too is a single—human{r}being.{w}{c}",
    "tl": "But she too is a single—human being."
   },
   {
@@ -92,7 +92,7 @@
   {
    "id": "SC_S/211/0/14",
    "jp": "【九角】{r}互いの道が{r}交わる日が来るならば、{w}{c}",
-   "en": "【Kozunu】{r}if a day comes when our paths cross,{w}{c}",
+   "en": "【Kozunu】{r}if a day comes when our paths{r}cross,{w}{c}",
    "tl": "if a day comes when our paths cross,"
   },
   {
@@ -216,7 +216,7 @@
   {
    "id": "SC_S/211/3/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}そうか、風祭は{r}聞かされていなかったのか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}I see, Kazamatsuri hadn't been told.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}I see, Kazamatsuri hadn't been{r}told.{w}{c}",
    "tl": "I see, Kazamatsuri hadn't been told."
   },
   {
@@ -434,7 +434,7 @@
   {
    "id": "SC_S/211/13/4",
    "jp": "【桔梗】{r}病弱な将軍一人殺したところで、何かが{r}すぐに変わるって訳でもないのにねェ。{w}{c}",
-   "en": "【Kikyo】{r}Even if you kill one sickly shogun,{r}it's not as if anything would change{w}{c}【Kikyo】{r}right away.{w}{c}",
+   "en": "【Kikyo】{r}Even if you kill one sickly shogun,{r}it's not as if anything would{w}{c}【Kikyo】{r}change right away.{w}{c}",
    "tl": "Even if you kill one sickly shogun, it's not as if anything would change right away."
   },
   {
@@ -470,7 +470,7 @@
   {
    "id": "SC_S/211/13/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}何だ、それじゃ将軍の影武者を使って{r}幕敵を{l}一網打尽{(}いちもうだじん{)}にしようって{l}魂胆{(}こんたん{)}か。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}What, so they're gonna use a body{r}double of the shogun to round up the{w}{c}【Kazamatsuri】{r}shogunate's enemies all at once?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}What, so they're gonna use a body{r}double of the shogun to round up{w}{c}【Kazamatsuri】{r}the shogunate's enemies all at{r}once?{w}{c}",
    "tl": "What, so they're gonna use a body double of the shogun to round up the shogunate's enemies all at once?"
   },
   {
@@ -915,7 +915,7 @@
   {
    "id": "SC_S/211/25/9",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}あんたを今まで紹介しなかったのも{r}他意があっての事じゃないんだよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}It wasn't for any particular reason{r}that we never introduced you before.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}It wasn't for any particular reason{r}that we never introduced you{w}{c}【Kikyo】{r}before.{w}{c}",
    "tl": "It wasn't for any particular reason that we never introduced you before."
   },
   {
@@ -1567,13 +1567,13 @@
   {
    "id": "SC_S/211/45/22",
    "jp": "【九角】{r}ああ、そうだ。{r}それに端々に、糸が見えるだろう？{w}{c}",
-   "en": "【Kozunu】{r}Yes, that's right. And you can see{r}the strings at its edges, can't you?{w}{c}",
+   "en": "【Kozunu】{r}Yes, that's right. And you can see{r}the strings at its edges, can't{w}{c}【Kozunu】{r}you?{w}{c}",
    "tl": "Yes, that's right. And you can see the strings at its edges, can't you?"
   },
   {
    "id": "SC_S/211/45/23",
    "jp": "【九角】{r}目に見えぬような細さだが、{r}しっかりと手足に繋がっている。{w}{c}",
-   "en": "【Kozunu】{r}They're so fine you can barely see{r}them, but they're firmly tied to its{w}{c}【Kozunu】{r}arms and legs.{w}{c}",
+   "en": "【Kozunu】{r}They're so fine you can barely see{r}them, but they're firmly tied to{w}{c}【Kozunu】{r}its arms and legs.{w}{c}",
    "tl": "They're so fine you can barely see them, but they're firmly tied to its arms and legs."
   },
   {
@@ -1633,7 +1633,7 @@
   {
    "id": "SC_S/211/45/33",
    "jp": "【雹】{r}どうやら、{r}糸が弱っていたようにござります。{w}{c}",
-   "en": "【Hyo】{r}It seems its strings had grown weak.{w}{c}",
+   "en": "【Hyo】{r}It seems its strings had grown{r}weak.{w}{c}",
    "tl": "It seems its strings had grown weak."
   },
   {
@@ -2102,7 +2102,7 @@
   {
    "id": "SC_S/211/63/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}そう声を荒げる事ではあるまい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}There's no need to raise your voice.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}There's no need to raise your{r}voice.{w}{c}",
    "tl": "There's no need to raise your voice."
   },
   {
@@ -2952,7 +2952,7 @@
   {
    "id": "SC_S/211/89/28",
    "jp": "【九角】{r}たとえ目的を果す事ができなくとも{r}必ず生きてここへ戻れ。{w}{c}",
-   "en": "【Kozunu】{r}Even if you cannot achieve your{r}goal, you must come back here alive.{w}{c}",
+   "en": "【Kozunu】{r}Even if you cannot achieve your{r}goal, you must come back here{w}{c}【Kozunu】{r}alive.{w}{c}",
    "tl": "Even if you cannot achieve your goal, you must come back here alive."
   },
   {
@@ -3966,7 +3966,7 @@
   {
    "id": "SC_S/211/139/1",
    "jp": "【九角】{r}野山に遊ぶ子らを見るうち、{r}思うようになった事がある。{w}{c}",
-   "en": "【Kozunu】{r}Watching the children play in the{r}fields and hills, I've come to think{w}{c}【Kozunu】{r}something.{w}{c}",
+   "en": "【Kozunu】{r}Watching the children play in the{r}fields and hills, I've come to{w}{c}【Kozunu】{r}think something.{w}{c}",
    "tl": "Watching the children play in the fields and hills, I've come to think something."
   },
   {
@@ -4032,7 +4032,7 @@
   {
    "id": "SC_S/211/139/12",
    "jp": "【嵐王】{r}我らの持つ復讐の念は親から子へと{r}脈々と受け継がれねばなりませぬ。{w}{c}",
-   "en": "【Ran'o】{r}Our will for revenge must be handed{r}down unbroken, from parent to child.{w}{c}",
+   "en": "【Ran'o】{r}Our will for revenge must be handed{r}down unbroken, from parent to{w}{c}【Ran'o】{r}child.{w}{c}",
    "tl": "Our will for revenge must be handed down unbroken, from parent to child."
   },
   {
@@ -4642,7 +4642,7 @@
   {
    "id": "SC_S/211/160/16",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}お前の持ち方では、肘に力が入りすぎ{r}手首の自由が殺されてしまっている。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}The way you hold it, you put too{r}much strength in your elbow and kill{w}{c}【Kozunu】{r}the freedom of your wrist.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}The way you hold it, you put too{r}much strength in your elbow and{w}{c}【Kozunu】{r}kill the freedom of your wrist.{w}{c}",
    "tl": "The way you hold it, you put too much strength in your elbow and kill the freedom of your wrist."
   },
   {
@@ -4708,7 +4708,7 @@
   {
    "id": "SC_S/211/160/27",
    "jp": "【下忍・弐】{r}考えを改めましてございますッ。{r}どうかッ―――！！{w}{c}",
-   "en": "【Lesser Ninja 2】{r}have changed our thinking. Please—!!{w}{c}",
+   "en": "【Lesser Ninja 2】{r}have changed our thinking.{r}Please—!!{w}{c}",
    "tl": "have changed our thinking. Please—!!"
   },
   {
@@ -5222,7 +5222,7 @@
   {
    "id": "SC_S/211/181/15",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}やはり、普段から鍛錬を{l}怠{(}おこた{)}らない{r}者同士の闘いは、見ごたえがあるな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}As I thought, a fight between men{r}who never slack in their training is{w}{c}【Kudo】{r}worth watching.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}As I thought, a fight between men{r}who never slack in their training{w}{c}【Kudo】{r}is worth watching.{w}{c}",
    "tl": "As I thought, a fight between men who never slack in their training is worth watching."
   },
   {
@@ -5300,7 +5300,7 @@
   {
    "id": "SC_S/211/181/28",
    "jp": "【下忍・弐】{r}考えを改めましてございますッ。{r}どうかッ―――！！{w}{c}",
-   "en": "【Lesser Ninja 2】{r}have changed our thinking. Please—!!{w}{c}",
+   "en": "【Lesser Ninja 2】{r}have changed our thinking.{r}Please—!!{w}{c}",
    "tl": "have changed our thinking. Please—!!"
   },
   {
@@ -5554,7 +5554,7 @@
   {
    "id": "SC_S/211/191/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}なるほど、確かにお前たちの本領は{r}多数による一斉攻撃にあるからな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}I see, your true strength does lie{r}in attacking all at once in numbers.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}I see, your true strength does lie{r}in attacking all at once in{w}{c}【Kudo】{r}numbers.{w}{c}",
    "tl": "I see, your true strength does lie in attacking all at once in numbers."
   },
   {

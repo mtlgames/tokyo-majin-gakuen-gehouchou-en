@@ -263,7 +263,7 @@
   {
    "id": "SC_S/82/2/0",
    "jp": "【御厨】{r}あァ、{r}やはりお前たちは頼りになる。{w}{c}",
-   "en": "【Mikuriya】{r}Yeah, you lot really are dependable.{w}{c}",
+   "en": "【Mikuriya】{r}Yeah, you lot really are{r}dependable.{w}{c}",
    "tl": "Yeah, you lot really are dependable."
   },
   {
@@ -274,7 +274,7 @@
   {
    "id": "SC_S/82/3/0",
    "jp": "【御厨】{r}あァ、{r}やはりお前たちは頼りになる。{w}{c}",
-   "en": "【Mikuriya】{r}Yeah, you lot really are dependable.{w}{c}",
+   "en": "【Mikuriya】{r}Yeah, you lot really are{r}dependable.{w}{c}",
    "tl": "Yeah, you lot really are dependable."
   },
   {
@@ -387,7 +387,7 @@
   {
    "id": "SC_S/82/10/5",
    "jp": "【雄慶】{r}大方、鬼の名を語れば、{r}警護の人間も{l}怯{(}ひる{)}むと考えたのだろう。{w}{c}",
-   "en": "【Yukei】{r}Most likely they thought invoking{r}the oni's name would make the guards{w}{c}【Yukei】{r}flinch.{w}{c}",
+   "en": "【Yukei】{r}Most likely they thought invoking{r}the oni's name would make the{w}{c}【Yukei】{r}guards flinch.{w}{c}",
    "tl": "Most likely they thought invoking the oni's name would make the guards flinch."
   },
   {
@@ -501,7 +501,7 @@
   {
    "id": "SC_S/82/10/24",
    "jp": "【美里】{r}ぱっと咲いて散ってしまうあの{l}儚{(}はかな{)}さこそ{r}江戸ッ子好みの美しさなんでしょうね。{w}{c}",
-   "en": "【Misato】{r}that fleeting way they burst into{r}bloom and scatter must be the beauty{w}{c}【Misato】{r}Edo folk love.{w}{c}",
+   "en": "【Misato】{r}that fleeting way they burst into{r}bloom and scatter must be the{w}{c}【Misato】{r}beauty Edo folk love.{w}{c}",
    "tl": "that fleeting way they burst into bloom and scatter must be the beauty Edo folk love."
   },
   {
@@ -803,7 +803,7 @@
   {
    "id": "SC_S/82/20/12",
    "jp": "【京梧】{r}あれが人形に見えるかよ？{w}{c}",
-   "en": "【Kyogo】{r}Does that look like a puppet to you?{w}{c}",
+   "en": "【Kyogo】{r}Does that look like a puppet to{r}you?{w}{c}",
    "tl": "Does that look like a puppet to you?"
   },
   {
@@ -857,7 +857,7 @@
   {
    "id": "SC_S/82/20/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}今頃、鬼道衆の人たちもどこかで{r}見ているのかしら・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}I wonder if the Kido Clan is{r}watching from somewhere right now...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}I wonder if the Kido Clan is{r}watching from somewhere right{w}{c}【Misato】{r}now...{w}{c}",
    "tl": "I wonder if the Kido Clan is watching from somewhere right now..."
   },
   {
@@ -1422,7 +1422,7 @@
   {
    "id": "SC_S/82/31/57",
    "jp": "【雹】{r}そなたらには{r}それだけ申せば充分であろう？{w}{c}",
-   "en": "【Hyo】{r}Surely that is all you need be told?{w}{c}",
+   "en": "【Hyo】{r}Surely that is all you need be{r}told?{w}{c}",
    "tl": "Surely that is all you need be told?"
   },
   {
@@ -1770,7 +1770,7 @@
   {
    "id": "SC_S/82/43/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00201}【美里】{r}ただ将軍を、徳川家を護るために{r}重臣の方々が仕方なく―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}To protect the shogun and the{r}Tokugawa house, the senior retainers{w}{c}【Misato】{r}had no choice but to—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00201}【Misato】{r}To protect the shogun and the{r}Tokugawa house, the senior{w}{c}【Misato】{r}retainers had no choice but to—{w}{c}",
    "tl": "To protect the shogun and the Tokugawa house, the senior retainers had no choice but to—"
   },
   {
@@ -1788,13 +1788,13 @@
   {
    "id": "SC_S/82/43/5",
    "jp": "【雹】{r}徳川の正義のためなら、殺されても{r}仕方なかったというのかえ！？{w}{c}",
-   "en": "【Hyo】{r}You say it could not be helped that{r}they were killed, for the Tokugawa's{w}{c}【Hyo】{r}justice!?{w}{c}",
+   "en": "【Hyo】{r}You say it could not be helped that{r}they were killed, for the{w}{c}【Hyo】{r}Tokugawa's justice!?{w}{c}",
    "tl": "You say it could not be helped that they were killed, for the Tokugawa's justice!?"
   },
   {
    "id": "SC_S/82/43/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00103}【京梧】{r}そうじゃねェ・・・、{r}そうじゃねェよ、けどな―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00103}【Kyogo】{r}That ain't it... That ain't it, but—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00103}【Kyogo】{r}That ain't it... That ain't it,{r}but—{w}{c}",
    "tl": "That ain't it... That ain't it, but—"
   },
   {

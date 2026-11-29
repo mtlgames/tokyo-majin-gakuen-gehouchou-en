@@ -397,13 +397,13 @@
   {
    "id": "SC_S/31/3/9",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【京梧】{r}豆腐屋や{l}納豆{(}なっとう{)}売りじゃあるまいし、{r}こんな朝早く起こすんじゃねェよッ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}We ain't tofu sellers or natto{r}peddlers. Don't wake me up this damn{w}{c}【Kyogo】{r}early!{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00105}【Kyogo】{r}We ain't tofu sellers or natto{r}peddlers. Don't wake me up this{w}{c}【Kyogo】{r}damn early!{w}{c}",
    "tl": "We ain't tofu sellers or natto peddlers. Don't wake me up this damn early!"
   },
   {
    "id": "SC_S/31/3/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}一日の始まりに、朝日を{l}拝{(}おが{)}む―――、{r}それが、健全なる{l}心身{(}しんしん{)}を{l}育{(}はぐく{)}む。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Greeting the morning sun at the{r}start of the day—that builds a sound{w}{c}【Yukei】{r}body and mind.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Greeting the morning sun at the{r}start of the day—that builds a{w}{c}【Yukei】{r}sound body and mind.{w}{c}",
    "tl": "Greeting the morning sun at the start of the day—that builds a sound body and mind."
   },
   {
@@ -625,7 +625,7 @@
   {
    "id": "SC_S/31/3/47",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}この{l}鈍{(}なまく{)}ら{l}剣士{(}けんし{)}がッ！！{r}その腐った{l}性根{(}しょうね{)}叩き直してくれるッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}You blunt-bladed swordsman!! I'll{r}beat that rotten spirit out of you!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}You blunt-bladed swordsman!!{r}I'll beat that rotten spirit out of{w}{c}【Yukei】{r}you!!{w}{c}",
    "tl": "You blunt-bladed swordsman!! / I'll beat that rotten spirit out of you!!"
   },
   {
@@ -721,7 +721,7 @@
   {
    "id": "SC_S/31/3/63",
    "jp": "【京梧】{r}んな馬鹿なッ。何で将軍が{r}こんなボロ寺に寄贈なんてすんだよ。{w}{c}",
-   "en": "【Kyogo】{r}Don't be stupid. Why would the{r}shogun donate anything to this dump?{w}{c}",
+   "en": "【Kyogo】{r}Don't be stupid. Why would the{r}shogun donate anything to this{w}{c}【Kyogo】{r}dump?{w}{c}",
    "tl": "Don't be stupid. Why would the shogun donate anything to this dump?"
   },
   {
@@ -1259,7 +1259,7 @@
   {
    "id": "SC_S/31/24/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}しかし、先日のような妖異が、{r}また起こらないとは限らぬぞ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}But there's no telling another{r}strange happening like the other day{w}{c}【Yukei】{r}won't occur.{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}But there's no telling another{r}strange happening like the other{w}{c}【Yukei】{r}day won't occur.{w}{c}",
    "tl": "But there's no telling another strange happening like the other day won't occur."
   },
   {
@@ -1312,7 +1312,7 @@
   {
    "id": "SC_S/31/25/2",
    "jp": "【京梧】{r}ひとりで行動した方が、{r}面倒臭くねェしよ。{w}{c}",
-   "en": "【Kyogo】{r}Goin' it alone is a lot less hassle.{w}{c}",
+   "en": "【Kyogo】{r}Goin' it alone is a lot less{r}hassle.{w}{c}",
    "tl": "Goin' it alone is a lot less hassle."
   },
   {
@@ -1330,7 +1330,7 @@
   {
    "id": "SC_S/31/25/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}{l}刀{(}こいつ{)}がありゃ、何とかなんだろ。{r}今までだって、そうしてきたんだしよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Long as I got my sword, it'll work{r}out. That's how I've always done it.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Long as I got my sword, it'll work{r}out.{w}{c}【Kyogo】{r}That's how I've always done it.{w}{c}",
    "tl": "Long as I got my sword, it'll work out. / That's how I've always done it."
   },
   {
@@ -1384,7 +1384,7 @@
   {
    "id": "SC_S/31/25/14",
    "jp": "【時諏佐】{r}最初からさ。{r}そこの仏像の影にね。{w}{c}",
-   "en": "【Tokisuza】{r}The whole time.{r}In the shadow of that Buddha statue.{w}{c}",
+   "en": "【Tokisuza】{r}The whole time. In the shadow of{r}that Buddha statue.{w}{c}",
    "tl": "The whole time. / In the shadow of that Buddha statue."
   },
   {
@@ -2116,7 +2116,7 @@
   {
    "id": "SC_S/31/58/8",
    "jp": "【京梧】{r}そうだ。これから、この{l}界隈{(}かいわい{)}で{r}噂になってる例の{l}桧神{(}ひのかみ{)}って野郎に{w}{c}",
-   "en": "【Kyogo】{r}I know. Maybe we oughta go see that{r}Hinokami guy everybody around here's{w}{c}【Kyogo】{r}talkin' about.{w}{c}",
+   "en": "【Kyogo】{r}I know. Maybe we oughta go see that{r}Hinokami guy everybody around{w}{c}【Kyogo】{r}here's talkin' about.{w}{c}",
    "tl": "I know. Maybe we oughta go see that Hinokami guy everybody around here's talkin' about."
   },
   {
@@ -2315,7 +2315,7 @@
   {
    "id": "SC_S/31/69/1",
    "jp": "【京梧】{r}このまま、ふたりで江戸の鬼退治って{r}{l}洒落{(}しゃれ{)}{l}込{(}こ{)}むのも、悪かねェかもな？{w}{c}",
-   "en": "【Kyogo】{r}the two of us could go oni-huntin'{r}in Edo just like this. Not bad, huh?{w}{c}",
+   "en": "【Kyogo】{r}the two of us could go oni-huntin'{r}in Edo just like this. Not bad,{w}{c}【Kyogo】{r}huh?{w}{c}",
    "tl": "the two of us could go oni-huntin' in Edo just like this. Not bad, huh?"
   },
   {
@@ -2332,7 +2332,7 @@
   {
    "id": "SC_S/31/70/1",
    "jp": "【京梧】{r}そんな{l}瞳{(}め{)}で見られても困るけどよ。{w}{c}",
-   "en": "【Kyogo】{r}so don't look at me with those eyes.{w}{c}",
+   "en": "【Kyogo】{r}so don't look at me with those{r}eyes.{w}{c}",
    "tl": "so don't look at me with those eyes."
   },
   {
@@ -2539,7 +2539,7 @@
   {
    "id": "SC_S/31/79/15",
    "jp": "【京梧】{r}そりゃそうさ。俺たちゃ、まだ、{r}{l}江戸{(}このまち{)}に着いたばかりだからな。{w}{c}",
-   "en": "【Kyogo】{r}Well, sure. We only just got to Edo.{w}{c}",
+   "en": "【Kyogo】{r}Well, sure. We only just got to{r}Edo.{w}{c}",
    "tl": "Well, sure. We only just got to Edo."
   },
   {
@@ -2963,7 +2963,7 @@
   {
    "id": "SC_S/31/93/5",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【桔梗】{r}ある日、そこの主が、そいつを斃そうと{r}その蛇に向かって、弓を射た。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【Kikyo】{r}One day, the master of the house,{r}meaning to kill it, shot an arrow at{w}{c}【Kikyo】{r}the snake.{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【Kikyo】{r}One day, the master of the house,{r}meaning to kill it, shot an arrow{w}{c}【Kikyo】{r}at the snake.{w}{c}",
    "tl": "One day, the master of the house, meaning to kill it, shot an arrow at the snake."
   },
   {
@@ -2993,7 +2993,7 @@
   {
    "id": "SC_S/31/93/10",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{fx}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}似てると思わないかい？{r}小石川の奇病と蛇の伝説―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{fx}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Don't you think they're alike?{r}Koishikawa's strange disease and the{w}{c}【Kikyo】{r}snake legend—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{fx}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4059}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Don't you think they're alike?{r}Koishikawa's strange disease and{w}{c}【Kikyo】{r}the snake legend—{w}{c}",
    "tl": "Don't you think they're alike? / Koishikawa's strange disease and the snake legend—"
   },
   {
@@ -3040,7 +3040,7 @@
   {
    "id": "SC_S/31/94/4",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}それじゃ、あんたたちも。{r}また、縁があったら―――。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well then, you two as well.{r}Until fate brings us together again—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Well then, you two as well. Until{r}fate brings us together again—{w}{c}",
    "tl": "Well then, you two as well. / Until fate brings us together again—"
   },
   {
@@ -3207,7 +3207,7 @@
   {
    "id": "SC_S/31/96/4",
    "jp": "{xa30497}【切れ長の目の女】{r}御免ね～、{r}悪いけど、一足遅かったみたい。{w}{c}",
-   "en": "{xa30497}【Almond-Eyed Woman】{r}So sorry!{r}Looks like you were a step too late.{w}{c}",
+   "en": "{xa30497}【Almond-Eyed Woman】{r}So sorry! Looks like you were a step{r}too late.{w}{c}",
    "tl": "So sorry! / Looks like you were a step too late."
   },
   {
@@ -4056,7 +4056,7 @@
   {
    "id": "SC_S/31/135/16",
    "jp": "【杏花】{r}早く長屋に戻って、記事をまとめないと{r}次の瓦版に間に合わないわ。{w}{c}",
-   "en": "【Kyoka】{r}If I don't hurry back to the row{r}house and write up my articles, I'll{w}{c}【Kyoka】{r}miss the next broadsheet.{w}{c}",
+   "en": "【Kyoka】{r}If I don't hurry back to the row{r}house and write up my articles,{w}{c}【Kyoka】{r}I'll miss the next broadsheet.{w}{c}",
    "tl": "If I don't hurry back to the row house and write up my articles, I'll miss the next broadsheet."
   },
   {
@@ -4153,7 +4153,7 @@
   {
    "id": "SC_S/31/135/32",
    "jp": "【京梧】{r}まさか、追い抜いたなんて{r}こたねェよな？{w}{c}",
-   "en": "【Kyogo】{r}Don't tell me we passed her, did we?{w}{c}",
+   "en": "【Kyogo】{r}Don't tell me we passed her, did{r}we?{w}{c}",
    "tl": "Don't tell me we passed her, did we?"
   },
   {
@@ -4273,13 +4273,13 @@
   {
    "id": "SC_S/31/135/52",
    "jp": "【京梧】{r}別にいいじゃねェか、{r}ちょっと話するぐれェ。{w}{c}",
-   "en": "【Kyogo】{r}What's the harm in talkin' a little?{w}{c}",
+   "en": "【Kyogo】{r}What's the harm in talkin' a{r}little?{w}{c}",
    "tl": "What's the harm in talkin' a little?"
   },
   {
    "id": "SC_S/31/135/53",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}それじゃ、{l}隠密{(}おんみつ{)}にならんだろ・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Then we'd hardly be secret agents...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Then we'd hardly be secret{r}agents...{w}{c}",
    "tl": "Then we'd hardly be secret agents..."
   },
   {
@@ -5285,7 +5285,7 @@
   {
    "id": "SC_S/31/169/9",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【杏花】{r}ある日、当主が、これを斃そうと、{r}弓を引き絞り、射たんだって。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【Kyoka】{r}One day, the head of the house,{r}meaning to kill it, drew his bow and{w}{c}【Kyoka】{r}let fly.{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5040}【Kyoka】{r}One day, the head of the house,{r}meaning to kill it, drew his bow{w}{c}【Kyoka】{r}and let fly.{w}{c}",
    "tl": "One day, the head of the house, meaning to kill it, drew his bow and let fly."
   },
   {
@@ -5303,13 +5303,13 @@
   {
    "id": "SC_S/31/169/12",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5041}【杏花】{r}屋敷の至る処に、右目を{l}腫{(}は{)}らした蛇が、{r}怨めしそうに現れ、{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5041}【Kyoka】{r}Snakes with swollen right eyes would{r}appear all over the mansion, glaring{w}{c}【Kyoka】{r}with hate,{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5041}【Kyoka】{r}Snakes with swollen right eyes would{r}appear all over the mansion,{w}{c}【Kyoka】{r}glaring with hate,{w}{c}",
    "tl": "Snakes with swollen right eyes would appear all over the mansion, glaring with hate,"
   },
   {
    "id": "SC_S/31/169/13",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5048}【杏花】{r}その蛇を見た人は、原因不明の病に倒れ{r}そのまま死んでしまったり・・・ね。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5048}【Kyoka】{r}and those who saw them fell to{r}unknown illnesses and died just like{w}{c}【Kyoka】{r}that...{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5048}【Kyoka】{r}and those who saw them fell to{r}unknown illnesses and died just{w}{c}【Kyoka】{r}like that...{w}{c}",
    "tl": "and those who saw them fell to unknown illnesses and died just like that..."
   },
   {
@@ -5539,7 +5539,7 @@
   {
    "id": "SC_S/31/173/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}奇病に鬼か・・・。寺に戻ったら、{r}先生に報告した方が良さそうだな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}A strange disease and oni... I'd{r}best report to the sensei when we're{w}{c}【Yukei】{r}back at the temple.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}A strange disease and oni... I'd{r}best report to the sensei when{w}{c}【Yukei】{r}we're back at the temple.{w}{c}",
    "tl": "A strange disease and oni... I'd best report to the sensei when we're back at the temple."
   },
   {
@@ -5647,7 +5647,7 @@
   {
    "id": "SC_S/31/173/19",
    "jp": "【犬神】{r}人の家に勝手に上がり込んで、名前を{r}名乗らぬとは、礼儀を知らぬ奴らだ。{w}{c}",
-   "en": "【Inugami】{r}walking into a man's home uninvited{r}and not giving your names. You've no{w}{c}【Inugami】{r}manners.{w}{c}",
+   "en": "【Inugami】{r}walking into a man's home uninvited{r}and not giving your names. You've{w}{c}【Inugami】{r}no manners.{w}{c}",
    "tl": "walking into a man's home uninvited and not giving your names. You've no manners."
   },
   {
@@ -6010,7 +6010,7 @@
   {
    "id": "SC_S/31/188/19",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}【犬神】{r}わかったか？{r}ちゃんと、そう伝えるんだぞ？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Got it?{r}Make sure you tell her exactly that.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}【Inugami】{r}Got it? Make sure you tell her{r}exactly that.{w}{c}",
    "tl": "Got it? / Make sure you tell her exactly that."
   },
   {
@@ -6050,7 +6050,7 @@
   {
    "id": "SC_S/31/190/0",
    "jp": "{xa30510}【犬神】{r}ふんッ。{r}友情など一文の得にもならん。{w}{c}",
-   "en": "{xa30510}【Inugami】{r}Hmph.{r}Friendship isn't worth a single mon.{w}{c}",
+   "en": "{xa30510}【Inugami】{r}Hmph. Friendship isn't worth a{r}single mon.{w}{c}",
    "tl": "Hmph. / Friendship isn't worth a single mon."
   },
   {
@@ -6414,13 +6414,13 @@
   {
    "id": "SC_S/31/198/22",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}別にいいじゃねェか、{r}ちょっと話するぐれェ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}What's the harm in talkin' a little?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}What's the harm in talkin' a{r}little?{w}{c}",
    "tl": "What's the harm in talkin' a little?"
   },
   {
    "id": "SC_S/31/198/23",
    "jp": "【雄慶】{r}それじゃ、{l}隠密{(}おんみつ{)}にならんだろ・・・。{w}{c}",
-   "en": "【Yukei】{r}Then we'd hardly be secret agents...{w}{c}",
+   "en": "【Yukei】{r}Then we'd hardly be secret{r}agents...{w}{c}",
    "tl": "Then we'd hardly be secret agents..."
   },
   {
@@ -6473,7 +6473,7 @@
   {
    "id": "SC_S/31/199/5",
    "jp": "【京梧】{r}ぺッ！！{r}お前ら、油断すんなよッ！！{w}{c}",
-   "en": "【Kyogo】{r}Ptoo!!{r}Don't let your guard down, you two!!{w}{c}",
+   "en": "【Kyogo】{r}Ptoo!! Don't let your guard down,{r}you two!!{w}{c}",
    "tl": "Ptoo!! / Don't let your guard down, you two!!"
   },
   {
@@ -6515,7 +6515,7 @@
   {
    "id": "SC_S/31/199/12",
    "jp": "【怪しげな若い男】{r}ここはやはり、{l}舶来{(}はくらい{)}の{r}{l}ふ{(}・{)}{l}り{(}・{)}{l}ん{(}・{)}{l}と{(}・{)}{l}ろ{(}・{)}{l}っ{(}・{)}{l}く{(}・{)}とやらが有効ですかね。{w}{c}",
-   "en": "【Suspicious Young Man】{r}Perhaps that foreign \"flintlock\"{r}thingamajig is the answer after all.{w}{c}",
+   "en": "【Suspicious Young Man】{r}Perhaps that foreign \"flintlock\"{r}thingamajig is the answer after{w}{c}【Suspicious Young Man】{r}all.{w}{c}",
    "tl": "Perhaps that foreign \"flintlock\" thingamajig is the answer after all."
   },
   {
@@ -6867,7 +6867,7 @@
   {
    "id": "SC_S/31/219/2",
    "jp": "【支奴】{r}その紙に記憶させた映像を、大気中の{r}{l}塵{(}ちり{)}や{l}埃{(}ほこり{)}に{l}投影{(}とうえい{)}する事ができんですよ。{w}{c}",
-   "en": "【Shido】{r}and it can project an image stored{r}in its paper onto the dust and motes{w}{c}【Shido】{r}in the air.{w}{c}",
+   "en": "【Shido】{r}and it can project an image stored{r}in its paper onto the dust and{w}{c}【Shido】{r}motes in the air.{w}{c}",
    "tl": "and it can project an image stored in its paper onto the dust and motes in the air."
   },
   {
@@ -6897,7 +6897,7 @@
   {
    "id": "SC_S/31/219/7",
    "jp": "【支奴】{r}何か記憶させたければ、いつでもあちき{r}の{l}工房{(}こうぼう{)}に来てもらっても構いませんよ。{w}{c}",
-   "en": "【Shido】{r}If you'd like it to store something,{r}feel free to stop by my workshop any{w}{c}【Shido】{r}time.{w}{c}",
+   "en": "【Shido】{r}If you'd like it to store something,{r}feel free to stop by my workshop{w}{c}【Shido】{r}any time.{w}{c}",
    "tl": "If you'd like it to store something, feel free to stop by my workshop any time."
   },
   {
@@ -6914,7 +6914,7 @@
   {
    "id": "SC_S/31/220/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{mi3}{mu30}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【雄慶】{r}陰陽道というのは、天文・{l}暦道{(}れきどう{)}と{r}{l}占筮{(}せんぜい{)}を中心とした{l}占術{(}せんじゅつ{)}と{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{mi3}{mu30}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Yukei】{r}Onmyodo is a secret teaching made up{r}of divination centered on astronomy,{w}{c}【Yukei】{r}calendars and augury,{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{mi3}{mu30}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Yukei】{r}Onmyodo is a secret teaching made up{r}of divination centered on{w}{c}【Yukei】{r}astronomy, calendars and augury,{w}{c}",
    "tl": "Onmyodo is a secret teaching made up of divination centered on astronomy, calendars and augury,"
   },
   {
@@ -6926,7 +6926,7 @@
   {
    "id": "SC_S/31/220/2",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【雄慶】{r}陰陽道の基本理念は{l}森羅万象{(}しんらばんしょう{)}について{r}その状態を{l}陰{(}いん{)}か{l}陽{(}よう{)}かで表す《{l}陰陽{(}いんよう{)}説》と{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【Yukei】{r}Onmyodo's basic principle unites the{r}Yin-Yang theory, which describes the{w}{c}【Yukei】{r}state of all creation as yin or{r}yang,{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【Yukei】{r}Onmyodo's basic principle unites the{r}Yin-Yang theory, which describes{w}{c}【Yukei】{r}the state of all creation as yin or{r}yang,{w}{c}",
    "tl": "Onmyodo's basic principle unites the Yin-Yang theory, which describes the state of all creation as yin or yang,"
   },
   {
@@ -6979,7 +6979,7 @@
   {
    "id": "SC_S/31/221/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【雄慶】{r}陰陽道というのは、天文・{l}暦道{(}れきどう{)}と{r}{l}占筮{(}せんぜい{)}を中心とした{l}占術{(}せんじゅつ{)}と{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Yukei】{r}Onmyodo is a secret teaching made up{r}of divination centered on astronomy,{w}{c}【Yukei】{r}calendars and augury,{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Yukei】{r}Onmyodo is a secret teaching made up{r}of divination centered on{w}{c}【Yukei】{r}astronomy, calendars and augury,{w}{c}",
    "tl": "Onmyodo is a secret teaching made up of divination centered on astronomy, calendars and augury,"
   },
   {
@@ -6991,7 +6991,7 @@
   {
    "id": "SC_S/31/221/2",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【雄慶】{r}陰陽道の基本理念は{l}森羅万象{(}しんらばんしょう{)}について{r}その状態を{l}陰{(}いん{)}か{l}陽{(}よう{)}かで表す《{l}陰陽{(}いんよう{)}説》と{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【Yukei】{r}Onmyodo's basic principle unites the{r}Yin-Yang theory, which describes the{w}{c}【Yukei】{r}state of all creation as yin or{r}yang,{w}{c}",
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5266}【Yukei】{r}Onmyodo's basic principle unites the{r}Yin-Yang theory, which describes{w}{c}【Yukei】{r}the state of all creation as yin or{r}yang,{w}{c}",
    "tl": "Onmyodo's basic principle unites the Yin-Yang theory, which describes the state of all creation as yin or yang,"
   },
   {
@@ -7195,7 +7195,7 @@
   {
    "id": "SC_S/31/227/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【支奴】{r}{l}湿気{(}しっけ{)}を帯びた空気が、気温との関係で{r}家屋の木材を{l}軋{(}きし{)}ませるのが{l}家鳴{(}や　な{)}り。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【Shido】{r}Damp air, depending on the{r}temperature, makes a house's timbers{w}{c}【Shido】{r}creak. That's your house-groans.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【Shido】{r}Damp air, depending on the{r}temperature, makes a house's{w}{c}【Shido】{r}timbers creak. That's your{r}house-groans.{w}{c}",
    "tl": "Damp air, depending on the temperature, makes a house's timbers creak. That's your house-groans."
   },
   {
@@ -7351,7 +7351,7 @@
   {
    "id": "SC_S/31/227/33",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【支奴】{r}それじゃ、あちきは{r}研究がありますんで、このへんで。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【Shido】{r}Well then, I have my research{r}waiting, so I'll take my leave here.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01300}【Shido】{r}Well then, I have my research{r}waiting, so I'll take my leave{w}{c}【Shido】{r}here.{w}{c}",
    "tl": "Well then, I have my research waiting, so I'll take my leave here."
   },
   {
@@ -7833,7 +7833,7 @@
   {
    "id": "SC_S/31/238/36",
    "jp": "【時諏佐】{r}女だからといって{l}侮{(}あなど{)}るんじゃないよ。{r}何せ、小鈴の弓の腕は、天下一品だ。{w}{c}",
-   "en": "【Tokisuza】{r}Don't go underestimating her just{r}because she's a girl. Kosuzu's skill{w}{c}【Tokisuza】{r}with a bow is second to none.{w}{c}",
+   "en": "【Tokisuza】{r}Don't go underestimating her just{r}because she's a girl. Kosuzu's{w}{c}【Tokisuza】{r}skill with a bow is second to none.{w}{c}",
    "tl": "Don't go underestimating her just because she's a girl. Kosuzu's skill with a bow is second to none."
   },
   {
@@ -7959,7 +7959,7 @@
   {
    "id": "SC_S/31/244/3",
    "jp": "【時諏佐】{r}何だい、新人いびりなんて{r}嫌らしい事はよしなよ、{pr34}。{w}{c}",
-   "en": "【Tokisuza】{r}What's this? Cut out that nasty{r}business of picking on the new girl,{w}{c}【Tokisuza】{r}{pr34}.{w}{c}",
+   "en": "【Tokisuza】{r}What's this? Cut out that nasty{r}business of picking on the new{w}{c}【Tokisuza】{r}girl, {pr34}.{w}{c}",
    "tl": "What's this? Cut out that nasty business of picking on the new girl, {pr34}."
   },
   {
@@ -8152,7 +8152,7 @@
   {
    "id": "SC_S/31/249/15",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そういや、雄慶。何か話す事が{r}あったんじゃねェのか？{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Come to think of it, Yukei. Didn't{r}you have somethin' to tell everyone?{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Come to think of it, Yukei. Didn't{r}you have somethin' to tell{w}{c}【Kyogo】{r}everyone?{w}{c}",
    "tl": "Come to think of it, Yukei. Didn't you have somethin' to tell everyone?"
   },
   {
@@ -8314,7 +8314,7 @@
   {
    "id": "SC_S/31/249/42",
    "jp": "【時諏佐】{r}その直前、患者の肌には、気味の悪い{r}鱗のような斑紋が現れる・・・。{w}{c}",
-   "en": "【Tokisuza】{r}Just before that, an eerie mottling{r}like scales appears on the patient's{w}{c}【Tokisuza】{r}skin...{w}{c}",
+   "en": "【Tokisuza】{r}Just before that, an eerie mottling{r}like scales appears on the{w}{c}【Tokisuza】{r}patient's skin...{w}{c}",
    "tl": "Just before that, an eerie mottling like scales appears on the patient's skin..."
   },
   {
@@ -8348,7 +8348,7 @@
   {
    "id": "SC_S/31/251/3",
    "jp": "【京梧】{r}どうやら、{l}件{(}くだん{)}の《大蛇の呪い》とやらも{r}笑い飛ばせなくなってきやがったな。{w}{c}",
-   "en": "【Kyogo】{r}Looks like we can't just laugh off{r}this \"serpent's curse\" anymore, damn{w}{c}【Kyogo】{r}it.{w}{c}",
+   "en": "【Kyogo】{r}Looks like we can't just laugh off{r}this \"serpent's curse\" anymore,{w}{c}【Kyogo】{r}damn it.{w}{c}",
    "tl": "Looks like we can't just laugh off this \"serpent's curse\" anymore, damn it."
   },
   {
@@ -8415,7 +8415,7 @@
   {
    "id": "SC_S/31/256/0",
    "jp": "{xa30005}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}怪異に血が騒ぐか？{r}お前も好きだな。{w}{c}",
-   "en": "{xa30005}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Spooky goings-on get your blood{r}pumping? You really love this stuff.{w}{c}",
+   "en": "{xa30005}{ef15x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Spooky goings-on get your blood{r}pumping? You really love this{w}{c}【Kyogo】{r}stuff.{w}{c}",
    "tl": "Spooky goings-on get your blood pumping? You really love this stuff."
   },
   {
@@ -8660,7 +8660,7 @@
   {
    "id": "SC_S/31/263/3",
    "jp": "【雄慶】{r}小石川にあった旗本の屋敷に身の丈{r}六間もの蛇が棲みついていたそうです。{w}{c}",
-   "en": "【Yukei】{r}a snake six ken long, they say, made{r}its home in a bannerman's mansion in{w}{c}【Yukei】{r}Koishikawa.{w}{c}",
+   "en": "【Yukei】{r}a snake six ken long, they say, made{r}its home in a bannerman's mansion{w}{c}【Yukei】{r}in Koishikawa.{w}{c}",
    "tl": "a snake six ken long, they say, made its home in a bannerman's mansion in Koishikawa."
   },
   {
@@ -9015,7 +9015,7 @@
   {
    "id": "SC_S/31/275/0",
    "jp": "【雄慶】{r}無駄話をするな。{r}中に入るぞ―――。{w}{c}",
-   "en": "【Yukei】{r}Enough idle chatter. We're going in—{w}{c}",
+   "en": "【Yukei】{r}Enough idle chatter. We're going{r}in—{w}{c}",
    "tl": "Enough idle chatter. We're going in—"
   },
   {
@@ -9100,7 +9100,7 @@
   {
    "id": "SC_S/31/275/14",
    "jp": "【京梧】{r}この匂いは、そこらの{l}縄暖簾{(}いざかや{)}で{r}嗅げる安酒のもんじゃねェぜ。{w}{c}",
-   "en": "【Kyogo】{r}That smell ain't the cheap stuff{r}you'd get at some rope-curtain dive.{w}{c}",
+   "en": "【Kyogo】{r}That smell ain't the cheap stuff{r}you'd get at some rope-curtain{w}{c}【Kyogo】{r}dive.{w}{c}",
    "tl": "That smell ain't the cheap stuff you'd get at some rope-curtain dive."
   },
   {
@@ -9430,7 +9430,7 @@
   {
    "id": "SC_S/31/276/25",
    "jp": "【京梧】{r}こいつが{l}雄慶{(}おまえ{)}のいう《妖氣》とか{r}いう奴だとしたら、俺も感じるぜ。{w}{c}",
-   "en": "【Kyogo】{r}If this is the \"evil aura\" you keep{r}talkin' about, Yukei, then I feel it{w}{c}【Kyogo】{r}too.{w}{c}",
+   "en": "【Kyogo】{r}If this is the \"evil aura\" you keep{r}talkin' about, Yukei, then I feel{w}{c}【Kyogo】{r}it too.{w}{c}",
    "tl": "If this is the \"evil aura\" you keep talkin' about, Yukei, then I feel it too."
   },
   {
@@ -9467,7 +9467,7 @@
   {
    "id": "SC_S/31/276/31",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4107}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}あッ、こんにちは。{r}あの、この患者さんの数は・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4107}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Oh, hello. Um, all these patients...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4107}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}Oh, hello. Um, all these{r}patients...{w}{c}",
    "tl": "Oh, hello. Um, all these patients..."
   },
   {
@@ -9892,7 +9892,7 @@
   {
    "id": "SC_S/31/289/3",
    "jp": "【雄慶】{r}小石川にあった旗本の屋敷に身の丈{r}六間もの蛇が棲みついていたそうです。{w}{c}",
-   "en": "【Yukei】{r}a snake six ken long, they say, made{r}its home in a bannerman's mansion in{w}{c}【Yukei】{r}Koishikawa.{w}{c}",
+   "en": "【Yukei】{r}a snake six ken long, they say, made{r}its home in a bannerman's mansion{w}{c}【Yukei】{r}in Koishikawa.{w}{c}",
    "tl": "a snake six ken long, they say, made its home in a bannerman's mansion in Koishikawa."
   },
   {

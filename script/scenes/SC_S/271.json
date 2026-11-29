@@ -457,7 +457,7 @@
   {
    "id": "SC_S/271/11/16",
    "jp": "【九角】{r}その為にも、一刻も早く{r}《崑崙山》の場所を探し出すのだ。{w}{c}",
-   "en": "【Kozunu】{r}For that, we must find the location{r}of Mount Konron as soon as possible.{w}{c}",
+   "en": "【Kozunu】{r}For that, we must find the location{r}of Mount Konron as soon as{w}{c}【Kozunu】{r}possible.{w}{c}",
    "tl": "For that, we must find the location of Mount Konron as soon as possible."
   },
   {
@@ -697,7 +697,7 @@
   {
    "id": "SC_S/271/11/56",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}まったく・・・、{r}嬉しそうな顔して。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}Honestly... look at that happy face.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}Honestly... look at that happy{r}face.{w}{c}",
    "tl": "Honestly... look at that happy face."
   },
   {
@@ -727,13 +727,13 @@
   {
    "id": "SC_S/271/11/61",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}相手を知る分、手を結べば、{r}これ以上の仲間はいない。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Since we know each other, if we join{r}hands, there are no better comrades.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Since we know each other, if we join{r}hands, there are no better{w}{c}【Kudo】{r}comrades.{w}{c}",
    "tl": "Since we know each other, if we join hands, there are no better comrades."
   },
   {
    "id": "SC_S/271/11/62",
    "jp": "【九桐】{r}鬼道衆と龍閃組の力なら、天下を{r}盗るのも夢じゃないかもしれん。{w}{c}",
-   "en": "【Kudo】{r}With the strength of the Kido Clan{r}and the Ryusengumi, taking the realm{w}{c}【Kudo】{r}might not be a dream.{w}{c}",
+   "en": "【Kudo】{r}With the strength of the Kido Clan{r}and the Ryusengumi, taking the{w}{c}【Kudo】{r}realm might not be a dream.{w}{c}",
    "tl": "With the strength of the Kido Clan and the Ryusengumi, taking the realm might not be a dream."
   },
   {
@@ -745,7 +745,7 @@
   {
    "id": "SC_S/271/11/64",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}はははッ、冗談だよ。俺たちは、{r}始めから、天下など欲してはいないよ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Ha ha ha, I'm joking. We never{r}wanted the realm in the first place.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Ha ha ha, I'm joking. We never{r}wanted the realm in the first{w}{c}【Kudo】{r}place.{w}{c}",
    "tl": "Ha ha ha, I'm joking. We never wanted the realm in the first place."
   },
   {
@@ -829,7 +829,7 @@
   {
    "id": "SC_S/271/11/78",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00316}{mi3}{mu27}【雄慶】{r}《崑崙山》といえば、海を渡った{r}{l}清{(}しん{)}の国にある神仙境―――。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00316}{mi3}{mu27}【Yukei】{r}Mount Konron is a land of immortals{r}across the sea, in the land of Qing—{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00316}{mi3}{mu27}【Yukei】{r}Mount Konron is a land of immortals{r}across the sea, in the land of{w}{c}【Yukei】{r}Qing—{w}{c}",
    "tl": "Mount Konron is a land of immortals across the sea, in the land of Qing—"
   },
   {
@@ -889,7 +889,7 @@
   {
    "id": "SC_S/271/11/88",
    "jp": "【劉】{r}仙境より、仙道の秘術を盗んで{r}海を渡った男を追って来た。{w}{c}",
-   "en": "【Ryu】{r}I came across the sea after a man{r}who stole the secret arts of xiandao{w}{c}【Ryu】{r}from the land of immortals.{w}{c}",
+   "en": "【Ryu】{r}I came across the sea after a man{r}who stole the secret arts of{w}{c}【Ryu】{r}xiandao from the land of immortals.{w}{c}",
    "tl": "I came across the sea after a man who stole the secret arts of xiandao from the land of immortals."
   },
   {
@@ -1720,7 +1720,7 @@
   {
    "id": "SC_S/271/63/7",
    "jp": "【杏花】{r}あたしとあんたたちの縁も{r}よっぽどねッ。{w}{c}",
-   "en": "【Kyoka】{r}you and I really must be fated, huh?{w}{c}",
+   "en": "【Kyoka】{r}you and I really must be fated,{r}huh?{w}{c}",
    "tl": "you and I really must be fated, huh?"
   },
   {
@@ -2014,7 +2014,7 @@
   {
    "id": "SC_S/271/75/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03216}【杏花】{r}お猿・・・。{r}似たようなのなら見たわよッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03216}【Kyoka】{r}A monkey... I saw someone like that!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03216}【Kyoka】{r}A monkey... I saw someone like{r}that!{w}{c}",
    "tl": "A monkey... I saw someone like that!"
   },
   {
@@ -2117,7 +2117,7 @@
   {
    "id": "SC_S/271/75/21",
    "jp": "【美里】{r}彼らが、そんな事を平気で繰り返す{r}非情な人たちだ・・・と。{w}{c}",
-   "en": "【Misato】{r}That they were heartless people{r}who'd do such things again and again{w}{c}【Misato】{r}without a second thought.{w}{c}",
+   "en": "【Misato】{r}That they were heartless people{r}who'd do such things again and{w}{c}【Misato】{r}again without a second thought.{w}{c}",
    "tl": "That they were heartless people who'd do such things again and again without a second thought."
   },
   {
@@ -2572,7 +2572,7 @@
   {
    "id": "SC_S/271/88/14",
    "jp": "【劉】{r}俺が捜している《崑崙》って奴にも{r}まんざら無関係って訳でもないしな。{w}{c}",
-   "en": "【Ryu】{r}It's not as if it has nothing to do{r}with the \"Konron\" I'm searching for.{w}{c}",
+   "en": "【Ryu】{r}It's not as if it has nothing to do{r}with the \"Konron\" I'm searching{w}{c}【Ryu】{r}for.{w}{c}",
    "tl": "It's not as if it has nothing to do with the \"Konron\" I'm searching for."
   },
   {
@@ -2740,7 +2740,7 @@
   {
    "id": "SC_S/271/89/18",
    "jp": "{xa30240}【劉】{r}{l}М好{(}ネィホォ{)}ッ。{r}また―――、会っちまったな。{w}{c}",
-   "en": "{xa30240}【Ryu】{r}Ni hao! Looks like— we've met again.{w}{c}",
+   "en": "{xa30240}【Ryu】{r}Ni hao! Looks like— we've met{r}again.{w}{c}",
    "tl": "Ni hao! Looks like— we've met again."
   },
   {
@@ -2872,7 +2872,7 @@
   {
    "id": "SC_S/271/89/40",
    "jp": "【小鈴】{r}探しものは大勢でやった方が{r}見つかりやすいかもしれないよ！？{w}{c}",
-   "en": "【Kosuzu】{r}When you're searching for something,{r}it might be easier to find with lots{w}{c}【Kosuzu】{r}of people, right?!{w}{c}",
+   "en": "【Kosuzu】{r}When you're searching for something,{r}it might be easier to find with{w}{c}【Kosuzu】{r}lots of people, right?!{w}{c}",
    "tl": "When you're searching for something, it might be easier to find with lots of people, right?!"
   },
   {
@@ -3237,7 +3237,7 @@
   {
    "id": "SC_S/271/99/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}大丈夫かって？{r}ははは、任せとけって。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}Am I sure? Ha ha ha, leave it to me.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}Am I sure? Ha ha ha, leave it to{r}me.{w}{c}",
    "tl": "Am I sure? Ha ha ha, leave it to me."
   },
   {
@@ -3313,7 +3313,7 @@
   {
    "id": "SC_S/271/101/8",
    "jp": "【京梧】{r}この剣一筋の俺のどこに、{r}そんな事を疑う余地があるってんだ。{w}{c}",
-   "en": "【Kyogo】{r}Where's there any room to suspect{r}that of a guy like me, all about the{w}{c}【Kyogo】{r}sword?{w}{c}",
+   "en": "【Kyogo】{r}Where's there any room to suspect{r}that of a guy like me, all about{w}{c}【Kyogo】{r}the sword?{w}{c}",
    "tl": "Where's there any room to suspect that of a guy like me, all about the sword?"
   },
   {
@@ -3342,7 +3342,7 @@
   {
    "id": "SC_S/271/102/1",
    "jp": "【雄慶】{r}こうしてお主と奥山などを流していると{r}そう変わった気もせぬが、{w}{c}",
-   "en": "【Yukei】{r}Strolling through Okuyama with you{r}like this, it doesn't feel like much{w}{c}【Yukei】{r}has changed,{w}{c}",
+   "en": "【Yukei】{r}Strolling through Okuyama with you{r}like this, it doesn't feel like{w}{c}【Yukei】{r}much has changed,{w}{c}",
    "tl": "Strolling through Okuyama with you like this, it doesn't feel like much has changed,"
   },
   {
@@ -3447,7 +3447,7 @@
   {
    "id": "SC_S/271/105/3",
    "jp": "【雄慶】{r}だが、まァ、{r}それに関しては俺も同感だな。{w}{c}",
-   "en": "【Yukei】{r}But, well, on that I agree with you.{w}{c}",
+   "en": "【Yukei】{r}But, well, on that I agree with{r}you.{w}{c}",
    "tl": "But, well, on that I agree with you."
   },
   {
@@ -3476,7 +3476,7 @@
   {
    "id": "SC_S/271/106/3",
    "jp": "【雄慶】{r}だが、まァ、{r}それに関しては俺も同感だな。{w}{c}",
-   "en": "【Yukei】{r}But, well, on that I agree with you.{w}{c}",
+   "en": "【Yukei】{r}But, well, on that I agree with{r}you.{w}{c}",
    "tl": "But, well, on that I agree with you."
   },
   {
@@ -3534,7 +3534,7 @@
   {
    "id": "SC_S/271/108/1",
    "jp": "【京梧】{r}ま、これだけ個性ってもんがあると、{r}ぶつかる事もあるだろうからな。{w}{c}",
-   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads sometimes.{w}{c}",
+   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads{w}{c}【Kyogo】{r}sometimes.{w}{c}",
    "tl": "Well, with this many personalities, we're bound to butt heads sometimes."
   },
   {
@@ -3610,7 +3610,7 @@
   {
    "id": "SC_S/271/110/1",
    "jp": "【京梧】{r}ま、これだけ個性ってもんがあると、{r}ぶつかる事もあるだろうからな。{w}{c}",
-   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads sometimes.{w}{c}",
+   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads{w}{c}【Kyogo】{r}sometimes.{w}{c}",
    "tl": "Well, with this many personalities, we're bound to butt heads sometimes."
   },
   {
@@ -3645,7 +3645,7 @@
   {
    "id": "SC_S/271/111/1",
    "jp": "【京梧】{r}ま、これだけ個性ってもんがあると、{r}ぶつかる事もあるだろうからな。{w}{c}",
-   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads sometimes.{w}{c}",
+   "en": "【Kyogo】{r}Well, with this many personalities,{r}we're bound to butt heads{w}{c}【Kyogo】{r}sometimes.{w}{c}",
    "tl": "Well, with this many personalities, we're bound to butt heads sometimes."
   },
   {
@@ -3938,7 +3938,7 @@
   {
    "id": "SC_S/271/113/12",
    "jp": "{xa30339}【弥勒】{r}ふッ。{r}{l}生憎{(}あいにく{)}だが、順調だ。{w}{c}",
-   "en": "{xa30339}【Miroku】{r}Heh. Sorry to say, business is good.{w}{c}",
+   "en": "{xa30339}【Miroku】{r}Heh. Sorry to say, business is{r}good.{w}{c}",
    "tl": "Heh. Sorry to say, business is good."
   },
   {
@@ -4160,7 +4160,7 @@
   {
    "id": "SC_S/271/113/49",
    "jp": "【弥勒】{r}多岐にわたる題材の中には、{w}{c}",
-   "en": "【Miroku】{r}Among those many and varied sources,{w}{c}",
+   "en": "【Miroku】{r}Among those many and varied{r}sources,{w}{c}",
    "tl": "Among those many and varied sources,"
   },
   {
@@ -4797,7 +4797,7 @@
   {
    "id": "SC_S/271/127/4",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01016}【梅月】{r}僕は冬の枯野の{l}寂寥感{(}さびしさ{)}が{r}どんなものであったか、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01016}【Baigetsu】{r}I came to remember what the{r}loneliness of withered winter fields{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01016}【Baigetsu】{r}I came to remember what the{r}loneliness of withered winter{w}{c}【Baigetsu】{r}fields{w}{c}",
    "tl": "I came to remember what the loneliness of withered winter fields"
   },
   {
@@ -4869,7 +4869,7 @@
   {
    "id": "SC_S/271/127/16",
    "jp": "【梅月】{r}崑崙山とは、海原の向こう、{r}清国にあるという{l}仙人境{(}せんにんきょう{)}の事だ。{w}{c}",
-   "en": "【Baigetsu】{r}Mount Konron is a land of immortals{r}said to lie across the ocean, in the{w}{c}【Baigetsu】{r}land of Qing.{w}{c}",
+   "en": "【Baigetsu】{r}Mount Konron is a land of immortals{r}said to lie across the ocean, in{w}{c}【Baigetsu】{r}the land of Qing.{w}{c}",
    "tl": "Mount Konron is a land of immortals said to lie across the ocean, in the land of Qing."
   },
   {
@@ -4911,7 +4911,7 @@
   {
    "id": "SC_S/271/127/23",
    "jp": "【梅月】{r}近年、大きな戦争や乱も{r}何度かあったと聞く。{w}{c}",
-   "en": "【Baigetsu】{r}I hear there have been several great{r}wars and rebellions in recent years.{w}{c}",
+   "en": "【Baigetsu】{r}I hear there have been several great{r}wars and rebellions in recent{w}{c}【Baigetsu】{r}years.{w}{c}",
    "tl": "I hear there have been several great wars and rebellions in recent years."
   },
   {
@@ -5132,7 +5132,7 @@
   {
    "id": "SC_S/271/128/21",
    "jp": "{w30}【平野凡堂】{r}ぶ、物騒な事は御免ですッ。{r}私、失礼しますよッ！！{w}{c}",
-   "en": "{w30}【Bondo Hirano】{r}I-I want no part of anything{r}dangerous! I'll be taking my leave!!{w}{c}",
+   "en": "{w30}【Bondo Hirano】{r}I-I want no part of anything{r}dangerous! I'll be taking my{w}{c}【Bondo Hirano】{r}leave!!{w}{c}",
    "tl": "I-I want no part of anything dangerous! I'll be taking my leave!!"
   },
   {
@@ -5191,7 +5191,7 @@
   {
    "id": "SC_S/271/129/7",
    "jp": "【九角】{r}考えたくない事だが、{r}尚雲が―――、{w}{c}",
-   "en": "【Kozunu】{r}I don't want to think it, but Shoun—{w}{c}",
+   "en": "【Kozunu】{r}I don't want to think it, but{r}Shoun—{w}{c}",
    "tl": "I don't want to think it, but Shoun—"
   },
   {
@@ -5726,7 +5726,7 @@
   {
    "id": "SC_S/271/142/22",
    "jp": "【葛乃】{r}それだけ覚えとくと、{r}だいぶ違うんじゃないかと思うよ。{w}{c}",
-   "en": "【Katsuno】{r}but if you remember just that much,{r}I think it'll make a big difference.{w}{c}",
+   "en": "【Katsuno】{r}but if you remember just that much,{r}I think it'll make a big{w}{c}【Katsuno】{r}difference.{w}{c}",
    "tl": "but if you remember just that much, I think it'll make a big difference."
   },
   {
@@ -5918,7 +5918,7 @@
   {
    "id": "SC_S/271/143/16",
    "jp": "【香具師の男】{r}置いてった売りモン{r}かっぱらわれて―――、{w}{c}",
-   "en": "【Peddler】{r}The goods we left behind got swiped—{w}{c}",
+   "en": "【Peddler】{r}The goods we left behind got{r}swiped—{w}{c}",
    "tl": "The goods we left behind got swiped—"
   },
   {
@@ -6227,13 +6227,13 @@
   {
    "id": "SC_S/271/152/1",
    "jp": "【風祭】{r}だけどよ、{pr20}、{w}{c}",
-   "en": "【Kazamatsuri】{r}But y'know, {pr20},{w}{c}",
+   "en": "【Kazamatsuri】{r}But y'know,{r}{pr20},{w}{c}",
    "tl": "But y'know, {pr20},"
   },
   {
    "id": "SC_S/271/152/2",
    "jp": "【風祭】{r}俺の中で何かが{r}こういうんだよな。{w}{c}",
-   "en": "【Kazamatsuri】{r}somethin' inside me keeps sayin' it.{w}{c}",
+   "en": "【Kazamatsuri】{r}somethin' inside me keeps sayin'{r}it.{w}{c}",
    "tl": "somethin' inside me keeps sayin' it."
   },
   {
@@ -6279,7 +6279,7 @@
   {
    "id": "SC_S/271/154/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02011}【風祭】{r}おい、ちゃんと聞けよ、{pr20}。{r}ここから大事だからな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02011}【Kazamatsuri】{r}Hey, listen up,{r}{pr20}. This is the{w}{c}【Kazamatsuri】{r}important part.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02011}【Kazamatsuri】{r}Hey, listen up,{r}{pr20}. This is{w}{c}【Kazamatsuri】{r}the important part.{w}{c}",
    "tl": "Hey, listen up, {pr20}. This is the important part."
   },
   {
@@ -6681,7 +6681,7 @@
   {
    "id": "SC_S/271/157/14",
    "jp": "【風祭】{r}九桐が連れ去られた？{r}そんな馬鹿な事！！{w}{c}",
-   "en": "【Kazamatsuri】{r}Kudo got carried off? That's crazy!!{w}{c}",
+   "en": "【Kazamatsuri】{r}Kudo got carried off? That's{r}crazy!!{w}{c}",
    "tl": "Kudo got carried off? That's crazy!!"
   },
   {
@@ -6729,7 +6729,7 @@
   {
    "id": "SC_S/271/157/22",
    "jp": "【京梧】{r}そんな、何だかもわからねェ事よりも、{r}敵をブチのめすのが先だろッ！！{w}{c}",
-   "en": "【Kyogo】{r}Forget some stuff we don't even{r}understand— crushin' the enemy comes{w}{c}【Kyogo】{r}first, right?!{w}{c}",
+   "en": "【Kyogo】{r}Forget some stuff we don't even{r}understand— crushin' the enemy{w}{c}【Kyogo】{r}comes first, right?!{w}{c}",
    "tl": "Forget some stuff we don't even understand— crushin' the enemy comes first, right?!"
   },
   {
@@ -6753,7 +6753,7 @@
   {
    "id": "SC_S/271/157/26",
    "jp": "【劉】{r}俺は九桐を見捨てようって{r}いってるんじゃない。{w}{c}",
-   "en": "【Ryu】{r}I'm not saying to abandon this Kudo.{w}{c}",
+   "en": "【Ryu】{r}I'm not saying to abandon this{r}Kudo.{w}{c}",
    "tl": "I'm not saying to abandon this Kudo."
   },
   {
@@ -6842,7 +6842,7 @@
   {
    "id": "SC_S/271/158/2",
    "jp": "【劉】{r}北海より{l}亥{(}い{)}、{r}西海より{l}戌{(}いぬ{)}の方角にあり、{w}{c}",
-   "en": "【Ryu】{r}It lies to the north-northwest of{r}the Northern Sea, and west-northwest{w}{c}【Ryu】{r}of the Western Sea,{w}{c}",
+   "en": "【Ryu】{r}It lies to the north-northwest of{r}the Northern Sea, and{w}{c}【Ryu】{r}west-northwest of the Western Sea,{w}{c}",
    "tl": "It lies to the north-northwest of the Northern Sea, and west-northwest of the Western Sea,"
   },
   {
@@ -6986,7 +6986,7 @@
   {
    "id": "SC_S/271/158/26",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01600}【劉】{r}まあ、落ちつけよ。{r}はやる気持ちは分かるが、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Now, calm down. I know you're eager,{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01600}【Ryu】{r}Now, calm down. I know you're{r}eager,{w}{c}",
    "tl": "Now, calm down. I know you're eager,"
   },
   {
@@ -7058,7 +7058,7 @@
   {
    "id": "SC_S/271/158/38",
    "jp": "【劉】{r}いや、全国に数限りなくある{r}{l}活火山{(}ひのやま{)}が表す通り、{w}{c}",
-   "en": "【Ryu】{r}No, as the countless active{r}volcanoes all over the country show,{w}{c}",
+   "en": "【Ryu】{r}No, as the countless active{r}volcanoes all over the country{w}{c}【Ryu】{r}show,{w}{c}",
    "tl": "No, as the countless active volcanoes all over the country show,"
   },
   {
@@ -7259,7 +7259,7 @@
   {
    "id": "SC_S/271/161/18",
    "jp": "【京梧】{r}そんな、何だかもわからねェ事よりも、{r}敵をブチのめすのが先だろうッ！！{w}{c}",
-   "en": "【Kyogo】{r}Forget some stuff we don't even{r}understand— crushin' the enemy comes{w}{c}【Kyogo】{r}first, right?!!{w}{c}",
+   "en": "【Kyogo】{r}Forget some stuff we don't even{r}understand— crushin' the enemy{w}{c}【Kyogo】{r}comes first, right?!!{w}{c}",
    "tl": "Forget some stuff we don't even understand— crushin' the enemy comes first, right?!!"
   },
   {
@@ -7641,7 +7641,7 @@
   {
    "id": "SC_S/271/164/36",
    "jp": "【雄慶】{r}うむ、まだ表にいると思ったが？{w}{c}",
-   "en": "【Yukei】{r}Mm, I thought she was still outside?{w}{c}",
+   "en": "【Yukei】{r}Mm, I thought she was still{r}outside?{w}{c}",
    "tl": "Mm, I thought she was still outside?"
   },
   {
@@ -7905,13 +7905,13 @@
   {
    "id": "SC_S/271/164/80",
    "jp": "【妙齢の女】{r}あるいはそれは、最上の褒め言葉やも{r}知れんわな。{w}{c}",
-   "en": "【Comely Woman】{r}perhaps it is the highest of praise.{w}{c}",
+   "en": "【Comely Woman】{r}perhaps it is the highest of{r}praise.{w}{c}",
    "tl": "perhaps it is the highest of praise."
   },
   {
    "id": "SC_S/271/164/81",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03901}【妙齢の女】{r}・・・聞けッ。{r}我は、ヌシらに死ねとはいわぬ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03901}【Comely Woman】{r}...Listen! I do not tell you to die.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03901}【Comely Woman】{r}...Listen! I do not tell you to{r}die.{w}{c}",
    "tl": "...Listen! I do not tell you to die."
   },
   {
@@ -8222,7 +8222,7 @@
   {
    "id": "SC_S/271/165/30",
    "jp": "【京梧】{r}小屋へ入った時点で火を放っていりゃ、{r}それだけで地獄絵図だった。{w}{c}",
-   "en": "【Kyogo】{r}If you'd set it alight the moment we{r}got inside, that alone would've been{w}{c}【Kyogo】{r}a living hell.{w}{c}",
+   "en": "【Kyogo】{r}If you'd set it alight the moment we{r}got inside, that alone would've{w}{c}【Kyogo】{r}been a living hell.{w}{c}",
    "tl": "If you'd set it alight the moment we got inside, that alone would've been a living hell."
   },
   {

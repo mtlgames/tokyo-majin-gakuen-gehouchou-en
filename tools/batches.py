@@ -212,16 +212,19 @@ def wrap(en):
 
 
 def fill(parts):
+    """Greedy fill; a window's last line keeps cell 18's right half free for the page-wait cursor (LINE - 1)."""
     lines = []
     for part in parts:
         cur = ""
         for word in part.split():
-            if cur and width(cur + " " + word) > LINE:
+            if cur and width(cur + " " + word) > LINE - (len(lines) % LINES == LINES - 1):
                 lines.append(cur)
                 cur = word
             else:
                 cur = f"{cur} {word}" if cur else word
         lines.append(cur)
+    if width(lines[-1]) >= LINE and " " in lines[-1]:  # a page's lone last line also carries the cursor
+        lines[-1:] = lines[-1].rsplit(" ", 1)
     return lines
 
 
