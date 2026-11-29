@@ -245,6 +245,8 @@ def problems(u, en, gl):
         out.append(f"unencodable characters {bad}")
     if re.search(r"\\u[0-9a-fA-F]{4}|\\n", en) or "\t" in en:
         out.append("escape sequence or tab in the English")
+    if u["kind"] == "dlg" and "【" in en:  # the renderer adds plates; one in the body shows as text (SC_S/142/63/0)
+        out.append("【speaker】 plate inside a dialogue body")
     want, have = Counter(TOKEN.findall(u["view"])), Counter(TOKEN.findall(en))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
