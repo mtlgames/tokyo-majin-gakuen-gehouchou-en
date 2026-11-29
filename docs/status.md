@@ -2,9 +2,15 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session be: battle HUD fixes from the vqa trial; tour + visual QA still to run, see below.
-  Build disc 1 `da966c4d`, writecheck 83 files 0 problems, check.py 0, smoke ok).
+- **Phase:** 8. QA in the emulator (session bf: extractor blind spot fixed; tour + visual QA still to run, see below.
+  Build disc 1 `850ad086`, writecheck 83 files 0 problems, check.py 0).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session bf (Phase 8):** (3) done: `extract.sites()` scans one-char MSCD strings; `extract.py --add` merged 286
+  into the 6 JSONs (batches b479-b486). BATTLE/REI_ENEM in `insert.GROWN_MSCD` + `GROWN_ONE` (only max-2 strings
+  grow; growing all would turn 616 in-place cuts into glossary errors). Seen: b005 terrain "Dirt", b036 "Road" +
+  unit panel "Samur." (panel name = 3 cells / 6 letters; "Samurai" drew a white 4th block). (5) 大 in the unit
+  panel is in the original too (`work/qa/b036_panel_orig.png`): a per-unit big kanji, still Japanese; next is
+  finding its source (EXE table 0x8001005C?) and deciding English. Stale states: regen all before the tour.
 - **Session be (Phase 8, battle HUD; notes `docs/re/hud.md`):**
   - Fixed (1) turn counter: 第/戦 are SIM_PACK sprites (were drawn as "Duel"), now "Rd" + blank (D25); number in
     digits via `insert.CODE_PATCHES` (12 EXE words, writecheck allows them) + numeral table / debug string as digit

@@ -1,6 +1,9 @@
 # Extraction (phase 4)
 
-`python -X utf8 tools/extract.py` writes `script/` (only missing files; `--force` overwrites and drops English).
+`python -X utf8 tools/extract.py` writes `script/` (only missing files; `--force` overwrites and drops English;
+`--add` adds entries a newer extractor finds to existing data JSON, English kept). One-char MSCD strings
+(`08 00 slot 03 00` + 1 SJIS + NUL: 土 terrain, 侍 units, 木火土金水) are too short for the 2-char seeds and come
+from a separate scan in `sites()` (286 added session bf).
 Gate: `tests/test_extract.py` (verified 2026-11-28: all 277 scene blocks rebuild byte-exact, every data string
 re-encodes to its bytes, every text run on the disc lies inside an extracted string or a `nontext.tsv` file).
 

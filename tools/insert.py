@@ -177,7 +177,10 @@ EXTFONT = "DATS/SYSTEM/EXTFONT.MFP"
 ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  # data drawn with the scene subset
 # SIKI_SCR (shikigami names, 40-letter top line) and STAT_SCR (battle skill names, 46) too (D4: full names, no cuts)
 GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/SYSTEM/SIKI_SCR.MFP": 40,
-              "DAT/SYSTEM/STAT_SCR.MFP": 46}
+              "DAT/SYSTEM/STAT_SCR.MFP": 46,
+              # battle map / 霊場 enemy scripts: no jumps; grown for the one-kanji names (土 terrain, 侍 units)
+              "DAT/MAP/BATTLE.MFP": 40, "DAT/MAP/REI_ENEM.MFP": 26}
+GROWN_ONE = {"DAT/MAP/BATTLE.MFP", "DAT/MAP/REI_ENEM.MFP"}  # only their one-kanji strings grow; the rest stay in place
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
@@ -200,7 +203,7 @@ def exe_off(addr):
 def grown_max(e):
     """Byte budget of a data entry inside a GROWN_LISTS entry or a GROWN_MSCD file, else None."""
     rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
-    if rel in GROWN_MSCD and e["kind"] == "mscd":
+    if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2):
         return max(GROWN_MSCD[rel], e["max"])
     g = GROWN_LISTS.get(rel)
     return g[3] if g and g[1] <= e["off"] < g[2] else None

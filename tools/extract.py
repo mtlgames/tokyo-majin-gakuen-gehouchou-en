@@ -191,7 +191,17 @@ def sites(d, rel):
             extra["term"] = "eof"  # fills its container entry exactly, no NUL
         out.append((s, e, kind, extra))
         done = e
+    if not is_code(rel):  # one-char MSCD strings (土 terrain, 侍 units): too short for the 2-char seeds
+        spans = [(s, e) for s, e, _, _ in out]
+        for m in MSCD1.finditer(d):
+            s = m.start(1)
+            if _sjis(d[s:s + 2]) and TBL.dec.get(bytes(d[s:s + 2])) and not any(a <= s <= b for a, b in spans):
+                out.append((s, s + 2, "mscd", {"slot": struct.unpack_from("<H", d, s - 4)[0]}))
+        out.sort()
     return out
+
+
+MSCD1 = re.compile(rb"\x08\x00..\x03\x00(..)\x00", re.S)
 
 
 _REFS = None
@@ -304,6 +314,7 @@ def write(path, doc, force):
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("--force", action="store_true", help="overwrite existing JSON (drops English)")
+    ap.add_argument("--add", action="store_true", help="add entries missing from existing data JSON (keeps English)")
     a = ap.parse_args()
     n = kept = 0
     for bank in scene.BANKS:
@@ -312,9 +323,21 @@ def main():
             assert scene_rebuild(doc) == ents[1], (bank, sid)
             ok = write(os.path.join(SCRIPT, "scenes", bank, f"{sid}.json"), doc, a.force)
             n, kept = n + ok, kept + (not ok)
+    added = 0
     for rels in data_files():
-        ok = write(os.path.join(SCRIPT, "data", data_name(rels[0])), data_json(rels), a.force)
+        path, doc = os.path.join(SCRIPT, "data", data_name(rels[0])), data_json(rels)
+        if a.add and os.path.exists(path):  # new extractor finds join an existing file, its English kept
+            old = json.load(open(path, encoding="utf-8"))
+            ids = {e["id"] for e in old["entries"]}
+            new = [e for e in doc["entries"] if e["id"] not in ids]
+            if new:
+                old["entries"] = sorted(old["entries"] + new, key=lambda e: e["off"])
+                write(path, old, True)
+                added += len(new)
+        ok = write(path, doc, a.force)
         n, kept = n + ok, kept + (not ok)
+    if a.add:
+        print(f"added {added} new data entries")
     import cn2  # address forms, scene sub-entry 4 (imports this module, so not at the top)
     forms = {"entries": [{"id": f"CN2@{o:X}", "off": o, "jp": jp, "en": ""} for o, jp in cn2.strings(cn2.original()).items()]}
     ok = write(cn2.JSON, forms, a.force)

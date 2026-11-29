@@ -70,6 +70,17 @@
    "tl": "Gravel"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@B12",
+   "path": "0",
+   "off": 2834,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "糞",
+   "en": "Dung",
+   "tl": "Dung"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@B76",
    "path": "0",
    "off": 2934,
@@ -2402,6 +2413,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@17982",
+   "path": "5",
+   "off": 96642,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@179EA",
    "path": "5",
    "off": 96746,
@@ -3084,6 +3106,17 @@
    "tl": "Slab"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1F1EA",
+   "path": "7",
+   "off": 127466,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1F60A",
    "path": "7",
    "off": 128522,
@@ -3258,6 +3291,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@21182",
+   "path": "8",
+   "off": 135554,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@211E6",
@@ -3667,6 +3711,17 @@
    "tl": "Beat Mikazuchi!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@25982",
+   "path": "9",
+   "off": 153986,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@25D1A",
    "path": "9",
    "off": 154906,
@@ -4041,6 +4096,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2A182",
+   "path": "10",
+   "off": 172418,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@2A2FA",
    "path": "10",
    "off": 172794,
@@ -4347,6 +4413,17 @@
    "jp": "桔梗を斃せ！！",
    "en": "Defeat Kikyo!!",
    "tl": "Defeat Kikyo!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2D97E",
+   "path": "11",
+   "off": 186750,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@2DAF6",
@@ -5326,6 +5403,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3824A",
+   "path": "13",
+   "off": 229962,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@382AE",
+   "path": "13",
+   "off": 230062,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@38312",
@@ -6967,6 +7066,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@49986",
+   "path": "16",
+   "off": 301446,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@499EE",
    "path": "16",
    "off": 301550,
@@ -7317,6 +7427,17 @@
    "jp": "九桐を斃せ！！",
    "en": "Slay Kudo!!",
    "tl": "Slay Kudo!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@4D97E",
+   "path": "17",
+   "off": 317822,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "瓦",
+   "en": "Roof Tile",
+   "tl": "Roof Tile"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@4D9E6",
@@ -8012,6 +8133,17 @@
    "tl": "jaryutotsu)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@54832",
+   "path": "18",
+   "off": 346162,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雹",
+   "en": "Hyo",
+   "tl": "Hyo"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@54846",
    "path": "18",
    "off": 346182,
@@ -8417,6 +8549,28 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@5917E",
+   "path": "19",
+   "off": 364926,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沼",
+   "en": "Swamp",
+   "tl": "Swamp"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@591E2",
+   "path": "19",
+   "off": 365026,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@59246",
@@ -10630,6 +10784,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@71186",
+   "path": "23",
+   "off": 463238,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "石",
+   "en": "Stone",
+   "tl": "Stone"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@711EE",
    "path": "23",
    "off": 463342,
@@ -11090,6 +11255,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@79986",
+   "path": "24",
+   "off": 498054,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "石",
+   "en": "Stone",
+   "tl": "Stone"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@799EE",
@@ -11620,6 +11796,17 @@
    "tl": "genin)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@7F62E",
+   "path": "24",
+   "off": 521774,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "顎",
+   "en": "Agito",
+   "tl": "Agito"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@7F63A",
    "path": "24",
    "off": 521786,
@@ -11717,6 +11904,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@80982",
+   "path": "25",
+   "off": 526722,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "床",
+   "en": "Floor",
+   "tl": "Floor"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@809E6",
@@ -12687,6 +12885,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@8D182",
+   "path": "27",
+   "off": 577922,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@8D1EA",
    "path": "27",
    "off": 578026,
@@ -13413,6 +13622,17 @@
    "tl": "Rock"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@951E6",
+   "path": "28",
+   "off": 610790,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "木",
+   "en": "Tree",
+   "tl": "Tree"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@9524A",
    "path": "28",
    "off": 610890,
@@ -13422,6 +13642,17 @@
    "jp": "岩地",
    "en": "Rock",
    "tl": "Rock"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@952B2",
+   "path": "28",
+   "off": 610994,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "顎",
+   "en": "Agito",
+   "tl": "Agito"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@952BE",
@@ -14060,6 +14291,17 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@9C1EA",
+   "path": "29",
+   "off": 639466,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@9C472",
@@ -14865,6 +15107,17 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@A51EE",
+   "path": "30",
+   "off": 676334,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@A5476",
    "path": "30",
    "off": 676982,
@@ -15622,6 +15875,17 @@
    "jp": "石床",
    "en": "Slab",
    "tl": "Slab"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@AD9EA",
+   "path": "31",
+   "off": 711146,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@ADE0A",
@@ -16691,6 +16955,17 @@
    "tl": "Slab"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@B99EA",
+   "path": "32",
+   "off": 760298,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@B9A52",
    "path": "32",
    "off": 760402,
@@ -17624,6 +17899,17 @@
    "jp": "石床",
    "en": "Slab",
    "tl": "Slab"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@C31E6",
+   "path": "33",
+   "off": 799206,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@C324E",
@@ -18781,6 +19067,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@CFE96",
+   "path": "35",
+   "off": 851606,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@CFEAA",
    "path": "35",
    "off": 851626,
@@ -18801,6 +19098,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D06A2",
+   "path": "35",
+   "off": 853666,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D06B6",
@@ -18825,6 +19133,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D0EAE",
+   "path": "35",
+   "off": 855726,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D0EC2",
    "path": "35",
    "off": 855746,
@@ -18845,6 +19164,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D16BA",
+   "path": "35",
+   "off": 857786,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D16CE",
@@ -18869,6 +19199,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D1EC6",
+   "path": "35",
+   "off": 859846,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D1EDA",
    "path": "35",
    "off": 859866,
@@ -18889,6 +19230,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D26D2",
+   "path": "35",
+   "off": 861906,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D26E6",
@@ -18913,6 +19265,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D2EDE",
+   "path": "35",
+   "off": 863966,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D2EF2",
    "path": "35",
    "off": 863986,
@@ -18933,6 +19296,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D36EA",
+   "path": "35",
+   "off": 866026,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D36FE",
@@ -18957,6 +19331,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D3EF6",
+   "path": "35",
+   "off": 868086,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D3F0A",
    "path": "35",
    "off": 868106,
@@ -18977,6 +19362,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D4702",
+   "path": "35",
+   "off": 870146,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D4716",
@@ -19001,6 +19397,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D4F0E",
+   "path": "35",
+   "off": 872206,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D4F22",
    "path": "35",
    "off": 872226,
@@ -19021,6 +19428,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D571A",
+   "path": "35",
+   "off": 874266,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D572E",
@@ -19045,6 +19463,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D5F26",
+   "path": "35",
+   "off": 876326,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D5F3A",
    "path": "35",
    "off": 876346,
@@ -19065,6 +19494,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D6732",
+   "path": "35",
+   "off": 878386,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D6746",
@@ -19122,6 +19562,28 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D718A",
+   "path": "36",
+   "off": 881034,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D71EE",
+   "path": "36",
+   "off": 881134,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D7256",
    "path": "36",
    "off": 881238,
@@ -19142,6 +19604,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D757E",
+   "path": "36",
+   "off": 882046,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D79FA",
@@ -19166,6 +19639,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D7D22",
+   "path": "36",
+   "off": 884002,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D819E",
    "path": "36",
    "off": 885150,
@@ -19186,6 +19670,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D84C6",
+   "path": "36",
+   "off": 885958,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@D8942",
@@ -19210,6 +19705,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@D8C6A",
+   "path": "36",
+   "off": 887914,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@D90E6",
    "path": "36",
    "off": 889062,
@@ -19230,6 +19736,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@D940E",
+   "path": "36",
+   "off": 889870,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@DA106",
@@ -19274,6 +19791,28 @@
    "jp": "美冬を斃せ！！",
    "en": "Defeat Mifuyu!",
    "tl": "Defeat Mifuyu!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@DA186",
+   "path": "37",
+   "off": 893318,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@DA1EA",
+   "path": "37",
+   "off": 893418,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@DA252",
@@ -20321,6 +20860,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E3C86",
+   "path": "39",
+   "off": 932998,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E4906",
    "path": "40",
    "off": 936198,
@@ -20398,6 +20948,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E4E22",
+   "path": "40",
+   "off": 937506,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E529E",
    "path": "40",
    "off": 938654,
@@ -20418,6 +20979,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@E55C6",
+   "path": "40",
+   "off": 939462,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@E5A42",
@@ -20442,6 +21014,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E5D6A",
+   "path": "40",
+   "off": 941418,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E61E6",
    "path": "40",
    "off": 942566,
@@ -20464,6 +21047,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E650E",
+   "path": "40",
+   "off": 943374,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E698A",
    "path": "40",
    "off": 944522,
@@ -20484,6 +21078,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@E6CB2",
+   "path": "40",
+   "off": 945330,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@E7906",
@@ -20530,6 +21135,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E7982",
+   "path": "41",
+   "off": 948610,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E7C0A",
    "path": "41",
    "off": 949258,
@@ -20550,6 +21166,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@E7F32",
+   "path": "41",
+   "off": 950066,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@E8422",
@@ -20574,6 +21201,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E874A",
+   "path": "41",
+   "off": 952138,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E8C3A",
    "path": "41",
    "off": 953402,
@@ -20594,6 +21232,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@E8F62",
+   "path": "41",
+   "off": 954210,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@E9452",
@@ -20618,6 +21267,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@E977A",
+   "path": "41",
+   "off": 956282,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@E9C6A",
    "path": "41",
    "off": 957546,
@@ -20638,6 +21298,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@E9F92",
+   "path": "41",
+   "off": 958354,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@EA40E",
@@ -20662,6 +21333,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@EA736",
+   "path": "41",
+   "off": 960310,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@EABB2",
    "path": "41",
    "off": 961458,
@@ -20682,6 +21364,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@EAEDA",
+   "path": "41",
+   "off": 962266,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@EB356",
@@ -20706,6 +21399,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@EB67E",
+   "path": "41",
+   "off": 964222,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@EBAFA",
    "path": "41",
    "off": 965370,
@@ -20726,6 +21430,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@EBE22",
+   "path": "41",
+   "off": 966178,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@EC906",
@@ -20781,6 +21496,17 @@
    "jp": "荒地",
    "en": "Wild",
    "tl": "Wild"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@EC9E6",
+   "path": "42",
+   "off": 969190,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@ECA4E",
@@ -21025,6 +21751,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@EF3AA",
+   "path": "42",
+   "off": 979882,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@EF826",
    "path": "42",
    "off": 981030,
@@ -21047,6 +21784,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@EFB4E",
+   "path": "42",
+   "off": 981838,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@EFFCA",
    "path": "42",
    "off": 982986,
@@ -21067,6 +21815,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@F02F2",
+   "path": "42",
+   "off": 983794,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@F1106",
@@ -21133,6 +21892,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@F124A",
+   "path": "43",
+   "off": 987722,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@F12AE",
+   "path": "43",
+   "off": 987822,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@F1312",
@@ -23060,6 +23841,17 @@
    "tl": "Wild"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1059EA",
+   "path": "47",
+   "off": 1071594,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@105A52",
    "path": "47",
    "off": 1071698,
@@ -23080,6 +23872,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@105D7A",
+   "path": "47",
+   "off": 1072506,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@105D8E",
@@ -23443,6 +24246,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@10A186",
+   "path": "48",
+   "off": 1089926,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@10A1EE",
@@ -23841,6 +24655,17 @@
    "tl": "Defeat Hyo!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@10E986",
+   "path": "49",
+   "off": 1108358,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@10ED1E",
    "path": "49",
    "off": 1109278,
@@ -23905,6 +24730,17 @@
    "jp": "(がんりゅう・てんしょうみょうけん)",
    "en": "[28]ganryu tenshomyoken)",
    "tl": "ganryu tenshomyoken)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@10F6B2",
+   "path": "49",
+   "off": 1111730,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雹",
+   "en": "Hyo",
+   "tl": "Hyo"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@10F6C6",
@@ -24479,6 +25315,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@115A6E",
+   "path": "50",
+   "off": 1137262,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@115F5E",
    "path": "50",
    "off": 1138526,
@@ -24499,6 +25346,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@116286",
+   "path": "50",
+   "off": 1139334,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@116776",
@@ -24523,6 +25381,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@116A9E",
+   "path": "50",
+   "off": 1141406,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@116F1A",
    "path": "50",
    "off": 1142554,
@@ -24543,6 +25412,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@117242",
+   "path": "50",
+   "off": 1143362,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1176BE",
@@ -24567,6 +25447,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1179E6",
+   "path": "50",
+   "off": 1145318,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@117E62",
    "path": "50",
    "off": 1146466,
@@ -24587,6 +25478,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@11818A",
+   "path": "50",
+   "off": 1147274,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@118606",
@@ -24611,6 +25513,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@11892E",
+   "path": "50",
+   "off": 1149230,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@118DAA",
    "path": "50",
    "off": 1150378,
@@ -24631,6 +25544,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1190D2",
+   "path": "50",
+   "off": 1151186,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@119906",
@@ -25172,6 +26096,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@11E24E",
+   "path": "52",
+   "off": 1172046,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@11E2B2",
+   "path": "52",
+   "off": 1172146,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@11E316",
    "path": "52",
    "off": 1172246,
@@ -25678,6 +26624,17 @@
    "tl": "Mis."
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@12330E",
+   "path": "52",
+   "off": 1192718,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "藍",
+   "en": "Aoi",
+   "tl": "Aoi"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@12331A",
    "path": "52",
    "off": 1192730,
@@ -25742,6 +26699,28 @@
    "jp": "ジェフを斃せ！！",
    "en": "Defeat Jeff!!",
    "tl": "Defeat Jeff!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@124182",
+   "path": "53",
+   "off": 1196418,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沼",
+   "en": "Swamp",
+   "tl": "Swamp"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1241E6",
+   "path": "53",
+   "off": 1196518,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@12424A",
@@ -26237,6 +27216,28 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@12A186",
+   "path": "54",
+   "off": 1220998,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沼",
+   "en": "Swamp",
+   "tl": "Swamp"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@12A1EA",
+   "path": "54",
+   "off": 1221098,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@12A24E",
@@ -26842,6 +27843,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@130A4E",
+   "path": "55",
+   "off": 1247822,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@130AB2",
+   "path": "55",
+   "off": 1247922,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@130B16",
@@ -29737,6 +30760,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@14FA32",
+   "path": "59",
+   "off": 1374770,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@14FEAE",
    "path": "59",
    "off": 1375918,
@@ -29757,6 +30791,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1501D6",
+   "path": "59",
+   "off": 1376726,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@150652",
@@ -29781,6 +30826,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@15097A",
+   "path": "59",
+   "off": 1378682,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@150DF6",
    "path": "59",
    "off": 1379830,
@@ -29801,6 +30857,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@15111E",
+   "path": "59",
+   "off": 1380638,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@15159A",
@@ -29825,6 +30892,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1518C2",
+   "path": "59",
+   "off": 1382594,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@151D3E",
    "path": "59",
    "off": 1383742,
@@ -29845,6 +30923,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@152066",
+   "path": "59",
+   "off": 1384550,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@152906",
@@ -29900,6 +30989,17 @@
    "jp": "石床",
    "en": "Slab",
    "tl": "Slab"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1529E2",
+   "path": "60",
+   "off": 1386978,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@153572",
@@ -31200,6 +32300,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@16183A",
+   "path": "62",
+   "off": 1447994,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@16184E",
    "path": "62",
    "off": 1448014,
@@ -31220,6 +32331,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@162046",
+   "path": "62",
+   "off": 1450054,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@16205A",
@@ -31244,6 +32366,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@162852",
+   "path": "62",
+   "off": 1452114,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@162866",
    "path": "62",
    "off": 1452134,
@@ -31264,6 +32397,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@16305E",
+   "path": "62",
+   "off": 1454174,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@163072",
@@ -31288,6 +32432,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@16386A",
+   "path": "62",
+   "off": 1456234,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@16387E",
    "path": "62",
    "off": 1456254,
@@ -31308,6 +32463,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@164076",
+   "path": "62",
+   "off": 1458294,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@16408A",
@@ -31332,6 +32498,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@164882",
+   "path": "62",
+   "off": 1460354,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@164896",
    "path": "62",
    "off": 1460374,
@@ -31352,6 +32529,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@16508E",
+   "path": "62",
+   "off": 1462414,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1650A2",
@@ -31376,6 +32564,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@16589A",
+   "path": "62",
+   "off": 1464474,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1658AE",
    "path": "62",
    "off": 1464494,
@@ -31396,6 +32595,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1660A6",
+   "path": "62",
+   "off": 1466534,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1660BA",
@@ -31420,6 +32630,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1668B2",
+   "path": "62",
+   "off": 1468594,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1668C6",
    "path": "62",
    "off": 1468614,
@@ -31440,6 +32661,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1670BE",
+   "path": "62",
+   "off": 1470654,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1670D2",
@@ -31464,6 +32696,17 @@
    "tl": "Peck"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1678CA",
+   "path": "62",
+   "off": 1472714,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1678DE",
    "path": "62",
    "off": 1472734,
@@ -31484,6 +32727,17 @@
    "jp": "ついばむ",
    "en": "Peck",
    "tl": "Peck"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1680D6",
+   "path": "62",
+   "off": 1474774,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "鴉",
+   "en": "Crow",
+   "tl": "Crow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1680EA",
@@ -32113,6 +33367,17 @@
    "tl": "Wild"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@16E9E2",
+   "path": "64",
+   "off": 1501666,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@16EA4A",
    "path": "64",
    "off": 1501770,
@@ -32705,6 +33970,28 @@
    "jp": "ジェフを斃せ！！",
    "en": "Defeat Jeff!!",
    "tl": "Defeat Jeff!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@175186",
+   "path": "65",
+   "off": 1528198,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1751EA",
+   "path": "65",
+   "off": 1528298,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@175252",
@@ -34533,6 +35820,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@18BA2A",
+   "path": "67",
+   "off": 1620522,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@18BF1A",
    "path": "67",
    "off": 1621786,
@@ -34553,6 +35851,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@18C236",
+   "path": "67",
+   "off": 1622582,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@18C726",
@@ -34577,6 +35886,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@18CA42",
+   "path": "67",
+   "off": 1624642,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@18CF32",
    "path": "67",
    "off": 1625906,
@@ -34597,6 +35917,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@18D24E",
+   "path": "67",
+   "off": 1626702,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@18D73E",
@@ -34621,6 +35952,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@18DA5A",
+   "path": "67",
+   "off": 1628762,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@18DF4A",
    "path": "67",
    "off": 1630026,
@@ -34641,6 +35983,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@18E266",
+   "path": "67",
+   "off": 1630822,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@18E756",
@@ -34665,6 +36018,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@18EA72",
+   "path": "67",
+   "off": 1632882,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@18EF62",
    "path": "67",
    "off": 1634146,
@@ -34685,6 +36049,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@18F27E",
+   "path": "67",
+   "off": 1634942,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@18F76E",
@@ -34709,6 +36084,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@18FA8A",
+   "path": "67",
+   "off": 1637002,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@18FF7A",
    "path": "67",
    "off": 1638266,
@@ -34729,6 +36115,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@190296",
+   "path": "67",
+   "off": 1639062,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@190786",
@@ -34753,6 +36150,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@190AA2",
+   "path": "67",
+   "off": 1641122,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@190F92",
    "path": "67",
    "off": 1642386,
@@ -34773,6 +36181,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1912AE",
+   "path": "67",
+   "off": 1643182,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@19179E",
@@ -34797,6 +36216,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@191ABA",
+   "path": "67",
+   "off": 1645242,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@191FAA",
    "path": "67",
    "off": 1646506,
@@ -34819,6 +36249,17 @@
    "tl": "rinpun)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1922C6",
+   "path": "67",
+   "off": 1647302,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1927B6",
    "path": "67",
    "off": 1648566,
@@ -34839,6 +36280,17 @@
    "jp": "(りんぷん)",
    "en": "[28]rinpun)",
    "tl": "rinpun)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@192AD2",
+   "path": "67",
+   "off": 1649362,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "蛾",
+   "en": "Moth",
+   "tl": "Moth"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@193906",
@@ -35765,6 +37217,28 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@19F182",
+   "path": "69",
+   "off": 1700226,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@19F1E6",
+   "path": "69",
+   "off": 1700326,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@19F24E",
    "path": "69",
    "off": 1700430,
@@ -36016,6 +37490,17 @@
    "jp": "川原",
    "en": "Bank",
    "tl": "Bank"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1A11E2",
+   "path": "70",
+   "off": 1708514,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1A124A",
@@ -36447,6 +37932,17 @@
    "tl": "Bank"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1A61E2",
+   "path": "71",
+   "off": 1728994,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1A624A",
    "path": "71",
    "off": 1729098,
@@ -36797,6 +38293,28 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1AA18A",
+   "path": "72",
+   "off": 1745290,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1AA1EE",
+   "path": "72",
+   "off": 1745390,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1AA256",
@@ -38163,6 +39681,17 @@
    "tl": "Defeat Yagyu!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1BA186",
+   "path": "74",
+   "off": 1810822,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "？",
+   "en": "?",
+   "tl": "?"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1BA1EE",
    "path": "74",
    "off": 1810926,
@@ -38645,6 +40174,17 @@
    "jp": "邪龍を斃せ！！",
    "en": "Defeat Wyrm!!",
    "tl": "Defeat Wyrm!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1BF986",
+   "path": "75",
+   "off": 1833350,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "？",
+   "en": "?",
+   "tl": "?"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1BF9EE",
@@ -39250,6 +40790,17 @@
    "jp": "石床",
    "en": "Slab",
    "tl": "Slab"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1C61EA",
+   "path": "78",
+   "off": 1860074,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1C6252",
@@ -40264,6 +41815,17 @@
    "tl": "Rock"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1D41E2",
+   "path": "80",
+   "off": 1917410,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1D424A",
    "path": "80",
    "off": 1917514,
@@ -40383,6 +41945,28 @@
    "jp": "ジェフを斃せ！！",
    "en": "Defeat Jeff!!",
    "tl": "Defeat Jeff!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1D5986",
+   "path": "81",
+   "off": 1923462,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "道",
+   "en": "Road",
+   "tl": "Road"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1D59EA",
+   "path": "81",
+   "off": 1923562,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1D5A52",
@@ -41386,6 +42970,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1E224E",
+   "path": "83",
+   "off": 1974862,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1E22B2",
+   "path": "83",
+   "off": 1974962,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1E2316",
    "path": "83",
    "off": 1975062,
@@ -42332,6 +43938,17 @@
    "tl": "Defeat Kikyo!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1EC17E",
+   "path": "85",
+   "off": 2015614,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1EC2F6",
    "path": "85",
    "off": 2015990,
@@ -42706,6 +44323,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@1F0186",
+   "path": "86",
+   "off": 2032006,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "畳",
+   "en": "Tatami",
+   "tl": "Tatami"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@1F01EA",
    "path": "86",
    "off": 2032106,
@@ -42979,6 +44607,17 @@
    "jp": "御神槌を斃せ！！",
    "en": "Beat Mikazuchi!",
    "tl": "Beat Mikazuchi!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1F3982",
+   "path": "87",
+   "off": 2046338,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1F3D1A",
@@ -43375,6 +45014,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@1F8182",
+   "path": "88",
+   "off": 2064770,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@1F81EA",
@@ -44510,6 +46160,17 @@
    "tl": "ganryu tenshomyoken)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@20437A",
+   "path": "90",
+   "off": 2114426,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雹",
+   "en": "Hyo",
+   "tl": "Hyo"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@20438E",
    "path": "90",
    "off": 2114446,
@@ -44915,6 +46576,28 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@20917E",
+   "path": "91",
+   "off": 2134398,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "沼",
+   "en": "Swamp",
+   "tl": "Swamp"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2091E2",
+   "path": "91",
+   "off": 2134498,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "板",
+   "en": "Plank",
+   "tl": "Plank"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@209246",
@@ -45410,6 +47093,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@20E982",
+   "path": "92",
+   "off": 2156930,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "床",
+   "en": "Floor",
+   "tl": "Floor"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@20E9E6",
@@ -46017,6 +47711,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@216D16",
+   "path": "94",
+   "off": 2190614,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@217192",
    "path": "94",
    "off": 2191762,
@@ -46037,6 +47742,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2174BA",
+   "path": "94",
+   "off": 2192570,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@217936",
@@ -46061,6 +47777,17 @@
    "tl": "morotejodan)"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@217C5E",
+   "path": "94",
+   "off": 2194526,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@2180DA",
    "path": "94",
    "off": 2195674,
@@ -46081,6 +47808,17 @@
    "jp": "(もろてじょうだん)",
    "en": "[28]morotejodan)",
    "tl": "morotejodan)"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@218402",
+   "path": "94",
+   "off": 2196482,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "侍",
+   "en": "Samur.",
+   "tl": "Samur."
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@219106",
@@ -46136,6 +47874,17 @@
    "jp": "岩地",
    "en": "Rock",
    "tl": "Rock"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2191E6",
+   "path": "95",
+   "off": 2200038,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "木",
+   "en": "Tree",
+   "tl": "Tree"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@21924A",
@@ -46644,6 +48393,17 @@
    "tl": "Rock"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@21E9E2",
+   "path": "96",
+   "off": 2222562,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "木",
+   "en": "Tree",
+   "tl": "Tree"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@21EA46",
    "path": "96",
    "off": 2222662,
@@ -47137,6 +48897,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@225986",
+   "path": "97",
+   "off": 2251142,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@2259EE",
@@ -47841,6 +49612,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@22D186",
+   "path": "98",
+   "off": 2281862,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "土",
+   "en": "Dirt",
+   "tl": "Dirt"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@22D1EE",
@@ -48776,6 +50558,17 @@
    "jp": "岩地",
    "en": "Rock",
    "tl": "Rock"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2371E6",
+   "path": "99",
+   "off": 2322918,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "木",
+   "en": "Tree",
+   "tl": "Tree"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@23724A",
@@ -51198,6 +52991,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2529BE",
+   "path": "103",
+   "off": 2435518,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@252A22",
+   "path": "103",
+   "off": 2435618,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@252A86",
    "path": "103",
    "off": 2435718,
@@ -51801,6 +53616,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2581BE",
+   "path": "104",
+   "off": 2458046,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@258222",
+   "path": "104",
+   "off": 2458146,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@258286",
@@ -52408,6 +54245,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@25D9BE",
+   "path": "105",
+   "off": 2480574,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@25DA22",
+   "path": "105",
+   "off": 2480674,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@25DA86",
    "path": "105",
    "off": 2480774,
@@ -53011,6 +54870,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2631BE",
+   "path": "106",
+   "off": 2503102,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@263222",
+   "path": "106",
+   "off": 2503202,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@263286",
@@ -53618,6 +55499,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2689BE",
+   "path": "107",
+   "off": 2525630,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@268A22",
+   "path": "107",
+   "off": 2525730,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@268A86",
    "path": "107",
    "off": 2525830,
@@ -54221,6 +56124,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@26E1BE",
+   "path": "108",
+   "off": 2548158,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@26E222",
+   "path": "108",
+   "off": 2548258,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@26E286",
@@ -54828,6 +56753,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2739BE",
+   "path": "109",
+   "off": 2570686,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@273A22",
+   "path": "109",
+   "off": 2570786,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@273A86",
    "path": "109",
    "off": 2570886,
@@ -55431,6 +57378,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2791BE",
+   "path": "110",
+   "off": 2593214,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@279222",
+   "path": "110",
+   "off": 2593314,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@279286",
@@ -56038,6 +58007,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@27E9BE",
+   "path": "111",
+   "off": 2615742,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@27EA22",
+   "path": "111",
+   "off": 2615842,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@27EA86",
    "path": "111",
    "off": 2615942,
@@ -56641,6 +58632,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2841BE",
+   "path": "112",
+   "off": 2638270,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@284222",
+   "path": "112",
+   "off": 2638370,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@284286",
@@ -57248,6 +59261,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2899BE",
+   "path": "113",
+   "off": 2660798,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@289A22",
+   "path": "113",
+   "off": 2660898,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@289A86",
    "path": "113",
    "off": 2660998,
@@ -57851,6 +59886,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@28F1BE",
+   "path": "114",
+   "off": 2683326,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@28F222",
+   "path": "114",
+   "off": 2683426,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@28F286",
@@ -58458,6 +60515,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2949BE",
+   "path": "115",
+   "off": 2705854,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@294A22",
+   "path": "115",
+   "off": 2705954,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@294A86",
    "path": "115",
    "off": 2706054,
@@ -59061,6 +61140,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@29A1BE",
+   "path": "116",
+   "off": 2728382,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@29A222",
+   "path": "116",
+   "off": 2728482,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@29A286",
@@ -59668,6 +61769,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@29F9BE",
+   "path": "117",
+   "off": 2750910,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@29FA22",
+   "path": "117",
+   "off": 2751010,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@29FA86",
    "path": "117",
    "off": 2751110,
@@ -60273,6 +62396,28 @@
    "tl": "Grit"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@2A51BE",
+   "path": "118",
+   "off": 2773438,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2A5222",
+   "path": "118",
+   "off": 2773538,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@2A5286",
    "path": "118",
    "off": 2773638,
@@ -60876,6 +63021,28 @@
    "jp": "砂利",
    "en": "Grit",
    "tl": "Grit"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2AA9BE",
+   "path": "119",
+   "off": 2795966,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "溝",
+   "en": "Ditch",
+   "tl": "Ditch"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@2AAA22",
+   "path": "119",
+   "off": 2796066,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "泥",
+   "en": "Mud",
+   "tl": "Mud"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@2AAA86",
@@ -87421,6 +89588,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B4246",
+   "path": "400",
+   "off": 3883590,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B490E",
    "path": "401",
    "off": 3885326,
@@ -87463,6 +89641,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B4A46",
+   "path": "401",
+   "off": 3885638,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3B510E",
@@ -87509,6 +89698,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B5246",
+   "path": "402",
+   "off": 3887686,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B590E",
    "path": "403",
    "off": 3889422,
@@ -87551,6 +89751,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B5A46",
+   "path": "403",
+   "off": 3889734,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3B610E",
@@ -87597,6 +89808,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B6246",
+   "path": "404",
+   "off": 3891782,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B690E",
    "path": "405",
    "off": 3893518,
@@ -87639,6 +89861,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B6A46",
+   "path": "405",
+   "off": 3893830,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3B710E",
@@ -87685,6 +89918,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B7246",
+   "path": "406",
+   "off": 3895878,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B790E",
    "path": "407",
    "off": 3897614,
@@ -87727,6 +89971,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B7A46",
+   "path": "407",
+   "off": 3897926,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3B810E",
@@ -87773,6 +90028,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B8246",
+   "path": "408",
+   "off": 3899974,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B890E",
    "path": "409",
    "off": 3901710,
@@ -87815,6 +90081,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B8A46",
+   "path": "409",
+   "off": 3902022,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3B910E",
@@ -87861,6 +90138,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3B9246",
+   "path": "410",
+   "off": 3904070,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3B990E",
    "path": "411",
    "off": 3905806,
@@ -87903,6 +90191,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3B9A46",
+   "path": "411",
+   "off": 3906118,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BA10E",
@@ -87949,6 +90248,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BA246",
+   "path": "412",
+   "off": 3908166,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BA90E",
    "path": "413",
    "off": 3909902,
@@ -87991,6 +90301,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BAA46",
+   "path": "413",
+   "off": 3910214,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BB10E",
@@ -88037,6 +90358,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BB246",
+   "path": "414",
+   "off": 3912262,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BB90E",
    "path": "415",
    "off": 3913998,
@@ -88079,6 +90411,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BBA46",
+   "path": "415",
+   "off": 3914310,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BC10E",
@@ -88125,6 +90468,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BC246",
+   "path": "416",
+   "off": 3916358,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BC90E",
    "path": "417",
    "off": 3918094,
@@ -88167,6 +90521,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BCA46",
+   "path": "417",
+   "off": 3918406,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BD10E",
@@ -88213,6 +90578,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BD246",
+   "path": "418",
+   "off": 3920454,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BD90E",
    "path": "419",
    "off": 3922190,
@@ -88255,6 +90631,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BDA46",
+   "path": "419",
+   "off": 3922502,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BE10E",
@@ -88301,6 +90688,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BE246",
+   "path": "420",
+   "off": 3924550,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BE90E",
    "path": "421",
    "off": 3926286,
@@ -88343,6 +90741,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BEA46",
+   "path": "421",
+   "off": 3926598,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3BF10E",
@@ -88389,6 +90798,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3BF246",
+   "path": "422",
+   "off": 3928646,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3BF90E",
    "path": "423",
    "off": 3930382,
@@ -88431,6 +90851,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3BFA46",
+   "path": "423",
+   "off": 3930694,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C010E",
@@ -88477,6 +90908,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C0246",
+   "path": "424",
+   "off": 3932742,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C090E",
    "path": "425",
    "off": 3934478,
@@ -88519,6 +90961,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C0A46",
+   "path": "425",
+   "off": 3934790,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C110E",
@@ -88565,6 +91018,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C1246",
+   "path": "426",
+   "off": 3936838,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C190E",
    "path": "427",
    "off": 3938574,
@@ -88607,6 +91071,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C1A46",
+   "path": "427",
+   "off": 3938886,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C210E",
@@ -88653,6 +91128,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C2246",
+   "path": "428",
+   "off": 3940934,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C290E",
    "path": "429",
    "off": 3942670,
@@ -88695,6 +91181,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C2A46",
+   "path": "429",
+   "off": 3942982,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C310E",
@@ -88741,6 +91238,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C3246",
+   "path": "430",
+   "off": 3945030,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C390E",
    "path": "431",
    "off": 3946766,
@@ -88783,6 +91291,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C3A46",
+   "path": "431",
+   "off": 3947078,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C410E",
@@ -88829,6 +91348,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C4246",
+   "path": "432",
+   "off": 3949126,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C490E",
    "path": "433",
    "off": 3950862,
@@ -88871,6 +91401,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C4A46",
+   "path": "433",
+   "off": 3951174,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C510E",
@@ -88917,6 +91458,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C5246",
+   "path": "434",
+   "off": 3953222,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C590E",
    "path": "435",
    "off": 3954958,
@@ -88959,6 +91511,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C5A46",
+   "path": "435",
+   "off": 3955270,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C610E",
@@ -89005,6 +91568,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C6246",
+   "path": "436",
+   "off": 3957318,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C690E",
    "path": "437",
    "off": 3959054,
@@ -89047,6 +91621,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C6A46",
+   "path": "437",
+   "off": 3959366,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C710E",
@@ -89093,6 +91678,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3C7246",
+   "path": "438",
+   "off": 3961414,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3C790E",
    "path": "439",
    "off": 3963150,
@@ -89135,6 +91731,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3C7A46",
+   "path": "439",
+   "off": 3963462,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3C810E",
@@ -91931,6 +94538,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3E1246",
+   "path": "490",
+   "off": 4067910,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3E190E",
    "path": "491",
    "off": 4069646,
@@ -91975,6 +94593,17 @@
    "tl": "Slay all foes!!"
   },
   {
+   "id": "DAT/MAP/BATTLE.MFP@3E1A46",
+   "path": "491",
+   "off": 4069958,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
+  },
+  {
    "id": "DAT/MAP/BATTLE.MFP@3E210E",
    "path": "492",
    "off": 4071694,
@@ -92017,6 +94646,17 @@
    "jp": "全ての敵を斃せ！！",
    "en": "Slay all foes!!",
    "tl": "Slay all foes!!"
+  },
+  {
+   "id": "DAT/MAP/BATTLE.MFP@3E2246",
+   "path": "492",
+   "off": 4072006,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雪",
+   "en": "Snow",
+   "tl": "Snow"
   },
   {
    "id": "DAT/MAP/BATTLE.MFP@3E2882",

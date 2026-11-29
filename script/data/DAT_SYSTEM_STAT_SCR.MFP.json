@@ -1632,6 +1632,17 @@
    "tl": "Misato"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@E69E",
+   "path": "2",
+   "off": 59038,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 4,
+   "jp": "藍",
+   "en": "Aoi",
+   "tl": "Aoi"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@E6AA",
    "path": "2",
    "off": 59050,
@@ -2446,6 +2457,17 @@
    "tl": "koshi)"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@15ABA",
+   "path": "4",
+   "off": 88762,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "響",
+   "en": "Echo",
+   "tl": "Echo"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@15AC6",
    "path": "4",
    "off": 88774,
@@ -2963,6 +2985,17 @@
    "tl": "genryunojutsu)"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@1A466",
+   "path": "5",
+   "off": 107622,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "圏",
+   "en": "Circle",
+   "tl": "Circle"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@1A472",
    "path": "5",
    "off": 107634,
@@ -3282,6 +3315,17 @@
    "tl": "botan)"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@1D562",
+   "path": "6",
+   "off": 120162,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "菊",
+   "en": "Chrysanthemum",
+   "tl": "Chrysanthemum"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@1D56E",
    "path": "6",
    "off": 120174,
@@ -3357,6 +3401,17 @@
    "jp": "(へんかぎく)",
    "en": "[28]henkagiku)",
    "tl": "henkagiku)"
+  },
+  {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@1E1CA",
+   "path": "6",
+   "off": 123338,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "乱",
+   "en": "Chaos",
+   "tl": "Chaos"
   },
   {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@1E1D6",
@@ -4996,6 +5051,17 @@
    "jp": "(ぎんえいじゅうに)",
    "en": "[28]gin'eijuni)",
    "tl": "gin'eijuni)"
+  },
+  {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@2D6AA",
+   "path": "10",
+   "off": 186026,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "霞",
+   "en": "Kasumi",
+   "tl": "Kasumi"
   },
   {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@2D6B6",
@@ -8067,6 +8133,17 @@
    "tl": "ogi-senkoreigekisho)"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@4931A",
+   "path": "16",
+   "off": 299802,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "劉",
+   "en": "Ryu",
+   "tl": "Ryu"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@4932E",
    "path": "16",
    "off": 299822,
@@ -8626,6 +8703,17 @@
    "jp": "(てんかい)",
    "en": "[28]tenkai)",
    "tl": "tenkai)"
+  },
+  {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@4E54E",
+   "path": "18",
+   "off": 320846,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "穿",
+   "en": "Pierce",
+   "tl": "Pierce"
   },
   {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@4E55A",
@@ -12753,6 +12841,17 @@
    "tl": "shijutsuogi-wakaremi)"
   },
   {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@737BE",
+   "path": "26",
+   "off": 473022,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "雹",
+   "en": "Hyo",
+   "tl": "Hyo"
+  },
+  {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@737D2",
    "path": "26",
    "off": 473042,
@@ -14478,6 +14577,17 @@
    "jp": "(にちげつ)",
    "en": "[28]nichiget",
    "tl": "nichiget"
+  },
+  {
+   "id": "DAT/SYSTEM/STAT_SCR.MFP@85CD2",
+   "path": "31",
+   "off": 548050,
+   "max": 2,
+   "kind": "mscd",
+   "slot": 3,
+   "jp": "嵐",
+   "en": "Storm",
+   "tl": "Storm"
   },
   {
    "id": "DAT/SYSTEM/STAT_SCR.MFP@85CDE",
