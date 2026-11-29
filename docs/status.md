@@ -16,11 +16,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `docs/visual-qa-brief.md`. Full regen + tour run started this session (`work/qa/regen_all.log`, `tour_all.log`).
   - **News orientation fixed:** the stored page is turned 90 deg CCW; the game shows it CW (vertical JP columns).
     `gfx_news.turned()`: wide blocks set turned (upright in game), narrow strips spine-style; checked on issue 4/8.
-    Issues 1-21 drawn (gfx/news/NN.txt); 鬼 -> Oni aligned (glossary) in 01/02/05/06/08/18/19 but those PNGs NOT
-    re-rendered yet. Agents for 22-23 and NEWS.MFP (group `newsmfp`, tools/gfx_newsmfp.py) were still running at
-    hand-back: check `gfx/news/22.txt`, `23.txt`, `gfx/newsmfp.tsv`; if missing, redo them. Then run
-    `python -X utf8 tools/gfx_news.py` (all issues, rebuilds gfx/news.tsv), build, commit. Terms from the agents:
-    `work/gfx/news_terms.tsv` (add to glossary.md "Graphics-only terms"). Issue 18/19 No. box reads 第壱号 (No. 1).
+    **All 23 issues + NEWS.MFP page (group `newsmfp`, Gotenyama special, 480x1024 2x4 stitch) drawn**; 鬼 -> Oni
+    per glossary. Build `1e332bba` disc 1: 699 images, writecheck 83 files 0 problems, smoke ok. Graphics left:
+    none known; in-game check of the news pages pending (never opened). Agent terms in `work/gfx/news_terms.tsv`
+    (gitignored scratch): add the useful ones to glossary.md "Graphics-only terms". Issue 18/19 No. box reads 第壱号.
+    The tour sheets predate this build (only kawaraban-related sheets could differ): re-tour before the final init.
   - **Tour:** regen 815/825 (failures: reijou_battle, reijou_party_battle, name_entry, ep1_end_movie,
     ep1_end_save, ep10_end_save, ending_324, ending_333, b000_tactics, b000_roster: all 10 ok with
     `--frames 40000`; still to tour: `tools/tour.py <those 10>`, then qa_gate init again). Tour sheets: 1369 in `work/qa/tour/manifest.tsv` (init without
