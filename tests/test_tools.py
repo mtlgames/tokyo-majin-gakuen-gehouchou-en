@@ -20,3 +20,15 @@ def test_mfp_variable_entries():
     flag, entries = mfp.parse(data)
     assert flag == 1
     assert entries == [(None, 12, 3), (None, 16, 5)]
+
+
+def test_writecheck_in_place():
+    """An in-place file passes a write inside a string slot, fails one byte flipped outside it or a size change."""
+    import writecheck
+    old = bytes(64)
+    inside, outside = bytearray(old), bytearray(old)
+    inside[10] = outside[4] = 0x41
+    sl = [(8, 16)]
+    assert writecheck.check_file("X.BIN", old, bytes(inside), sl) == []
+    assert writecheck.check_file("X.BIN", old, bytes(outside), sl)
+    assert writecheck.check_file("X.BIN", old, old + b"\0", sl)

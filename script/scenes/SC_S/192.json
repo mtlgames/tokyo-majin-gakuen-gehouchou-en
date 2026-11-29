@@ -868,7 +868,7 @@
   {
    "id": "SC_S/192/16/39",
    "jp": "【九桐】{r}どうしたものか？{r}なァ、{pr19}。{w}{c}",
-   "en": "【Kudo】{r}What should we do? Eh, {pr19}?{w}{c}",
+   "en": "【Kudo】{r}What should we do? Eh,{r}{pr19}?{w}{c}",
    "tl": "What should we do? Eh, {pr19}?"
   },
   {
@@ -943,7 +943,7 @@
   {
    "id": "SC_S/192/19/3",
    "jp": "【桔梗】{r}{pr18}も九桐も、{r}元気そうだね。{w}{c}",
-   "en": "【Kikyo】{r}{pr18} and Kudo, you both look{r}well too.{w}{c}",
+   "en": "【Kikyo】{r}{pr18} and Kudo, you both{r}look well too.{w}{c}",
    "tl": "{pr18} and Kudo, you both look well too."
   },
   {
@@ -1154,7 +1154,7 @@
   {
    "id": "SC_S/192/30/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}逃げるよッ。{r}{pr18}、坊やッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}We're running! {pr18}, little{r}boy!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}We're running! {pr18},{r}little boy!{w}{c}",
    "tl": "We're running! {pr18}, little boy!"
   },
   {
@@ -1371,7 +1371,7 @@
   {
    "id": "SC_S/192/41/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbr1}{se19}【風祭】{r}なッ、何すんだよ、{r}{pr20}ッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbr1}{se19}【Kazamatsuri】{r}Wh-What're you doing, {pr20}!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbr1}{se19}【Kazamatsuri】{r}Wh-What're you doing,{r}{pr20}!!{w}{c}",
    "tl": "Wh-What're you doing, {pr20}!!"
   },
   {
@@ -1528,7 +1528,7 @@
   {
    "id": "SC_S/192/47/2",
    "jp": "【桔梗】{r}ふふッ、{pr18}を怒る前に、{r}まず自分の{l}金槌{(}かなづち{)}を治すんだね。{w}{c}",
-   "en": "【Kikyo】{r}Heh heh, before you get mad at{r}{pr18}, learn not to sink like{w}{c}【Kikyo】{r}a stone first.{w}{c}",
+   "en": "【Kikyo】{r}Heh heh, before you get mad at{r}{pr18}, learn not to sink{w}{c}【Kikyo】{r}like a stone first.{w}{c}",
    "tl": "Heh heh, before you get mad at {pr18}, learn not to sink like a stone first."
   },
   {
@@ -1958,7 +1958,7 @@
   {
    "id": "SC_S/192/56/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}おォ、桔梗に澳継ッ。{r}それに、{pr17}も。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Ah, Kikyo and Okitsugu! And{r}{pr17} too.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Ah, Kikyo and Okitsugu! And {pr17}{r}too.{w}{c}",
    "tl": "Ah, Kikyo and Okitsugu! And {pr17} too."
   },
   {
@@ -3065,7 +3065,7 @@
   {
    "id": "SC_S/192/97/1",
    "jp": "【九角】{r}こいつの名は、{r}{pm}　{pn}だ。{w}{c}",
-   "en": "【Kozunu】{r}This one's name is {pn} {pm}.{w}{c}",
+   "en": "【Kozunu】{r}This one's name is {pn}{r}{pm}.{w}{c}",
    "tl": "This one's name is {pn} {pm}."
   },
   {
@@ -5271,7 +5271,7 @@
   {
    "id": "SC_S/192/161/0",
    "jp": "【九角】{r}{pr17}、俺はあれほどの男に{r}出遭ったのはお前以来だぞ。{w}{c}",
-   "en": "【Kozunu】{r}{pr17}, I have not met a man{r}of his caliber since I met you.{w}{c}",
+   "en": "【Kozunu】{r}{pr17}, I have not met a man of{r}his caliber since I met you.{w}{c}",
    "tl": "{pr17}, I have not met a man of his caliber since I met you."
   },
   {
@@ -6257,7 +6257,7 @@
   {
    "id": "SC_S/192/179/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}はははははッ。{r}{pr19}は素直だな。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha ha ha! {pr19}, you're{r}honest.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha ha ha! {pr19},{r}you're honest.{w}{c}",
    "tl": "Ha ha ha ha ha! {pr19}, you're honest."
   },
   {
@@ -6296,7 +6296,7 @@
   {
    "id": "SC_S/192/182/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【九桐】{r}はははははッ。{r}{pr19}は素直だな。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha ha ha! {pr19}, you're{r}honest.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}{xa30293}【Kudo】{r}Ha ha ha ha ha! {pr19},{r}you're honest.{w}{c}",
    "tl": "Ha ha ha ha ha! {pr19}, you're honest."
   },
   {

@@ -510,7 +510,7 @@
   {
    "id": "SC_S/333/20/0",
    "jp": "【京梧】{r}俺はな、{pr01}。{r}この江戸が好きだよ。{w}{c}",
-   "en": "【Kyogo】{r}Y'know, {pr01}, I love this{r}Edo.{w}{c}",
+   "en": "【Kyogo】{r}Y'know, {pr01}, I love this Edo.{w}{c}",
    "tl": "Y'know, {pr01}, I love this Edo."
   },
   {
@@ -810,7 +810,7 @@
   {
    "id": "SC_S/333/32/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00111}【京梧】{r}この町を護れ、{pr01}。{r}お前はこれからも・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}Protect this town, {pr01}.{r}From here on out...{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00111}【Kyogo】{r}Protect this town, {pr01}. From{r}here on out...{w}{c}",
    "tl": "Protect this town, {pr01}. From here on out..."
   },
   {
@@ -834,7 +834,7 @@
   {
    "id": "SC_S/333/32/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bo5}【京梧】{r}忘れるなよ、{pr01}。{r}また、ここで会おう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bo5}【Kyogo】{r}Don't forget, {pr01}. We'll{r}meet here again.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bo5}【Kyogo】{r}Don't forget, {pr01}. We'll meet{r}here again.{w}{c}",
    "tl": "Don't forget, {pr01}. We'll meet here again."
   },
   {
@@ -2172,7 +2172,7 @@
   {
    "id": "SC_S/333/64/15",
    "jp": "{xa30089}【武流】{r}あの、ありがとうございます、{r}{pr06}。{w}{c}",
-   "en": "{xa30089}【Takeru】{r}Um, thank you so much, {pr06}.{w}{c}",
+   "en": "{xa30089}【Takeru】{r}Um, thank you so much,{r}{pr06}.{w}{c}",
    "tl": "Um, thank you so much, {pr06}."
   },
   {
@@ -2936,7 +2936,7 @@
   {
    "id": "SC_S/333/92/0",
    "jp": "{sbr0}{se002}{sbr1}{se081}{sbr2}{se004}{sbr3}{se060}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{fx}{w20}{fi}甲州街道{foc}{mi0}{mu17}{w20}{sbi0}{bk0}{w80}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30101}{w10}【十郎太】{r}いよッ、{pr07}―――、{r}奇遇だな。{w}{c}",
-   "en": "{sbr0}{se002}{sbr1}{se081}{sbr2}{se004}{sbr3}{se060}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{fx}{w20}{fi}Koshu Road{foc}{mi0}{mu17}{w20}{sbi0}{bk0}{w80}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30101}{w10}【Jurota】{r}Hey there, {pr07}—fancy{r}meeting you here.{w}{c}",
+   "en": "{sbr0}{se002}{sbr1}{se081}{sbr2}{se004}{sbr3}{se060}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{fx}{w20}{fi}Koshu Road{foc}{mi0}{mu17}{w20}{sbi0}{bk0}{w80}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30101}{w10}【Jurota】{r}Hey there, {pr07}—fancy meeting{r}you here.{w}{c}",
    "tl_cap": "Koshu Road",
    "tl": "Hey there, {pr07}—fancy meeting you here."
   },
@@ -3311,7 +3311,7 @@
   {
    "id": "SC_S/333/96/0",
    "jp": "【十郎太】{r}あんたもそう思わないか、{r}{pr07}ッ！？{w}{c}",
-   "en": "【Jurota】{r}Don't you think so too,{r}{pr07}?!{w}{c}",
+   "en": "【Jurota】{r}Don't you think so too, {pr07}?!{w}{c}",
    "tl": "Don't you think so too, {pr07}?!"
   },
   {
@@ -3853,7 +3853,7 @@
   {
    "id": "SC_S/333/112/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【黒影】{r}俺と一緒に来やがれッ、{r}{pr07}ッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}You're comin' with me,{r}{pr07}!!{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}You're comin' with me, {pr07}!!{w}{c}",
    "tl": "You're comin' with me, {pr07}!!"
   },
   {
@@ -3957,7 +3957,7 @@
   {
    "id": "SC_S/333/116/1",
    "jp": "【黒影】{r}俺と一緒に来やがれッ、{r}{pr07}ッ！！{w}{c}",
-   "en": "【Kurokage】{r}You're comin' with me,{r}{pr07}!!{w}{c}",
+   "en": "【Kurokage】{r}You're comin' with me, {pr07}!!{w}{c}",
    "tl": "You're comin' with me, {pr07}!!"
   },
   {
@@ -6871,7 +6871,7 @@
   {
    "id": "SC_S/333/189/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【劉】{r}{l}がんばれよ{(}ディング　アー{)}、{pr16}ッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【Ryu】{r}Ding a—hang in there, {pr16}!!{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【Ryu】{r}Ding a—hang in there,{r}{pr16}!!{w}{c}",
    "tl": "Ding a—hang in there, {pr16}!!"
   },
   {
@@ -7106,7 +7106,7 @@
   {
    "id": "SC_S/333/195/4",
    "jp": "{w20}【九角】{r}{pr17}。{r}大願を同じくした{l}同朋{(}なかま{)}として―――、{w}{c}",
-   "en": "{w20}【Kozunu】{r}{pr17}. As a comrade who{r}shared the same great cause—{w}{c}",
+   "en": "{w20}【Kozunu】{r}{pr17}. As a comrade who shared{r}the same great cause—{w}{c}",
    "tl": "{pr17}. As a comrade who shared the same great cause—"
   },
   {
@@ -9004,7 +9004,7 @@
   {
    "id": "SC_S/333/243/5",
    "jp": "【風祭】{r}て、テメェ、{pr20}ッ！！{w}{c}",
-   "en": "【Kazamatsuri】{r}Y-You bastard, {pr20}!!{w}{c}",
+   "en": "【Kazamatsuri】{r}Y-You bastard,{r}{pr20}!!{w}{c}",
    "tl": "Y-You bastard, {pr20}!!"
   },
   {
@@ -9038,7 +9038,7 @@
   {
    "id": "SC_S/333/245/3",
    "jp": "【風祭】{r}どけよ、{pr20}ッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Outta my way, {pr20}.{w}{c}",
+   "en": "【Kazamatsuri】{r}Outta my way,{r}{pr20}.{w}{c}",
    "tl": "Outta my way, {pr20}."
   },
   {
@@ -9223,7 +9223,7 @@
   {
    "id": "SC_S/333/246/27",
    "jp": "【風祭】{r}なァ、{pr20}。{r}お前はどうだよ？{w}{c}",
-   "en": "【Kazamatsuri】{r}Hey, {pr20}. What about you?{w}{c}",
+   "en": "【Kazamatsuri】{r}Hey, {pr20}. What{r}about you?{w}{c}",
    "tl": "Hey, {pr20}. What about you?"
   },
   {
@@ -9463,7 +9463,7 @@
   {
    "id": "SC_S/333/252/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02011}【風祭】{r}テメェ、{pr20}！！{r}勘違いするんじゃねェぞッ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02011}【Kazamatsuri】{r}You bastard, {pr20}!! Don't{r}get the wrong idea!{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02011}【Kazamatsuri】{r}You bastard,{r}{pr20}!! Don't get{w}{c}【Kazamatsuri】{r}the wrong idea!{w}{c}",
    "tl": "You bastard, {pr20}!! Don't get the wrong idea!"
   },
   {
@@ -10810,7 +10810,7 @@
   {
    "id": "SC_S/333/294/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}それは{pr22}も{r}知っているだろう。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}You know that much, {pr22}, I{r}am sure.{w}{c}",
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}You know that much, {pr22}, I am{r}sure.{w}{c}",
    "tl": "You know that much, {pr22}, I am sure."
   },
   {
@@ -12515,7 +12515,7 @@
   {
    "id": "SC_S/333/343/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}泉岳寺{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}{pr24}、お前は{r}ここを知っているか？{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}Sengakuji{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}{pr24}, do you know this{r}place?{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}Sengakuji{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}{pr24}, do you know this place?{w}{c}",
    "tl_cap": "Sengakuji",
    "tl": "{pr24}, do you know this place?"
   },
@@ -13066,7 +13066,7 @@
   {
    "id": "SC_S/333/363/2",
    "jp": "【壬生】{r}・・・達者でな、{pr24}。{w}{c}",
-   "en": "【Mibu】{r}...Take care of yourself,{r}{pr24}.{w}{c}",
+   "en": "【Mibu】{r}...Take care of yourself, {pr24}.{w}{c}",
    "tl": "...Take care of yourself, {pr24}."
   },
   {
@@ -16503,7 +16503,7 @@
   {
    "id": "SC_S/333/464/13",
    "jp": "【クリス】{r}{pr29}、君と一緒にこの、{r}美しい花を目に焼き付けておきたい。{w}{c}",
-   "en": "【Chris】{r}{pr29}, I want to burn the{r}sight of these beautiful flowers{w}{c}【Chris】{r}into my eyes, with you.{w}{c}",
+   "en": "【Chris】{r}{pr29}, I want to burn the sight{r}of these beautiful flowers into my{w}{c}【Chris】{r}eyes, with you.{w}{c}",
    "tl": "{pr29}, I want to burn the sight of these beautiful flowers into my eyes, with you."
   },
   {

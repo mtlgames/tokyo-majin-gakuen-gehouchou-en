@@ -8,6 +8,7 @@ Header: 'MSCD', u32 3, u32 size, u32 ?; code from 0x10. Instructions (u16 op fir
   10 host 4   11 host 8   12 host 12   13 host 16   14 host 20
 """
 import sys
+from collections import Counter
 
 FIXED = {7: 12, 9: 12, 10: 4, 11: 8, 12: 12, 13: 16, 14: 20, 5: 8}
 
@@ -37,6 +38,37 @@ def target(m, pos):
     """Jump target as an entry offset: the u32 counts from the code start (0x10); every target in EFCADV/EFCSLG/
     EFCSIKI lands on an instruction or the end."""
     return 0x10 + int.from_bytes(m[pos + 4:pos + 8], "little")
+
+
+def place(m, texts, screen=320, margin=8):
+    """EFCADV/EFCSLG: each text line's x is baked in the op-7 `var 0xB3 = x` before it (sub-op 0), set for the JP
+    width (8 px a byte). -> m with x redone for the new widths: a line centred in the JP (on the screen, or sharing
+    its centre with a line of another width) stays centred on that centre; left-aligned lines sharing an x shift left
+    together, only as far as the longest needs to end `margin` px from the edge. Same size, so offsets keep."""
+    lines, xpos = [], None  # (x value offset, x, JP width, new width)
+    for p, op, n in walk(m):
+        if op == 7 and m[p + 2:p + 6] == b"\xb3\0\0\0":
+            xpos = p + 8
+        elif op == 8:
+            if xpos is not None:
+                wj = 8 * (int.from_bytes(m[p + 4:p + 6], "little") - 1)
+                lines.append((xpos, int.from_bytes(m[xpos:xpos + 4], "little"), wj,
+                              8 * len(texts[p]) if p in texts else wj))
+            xpos = None
+    centre = Counter()
+    for _, x, wj, _ in {(0, x, wj, 0) for _, x, wj, _ in lines}:
+        centre[x * 2 + wj] += 1  # 2 * centre
+    shift = Counter()
+    for _, x, wj, we in lines:
+        if not (abs(x * 2 + wj - screen) <= 16 or centre[x * 2 + wj] > 1):
+            shift[x] = max(shift[x], x + we - (screen - margin))
+    out = bytearray(m)
+    for xpos, x, wj, we in lines:
+        c2 = x * 2 + wj
+        nx = (c2 - we) // 2 if abs(c2 - screen) <= 16 or centre[c2] > 1 else x - shift[x]
+        nx = max(0, min(nx, screen - margin - we)) if we + 2 * margin <= screen else max(0, (screen - we) // 2)
+        out[xpos:xpos + 4] = nx.to_bytes(4, "little")
+    return bytes(out)
 
 
 def rebuild(m, texts):

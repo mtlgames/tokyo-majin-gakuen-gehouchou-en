@@ -178,6 +178,9 @@ ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  
 # SIKI_SCR (shikigami names, 40-letter top line) and STAT_SCR (battle skill names, 46) too (D4: full names, no cuts)
 GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/SYSTEM/SIKI_SCR.MFP": 40,
               "DAT/SYSTEM/STAT_SCR.MFP": 46}
+# MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
+# EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
+PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
 
 
 def grown_max(e):
@@ -410,8 +413,10 @@ def main(argv=None):
                     texts.setdefault(k, {})[p] = new.pop(off)
             assert not new, f"{rel}: strings outside the entries: {sorted(map(hex, new))}"
             ents = mfp.parse(f)[1]
-            blob(rel)[:] = mfp.rebuild(f, {k: mscd.rebuild(f[ents[k][1]:ents[k][1] + ents[k][2]], t)
-                                           for k, t in texts.items()})
+            def entry(k, t):  # credits / tutorial lines: x redone for the English width (mscd.place)
+                m = f[ents[k][1]:ents[k][1] + ents[k][2]]
+                return mscd.rebuild(mscd.place(m, t) if rel in PLACED_MSCD else m, t)
+            blob(rel)[:] = mfp.rebuild(f, {k: entry(k, t) for k, t in texts.items()})
             continue
         k, lo, hi, _ = GROWN_LISTS[rel]
         f = bytes(blob(rel))

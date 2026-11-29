@@ -2,9 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (Phase 7 closed session ba: build green, writecheck 63 files 0 problems,
-  check.py 0 problems over 109,861 units, smoke ok; build disc 1 `b6d4f437`).
+- **Phase:** 8. QA in the emulator (Phase 7 re-closed session bb after the phase-7 review: build green,
+  writecheck 63 files 0 problems, check.py incl. box gate 0 problems, smoke ok; build disc 1 `0912385b`).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session bb (phase-7 review fixes, `H:\translation\.harness\reviews\...-phase7.md`):**
+  - **item.28 (Critical):** data lines now also checked against their box (`batches.box_max`, boxes.tsv `none`
+    rows). 1140 item / weapon / shikigami descriptions refit to 22 letters (`tools/desc28.py`: 196 rewrapped,
+    944 condensed by translator agents, merged as b476, + b478 two abbreviation fixes; glossary terms moved to a
+    neighbour line waived via `tools/desc28_gloss.py`). In game: `docs/boxes/item_detail_en.png` (Washinosu).
+  - **{prNN} widths:** per-NN from cn2.json (`batches.PR_FORMS`, `pr_width`), names at 8 (4 full-width chars,
+    save 0x110/0x126); all pages re-rendered (63 files).
+  - **Box gate in check.py:** `tools/boxes.py` (copied from the skill); `groups.py` exports drawn lines (pages
+    split at {r}/{c}, names at their widths, raw bytes dropped); 【speaker】 plates are group `speaker` (38).
+  - **D24** replaces D14 (packs grow): trace of 16 screens on this build (`tools/debug/trace_loads.sh`,
+    `work/qa/tl/heap_sheet.png`) all draw; 戦術指南 + 志士一覧 open on STATIC +212 (`work/play/bb_t` 0004 / 0002).
+  - **EFCADV lines re-placed** (`mscd.place`, test `test_mscd_place`): x is baked per line (op 7 var 0xB3);
+    cast lines were cut at the screen edge, now whole (`work/qa/cast2/z.png`). b477: 3 cast lines single-spaced.
+  - writecheck test added (`test_writecheck_in_place`). STAT_SCR size note below was 557928; built 557988.
+- **Phase 8 to do (new from bb):** trace Y_FONT / DATY ITEM / FINISH screens (D24); item detail still draws the
+  JP furigana (わしのすこう) above the name and the equip list shows `新 物` tags: check item.30 blanking (D9);
+  look over the condensed descriptions in game (polish.md b476 lines).
 - **Session ba (Phase 7 close):** D4 short forms in fixed-cell fields kept as the flagged last resort (decision
   D23: EXE / OV_ADV / OV_DTL / OV_MEM / OV_TALK / EQUIP2 labels, talk-map name plates cut at 6 letters). Town
   warp shot `work/qa/regen/town/warp.png`: location signs still JP calligraphy (graphics survey row

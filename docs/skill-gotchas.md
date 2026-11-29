@@ -43,3 +43,4 @@ references/pipeline.md §Width gate: in-place data markers lose their tag in nar
 - scripts/review_agent.py: bulk runs failed silently ("FAILED" with empty stderr) after a rate/usage limit; rerun the missing ones later.
 - references/platform-ps1.md: PCSX-Redux watch.lua on a RAM range logs DMA writes too (pc of the caller, "DMA channel 3 write" = CD sector into RAM): a quick way to find which file load filled a buffer.
 - references/platform-ps1.md (or this game notes): a game may keep a second full font as per-lead-byte TIM sheets (Gehouchou EXTFONT.MFP) read back from RAM for runtime names / credits; patching only the FPK fonts leaves those draws in kanji.
+- references/emulator-qa.md: PS1 PCSX-Redux play.py sessions started with --state keep the state's code; for a heap re-check after a font change, refresh the state with regen.py first (cold-boot warp) then play from it.

@@ -57,8 +57,12 @@ Fonts the screens draw from (marker build shows English in each):
   code's kanji in place (size unchanged; no Japanese text uses pool codes).
 - **Table packs** (`DAT/FONT/*.FPK`, `DATY/FONT/*.FPK`, 20 files): a pack that holds every glyph a changed string
   drew gets the new digraphs, each **in the slot of an evicted kanji** (session o): kanji that no Japanese text
-  left in the build draws, rarest in the script first, so the pack keeps its Japanese size; it grows only when
-  nothing is evictable (small packs: ITEM, FINISH, OPEN). Why: `DAT/FONT/STATIC.FPK` (battle) grown by 144 glyphs
+  left in the build draws, rarest in the script first; the rest of the digraphs are appended, so most packs grow
+  (decision D24, build log `work/build_log.txt`: PLAN 1621 -> 1853, STATIC 1771 -> 1983, Y_FONT 1222 -> 1554,
+  ITEM 140 -> 457, FINISH 118 -> 276, ALL_ITEM 1767 -> 1822; COMPOSE / EX_PLAN / SAMPLE / EX_BUKI grow too but no
+  EXE / overlay names them). Screens checked on the grown packs (session bb, `tools/debug/trace_loads.sh`, shots
+  `work/qa/tl/heap_sheet.png`): every menu loads PLAN.FPK (+ SIKI / EXTRA) and draws; b000 loads STATIC.FPK and
+  draws. Y_FONT / DATY ITEM / FINISH screens still to trace. History: `DAT/FONT/STATIC.FPK` (battle) grown by 144 glyphs
   (0x2520 bytes) shifted the battle heap by exactly that and the game hung on 戦術指南 (EFCSLG entry 1138 loads,
   then the MSCD VM at 0x8003A35C waits forever) and on 志士一覧. Kana, symbols and common kanji stay: the player's
   name (runtime, from the save) draws from the same packs and went blank when an early build dropped all kanji.

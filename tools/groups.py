@@ -134,12 +134,34 @@ def rows():
     return out
 
 
+def drawn_en(group, en):
+    """English as its box draws it (boxes.py): a scene row keeps only its own span (caption, or the window lines
+    split at {r} / {c}), name commands count at their longest width, other commands and raw bytes draw nothing."""
+    import batches
+    if group == "caption":
+        lines = CAPTION.findall(en)
+    elif group == "dialogue":
+        head = RUBY.sub("", CAPTION.sub("", en.partition("{_}")[0]))
+        lines = [batches.drawn(x) for x in re.split(r"\{r\}|\{c\}", head)]
+    else:
+        lines = [en]
+    return "\\n".join(x for x in (batches.RAWB.sub("", x) for x in lines) if x)
+
+
 def main():
     path = sys.argv[1] if len(sys.argv) > 1 else os.path.join(REPO, "work", "text.tsv")
     with open(path, "w", encoding="utf-8", newline="\n") as f:
-        for r in rows():
-            assert not any("\t" in c or "\n" in c for c in r), r[0]
-            f.write("\t".join(r) + "\n")
+        for i, group, jp, en in rows():
+            out = [(i, group, RAW.sub("", jp) if group not in ("dialogue", "caption") else jp, drawn_en(group, en))]
+            if group == "dialogue":  # 【speaker】 plates: the window's top line, no wait cursor (own box)
+                split = [[x for x in s.split("\\n") if x.startswith("【") == plate] for s in (jp, out[0][3])
+                         for plate in (True, False)]
+                out = [(i, group, "\\n".join(split[1]), "\\n".join(split[3]))]
+                if split[0] or split[2]:
+                    out.append((i + "#spk", "speaker", "\\n".join(split[0]), "\\n".join(split[2])))
+            for r in out:
+                assert not any("\t" in c or "\n" in c for c in r), r[0]
+                f.write("\t".join(r) + "\n")
     print(path)
 
 

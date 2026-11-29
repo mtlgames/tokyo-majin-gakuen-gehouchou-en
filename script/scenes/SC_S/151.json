@@ -1188,7 +1188,7 @@
   {
    "id": "SC_S/151/52/3",
    "jp": "【風祭】{r}先に座ってようぜ、{pr20}。{w}{c}",
-   "en": "【Kazamatsuri】{r}Let's sit down first, {pr20}.{w}{c}",
+   "en": "【Kazamatsuri】{r}Let's sit down first,{r}{pr20}.{w}{c}",
    "tl": "Let's sit down first, {pr20}."
   },
   {
@@ -1218,7 +1218,7 @@
   {
    "id": "SC_S/151/52/8",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}おや？坊やに{pr18}。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Oh? The little boy and {pr18}.{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Oh? The little boy and{r}{pr18}.{w}{c}",
    "tl": "Oh? The little boy and {pr18}."
   },
   {
@@ -1332,7 +1332,7 @@
   {
    "id": "SC_S/151/53/7",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}おや？坊やに{pr18}。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Oh? The little boy and {pr18}.{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Oh? The little boy and{r}{pr18}.{w}{c}",
    "tl": "Oh? The little boy and {pr18}."
   },
   {
@@ -1549,7 +1549,7 @@
   {
    "id": "SC_S/151/64/0",
    "jp": "【風祭】{r}ひとついっとくけどよ、{l}{pr20}{(}こいつ{)}は{r}客人なんかじゃねェぜ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Just so ya know, {pr20}{r}ain't some guest.{w}{c}",
+   "en": "【Kazamatsuri】{r}Just so ya know,{r}{pr20}{w}{c}【Kazamatsuri】{r}ain't some guest.{w}{c}",
    "tl": "Just so ya know, {pr20} / ain't some guest."
   },
   {
@@ -2474,7 +2474,7 @@
   {
    "id": "SC_S/151/93/16",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}おい、{pr20}。お前、俺なんかと{r}一緒に行きたいのかよ？{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Hey, {pr20}. You actually{r}wanna go around with me?{w}{c}",
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Hey, {pr20}. You{r}actually wanna go around with me?{w}{c}",
    "tl": "Hey, {pr20}. You actually / wanna go around with me?"
   },
   {
@@ -5472,7 +5472,7 @@
   {
    "id": "SC_S/151/263/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}{pr21}、あなたの昨晩の活躍は{r}聞いていますよ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}{pr21}, I have heard of your{r}feats last night.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}{pr21}, I have heard of{r}your feats last night.{w}{c}",
    "tl": "{pr21}, I have heard of your / feats last night."
   },
   {
@@ -6353,7 +6353,7 @@
   {
    "id": "SC_S/151/307/13",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}何だい、{pr18}。{r}随分と有名人じゃないかい。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}Well, {pr18}. You're quite the{r}celebrity, aren't you?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01804}【Kikyo】{r}Well, {pr18}. You're quite{r}the celebrity, aren't you?{w}{c}",
    "tl": "Well, {pr18}. / You're quite the celebrity, aren't you?"
   },
   {
@@ -7620,7 +7620,7 @@
   {
    "id": "SC_S/151/362/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何しやがんだ、{pr20}ッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What're you doin', {pr20}!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What're you doin',{r}{pr20}!{w}{c}",
    "tl": "Wh-What're you doin', {pr20}!"
   },
   {
@@ -8999,7 +8999,7 @@
   {
    "id": "SC_S/151/400/3",
    "jp": "{ig27n128}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}うるせェ！！俺と{l}{pr20}{(}こいつ{)}の問題に{r}口を挟むんじゃねェ！！{w}{c}",
-   "en": "{ig27n128}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Shut up!! Don't butt into a problem{r}between me and {pr20}!!{w}{c}",
+   "en": "{ig27n128}{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Shut up!! Don't butt into{r}a problem between me and{w}{c}【Kazamatsuri】{r}{pr20}!!{w}{c}",
    "tl": "Shut up!! Don't butt into / a problem between me and {pr20}!!"
   },
   {

@@ -93,6 +93,25 @@ def test_mscd_walk_and_grow():
     assert new[text + 6:text + 6 + 62] == b"A" * 61 + b"\0"
 
 
+def test_mscd_place():
+    """Cast lines (left at x 64) shift left together when one is too long; a centred staff line stays centred."""
+    import mscd
+    data = open(TREE / "DATS/EFFECT/EFCADV.MFP", "rb").read()
+    _, o, s = next(e for e in mfp.parse(data)[1] if e[1] <= 0x3EBC8 < e[1] + e[2])
+    m = data[o:o + s]
+    xs = lambda b: {p: int.from_bytes(b[p + 8:p + 12], "little") for p, op, _ in mscd.walk(b)
+                    if op == 7 and b[p + 2:p + 6] == b"\xb3\0\0\0"}
+    assert mscd.place(m, {}) == m  # JP widths: nothing moves
+    cast, staff = 0x3EBC8 - o, 0x3F2D8 - o  # 松平容保..清水敏孝 at 64; 作・編曲：新田高史 centred at 88
+    new = mscd.place(m, {cast: b"A" * 38, staff: b"B" * 34})
+    before, after = xs(m), xs(new)
+    moved = {p: (before[p], after[p]) for p in before if before[p] != after[p]}
+    x_of = lambda t: after[max(p for p in after if p < t)]  # the last `var 0xB3 = x` before the text
+    assert x_of(cast) == 320 - 8 - 8 * 38  # the long cast line ends 8 px from the edge
+    assert all(a == x_of(cast) for b, a in moved.values() if b == 64)  # its column moved as one
+    assert x_of(staff) == (88 * 2 + 144 - 272) // 2  # re-centred
+
+
 @need_disc
 def test_embedded_fpk_entries_are_glyph_packs():
     """insert.EMBEDDED_FPK names MFP entries that are FPKs (the disc-swap box drew white without its pack)."""

@@ -631,7 +631,7 @@
   {
    "id": "SC_S/172/25/3",
    "jp": "【風祭】{r}という訳で、{r}こいつは{pm}　{pn}だ。{w}{c}",
-   "en": "【Kazamatsuri】{r}So anyway, this is {pn} {pm}.{w}{c}",
+   "en": "【Kazamatsuri】{r}So anyway, this is {pn}{r}{pm}.{w}{c}",
    "tl": "So anyway, this is {pn} {pm}."
   },
   {
@@ -738,7 +738,7 @@
   {
    "id": "SC_S/172/27/5",
    "jp": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや―――、{r}{pr18}に坊やじゃないか。{w}{c}",
-   "en": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Well now—, if it isn't {pr18}{r}and the little boy.{w}{c}",
+   "en": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Well now—, if it isn't{r}{pr18} and the little boy.{w}{c}",
    "tl": "Well now—, if it isn't {pr18} and the little boy."
   },
   {
@@ -1228,7 +1228,7 @@
   {
    "id": "SC_S/172/48/8",
    "jp": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【桔梗】{r}おや―――、{r}{pr18}に坊やじゃないか。{w}{c}",
-   "en": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Well now—, if it isn't {pr18}{r}and the little boy.{w}{c}",
+   "en": "{ef17x+000y+000w+000h+000s3ci3}{ch01800}{xa30272}【Kikyo】{r}Well now—, if it isn't{r}{pr18} and the little boy.{w}{c}",
    "tl": "Well now—, if it isn't {pr18} and the little boy."
   },
   {
@@ -1517,7 +1517,7 @@
   {
    "id": "SC_S/172/54/0",
    "jp": "【十手をさした男】{r}ふむ、{pm}　{pn}か。{r}して、その方は―――、{w}{c}",
-   "en": "【Man with a Jitte】{r}Hmm, {pn} {pm}, is it. And you{r}are—,{w}{c}",
+   "en": "【Man with a Jitte】{r}Hmm, {pn} {pm}, is it. And{r}you are—,{w}{c}",
    "tl": "Hmm, {pn} {pm}, is it. And you are—,"
   },
   {
@@ -1634,7 +1634,7 @@
   {
    "id": "SC_S/172/57/5",
    "jp": "【桔梗】{r}こっちは{pm}　{pn}―――。{r}まァあたしの弟みたいなもんでね。{w}{c}",
-   "en": "【Kikyo】{r}This is {pn} {pm}—. Well, he's{r}something like a little brother to{w}{c}【Kikyo】{r}me.{w}{c}",
+   "en": "【Kikyo】{r}This is {pn} {pm}—. Well,{r}he's something like a little brother{w}{c}【Kikyo】{r}to me.{w}{c}",
    "tl": "This is {pn} {pm}—. Well, he's something like a little brother to me."
   },
   {
@@ -1967,7 +1967,7 @@
   {
    "id": "SC_S/172/73/0",
    "jp": "【九角】{r}{pr17}。{r}お前にもわかったか？{w}{c}",
-   "en": "【Kozunu】{r}{pr17}. Did you sense it as{r}well?{w}{c}",
+   "en": "【Kozunu】{r}{pr17}. Did you sense it as well?{w}{c}",
    "tl": "{pr17}. Did you sense it as well?"
   },
   {
@@ -2453,7 +2453,7 @@
   {
    "id": "SC_S/172/97/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}{pr17}。お前の中にも{r}そういった念はあるか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}{pr17}. Is there such a{r}feeling within you as well?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}{pr17}. Is there such a feeling{r}within you as well?{w}{c}",
    "tl": "{pr17}. Is there such a feeling within you as well?"
   },
   {
@@ -3754,7 +3754,7 @@
   {
    "id": "SC_S/172/142/14",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}{pr22}といったな。{r}俺も君たちに手を貸そう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}{pr22}, was it. I shall lend{r}you my hand as well.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4388}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}{pr22}, was it. I shall lend you{r}my hand as well.{w}{c}",
    "tl": "{pr22}, was it. I shall lend you my hand as well."
   },
   {

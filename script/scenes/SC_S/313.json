@@ -1232,7 +1232,7 @@
   {
    "id": "SC_S/313/43/2",
    "jp": "【葛乃】{r}{pr12}が望んで、あたいの{r}傍にいてくれてるってのに・・・。{w}{c}",
-   "en": "【Katsuno】{r}Here you are, staying by my side{r}because you want to, {pr12}...{w}{c}",
+   "en": "【Katsuno】{r}Here you are, staying by my side{r}because you want to,{w}{c}【Katsuno】{r}{pr12}...{w}{c}",
    "tl": "Here you are, staying by my side because you want to, {pr12}..."
   },
   {
@@ -2059,7 +2059,7 @@
   {
    "id": "SC_S/313/56/21",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}{pr14}、お、お前・・・、{r}そのような格好で、寒くはないか？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}{pr14}, y-you... Are you not{r}cold, dressed like that?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}{pr14}, y-you... Are you{r}not cold, dressed like that?{w}{c}",
    "tl": "{pr14}, y-you... Are you not cold, dressed like that?"
   },
   {
@@ -2947,7 +2947,7 @@
   {
    "id": "SC_S/313/80/1",
    "jp": "【美冬】{r}{pr14}、{r}では―――新しい提案だ。{w}{c}",
-   "en": "【Mifuyu】{r}{pr14}, then— a new proposal.{w}{c}",
+   "en": "【Mifuyu】{r}{pr14}, then— a new{r}proposal.{w}{c}",
    "tl": "{pr14}, then— a new proposal."
   },
   {
@@ -3046,7 +3046,7 @@
   {
    "id": "SC_S/313/83/3",
    "jp": "【美冬】{r}{pr14}、{r}わかる・・・か？{w}{c}",
-   "en": "【Mifuyu】{r}{pr14}, do you... understand?{w}{c}",
+   "en": "【Mifuyu】{r}{pr14}, do you...{r}understand?{w}{c}",
    "tl": "{pr14}, do you... understand?"
   },
   {
@@ -3324,7 +3324,7 @@
   {
    "id": "SC_S/313/93/3",
    "jp": "【美冬】{r}{pr14}、{r}お前が教えてくれた。{w}{c}",
-   "en": "【Mifuyu】{r}{pr14}, you taught me that.{w}{c}",
+   "en": "【Mifuyu】{r}{pr14}, you taught me{r}that.{w}{c}",
    "tl": "{pr14}, you taught me that."
   },
   {
@@ -3724,7 +3724,7 @@
   {
    "id": "SC_S/313/95/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}聞こえるか！？{r}{pr14}。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Can you hear that?! {pr14}.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Can you hear that?!{r}{pr14}.{w}{c}",
    "tl": "Can you hear that?! {pr14}."
   },
   {
@@ -3819,7 +3819,7 @@
   {
    "id": "SC_S/313/96/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}聞こえるか！？{r}{pr14}。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Can you hear that?! {pr14}.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Can you hear that?!{r}{pr14}.{w}{c}",
    "tl": "Can you hear that?! {pr14}."
   },
   {
@@ -4476,7 +4476,7 @@
   {
    "id": "SC_S/313/111/21",
    "jp": "【桔梗】{r}{pr18}の役に―――、{r}立ってるのかねェ？{w}{c}",
-   "en": "【Kikyo】{r}being any use— to you, {pr18}?{w}{c}",
+   "en": "【Kikyo】{r}being any use— to you,{r}{pr18}?{w}{c}",
    "tl": "being any use— to you, {pr18}?"
   },
   {
@@ -5156,7 +5156,7 @@
   {
    "id": "SC_S/313/127/6",
    "jp": "【雹】{r}すまぬが{pr26}は、{r}そっちへ廻って雪を掻いてくれぬか？{w}{c}",
-   "en": "【Hyo】{r}Forgive me, {pr26}, but would{r}you go round that side and dig away{w}{c}【Hyo】{r}the snow?{w}{c}",
+   "en": "【Hyo】{r}Forgive me, {pr26}, but would you{r}go round that side and dig away the{w}{c}【Hyo】{r}snow?{w}{c}",
    "tl": "Forgive me, {pr26}, but would you go round that side and dig away the snow?"
   },
   {
@@ -5174,7 +5174,7 @@
   {
    "id": "SC_S/313/127/9",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02604}{w20}{ef07x+252y+86w+0is}{xa30403}{w20}【雹】{r}ありがとう、{pr26}。{r}おかげで命拾いした。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02604}{w20}{ef07x+252y+86w+0is}{xa30403}{w20}【Hyo】{r}Thank you, {pr26}. You have{r}saved my life.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02604}{w20}{ef07x+252y+86w+0is}{xa30403}{w20}【Hyo】{r}Thank you, {pr26}. You have saved{r}my life.{w}{c}",
    "tl": "Thank you, {pr26}. You have saved my life."
   },
   {
@@ -5192,7 +5192,7 @@
   {
    "id": "SC_S/313/127/12",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02600}{w20}{ef07x+229y+54w+0is}【雹】{r}{pr26}、どこか屋根と{r}なりうるものを探そうではないか。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02600}{w20}{ef07x+229y+54w+0is}【Hyo】{r}{pr26}, let us look for{r}something that might serve as a{w}{c}【Hyo】{r}roof.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02600}{w20}{ef07x+229y+54w+0is}【Hyo】{r}{pr26}, let us look for something{r}that might serve as a roof.{w}{c}",
    "tl": "{pr26}, let us look for something that might serve as a roof."
   },
   {
@@ -5252,7 +5252,7 @@
   {
    "id": "SC_S/313/127/22",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}のう、{pr26}・・・、{r}その格好では寒いであろ？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}Say, {pr26}... you must be{r}cold dressed like that, no?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}Say, {pr26}... you must be cold{r}dressed like that, no?{w}{c}",
    "tl": "Say, {pr26}... you must be cold dressed like that, no?"
   },
   {
@@ -6112,7 +6112,7 @@
   {
    "id": "SC_S/313/149/22",
    "jp": "【雹】{r}どうじゃ{pr26}、{r}恐ろしかろう・・・？{w}{c}",
-   "en": "【Hyo】{r}Well, {pr26}, frightening, is{r}it not...?{w}{c}",
+   "en": "【Hyo】{r}Well, {pr26}, frightening, is it{r}not...?{w}{c}",
    "tl": "Well, {pr26}, frightening, is it not...?"
   },
   {
@@ -9451,7 +9451,7 @@
   {
    "id": "SC_S/313/242/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}なァ、{pr01}。{r}本当の強さって何だろうな。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}Hey, {pr01}. What d'ya think{r}real strength is?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}Hey, {pr01}. What d'ya think real{r}strength is?{w}{c}",
    "tl": "Hey, {pr01}. What d'ya think real strength is?"
   },
   {
@@ -9903,7 +9903,7 @@
   {
    "id": "SC_S/313/258/1",
    "jp": "【京梧】{r}その言葉、{r}忘れんなよ、{pr01}ッ。{w}{c}",
-   "en": "【Kyogo】{r}Don't forget those words,{r}{pr01}!{w}{c}",
+   "en": "【Kyogo】{r}Don't forget those words, {pr01}!{w}{c}",
    "tl": "Don't forget those words, {pr01}!"
   },
   {
@@ -9920,7 +9920,7 @@
   {
    "id": "SC_S/313/259/1",
    "jp": "【京梧】{r}その言葉、{r}忘れんなよ、{pr01}。{w}{c}",
-   "en": "【Kyogo】{r}Don't forget those words,{r}{pr01}.{w}{c}",
+   "en": "【Kyogo】{r}Don't forget those words, {pr01}.{w}{c}",
    "tl": "Don't forget those words, {pr01}."
   },
   {
@@ -10035,7 +10035,7 @@
   {
    "id": "SC_S/313/264/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【京梧】{r}覚えててくれよ、{pr01}。{r}あの時―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Remember this, {pr01}. Back{r}then—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kyogo】{r}Remember this, {pr01}. Back then—{w}{c}",
    "tl": "Remember this, {pr01}. Back then—"
   },
   {
@@ -10226,7 +10226,7 @@
   {
    "id": "SC_S/313/265/5",
    "jp": "{ef14x+000y+000w+000h+000s3bi5}{bg4496}{w90}【京梧】{r}いけねッ・・・、{r}おい、起きろ{pr01}ッ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3bi5}{bg4496}{w90}【Kyogo】{r}Aw crap... Hey, get up,{r}{pr01}!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3bi5}{bg4496}{w90}【Kyogo】{r}Aw crap... Hey, get up, {pr01}!{w}{c}",
    "tl": "Aw crap... Hey, get up, {pr01}!"
   },
   {
@@ -10279,7 +10279,7 @@
   {
    "id": "SC_S/313/266/1",
    "jp": "{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu44}{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}{xa30255}{w10}【九角】{r}やはり無事だったな、{pr17}。{r}良かった・・・。{w}{c}",
-   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu44}{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}{xa30255}{w10}【Kozunu】{r}I knew you would be safe,{r}{pr17}. Good...{w}{c}",
+   "en": "{sbi0}{bk0}{w60}{sbo0}{bk0}{mi0}{mu44}{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}{xa30255}{w10}【Kozunu】{r}I knew you would be safe, {pr17}.{r}Good...{w}{c}",
    "tl": "I knew you would be safe, {pr17}. Good..."
   },
   {
@@ -10723,7 +10723,7 @@
   {
    "id": "SC_S/313/278/13",
    "jp": "【九角】{r}{pr17}―――、{r}お前が村に来るまでは、な。{w}{c}",
-   "en": "【Kozunu】{r}{pr17}— not until you came to{r}the village, that is.{w}{c}",
+   "en": "【Kozunu】{r}{pr17}— not until you came to the{r}village, that is.{w}{c}",
    "tl": "{pr17}— not until you came to the village, that is."
   },
   {
@@ -10855,7 +10855,7 @@
   {
    "id": "SC_S/313/284/2",
    "jp": "【九角】{r}だがな、{pr17}。俺には{r}どうしてもそう思えてならなかった。{w}{c}",
-   "en": "【Kozunu】{r}But, {pr17}, I could not help{r}but feel that way.{w}{c}",
+   "en": "【Kozunu】{r}But, {pr17}, I could not help but{r}feel that way.{w}{c}",
    "tl": "But, {pr17}, I could not help but feel that way."
   },
   {
@@ -10872,7 +10872,7 @@
   {
    "id": "SC_S/313/285/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}だがな、{pr17}。俺には{r}どうしてもそう思えてならなかった。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help{r}but feel that way.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help but{r}feel that way.{w}{c}",
    "tl": "But, {pr17}, I could not help but feel that way."
   },
   {
@@ -10895,7 +10895,7 @@
   {
    "id": "SC_S/313/286/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}だがな、{pr17}。俺には{r}どうしてもそう思えてならなかった。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help{r}but feel that way.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help but{r}feel that way.{w}{c}",
    "tl": "But, {pr17}, I could not help but feel that way."
   },
   {
@@ -10912,7 +10912,7 @@
   {
    "id": "SC_S/313/287/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}だがな、{pr17}。俺には{r}どうしてもそう思えてならなかった。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help{r}but feel that way.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}But, {pr17}, I could not help but{r}feel that way.{w}{c}",
    "tl": "But, {pr17}, I could not help but feel that way."
   },
   {
@@ -10929,7 +10929,7 @@
   {
    "id": "SC_S/313/288/1",
    "jp": "【九角】{r}だがな、{pr17}。俺には{r}どうしてもそう思えてならなかった。{w}{c}",
-   "en": "【Kozunu】{r}But, {pr17}, I could not help{r}but feel that way.{w}{c}",
+   "en": "【Kozunu】{r}But, {pr17}, I could not help but{r}feel that way.{w}{c}",
    "tl": "But, {pr17}, I could not help but feel that way."
   },
   {
@@ -11288,7 +11288,7 @@
   {
    "id": "SC_S/313/301/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}{pr17}、俺はお前に出逢ってから{r}考えるようになった事がある。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}{pr17}, since I met you, there{r}is something I have come to think{w}{c}【Kozunu】{r}about.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}{pr17}, since I met you, there is{r}something I have come to think{w}{c}【Kozunu】{r}about.{w}{c}",
    "tl": "{pr17}, since I met you, there is something I have come to think about."
   },
   {
@@ -11389,7 +11389,7 @@
   {
    "id": "SC_S/313/302/9",
    "jp": "【九角】{r}{pr17}・・・、{r}俺もお前のように―――、{w}{c}",
-   "en": "【Kozunu】{r}{pr17}... I wonder if I too,{r}like you—{w}{c}",
+   "en": "【Kozunu】{r}{pr17}... I wonder if I too, like{r}you—{w}{c}",
    "tl": "{pr17}... I wonder if I too, like you—"
   },
   {
@@ -11417,7 +11417,7 @@
   {
    "id": "SC_S/313/304/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}{w10}【九角】{r}お前はいつもそうだな、{pr17}。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}{w10}【Kozunu】{r}You are always like that,{r}{pr17}.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}{w10}【Kozunu】{r}You are always like that, {pr17}.{w}{c}",
    "tl": "You are always like that, {pr17}."
   },
   {
@@ -11480,7 +11480,7 @@
   {
    "id": "SC_S/313/307/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}【九角】{r}お前はいつもそうだな、{pr17}。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}【Kozunu】{r}You are always like that,{r}{pr17}.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}{xa30268}【Kozunu】{r}You are always like that, {pr17}.{w}{c}",
    "tl": "You are always like that, {pr17}."
   },
   {
@@ -11984,7 +11984,7 @@
   {
    "id": "SC_S/313/325/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【九角】{r}ああ、そうだ{pr17}。{r}お前の持つその輝きこそが、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Yes, that is right, {pr17}.{r}That light of yours{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Yes, that is right, {pr17}. That{r}light of yours{w}{c}",
    "tl": "Yes, that is right, {pr17}. That light of yours"
   },
   {
@@ -12047,7 +12047,7 @@
   {
    "id": "SC_S/313/328/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【九角】{r}そうだ、{pr17}。{r}お前の持つその輝きこそが、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}That is right, {pr17}. That{r}light of yours{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}That is right, {pr17}. That light{r}of yours{w}{c}",
    "tl": "That is right, {pr17}. That light of yours"
   },
   {
@@ -12263,7 +12263,7 @@
   {
    "id": "SC_S/313/334/19",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{xa30255}【九角】{r}・・・おはよう、{pr17}。{r}目が醒めたか？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{xa30255}【Kozunu】{r}...Good morning, {pr17}. Are{r}you awake?{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{xa30255}【Kozunu】{r}...Good morning, {pr17}. Are you{r}awake?{w}{c}",
    "tl": "...Good morning, {pr17}. Are you awake?"
   },
   {
@@ -12317,7 +12317,7 @@
   {
    "id": "SC_S/313/334/28",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}【九角】{r}覚えておけ、{pr17}。{r}この山の上に待つものが何であれ、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Remember this, {pr17}.{r}Whatever awaits us atop this{w}{c}【Kozunu】{r}mountain,{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01714}【Kozunu】{r}Remember this, {pr17}. Whatever{r}awaits us atop this mountain,{w}{c}",
    "tl": "Remember this, {pr17}. Whatever awaits us atop this mountain,"
   },
   {

@@ -39,9 +39,24 @@ LINES = 2  # window lines under the speaker plate
 MAX_PAGES = 2  # an English page may spill onto one continuation page, no more
 CAPTION_MAX = 24  # vertical caption letters (docs/boxes.tsv caption)
 SPEAKER_MAX = 34  # speaker plate = the window's first line, 【】 take a cell
-# display width of inline name commands (shortcut: real names are player-chosen, 7 = default 龍斗 -> Tatsuto)
-NAME_W = {"pm": 7, "pn": 7, "pa": 7}
-PR_W = 12  # {prNN} address form ("Tatsuto-san"); shortcut: the longest English cn2 form, re-measure in phase 7
+# display width of inline name commands at their longest: the name fields hold 4 full-width characters (save 0x110 /
+# 0x126, 8 bytes each, docs/re/debug.md) = 8 letter widths; {pn1}/{pm1}/{y1} draw one full-width character
+NAME_W = {"pm": 8, "pn": 8, "pa": 8, "pn1": 2, "pm1": 2, "y1": 2}
+# {prNN} -> its record's three CN2 pool offsets (original table, tools/cn2.py RECS; same in every scene)
+PR_FORMS = {1: (1004, 1007, 1010), 2: (1007, 1013, 1020), 3: (1007, 1027, 1032), 4: (1004, 1037, 1044),
+            5: (1013, 1027, 1032), 6: (1051, 1013, 1020), 7: (1062, 1007, 1010), 8: (1071, 1080, 1085),
+            9: (1090, 1004, 1007), 10: (1099, 1107, 1114), 11: (1121, 1130, 1135), 12: (1140, 1007, 1010),
+            13: (1149, 1154, 1020), 14: (1130, 1032, 1162), 15: (1007, 1169, 1176), 16: (1183, 1007, 1010),
+            17: (1188, 1007, 1010), 18: (1051, 1007, 1154), 19: (1192, 1007, 1032), 20: (1197, 1007, 1010),
+            21: (1210, 1013, 1020), 22: (1154, 1007, 1010), 23: (1215, 1221, 1226), 24: (1188, 1007, 1010),
+            25: (1231, 1237, 1244), 26: (1251, 1007, 1010), 27: (1257, 1262, 1269), 28: (1276, 1007, 1010),
+            29: (1287, 1007, 1010), 30: (1007, 1013, 1020), 31: (1007, 1010, 1032), 32: (1004, 1007, 1226),
+            33: (1007, 1007, 1010), 34: (1107, 1007, 1010), 35: (1004, 1013, 1020), 36: (1296, 1311, 1020),
+            37: (1296, 1311, 1020), 38: (1296, 1311, 1020), 39: (1296, 1311, 1020), 40: (1004, 1013, 1020),
+            41: (1296, 1311, 1020), 42: (1188, 1007, 1010), 43: (1007, 1007, 1154), 44: (1296, 1311, 1020),
+            45: (1296, 1311, 1020), 46: (1007, 1154, 1010), 47: (1007, 1322, 1010), 48: (1007, 1007, 1010),
+            49: (1328, 1007, 1010), 50: (1007, 1007, 1336)}
+_pr_w = {}
 CMD = re.compile(r"\{[^{}]*\}")
 RAWB = re.compile(r"\[[0-9A-Fa-f]{2}\]")
 TOKEN = re.compile(r"\{[^{}]*\}|\[[0-9A-Fa-f]{2}\]")  # must survive translation
@@ -167,8 +182,22 @@ def data_bytes(en):
     return n
 
 
+def pr_width(nn):
+    """Longest English form of {prNN} (its three CN2 forms, names at NAME_W); an id past the table gets the widest."""
+    if not _pr_w:
+        en = {e["off"]: e["en"] or e["jp"] for e in json.loads((SCRIPT / "cn2.json").read_text("utf-8"))["entries"]}
+        _pr_w.update({k: max(width(en[o]) for o in offs) for k, offs in PR_FORMS.items()})
+    return _pr_w.get(nn, max(_pr_w.values()))
+
+
+def drawn(text):
+    """Text as drawn: name commands as x at their longest width, other commands dropped."""
+    return CMD.sub(lambda m: "x" * (pr_width(int(m[0][3:-1])) if re.fullmatch(r"\{pr\d+\}", m[0])
+                                    else NAME_W.get(m[0][1:-1], 0)), text)
+
+
 def width(text):
-    return len(CMD.sub(lambda m: "x" * (PR_W if m[0].startswith("{pr") else NAME_W.get(m[0][1:-1], 0)), text))
+    return len(drawn(text))
 
 
 def wrap(en):
@@ -281,9 +310,31 @@ def problems(u, en, gl):
             out.append(f"{len(lines)} lines: over {MAX_PAGES} windows of {LINES}, tighten it")
     elif u["kind"] == "caption" and len(en) > CAPTION_MAX:
         out.append(f"caption over {CAPTION_MAX} letters")
-    elif u["kind"] == "data" and data_bytes(en) > int(u["limit"][:-1]):
-        out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")
+    elif u["kind"] == "data":
+        if data_bytes(en) > int(u["limit"][:-1]):
+            out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")
+        box = box_max().get(u["group"])
+        if box and cells(en) > box:  # the drawn box can be narrower than the field (item.28: stat icons at letter 23)
+            out.append(f"{cells(en)} letters over the {u['group']} box's {box} (docs/boxes.tsv)")
     return out
+
+
+_box_max = {}
+
+
+def box_max():
+    """group -> line_max of the one-line groups in docs/boxes.tsv."""
+    if not _box_max:
+        for line in (ROOT / "docs/boxes.tsv").read_text("utf-8").splitlines():
+            c = line.split("\t")
+            if not line.startswith("#") and len(c) > 2 and c[1] == "none":
+                _box_max[c[0]] = int(c[2])
+    return _box_max
+
+
+def cells(en):
+    """Drawn width in letters: raw bytes draw nothing here, kept full-width characters take two."""
+    return sum(2 if c in KEEP_CHARS else 1 for c in RAWB.sub("", en))
 
 
 def index():
@@ -517,7 +568,7 @@ def _selftest():
     cap = "{fi}少女の部屋{focw30}【少女】{r}あッ{w}{c}"
     assert parse_page(cap)["cap"][2] == "少女の部屋"
     assert render_page(cap, "Ah-!", "Girl's room", sp) == "{fi}Girl's room{focw30}【Girl】{r}Ah-!{w}{c}"
-    assert wrap("a / b") == ["a", "b"] and width("{pm}-san") == 11
+    assert wrap("a / b") == ["a", "b"] and width("{pm}-san") == 12 and width("{pr20}") == 23  # {pn}{y1}n-{pn}{y1}n
     assert len(wrap("Not at all. Protecting Edo's peace and / its people's lives is our job.")) == 2
     assert data_bytes("Herb") == 4 and data_bytes("Herbs") == 6 and data_bytes("【Map】") == 8
     u = dict(kind="data", view="薬草", limit="4b", speaker="", group="item.14")

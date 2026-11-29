@@ -14,4 +14,9 @@ if __name__ == "__main__":
     rc = run("-m", "pytest", "-q", str(ROOT / "tests"))
     rc |= run(str(ROOT / "tools/batches.py"), "--selftest")
     rc |= run(str(ROOT / "tools/batches.py"), "check")  # every shipped English line passes the batch rules
+    # box gate (tools/boxes.py, copied from the skill): every group has a measured box and every line fits it
+    text = ROOT / "work/text.tsv"
+    text.parent.mkdir(exist_ok=True)
+    rc |= run(str(ROOT / "tools/groups.py"), str(text)) or run(str(ROOT / "tools/boxes.py"), str(text),
+                                                                 str(ROOT / "docs/boxes.tsv"), "--root", str(ROOT))
     sys.exit(rc)

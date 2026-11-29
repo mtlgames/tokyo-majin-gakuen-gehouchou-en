@@ -5066,3 +5066,5 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [ ] Y29: The sunset/black-sky thread carries from Montenmaru (`SC_Y/2928/1`) to Kosuzu (`SC_Y/2928/15`).
 - [ ] Y29: Every character keeps a steady voice: Mifuyu's stiff stammer, Suzuri's formality, Kanon's and Takeru's dropped g's, Jurota's "Thank yooou!!", Ryu's Chinese words.
 - [ ] Y29: No reveal comes early. The "will we come back from Fuji" worry builds the same way across every side scene.
+- [ ] b476 (item.28 condensed to 22 letters, session bb): "Taishang Laojun's fan" effect line reads "Wood/Fire/Metal/Water" with "attack" cut (28 letters needed; other rows say "... attack."). Find a 22-letter form.
+- [ ] b476: condensed descriptions drop flourishes and some epithets (agents' notes: Yakushi's 12 Generals rows drop "Weapon:", Seven Lucky Gods rows "One of 7 Lucky Gods", Sun Wukong -> Wukong, Abe no Seimei -> Seimei). Read the shikigami/weapon lore in game (equip detail, 式神羅写) for tone and consistency.
