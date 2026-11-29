@@ -27,6 +27,10 @@ sys.path.insert(0, str(ROOT / "tools"))
 TL = ROOT / "work/tl"
 SCRIPT = ROOT / "script"
 GLOSSARY = ROOT / "glossary.md"
+# id<TAB>JP term<TAB>reason: rows where the ruby, not the kanji, is what is said (風祭(ぼうや) -> "little boy")
+WAIVERS = ROOT / "docs/glossary-waivers.tsv"
+WAIVED = {tuple(l.split("\t")[:2]) for l in (WAIVERS.read_text("utf-8").splitlines() if WAIVERS.exists() else [])
+          if l.count("\t") >= 2 and not l.startswith("#")}
 MAX_ENTRIES = 150
 
 # ---- ADAPTER: this game's text format ----
@@ -253,6 +257,8 @@ def problems(u, en, gl):
     for jps, ens, avoid in terms:
         hit = [ens[k] for k, j in enumerate(jps) if has_term(jp_plain, j)] if len(ens) == len(jps) else ens
         if room is not None and all(data_bytes(e) > room for e in hit):  # 龍斗 alone needs Tatsuto, not Hiyu
+            continue
+        if (u.get("id"), jps[0]) in WAIVED:
             continue
         if any(has_term(jp_plain, j) for j in jps) and not any(" ".join(e.split()).lower() in en_flat for e in ens):
             out.append(f"glossary: {jps[0]} -> {ens[0]}")

@@ -48,8 +48,8 @@
   {
    "id": "SC_S/142/1/0",
    "jp": "【紅蓮の髪の男】{r}{pm}　{pn}―――。{r}面白い名だ。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}{pm} {pn}—An interesting name.{w}{c}",
-   "tl": "{pm} {pn}—An interesting name."
+   "en": "【Crimson-Haired Man】{r}{pn} {pm}—An interesting name.{w}{c}",
+   "tl": "{pn} {pm}—An interesting name."
   },
   {
    "id": "SC_S/142/1/1",
@@ -59,8 +59,8 @@
   {
    "id": "SC_S/142/2/0",
    "jp": "【桔梗】{r}山小屋じゃ、自分の事を{r}{pm}　{pn}とかいってたよ。{w}{c}",
-   "en": "【Kikyo】{r}In the mountain hut, he called{r}himself {pm} {pn}.{w}{c}",
-   "tl": "In the mountain hut, he called himself {pm} {pn}."
+   "en": "【Kikyo】{r}In the mountain hut, he called{r}himself {pn} {pm}.{w}{c}",
+   "tl": "In the mountain hut, he called / himself {pn} {pm}."
   },
   {
    "id": "SC_S/142/2/1",
@@ -906,8 +906,8 @@
   {
    "id": "SC_S/142/40/3",
    "jp": "【桔梗】{r}{pm}　{pn}っていう名前さ。{r}仲良くすんだよ？{w}{c}",
-   "en": "【Kikyo】{r}His name's {pm} {pn}. Play{r}nice, okay?{w}{c}",
-   "tl": "His name's {pm} {pn}. Play nice, okay?"
+   "en": "【Kikyo】{r}His name's {pn} {pm}. Play{r}nice, okay?{w}{c}",
+   "tl": "His name's {pn} {pm}. Play / nice, okay?"
   },
   {
    "id": "SC_S/142/40/4",
@@ -1399,9 +1399,9 @@
   {
    "id": "SC_S/142/63/0",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w20}{fi}屋敷内{focw40}{sbi0}{bk1}{mi3}{mu33}{w40}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【紅蓮の髪の男】{r}遠慮せずに、座れ。{w}{c}",
-   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w20}{fi}Inside the Mansion{focw40}{sbi0}{bk1}{mi3}{mu33}{w40}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Crimson-Haired Man】{r}Sit, do not be shy.{w}{c}",
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w20}{fi}Inside the Mansion{focw40}{sbi0}{bk1}{mi3}{mu33}{w40}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Crimson-Haired Man】{r}Inside the Manor【Crimson-Haired Man】{r}Sit, do not be shy.{w}{c}",
    "tl_cap": "Inside the Mansion",
-   "tl": "Sit, do not be shy."
+   "tl": "Inside the Manor【Crimson-Haired Man】 / Sit, do not be shy."
   },
   {
    "id": "SC_S/142/63/1",
@@ -1733,8 +1733,8 @@
   {
    "id": "SC_S/142/72/10",
    "jp": "{sbi0}{bk1}{w40}{ef01x+000y+000w+000h+000s3co3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "{sbi0}{bk1}{w40}{ef01x+000y+000w+000h+000s3co3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "{sbi0}{bk1}{w40}{ef01x+000y+000w+000h+000s3co3}{w10}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/72/11",
@@ -1810,8 +1810,8 @@
   {
    "id": "SC_S/142/73/8",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/73/9",
@@ -1899,8 +1899,8 @@
   {
    "id": "SC_S/142/74/10",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/74/11",
@@ -1988,8 +1988,8 @@
   {
    "id": "SC_S/142/75/10",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/75/11",
@@ -2059,8 +2059,8 @@
   {
    "id": "SC_S/142/76/7",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/76/8",
@@ -2136,8 +2136,8 @@
   {
    "id": "SC_S/142/77/8",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/77/9",
@@ -2219,8 +2219,8 @@
   {
    "id": "SC_S/142/78/9",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/78/10",
@@ -2308,8 +2308,8 @@
   {
    "id": "SC_S/142/79/10",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/79/11",
@@ -2391,8 +2391,8 @@
   {
    "id": "SC_S/142/80/9",
    "jp": "【桔梗】{r}あたしだって、{l}風祭{(}ぼうや{)}だって、{r}お互いの過去は知らない筈だ。{w}{c}",
-   "en": "【Kikyo】{r}Even I and Kazamatsuri don't know{r}each other's pasts.{w}{c}",
-   "tl": "Even I and Kazamatsuri don't know each other's pasts."
+   "en": "【Kikyo】{r}Even me and the little boy here{r}don't know each other's pasts.{w}{c}",
+   "tl": "Even me and the little boy here / don't know each other's pasts."
   },
   {
    "id": "SC_S/142/80/10",

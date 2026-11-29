@@ -10,6 +10,8 @@ import re
 from collections import defaultdict
 from pathlib import Path
 
+from groups import DEAD, scene_rows
+
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "work/qa/story/chapters"
 MAX = 160_000  # bytes per file (~50k tokens): a scene bigger than this stays whole
@@ -35,6 +37,9 @@ def main():
         for e in json.loads(p.read_text("utf-8"))["entries"]:
             spk, jp = split(plain(e["jp"]))
             _, en = split(plain(e.get("en") or ""))
+            sr = scene_rows(e)
+            if not en and (jp in ("Ψ", "σ", "Ψσ") or sr and all(g in DEAD for g, _ in sr)):
+                continue  # D12 dead copies (cast lists, epilogue scroll, stubs): stay Japanese, never shown
             if jp:
                 rows.append(f">> {e['id']} | {spk} | {jp}\n{en or '(untranslated)'}")
         chapters[name].append("\n".join(rows) + "\n")
