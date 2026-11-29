@@ -28,6 +28,7 @@ yorimichi_locked save 2 card=work/saves/ep01_end.mcd route=down,circle,w300
 yorimichi save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200
 shop save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,circle,w300
 kawaraban save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right,w30,circle,w300
+kawaraban_read save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right,w30,circle,w300,circle,w300,w60,circle,w300,circle,w300,circle,w300,circle,w300
 reijou save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*2,w30,circle,w300
 shikigami save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right*3,w30,circle,w300
 # 霊場 -> deploy 龍斗, start, 戦闘開始, dungeon card (龍泉寺地下), REI_ENEM battle; ends on the move prompt after 5 help boxes
