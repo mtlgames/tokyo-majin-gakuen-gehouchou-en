@@ -23,6 +23,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Open engine: **vertical location captions** in 2-letter cells split words (s13, s141, s81, y710, y1118; boxes.tsv
     `caption` note: "consider horizontal captions"). Options: horizontal caption (engine) or whole-word cells.
   - Recheck: kawaraban_read #13/#14 still ~8 px right (sheet unchanged since the bj fix: fix did not take?).
+  - Re-tour (22 scenes) + vqa2 on build `76355bcd`-line (log `work/qa/vqa2.log`): furigana fix confirmed (sched_square,
+    shop_sell, s172 ok). Left: vertical captions (adv_*/sheet_2, s172), more orphans in s303 ("shrine.",
+    "strategy.": run `tools/orphans.py SC_S/303`), "without all" under the page cursor in adv_* f8 (SC_S/111: find
+    the 36-letter line), and `【Kikyo 】` odd-length plate padding (cell alignment: earlier verdicts called it OK;
+    rule it a standing non-bug in the brief or pad names evenly).
   - Standing non-bugs added to `docs/visual-qa-brief.md`: equip slot tabs Wp/n Ac/c1.. (D23), b394 (as original).
     Old `issue` verdicts for these and for `Shiki Rasha` stay until the sheet is re-reviewed: after the re-tour run
     `qa_gate init --build build/tmgg_en_disc1.bin` and `tools/vqa.py -j 4` (re-reviews changed sheets only; for
