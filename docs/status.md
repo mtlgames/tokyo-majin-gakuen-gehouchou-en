@@ -2,8 +2,38 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bg: one-char code strings done; regen + tour + visual QA next.
-  Build disc 1 `46e2eee1`, writecheck 86 files 0 problems, check.py 0).
+- **Phase:** 8. QA in the emulator (session bh: choice menus extracted + translated; fix the vqa issues below,
+  then re-tour + vqa. Build disc 1 `b8dd34d3` (5f822f7), writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Session bh (Phase 8):** a previous worker's vqa run (verdicts in `work/qa/tour/verdicts/`, 970 of 1409 sheets
+  reviewed, 316 not ok) found these; status of each:
+  - **Choice menus (~250 sheets): FIXED.** Options live in scene sub-entry 0 (34-byte slots), never extracted:
+    `tools/choices.py`, `script/choices.json` (1439 options), `extract.py` writes it, insert writes in place + scene
+    subset, group `choice` (boxes.tsv, 32 letters seen in y1223). Translated b488-b493. Agents' NEW TERMs (not in
+    glossary yet): 霊場 holy ground, 言霊 kotodama, 村正 Muramasa, 八門遁甲 the Eight Gates, 神隠し spiriting away,
+    口寄せ calling up the dead, からくり人形 clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy,
+    法術 Holy power, 短冊 tanzaku, 小柄 kozuka.
+  - **Save/load prompt off-centre: edited, NOT built/seen yet** (SAVELOAD@1B8 / @1D0 now indented 7 / 6 spaces to
+    centre both lines in the ~30-letter box). Build + check `load_menu`, `ep1_end_save`.
+  - **Hub menu (hub, hub_flags, i2410, i2525.. ~20 sheets): OPEN.** The hub draws single 25x25 cells of the label
+    sheet `DATY/FIVE_BG/DETAILS.MFP` 6 / `HENSEI.MFP` 8 (gfx/menus.tsv; grid x=25c, y=25r, 5 cols x 9 rows) at a
+    30 px pitch, right-aligned at x~275: 予定入力 = row 8 c0-3, 寄り道 = row 0 c0-2, 記録 = row 5 c0-1, 読込 = row 1
+    c2-3, 設定 = row 0 c3-4, 次の話へ = row 6 c0-3 (original `work/qa/hub_orig.png`). So English shows "Side Trip Se",
+    "rmation", "ttings", gaps "Rec ord". Fix: redraw both PNGs cell-aligned (row 0 "Side Trip" c0-2 + "Settings"
+    c3-4; row 1 "Formation" c0-1 + "Load" c2-3; row 5 "Record" c0-1 + "Book" c2-3), and either find the 30 px pitch
+    (not an `addiu r,r,0x1e` in OV_ADV: checked 2 hits, both other code; 31 in the EXE unchecked) and make it 25,
+    or keep words whole per cell so the 5 px gaps fall between words.
+  - **"Signal Fire" title card (EFCEAT 407/408/420/421, 144x151 TIMs; adv_select/adv_start..): OPEN.** The card is
+    3 vertical sprite strips (title kanji x~0-80, reading ~80-105, episode no. ~105-144, `work/qa/t407z.png`) that
+    animate apart: "SIGNAL" runs past x 80, so "AL" flies off separately. Redraw those 4 with all ink in x < 80.
+  - Still open from the verdicts (check against new sheets): i1810/i1816/i1817/i2016/i2017/i2110/i2316 menus show
+    white bars + kana fragments; eq_test/hensei: 出陣之志士 plaque, 解 詳 装 / 出 委見 commands, 緋勇 龍斗 / 0月 0日
+    HUD, 新 物 tags, L2/R2 panel garbage; disc_prompt art 陰/鬼/諸系之衆道 still JP; b017 "Roof T" + white cell
+    (terrain label grown past its 6 letters?); b394 empty help box; kawaraban index #13/#14 offset; reijou date
+    plate maybe JP; s172 item box "Shiki Rasha" vs glossary; page-split nits (s101, s104, next_episode); FMV
+    ep1_end_movie baked JP text (likely waive: video).
+  - **Running when this session ended:** full regen + tour on `b8dd34d3` in the background (`work/qa/regen_all.log`,
+    `work/qa/tour_all.log`; done when tour_all.log ends with `tour_exit`). Do not build while it runs. Then
+    `qa_gate init --build build/tmgg_en_disc1.bin`, `tools/vqa.py -j 4` (> log file), fix, re-tour changed scenes.
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
 - **Session bg (Phase 8):** one-char code strings (D26): `extract.sites` CODE1 + `one_ok` (own file / EXE ref,
   overlay strings before the first code site, EXE code 0x80018000-0x800D0000 skipped) added 66 entries (b487).
