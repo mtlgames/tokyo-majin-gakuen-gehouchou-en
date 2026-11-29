@@ -36,6 +36,9 @@ def slots():
             if e["kind"] != "noise":
                 for rel in d["files"]:
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
+    import gfx  # TIM pixel data the English images replace
+    for rel, r in gfx.slots().items():
+        out.setdefault(rel, []).extend(r)
     return out
 
 

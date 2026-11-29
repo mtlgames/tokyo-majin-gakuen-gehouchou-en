@@ -5,6 +5,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator (Phase 7 re-closed session bb after the phase-7 review: build green,
   writecheck 63 files 0 problems, check.py incl. box gate 0 problems, smoke ok; build disc 1 `0912385b`).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session bc (Phase 8, graphics):** pipeline `tools/gfx.py` (rows `gfx/<group>.tsv`, images
+  `gfx/out/<group>/`, `insert.main` -> `gfx.apply` writes TIM pixels in place in CLUT-0 colours, `writecheck` gets
+  the pixel ranges from `gfx.slots()`; selftest). Pilot `banners` (MIKATA/TEKI/SYOUBU turn banners, Kaushan Script):
+  "Enemy Turn" seen in game (`work/qa/ban3/f000340.png`, b000 state + start, left, circle). Brief
+  `docs/graphics-brief.md`, row lists `work/gfx/*.txt`; fonts Kaushan Script, Cinzel, PT Sans Narrow (docs/fonts.md).
+  Graphics agents wave 1: cards, episodes, efceat_titles, bgpic, efceat_misc, menus, signs, news.
+  Seen in battle b000: command menu and end-turn prompt are text (English already); `第壱戦` top-left is EFCEAT art.
 - **Session bb (phase-7 review fixes, `H:\translation\.harness\reviews\...-phase7.md`):**
   - **item.28 (Critical):** data lines now also checked against their box (`batches.box_max`, boxes.tsv `none`
     rows). 1140 item / weapon / shikigami descriptions refit to 22 letters (`tools/desc28.py`: 196 rewrapped,

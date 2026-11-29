@@ -6,3 +6,6 @@ per file; a font with no known licence doesn't go into a release.
 | File | Source (URL, version) | Licence | Redistributable in a patch | Used for | Changes made |
 |---|---|---|---|---|---|
 | fonts/spleen-8x16.bdf | https://github.com/fcambus/spleen 2.1.0 | BSD-2-Clause (`fonts/spleen-LICENSE`) | yes, as rendered glyphs; licence text goes in the release README | all English text (digraph cells, `tools/font.py`) | column 7 cleared on `T` and `*`; `…` and `—` drawn |
+| fonts/KaushanScript-Regular.ttf | https://github.com/google/fonts/tree/main/ofl/kaushanscript (main, 2026-11-29) | SIL OFL 1.1 (`fonts/KaushanScript-OFL.txt`) | yes, as rendered pixels | brush lettering: battle turn banners (`gfx/banners.tsv`), other brush graphics | none |
+| fonts/Cinzel.ttf | https://github.com/google/fonts/tree/main/ofl/cinzel (variable wght, main, 2026-11-29) | SIL OFL 1.1 (`fonts/Cinzel-OFL.txt`) | yes, as rendered pixels | display serif for titles and cards (graphics) | none |
+| fonts/PTSansNarrow-Regular.ttf, -Bold.ttf | https://github.com/google/fonts/tree/main/ofl/ptsansnarrow (main, 2026-11-29) | SIL OFL 1.1 (`fonts/PTSansNarrow-OFL.txt`) | yes, as rendered pixels | small labels and condensed text in graphics | none |

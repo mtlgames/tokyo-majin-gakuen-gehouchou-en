@@ -455,6 +455,9 @@ def main(argv=None):
         fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used, full)
         open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
 
+    if not args.no_en:
+        import gfx  # English images (gfx/*.tsv), pixels in place
+        print(f"{gfx.apply(blob)} images")
     for rel, b in sorted(blobs.items()):
         if b != open(os.path.join(TREE, rel), "rb").read():
             dst = os.path.join(args.out, rel)
