@@ -2,8 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (all 109,861 units translated and merged; build green with writecheck).
+- **Phase:** 8. QA in the emulator (Phase 7 closed session ba: build green, writecheck 63 files 0 problems,
+  check.py 0 problems over 109,861 units, smoke ok; build disc 1 `b6d4f437`).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session ba (Phase 7 close):** D4 short forms in fixed-cell fields kept as the flagged last resort (decision
+  D23: EXE / OV_ADV / OV_DTL / OV_MEM / OV_TALK / EQUIP2 labels, talk-map name plates cut at 6 letters). Town
+  warp shot `work/qa/regen/town/warp.png`: location signs still JP calligraphy (graphics survey row
+  `DATS/TALK/KEEP.MFP` 1-16, redraw in Phase 8); name plates are the small vertical text beside each sign.
+- **Phase 8 to do first:** carried from Phase 7: SIKI_SCR activation shot (re-make `reijou_siki2` state on this
+  build), b400 province picker seen in game (`work/play/ne` from `name_entry`), b000_tactics/roster via play.py,
+  episode-end credits (`ep10_end_save` f16800). Then the skill's Phase 8 done-when: tour sheets + visual-QA
+  verdicts (`review_agent.py`, review agent claude), graphics redraws (KEEP.MFP signs etc.), inkbox, stress saves,
+  textcover. Check D23 plates/labels read right in context.
 - **Session az (Phase 7):** done, committed (build `b6d4f437` disc 1, check 0, smoke ok):
   - **Font bug fixed** (font.md §EXTFONT): `DATS/SYSTEM/EXTFONT.MFP` = 40 per-lead-byte 4bpp glyph sheets the EXE
     reads back for the player name and the staff roll; insert writes every digraph there. Staff roll English
