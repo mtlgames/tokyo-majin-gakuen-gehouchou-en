@@ -175,7 +175,9 @@ GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
 # left on the 320-px screen: 40 letters (docs/boxes.tsv efcadv/efcslg)
 EXTFONT = "DATS/SYSTEM/EXTFONT.MFP"
 ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  # data drawn with the scene subset
-GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40}
+# SIKI_SCR (shikigami names, 40-letter top line) and STAT_SCR (battle skill names, 46) too (D4: full names, no cuts)
+GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/SYSTEM/SIKI_SCR.MFP": 40,
+              "DAT/SYSTEM/STAT_SCR.MFP": 46}
 
 
 def grown_max(e):

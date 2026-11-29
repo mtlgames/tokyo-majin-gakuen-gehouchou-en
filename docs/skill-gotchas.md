@@ -42,3 +42,4 @@ references/pipeline.md §Width gate: in-place data markers lose their tag in nar
 - references/translation.md: a batch whose merge failed its check was never merged and nothing noticed (b087: 162 SC_S/81 rows untranslated for days); sweep for translated batch rows with no English in script/ (tools/unmerged.py) before calling Phase 6 done.
 - scripts/review_agent.py: bulk runs failed silently ("FAILED" with empty stderr) after a rate/usage limit; rerun the missing ones later.
 - references/platform-ps1.md: PCSX-Redux watch.lua on a RAM range logs DMA writes too (pc of the caller, "DMA channel 3 write" = CD sector into RAM): a quick way to find which file load filled a buffer.
+- references/platform-ps1.md (or this game notes): a game may keep a second full font as per-lead-byte TIM sheets (Gehouchou EXTFONT.MFP) read back from RAM for runtime names / credits; patching only the FPK fonts leaves those draws in kanji.

@@ -4,6 +4,22 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 7. Insert, fit, check (all 109,861 units translated and merged; build green with writecheck).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session az (Phase 7):** done, committed (build `b6d4f437` disc 1, check 0, smoke ok):
+  - **Font bug fixed** (font.md §EXTFONT): `DATS/SYSTEM/EXTFONT.MFP` = 40 per-lead-byte 4bpp glyph sheets the EXE
+    reads back for the player name and the staff roll; insert writes every digraph there. Staff roll English
+    (`work/qa/p7/roll2`, cmp `roll_cmp*.png`), name entry "Last Hiyu / Name Tats" (`work/qa/p7/name5`).
+  - **Name-entry labels** (Kanji/Katakana/OK/Last: white or grey cells before, also in session ay builds): scene
+    subsets now get the digraphs of ADV-drawn data strings (`insert.ADV_DRAWN`), FONT1 is the fallback.
+  - **D4 MSCD growth:** SIKI_SCR (40) and STAT_SCR (46) joined `GROWN_MSCD`; full forms merged (`work/tl/full466`,
+    `fullnames`: 304 rows, e.g. Shindara, Catfish God, Montenmaru, Kozunu/Tenkai). STAT_SCR shrinks overall
+    (557928 < 559728), every entry <= the original largest. Battle skill popup draws (`work/play/p7s` 0003);
+    regen b000/b000_waza/tri/start/square/reijou_battle ok (`reijou_battle` needs `--frames 20000`;
+    b000_tactics/roster still land wrong by tap timing, known). SIKI_SCR activation not re-shot (reijou_siki2
+    poke recipe did not trigger from the old state: re-make the state on this build in Phase 8).
+- **Phase 7 left (session az end):** D4 short forms in fixed EXE/table fields: `slps_033.label` 4/6 (93 rows: unit
+  name labels), `equip2.misc` 4 / `equip2.6`, `ov_talk.exe` 6 (50), OV_ADV 4-byte labels (`Kanj` for 漢字, default
+  hero name `Tats` SLPS@D3A38 / OV_ADV@14). Find each reader (fixed stride table vs pointer): relocate or widen,
+  else record the short form as the D4 last resort. b400 provinces still not seen in game. Then Phase 8.
 - **Session ay (Phase 7):** done, committed:
   - **MSCD read** (`tools/mscd.py`, docs/re/formats.md §MSCD): VM ops 5-14, only op 5 (jump, u32 from code start
     0x10) holds an address. `insert.GROWN_MSCD` rebuilds EFCADV/EFCSLG entries with any-length strings (40-letter
