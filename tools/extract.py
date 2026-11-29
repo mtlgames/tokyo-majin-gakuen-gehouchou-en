@@ -367,6 +367,9 @@ def main():
     forms = {"entries": [{"id": f"CN2@{o:X}", "off": o, "jp": jp, "en": ""} for o, jp in cn2.strings(cn2.original()).items()]}
     ok = write(cn2.JSON, forms, a.force)
     n, kept = n + ok, kept + (not ok)
+    import choices  # choice menus, scene sub-entry 0 (tools/choices.py)
+    ok = write(choices.JSON, {"entries": choices.strings()}, a.force)
+    n, kept = n + ok, kept + (not ok)
     print(f"wrote {n} files, kept {kept} existing (use --force to overwrite)")
 
 

@@ -158,6 +158,10 @@ def units():
             out.append(dict(id=i, kind="address", group=group, speaker="", view=jp, limit="", path=SCRIPT / "cn2.json",
                             eid=i, field="tl"))
             continue
+        if group == "choice":  # 34-byte slot: 33 bytes + NUL (tools/choices.py)
+            out.append(dict(id=i, kind="data", group=group, speaker="", view=jp, limit="33b",
+                            path=SCRIPT / "choices.json", eid=i, field="tl", junk=""))
+            continue
         path, e = data_paths[i]
         junk = re.match(r"[\x20-\x7e]*", e["jp"])[0]
         core = e["jp"][len(junk):].rstrip("　")

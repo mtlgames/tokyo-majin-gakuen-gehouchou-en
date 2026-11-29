@@ -17,6 +17,7 @@ from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import choices  # noqa: E402
 import cn2  # noqa: E402
 import font  # noqa: E402
 import mfp  # noqa: E402
@@ -387,10 +388,12 @@ def main(argv=None):
     forms = {e["off"]: (en_of(e) or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
              for k, e in enumerate(cn2_doc)}
     forms_en = {e["off"] for e in cn2_doc if forms[e["off"]] != e["jp"]}
+    opts = choices.load()  # choice menus, scene sub-entry 0 (tools/choices.py)
+    opts_en = {k: {e["off"]: en_of(e) for e in v if en_of(e)} for k, v in opts.items()}
     used = jp_used()
     enc = Encoder(used)
     enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings]
-             + [forms[o] for o in forms_en])
+             + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()])
     forms_drawn = set()
     open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
         f"{c:04X}\t{p}\n" for p, c in sorted(enc.map.items(), key=lambda x: x[1]))  # code -> pair, for font bugs
@@ -436,7 +439,8 @@ def main(argv=None):
         new = {}
         for k, (sid, off, size) in enumerate(entries):
             d = docs[sid]
-            if not forms_en and not any(pages[e["id"]][1] for e in d["entries"]):
+            opt_en = opts_en.get((bank, sid), {})
+            if not forms_en and not opt_en and not any(pages[e["id"]][1] for e in d["entries"]):
                 continue
             inner = data[off:off + size]
             subs = [inner[o:o + s] for _, o, s in mfp.parse(inner)[1]]
@@ -447,6 +451,9 @@ def main(argv=None):
                 text, english = pages[e["id"]]
                 enc.page(e["jp"], False, orig_drawn)
                 segs.setdefault(int(e["id"].split("/")[2]), []).append(enc.page(text, english, drawn))
+            for e in opts.get((bank, sid), []):  # the menu draws its options with the scene's glyphs too
+                enc.page(e["jp"], False, orig_drawn if e["off"] in opt_en else drawn)
+            sub0 = choices.apply(subs[0], {o: enc.run(t, True, drawn) for o, t in opt_en.items()})
             keep = set(old) - orig_drawn  # glyphs other code draws in this scene (emotion menu, names...)
             glyphs = {c: old[c] for c in keep}
             fits = [(jp, en) for jp, en in adv_strings if jp <= set(old) | font1]  # FONT1 in RAM: the fallback
@@ -462,7 +469,8 @@ def main(argv=None):
                 seg_bytes.append(b + b"\0" * ((-len(b)) % 4 if pad is None else pad))
             script = script_encode(seg_bytes, d.get("table"))
             assert len(glyphs) <= SUBSET_MAX, f"{bank} {sid}: {len(glyphs)} glyphs > {SUBSET_MAX}"
-            new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs), **({4: sub4} if forms_en else {})})
+            new[k] = mfp.rebuild(inner, {1: script, 2: font.fpk_build(glyphs), **({4: sub4} if forms_en else {}),
+                                         **({0: sub0} if opt_en else {})})
             assert len(new[k]) <= SCENE_MAX, f"{bank} {sid}: scene {len(new[k]):#x} > {SCENE_MAX:#x}"
         if new:
             out = mfp.rebuild(data, new)
@@ -560,6 +568,7 @@ def main(argv=None):
                     for e in d["entries"] if id(e) not in changed and e["kind"] != "noise" and not picker(e["id"])]
         stays_jp += [t for t, english in pages.values() if not english]
         stays_jp += [t for o, t in forms.items() if o not in forms_en]
+        stays_jp += [e["jp"] for k, v in opts.items() for e in v if e["off"] not in opts_en.get(k, {})]
         fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used, full)
         open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
 

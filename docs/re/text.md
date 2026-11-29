@@ -15,7 +15,7 @@ Outer MFP flag 0x85, entry id = scene number. SC_S 99 scenes (ids 11-333; main s
 
 | # | content |
 |---|---|
-| 0 | u16 table (guess: flags / label ids; `[0]` equals the segment count in some scenes only) |
+| 0 | u16 table (guess: flags / label ids; `[0]` equals the segment count in some scenes only), then records incl. **choice menus** (verified in game 2026-11-30, `tools/choices.py`, `script/choices.json`, 1439 options): `<p> <c> u16` + p prefix bytes + slots of 34 bytes (SJIS + NUL pad), c = 0x22 two options, 0x33 three (0x23/24/25: fewer filled). Written in place; their glyphs join the scene subset |
 | 1 | **script**: u16 offset table then segments (below) |
 | 2 | FPK-format glyph subset: every SJIS char the scene's text uses (max seen 0x29E = 670 glyphs) |
 | 3 | RPK-format subset (guess: ruby glyphs) |

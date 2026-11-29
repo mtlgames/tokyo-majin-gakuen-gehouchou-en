@@ -131,6 +131,8 @@ def rows():
         out.append((e["id"], group, jp, e["en"]))
     for e in json.load(open(os.path.join(REPO, "script", "cn2.json"), encoding="utf-8"))["entries"]:
         out.append((e["id"], "address", e["jp"], e["en"]))  # {prNN} forms, inline in dialogue (tools/cn2.py)
+    for e in json.load(open(os.path.join(REPO, "script", "choices.json"), encoding="utf-8"))["entries"]:
+        out.append((e["id"], "choice", e["jp"], e["en"]))  # choice menu options, scene sub-entry 0 (tools/choices.py)
     return out
 
 
