@@ -1,0 +1,54 @@
+# Issue 1 = DATY/SHOP/NEWS_D.MFP TIM 0-7 (慶応弐年 如月, "Tales of Wonder" No. 1). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第壱号 / headlines 市中に鬼現る, 狐火乱舞神楽坂, 市ヶ谷寺之神隠し
+
+@mast 28,21,162,50 clear=28,20,163,52
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|1
+
+# front-page headline list (3 rows; the 巴 bullets stay)
+@list 258,19,82,16 clear=257,18,85,17
+Demon in the City
+@list 258,37,82,16 clear=257,36,85,17
+Foxfire at Kagurazaka
+@list 258,55,82,16 clear=257,54,85,17
+Ichigaya Vanishings
+
+# picture caption 鬼??廻之図 (second glyph unread)
+@label 42,93,84,20 clear=36,92,92,21
+The Demon Prowls
+
+# front-page news, left block (江戸市中に鬼現る ...) and right block (声の主見ておどろく也 ...)
+@body 177,92,58,184 clear=175,88,61,192
+A demon appears in Edo! At the dead of night, a scream rang out from the shadows of a temple, and the people were terribly alarmed.
+@body 244,92,58,184 clear=242,88,61,192
+Seeing who had screamed, they were astonished: fangs in its mouth, glaring eyes, horns on its head, a terrifying sight. It was this demon's cry.
+
+# advert boxes (the small descriptor text beside each name was too small to read and is dropped)
+@label 40,292,80,22 clear=31,292,96,22
+Kisaragi Antiques
+@label 145,292,82,22 clear=137,292,97,22
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+
+# article 1: 狐火乱舞神楽坂
+@head 50,326,116,27 clear=48,326,120,26
+Foxfire Dance|at Kagurazaka
+@body 33,356,148,384 clear=30,352,153,391
+A headman returning from a meeting near Hirakawa Gate met foxfire at the top of Kagurazaka. As he reached the middle of the slope, he looked back and saw eerie lights flickering as they chased after him toward Hirakawa Gate. In terror he lost his wits, hurled the fried tofu he had been carrying as a gift, and could only flee, tumbling down the slope. Drawn by the scent of aburaage, a fox's favorite, not even its kin, the foxfires, gave chase. Fried tofu truly does work on foxes.
+
+# article 2: 市ヶ谷寺之神隠し
+@head 204,326,120,27 clear=202,326,124,26
+Vanishings at|Ichigaya Temple
+@body 193,356,146,190 clear=190,352,152,196
+Near Ichigaya Temple in Shinjuku, people have been spirited away. The missing so far are mostly young women and children. There are also rumors of strange noises from the temple at midnight. How dreadful!
+
+# signature: 慶応弐年 如月 / 綺傳讀賣 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Kisaragi|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 如月 / 四月 / 千八百六拾六年
+@rot 0,122,13,294
+Keio 2 (Kisaragi) - April 1866

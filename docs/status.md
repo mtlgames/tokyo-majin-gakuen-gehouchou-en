@@ -5,6 +5,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 8. QA in the emulator (Phase 7 re-closed session bb after the phase-7 review: build green,
   writecheck 63 files 0 problems, check.py incl. box gate 0 problems, smoke ok; build disc 1 `0912385b`).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session bd (Phase 8):** wave 1 committed (b806950); haiku (EFCEAT 337-372) + captions (522-546, 548-550)
+  redrawn (553 images, 5ef3812); 第N戦 label is EFCEAT 403 (efceat_misc, done). News: `tools/gfx_news.py` +
+  `gfx/news/NN.txt` per issue (README there; page = 360x768 upright from TIMs b+3,2,1 | left half of b+7,6,5;
+  b+0/b+4 blank), pilot issue 1 done, issues 2-9 by agents, 10-23 + NEWS.MFP 0-7 (unstitched 8-tile page,
+  `work/gfx/tmp_news/m4.png`) still to do; ITEM_SP = 64x64 icons, no text. Re-run `tools/gfx_news.py` (all) at the
+  end to rebuild `gfx/news.tsv`. Newspaper never opened in game: circle on issue #1 does nothing from ep01_end on
+  the original too (unlock unknown; `work/play/kw`). Tour: `tools/tour.py` (sheets per scene from regen states,
+  `work/qa/tour/`), `tools/vqa.py` (qa_gate todo -> review_agent.py claude -> verdicts), brief
+  `docs/visual-qa-brief.md`. Full regen + tour run started this session (`work/qa/regen_all.log`, `tour_all.log`).
 - **Session bc (Phase 8, graphics):** pipeline `tools/gfx.py` (rows `gfx/<group>.tsv`, images
   `gfx/out/<group>/`, `insert.main` -> `gfx.apply` writes TIM pixels in place in CLUT-0 colours, `writecheck` gets
   the pixel ranges from `gfx.slots()`; selftest). Pilot `banners` (MIKATA/TEKI/SYOUBU turn banners, Kaushan Script):
