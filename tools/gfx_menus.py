@@ -197,14 +197,30 @@ def disc(img, chap, n):
     return img
 
 
-@spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ]", "88,16,210,54", "陰之章を入れて下さい【DISC 2へ】")
+# cover calligraphy: the big 陰 / 邪 top left is the first letter of the prompt line (in the English line already);
+# bottom right reads right to left 鬼道衆之系譜 / 志士達之系譜, "Lineage of the Kido Clan / Shishi"
+DISC_ART = (18, 14, 70, 74), (95, 140, 188, 70)
+
+
+def disc_art(img, who):
+    for b in DISC_ART:
+        img = erase(img, b, "diffuse", bright(170), grow=2)
+    kw = dict(fill=(248, 248, 240, 255), stroke=2, sfill=(24, 16, 8, 255), wght=700)
+    put(img, "Lineage of the", (130, 156, 186, 18), CZ, 15, align="r", **kw)
+    put(img, who, (110, 174, 206, 36), CZ, 34, align="r", minx=0.8, **kw)
+    return img
+
+
+@spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ] / Lineage of the Kido Clan", "",
+      "陰之章を入れて下さい【DISC 2へ】 鬼道衆之系譜")
 def _d1(img):
-    return disc(img, "Yin Chapter", 2)
+    return disc_art(disc(img, "Yin Chapter", 2), "Kido Clan")
 
 
-@spec("DATS/SYSTEM/DISC.MFP", 2, "Please insert the Evil Chapter / [ To DISC 3 ]", "88,16,210,54", "邪之章を入れて下さい【DISC 3へ】")
+@spec("DATS/SYSTEM/DISC.MFP", 2, "Please insert the Evil Chapter / [ To DISC 3 ] / Lineage of the Shishi", "",
+      "邪之章を入れて下さい【DISC 3へ】 志士達之系譜")
 def _d2(img):
-    return disc(img, "Evil Chapter", 3)
+    return disc_art(disc(img, "Evil Chapter", 3), "Shishi")
 
 
 def mode(img, box):
