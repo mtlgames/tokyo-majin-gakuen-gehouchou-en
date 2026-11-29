@@ -1,0 +1,56 @@
+# Issue 8 = DATY/SHOP/NEWS_D.MFP TIM 56-63 (慶応弐年 文月, "Tales of Wonder" No. 8). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第八号 / headlines 屋形船炎上之段, 昇竜黒雨之舞, 大江戸小咄; caption 隅田川開き之図
+
+@mast 28,21,162,50 clear=27,22,165,50;38,19,146,3 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|8
+
+@list 258,19,82,16 clear=257,18,85,17
+The Pleasure Boat Fire
+@list 258,37,82,16 clear=257,36,85,17
+Black Rain Dragon Dance
+@list 258,55,82,16 clear=257,54,85,17
+Great Edo Tall Tales
+
+# picture caption 隅田川開き之図
+@label 38,93,92,20 clear=36,92,92,21
+The River Opening
+
+# front page, left block (隅田川之川開き ...) and right block (屋形船炎上 ...)
+@body 177,92,59,181 clear=176,91,61,185 raw=1
+At the Sumida River Opening, many pleasure boats full of spectators burned and sank. Senior shogunate officials sank beneath the water.
+@body 243,92,59,181 clear=242,91,61,185 raw=1
+Before the pleasure boat fire, a witness saw a demon on the deck. The demon troubling Edo has now troubled the river too.
+
+@label 40,292,80,22 clear=31,297,96,12;38,294,87,3;38,309,87,4 raw=1
+Kisaragi Antiques
+# (descriptor glyphs touch the box corner: wiped by a raw rect)
+@label 34,291,18,24 clear=34,291,18,24 raw=1
+@label 145,292,82,22 clear=137,297,97,12;144,294,83,3;144,309,83,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+# (edge strips of the front-page boxes and advert boxes: Japanese ink runs up to the frame; no text)
+@label 181,87,56,12 clear=181,87,56,4;180,276,57,7;243,87,56,4;243,276,56,7;38,291,87,3;38,313,87,2;144,291,83,3;144,313,83,2;223,292,6,6;173,97,5,180;240,91,3,185 raw=1
+
+# article 1: 昇竜黒雨之舞
+@head 60,327,96,26 clear=50,326,111,27
+Black Rain Dragon Dance
+@body 33,356,148,384 clear=30,352,153,391
+Black rain has fallen across the whole capital, and the people fear the curse of the dragon god. A village priest, laughing as he told it, said: "Last night a young dragon appeared before my eyes and said, 'We are dragons living in a swamp. We have lived a hundred years and become young dragons, yet unless water pours down we cannot ascend to the heavens. But lately no rain has fallen, and we are at our wits' end.' So I sprinkled the ink from my inkstone over the young dragon's head and said, 'How is this?' The young dragon was overjoyed and danced up into the sky. When a dragon ascends to the heavens it calls the rain, and that rain is black because of the ink."
+
+# article 2: 大江戸小噺 嗅がせ代
+@head 209,327,114,26 clear=196,346,11,7;207,326,118,27
+Great Edo Tall Tales: The Smelling Fee
+@body 193,356,146,190 clear=190,352,152,196
+In Meguro there stood an old, well-established eel restaurant. Poor folk would breathe in its aroma and enjoy it, saying, "My, that smells delicious!" One day the owner came out of the shop and demanded a "smelling fee" of one hundred mon. A passing samurai called it cheap, flung down his coins with a clink, and declared that he was paying in sound.
+
+# signature: 慶応弐年 文月 / 綺傳讀賣 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Fumizuki|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 文月 / 七月 / 千八百六拾六年
+@rot 0,122,13,294 clear=0,122,14,294 raw=1
+Keio 2 (Fumizuki) - July 1866

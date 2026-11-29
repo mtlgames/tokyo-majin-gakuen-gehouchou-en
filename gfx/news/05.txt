@@ -1,0 +1,55 @@
+# Issue 5 = DATY/SHOP/NEWS_D.MFP TIM 32-39 (慶応弐年 卯月, April 1866, "Tales of Wonder" No. 5). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第伍号 / headlines 天狗京ニ飛来ス, 人語解す羽織之怪, 地震占ひ之詠
+# NOTE: the JP text in the stitched page lies rotated 90 deg CCW (vertical columns); see report.
+
+@mast 28,21,162,50 clear=32,19,157,51;28,24,4,42 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|5
+
+# front-page headline list (3 rows; the bullets stay)
+@list 258,19,82,16 clear=254,18,92,17 raw=1
+Tengu Arrives in Kyoto
+@list 258,37,82,16 clear=254,36,92,17 raw=1
+The Talking Haori
+@list 258,55,82,16 clear=254,54,92,17 raw=1
+Earthquake Verse
+
+# picture caption 天狗飛来之図
+@label 40,93,84,20 clear=38,92,83,22;121,97,7,13 raw=1
+The Tengu Arrives
+
+# front-page news: 京の空に天狗飛来し ... / 妖星なるは世乱れし時 ...
+@body 177,92,58,184 clear=175,93,61,187;179,88,57,5 raw=1
+A tengu flew into the Kyoto sky and began to chant: "An ominous star seen in Edo's sky! The star falls, and the realm falls into chaos." How terrifying!
+@body 244,92,58,184 clear=242,93,61,187;242,88,56,5 raw=1
+An ominous star is an ill omen that streaks the sky when the world is in chaos. The tengu foresaw Edo's chaos at the demon's appearance. Fearsome!
+
+# advert boxes (the small descriptor text beside each name was too small to read and is dropped)
+@label 40,292,80,22 clear=34,291,89,24;123,296,5,14 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=137,296,97,15;140,292,90,4;140,311,90,3 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+
+# article 1: 人語解す羽織之怪
+@head 50,326,116,27 clear=48,326,120,26
+The Haori That|Speaks Human Words
+@body 33,356,148,384 clear=30,352,153,391
+A crested haori speaks human words! A strange tale even by this world's standards. The owner of this uncanny haori is Rikizaemon Saito, a bannerman of Ushigome. As Rikizaemon put the haori on to go to the castle, it said happily, "Are you warm? Are you warm?" When Rikizaemon answered "Yes," it laughed happily once more. On the eve of the haori's first words, a tengu was seen flying high in the Ushigome sky. Could the tengu's power have reached even the haori?
+
+# article 2: 地震占ひ之詠
+@head 211,326,108,27 clear=211,326,108,26 raw=1
+Earthquake|Divination Verse
+@body 193,356,146,190 clear=190,352,152,196
+When the floor shakes in an earthquake, that moment is a good chance to foresee the coming disaster. Nine means sickness; five and seven, rain; four, drought; six and eight, wind. Handed down from Kamigata, this verse can help you ward off calamity.
+
+# signature: 慶応弐年 卯月 / 綺傳屋 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Uzuki|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 卯月 / 四月 / 千八百六拾六年
+@rot 0,122,13,296 raw=1
+Keio 2 (Uzuki) - April 1866

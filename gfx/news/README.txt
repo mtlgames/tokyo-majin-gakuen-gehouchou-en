@@ -4,8 +4,11 @@ tools/gfx_news.py (never edit it to add an issue). Rebuild: python -X utf8 tools
 Adding issue N (TIM base b = 8*(N-1); tiles b+0 and b+4 are blank paper):
  1. Stitch: python -X utf8 tools/gfx_news.py  needs a data file first, so for the first look run
       python -X utf8 -c "import sys;sys.path.insert(0,'tools');import gfx_news as g;g.stitch(N).save('work/gfx/tmp_news/pN.png')"
-    Page is 360x768, upright (see gfx_news.py docstring). Read it zoomed: crop + resize x3..x5 (LANCZOS) in pieces;
-    furigana rows are the tiny text above each text row. Text rows run LEFT TO RIGHT, top to bottom (not vertical).
+    Page is stored 360x768; the game shows it turned 90 deg CW (`.rotate(-90, expand=True)`, 768x360): vertical
+    Japanese columns, right to left, furigana right of each column. Read it in that view, zoomed (crop + resize
+    x3..x5, LANCZOS). Rects in the data file stay in STORED (360x768) coordinates. Wide blocks (rect height >= 40,
+    not mast/list) are set turned so they read upright in game; narrow ones read top to bottom like a book spine
+    (gfx_news.turned(); `turn=0|1` overrides). Check the EN page in the turned view.
  2. Copy gfx/news/01.txt to NN.txt, keep its block order and kinds, change coordinates and English.
  3. Find each clear rect: it must lie strictly INSIDE the paper (the clear step erases every dark pixel in it,
     frame lines included). Check with pageNN_en.png vs pageNN_jp.png in work/gfx/tmp_news/ and adjust.

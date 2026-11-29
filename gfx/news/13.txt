@@ -1,0 +1,54 @@
+# Issue 13 = DATY/SHOP/NEWS_D.MFP TIM 96-103 (慶応弐年 長月, October 1866, "Tales of Wonder" No. 13). Page coords (360x768), see README.txt.
+# Japanese: 暗雲未だ晴れず / 狐狸除けの秘法 / 大江戸小咄 返す当て
+
+@mast 28,21,162,50 clear=33,20,154,50;187,28,5,36;28,27,5,38 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No. 13
+
+# front-page headline list (3 rows; the 巴 bullets stay)
+@list 257,19,87,16 clear=256,18,89,17
+Dark Clouds Linger
+@list 257,37,87,16 clear=256,36,89,17
+Fox and Tanuki Charm
+@list 257,55,87,16 clear=256,54,89,17
+Edo Tidbit
+
+# picture caption 暗雲漂う江戸之図
+@label 42,93,84,20 clear=36,92,92,21
+Clouds Over Edo
+
+# front-page news (江戸覆いし暗雲未だ払われず ... / 夜半の如き暗闇の中で ...)
+@body 177,92,58,184 clear=177,89,61,192;180,88,56,1;174,96,3,182 raw=1
+The dark clouds over Edo have not lifted, shadowing people's hearts. Thieves and street slashers run rampant, blessing the darkness.
+@body 244,92,58,184 clear=241,88,58,192;299,95,5,182 raw=1
+In a darkness like midnight, all the people of Edo cannot rest easy. Looking up at the dark sky, they think anew: ah, how precious sunlight is.
+
+# advert boxes (the small descriptor text beside each name was too small to read and is dropped)
+@label 40,292,80,22 clear=34,292,91,22 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=140,291,90,23 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+
+# article 1: 狐狸除けの秘法
+@head 50,326,116,27 clear=45,325,123,27
+Secret Charm Against|Foxes and Tanuki
+@body 33,356,148,384 clear=30,352,153,391
+Not only humans take advantage of the dark of night to do mischief. Spirits, demons, foxes, tanuki and other yokai of the shadow side rejoice and swagger through Edo. The antics of old earth foxes and ancient tanuki are especially conspicuous. Here I record a demon-banishing secret taught to me by an esoteric monk: foxes and tanuki especially detest the twang of a bowstring. Let them hear it and they flee on the spot. If you have no bow at hand, stretch a cord across a bamboo strip or a fishing rod and use that instead.
+
+# article 2: 大江戸小咄 返す当て
+@head 204,326,120,27 clear=205,325,120,27
+Edo Tidbit:|Means of Repaying
+@body 193,356,146,190 clear=190,352,152,196
+A poor craftsman deep in debt was pressed by the moneylender to pay back quickly. "I have three ways to repay you, so wait," the craftsman said. Asked what they were: "One, I may find money. Two, I may be given money. Three, you may die."
+
+# signature: 慶応弐年 長月 / 綺傳屋 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Nagatsuki|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 長月 / 十月 / 千八百六拾六年
+@rot 0,122,13,294 raw=1
+Keio 2 (Nagatsuki) - October 1866

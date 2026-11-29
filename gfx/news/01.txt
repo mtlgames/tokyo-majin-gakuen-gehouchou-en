@@ -20,9 +20,9 @@ Ichigaya Vanishings
 The Demon Prowls
 
 # front-page news, left block (江戸市中に鬼現る ...) and right block (声の主見ておどろく也 ...)
-@body 177,92,58,184 clear=175,88,61,192
+@body 177,92,58,184 clear=177,89,61,192;180,88,56,1;174,96,3,182 raw=1
 A demon appears in Edo! At the dead of night, a scream rang out from the shadows of a temple, and the people were terribly alarmed.
-@body 244,92,58,184 clear=242,88,61,192
+@body 244,92,58,184 clear=241,88,58,192;299,95,5,182 raw=1
 Seeing who had screamed, they were astonished: fangs in its mouth, glaring eyes, horns on its head, a terrifying sight. It was this demon's cry.
 
 # advert boxes (the small descriptor text beside each name was too small to read and is dropped)

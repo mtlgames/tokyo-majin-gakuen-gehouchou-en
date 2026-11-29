@@ -4,8 +4,9 @@
                                               gfx/news.tsv, gfx/out/news/*.png, and for each issue
                                               work/gfx/tmp_news/pageNN_{jp,en}.png (stitched, for checking)
 
-Page layout (issue N, base b = 8*(N-1); TIMs b+0 and b+4 are blank paper, unused): the page is 360 x 768, upright,
-text horizontal left to right (only the date strip on the left border is rotated 90 deg CCW):
+Page layout (issue N, base b = 8*(N-1); TIMs b+0 and b+4 are blank paper, unused): the page is stored 360 x 768;
+the game shows it turned 90 deg CW (768 x 360, vertical Japanese columns), so wide blocks are set turned (see
+turned()) and narrow strips read top to bottom:
     x 0..239   : TIM b+3 (y 0..255), b+2 (256..511), b+1 (512..767)     full 240 x 256 tiles
     x 240..359 : TIM b+7 (y 0..255), b+6 (256..511), b+5 (512..767)     left 120 columns of the tile (rest is blank)
 Data file gfx/news/NN.txt: blocks "@kind x,y,w,h [clear=x,y,w,h;..]" + English lines (format: gfx/news/README.txt).
@@ -89,7 +90,7 @@ def parse(path):
             o = dict(p.split("=") for p in opts.split())
             clear = [tuple(map(int, r.split(","))) for r in o["clear"].split(";")] if "clear" in o else [rect]
             blocks.append(dict(kind=kind, rect=rect, clear=clear, align=o.get("align"), raw=o.get("raw") == "1",
-                               text=[]))
+                               turn=o.get("turn"), text=[]))
         else:
             blocks[-1]["text"].append(line.strip())
     return blocks
@@ -162,7 +163,7 @@ def typeset(page, blk):
     fname, size, wrapping, align, pitch = KINDS[kind]
     align = blk["align"] or align
     x, y, w0, h0 = blk["rect"]
-    w, h = (h0, w0) if kind == "rot" else (w0, h0)  # rot is laid out lengthways, then turned
+    w, h = (h0, w0) if turned(blk) else (w0, h0)  # laid out in the game's landscape view, then turned CCW
     text = " ".join(blk["text"])
     if kind == "mast":
         for size in range(size, 8, -1):
@@ -185,14 +186,33 @@ def typeset(page, blk):
         d.text((0 if align == "l" else (W - f.getlength(t)) / 2, i * pitch), t, font=f, fill=INK, anchor="la")
     if sq != 1.0:
         layer = layer.resize((int(W * sq), layer.height), Image.LANCZOS)
-    out = Image.new("RGBA", (w0, h0), (0, 0, 0, 0))
-    if kind == "rot":
-        layer = layer.crop(layer.getbbox()).rotate(90, expand=True)
-        out.paste(layer, ((w0 - layer.width) // 2, (h0 - layer.height) // 2))
-    else:
-        out.paste(layer, (0 if align == "l" else (w - layer.width) // 2,
-                          (h - th) // 2 if kind != "body" else 0), layer)
+    out = Image.new("RGBA", (w, h), (0, 0, 0, 0))
+    out.paste(layer, (0 if align == "l" else (w - layer.width) // 2,
+                      (h - th) // 2 if kind != "body" else 0), layer)
+    if turned(blk):
+        out = out.rotate(90, expand=True)
     page.alpha_composite(out, (x, y))
+
+
+def turned(blk):
+    """The game shows the page turned 90 deg CW (landscape, vertical JP columns), so a block reads upright there when
+    it is set CCW here. Narrow strips (landscape width < 40: headlines, list rows, captions, mast) stay set upright
+    here and read top to bottom in the game, like a book spine. `turn=0|1` in the data file overrides."""
+    if blk["turn"] is not None:
+        return blk["turn"] == "1"
+    if blk["kind"] in ("mast", "list"):
+        return False
+    return blk["kind"] == "rot" or blk["rect"][3] >= 40
+
+
+def place(page, blk):
+    """typeset, turned where turned() says; a block that only fits upright falls back to it (spine reading)."""
+    if blk["turn"] is None and turned(blk) and blk["kind"] != "rot":
+        try:
+            return typeset(page, blk)
+        except AssertionError:
+            blk = dict(blk, turn="0")
+    typeset(page, blk)
 
 
 def build(n):
@@ -201,7 +221,7 @@ def build(n):
     cl = [r for b in blocks for r in b["clear"]]
     page = clear(jp, cl, n, [r for b in blocks if b["raw"] for r in b["clear"]])
     for b in blocks:
-        typeset(page, b)
+        place(page, b)
     page = gfx.snap(page, gfx.palette(REL, 8 * (n - 1) + 1))
     os.makedirs(OUT, exist_ok=True)
     os.makedirs(TMP, exist_ok=True)

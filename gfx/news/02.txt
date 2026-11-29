@@ -1,0 +1,54 @@
+# Issue 2 = DATY/SHOP/NEWS_D.MFP TIM 8-15 (慶応弐年 如月, "Tales of Wonder" No. 2). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第弐号 / headlines 老中凶刃に倒る, 通り悪魔に御用心, 大江戸小咄 占い師
+
+@mast 28,21,162,50 clear=33,20,154,50;187,28,5,36;28,27,5,38 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|2
+
+# front-page headline list (3 rows; the 巴 bullets stay)
+@list 257,19,87,16 clear=256,18,89,17
+Councillor Slain
+@list 257,37,87,16 clear=256,36,89,17
+Beware Passing Demons
+@list 257,55,87,16 clear=256,54,89,17
+Edo Tidbit: Fortune-Teller
+
+# picture caption 事件現場之図
+@label 42,93,84,20 clear=36,92,92,21
+Incident Scene
+
+# front-page news (幕府老中 ... 凶刃に倒る; the councillor's name in row 2 was too small to read, dropped)
+@body 177,92,58,184 clear=177,89,61,192;180,88,56,1;174,96,3,182 raw=1
+A shogunate councillor struck down! Returning to his residence in the rain, he was suddenly attacked by a strange being.
+@body 244,92,58,184 clear=241,88,58,192;299,95,5,182 raw=1
+The being that attacked him is surely the demon troubling Edo. Do only such beings trouble the world, one wonders?
+
+# advert boxes (the small descriptor text beside each name was too small to read and is dropped)
+@label 40,292,80,22 clear=34,292,91,22 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=140,291,90,23 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+
+# article 1: 通り悪魔に御用心
+@head 50,326,116,27 clear=45,325,123,27
+Beware the|Passing Demon
+@body 33,356,148,384 clear=30,352,153,391
+Those picnicking in the hills among the cherry blossoms who suddenly go mad are not merely drunk. This is the work of the Passing Demon, a fiend that has taken residence in the cherry tree. The Passing Demon's form is never fixed. Not of this world, it disguises itself as a changeling and approaches people to disturb and bewilder their minds. Even if you meet the lurking demon, steady your heart, stay calm, and wait for it to leave, and you will escape harm. Do not let the blossoms and the sake so take your heart that the demon swallows you.
+
+# article 2: 大江戸小咄 占い師
+@head 204,326,120,27 clear=205,325,120,27
+Edo Tidbit:|The Fortune-Teller
+@body 193,356,146,190 clear=190,352,152,196
+A fortune-teller keeps a stall at Ryogoku Bridge. Lately some local rascals stood before it and jeered, "Hey, your fortunes never come true. You're hopeless!" The angry fortune-teller asked, "Rascal, where is your house?" The rascals laughed: "If you're so sore about it, guess!"
+
+# signature: 慶応弐年 如月 / 綺傳讀賣 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Kisaragi|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 如月 / 四月 / 千八百六拾六年
+@rot 0,122,13,294 raw=1
+Keio 2 (Kisaragi) - April 1866

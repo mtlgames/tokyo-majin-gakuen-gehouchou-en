@@ -1,0 +1,50 @@
+# Issue 10 = DATY/SHOP/NEWS_D.MFP TIM 72-79 (慶応弐年 文月, July 1866, "Tales of Wonder" No. 10). Page coords (360x768), see README.txt.
+# Japanese: 前野酒清水発見さる / 板橋人魂騒動之段 / 大江戸小噺
+# (row 3 of the Itabashi article, 先頃板橋の??? にて, has 3 glyphs I could not read; the 人魂 / 生霊 sentence is a best reading)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|10
+
+@list 258,19,82,16 clear=257,18,85,17
+Sake Spring Found
+@list 258,37,82,16 clear=257,36,85,17
+Itabashi Fireball Stir
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Edo Small Talk
+
+# caption 前野酒清水之図
+@label 38,93,88,20 clear=36,92,92,21
+Maeno Sake Spring
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+West of Itabashi Station, in Maeno Village, a sake spring has been found, wondrously effective! Villagers and neighbors are in an uproar.
+@body 244,92,58,184 clear=242,88,63,192
+But it depends on who drinks: to some it is plain water, to others sake. A mysterious spring! Teetotalers, please forgive us.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 板橋人魂騒動之段
+@head 50,325,116,25 clear=48,325,120,25
+The Itabashi|Fireball Commotion
+@body 33,351,148,388 clear=30,350,153,390
+The matter now stirring the Court of Justice is how to treat the man who cut a fireball. Recently, near Itabashi, red and blue fireballs were dancing about. A young samurai who heard of this faced them, thinking a spirit had come out. He put his spirit into his sword and swept the fireballs away, and with a "pii!" the fireball cried out and vanished. But at that very moment, the village headman's wife and daughter both writhed and died. Those fireballs were said to be the living spirits of two jealous women. So when the fireball was cut, both died together. Dealing with fireballs is hard indeed.
+
+# article 2: 大江戸小噺
+@head 206,325,118,25 clear=202,325,124,25
+Edo Small Talk
+@body 193,351,146,194 clear=190,350,152,197
+A stern-faced young man hurried to cross Shin-Ohashi Bridge, tossed one mon to the bridge-keeper and went to pass. The keeper stopped him: "The toll is two mon. You are one mon short!" The young man looked startled and said: "I am going to jump off in the middle of the bridge, so half the toll should be fair, no?"
+
+@label 206,556,88,42
+Keio 2, Fumizuki|Tales of Wonder|Kyoka
+
+@rot 0,122,13,294 clear=0,122,14,294 raw=1
+Keio 2 (Fumizuki) - July 1866

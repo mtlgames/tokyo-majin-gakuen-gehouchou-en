@@ -1,0 +1,50 @@
+# Issue 15 = DATY/SHOP/NEWS_D.MFP TIM 112-119 (慶応参年 如月, February 1867, "Tales of Wonder" No. 15). Page coords (360x768), see README.txt.
+# Japanese: 拉麺洞出現す / 拉麺とは何ぞや / 消麺蟲飛来の事
+# (拉麺洞 = Ramen Den per glossary; 消麺蟲 shomenchu "noodle-vanishing bug", a monster name, kept as Shomenchu bugs)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|15
+
+@list 258,19,82,16 clear=257,18,85,17
+The Ramen Den Appears
+@list 258,37,82,16 clear=257,36,85,17
+What Is Ramen?
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Shomenchu Bugs Arrive
+
+# caption 拉麺洞入口之図
+@label 38,93,88,20 clear=36,92,92,21
+Ramen Den Entrance
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+Naito-Shinjuku: the earth catfish thrashed and an earthquake struck. In its wake a cave collapsed within Ryusenji Temple and a new cavern appeared.
+@body 244,92,58,184 clear=242,88,63,192
+The head of Ryusenji named it the Ramen Den. From deep inside the cave drifts a delicious smell that lures people in.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 拉麺とは何ぞや
+@head 50,325,116,25 clear=48,325,120,25
+What Is Ramen?
+@body 33,351,148,388 clear=30,350,153,390
+What exactly is the ramen that gave the Ramen Den its name? Ramen is a Chinese noodle: wheat flour is mixed with salt, egg and kansui (lye water), kneaded, and pulled out by hand alone. It reached Japan in the time of Lord Mito Mitsukuni, when a scholar from China was summoned from Nagasaki and taught the Chinese method. That was the beginning. Afterwards it never spread across the country, and time has flowed on to the present. If you want ramen now, head for Nankinmachi in Yokohama.
+
+# article 2: 消麺蟲飛来の事
+@head 206,325,118,25 clear=202,325,124,25
+Shomenchu Bugs Arrive
+@body 193,351,146,194 clear=190,350,152,197
+Shomenchu bugs have flown in from the continent. A shomenchu is a strange, wondrous bug that lives on the continent and loves eating noodles. Anyone possessed by one longs so badly for noodles that every daily meal turns to noodles. Soba lovers, take care.
+
+@label 206,556,88,42
+Keio 3, Kisaragi|Tales of Wonder|Kyoka
+
+@rot 0,122,13,294 clear=0,122,14,294 raw=1
+Keio 3 (Kisaragi) - February 1867

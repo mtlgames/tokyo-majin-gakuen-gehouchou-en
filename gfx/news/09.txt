@@ -1,0 +1,56 @@
+# Issue 9 = DATY/SHOP/NEWS_D.MFP TIM 64-71 (慶応弐年 文月, "Tales of Wonder" No. 9). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第九号 / headlines 内藤新宿で神隠し, 畑荒らしの正体, 妖怪髪切りの事; caption 内藤新宿之図
+
+@mast 28,21,162,50 clear=27,22,165,50;38,19,146,3 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|9
+
+@list 258,19,86,16 clear=257,18,89,17
+Naito-Shinjuku Vanishings
+@list 258,37,82,16 clear=257,36,85,17
+Field Raider Unmasked
+@list 258,55,82,16 clear=257,54,85,17
+The Hair-Cutter Yokai
+
+# picture caption 内藤新宿之図
+@label 42,93,84,20 clear=36,92,92,21
+Naito-Shinjuku
+
+# front page, left block (内藤新宿に神隠し起き ...) and right block (桜の季節に市ヶ谷にて ...)
+@body 177,92,59,181 clear=176,91,61,185 raw=1
+Vanishings|have struck|Naito-|Shinjuku, and|all are afraid.|The missing|were found|days later|as skin and|bones, their|remains left|in the open.
+@body 243,92,59,181 clear=242,91,61,185 raw=1
+The vanishings at Ichigaya in cherry blossom season were like this. Could the two be connected? How eerie.
+
+@label 40,292,80,22 clear=31,297,96,12;38,294,87,3;38,309,87,4 raw=1
+Kisaragi Antiques
+# (descriptor glyphs touch the box corner: wiped by a raw rect)
+@label 34,291,18,24 clear=34,291,18,24 raw=1
+@label 145,292,82,22 clear=137,297,97,12;144,294,83,3;144,309,83,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+# (edge strips of the front-page boxes and advert boxes: Japanese ink runs up to the frame; no text)
+@label 181,87,56,12 clear=181,87,56,4;180,276,57,7;243,87,56,4;243,276,56,7;38,291,87,3;38,313,87,2;144,291,83,3;144,313,83,2;223,292,6,6;173,97,5,180;240,91,3,185 raw=1
+
+# article 1: 畑荒らしの正体
+@head 60,327,96,26 clear=50,326,111,27
+The Field Raider Unmasked
+@body 33,356,148,384 clear=30,352,153,391
+A white horse appeared in Tama village, and every field in the village was raided; all were at a loss. One day the villagers turned out and searched for the horse's lair. In the hall at the village boundary hung a votive horse tablet painted with a white horse, and the reins painted on it had vanished. Suspecting this was the culprit, the villagers consulted the headman. A famous painter divined the matter, and the tablet's answer was that it wanted its reins drawn. The headman summoned the painter, who drew splendid reins on the tablet, and it was dedicated at the hall once more. After that the white horse never appeared again, and the crops were harvested safely.
+
+# article 2: 妖怪髪切りの事
+@head 209,327,114,26 clear=196,346,11,7;207,326,118,27
+The Hair-Cutter Yokai
+@body 193,356,146,190 clear=190,352,152,196
+Strange incidents occur in which the hair of those out walking at night is cut off. Those whose hair was cut cannot tell where they lost it. The yokai that appeared in Matsusaka in Ise, whose deeds resemble the hair-cutter's: could it have flown all the way to Edo?
+
+# signature: 慶応弐年 文月 / 綺傳讀賣 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Fumizuki|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 文月 / 七月 / 千八百六拾六年
+@rot 0,122,13,294 clear=0,122,14,294 raw=1
+Keio 2 (Fumizuki) - July 1866

@@ -1,0 +1,50 @@
+# Issue 11 = DATY/SHOP/NEWS_D.MFP TIM 80-87 (慶応弐年 文月, July 1866, "Tales of Wonder" No. 11). Page coords (360x768), see README.txt.
+# Japanese: 青山に隕火飛ぶ / 怪奇妖気の縄の段 / 落としの法教えます所
+# (隕火 inka = "falling fire"; the death-god sentence in article 1 is a best reading)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|11
+
+@list 258,19,82,16 clear=257,18,85,17
+Falling Fire at Aoyama
+@list 258,37,82,16 clear=257,36,85,17
+The Uncanny Rope
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Exorcism Taught Here
+
+# caption 青山之隕火之図
+@label 38,93,88,20 clear=36,92,92,21
+Aoyama Falling Fire
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+Falling fire bursts out of Aoyama and the people are terrified. Falling fire is what flies toward graveyards on soft rainy summer nights.
+@body 244,92,58,184 clear=242,88,63,192
+Do not touch that fire! If you do, your own soul will become a falling fire too and fly off to the graveyard.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 怪奇妖気の縄の段
+@head 50,325,116,25 clear=48,325,120,25
+The Uncanny Rope
+@body 33,351,148,388 clear=30,350,153,390
+A shogunate retainer devoted to Meguro Fudo, Yutaro Matsumoto, was setting out early to worship when a rope wrapped around his foot and would not shake off. Worn out, he rested at a teahouse. When the time had passed and he got up to leave, he looked at his feet and the rope was gone. Puzzled, he went on to worship. On the way back he passed the same teahouse and found a notice on the shop: the master had met with misfortune. He had suddenly foamed at the mouth, collapsed and died, with a rope-like mark around his neck. Was that rope the work of a death god? Did the uncanny thing fall from the retainer and take the master? Everyone is whispering.
+
+# article 2: 落としの法教えます所
+@head 206,325,118,25 clear=202,325,124,25
+Exorcism Taught Here
+@body 193,351,146,194 clear=190,350,152,197
+Secrets for driving out spirit possession, taught here. We save those possessed by evil spirits. Snake possession: drink calamus sake on a festival day. Fox possession: decoct machin (nux vomica), black beans and iron powder, and drink it.
+
+@label 206,556,88,42
+Keio 2, Fumizuki|Tales of Wonder|Kyoka
+
+@rot 0,122,13,294 clear=0,122,14,294 raw=1
+Keio 2 (Fumizuki) - July 1866

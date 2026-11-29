@@ -1,0 +1,49 @@
+# Issue 7 = DATY/SHOP/NEWS_D.MFP TIM 48-55 (慶応弐年 皐月, June 1866, "Tales of Wonder" No. 7). Page coords (360x768), see README.txt.
+# Japanese: 隅田川に将軍(?) / のっぺらぼう現る / 魚河岸賑わう日本橋
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|7
+
+@list 258,19,82,16 clear=257,18,85,17
+Shogun at the Sumida
+@list 258,37,82,16 clear=257,36,85,17
+Noppera-bo Appears
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Nihonbashi Fish Market
+
+# caption 将軍おわす江戸城
+@label 38,93,88,20 clear=36,92,92,21
+Shogun's Edo Castle
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+Shogun Iemochi Tokugawa will return from Kamigata to the Edo Castle town and inspect the Sumida River fireworks, so rumor has it.
+@body 244,92,58,184 clear=242,88,63,192
+For this river opening, the fireworks makers are fired up. The show will surely be more splendid than in any year.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: のっぺらぼう現る
+@head 50,325,116,25 clear=48,325,120,25
+A Noppera-bo Appears
+@body 33,351,148,388 clear=30,350,153,390
+At the foot of Jizo Bridge over the Ryukan River, a strange apparition has been seen: no ears, no eyes, no nose or mouth, only a smooth bald head. The noppera-bo takes the form of a lonely woman and comes to trick people. If you speak to a girl standing on the bridge with her head bowed, beware! Those who have seen the noppera-bo are said to have their life force stolen and to take to a sickbed with a deadly illness. One who met it recently has still not left his bed. How dreadful!
+
+# article 2: 魚河岸賑わう日本橋
+@head 206,325,118,25 clear=202,325,124,25
+The Fish Market Bustles|at Nihonbashi
+@body 193,351,146,194 clear=190,350,152,197
+This early summer's delicacy, Kamakura first bonito, arrived at the Nihonbashi fish market: 18 fish at 3 ryo each. Eight went to the shogun's household; the rest were bought by actors of the theater district and the big stores of Gofukucho. How lively!
+
+@label 206,556,88,42
+Keio 2, Satsuki|Tales of Wonder|Kyoka
+
+@rot 0,122,13,294 clear=0,120,15,298 raw=1
+Keio 2 (Satsuki) - June 1866

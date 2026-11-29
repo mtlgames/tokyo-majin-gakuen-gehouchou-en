@@ -1,0 +1,55 @@
+# Issue 4 = DATY/SHOP/NEWS_D.MFP TIM 24-31 (慶応弐年 花見月, April 1866, "Tales of Wonder" No. 4). Page coords (360x768), see README.txt.
+# Japanese: 綺傳讀賣 第四号 / headlines 狐心中洗足池之事, 手拭い百本血の祟り, 蕎麦処久寿屋大繁盛
+# NOTE: the JP text in the stitched page lies rotated 90 deg CCW (vertical columns); see report.
+
+@mast 28,21,162,50 clear=32,19,157,51;28,24,4,42 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|4
+
+# front-page headline list (3 rows; the bullets stay)
+@list 258,19,82,16 clear=254,18,92,17 raw=1
+Fox Suicide at Senzoku
+@list 258,37,82,16 clear=254,36,92,17 raw=1
+Hundred Bloody Towels
+@list 258,55,82,16 clear=254,54,92,17 raw=1
+Kusuya Soba Thrives
+
+# picture caption 心中現場之図
+@label 42,93,84,20 clear=38,92,83,22;121,97,7,13 raw=1
+Suicide Scene
+
+# front-page news: 洗足池に死体浮かぶ ... / 愛しき女と化した狐に化かされた ...
+@body 177,92,58,184 clear=175,93,61,187;179,88,57,5 raw=1
+Bodies float in Senzoku Pond! What a sight: a double suicide of a man and a fox! The man's hand clasped the fox's tightly, and bound together they drowned.
+@body 244,92,58,184 clear=242,93,61,187;242,88,56,5 raw=1
+Was he bewitched by a fox that took the form of his beloved, or did a hopeless love end in death? No one knows their hearts.
+
+# advert boxes (the small descriptor text beside each name was too small to read and is dropped)
+@label 40,292,80,22 clear=34,291,89,24;123,296,5,14 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=137,296,97,15;140,292,90,4;140,311,90,3 raw=1
+Kusuya
+@label 251,292,82,22 clear=244,292,95,21 raw=1
+Bentendo
+
+# article 1: 手拭い百本血の祟り
+@head 50,326,116,27 clear=44,326,124,26 raw=1
+Curse of the Hundred|Bloody Towels
+@body 33,356,148,384 clear=30,352,153,391
+A rich landowner with many fields along the Edogawa was greedy and cruel. One day, finding it a waste to pay the masseur who came to his house, he strangled the man and buried him in the mountains. From that day on, whenever the landowner wiped himself with a towel, red blood clung to it, sticky, and would not come off. Every day, a hundred washed towels were hung out in front of the house. A hundred days after he buried the masseur, the landowner went mad before the bloodstained towels and took his own life, it is said.
+
+# article 2: 蕎麦処久寿屋大繁盛
+@head 204,326,120,27 clear=202,326,124,26
+Kusuya Soba Shop|Thrives
+@body 193,356,146,190 clear=190,352,152,196
+Kusuya, the soba shop in Meguro, is packed day after day. Its specialty is tempura soba: fish, shrimp and the like are coated in a flour batter, deep-fried as kakiage tempura, seasoned with soy sauce and laid on the soba, then eaten with the noodles. An exquisite taste!
+
+# signature: 慶応弐年 花見月 / 綺傳屋 杏花 (the square seal stays)
+@label 206,556,88,42
+Keio 2, Hanamizuki|Tales of Wonder|Kyoka
+
+# left border date strip, reads bottom to top: 慶応弐年 花見月 / 四月 / 千八百六拾六年
+@rot 0,122,13,304 raw=1
+Keio 2 (Hanamizuki) - April 1866
