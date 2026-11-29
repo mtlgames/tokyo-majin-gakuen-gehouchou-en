@@ -65,6 +65,36 @@ def digraph(a, b):
     return bytes(out)
 
 
+# DATS/SYSTEM/EXTFONT.MFP: entry k = a TIM, 256x256 4bpp sheet of the 256 codes with lead byte EXT_LEADS[k] (EXE
+# table 0x80011008), cell = low byte (x low nibble, y high nibble); EXE 0x80034244 copies a cell back to 2bpp (the
+# nibble's low 2 bits) for the player name and the staff roll. Nibbles hold 0-3 only.
+EXT_LEADS = bytes.fromhex("8182838487" "88898A8B8C8D8E8F909192939495969798999A9B9C9D9E9F" "E0E1E2E3E4E5E6E7E8E9EA")
+
+
+def ext_cell(tim, code):
+    """(pixel-data offset in the TIM, [(row offset, 8 bytes)]) of `code`'s cell."""
+    px = 8 + int.from_bytes(tim[8:12], "little") + 12  # header, CLUT block, image block header
+    return [px + ((code & 0xF0) + r) * 128 + (code & 15) * 8 for r in range(16)]
+
+
+def ext_put(tim, code, glyph):
+    """Write a 64-byte FPK glyph into the EXTFONT sheet `tim` (bytearray) at `code`."""
+    for r, at in enumerate(ext_cell(tim, code)):
+        bits = int.from_bytes(glyph[4 * r:4 * r + 4], "big")
+        tim[at:at + 8] = bytes(((bits >> (30 - 4 * x)) & 3) | ((bits >> (28 - 4 * x)) & 3) << 4 for x in range(8))
+
+
+def ext_get(tim, code):
+    """Inverse of ext_put: the cell as a 64-byte FPK glyph."""
+    out = bytearray()
+    for at in ext_cell(tim, code):
+        v = 0
+        for byte in tim[at:at + 8]:
+            v = (v << 4) | (byte & 3) << 2 | (byte >> 4) & 3
+        out += v.to_bytes(4, "big")
+    return bytes(out)
+
+
 def pairs(text):
     """English text -> letter pairs (odd length padded with a space)."""
     if len(text) % 2:

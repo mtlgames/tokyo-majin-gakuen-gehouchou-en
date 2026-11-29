@@ -173,6 +173,8 @@ GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
 # MSCD files whose text instructions insert rewrites at any length (tools/mscd.py relocates the jumps): staff roll /
 # cast credits / chapter cards (EFCADV), battle tutorial and 方陣技 cut-ins (EFCSLG). Lines are centred or start
 # left on the 320-px screen: 40 letters (docs/boxes.tsv efcadv/efcslg)
+EXTFONT = "DATS/SYSTEM/EXTFONT.MFP"
+ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  # data drawn with the scene subset
 GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40}
 
 
@@ -262,6 +264,7 @@ def main(argv=None):
         return qa.get(e["id"]) or ("" if args.no_en else e["en"])
 
     full = font.fpk_parse(open(os.path.join(TREE, "DATS/ADV/FONT1.FPK"), "rb").read())
+    font1 = set(full)
     full.update(font.fpk_parse(open(os.path.join(TREE, "DATS/ADV/FONT2.FPK"), "rb").read()))
     banks = {b: {d["scene"]: d for d in load_docs(f"scenes/{b}/*.json")} for b in scene.BANKS}
 
@@ -319,6 +322,17 @@ def main(argv=None):
                 if english and len(a) == len(b):
                     for j, k in zip(a, b):
                         tag_en.setdefault(j, set()).add(k)
+    # ADV overlay / data strings (name-entry labels, provinces..) draw from the scene's glyph subset: a scene whose
+    # kept glyphs (not drawn by its own text) prove such a screen gets the English digraphs of every such string its
+    # old subset could draw (without them: white cells)
+    adv_strings = []
+    for doc, e, t in strings:
+        if any(f in ADV_DRAWN for f in doc["files"]):
+            jp = {c for c in map(code_of, RAW.sub("", e["jp"])) if c and c != 0x8140}
+            en = set()
+            enc.page(t, True, en)
+            if jp:
+                adv_strings.append((jp, en))
     _, ents = mfp.parse(advsys)
     advsys[:] = mfp.rebuild(bytes(advsys), {0: speakers(bytes(advsys[ents[0][1]:ents[0][1] + ents[0][2]]), tag_en, enc)})
     for bank, docs in banks.items():
@@ -341,6 +355,10 @@ def main(argv=None):
                 segs.setdefault(int(e["id"].split("/")[2]), []).append(enc.page(text, english, drawn))
             keep = set(old) - orig_drawn  # glyphs other code draws in this scene (emotion menu, names...)
             glyphs = {c: old[c] for c in keep}
+            fits = [(jp, en) for jp, en in adv_strings if jp <= set(old) | font1]  # FONT1 in RAM: the fallback
+            if any(jp & keep for jp, _ in fits):  # a glyph only these strings explain: their screen is drawn here
+                for _, en in fits:
+                    drawn |= en
             for c in drawn:
                 glyphs[c] = enc.glyph.get(c) or old.get(c) or full[c]
             seg_bytes = []
@@ -410,6 +428,15 @@ def main(argv=None):
         for c, g in enc.glyph.items():
             if c != 0x8140 and c in index:
                 f[index[c]:index[c] + 64] = g
+    # EXTFONT.MFP sheets (font.EXT_LEADS): the player name and the staff roll draw from them
+    f = blob(EXTFONT)
+    ents = mfp.parse(bytes(f))[1]
+    for c, g in enc.glyph.items():
+        if c != 0x8140 and c >> 8 in font.EXT_LEADS:
+            _, o, s = ents[font.EXT_LEADS.index(c >> 8)]
+            tim = f[o:o + s]
+            font.ext_put(tim, c, g)
+            f[o:o + s] = tim
     if strings:
         changed = {id(e) for _, e, _ in strings}
         from groups import DEAD_FILES, KEY_FILES, picker  # lazy: groups imports insert

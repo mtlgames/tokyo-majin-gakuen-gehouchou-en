@@ -69,11 +69,16 @@ Fonts the screens draw from (marker build shows English in each):
   `DATS/TALK/KEEP.MFP#0` (99 glyphs: talk-map / OV_TALK names, effect unverified), `DATY/FONT/EX_BUKI.MFP#0-16`.
   Same rule as table packs. DISC.MFP is loaded whole at 0x800EDACC (after OV_DISC); it grew 23 -> 153 glyphs in
   the marker build with no visible problem.
-- **Player name** on the name-entry screen draws from a RAM glyph buffer holding real kanji glyphs (seen at
-  0x8013B24A.. in `work/qa/m5n/talk_ram/ram_030200.bin`, alternating 88BA 絢 / 8BA7 匡 = the marker name's digraph
-  codes rendered from a kanji font): this is why `#0` draws as 絢 there. Find who fills that buffer (write watch)
-  and from which font (NAME.MFP entry 5?) to fix the open name-entry bug.
-- **Staff roll (EFCADV entry 12, `ending_324` f27000-33000, session ay)**: draws English, but some digraphs show a
+- **EXTFONT.MFP (fixed session az, `work/qa/p7/{roll2,name5}`)**: 40 TIMs, one 256x256 4bpp sheet per SJIS lead
+  byte (EXE table 0x80011008: 81-84, 87-9F, E0-EA), cell = low byte, nibble = the 2bpp value. EXE 0x80034244 reads
+  one entry from disc and copies a cell back to 2bpp (0x8003418C); 0x80034340 builds the player-name glyph buffer
+  (`*(0x800E4190)`: u32 n, codes, glyphs) from it, and the staff roll draws through it. insert writes every
+  digraph into its cell (`font.ext_put`). EXTRUBY.MFP (81-83, 8 px, 0x80034488) is the same for ruby kana.
+- **Name-entry labels (OV_ADV, overlay at 0x800ECBC8)** draw from the scene subset, falling back to FONT1.FPK
+  (loaded whole at 0x80172564 on that screen; level-2 codes are not there). insert adds the English digraphs of
+  every changed `ADV_DRAWN` string (JP drawable from subset or FONT1) to each scene whose kept glyphs prove such
+  a screen is drawn there; before: white / grey cells.
+- **Staff roll (EFCADV entry 12, `ending_324` f27000-33000, session ay; fixed by EXTFONT)**: drew some digraphs as a
   white box (`21`, `OX` of "21st Century FOX") or a kanji (`Ta` of "Tamotsu"). Its JP glyphs are FONT1+FONT2 codes
   (732 + 22 of 754). At the roll, RAM holds ALL_ITEM.FPK (0x8013A514, built: has `Ta`, lacks `21`/`OX`) and the
   SC_S 324 subset (0x8010EE40, 744). The kanji `Ta` sits at 0x8013A388 byte-equal to the original FONT2 glyph, which

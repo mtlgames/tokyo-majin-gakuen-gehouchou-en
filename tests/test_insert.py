@@ -29,6 +29,20 @@ def test_digraph_font():
 
 @need_disc
 @need_disc
+def test_extfont_sheets_match_font1_and_take_digraphs():
+    f = (TREE / "DATS/SYSTEM/EXTFONT.MFP").read_bytes()
+    ents = mfp.parse(f)[1]
+    assert len(ents) == len(font.EXT_LEADS)
+    full = font.fpk_parse((TREE / "DATS/ADV/FONT1.FPK").read_bytes())
+    _, o, s = ents[font.EXT_LEADS.index(0x88)]
+    tim = bytearray(f[o:o + s])
+    assert font.ext_get(tim, 0x88BA) == full[0x88BA]  # 絢: the kanji the name entry drew for a digraph
+    g = font.digraph("T", "a")
+    font.ext_put(tim, 0x88BA, g)
+    assert font.ext_get(tim, 0x88BA) == g and font.ext_get(tim, 0x88BB) == full[0x88BB]
+
+
+@need_disc
 def test_cn2_roundtrips_and_relocates():
     import struct
     import cn2

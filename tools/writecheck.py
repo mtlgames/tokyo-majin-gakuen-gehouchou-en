@@ -5,6 +5,7 @@
 Every file insert wrote must be one of:
   - in place: every changed byte lies inside an extracted string slot (off .. off+max) of that file;
   - a glyph pack (*.FPK): FONT1/FONT2 keep their size and code list (digraphs over kanji), table packs stay packs;
+  - EXTFONT.MFP: same size and header (digraphs over kanji cells);
   - a rebuilt MFP (scenes, ADVSYS speaker table, GROWN_LISTS / GROWN_MSCD files, embedded packs): same entry
     count, and each changed entry is one insert rebuilds (scene, speaker table, record list, MSCD with an extracted
     string, embedded pack).
@@ -45,6 +46,10 @@ def check_file(rel, old, new, sl):
         if rel.endswith(("FONT1.FPK", "FONT2.FPK")) and (len(old) != len(new) or sorted(a) != sorted(b)):
             return [f"{rel}: full font changed size or code list"]
         return []
+    if rel == insert.EXTFONT:  # glyph sheets: digraphs over kanji cells, layout untouched
+        eo, en = mfp.parse(old)[1], mfp.parse(new)[1]
+        return [] if len(old) == len(new) and eo == en and old[:eo[0][1]] == new[:eo[0][1]] else [
+            f"{rel}: sheet layout changed"]
     if rel.endswith(".MFP") and (rel in SCENE_MFPS or rel in insert.GROWN_MSCD or rel in insert.GROWN_LISTS
                                  or rel in insert.EMBEDDED_FPK or rel == "DATS/ADV/ADVSYS.MFP"):
         eo, en = mfp.parse(old)[1], mfp.parse(new)[1]
