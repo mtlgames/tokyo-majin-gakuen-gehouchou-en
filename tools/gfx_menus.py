@@ -527,6 +527,46 @@ for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 5), ("DATY/FIVE_BG/HENSEI.MFP", 2)):
                        lambda img, _f=_f, _k=_k: sword_grades(img, _f, _k))
 
 
+# Side-trip (寄り道) hanging signboards: red brush names on wood, written top to bottom, a kana reading beside them.
+# English turned 90 degrees clockwise (reads down, as the location captions: D28). (ink box, reading box, text box, en)
+BOARDS = {("DATY/SHOP/YORI_1.MFP", 0): [((18, 8, 32, 146), (54, 45, 20, 90), (8, 8, 64, 150), "Kisaragi|Antiques"),
+                                        ((90, 10, 50, 130), (136, 85, 16, 50), (84, 10, 64, 136), "Broadsheet|Seller"),
+                                        ((162, 15, 52, 115), (205, 95, 20, 45), (158, 12, 64, 132), "Holy|Ground")],
+          ("DATY/SHOP/YORI_2.MFP", 0): [((8, 10, 48, 150), (56, 75, 18, 80), (6, 10, 66, 150), "Shikigami|Creation")]}
+
+
+def boards(img, rows):
+    for ink_box, kana_box, (x, y, w, h), en in rows:
+        img = erase(img, ink_box, "diffuse", lambda r: r[..., 0] - r[..., 1] > 100, grow=2)
+        img = erase(img, kana_box, "diffuse", lambda r: r[..., :3].max(axis=2) < 100, grow=1)
+        lay = Image.new("RGBA", (h, w), (0, 0, 0, 0))
+        put(lay, en, (0, 0, h, w), KA, 30, fill=(208, 32, 24, 255), stroke=1, sfill=(48, 16, 8, 255), gap=0.9)
+        img.alpha_composite(lay.rotate(-90, expand=True), (x, y))
+    return img
+
+
+for (_f, _k), _rows in BOARDS.items():
+    SPECS[(_f, _k)] = ("signboards: " + "; ".join(r[3].replace("|", " ") for r in _rows), "",
+                       "如月骨董品店 瓦版屋 霊場" if _k == 0 and "YORI_1" in _f else "式神創成",
+                       lambda img, _rows=_rows: boards(img, _rows))
+
+
+def edo_map(img):
+    """BGPIC 30, the period map behind the next-episode narration (Perry at Uraga): the two big labels only; the
+    tiny place names are map art (illegible at 1x)."""
+    reds = [p for p in img.crop((74, 96, 92, 140)).getdata() if p[0] > p[1] + 60]
+    img = erase(img, (74, 96, 18, 44), "fill", fill=max(set(reds), key=reds.count))  # 浦賀 on its red plate
+    lay = Image.new("RGBA", (44, 18), (0, 0, 0, 0))
+    put(lay, "Uraga", (0, 0, 44, 18), PB, 16, fill=(16, 8, 8, 255))
+    img.alpha_composite(lay.rotate(-90, expand=True), (74, 96))
+    img = erase(img, (132, 82, 30, 50), "diffuse", lambda r: r[..., :3].max(axis=2) < 100, grow=1)  # 江戸城
+    put(img, "Edo|Castle", (122, 88, 50, 38), PB, 16, fill=(16, 8, 8, 255), stroke=1, sfill=(200, 170, 110, 255))
+    return img
+
+
+SPECS[("DATS/ADV/BGPIC.MFP", 30)] = ("map labels: Uraga; Edo Castle", "", "浦賀 江戸城", edo_map)
+
+
 def via_clut(img, rel, k, n, box, fn):
     """Edit box of a CLUT-0 image as the game shows it with CLUT n: fn(RGBA crop) -> crop, mapped back to indices."""
     clut = gfx.find(open(os.path.join(gfx.TREE, rel), "rb").read(), k)[2]
