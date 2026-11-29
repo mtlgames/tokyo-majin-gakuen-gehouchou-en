@@ -9,7 +9,7 @@ No.|1
 
 # front-page headline list (3 rows; the 巴 bullets stay)
 @list 258,19,82,16 clear=257,18,85,17
-Demon in the City
+Oni in the City
 @list 258,37,82,16 clear=257,36,85,17
 Foxfire at Kagurazaka
 @list 258,55,82,16 clear=257,54,85,17
@@ -17,13 +17,13 @@ Ichigaya Vanishings
 
 # picture caption 鬼??廻之図 (second glyph unread)
 @label 42,93,84,20 clear=36,92,92,21
-The Demon Prowls
+The Oni Prowls
 
 # front-page news, left block (江戸市中に鬼現る ...) and right block (声の主見ておどろく也 ...)
 @body 177,92,58,184 clear=177,89,61,192;180,88,56,1;174,96,3,182 raw=1
-A demon appears in Edo! At the dead of night, a scream rang out from the shadows of a temple, and the people were terribly alarmed.
+An oni appears in Edo! At the dead of night, a scream rang out from the shadows of a temple, and the people were terribly alarmed.
 @body 244,92,58,184 clear=241,88,58,192;299,95,5,182 raw=1
-Seeing who had screamed, they were astonished: fangs in its mouth, glaring eyes, horns on its head, a terrifying sight. It was this demon's cry.
+Seeing who had screamed, they were astonished: fangs in its mouth, glaring eyes, horns on its head, a terrifying sight. It was this oni's cry.
 
 # advert boxes (the small descriptor text beside each name was too small to read and is dropped)
 @label 40,292,80,22 clear=31,292,96,22
@@ -46,7 +46,7 @@ Vanishings at|Ichigaya Temple
 Near Ichigaya Temple in Shinjuku, people have been spirited away. The missing so far are mostly young women and children. There are also rumors of strange noises from the temple at midnight. How dreadful!
 
 # signature: 慶応弐年 如月 / 綺傳讀賣 杏花 (the square seal stays)
-@label 206,556,88,42
+@label 206,556,88,42 clear=202,553,92,45
 Keio 2, Kisaragi|Tales of Wonder|Kyoka
 
 # left border date strip, reads bottom to top: 慶応弐年 如月 / 四月 / 千八百六拾六年

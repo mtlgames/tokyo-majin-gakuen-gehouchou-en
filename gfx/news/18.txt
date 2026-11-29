@@ -1,0 +1,47 @@
+# Issue 18 = DATY/SHOP/NEWS_D.MFP TIM 136-143 (no month printed, "Tales of Wonder" box reads No. 1; page is a variant of issue 1). Page coords (360x768), see README.txt.
+# Japanese: 狐火乱舞神楽坂 / 市ヶ谷寺之神隠し / 市中に鬼現る; caption 鬼徘徊之図
+# (no signature text and no date strip on this page; the two front-page boxes carry the same text twice)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|1
+
+@list 258,19,82,16 clear=257,18,85,17
+Oni in the City
+@list 258,37,82,16 clear=257,36,85,17
+Foxfire at Kagurazaka
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Ichigaya Vanishings
+
+# caption 鬼徘徊之図
+@label 42,93,84,20 clear=36,92,92,21 raw=1
+The Oni Prowls
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+An oni appears in Edo! At the dead of night, a strange scream was heard from somewhere, and the people were terribly alarmed.
+@body 244,92,58,184 clear=242,88,63,192
+An oni appears in Edo! At the dead of night, a strange scream was heard from somewhere, and the people were terribly alarmed.
+
+# (furigana remnants at the foot of the lower front-page box: wiped by a raw rect)
+@label 286,260,17,20 clear=286,260,17,20 raw=1
+
+@label 40,292,80,22clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 狐火乱舞神楽坂
+@head 50,326,116,27 clear=48,326,120,26
+Foxfire Dance|at Kagurazaka
+@body 33,356,148,384 clear=30,352,153,391
+Heiemon Kamisaka, the headman of Bunkyo, was coming home from a meeting at the top of Kagurazaka when he met foxfire. Halfway down the slope he looked back, and eerie lights were flickering as they drew close to him. Terrified and beside himself, he flung away the fried tofu he carried as a gift and simply tumbled down the slope in flight. The scent of aburaage, a fox's favorite, was more than even its kin, the foxfire, could resist, and he got back to his house safely. Fried tofu truly does work on foxes.
+
+# article 2: 市ヶ谷寺之神隠し
+@head 204,326,120,27 clear=202,326,124,26
+Vanishings at|Ichigaya Temple
+@body 193,356,146,190 clear=190,352,152,196
+Near Ichigaya Temple in Shinjuku, people have been spirited away. The missing so far are mostly young women and children, and many of them. There are also rumors of strange noises from the temple at midnight. Oh, how dreadful!

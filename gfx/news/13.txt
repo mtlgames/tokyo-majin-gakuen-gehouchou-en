@@ -8,7 +8,7 @@ Tales of Wonder
 No. 13
 
 # front-page headline list (3 rows; the 巴 bullets stay)
-@list 257,19,87,16 clear=256,18,89,17
+@list 257,19,87,16 clear=256,18,89,17;270,35,30,1
 Dark Clouds Linger
 @list 257,37,87,16 clear=256,36,89,17
 Fox and Tanuki Charm
@@ -16,7 +16,7 @@ Fox and Tanuki Charm
 Edo Tidbit
 
 # picture caption 暗雲漂う江戸之図
-@label 42,93,84,20 clear=36,92,92,21
+@label 42,93,84,20 clear=37,93,89,1;36,94,91,1;35,95,93,1;35,96,94,15;37,111,89,1 raw=1
 Clouds Over Edo
 
 # front-page news (江戸覆いし暗雲未だ払われず ... / 夜半の如き暗闇の中で ...)
@@ -46,7 +46,7 @@ Edo Tidbit:|Means of Repaying
 A poor craftsman deep in debt was pressed by the moneylender to pay back quickly. "I have three ways to repay you, so wait," the craftsman said. Asked what they were: "One, I may find money. Two, I may be given money. Three, you may die."
 
 # signature: 慶応弐年 長月 / 綺傳屋 杏花 (the square seal stays)
-@label 206,556,88,42
+@label 206,556,88,42 clear=202,553,92,45
 Keio 2, Nagatsuki|Tales of Wonder|Kyoka
 
 # left border date strip, reads bottom to top: 慶応弐年 長月 / 十月 / 千八百六拾六年

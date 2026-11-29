@@ -2,7 +2,7 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (Phase 7 re-closed session bb after the phase-7 review: build green,
+- **Phase:** 8. QA in the emulator (session bd: news graphics, tour and visual QA in progress, see below; Phase 7 re-closed session bb after the phase-7 review: build green,
   writecheck 63 files 0 problems, check.py incl. box gate 0 problems, smoke ok; build disc 1 `0912385b`).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
 - **Session bd (Phase 8):** wave 1 committed (b806950); haiku (EFCEAT 337-372) + captions (522-546, 548-550)
@@ -14,6 +14,24 @@ Updated at the end of every session. Keep it to what the next session needs; his
   the original too (unlock unknown; `work/play/kw`). Tour: `tools/tour.py` (sheets per scene from regen states,
   `work/qa/tour/`), `tools/vqa.py` (qa_gate todo -> review_agent.py claude -> verdicts), brief
   `docs/visual-qa-brief.md`. Full regen + tour run started this session (`work/qa/regen_all.log`, `tour_all.log`).
+  - **News orientation fixed:** the stored page is turned 90 deg CCW; the game shows it CW (vertical JP columns).
+    `gfx_news.turned()`: wide blocks set turned (upright in game), narrow strips spine-style; checked on issue 4/8.
+    Issues 1-21 drawn (gfx/news/NN.txt); 鬼 -> Oni aligned (glossary) in 01/02/05/06/08/18/19 but those PNGs NOT
+    re-rendered yet. Agents for 22-23 and NEWS.MFP (group `newsmfp`, tools/gfx_newsmfp.py) were still running at
+    hand-back: check `gfx/news/22.txt`, `23.txt`, `gfx/newsmfp.tsv`; if missing, redo them. Then run
+    `python -X utf8 tools/gfx_news.py` (all issues, rebuilds gfx/news.tsv), build, commit. Terms from the agents:
+    `work/gfx/news_terms.tsv` (add to glossary.md "Graphics-only terms"). Issue 18/19 No. box reads 第壱号 (No. 1).
+  - **Tour:** regen 815/825 (failures: reijou_battle, reijou_party_battle, name_entry, ep1_end_movie,
+    ep1_end_save, ep10_end_save, ending_324, ending_333, b000_tactics, b000_roster: all 10 ok with
+    `--frames 40000`; still to tour: `tools/tour.py <those 10>`, then qa_gate init again). Tour sheets: 1369 in `work/qa/tour/manifest.tsv` (init without
+    --build; re-init with `--build build/tmgg_en_disc1.bin` on the final build, re-tour if the build changed).
+  - **Visual QA:** `tools/vqa.py [--limit N] [--size 20] [-j 4]` works (trial chunk of 10, verdicts in
+    `work/qa/tour/verdicts/`). First issues found, all battle HUD (fix before reviewing the rest):
+    (1) turn counter top-left still Japanese in every battle (b000-b005..); (2) `[Turn Flow ]` has a stray space
+    before `]`; (3) b005 terrain label shows 土 where others say Ground/Road/Turf; (4) b000_start / b000_tri sheets:
+    the help box stays up, so the start/triangle menus were never shown (fix the scene routes); (5) b000_waza unit
+    panel shows 大 beside the name (compare with the original). Remaining: ~68 chunks to review.
+  - Newspaper never opened in game (circle on #1 does nothing, also on the original from ep01_end; unlock unknown).
 - **Session bc (Phase 8, graphics):** pipeline `tools/gfx.py` (rows `gfx/<group>.tsv`, images
   `gfx/out/<group>/`, `insert.main` -> `gfx.apply` writes TIM pixels in place in CLUT-0 colours, `writecheck` gets
   the pixel ranges from `gfx.slots()`; selftest). Pilot `banners` (MIKATA/TEKI/SYOUBU turn banners, Kaushan Script):

@@ -21,7 +21,7 @@ Ramen Den Entrance
 
 @body 177,92,58,184 clear=174,89,64,191 raw=1
 Naito-Shinjuku: the earth catfish thrashed and an earthquake struck. In its wake a cave collapsed within Ryusenji Temple and a new cavern appeared.
-@body 244,92,58,184 clear=242,88,63,192
+@body 244,92,58,184 clear=242,88,56,6;242,94,63,186 raw=1
 The head of Ryusenji named it the Ramen Den. From deep inside the cave drifts a delicious smell that lures people in.
 
 @label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
@@ -46,5 +46,5 @@ Shomenchu bugs have flown in from the continent. A shomenchu is a strange, wondr
 @label 206,556,88,42
 Keio 3, Kisaragi|Tales of Wonder|Kyoka
 
-@rot 0,122,13,294 clear=0,122,14,294 raw=1
+@rot 0,122,13,294 clear=0,100,14,317 raw=1
 Keio 3 (Kisaragi) - February 1867

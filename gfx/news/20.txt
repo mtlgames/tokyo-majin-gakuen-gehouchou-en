@@ -1,0 +1,50 @@
+# Issue 20 = DATY/SHOP/NEWS_D.MFP TIM 152-159 (慶応貳年 皐月, May 1866, "Tales of Wonder" No. 20). Page coords (360x768), see README.txt.
+# Japanese: 春光明媚御殿山 / 通り悪魔に御用心 / 落としの方法
+# (御殿山 Gotenyama, cherry-blossom hill; the date strip has no month in the Japanese, added from the signature)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|20
+
+@list 258,19,82,16 clear=257,18,85,17
+Gotenyama in Spring
+@list 258,37,82,16 clear=257,36,85,17
+Beware Passing Demons
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Exorcism Methods
+
+# caption 御殿山之桜之図
+@label 38,93,88,20 clear=36,92,92,21
+Gotenyama Cherries
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+Since early this month Gotenyama's cherries have opened and run riot. With distant Mt. Fuji in view, it is Edo's Pure Land paradise.
+@body 244,92,58,184 clear=242,88,63,192
+Blossom-viewers include pleasure-seekers from Kamigata. At the foot of the hill, teahouses and vendors gather in numbers, and it bustles.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 通り悪魔ニ御用心
+@head 50,325,116,25 clear=48,325,120,25
+Beware the Passing Demon
+@body 33,351,148,388 clear=30,350,153,390
+People who go sightseeing on cherry-blooming hills and suddenly lose their reason are not merely drunk. This is the work of a demon that has taken lodging in the cherry blossoms: the Passing Demon. Its form is never fixed. It changes into something not of this world and draws near, troubling and bewildering the mind. If you meet such a demon, calm your heart and wait for it to leave, and you can escape. Do not let sake and blossoms steal your heart, lest the demon swallow you.
+
+# article 2: 落としの法教えま所
+@head 206,325,118,25 clear=202,325,124,25
+Exorcisms Taught Here
+@body 193,351,146,194 clear=190,350,152,197
+We save those possessed by demons and teach the secret rites of casting out possession. Snake possession: drink iris wine at the seasonal festival. Fox possession: drink a decoction of nux vomica, black beans and iron filings.
+
+@label 202,553,92,48 clear=197,551,98,52
+Keio 2, Satsuki|Tales of Wonder|Kyoka
+
+@rot 0,157,13,215 clear=0,150,14,230 raw=1
+Keio 2 (Satsuki) - May 1866

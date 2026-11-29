@@ -1,0 +1,44 @@
+# Issue 23 = DATY/SHOP/NEWS_D.MFP TIM 176-183 (no date anywhere on the page: no date strip, no signature text; "Tales of Wonder" No. 23). Page coords (360x768), see README.txt.
+# Japanese: 市中に鬼現る / 狐火乱舞神楽坂 / 市ヶ谷寺之神隠し; caption 鬼徘徊之図
+# (the front-page box prints the same text in both rows, so both rows get the same English)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|23
+
+@list 258,19,82,16 clear=257,18,85,17
+Oni Appears in Edo
+@list 258,37,82,16 clear=257,36,85,17
+Foxfire at Kagurazaka
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Ichigaya Spiriting-Away
+
+# caption 鬼徘徊之図
+@label 38,93,88,20 clear=36,92,92,21
+Oni on the Prowl
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+An oni has appeared in Edo. Around the hour of the Ox, deep in the night, a strange cry rang out from somewhere, and all were greatly startled.
+@body 244,92,58,184 clear=242,88,56,6;242,94,63,186 raw=1
+An oni has appeared in Edo. Around the hour of the Ox, deep in the night, a strange cry rang out from somewhere, and all were greatly startled.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4;331,292,4,22 raw=1
+Bentendo
+
+# article 1: 狐火乱舞神楽坂
+@head 50,325,116,25 clear=48,325,120,25
+Foxfire Dance at Kagurazaka
+@body 33,351,148,388 clear=30,350,153,390
+Heiemon Kamisaka, headman of Bunkyo, was walking home from a meeting held at the top of Kagurazaka when he came face to face with a foxfire. Halfway down the slope he looked back, and an eerie light was flickering toward him. Terrified out of his wits, he flung away the fried tofu (aburaage) he was carrying as a gift and fled, tumbling down the hill. The fox's attendant foxfire could not resist the scent of its master's favorite aburaage, and he made it safely back to his residence. Fried tofu really does work on foxes.
+
+# article 2: 市ヶ谷寺之神隠し
+@head 206,325,118,25 clear=202,325,124,25
+Spiriting Away at Ichigaya Temple
+@body 193,351,146,194 clear=190,350,152,197
+In Shinjuku, a spiriting away (kamikakushi) has occurred near Ichigaya Temple. Until now many young women and children have gone missing. It is also rumored that strange noises are heard from the temple in the dead of night. Oh, how frightening!

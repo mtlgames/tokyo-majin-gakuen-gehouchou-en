@@ -1,0 +1,44 @@
+# Issue 21 = DATY/SHOP/NEWS_D.MFP TIM 160-167 ("Tales of Wonder" No. 21). Page coords (360x768), see README.txt.
+# Japanese: 市中に鬼現る / 狐火乱舞神楽坂 / 市ヶ谷寺之神隠し
+# (no date strip and no signature text in the original; the two boxes repeat the same text there)
+
+@mast 28,21,162,50 clear=36,19,150,12;29,31,162,33;36,63,153,9 raw=1
+Tales of Wonder
+
+@label 208,24,22,44 clear=208,21,22,50
+No.|21
+
+@list 258,19,82,16 clear=257,18,85,17
+An Oni Appears in Edo
+@list 258,37,82,16 clear=257,36,85,17
+Fox Fires at Kagurazaka
+@list 258,55,82,16 clear=257,54,89,17 raw=1
+Ichigaya Temple Missing
+
+# caption 鬼徘徊之図
+@label 38,93,88,20 clear=36,92,92,21
+Prowling Oni
+
+@body 177,92,58,184 clear=174,89,64,191 raw=1
+An oni appears in Edo! Around the Hour of the Ox at night, a strange cry was heard from somewhere. The people were greatly startled.
+@body 244,92,58,184 clear=242,88,63,192
+An oni appears in Edo! Around the Hour of the Ox at night, a strange cry was heard from somewhere. The people were greatly startled.
+
+@label 40,292,80,22 clear=33,291,90,4;29,295,99,16;33,311,90,4 raw=1
+Kisaragi Antiques
+@label 145,292,82,22 clear=141,291,88,4;137,295,97,16;141,311,88,4 raw=1
+Kusuya
+@label 251,292,82,22 clear=248,291,86,4;243,295,97,16;248,311,86,4 raw=1
+Bentendo
+
+# article 1: 狐火乱舞神楽坂
+@head 50,325,116,25 clear=48,325,120,25
+Fox Fires Dance at Kagurazaka
+@body 33,351,148,388 clear=30,350,153,390
+Heiemon Kamisaka, headman of Bunkyo, met a fox fire on his way home from a gathering held at the top of Kagurazaka. Halfway down the slope he looked back, and an eerie light was flickering toward him. Terrified, he forgot himself, threw away the fried tofu he held as a souvenir, and simply tumbled down the slope in flight. But the fox fires, kin of the fox, could not resist the scent of aburaage, a fox's favourite, and he made it home safe. Foxes really do fall for fried tofu.
+
+# article 2: 市ヶ谷寺之神隠し
+@head 206,325,118,25 clear=202,325,124,25
+Spirited Away at Ichigaya Temple
+@body 193,351,146,194 clear=190,350,152,197
+Near Ichigaya Temple in Shinjuku there have been spirited-away (kamikakushi) disappearances. So far the missing are many young women and children. Rumor also has it that strange noises are heard from the temple at midnight. Ooh, how scary!

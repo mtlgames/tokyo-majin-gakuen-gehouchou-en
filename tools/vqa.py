@@ -55,12 +55,13 @@ def main():
     ap.add_argument("--spec", default="claude")
     ap.add_argument("-j", type=int, default=4)
     ap.add_argument("--size", type=int, default=20)
+    ap.add_argument("--limit", type=int, default=0, help="review only the first N chunks (a trial run)")
     a = ap.parse_args()
     for old in CHUNKS.glob("chunk_*.txt"):
         old.unlink()
     subprocess.run([sys.executable, "-X", "utf8", str(GATE), "todo", str(MANIFEST), str(VERDICTS), "--size",
                     str(a.size), "--out-dir", str(CHUNKS)], check=True, capture_output=True)
-    chunks = sorted(CHUNKS.glob("chunk_*.txt"))
+    chunks = sorted(CHUNKS.glob("chunk_*.txt"))[:a.limit or None]
     print(f"{len(chunks)} chunks", flush=True)
     with ThreadPoolExecutor(a.j) as ex:
         for name, n, got, issues in ex.map(lambda c: review(c, a.spec), chunks):
