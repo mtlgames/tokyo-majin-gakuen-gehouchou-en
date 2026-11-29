@@ -118,6 +118,7 @@ def parse_page(jp):
 def units():
     """Every translatable unit: dict(id, kind, group, speaker, view, limit, doc path, entry)."""
     import groups
+    import insert
     out = []
     for path in scene_files():
         for e in json.loads(path.read_text(encoding="utf-8"))["entries"]:
@@ -147,7 +148,8 @@ def units():
         core = e["jp"][len(junk):].rstrip("　")
         if not core.strip("　"):
             continue
-        out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{e['max'] - len(junk)}b",
+        mx = insert.grown_max(e) or e["max"]  # a record list insert rebuilds (names past the JP bytes)
+        out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{mx - len(junk)}b",
                         path=path, eid=i, field="tl", junk=junk))
     return out
 

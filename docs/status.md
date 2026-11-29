@@ -5,7 +5,32 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Phase:** 7. Insert, fit, check (Phase 6 done in session aw: all scene text translated, 105.0k / 109.9k units;
   left = held efcadv.mscd, part of efcslg.mscd, name.4 = Phase 7 field work below).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`
-  (only the held b400, b402-b407 may show).
+  (only the held b402-b407 may show).
+- **Session ax (Phase 7, worker ended at context limit):** `build.py` is green again (it failed: SC_S 71 script
+  over the guessed cap). Done, committed:
+  - **Scene caps measured** (`docs/re/font.md` §Limits, §Heap, new `tools/heap.py RAM.bin`): the scene is one
+    heap block, script + glyph subset used in place; no separate script/subset buffer (SC_S 333 with 1628 glyphs
+    draws fine). insert caps a scene at 0x60000 (heap free tail 0x656EC in SC_S 71 minus 0x1B000 BG scratch).
+  - **Pack eviction fixed:** dead files, KEY_FILES and the D10 name-picker grid (NAME.MFP holds every kanji) no
+    longer count as Japanese that stays drawn, so packs evict again (STATIC.FPK 1771 -> 2123, was -> 2901).
+    STATIC still grows +352: the held EFCADV/EFCSLG Japanese pins ~750 of its kanji. **Battle heap risk**
+    (font.md: +144 glyphs once hung 戦術指南): after b402-b407 merge re-check the growth, then test 戦術指南 /
+    志士一覧 in a cold-boot battle (`b000`) before phase 8.
+  - Packs take a symbol the English adds (【) from FONT1 (KeyError before).
+  - **Speaker table (D15) rebuilt** from the English tags (`insert.speakers`, `tools/lua/watch_speaker.lua`:
+    s12 ids match the original).
+  - **b400 merged** (D22: 6 province names clipped with a period): `insert.GROWN_LISTS` rebuilds NAME.MFP entry 3
+    (0x54 record list: u16 0x54, u16 n, u32 lengths, 4-aligned records; same layout as ADVSYS entry 0), budget 8
+    bytes; NAME.MFP is read whole into the heap (`trace_loads`, f14167 of the `name_entry` warp). **Not yet seen
+    in game:** the `work/play/ne` route from a fresh `name_entry` state (`work/states/p7_name.sstate`, new build)
+    diverged before the province list (`work/qa/p7/prov`); reach it with play.py from that state and zoom.
+- **Phase 7 still to do (in order):** (1) b402-b407 EFCADV/EFCSLG MSCD growth (below); the same 0x54 list may be
+  how other MSCD/data tables store strings: check `list54` on them before writing a new relocator. (2) D4 short
+  forms (b394-b397 name labels, STAT_SCR technique names, default hero name "Tats" at SLPS@D3A38/OV_ADV@14).
+  (3) Name-entry font bug (status line ~660: player-name glyphs render from a kanji font, `#0` -> 絢): an English
+  default name needs it. (4) The done-when checks: a write-level check standing in for `romdiff.py` (this build
+  rewrites whole files: check that only expected files change and each in-place data write lands on its extracted
+  bytes, which insert asserts) plus width/overflow lint and control codes (`check.py` covers both now: 0 problems).
 - **Session aw (Phase 6 close):** batch review (`tools/review_batches.py`, claude) on all 475 batches: 15 Critical
   / 927 Important, fixes merged as rv_bNNN (rows the check rejects dropped: overlong data reading lines,
   off-glossary). Story pass (`tools/story_review.py run|merge`, 91 chapter files of `tools/chapters.py`) in 9

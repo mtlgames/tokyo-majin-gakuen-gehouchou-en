@@ -165,30 +165,52 @@ class Encoder:
 
 
 TAG = re.compile(r"【([^】]*)】")
+# record lists (0x54 layout below) whose strings insert rebuilds instead of writing in place, so they can grow past
+# the JP bytes: file -> (entry index, entry offset, end, max English bytes). NAME.MFP is read whole into the heap.
+# NAME.MFP entry 3 = 出身地 province picker, 7 letters per column (docs/boxes/name_province.png)
+GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
+
+
+def grown_max(e):
+    """Byte budget of a data entry inside a GROWN_LISTS entry, else None."""
+    g = GROWN_LISTS.get(e["files"][0] if "files" in e else e["id"].split("@")[0])
+    return g[3] if g and g[1] <= e["off"] < g[2] else None
+
+
+def list54(entry):
+    """0x54 record list: u16 0x54, u16 n, n u32 record lengths, records each 4-aligned -> (pos, record) list."""
+    n = int.from_bytes(entry[2:4], "little")
+    pos, out = 4 + 4 * n, []
+    for k in range(n):
+        size = int.from_bytes(entry[4 + 4 * k:8 + 4 * k], "little")
+        pos = (pos + 3) & -4
+        out.append((pos, entry[pos:pos + size]))
+        pos += size
+    return out
+
+
+def build54(head, recs):
+    out = bytearray(head[:4] + b"".join(len(r).to_bytes(4, "little") for r in recs))
+    for r in recs:
+        out += b"\0" * ((-len(out)) % 4) + r
+    return bytes(out + b"\0" * ((-len(out)) % 4))
 
 
 def speakers(entry, tag_en, enc):
     """ADVSYS.MFP entry 0 (speaker table, D15, docs/re/text.md §Speaker table) with each JP tag's English form, so
-    OV_ADV's strcmp of the page's 【name】 still finds the speaker id. Layout: u16 ?, u16 n, n u32 record lengths,
-    records (name NUL id, even length) each 4-aligned. A tag no English page uses keeps its Japanese bytes."""
-    n = int.from_bytes(entry[2:4], "little")
-    pos, recs, ids = 4 + 4 * n, [], {}
-    for k in range(n):
-        size = int.from_bytes(entry[4 + 4 * k:8 + 4 * k], "little")
-        pos = (pos + 3) & -4
-        name, rest = entry[pos:pos + size].split(b"\0", 1)
+    OV_ADV's strcmp of the page's 【name】 still finds the speaker id. Records: name NUL id, even length. A tag no
+    English page uses keeps its Japanese bytes."""
+    recs, ids = [], {}
+    for _, r in list54(entry):
+        name, rest = r.split(b"\0", 1)
         jp = TBL.decode(name, length=len(name))[0]
         en = tag_en.get(jp, set())
         assert len(en) <= 1, f"speaker 【{jp}】 has several English tags: {en}"
         new = enc.run(next(iter(en)), True, set()) if en else name
         assert ids.setdefault(new, rest[0]) == rest[0], f"speaker 【{jp}】: English tag already names id {ids[new]}"
         rec = new + b"\0" + rest[:1]
-        recs.append(rec + b"\0" * (len(rec) % 2) if new != name else entry[pos:pos + size])
-        pos += size
-    out = bytearray(entry[:4] + b"".join(len(r).to_bytes(4, "little") for r in recs))
-    for r in recs:
-        out += b"\0" * ((-len(out)) % 4) + r
-    return bytes(out + b"\0" * ((-len(out)) % 4))
+        recs.append(rec + b"\0" * (len(rec) % 2) if new != name else r)
+    return build54(entry, recs)
 
 
 def load_docs(pattern):
@@ -329,10 +351,17 @@ def main(argv=None):
             advsys[at:at + hlen] = out[:hlen]
 
     drawn_by = []  # (codes the Japanese drew, codes the new text draws) per changed data string
+    grown = {}  # file -> {offset in file: new string bytes} for GROWN_LISTS records
     for d, e, text in strings:
         jp = TBL.encode(e["jp"])
         new_drawn = set()
         b = enc.run(text, True, new_drawn)
+        drawn_by.append(({c for c in map(code_of, RAW.sub("", e["jp"])) if c} - {0x8140}, new_drawn))
+        if (mx := grown_max(dict(e, files=d["files"]))) is not None:
+            assert len(b) <= mx and b"\0" not in b, f"{e['id']}: {len(b)} bytes > grown max {mx}"
+            for rel in d["files"]:
+                grown.setdefault(rel, {})[e["off"]] = b
+            continue
         assert len(b) <= e["max"], f"{e['id']}: {len(b)} bytes > max {e['max']}"
         pad = b"\x81\x40" if jp.endswith(b"\x81\x40") else b"\0\0"
         b += pad * ((e["max"] - len(b)) // 2) + b"\0" * ((e["max"] - len(b)) % 2)
@@ -340,7 +369,15 @@ def main(argv=None):
             f = blob(rel)
             assert f[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
             f[e["off"]:e["off"] + e["max"]] = b
-        drawn_by.append(({c for c in map(code_of, RAW.sub("", e["jp"])) if c} - {0x8140}, new_drawn))
+    for rel, new in grown.items():  # after the in-place writes: a grown entry shifts the entries after it
+        k, lo, hi, _ = GROWN_LISTS[rel]
+        f = bytes(blob(rel))
+        _, ents = mfp.parse(f)
+        assert ents[k][1:] == (lo, hi - lo), f"{rel} entry {k} moved"
+        recs = [new.pop(lo + p, None) for p, _ in list54(f[lo:hi])]
+        recs = [r[:r.index(b"\0") + 1] if n is None else n + b"\0" for (_, r), n in zip(list54(f[lo:hi]), recs)]
+        assert not new, f"{rel}: strings that are no record start: {sorted(map(hex, new))}"
+        blob(rel)[:] = mfp.rebuild(f, {k: build54(f[lo:hi], recs)})
     # full fonts (JIS level 1 / 2: every pool code is in one): menus such as the memory-card screen draw from
     # them by code, so each digraph overwrites its kanji in place (no Japanese text uses those codes)
     for rel in ("DATS/ADV/FONT1.FPK", "DATS/ADV/FONT2.FPK"):
