@@ -418,6 +418,83 @@ SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("Rd (turn); Ban; Evade; Miss; Tiles",
                                       "第 戦 (turn counter frame) 禁 見切り ミス マスく", sim_pack)
 
 
+# Button help glyphs (DETAILS / HENSEI TIM 0, docs/re/graphics.md): a 12x12 cell grid at x 144, y 191 drawn with
+# CLUT 15 (index 15 clear, 9 white, 0 dark). Schedule draws 2-cell words, formation single cells 解 詳 装 出, so those
+# first cells hold a whole short word. (row, first cell, cells, word); letters 3x5 caps stretched to 3x10.
+HELP_WORDS = [(0, 0, 2, "OK"), (0, 2, 2, "INPUT"), (0, 4, 2, "VIEW"), (0, 6, 1, "INFO"), (0, 7, 1, ""),
+              (1, 0, 2, "BACK"), (1, 2, 2, "START"), (1, 4, 2, "PREV"), (1, 6, 2, "NEXT"),
+              (2, 0, 1, "EQP"), (2, 1, 1, ""), (2, 2, 1, "OFF"), (2, 3, 1, ""), (2, 4, 1, "GO"), (2, 5, 1, ""),
+              (2, 6, 2, "SELECT")]
+NARROW = {"I": ["#"] * 5, "F": ["##", "# ", "##", "# ", "# "]}  # INFO has to fit one 12 px cell
+
+
+def button_help(img):
+    rel = "DATY/FIVE_BG/DETAILS.MFP"
+    clut = gfx.find(open(os.path.join(gfx.TREE, rel), "rb").read(), 0)[2]
+    clear, white = gfx.colour(clut[15]), gfx.colour(clut[9])
+    dark = (0, 0, 0, 0)  # index 0 (CLUT-0 transparent) is the dark outline in CLUT 15
+    px = img.load()
+    for r, c, n, word in HELP_WORDS:
+        x0, y0, w = 144 + 12 * c, 191 + 12 * r, 12 * n
+        glyphs = [NARROW[ch] if word == "INFO" and ch in NARROW else P35[ch] for ch in word]
+        tw = sum(len(g[0]) for g in glyphs) + len(glyphs) - 1
+        assert tw <= w, word
+        ink = set()
+        x = x0 + (w - tw) // 2
+        for g in glyphs:
+            for gy, row in enumerate(g):
+                for gx, v in enumerate(row):
+                    if v == "#":
+                        ink |= {(x + gx, y0 + 1 + 2 * gy), (x + gx, y0 + 2 + 2 * gy)}
+            x += len(g[0]) + 1
+        for yy in range(y0, y0 + 12):
+            for xx in range(x0, x0 + w):
+                near = any((xx + a, yy + b) in ink for a in (-1, 0, 1) for b in (-1, 0, 1))
+                px[xx, yy] = white if (xx, yy) in ink else dark if near else clear
+    return img
+
+
+def via_clut(img, rel, k, n, box, fn):
+    """Edit box of a CLUT-0 image as the game shows it with CLUT n: fn(RGBA crop) -> crop, mapped back to indices."""
+    clut = gfx.find(open(os.path.join(gfx.TREE, rel), "rb").read(), k)[2]
+    c0 = [gfx.colour(v) for v in clut[:16]]
+    cn = [gfx.colour(v)[:3] + (255,) for v in clut[16 * n:16 * n + 16]]
+    x, y, w, h = box
+    crop = img.crop((x, y, x + w, y + h))
+    lut = {c: i for i, c in reversed(list(enumerate(c0)))}
+    shown = Image.new("RGBA", crop.size)
+    shown.putdata([cn[0 if p[3] == 0 else lut[p]] for p in crop.getdata()])
+    edited = fn(shown)
+    near = lambda p: min(range(16), key=lambda i: sum((a - b) ** 2 for a, b in zip(cn[i][:3], p[:3])))
+    # unchanged pixels keep their index (CLUT n may repeat colours)
+    crop.putdata([o if e == s else c0[near(e)]
+                  for o, s, e in zip(crop.getdata(), shown.getdata(), edited.convert("RGBA").getdata())])
+    img.paste(crop, (x, y))
+    return img
+
+
+PLAQUE_AT = (66, 190, 74, 38)  # the deployed-count plaque in TIM 0 (formation), shown with CLUT 12
+PLAQUE = (12, 3, 60, 13)  # 出陣之志士, relative to PLAQUE_AT
+
+
+def plaque(shown):
+    dark = sorted(shown.getdata(), key=sum)[0]
+    x, y, w, h = PLAQUE
+    shown = erase(shown, (x, y, w, h + 3), "diffuse", lambda r: r[..., :3].max(axis=2) < 120, grow=1)
+    put(shown, "Deployed", (x, y + 1, w, h), PB, 13, fill=dark, minx=0.8)
+    return shown
+
+
+def tim0(img, rel):
+    return via_clut(button_help(img), rel, 0, 12, PLAQUE_AT, plaque)
+
+
+for _f in ("DATY/FIVE_BG/DETAILS.MFP", "DATY/FIVE_BG/HENSEI.MFP"):
+    SPECS[(_f, 0)] = ("Deployed; button help: " + " ".join(w for *_, w in HELP_WORDS if w), "",
+                      "出陣之志士; 決定 入力 参見 詳細 / 戻る 実行 前へ 次へ / 装備 解除 出陣 選択",
+                      lambda img, _f=_f: tim0(img, _f))
+
+
 def main(only=None):
     out_dir = os.path.join(gfx.GFX, "out", "menus")
     os.makedirs(out_dir, exist_ok=True)
