@@ -102,8 +102,8 @@
   {
    "id": "SC_S/232/1/15",
    "jp": "【ジェフ】{r}俺は死んだ事にして、{r}違う名前で田舎に帰るッ。{w}{c}",
-   "en": "【Jeff】{r}I'll play dead and go back home to{r}the country under another name!{w}{c}",
-   "tl": "I'll play dead and go back home to the country under another name!"
+   "en": "【Jeff】{r}Just say I'm dead! I'll go home to{r}the country under another name!{w}{c}",
+   "tl": "Just say I'm dead! I'll go home to the country under another name!"
   },
   {
    "id": "SC_S/232/1/16",
@@ -114,8 +114,8 @@
   {
    "id": "SC_S/232/1/17",
    "jp": "【クリス】{r}見苦しいぞ、ジェフ・・・。{w}{c}",
-   "en": "【Chris】{r}This is unsightly, Jeff...{w}{c}",
-   "tl": "This is unsightly, Jeff..."
+   "en": "【Chris】{r}This is pathetic, Jeff...{w}{c}",
+   "tl": "This is pathetic, Jeff..."
   },
   {
    "id": "SC_S/232/1/18",
@@ -2098,8 +2098,8 @@
   {
    "id": "SC_S/232/59/12",
    "jp": "【火邑】{r}《違う！！》―――俺様は叫んだ！！{w}{c}",
-   "en": "【Homura】{r}\"That's a lie!!\"—yours truly{r}screamed!!{w}{c}",
-   "tl": "\"That's a lie!!\"—yours truly screamed!!"
+   "en": "【Homura】{r}\"That's a lie!!\"—I screamed!!{w}{c}",
+   "tl": "\"That's a lie!!\"—I screamed!!"
   },
   {
    "id": "SC_S/232/59/13",
@@ -2110,8 +2110,8 @@
   {
    "id": "SC_S/232/59/14",
    "jp": "【火邑】{r}《聞け！！》―――俺様は斬った！！{w}{c}",
-   "en": "【Homura】{r}\"Listen to us!!\"—yours truly cut 'em{r}down!!{w}{c}",
-   "tl": "\"Listen to us!!\"—yours truly cut 'em down!!"
+   "en": "【Homura】{r}\"Listen to us!!\"—I cut 'em down!!{w}{c}",
+   "tl": "\"Listen to us!!\"—I cut 'em down!!"
   },
   {
    "id": "SC_S/232/59/15",
@@ -4708,20 +4708,20 @@
   {
    "id": "SC_S/232/160/1",
    "jp": "【クリス】{r}オレは、どうしてキミ達に{r}こんなにしんき、しん、しん、{w}{c}",
-   "en": "【Chris】{r}Why do I feel such shin-ki, shin,{r}shin,{w}{c}",
-   "tl": "Why do I feel such shin-ki, shin, shin,"
+   "en": "【Chris】{r}Why do I feel such af-, affi-,{r}affin-{w}{c}",
+   "tl": "Why do I feel such af-, affi-, affin-"
   },
   {
    "id": "SC_S/232/160/2",
    "jp": "【九桐】{r}―――親近感？{w}{c}",
-   "en": "【Kudo】{r}—shinkinkan? A sense of kinship?{w}{c}",
-   "tl": "—shinkinkan? A sense of kinship?"
+   "en": "【Kudo】{r}—Affinity?{w}{c}",
+   "tl": "—Affinity?"
   },
   {
    "id": "SC_S/232/160/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02900}【クリス】{r}そう、どうしてシンキンカンを{r}抱くんだろう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02900}【Chris】{r}Yes, why do I feel such shinkinkan{r}toward you all?{w}{c}",
-   "tl": "Yes, why do I feel such shinkinkan toward you all?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02900}【Chris】{r}Yes, why do I feel such affinity for{r}you all?{w}{c}",
+   "tl": "Yes, why do I feel such affinity for you all?"
   },
   {
    "id": "SC_S/232/160/4",
@@ -5129,8 +5129,8 @@
   {
    "id": "SC_S/232/172/3",
    "jp": "【クリス】{r}まるで何かに{r}心を奪われているように・・・。{w}{c}",
-   "en": "【Chris】{r}As if her heart had been stolen by{r}something...{w}{c}",
-   "tl": "As if her heart had been stolen by something..."
+   "en": "【Chris】{r}As if she were entranced by{r}something...{w}{c}",
+   "tl": "As if she were entranced by something..."
   },
   {
    "id": "SC_S/232/172/4",
@@ -6568,14 +6568,14 @@
   {
    "id": "SC_S/232/207/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【杏花】{r}そうねえ、やっぱり{r}神隠しの事かしらね。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}Let's see, I'd have to say the{r}spiritings.{w}{c}",
-   "tl": "Let's see, I'd have to say the spiritings."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch03206}【Kyoka】{r}Let's see, I'd have to say the{r}spiriting away.{w}{c}",
+   "tl": "Let's see, I'd have to say the spiriting away."
   },
   {
    "id": "SC_S/232/207/2",
    "jp": "{mo3}【桔梗】{r}神隠し―――？{w}{c}",
-   "en": "{mo3}【Kikyo】{r}Spiritings—?{w}{c}",
-   "tl": "Spiritings—?"
+   "en": "{mo3}【Kikyo】{r}Spiriting away—?{w}{c}",
+   "tl": "Spiriting away—?"
   },
   {
    "id": "SC_S/232/207/3",
@@ -6763,8 +6763,8 @@
   {
    "id": "SC_S/232/210/1",
    "jp": "【桔梗】{r}ああ、ありがとよ。{w}{c}",
-   "en": "【Kikyo】{r}Yes, thanks.{w}{c}",
-   "tl": "Yes, thanks."
+   "en": "【Kikyo】{r}Ah, much obliged.{w}{c}",
+   "tl": "Ah, much obliged."
   },
   {
    "id": "SC_S/232/210/2",
@@ -6992,14 +6992,14 @@
   {
    "id": "SC_S/232/221/9",
    "jp": "【杏花】{r}そうねえ、やっぱり{r}神隠しの事かしらね。{w}{c}",
-   "en": "【Kyoka】{r}Let's see, I'd have to say the{r}spiritings.{w}{c}",
-   "tl": "Let's see, I'd have to say the spiritings."
+   "en": "【Kyoka】{r}Let's see, I'd have to say the{r}spiriting away.{w}{c}",
+   "tl": "Let's see, I'd have to say the spiriting away."
   },
   {
    "id": "SC_S/232/221/10",
    "jp": "{mo3}【桔梗】{r}神隠し―――？{w}{c}",
-   "en": "{mo3}【Kikyo】{r}Spiritings—?{w}{c}",
-   "tl": "Spiritings—?"
+   "en": "{mo3}【Kikyo】{r}Spiriting away—?{w}{c}",
+   "tl": "Spiriting away—?"
   },
   {
    "id": "SC_S/232/221/11",

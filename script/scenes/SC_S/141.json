@@ -9,9 +9,9 @@
   {
    "id": "SC_S/141/0/0",
    "jp": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5010}{w90}{ef01x+000y+000w+000h+000s3bo4}{w160}{sbr0}{se103}{sbr1}{se215}{sbr2}{se102}{sbr3}{se211}{fy}{sbi3}{bk3}{ef12x+000y+000w+000h+000s3bi5}{bg4129}{fi}等々力渓谷―――夕刻{focw90}{mi0}{mu12}{xa07802}{sbi0}{bk2}{w30}{sbi0}{bk0}{w10}{sbi0}{bk0}{w30}{sbi0}{bk0}{sbi0}{bk0}【{l}馬上{(}ばじょう{)}の男】{r}この者は、{l}幕府{(}ばくふ{)}に{l}弓引{(}ゆみひ{)}き、{l}謀反{(}むほん{)}を{r}{l}企{(}くわだ{)}てた者だ。{w}{c}",
-   "en": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5010}{w90}{ef01x+000y+000w+000h+000s3bo4}{w160}{sbr0}{se103}{sbr1}{se215}{sbr2}{se102}{sbr3}{se211}{fy}{sbi3}{bk3}{ef12x+000y+000w+000h+000s3bi5}{bg4129}{fi}Todoroki Valley—Evening{focw90}{mi0}{mu12}{xa07802}{sbi0}{bk2}{w30}{sbi0}{bk0}{w10}{sbi0}{bk0}{w30}{sbi0}{bk0}{sbi0}{bk0}【Man on Horseback】{r}These people drew their bows against{r}the shogunate and plotted rebellion.{w}{c}",
+   "en": "{sbr0}{se54}{fq}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5010}{w90}{ef01x+000y+000w+000h+000s3bo4}{w160}{sbr0}{se103}{sbr1}{se215}{sbr2}{se102}{sbr3}{se211}{fy}{sbi3}{bk3}{ef12x+000y+000w+000h+000s3bi5}{bg4129}{fi}Todoroki Valley—Evening{focw90}{mi0}{mu12}{xa07802}{sbi0}{bk2}{w30}{sbi0}{bk0}{w10}{sbi0}{bk0}{w30}{sbi0}{bk0}{sbi0}{bk0}【Man on Horseback】{r}This man drew his bow against the{r}shogunate and plotted rebellion.{w}{c}",
    "tl_cap": "Todoroki Valley—Evening",
-   "tl": "These people drew their bows against the shogunate and plotted rebellion."
+   "tl": "This man drew his bow against the shogunate and plotted rebellion."
   },
   {
    "id": "SC_S/141/0/1",
@@ -227,8 +227,8 @@
   {
    "id": "SC_S/141/0/36",
    "jp": "{sbo3}{bk2}{mo0}【初老の男】{r}ならぬ、ならぬ、ならぬッ！！{w}{c}",
-   "en": "{sbo3}{bk2}{mo0}【Aging Man】{r}No, no, no!!{w}{c}",
-   "tl": "No, no, no!!"
+   "en": "{sbo3}{bk2}{mo0}【Aging Man】{r}I forbid it! I forbid it, I say!!{w}{c}",
+   "tl": "I forbid it! I forbid it, I say!!"
   },
   {
    "id": "SC_S/141/0/37",
@@ -431,8 +431,8 @@
   {
    "id": "SC_S/141/0/70",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3bo3}{w30}{ef12x+000y+000w+000h+000s3bi3}{bg5077}{xa30708}【初老の男】{r}{l}静姫{(}しずか{)}よ・・・。{w}{c}",
-   "en": "{w30}{ef01x+000y+000w+000h+000s3bo3}{w30}{ef12x+000y+000w+000h+000s3bi3}{bg5077}{xa30708}【Aging Man】{r}Shizu...{w}{c}",
-   "tl": "Shizu..."
+   "en": "{w30}{ef01x+000y+000w+000h+000s3bo3}{w30}{ef12x+000y+000w+000h+000s3bi3}{bg5077}{xa30708}【Aging Man】{r}Princess Shizu...{w}{c}",
+   "tl": "Princess Shizu..."
   },
   {
    "id": "SC_S/141/0/71",
@@ -665,8 +665,8 @@
   {
    "id": "SC_S/141/0/109",
    "jp": "【初老の男】{r}頼む。{r}この通りだ。{w}{c}",
-   "en": "【Aging Man】{r}I beg you. Like this.{w}{c}",
-   "tl": "I beg you. Like this."
+   "en": "【Aging Man】{r}I beg you. I bow my head to you.{w}{c}",
+   "tl": "I beg you. I bow my head to you."
   },
   {
    "id": "SC_S/141/0/110",
@@ -707,8 +707,8 @@
   {
    "id": "SC_S/141/0/116",
    "jp": "【初老の男】{r}それに、{l}静姫{(}つ　ま{)}に、また逢えると思えば{r}死ぬのも悪くない。{w}{c}",
-   "en": "【Aging Man】{r}Besides, if I think I may see Shizu{r}again, death is not so bad.{w}{c}",
-   "tl": "Besides, if I think I may see Shizu again, death is not so bad."
+   "en": "【Aging Man】{r}Besides, if it means seeing my wife{r}again, death is not so bad.{w}{c}",
+   "tl": "Besides, if it means seeing my wife again, death is not so bad."
   },
   {
    "id": "SC_S/141/0/117",
@@ -1049,8 +1049,8 @@
   {
    "id": "SC_S/141/13/8",
    "jp": "{on}{or}【桔梗】{r}{pm}　{pn}―――、{r}いい名前じゃないか。{w}{c}",
-   "en": "{on}{or}【Kikyo】{r}{pm} {pn}—what a nice name.{w}{c}",
-   "tl": "{pm} {pn}—what a nice name."
+   "en": "{on}{or}【Kikyo】{r}{pn} {pm}—what a nice name.{w}{c}",
+   "tl": "{pn} {pm}—what a nice name."
   },
   {
    "id": "SC_S/141/13/9",
@@ -1892,8 +1892,8 @@
   {
    "id": "SC_S/141/46/20",
    "jp": "【怪しげな男】{r}{l}鬼{(}き{)}なんとか{l}衆{(}しゅう{)}とか{r}名乗ってるって話だ。{w}{c}",
-   "en": "【Shady Man】{r}I heard they call themselves the{r}Oni-somethin' Clan.{w}{c}",
-   "tl": "I heard they call themselves the Oni-somethin' Clan."
+   "en": "【Shady Man】{r}I heard they call themselves the{r}Ki-somethin' Clan.{w}{c}",
+   "tl": "I heard they call themselves the Ki-somethin' Clan."
   },
   {
    "id": "SC_S/141/46/21",
@@ -2907,8 +2907,8 @@
   {
    "id": "SC_S/141/75/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}{l}情{(}つれ{)}ないねえ。{r}女が誘ってるのにさ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}How pathetic. When a woman's asking{r}you out.{w}{c}",
-   "tl": "How pathetic. When a woman's asking you out."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}How cold. And here a woman's{r}inviting you, too.{w}{c}",
+   "tl": "How cold. And here a woman's inviting you, too."
   },
   {
    "id": "SC_S/141/75/1",
@@ -2918,8 +2918,8 @@
   {
    "id": "SC_S/141/76/0",
    "jp": "【桔梗】{r}{l}情{(}つれ{)}ないねえ。{w}{c}",
-   "en": "【Kikyo】{r}How pathetic.{w}{c}",
-   "tl": "How pathetic."
+   "en": "【Kikyo】{r}My, how cold.{w}{c}",
+   "tl": "My, how cold."
   },
   {
    "id": "SC_S/141/76/1",
@@ -2935,8 +2935,8 @@
   {
    "id": "SC_S/141/77/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}{l}情{(}つれ{)}ないねえ。{r}女が誘ってるのにさ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}How pathetic. When a woman's asking{r}you out.{w}{c}",
-   "tl": "How pathetic. When a woman's asking you out."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}How cold. And here a woman's{r}inviting you, too.{w}{c}",
+   "tl": "How cold. And here a woman's inviting you, too."
   },
   {
    "id": "SC_S/141/77/1",
@@ -4166,8 +4166,8 @@
   {
    "id": "SC_S/141/114/2",
    "jp": "【桔梗】{r}あの男も、つまらない事を{r}知っていなければ救かったものを。{w}{c}",
-   "en": "【Kikyo】{r}That man would've been saved if he{r}hadn't known useless things.{w}{c}",
-   "tl": "That man would've been saved if he hadn't known useless things."
+   "en": "【Kikyo】{r}That man would've lived if he hadn't{r}known things he'd no business{w}{c}【Kikyo】{r}knowing.{w}{c}",
+   "tl": "That man would've lived if he hadn't known things he'd no business knowing."
   },
   {
    "id": "SC_S/141/114/3",
@@ -4624,8 +4624,8 @@
   {
    "id": "SC_S/141/136/0",
    "jp": "【怪しげな男】{r}ちッ、{l}生臭{(}なまぐさ{)}{l}坊主{(}ぼうず{)}が。{w}{c}",
-   "en": "【Shady Man】{r}Tch, you worldly monk.{w}{c}",
-   "tl": "Tch, you worldly monk."
+   "en": "【Shady Man】{r}Tch, damn crooked monk.{w}{c}",
+   "tl": "Tch, damn crooked monk."
   },
   {
    "id": "SC_S/141/136/1",
@@ -4844,8 +4844,8 @@
   {
    "id": "SC_S/141/138/0",
    "jp": "【桔梗】{r}{pm}　{pn}―――、{r}いい名前じゃないか。{w}{c}",
-   "en": "【Kikyo】{r}{pm} {pn}—what a nice name.{w}{c}",
-   "tl": "{pm} {pn}—what a nice name."
+   "en": "【Kikyo】{r}{pn} {pm}—what a nice name.{w}{c}",
+   "tl": "{pn} {pm}—what a nice name."
   },
   {
    "id": "SC_S/141/138/1",

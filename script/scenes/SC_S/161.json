@@ -988,8 +988,8 @@
   {
    "id": "SC_S/161/30/2",
    "jp": "【御神槌】{r}確か、{r}{pm}　{pn}―――。{w}{c}",
-   "en": "【Mikazuchi】{r}{pm} {pn},{r}if I recall—{w}{c}",
-   "tl": "{pm} {pn}, / if I recall—"
+   "en": "【Mikazuchi】{r}{pn} {pm},{r}if I recall—{w}{c}",
+   "tl": "{pn} {pm}, / if I recall—"
   },
   {
    "id": "SC_S/161/30/3",
@@ -1939,9 +1939,9 @@
   {
    "id": "SC_S/161/69/0",
    "jp": "{sbr0}{se105}{sbr1}{se110}{sbr2}{se046}{sbr3}{se212}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w40}{fi}屋敷内―――夕七ツ半刻{focw30}{mi0}{mu44}【御神槌】{r}御神槌、それに{pm}　{pn}―――{r}御呼びにより、参上致しました。{w}{c}",
-   "en": "{sbr0}{se105}{sbr1}{se110}{sbr2}{se046}{sbr3}{se212}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w40}{fi}Inside the Manor—5 p.m.{focw30}{mi0}{mu44}【Mikazuchi】{r}Mikazuchi, and {pm} {pn}—{r}we have come at your summons.{w}{c}",
+   "en": "{sbr0}{se105}{sbr1}{se110}{sbr2}{se046}{sbr3}{se212}{fy}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w40}{fi}Inside the Manor—5 p.m.{focw30}{mi0}{mu44}【Mikazuchi】{r}Mikazuchi, and {pn} {pm}—{r}we have come at your summons.{w}{c}",
    "tl_cap": "Inside the Manor—5 p.m.",
-   "tl": "Mikazuchi, and {pm} {pn}— / we have come at your summons."
+   "tl": "Mikazuchi, and {pn} {pm}— / we have come at your summons."
   },
   {
    "id": "SC_S/161/69/1",
@@ -2119,8 +2119,8 @@
   {
    "id": "SC_S/161/70/6",
    "jp": "【九桐】{r}そいつはとんだ濡れ衣だな。{w}{c}",
-   "en": "【Kudo】{r}That is a fine false charge.{w}{c}",
-   "tl": "That is a fine false charge."
+   "en": "【Kudo】{r}Talk about a false accusation.{w}{c}",
+   "tl": "Talk about a false accusation."
   },
   {
    "id": "SC_S/161/70/7",
@@ -3150,8 +3150,8 @@
   {
    "id": "SC_S/161/96/2",
    "jp": "【九桐】{r}{pr19}には{r}それがよくわかっているんだな。{w}{c}",
-   "en": "【Kudo】{r}{pr19} understands{r}that well, I see.{w}{c}",
-   "tl": "{pr19} understands / that well, I see."
+   "en": "【Kudo】{r}{pr19}, you understand{r}that well, don't you?{w}{c}",
+   "tl": "{pr19}, you understand / that well, don't you?"
   },
   {
    "id": "SC_S/161/96/3",
@@ -3173,8 +3173,8 @@
   {
    "id": "SC_S/161/97/2",
    "jp": "【九桐】{r}{pr19}には{r}それがよくわかっているんだな。{w}{c}",
-   "en": "【Kudo】{r}{pr19} understands{r}that well, I see.{w}{c}",
-   "tl": "{pr19} understands / that well, I see."
+   "en": "【Kudo】{r}{pr19}, you understand{r}that well, don't you?{w}{c}",
+   "tl": "{pr19}, you understand / that well, don't you?"
   },
   {
    "id": "SC_S/161/97/3",
@@ -3213,8 +3213,8 @@
   {
    "id": "SC_S/161/99/2",
    "jp": "【九桐】{r}{pr19}には{r}それがよくわかっているんだな。{w}{c}",
-   "en": "【Kudo】{r}{pr19} understands{r}that well, I see.{w}{c}",
-   "tl": "{pr19} understands / that well, I see."
+   "en": "【Kudo】{r}{pr19}, you understand{r}that well, don't you?{w}{c}",
+   "tl": "{pr19}, you understand / that well, don't you?"
   },
   {
    "id": "SC_S/161/99/3",
@@ -3415,8 +3415,8 @@
   {
    "id": "SC_S/161/107/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}おやおや、それじゃああたしは{r}《両手に花》ってわけだね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Oh my, so I get{r}\"a flower in each hand\", then.{w}{c}",
-   "tl": "Oh my, so I get / \"a flower in each hand\", then."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}My, my, so I get a cute boy{r}on each arm, then.{w}{c}",
+   "tl": "My, my, so I get a cute boy / on each arm, then."
   },
   {
    "id": "SC_S/161/107/2",
@@ -4490,8 +4490,8 @@
   {
    "id": "SC_S/161/133/10",
    "jp": "【桔梗】{r}{l}太閤{(}たいこう{)}秀吉公の一子、{r}{l}秀頼{(}ひでより{)}公の正妻さ。{w}{c}",
-   "en": "【Kikyo】{r}The lawful wife of Hideyori-ko,{r}only son of the Taiko Hideyoshi-ko.{w}{c}",
-   "tl": "The lawful wife of Hideyori-ko, / only son of the Taiko Hideyoshi-ko."
+   "en": "【Kikyo】{r}The lawful wife of Lord Hideyori,{r}son of the Taiko, Lord Hideyoshi.{w}{c}",
+   "tl": "The lawful wife of Lord Hideyori, / son of the Taiko, Lord Hideyoshi."
   },
   {
    "id": "SC_S/161/133/11",
@@ -5215,8 +5215,8 @@
   {
    "id": "SC_S/161/152/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}{xa30477}【嵐王】{r}お主が{pm}　{pn}か。{r}儂は嵐王と申す。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}{xa30477}【Ran'o】{r}So you are {pm} {pn}.{r}I am called Ran'o.{w}{c}",
-   "tl": "So you are {pm} {pn}. / I am called Ran'o."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}{xa30477}【Ran'o】{r}So you are {pn} {pm}.{r}I am called Ran'o.{w}{c}",
+   "tl": "So you are {pn} {pm}. / I am called Ran'o."
   },
   {
    "id": "SC_S/161/152/4",
@@ -5227,8 +5227,8 @@
   {
    "id": "SC_S/161/152/5",
    "jp": "【嵐王】{r}では、{r}例の物を皆にも見てもらうとするか。{w}{c}",
-   "en": "【Ran'o】{r}Then,{r}let everyone see the thing.{w}{c}",
-   "tl": "Then, / let everyone see the thing."
+   "en": "【Ran'o】{r}Now then, I shall show{r}everyone the item in question.{w}{c}",
+   "tl": "Now then, I shall show / everyone the item in question."
   },
   {
    "id": "SC_S/161/152/6",

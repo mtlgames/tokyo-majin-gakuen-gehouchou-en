@@ -286,8 +286,8 @@
   {
    "id": "SC_S/182/10/2",
    "jp": "【桔梗】{r}あたしと坊やはここで見張っているから{r}あんたたちは早く行っといで。{w}{c}",
-   "en": "【Kikyo】{r}The little boy and I will keep watch{r}here, so you fellas hurry along.{w}{c}",
-   "tl": "The little boy and I will keep watch here, so you fellas hurry along."
+   "en": "【Kikyo】{r}The brat and I will keep watch here,{r}so you fellas hurry along.{w}{c}",
+   "tl": "The brat and I will keep watch here, so you fellas hurry along."
   },
   {
    "id": "SC_S/182/10/3",
@@ -788,14 +788,14 @@
   {
    "id": "SC_S/182/20/11",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}はい・・・。{r}ですが、どうもこれが妙なんです。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Oh?{w}{c}",
-   "tl": "Oh?"
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Yes... But something about this is{r}strange.{w}{c}",
+   "tl": "Yes... But something about this is strange."
   },
   {
    "id": "SC_S/182/20/12",
    "jp": "【九角】{r}ほう？{w}{c}",
-   "en": "【Kozunu】{r}Yes... But something about this is{r}strange.{w}{c}",
-   "tl": "Yes... But something about this is strange."
+   "en": "【Kozunu】{r}Oh?{w}{c}",
+   "tl": "Oh?"
   },
   {
    "id": "SC_S/182/20/13",
@@ -824,8 +824,8 @@
   {
    "id": "SC_S/182/20/17",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}金を握らされ、{r}{l}冤罪{(}えんざい{)}を負わせたか・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}They pressed coin into his hand and{r}framed him, then...{w}{c}",
-   "tl": "They pressed coin into his hand and framed him, then..."
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}So the constable took a bribe and{r}framed him, then...{w}{c}",
+   "tl": "So the constable took a bribe and framed him, then..."
   },
   {
    "id": "SC_S/182/20/18",
@@ -2287,8 +2287,8 @@
   {
    "id": "SC_S/182/76/2",
    "jp": "【桔梗】{r}―――{l}三味線{(}つ　く　も{)}でね。{w}{c}",
-   "en": "【Kikyo】{r}—shamisen.{w}{c}",
-   "tl": "—shamisen."
+   "en": "【Kikyo】{r}—tsukumo shamisen.{w}{c}",
+   "tl": "—tsukumo shamisen."
   },
   {
    "id": "SC_S/182/76/3",
@@ -2348,8 +2348,8 @@
   {
    "id": "SC_S/182/81/0",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbo0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se004}{sbr1}{se219}{sbr2}{se206}{sbr3}{se021}{fy}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4209}{w30}{fi}小塚原刑場―――暮六ツ刻{focw60}{sbo3}{bk2}{mi0}{mu41}【風祭】{r}遅いッ！！{r}遅すぎんだよ、お前らッ！！{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbo0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se004}{sbr1}{se219}{sbr2}{se206}{sbr3}{se021}{fy}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4209}{w30}{fi}Kozukappara Grounds{focw60}{sbo3}{bk2}{mi0}{mu41}【Kazamatsuri】{r}Late!! You're way too late, you{r}guys!!{w}{c}",
-   "tl_cap": "Kozukappara Grounds",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{sbo0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk0}{sbr0}{se004}{sbr1}{se219}{sbr2}{se206}{sbr3}{se021}{fy}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4209}{w30}{fi}Kozukappara Grounds—Dusk{focw60}{sbo3}{bk2}{mi0}{mu41}【Kazamatsuri】{r}Late!! You're way too late, you{r}guys!!{w}{c}",
+   "tl_cap": "Kozukappara Grounds—Dusk",
    "tl": "Late!! You're way too late, you guys!!"
   },
   {
@@ -4297,8 +4297,8 @@
   {
    "id": "SC_S/182/138/1",
    "jp": "【九角】{r}いいな―――。{w}{c}",
-   "en": "【Kozunu】{r}Understood—{w}{c}",
-   "tl": "Understood—"
+   "en": "【Kozunu】{r}Is that clear—?{w}{c}",
+   "tl": "Is that clear—?"
   },
   {
    "id": "SC_S/182/138/2",
@@ -4796,8 +4796,8 @@
   {
    "id": "SC_S/182/156/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【若い剣士】{r}てめェは、九桐ッ・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Young Swordsman】{r}You're Kudo...{w}{c}",
-   "tl": "You're Kudo..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00105}【Young Swordsman】{r}You! Kudo, you bastard...!{w}{c}",
+   "tl": "You! Kudo, you bastard...!"
   },
   {
    "id": "SC_S/182/156/9",
@@ -4867,8 +4867,8 @@
   {
    "id": "SC_S/182/157/3",
    "jp": "【九桐】{r}{pm}　{pn}だ。{w}{c}",
-   "en": "【Kudo】{r}It's {pm} {pn}.{w}{c}",
-   "tl": "It's {pm} {pn}."
+   "en": "【Kudo】{r}It's {pn} {pm}.{w}{c}",
+   "tl": "It's {pn} {pm}."
   },
   {
    "id": "SC_S/182/157/4",
@@ -4884,8 +4884,8 @@
   {
    "id": "SC_S/182/158/1",
    "jp": "【九桐】{r}あァ、{r}{pm}　{pn}という。{w}{c}",
-   "en": "【Kudo】{r}Yeah. The name's {pm} {pn}.{w}{c}",
-   "tl": "Yeah. The name's {pm} {pn}."
+   "en": "【Kudo】{r}Yeah. Goes by {pn} {pm}.{w}{c}",
+   "tl": "Yeah. Goes by {pn} {pm}."
   },
   {
    "id": "SC_S/182/158/2",
@@ -6077,8 +6077,8 @@
   {
    "id": "SC_S/182/201/0",
    "jp": "【骨董品屋の老人】{r}そうじゃろうのう・・・。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}I thought as much...{w}{c}",
-   "tl": "I thought as much..."
+   "en": "【Antique Shop Old Man】{r}Aye, I thought as much...{w}{c}",
+   "tl": "Aye, I thought as much..."
   },
   {
    "id": "SC_S/182/201/1",
@@ -6088,8 +6088,8 @@
   {
    "id": "SC_S/182/202/0",
    "jp": "【骨董品屋の老人】{r}儂に気をつかう事はない。{r}無理なものは無理じゃろうて。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}No need to spare my feelings. What{r}can't be done can't be done.{w}{c}",
-   "tl": "No need to spare my feelings. What can't be done can't be done."
+   "en": "【Antique Shop Old Man】{r}No need to spare an old man's{r}feelings. What can't be done can't{w}{c}【Antique Shop Old Man】{r}be done, eh.{w}{c}",
+   "tl": "No need to spare an old man's feelings. What can't be done can't be done, eh."
   },
   {
    "id": "SC_S/182/202/1",
@@ -6099,8 +6099,8 @@
   {
    "id": "SC_S/182/203/0",
    "jp": "【骨董品屋の老人】{r}そうじゃろうのう・・・。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}I thought as much...{w}{c}",
-   "tl": "I thought as much..."
+   "en": "【Antique Shop Old Man】{r}Aye, I thought as much...{w}{c}",
+   "tl": "Aye, I thought as much..."
   },
   {
    "id": "SC_S/182/203/1",
@@ -6110,8 +6110,8 @@
   {
    "id": "SC_S/182/204/0",
    "jp": "【骨董品屋の老人】{r}儂に気をつかう事はない。{r}無理なものは無理じゃろうて。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}No need to spare my feelings. What{r}can't be done can't be done.{w}{c}",
-   "tl": "No need to spare my feelings. What can't be done can't be done."
+   "en": "【Antique Shop Old Man】{r}No need to spare an old man's{r}feelings. What can't be done can't{w}{c}【Antique Shop Old Man】{r}be done, eh.{w}{c}",
+   "tl": "No need to spare an old man's feelings. What can't be done can't be done, eh."
   },
   {
    "id": "SC_S/182/204/1",
@@ -6247,8 +6247,8 @@
   {
    "id": "SC_S/182/211/1",
    "jp": "【骨董品屋の老人】{r}儂のような者は、この稲荷で{r}祈る事くらいしかできんよ。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}The likes of me can do nothing more{r}than pray at this shrine.{w}{c}",
-   "tl": "The likes of me can do nothing more than pray at this shrine."
+   "en": "【Antique Shop Old Man】{r}The likes of me can do naught but{r}pray at this shrine, I'm afraid.{w}{c}",
+   "tl": "The likes of me can do naught but pray at this shrine, I'm afraid."
   },
   {
    "id": "SC_S/182/211/2",
@@ -6281,8 +6281,8 @@
   {
    "id": "SC_S/182/213/1",
    "jp": "【骨董品屋の老人】{r}儂のような者は、この稲荷で{r}祈る事くらいしかできんよ。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}The likes of me can do nothing more{r}than pray at this shrine.{w}{c}",
-   "tl": "The likes of me can do nothing more than pray at this shrine."
+   "en": "【Antique Shop Old Man】{r}The likes of me can do naught but{r}pray at this shrine, I'm afraid.{w}{c}",
+   "tl": "The likes of me can do naught but pray at this shrine, I'm afraid."
   },
   {
    "id": "SC_S/182/213/2",
@@ -6332,8 +6332,8 @@
   {
    "id": "SC_S/182/216/1",
    "jp": "【骨董品屋の老人】{r}会わねばならん客も{r}来とることじゃしの・・・。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}There's a customer I must see as{r}well...{w}{c}",
-   "tl": "There's a customer I must see as well..."
+   "en": "【Antique Shop Old Man】{r}Got a customer I must see waiting{r}for me, after all...{w}{c}",
+   "tl": "Got a customer I must see waiting for me, after all..."
   },
   {
    "id": "SC_S/182/216/2",
@@ -6344,8 +6344,8 @@
   {
    "id": "SC_S/182/216/3",
    "jp": "【骨董品屋の老人】{r}うむ。お前さんたちも{r}気をつけてのう・・・。{w}{c}",
-   "en": "【Antique Shop Old Man】{r}Mm. You folks take care too...{w}{c}",
-   "tl": "Mm. You folks take care too..."
+   "en": "【Antique Shop Old Man】{r}Mm. You folks take care, now...{w}{c}",
+   "tl": "Mm. You folks take care, now..."
   },
   {
    "id": "SC_S/182/216/4",

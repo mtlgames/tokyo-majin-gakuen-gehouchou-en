@@ -185,14 +185,14 @@
   {
    "id": "SC_S/331/3/2",
    "jp": "【美里】{r}こんにちは、葛乃さん。{r}どうしたんですか、その・・・。{w}{c}",
-   "en": "【Misato】{r}Hello, Katsuno-san. What's the{r}matter, with that...{w}{c}",
-   "tl": "Hello, Katsuno-san. What's the matter, with that..."
+   "en": "【Misato】{r}Hello, Katsuno-san. What are you{r}doing here, dressed like that...?{w}{c}",
+   "tl": "Hello, Katsuno-san. What are you doing here, dressed like that...?"
   },
   {
    "id": "SC_S/331/3/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01202}【葛乃】{r}ああ、うちのじいさんと{r}{l}花園神社{(}こ　　こ{)}の神主は茶飲み友達でね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01202}【Katsuno】{r}Oh, my old man and the priest of{r}this shrine are tea-drinking pals.{w}{c}",
-   "tl": "Oh, my old man and the priest of this shrine are tea-drinking pals."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01202}【Katsuno】{r}Oh, my grandpa and the priest of{r}this shrine are tea-drinking pals.{w}{c}",
+   "tl": "Oh, my grandpa and the priest of this shrine are tea-drinking pals."
   },
   {
    "id": "SC_S/331/3/4",
@@ -4029,8 +4029,8 @@
   {
    "id": "SC_S/331/187/0",
    "jp": "【時諏佐】{r}やれやれ、{r}まったく素直じゃないね。{w}{c}",
-   "en": "【Tokisuza】{r}Good grief, you're not one for{r}honesty, are you?{w}{c}",
-   "tl": "Good grief, you're not one for honesty, are you?"
+   "en": "【Tokisuza】{r}Good grief, you just can't be{r}straightforward, can you?{w}{c}",
+   "tl": "Good grief, you just can't be straightforward, can you?"
   },
   {
    "id": "SC_S/331/187/1",
@@ -4097,8 +4097,8 @@
   {
    "id": "SC_S/331/191/0",
    "jp": "【時諏佐】{r}やれやれ、{r}まったく素直じゃないね。{w}{c}",
-   "en": "【Tokisuza】{r}Good grief, you're not one for{r}honesty, are you?{w}{c}",
-   "tl": "Good grief, you're not one for honesty, are you?"
+   "en": "【Tokisuza】{r}Good grief, you just can't be{r}straightforward, can you?{w}{c}",
+   "tl": "Good grief, you just can't be straightforward, can you?"
   },
   {
    "id": "SC_S/331/191/1",
@@ -4108,8 +4108,8 @@
   {
    "id": "SC_S/331/192/0",
    "jp": "【時諏佐】{r}やれやれ、{r}まったく素直じゃないね。{w}{c}",
-   "en": "【Tokisuza】{r}Good grief, you're not one for{r}honesty, are you?{w}{c}",
-   "tl": "Good grief, you're not one for honesty, are you?"
+   "en": "【Tokisuza】{r}Good grief, you just can't be{r}straightforward, can you?{w}{c}",
+   "tl": "Good grief, you just can't be straightforward, can you?"
   },
   {
    "id": "SC_S/331/192/1",
@@ -4119,8 +4119,8 @@
   {
    "id": "SC_S/331/193/0",
    "jp": "【時諏佐】{r}やれやれ、{r}まったく素直じゃないね。{w}{c}",
-   "en": "【Tokisuza】{r}Good grief, you're not one for{r}honesty, are you?{w}{c}",
-   "tl": "Good grief, you're not one for honesty, are you?"
+   "en": "【Tokisuza】{r}Good grief, you just can't be{r}straightforward, can you?{w}{c}",
+   "tl": "Good grief, you just can't be straightforward, can you?"
   },
   {
    "id": "SC_S/331/193/1",
@@ -4130,8 +4130,8 @@
   {
    "id": "SC_S/331/194/0",
    "jp": "【時諏佐】{r}やれやれ、{r}まったく素直じゃないね。{w}{c}",
-   "en": "【Tokisuza】{r}Good grief, you're not one for{r}honesty, are you?{w}{c}",
-   "tl": "Good grief, you're not one for honesty, are you?"
+   "en": "【Tokisuza】{r}Good grief, you just can't be{r}straightforward, can you?{w}{c}",
+   "tl": "Good grief, you just can't be straightforward, can you?"
   },
   {
    "id": "SC_S/331/194/1",
@@ -5524,8 +5524,8 @@
   {
    "id": "SC_S/331/265/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02602}【雹】{r}じゃが、{pr26}の{r}元気そうな顔を見る事ができて、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02602}【Hyo】{r}And yet, seeing {pr26} looking{r}so well...{w}{c}",
-   "tl": "And yet, seeing {pr26} looking so well..."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02602}【Hyo】{r}And yet, seeing you looking so well,{r}{pr26}...{w}{c}",
+   "tl": "And yet, seeing you looking so well, {pr26}..."
   },
   {
    "id": "SC_S/331/265/3",
@@ -5536,8 +5536,8 @@
   {
    "id": "SC_S/331/265/4",
    "jp": "【雹】{r}やはり{pr26}はそうして{r}笑っておるほうがよい。{w}{c}",
-   "en": "【Hyo】{r}As I thought, {pr26} is better{r}off smiling like that.{w}{c}",
-   "tl": "As I thought, {pr26} is better off smiling like that."
+   "en": "【Hyo】{r}Just as I thought, {pr26}, you{r}are best when smiling like that.{w}{c}",
+   "tl": "Just as I thought, {pr26}, you are best when smiling like that."
   },
   {
    "id": "SC_S/331/265/5",
@@ -5565,8 +5565,8 @@
   {
    "id": "SC_S/331/266/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02600}【雹】{r}じゃが、{pr26}の{r}元気そうな顔を見る事ができて、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}And yet, seeing {pr26} looking{r}so well...{w}{c}",
-   "tl": "And yet, seeing {pr26} looking so well..."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02600}【Hyo】{r}And yet, seeing you looking so well,{r}{pr26}...{w}{c}",
+   "tl": "And yet, seeing you looking so well, {pr26}..."
   },
   {
    "id": "SC_S/331/266/2",
@@ -5816,8 +5816,8 @@
   {
    "id": "SC_S/331/279/0",
    "jp": "{xa30380}【壬生】{r}おめでとう。{r}どうにか新年を迎えられたな。{w}{c}",
-   "en": "{xa30380}【Mibu】{r}Congratulations. We somehow made it{r}to the new year.{w}{c}",
-   "tl": "Congratulations. We somehow made it to the new year."
+   "en": "{xa30380}【Mibu】{r}Happy New Year. Somehow we all made{r}it to see it.{w}{c}",
+   "tl": "Happy New Year. Somehow we all made it to see it."
   },
   {
    "id": "SC_S/331/279/1",
@@ -6503,8 +6503,8 @@
   {
    "id": "SC_S/331/324/0",
    "jp": "{xa30424}【泰山】{r}おめでどう。{r}よく{l}来{(}ぎ{)}だなあ。{w}{c}",
-   "en": "{xa30424}【Taizan】{r}Habby New Yeaw. Glad ya come.{w}{c}",
-   "tl": "Habby New Yeaw. Glad ya come."
+   "en": "{xa30424}【Taizan】{r}Happy New Year, now. Real glad ya{r}came.{w}{c}",
+   "tl": "Happy New Year, now. Real glad ya came."
   },
   {
    "id": "SC_S/331/324/1",
@@ -6520,8 +6520,8 @@
   {
    "id": "SC_S/331/325/1",
    "jp": "【泰山】{r}おでも、おめェと逢えで{r}うれしいどお～！！{w}{c}",
-   "en": "【Taizan】{r}Me's real happy to see you too!!{w}{c}",
-   "tl": "Me's real happy to see you too!!"
+   "en": "【Taizan】{r}I'm real happy to see ya too!!{w}{c}",
+   "tl": "I'm real happy to see ya too!!"
   },
   {
    "id": "SC_S/331/325/2",
@@ -6537,8 +6537,8 @@
   {
    "id": "SC_S/331/326/1",
    "jp": "【泰山】{r}おでも、おめェと逢えで{r}うれしいどお～！！{w}{c}",
-   "en": "【Taizan】{r}Me's real happy to see you too!!{w}{c}",
-   "tl": "Me's real happy to see you too!!"
+   "en": "【Taizan】{r}I'm real happy to see ya too!!{w}{c}",
+   "tl": "I'm real happy to see ya too!!"
   },
   {
    "id": "SC_S/331/326/2",
@@ -6554,8 +6554,8 @@
   {
    "id": "SC_S/331/327/1",
    "jp": "【泰山】{r}おでも、おめェと逢えで{r}うれしいどお～！！{w}{c}",
-   "en": "【Taizan】{r}Me's real happy to see you too!!{w}{c}",
-   "tl": "Me's real happy to see you too!!"
+   "en": "【Taizan】{r}I'm real happy to see ya too!!{w}{c}",
+   "tl": "I'm real happy to see ya too!!"
   },
   {
    "id": "SC_S/331/327/2",
@@ -6571,8 +6571,8 @@
   {
    "id": "SC_S/331/328/1",
    "jp": "【泰山】{r}おでも、おめェと逢えで{r}うれしいどお～！！{w}{c}",
-   "en": "【Taizan】{r}Me's real happy to see you too!!{w}{c}",
-   "tl": "Me's real happy to see you too!!"
+   "en": "【Taizan】{r}I'm real happy to see ya too!!{w}{c}",
+   "tl": "I'm real happy to see ya too!!"
   },
   {
    "id": "SC_S/331/328/2",
@@ -6582,14 +6582,14 @@
   {
    "id": "SC_S/331/329/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ど、どうじだんだあ～？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wwong?{w}{c}",
-   "tl": "Wh-What's wwong?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wrong?{w}{c}",
+   "tl": "Wh-What's wrong?"
   },
   {
    "id": "SC_S/331/329/1",
    "jp": "【泰山】{r}おで、なにが悪いごと{r}いったがあ～？{w}{c}",
-   "en": "【Taizan】{r}Did me say somethin' bad?{w}{c}",
-   "tl": "Did me say somethin' bad?"
+   "en": "【Taizan】{r}Did I go and say somethin' bad?{w}{c}",
+   "tl": "Did I go and say somethin' bad?"
   },
   {
    "id": "SC_S/331/329/2",
@@ -6599,14 +6599,14 @@
   {
    "id": "SC_S/331/330/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}そんな顔しで、{r}どうじだんだあ～？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}What's wwong, makin' that face?{w}{c}",
-   "tl": "What's wwong, makin' that face?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}What's wrong, makin' that face?{w}{c}",
+   "tl": "What's wrong, makin' that face?"
   },
   {
    "id": "SC_S/331/330/1",
    "jp": "【泰山】{r}だ、誰がにいじめられたのが？{w}{c}",
-   "en": "【Taizan】{r}D-Did somebody be mean to you?{w}{c}",
-   "tl": "D-Did somebody be mean to you?"
+   "en": "【Taizan】{r}D-Did somebody go and pick on ya?{w}{c}",
+   "tl": "D-Did somebody go and pick on ya?"
   },
   {
    "id": "SC_S/331/330/2",
@@ -6616,14 +6616,14 @@
   {
    "id": "SC_S/331/331/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ど、どうじだんだあ～？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wwong?{w}{c}",
-   "tl": "Wh-What's wwong?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wrong?{w}{c}",
+   "tl": "Wh-What's wrong?"
   },
   {
    "id": "SC_S/331/331/1",
    "jp": "【泰山】{r}おで、なにが悪いごと{r}いったがあ～？{w}{c}",
-   "en": "【Taizan】{r}Did me say somethin' bad?{w}{c}",
-   "tl": "Did me say somethin' bad?"
+   "en": "【Taizan】{r}Did I go and say somethin' bad?{w}{c}",
+   "tl": "Did I go and say somethin' bad?"
   },
   {
    "id": "SC_S/331/331/2",
@@ -6633,14 +6633,14 @@
   {
    "id": "SC_S/331/332/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ど、どうじだんだあ～？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wwong?{w}{c}",
-   "tl": "Wh-What's wwong?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-What's wrong?{w}{c}",
+   "tl": "Wh-What's wrong?"
   },
   {
    "id": "SC_S/331/332/1",
    "jp": "【泰山】{r}おで、なにが悪いごと{r}いったがあ～？{w}{c}",
-   "en": "【Taizan】{r}Did me say somethin' bad?{w}{c}",
-   "tl": "Did me say somethin' bad?"
+   "en": "【Taizan】{r}Did I go and say somethin' bad?{w}{c}",
+   "tl": "Did I go and say somethin' bad?"
   },
   {
    "id": "SC_S/331/332/2",
@@ -6661,8 +6661,8 @@
   {
    "id": "SC_S/331/334/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02700}【泰山】{r}風祭の坊主なら、{r}奥で暴れてたどお？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}That Kazamatsuri kid was wampagin'{r}in the back.{w}{c}",
-   "tl": "That Kazamatsuri kid was wampagin' in the back."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}That Kazamatsuri kid was rampagin'{r}out back.{w}{c}",
+   "tl": "That Kazamatsuri kid was rampagin' out back."
   },
   {
    "id": "SC_S/331/334/1",
@@ -7475,8 +7475,8 @@
   {
    "id": "SC_S/331/375/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【九角】{r}・・・すまんな、{pr17}。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【Kozunu】{r}...Forgive me, {pr17}.{w}{c}",
-   "tl": "...Forgive me, {pr17}."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【Kozunu】{r}...I am in your debt, {pr17}.{w}{c}",
+   "tl": "...I am in your debt, {pr17}."
   },
   {
    "id": "SC_S/331/375/1",
@@ -7521,8 +7521,8 @@
   {
    "id": "SC_S/331/377/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【九角】{r}すまんな、{pr17}。{r}本当に―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【Kozunu】{r}Forgive me, {pr17}. Truly—{w}{c}",
-   "tl": "Forgive me, {pr17}. Truly—"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01714}{xa30260}【Kozunu】{r}I am in your debt, {pr17}.{r}Truly—{w}{c}",
+   "tl": "I am in your debt, {pr17}. Truly—"
   },
   {
    "id": "SC_S/331/377/2",

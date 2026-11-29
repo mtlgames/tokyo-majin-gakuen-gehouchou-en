@@ -25,8 +25,8 @@
   {
    "id": "SC_S/114/0/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}気づかねェのかよッ。{r}あの{l}野郎{(}こづぬ{)}の姿がねェッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Don't ya notice?{r}That bastard's gone!!{w}{c}",
-   "tl": "Don't ya notice? / That bastard's gone!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Don't ya notice?{r}That bastard Kozunu's gone!!{w}{c}",
+   "tl": "Don't ya notice? / That bastard Kozunu's gone!!"
   },
   {
    "id": "SC_S/114/0/4",
@@ -333,8 +333,8 @@
   {
    "id": "SC_S/114/0/54",
    "jp": "{ef18x+000y+000w+000h+000s3ci3}{ch04901}【御厨】{r}今度、そういう事をいってみろ。{r}{l}簀巻{(}す　ま{)}きにして大川に放り込むぞッ！！{w}{c}",
-   "en": "{ef18x+000y+000w+000h+000s3ci3}{ch04901}【Mikuriya】{r}Say a thing like that again, and{r}I'll roll you{w}{c}【Mikuriya】{r}up in a mat and toss you in the{r}Sumida!!{w}{c}",
-   "tl": "Say a thing like that again, and I'll roll you / up in a mat and toss you in the Sumida!!"
+   "en": "{ef18x+000y+000w+000h+000s3ci3}{ch04901}【Mikuriya】{r}Say a thing like that again, and{r}I'll roll you{w}{c}【Mikuriya】{r}up in a mat and toss you in the{r}Okawa!!{w}{c}",
+   "tl": "Say a thing like that again, and I'll roll you / up in a mat and toss you in the Okawa!!"
   },
   {
    "id": "SC_S/114/0/55",
@@ -405,8 +405,8 @@
   {
    "id": "SC_S/114/0/66",
    "jp": "【火附盗賊改長官】{r}意味？お主は、{r}ただ命令に従えば良い。{w}{c}",
-   "en": "【Arson and Theft Patrol Chief】{r}Understand? You need{r}only obey orders.{w}{c}",
-   "tl": "Understand? You need / only obey orders."
+   "en": "【Arson and Theft Patrol Chief】{r}What I mean? You need{r}only obey orders.{w}{c}",
+   "tl": "What I mean? You need / only obey orders."
   },
   {
    "id": "SC_S/114/0/67",
@@ -1747,8 +1747,8 @@
   {
    "id": "SC_S/114/21/88",
    "jp": "【御厨】{r}それは・・・ただの{l}傀儡{(}にんぎょう{)}です。{w}{c}",
-   "en": "【Mikuriya】{r}That is... merely a puppet.{w}{c}",
-   "tl": "That is... merely a puppet."
+   "en": "【Mikuriya】{r}That would make us... mere puppets.{w}{c}",
+   "tl": "That would make us... mere puppets."
   },
   {
    "id": "SC_S/114/21/89",
@@ -1873,8 +1873,8 @@
   {
    "id": "SC_S/114/22/16",
    "jp": "【支奴】{r}しかも、それが鬼の仕業だとしたら、{r}あちきは、鬼を許しません。{w}{c}",
-   "en": "【Shido】{r}and an oni did it besides,{r}I daresay I won't forgive the oni.{w}{c}",
-   "tl": "and an oni did it besides, / I daresay I won't forgive the oni."
+   "en": "【Shido】{r}and an oni did it besides,{r}then I will never forgive the oni.{w}{c}",
+   "tl": "and an oni did it besides, / then I will never forgive the oni."
   },
   {
    "id": "SC_S/114/22/17",
@@ -2429,8 +2429,8 @@
   {
    "id": "SC_S/114/42/15",
    "jp": "【時諏佐】{r}{l}支奴{(}あのこ{)}、もしかしたら・・・。{w}{c}",
-   "en": "【Tokisuza】{r}Shido, maybe...{w}{c}",
-   "tl": "Shido, maybe..."
+   "en": "【Tokisuza】{r}That boy Shido... perhaps...{w}{c}",
+   "tl": "That boy Shido... perhaps..."
   },
   {
    "id": "SC_S/114/42/16",
@@ -2483,8 +2483,8 @@
   {
    "id": "SC_S/114/42/24",
    "jp": "【火盗改同心】{r}名を龍閃組―――、{r}この名に{l}相違{(}そうい{)}ないな？{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}The name is Ryusengumi—,{r}is there any mistake?{w}{c}",
-   "tl": "The name is Ryusengumi—, / is there any mistake?"
+   "en": "【Arson and Theft Patrol Constable】{r}Called the Ryusengumi—,{r}you do not deny it?{w}{c}",
+   "tl": "Called the Ryusengumi—, / you do not deny it?"
   },
   {
    "id": "SC_S/114/42/25",
@@ -3138,14 +3138,14 @@
   {
    "id": "SC_S/114/65/38",
    "jp": "【京梧】{r}そんなこたァ、許さねェぞッ。{w}{c}",
-   "en": "【Kyogo】{r}I won't allow that.{w}{c}",
-   "tl": "I won't allow that."
+   "en": "【Kyogo】{r}I ain't standin' for that.{w}{c}",
+   "tl": "I ain't standin' for that."
   },
   {
    "id": "SC_S/114/65/39",
    "jp": "【京梧】{r}俺は、絶対に{r}そんなこたァ、許さねェッ！！{w}{c}",
-   "en": "【Kyogo】{r}I'll never{r}allow that!!{w}{c}",
-   "tl": "I'll never / allow that!!"
+   "en": "【Kyogo】{r}I'll never{r}stand for that!!{w}{c}",
+   "tl": "I'll never / stand for that!!"
   },
   {
    "id": "SC_S/114/65/40",
@@ -3187,8 +3187,8 @@
   {
    "id": "SC_S/114/65/46",
    "jp": "{sbi0}{bk2}{xa30668}【威圧的な男の声】{r}なるほど・・・同心の中にまで、{r}感化されておる者がいるとはな。{w}{c}",
-   "en": "{sbi0}{bk2}{xa30668}【Imposing Man's Voice】{r}I see... so even among the{r}constables{w}{c}【Imposing Man's Voice】{r}there are some she has swayed.{w}{c}",
-   "tl": "I see... so even among the constables / there are some she has swayed."
+   "en": "{sbi0}{bk2}{xa30668}【Imposing Man's Voice】{r}I see... so even among the{r}constables some have been swayed.{w}{c}",
+   "tl": "I see... so even among the constables / some have been swayed."
   },
   {
    "id": "SC_S/114/65/47",
@@ -3445,8 +3445,8 @@
   {
    "id": "SC_S/114/65/89",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6232}【御厨】{r}まッ、松平様！！{w}{c}",
-   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6232}【Mikuriya】{r}L-Matsudaira-sama!!{w}{c}",
-   "tl": "L-Matsudaira-sama!!"
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6232}【Mikuriya】{r}M-Matsudaira-sama!!{w}{c}",
+   "tl": "M-Matsudaira-sama!!"
   },
   {
    "id": "SC_S/114/65/90",
@@ -3846,8 +3846,8 @@
   {
    "id": "SC_S/114/66/56",
    "jp": "【榊】{r}さァ、行くわよッ！！{r}目指すは、龍泉寺ッ！！{w}{c}",
-   "en": "【Sakaki】{r}Now, let's go!!{r}Our goal is Ryusenji Temple!!{w}{c}",
-   "tl": "Now, let's go!! / Our goal is Ryusenji Temple!!"
+   "en": "【Sakaki】{r}Come along now, let's be off!!{r}Onward to Ryusenji Temple!!{w}{c}",
+   "tl": "Come along now, let's be off!! / Onward to Ryusenji Temple!!"
   },
   {
    "id": "SC_S/114/66/57",

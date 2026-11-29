@@ -1077,14 +1077,14 @@
   {
    "id": "SC_S/333/36/20",
    "jp": "【雄慶】{r}自らの脚で何かを{r}変えに行かねばならぬ・・・と、{w}{c}",
-   "en": "【Yukei】{r}I must go on my own two feet and{r}change something... So{w}{c}",
-   "tl": "I must go on my own two feet and change something... So"
+   "en": "【Yukei】{r}\"I must go forth on my own two feet{r}and change something...\"{w}{c}",
+   "tl": "\"I must go forth on my own two feet / and change something...\""
   },
   {
    "id": "SC_S/333/36/21",
    "jp": "【雄慶】{r}俺の心の中で、{r}もうひとりの俺が叫ぶのだ。{w}{c}",
-   "en": "【Yukei】{r}another me cries out within my{r}heart.{w}{c}",
-   "tl": "another me cries out within my heart."
+   "en": "【Yukei】{r}...so cries another me{r}within my heart.{w}{c}",
+   "tl": "...so cries another me / within my heart."
   },
   {
    "id": "SC_S/333/36/22",
@@ -2473,8 +2473,8 @@
   {
    "id": "SC_S/333/75/9",
    "jp": "{w30}{mi2}{mu48}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}{xa30098}【紅影】{r}義賊大宇宙党・紅影―――、{r}見参ッ！！{w}{c}",
-   "en": "{w30}{mi2}{mu48}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}{xa30098}【Akakage】{r}Akakage of the noble thieves, the{r}Great Cosmos Squad—at your service!!{w}{c}",
-   "tl": "Akakage of the noble thieves, the Great Cosmos Squad—at your service!!"
+   "en": "{w30}{mi2}{mu48}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}{xa30098}【Akakage】{r}Akakage of the Great Cosmos Squad,{r}the noble thieves—has arrived!!{w}{c}",
+   "tl": "Akakage of the Great Cosmos Squad, the noble thieves—has arrived!!"
   },
   {
    "id": "SC_S/333/75/10",
@@ -2743,8 +2743,8 @@
   {
    "id": "SC_S/333/87/0",
    "jp": "【紅影】{r}なんでェ、そっけねェ。{w}{c}",
-   "en": "【Akakage】{r}What's that, so cold.{w}{c}",
-   "tl": "What's that, so cold."
+   "en": "【Akakage】{r}Tch, ain't you the cold one.{w}{c}",
+   "tl": "Tch, ain't you the cold one."
   },
   {
    "id": "SC_S/333/87/1",
@@ -3607,8 +3607,8 @@
   {
    "id": "SC_S/333/106/6",
    "jp": "【十郎太】{r}どうすれば変える事が{r}できるのか・・・。{w}{c}",
-   "en": "【Jurota】{r}that's second to none in the{r}West...?{w}{c}",
-   "tl": "that's second to none in the West...?"
+   "en": "【Jurota】{r}that's every bit the West's{r}equal...?{w}{c}",
+   "tl": "that's every bit the West's equal...?"
   },
   {
    "id": "SC_S/333/106/7",
@@ -4004,8 +4004,8 @@
   {
    "id": "SC_S/333/117/7",
    "jp": "【黒影】{r}《だっしゅ》だァ―――ッ！！{w}{c}",
-   "en": "【Kurokage】{r}it's a \"dash\"—!!{w}{c}",
-   "tl": "it's a \"dash\"—!!"
+   "en": "【Kurokage】{r}we \"daaash\"—!!{w}{c}",
+   "tl": "we \"daaash\"—!!"
   },
   {
    "id": "SC_S/333/117/8",
@@ -4825,8 +4825,8 @@
   {
    "id": "SC_S/333/144/8",
    "jp": "【梅月】{r}俳諧をやめるつもりはないし、{r}必ず―――戻ってくる。{w}{c}",
-   "en": "【Baigetsu】{r}I don't mean to give up haikai, and{r}I will—surely—come back.{w}{c}",
-   "tl": "I don't mean to give up haikai, and I will—surely—come back."
+   "en": "【Baigetsu】{r}I don't mean to give up haiku, and I{r}will—surely—come back.{w}{c}",
+   "tl": "I don't mean to give up haiku, and I will—surely—come back."
   },
   {
    "id": "SC_S/333/144/9",
@@ -5452,14 +5452,14 @@
   {
    "id": "SC_S/333/161/2",
    "jp": "【支奴】{r}日本―――いやッ、{r}世界の科学の最先端ってやつを{w}{c}",
-   "en": "【Shido】{r}I'll show you plenty of the cutting{r}edge of science in Japan—no!{w}{c}",
-   "tl": "I'll show you plenty of the cutting edge of science in Japan—no!"
+   "en": "【Shido】{r}The cutting edge of science in{r}Japan—no, in the whole world—{w}{c}",
+   "tl": "The cutting edge of science in Japan—no, in the whole world—"
   },
   {
    "id": "SC_S/333/161/3",
    "jp": "【支奴】{r}たんと見せて{r}さし上げましょう！！{w}{c}",
-   "en": "【Shido】{r}of the world!!{w}{c}",
-   "tl": "of the world!!"
+   "en": "【Shido】{r}I'll show you plenty of it!!{w}{c}",
+   "tl": "I'll show you plenty of it!!"
   },
   {
    "id": "SC_S/333/161/4",
@@ -5487,14 +5487,14 @@
   {
    "id": "SC_S/333/162/3",
    "jp": "【支奴】{r}日本―――いやッ、{r}世界の科学の最先端ってやつを{w}{c}",
-   "en": "【Shido】{r}I'll show you plenty of the cutting{r}edge of science in Japan—no!{w}{c}",
-   "tl": "I'll show you plenty of the cutting edge of science in Japan—no!"
+   "en": "【Shido】{r}The cutting edge of science in{r}Japan—no, in the whole world—{w}{c}",
+   "tl": "The cutting edge of science in Japan—no, in the whole world—"
   },
   {
    "id": "SC_S/333/162/4",
    "jp": "【支奴】{r}たんと見せて{r}さし上げましょう！！{w}{c}",
-   "en": "【Shido】{r}of the world!!{w}{c}",
-   "tl": "of the world!!"
+   "en": "【Shido】{r}I'll show you plenty of it!!{w}{c}",
+   "tl": "I'll show you plenty of it!!"
   },
   {
    "id": "SC_S/333/162/5",
@@ -5703,8 +5703,8 @@
   {
    "id": "SC_S/333/168/8",
    "jp": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01301}【支奴】{r}（くくく―――{r}　ついに手に入れましたよ、{w}{c}",
-   "en": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}(Heh heh heh— At last I've got it,{r}my fellow,{w}{c}",
-   "tl": "(Heh heh heh— At last I've got it, my fellow,"
+   "en": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}(Heh heh heh— At last it's mine,{w}{c}",
+   "tl": "(Heh heh heh— At last it's mine,"
   },
   {
    "id": "SC_S/333/168/9",
@@ -6865,8 +6865,8 @@
   {
    "id": "SC_S/333/189/8",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【劉】{r}{l}がんばれよ{(}ディング　アー{)}、{pr16}ッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【Ryu】{r}Ding a, {pr16}!!{w}{c}",
-   "tl": "Ding a, {pr16}!!"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30247}【Ryu】{r}Ding a—hang in there, {pr16}!!{w}{c}",
+   "tl": "Ding a—hang in there, {pr16}!!"
   },
   {
    "id": "SC_S/333/189/9",
@@ -8679,8 +8679,8 @@
   {
    "id": "SC_S/333/231/16",
    "jp": "【九桐】{r}俺はこの名を持って、{r}その護り役となるだろう。{w}{c}",
-   "en": "【Kudo】{r}I'll take this name and become its{r}guardian.{w}{c}",
-   "tl": "I'll take this name and become its guardian."
+   "en": "【Kudo】{r}Bearing this name,{r}I'll become its guardian.{w}{c}",
+   "tl": "Bearing this name, / I'll become its guardian."
   },
   {
    "id": "SC_S/333/231/17",
@@ -9252,14 +9252,14 @@
   {
    "id": "SC_S/333/247/3",
    "jp": "【風祭】{r}みんなが{l}腑抜{(}ふ　ぬ{)}けちまったように見えて{r}仕方がねェんだよッ、{w}{c}",
-   "en": "【Kazamatsuri】{r}I can't help seein' everybody as{r}gone soft,{w}{c}",
-   "tl": "I can't help seein' everybody as gone soft,"
+   "en": "【Kazamatsuri】{r}I can't help it, everybody just{r}looks gone soft{w}{c}",
+   "tl": "I can't help it, everybody just looks gone soft"
   },
   {
    "id": "SC_S/333/247/4",
    "jp": "【風祭】{r}俺にはッ・・・！！{w}{c}",
-   "en": "【Kazamatsuri】{r}me...!!{w}{c}",
-   "tl": "me...!!"
+   "en": "【Kazamatsuri】{r}to me...!!{w}{c}",
+   "tl": "to me...!!"
   },
   {
    "id": "SC_S/333/247/5",
@@ -9322,14 +9322,14 @@
   {
    "id": "SC_S/333/249/4",
    "jp": "【風祭】{r}みんなが{l}腑抜{(}ふ　ぬ{)}けちまったように見えて{r}仕方ねェ時があるんだよッ―――{w}{c}",
-   "en": "【Kazamatsuri】{r}sometimes I can't help seein'{r}everybody as gone soft—{w}{c}",
-   "tl": "sometimes I can't help seein' everybody as gone soft—"
+   "en": "【Kazamatsuri】{r}there's times everybody just looks{r}gone soft—{w}{c}",
+   "tl": "there's times everybody just looks gone soft—"
   },
   {
    "id": "SC_S/333/249/5",
    "jp": "【風祭】{r}俺にはッ・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}me...{w}{c}",
-   "tl": "me..."
+   "en": "【Kazamatsuri】{r}to me...{w}{c}",
+   "tl": "to me..."
   },
   {
    "id": "SC_S/333/249/6",
@@ -9369,8 +9369,8 @@
   {
    "id": "SC_S/333/250/5",
    "jp": "【風祭】{r}俺にはッ・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}me...{w}{c}",
-   "tl": "me..."
+   "en": "【Kazamatsuri】{r}to me...{w}{c}",
+   "tl": "to me..."
   },
   {
    "id": "SC_S/333/250/6",
@@ -9404,8 +9404,8 @@
   {
    "id": "SC_S/333/251/4",
    "jp": "【風祭】{r}俺にはッ・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}me...{w}{c}",
-   "tl": "me..."
+   "en": "【Kazamatsuri】{r}to me...{w}{c}",
+   "tl": "to me..."
   },
   {
    "id": "SC_S/333/251/5",
@@ -10804,8 +10804,8 @@
   {
    "id": "SC_S/333/294/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}それは{pr22}も{r}知っているだろう。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}{pr22} knows that much, I am{r}sure.{w}{c}",
-   "tl": "{pr22} knows that much, I am sure."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}You know that much, {pr22}, I{r}am sure.{w}{c}",
+   "tl": "You know that much, {pr22}, I am sure."
   },
   {
    "id": "SC_S/333/294/10",
@@ -12509,8 +12509,8 @@
   {
    "id": "SC_S/333/343/4",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}泉岳寺{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}{pr24}、お前は{r}ここを知っているか？{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}Sengakuji Temple{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}{pr24}, do you know this{r}place?{w}{c}",
-   "tl_cap": "Sengakuji Temple",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{w12}{ef01x+000y+000w+000h+000s3bo3}{w60}{ef01x+0y+0w+0is}{w30}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi3}{bg4284}{fi}Sengakuji{focw60}{sbo3}{bk3}{mi0}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}{pr24}, do you know this{r}place?{w}{c}",
+   "tl_cap": "Sengakuji",
    "tl": "{pr24}, do you know this place?"
   },
   {
@@ -16485,8 +16485,8 @@
   {
    "id": "SC_S/333/464/11",
    "jp": "【クリス】{r}君と離れるのは寂しいけれどね。{w}{c}",
-   "en": "【Chris】{r}I'll miss being apart from you.{w}{c}",
-   "tl": "I'll miss being apart from you."
+   "en": "【Chris】{r}it'll be lonely, being apart from{r}you.{w}{c}",
+   "tl": "it'll be lonely, being apart from you."
   },
   {
    "id": "SC_S/333/464/12",
@@ -17428,20 +17428,20 @@
   {
    "id": "SC_S/333/488/15",
    "jp": "【嵐王】{r}儂は―――、{r}あちきは・・・。{w}{c}",
-   "en": "【Ran'o】{r}I—yours truly, I...{w}{c}",
-   "tl": "I—yours truly, I..."
+   "en": "【Ran'o】{r}This old man—no, I...{w}{c}",
+   "tl": "This old man—no, I..."
   },
   {
    "id": "SC_S/333/488/16",
    "jp": "【嵐王】{r}あんたの事を{r}語ろうと思っています。{w}{c}",
-   "en": "【Ran'o】{r}mean to tell them about you, my{r}fellow.{w}{c}",
-   "tl": "mean to tell them about you, my fellow."
+   "en": "【Ran'o】{r}mean to tell them all about you, my{r}fellow.{w}{c}",
+   "tl": "mean to tell them all about you, my fellow."
   },
   {
    "id": "SC_S/333/488/17",
    "jp": "【嵐王】{r}あんたの成した、{r}たくさんのことを―――ね。{w}{c}",
-   "en": "【Ran'o】{r}About the many things you{r}accomplished—I do.{w}{c}",
-   "tl": "About the many things you accomplished—I do."
+   "en": "【Ran'o】{r}About all the things you've done—you{r}know.{w}{c}",
+   "tl": "About all the things you've done—you know."
   },
   {
    "id": "SC_S/333/488/18",

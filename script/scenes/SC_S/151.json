@@ -227,8 +227,8 @@
   {
    "id": "SC_S/151/3/4",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}新入りのくせにいつまで{r}寝てる気なんだよッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}You're the new guy, so how long{r}are you gonna lie there sleeping!?{w}{c}",
-   "tl": "You're the new guy, so how long / are you gonna lie there sleeping!?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}How long's a new guy like you{r}gonna lie there sleepin'!?{w}{c}",
+   "tl": "How long's a new guy like you / gonna lie there sleepin'!?"
   },
   {
    "id": "SC_S/151/3/5",
@@ -549,8 +549,8 @@
   {
    "id": "SC_S/151/23/0",
    "jp": "【桔梗】{r}{l}情{(}つれ{)}ないねえ・・・。{w}{c}",
-   "en": "【Kikyo】{r}How pathetic...{w}{c}",
-   "tl": "How pathetic..."
+   "en": "【Kikyo】{r}How cold of you...{w}{c}",
+   "tl": "How cold of you..."
   },
   {
    "id": "SC_S/151/23/1",
@@ -2267,8 +2267,8 @@
   {
    "id": "SC_S/151/90/3",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}澳継ッ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Okitsugu.{w}{c}",
-   "tl": "Okitsugu."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Okitsugu!{w}{c}",
+   "tl": "Okitsugu!"
   },
   {
    "id": "SC_S/151/90/4",
@@ -3095,8 +3095,8 @@
   {
    "id": "SC_S/151/134/0",
    "jp": "【嵐王】{r}{pm}　{pn}か。{r}儂の名は、嵐王。{w}{c}",
-   "en": "【Ran'o】{r}{pm} {pn}, is it.{r}My name is Ran'o.{w}{c}",
-   "tl": "{pm} {pn}, is it. / My name is Ran'o."
+   "en": "【Ran'o】{r}{pn} {pm}, is it.{r}My name is Ran'o.{w}{c}",
+   "tl": "{pn} {pm}, is it. / My name is Ran'o."
   },
   {
    "id": "SC_S/151/134/1",
@@ -3112,8 +3112,8 @@
   {
    "id": "SC_S/151/135/1",
    "jp": "【嵐王】{r}安心せい、{pm}　{pn}。{w}{c}",
-   "en": "【Ran'o】{r}Rest easy, {pm} {pn}.{w}{c}",
-   "tl": "Rest easy, {pm} {pn}."
+   "en": "【Ran'o】{r}Rest easy, {pn} {pm}.{w}{c}",
+   "tl": "Rest easy, {pn} {pm}."
   },
   {
    "id": "SC_S/151/135/2",
@@ -3651,8 +3651,8 @@
   {
    "id": "SC_S/151/167/4",
    "jp": "【御神槌】{r}貴方が、村人が話していた{r}{pm}　{pn}さんですね。{w}{c}",
-   "en": "【Mikazuchi】{r}You must be the {pm} {pn}-san{r}the villagers spoke of.{w}{c}",
-   "tl": "You must be the {pm} {pn}-san / the villagers spoke of."
+   "en": "【Mikazuchi】{r}You must be {pn} {pm}-san,{r}of whom the villagers spoke.{w}{c}",
+   "tl": "You must be {pn} {pm}-san, / of whom the villagers spoke."
   },
   {
    "id": "SC_S/151/167/5",
@@ -4837,14 +4837,14 @@
   {
    "id": "SC_S/151/230/1",
    "jp": "【桔梗】{r}この村の工房には、九角家に仕える{r}第一の忠臣にして{w}{c}",
-   "en": "【Kikyo】{r}At this village's workshop, there's{r}the{w}{c}【Kikyo】{r}foremost loyal retainer of the{r}Kozunu house{w}{c}",
-   "tl": "At this village's workshop, there's the / foremost loyal retainer of the Kozunu house"
+   "en": "【Kikyo】{r}This village's workshop is home to{r}the{w}{c}【Kikyo】{r}Kozunu house's foremost loyal{r}retainer,{w}{c}",
+   "tl": "This village's workshop is home to the / Kozunu house's foremost loyal retainer,"
   },
   {
    "id": "SC_S/151/230/2",
    "jp": "【桔梗】{r}とびきり腕利きの職人がいるんだ。{w}{c}",
-   "en": "【Kikyo】{r}and a craftsman of rare skill.{w}{c}",
-   "tl": "and a craftsman of rare skill."
+   "en": "【Kikyo】{r}who's also a craftsman of rare{r}skill.{w}{c}",
+   "tl": "who's also a craftsman of rare skill."
   },
   {
    "id": "SC_S/151/230/3",
@@ -5972,8 +5972,8 @@
   {
    "id": "SC_S/151/285/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【桔梗】{r}おや、坊やかい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Oh, the little boy.{w}{c}",
-   "tl": "Oh, the little boy."
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Well, if it isn't the little boy.{w}{c}",
+   "tl": "Well, if it isn't the little boy."
   },
   {
    "id": "SC_S/151/285/4",
@@ -6596,8 +6596,8 @@
   {
    "id": "SC_S/151/317/15",
    "jp": "【桔梗】{r}とびきり腕利きの職人がいるんだ。{w}{c}",
-   "en": "【Kikyo】{r}and a craftsman of rare skill.{w}{c}",
-   "tl": "and a craftsman of rare skill."
+   "en": "【Kikyo】{r}who's also a craftsman of rare{r}skill.{w}{c}",
+   "tl": "who's also a craftsman of rare skill."
   },
   {
    "id": "SC_S/151/317/16",
@@ -6655,8 +6655,8 @@
   {
    "id": "SC_S/151/318/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}ほう、お主が{pm}　{pn}か。{r}おっと、儂は嵐王と申す。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Oh, so you are {pm} {pn}.{r}Ah, I am called Ran'o.{w}{c}",
-   "tl": "Oh, so you are {pm} {pn}. / Ah, I am called Ran'o."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Oh, so you are {pn} {pm}.{r}Ah, I am called Ran'o.{w}{c}",
+   "tl": "Oh, so you are {pn} {pm}. / Ah, I am called Ran'o."
   },
   {
    "id": "SC_S/151/318/1",
@@ -6678,8 +6678,8 @@
   {
    "id": "SC_S/151/319/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}安心せい、{pm}　{pn}。{r}若が認めたお主の事、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Rest easy, {pm} {pn}.{r}You have the young lord's approval;{w}{c}",
-   "tl": "Rest easy, {pm} {pn}. / You have the young lord's approval;"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Rest easy, {pn} {pm}.{r}You have the young lord's approval;{w}{c}",
+   "tl": "Rest easy, {pn} {pm}. / You have the young lord's approval;"
   },
   {
    "id": "SC_S/151/319/2",
@@ -7115,8 +7115,8 @@
   {
    "id": "SC_S/151/350/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【桔梗】{r}おや、坊やかい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Oh, the little boy.{w}{c}",
-   "tl": "Oh, the little boy."
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Well, if it isn't the little boy.{w}{c}",
+   "tl": "Well, if it isn't the little boy."
   },
   {
    "id": "SC_S/151/350/5",
@@ -7139,14 +7139,14 @@
   {
    "id": "SC_S/151/350/8",
    "jp": "【風祭】{r}{l}鰻{(}うなぎ{)}に梅干、{l}天麩羅{(}てんぷら{)}に{l}西瓜{(}すいか{)}、{r}この俺に説教ってとこだッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Eel and pickled plum, tempura and{r}watermelon, and me and a sermon!{w}{c}",
-   "tl": "Eel and pickled plum, tempura and watermelon, / and me and a sermon!"
+   "en": "【Kazamatsuri】{r}Eel and pickled plum, tempura and{r}watermelon—me and sermons don't mix!{w}{c}",
+   "tl": "Eel and pickled plum, tempura and / watermelon—me and sermons don't mix!"
   },
   {
    "id": "SC_S/151/350/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【桔梗】{r}ふふふ、そいつは{r}腹を壊す食べ合わせだよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Hee hee, those are foods{r}that upset your stomach together.{w}{c}",
-   "tl": "Hee hee, those are foods / that upset your stomach together."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Hee hee, mix those and{r}you'll end up with a bellyache.{w}{c}",
+   "tl": "Hee hee, mix those and / you'll end up with a bellyache."
   },
   {
    "id": "SC_S/151/350/10",
@@ -7259,8 +7259,8 @@
   {
    "id": "SC_S/151/351/14",
    "jp": "【風祭】{r}こんな奴と行くくらいなら、{r}俺は断然一人を選ぶぜッ！！{w}{c}",
-   "en": "【Kazamatsuri】{r}If it's him or nothin',{r}I'm goin' alone, no question!!{w}{c}",
-   "tl": "If it's him or nothin', / I'm goin' alone, no question!!"
+   "en": "【Kazamatsuri】{r}Sooner than go with a guy like this,{r}I'd go it alone, no question!!{w}{c}",
+   "tl": "Sooner than go with a guy like this, / I'd go it alone, no question!!"
   },
   {
    "id": "SC_S/151/351/15",
@@ -7591,8 +7591,8 @@
   {
    "id": "SC_S/151/361/22",
    "jp": "【香具師の男・参】{r}まァったく、違いねェでさァ、{r}{l}小{(}・{)}{l}せ{(}・{)}{l}ェ{(}・{)}{l}旦{(}・{)}{l}那{(}・{)}。{w}{c}",
-   "en": "【Peddler 3】{r}Ain't that the truth,{r}little mister.{w}{c}",
-   "tl": "Ain't that the truth, / little mister."
+   "en": "【Peddler 3】{r}Ain't that the truth,{r}teeny-tiny mister.{w}{c}",
+   "tl": "Ain't that the truth, / teeny-tiny mister."
   },
   {
    "id": "SC_S/151/361/23",
@@ -8342,8 +8342,8 @@
   {
    "id": "SC_S/151/385/1",
    "jp": "【神主】{r}先日も、薄汚いくせに名前だけは大層な{r}{l}浪人{(}し　し{)}どもが、参りに来ましたっけ。{w}{c}",
-   "en": "【Shrine Priest】{r}Just the other day, some ronin,{r}filthy{w}{c}【Shrine Priest】{r}but with grand names, came to pray.{w}{c}",
-   "tl": "Just the other day, some ronin, filthy / but with grand names, came to pray."
+   "en": "【Shrine Priest】{r}The other day, grubby ronin styling{r}themselves \"patriots\" came to pray.{w}{c}",
+   "tl": "The other day, grubby ronin styling / themselves \"patriots\" came to pray."
   },
   {
    "id": "SC_S/151/385/2",
@@ -8354,8 +8354,8 @@
   {
    "id": "SC_S/151/385/3",
    "jp": "【神主】{r}おゥおゥ、そうですじゃ。{w}{c}",
-   "en": "【Shrine Priest】{r}Oh, yes, yes, that's right.{w}{c}",
-   "tl": "Oh, yes, yes, that's right."
+   "en": "【Shrine Priest】{r}Oho, quite so, quite so.{w}{c}",
+   "tl": "Oho, quite so, quite so."
   },
   {
    "id": "SC_S/151/385/4",
@@ -8745,8 +8745,8 @@
   {
    "id": "SC_S/151/396/3",
    "jp": "【切れ長の目の女】{r}煙のように姿消す、{r}問答無用の神隠し！！{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Vanishing like smoke, a spiriting{r}away, no questions asked!!{w}{c}",
-   "tl": "Vanishing like smoke, / a spiriting away, no questions asked!!"
+   "en": "【Almond-Eyed Woman】{r}Vanishing like smoke,{r}spirited away with no escape!!{w}{c}",
+   "tl": "Vanishing like smoke, / spirited away with no escape!!"
   },
   {
    "id": "SC_S/151/396/4",
@@ -9704,8 +9704,8 @@
   {
    "id": "SC_S/151/427/0",
    "jp": "【風祭】{r}情けねェ奴だぜ。{r}腰ならひとりで抜かしてなッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}What a wimp.{r}Go fall on your butt by yourself.{w}{c}",
-   "tl": "What a wimp. / Go fall on your butt by yourself."
+   "en": "【Kazamatsuri】{r}What a wimp.{r}Go be scared stiff on your own.{w}{c}",
+   "tl": "What a wimp. / Go be scared stiff on your own."
   },
   {
    "id": "SC_S/151/427/1",

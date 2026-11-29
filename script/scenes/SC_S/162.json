@@ -114,8 +114,8 @@
   {
    "id": "SC_S/162/2/16",
    "jp": "【桔梗】{r}坊やッ、{pr18}ッ、{r}あいつらを捕まえるよッ！！{w}{c}",
-   "en": "【Kikyo】{r}Little boy! {pr18}! Let's{r}catch those two!!{w}{c}",
-   "tl": "Little boy! {pr18}! Let's catch those two!!"
+   "en": "【Kikyo】{r}Little boy! {pr18}! Let's{r}catch those guys!!{w}{c}",
+   "tl": "Little boy! {pr18}! Let's catch those guys!!"
   },
   {
    "id": "SC_S/162/2/17",
@@ -125,8 +125,8 @@
   {
    "id": "SC_S/162/3/0",
    "jp": "{fz}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4451}{w30}{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}信じられないよ、{r}アイツらホントに、{w}{c}",
-   "en": "{fz}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4451}{w30}{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}I can't believe it. Those two{r}really...{w}{c}",
-   "tl": "I can't believe it. Those two really..."
+   "en": "{fz}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4451}{w30}{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}I can't believe it. Those guys{r}really...{w}{c}",
+   "tl": "I can't believe it. Those guys really..."
   },
   {
    "id": "SC_S/162/3/1",
@@ -2175,8 +2175,8 @@
   {
    "id": "SC_S/162/62/12",
    "jp": "【御神槌】{r}姑息な―――人の恨みの{r}こもった血の匂いが。{w}{c}",
-   "en": "【Mikazuchi】{r}but the smell of cowardly{r}blood—soaked in men's grudges.{w}{c}",
-   "tl": "but the smell of cowardly blood—soaked in men's grudges."
+   "en": "【Mikazuchi】{r}but blood spilled by foul{r}play—steeped in men's grudges.{w}{c}",
+   "tl": "but blood spilled by foul play—steeped in men's grudges."
   },
   {
    "id": "SC_S/162/62/13",
@@ -2584,8 +2584,8 @@
   {
    "id": "SC_S/162/74/9",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}過去、人によって{l}殺{(}あや{)}められた{r}《{l}大蛇{(}おろち{)}》の念でございます。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}The lingering thoughts of a{r}\"Serpent\" slain by man long ago.{w}{c}",
-   "tl": "The lingering thoughts of a \"Serpent\" slain by man long ago."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}The lingering grudge of a giant{r}serpent slain by man long ago.{w}{c}",
+   "tl": "The lingering grudge of a giant serpent slain by man long ago."
   },
   {
    "id": "SC_S/162/74/10",
@@ -4100,8 +4100,8 @@
   {
    "id": "SC_S/162/116/1",
    "jp": "【浪人風の男・壱】{r}最近、こっちに回してくれる{r}{l}患{(}・{)}{l}者{(}・{)}の数が少なくないか？{w}{c}",
-   "en": "【Ronin-Like Man 1】{r}Ain't the number of patients you've{r}been sendin' our way been kinda low{w}{c}【Ronin-Like Man 1】{r}lately?{w}{c}",
-   "tl": "Ain't the number of patients you've been sendin' our way been kinda low lately?"
+   "en": "【Ronin-Like Man 1】{r}Ain't you been sendin' fewer{r}\"patients\" our way lately?{w}{c}",
+   "tl": "Ain't you been sendin' fewer \"patients\" our way lately?"
   },
   {
    "id": "SC_S/162/116/2",
@@ -5439,8 +5439,8 @@
   {
    "id": "SC_S/162/147/40",
    "jp": "【九角】{r}お前は下忍を率い、幕府の子役人、{r}井上重久なるものを完全に滅せよ。{w}{c}",
-   "en": "【Kozunu】{r}Lead the lower ninja, and utterly{r}destroy the shogunate's petty{w}{c}【Kozunu】{r}official, Shigehisa Inoue.{w}{c}",
-   "tl": "Lead the lower ninja, and utterly destroy the shogunate's petty official, Shigehisa Inoue."
+   "en": "【Kozunu】{r}Lead the lesser ninja, and utterly{r}destroy the shogunate's petty{w}{c}【Kozunu】{r}official, Shigehisa Inoue.{w}{c}",
+   "tl": "Lead the lesser ninja, and utterly destroy the shogunate's petty official, Shigehisa Inoue."
   },
   {
    "id": "SC_S/162/147/41",
@@ -6862,8 +6862,8 @@
   {
    "id": "SC_S/162/192/1",
    "jp": "【風祭】{r}どうせまた{r}例の{l}長い奴{(}おいのり{)}をやってんだろ？{w}{c}",
-   "en": "【Kazamatsuri】{r}He's prob'ly doin' that long thing{r}of his again, right?{w}{c}",
-   "tl": "He's prob'ly doin' that long thing of his again, right?"
+   "en": "【Kazamatsuri】{r}He's prob'ly doin' that long prayin'{r}thing of his again, right?{w}{c}",
+   "tl": "He's prob'ly doin' that long prayin' thing of his again, right?"
   },
   {
    "id": "SC_S/162/192/2",
@@ -7660,8 +7660,8 @@
   {
    "id": "SC_S/162/205/0",
    "jp": "{mo3}{sbr0}{se001}{sbr1}{se089}{sbr3}{se021}【侍・参】{r}先生ッ、{r}こいつらを頼みます、先生―――。{w}{c}",
-   "en": "{mo3}{sbr0}{se001}{sbr1}{se089}{sbr3}{se021}【Samurai 3】{r}Sensei! Please take care of these{r}people, Sensei—{w}{c}",
-   "tl": "Sensei! Please take care of these people, Sensei—"
+   "en": "{mo3}{sbr0}{se001}{sbr1}{se089}{sbr3}{se021}【Samurai 3】{r}Sensei! Deal with these guys for us,{r}Sensei—{w}{c}",
+   "tl": "Sensei! Deal with these guys for us, Sensei—"
   },
   {
    "id": "SC_S/162/205/1",
@@ -7864,14 +7864,14 @@
   {
    "id": "SC_S/162/205/34",
    "jp": "【百鬼】{r}不快極まりないこの毎日に、{r}一筋の癒しを。{w}{c}",
-   "en": "【Nakiri】{r}A ray of comfort for these utterly{r}unpleasant days.{w}{c}",
-   "tl": "A ray of comfort for these utterly unpleasant days."
+   "en": "【Nakiri】{r}A ray of healing for your miserable{r}day-to-day grind.{w}{c}",
+   "tl": "A ray of healing for your miserable day-to-day grind."
   },
   {
    "id": "SC_S/162/205/35",
    "jp": "【百鬼】{r}あなたの心は{l}癒{(}いや{)}されてますか？{w}{c}",
-   "en": "【Nakiri】{r}Is your heart being comforted?{w}{c}",
-   "tl": "Is your heart being comforted?"
+   "en": "【Nakiri】{r}Is your heart feeling soothed today?{w}{c}",
+   "tl": "Is your heart feeling soothed today?"
   },
   {
    "id": "SC_S/162/205/36",
@@ -7912,8 +7912,8 @@
   {
    "id": "SC_S/162/205/42",
    "jp": "【桔梗】{r}この氣は―――。{w}{c}",
-   "en": "【Kikyo】{r}This aura is—{w}{c}",
-   "tl": "This aura is—"
+   "en": "【Kikyo】{r}This ki is—{w}{c}",
+   "tl": "This ki is—"
   },
   {
    "id": "SC_S/162/205/43",
