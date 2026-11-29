@@ -84,8 +84,11 @@ Each family has its own glyph subset (`DAT/FONT/ALL_ITEM.FPK`, `DATY/FONT/*.FPK`
 rounded to 2), records from 0x1D4: SJIS name, NUL, u8 character id, padding (`京梧\0\x01\0`). Never drawn: OV_ADV
 0x800F9F70.. scans the page text up to `】` (81 7A), then 0x800FA020.. strcmps (0x800D0970) the cut name against
 each record (count 0x80031ED0, nth 0x80031FBC) and stores the id byte after the match at +0x185E (speaker id). 83
-names = speaker tags (some only in tags of one bank). **Phase 7:** rebuild the table (lengths + records) with each
-JP tag's English, so `【Kyogo】` still finds id 1; a tag missing from the table loses its speaker id.
+names = speaker tags (some only in tags of one bank). Entry layout: u16 0x54 (kept), u16 n, n u32 record lengths,
+records 4-aligned. **Done (session ax):** `insert.speakers()` rewrites each record with its tag's English, encoded
+as the page encodes it (digraphs); it asserts one English form per JP tag and one id per English tag. Verified:
+`tools/lua/watch_speaker.lua` logs the id (`*(0x80103B04)+0x185E`); s12 gives the same id sequence (0 1 0 1) on the
+original and the build.
 
 ## MSCD bytecode (battle maps, tutorials, title cards; guess from reading, `docs/re/formats.md`)
 

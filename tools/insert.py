@@ -164,6 +164,33 @@ class Encoder:
         return bytes(out)
 
 
+TAG = re.compile(r"【([^】]*)】")
+
+
+def speakers(entry, tag_en, enc):
+    """ADVSYS.MFP entry 0 (speaker table, D15, docs/re/text.md §Speaker table) with each JP tag's English form, so
+    OV_ADV's strcmp of the page's 【name】 still finds the speaker id. Layout: u16 ?, u16 n, n u32 record lengths,
+    records (name NUL id, even length) each 4-aligned. A tag no English page uses keeps its Japanese bytes."""
+    n = int.from_bytes(entry[2:4], "little")
+    pos, recs, ids = 4 + 4 * n, [], {}
+    for k in range(n):
+        size = int.from_bytes(entry[4 + 4 * k:8 + 4 * k], "little")
+        pos = (pos + 3) & -4
+        name, rest = entry[pos:pos + size].split(b"\0", 1)
+        jp = TBL.decode(name, length=len(name))[0]
+        en = tag_en.get(jp, set())
+        assert len(en) <= 1, f"speaker 【{jp}】 has several English tags: {en}"
+        new = enc.run(next(iter(en)), True, set()) if en else name
+        assert ids.setdefault(new, rest[0]) == rest[0], f"speaker 【{jp}】: English tag already names id {ids[new]}"
+        rec = new + b"\0" + rest[:1]
+        recs.append(rec + b"\0" * (len(rec) % 2) if new != name else entry[pos:pos + size])
+        pos += size
+    out = bytearray(entry[:4] + b"".join(len(r).to_bytes(4, "little") for r in recs))
+    for r in recs:
+        out += b"\0" * ((-len(out)) % 4) + r
+    return bytes(out + b"\0" * ((-len(out)) % 4))
+
+
 def load_docs(pattern):
     return [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob(os.path.join(REPO, "script", pattern)))]
 
@@ -251,6 +278,17 @@ def main(argv=None):
     written = []
     # ADVSYS.MFP entries 5-7 are copies of the SC_S / SC_Y / SC_I headers: the game seeks scenes through them
     advsys = blob("DATS/ADV/ADVSYS.MFP")
+    tag_en = {}  # JP speaker tag -> English tags it got in translated pages
+    for docs in banks.values():
+        for d in docs.values():
+            for e in d["entries"]:
+                text, english = pages[e["id"]]
+                a, b = TAG.findall(e["jp"]), TAG.findall(text)
+                if english and len(a) == len(b):
+                    for j, k in zip(a, b):
+                        tag_en.setdefault(j, set()).add(k)
+    _, ents = mfp.parse(advsys)
+    advsys[:] = mfp.rebuild(bytes(advsys), {0: speakers(bytes(advsys[ents[0][1]:ents[0][1] + ents[0][2]]), tag_en, enc)})
     for bank, docs in banks.items():
         path = os.path.join(TREE, "DATS", "ADV", bank + ".MFP")
         data = open(path, "rb").read()
