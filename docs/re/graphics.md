@@ -9,6 +9,20 @@ All data files are the same on all three discs: one edit, written to every disc.
 Plan legend: **redraw** = English art (D5); **text** = drawn at runtime from a font, handled as text;
 **keep** = not translated (reason given).
 
+## Progress (session bc; pipeline `tools/gfx.py`, brief `docs/graphics-brief.md`, row lists `work/gfx/<group>.txt`)
+
+Drawn (offline checks: `gfx.encode`, `gfx.outside` 0), regenerate with `tools/gfx_<group>.py`: banners (pilot,
+`gfx.py render banners`), cards (CARD.MFP 0-229), episodes (GRP 0-65, SAVELOAD 67-68), efceat_titles, efceat_misc,
+bgpic (+ CHR 0/353, EFCEAT 552), menus (DISC, OPENING, DETAILS, HENSEI, NAME, CHNAME7, Y_BG, HOLYLAND, SIKI 4/20,
+SIM_PACK, ADVSYS 7-14), signs (KEEP 1-16, BGSCR 39/40/50-52). 489 images in the build.
+Seen in game: banners (b000 enemy turn), battle cards + save cards (`work/qa/g1/pick.png`).
+**Not done:** news (NEWS_D 0-183, NEWS 0-7, ITEM_SP 0-22: rotated newspaper pages in 240x256 tiles; stitch,
+translate, re-tile), haiku fragments (EFCEAT 337-372), EFCEAT 522-546/548-550 caption stills (unreadable at size:
+check in game), the three source-TODO rows at the end, the 第N戦 battle label (not in EFCEAT: find source).
+Agent notes to verify in game: KEEP 5 read as "Shop" (illegible), KEEP 13/14/15 readings, SIM_PACK label meanings
+(禁 BAN, 熱戦 Duel, 見切り Evade, マス Tiles), DETAILS 12 / HENSEI 7 order card 強制 drawn "MOVE", EFCEAT 547 speaker
+(read 【竜】), EFCEAT 172/176 number piece cleared, ADVSYS orbs are TIM 7-14 (survey said 6-13).
+
 ## Rows
 
 | Screen / use | File | TIM # | Content | Plan |

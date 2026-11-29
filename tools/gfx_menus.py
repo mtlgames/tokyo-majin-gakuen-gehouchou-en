@@ -1,0 +1,425 @@
+"""Group menus: redraw small menu / card / title graphics (gfx/menus.tsv). `python -X utf8 tools/gfx_menus.py`
+regenerates gfx/out/menus/*.png from the table SPECS below (one entry per image; gfx/menus.tsv is written from it).
+The drawing helpers (erase, put, tilt ...) are shared by tools/gfx_signs.py and tools/gfx_news.py."""
+import os
+import sys
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+sys.path.insert(0, HERE)
+import gfx  # noqa: E402
+
+REPO = gfx.REPO
+FONTS = gfx.FONTS
+KA, CZ, PN, PB = "KaushanScript-Regular.ttf", "Cinzel.ttf", "PTSansNarrow-Regular.ttf", "PTSansNarrow-Bold.ttf"
+WHITE, BLACK = (255, 255, 255, 255), (0, 0, 0, 255)
+
+
+def fnt(name, size, wght=None):
+    f = ImageFont.truetype(os.path.join(FONTS, name), size)
+    if wght:
+        f.set_variation_by_axes([wght])
+    return f
+
+
+def erase(img, box, how="clear", pred=None, grow=2, iters=120, fill=None):
+    """Remove old lettering in box=(x,y,w,h). how: clear (transparent), fill (flat colour), diffuse (mask = pred(region
+    float array HxWx4) grown by `grow`; surrounding colours diffused in; for lettering over artwork)."""
+    x, y, w, h = box
+    if how == "clear":
+        img.paste((0, 0, 0, 0), (x, y, x + w, y + h))
+        return img
+    if how == "fill":
+        img.paste(fill, (x, y, x + w, y + h))
+        return img
+    a = np.array(img).astype(float)
+    reg = a[y:y + h, x:x + w]
+    mask = pred(reg)
+    for _ in range(grow):
+        m = mask.copy()
+        m[1:] |= mask[:-1]
+        m[:-1] |= mask[1:]
+        m[:, 1:] |= mask[:, :-1]
+        m[:, :-1] |= mask[:, 1:]
+        mask = m
+    known, cur = ~mask, reg.copy()
+    cur[mask] = 0
+    for _ in range(iters):
+        ws, acc = np.zeros(mask.shape), np.zeros(reg.shape)
+        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            k = np.roll(known, (dy, dx), (0, 1))
+            acc += np.roll(cur, (dy, dx), (0, 1)) * k[..., None]
+            ws += k
+        f = mask & ~known & (ws > 0)
+        cur[f] = acc[f] / ws[f][:, None]
+        known |= f
+    a[y:y + h, x:x + w] = cur
+    return Image.fromarray(a.clip(0, 255).astype("uint8"))
+
+
+def bright(t):
+    return lambda r: (r[..., :3].min(axis=2) > t) & (r[..., 3] > 60)
+
+
+def label(text, font, size, fill=WHITE, stroke=0, sfill=BLACK, shadow=None, xscale=1.0, wght=None, track=0, gap=1.0):
+    """Render (possibly multi-line) text to a tight RGBA layer."""
+    f = fnt(font, size, wght)
+    lines = text.split("|")
+    pad = stroke + 2 + (max(abs(shadow[0]), abs(shadow[1])) if shadow else 0)
+    ws = []
+    for t in lines:
+        ws.append(sum(f.getlength(c) + track for c in t) if track else f.getlength(t))
+    lh = int(size * 1.15 * gap)
+    W, H = int(max(ws)) + 2 * pad + 2, lh * len(lines) + 2 * pad + 2
+    lay = Image.new("RGBA", (W, H), (0, 0, 0, 0))
+    for i, t in enumerate(lines):
+        x0 = pad + (max(ws) - ws[i]) / 2
+        y0 = pad + i * lh
+        passes = []
+        if shadow:
+            passes.append(((shadow[0], shadow[1]), shadow[2], 0))
+        passes.append(((0, 0), fill, stroke))
+        for (dx, dy), col, sw in passes:
+            d = ImageDraw.Draw(lay)
+            if track:
+                x = x0
+                for c in t:
+                    d.text((x + dx, y0 + dy), c, font=f, fill=col, stroke_width=sw, stroke_fill=sfill)
+                    x += f.getlength(c) + track
+            else:
+                d.text((x0 + dx, y0 + dy), t, font=f, fill=col, stroke_width=sw, stroke_fill=sfill)
+    bb = lay.getchannel("A").point(lambda v: 255 if v > 20 else 0).getbbox()
+    lay = lay.crop(bb)
+    if xscale != 1.0:
+        lay = lay.resize((max(1, round(lay.width * xscale)), lay.height), Image.LANCZOS)
+    return lay
+
+
+def put(img, text, box, font, size, align="c", valign="m", minx=0.7, min_size=6, **kw):
+    """Draw text into box=(x,y,w,h): the largest size <= size that fits (condensing down to minx first)."""
+    x, y, w, h = box
+    # prefer no condensing (down to size 8 / min_size), then squeeze to minx
+    for mx, lo in ((1.0, max(min_size, min(8, size))), (minx, min_size)):
+        for s in range(size, lo - 1, -1):
+            lay = label(text, font, s, **kw)
+            if lay.height <= h and lay.width * mx <= w:
+                break
+        else:
+            continue
+        break
+    else:
+        raise ValueError(f"{text!r} does not fit {box}")
+    if lay.width > w:
+        lay = lay.resize((w, lay.height), Image.LANCZOS)
+    px = x + {"l": 0, "c": (w - lay.width) // 2, "r": w - lay.width}[align]
+    py = y + {"t": 0, "m": (h - lay.height) // 2, "b": h - lay.height}[valign]
+    img.alpha_composite(lay, (px, py))
+    return s, lay.size
+
+
+def pix(img, text, x, y, col=WHITE, scale=1):
+    """Tiny 3x5 caps pixel font (for 24 px orbs)."""
+    d = ImageDraw.Draw(img)
+    for ch in text:
+        g = P35[ch]
+        for r, row in enumerate(g):
+            for c, v in enumerate(row):
+                if v == "#":
+                    d.rectangle([x + c * scale, y + r * scale, x + (c + 1) * scale - 1, y + (r + 1) * scale - 1], fill=col)
+        x += 4 * scale
+    return img
+
+
+def tilted(layer, deg):
+    return layer.rotate(deg, resample=Image.BICUBIC, expand=True)
+
+
+P35 = {
+    "A": ["###", "# #", "###", "# #", "# #"], "B": ["## ", "# #", "## ", "# #", "## "],
+    "C": ["###", "#  ", "#  ", "#  ", "###"], "D": ["## ", "# #", "# #", "# #", "## "],
+    "E": ["###", "#  ", "## ", "#  ", "###"], "F": ["###", "#  ", "## ", "#  ", "#  "],
+    "G": ["###", "#  ", "# #", "# #", "###"], "H": ["# #", "# #", "###", "# #", "# #"],
+    "I": ["###", " # ", " # ", " # ", "###"], "J": ["  #", "  #", "  #", "# #", "###"],
+    "K": ["# #", "# #", "## ", "# #", "# #"], "L": ["#  ", "#  ", "#  ", "#  ", "###"],
+    "M": ["# #", "###", "###", "# #", "# #"], "N": ["###", "# #", "# #", "# #", "# #"],
+    "O": ["###", "# #", "# #", "# #", "###"], "P": ["###", "# #", "###", "#  ", "#  "],
+    "R": ["## ", "# #", "## ", "# #", "# #"], "S": ["###", "#  ", "###", "  #", "###"],
+    "T": ["###", " # ", " # ", " # ", " # "], "U": ["# #", "# #", "# #", "# #", "###"],
+    "V": ["# #", "# #", "# #", "# #", " # "], "W": ["# #", "# #", "###", "###", "# #"],
+    "Y": ["# #", "# #", " # ", " # ", " # "], "Z": ["###", "  #", " # ", "#  ", "###"],
+    "Q": ["###", "# #", "# #", "###", "  #"], "X": ["# #", "# #", " # ", "# #", "# #"],
+}
+
+
+def changed_rects(orig, out, grow=5):
+    """Bounding boxes (x,y,w,h) of the changed pixels, nearby changes merged."""
+    from scipy import ndimage
+    a, b = np.array(orig), np.array(out)
+    ch = (a != b).any(axis=2)
+    lab, n = ndimage.label(ndimage.binary_dilation(ch, iterations=grow))
+    rs = []
+    for sl in ndimage.find_objects(lab):
+        sub = ch[sl]
+        ys, xs = np.where(sub)
+        if len(ys):
+            rs.append((sl[1].start + xs.min(), sl[0].start + ys.min(), xs.max() - xs.min() + 1, ys.max() - ys.min() + 1))
+    return rs
+
+
+def finish(img, rel, k, rect_list=None):
+    """snap to the TIM palette; -> (image, rects string of the changed areas)."""
+    out = gfx.snap(img, gfx.palette(rel, k))
+    orig = gfx.original(rel, k)
+    rs = changed_rects(orig, out)
+    assert gfx.outside(orig, out, rs) == 0
+    return out, ";".join(",".join(str(int(v)) for v in r) for r in rs)
+
+
+# --- per-image drawing -----------------------------------------------------------------------------------------------
+
+SPECS = {}   # (file, tim) -> (en, rects "x,y,w,h;..", note, drawing function(img) -> img)
+
+
+def spec(file, tim, en, rects, note):
+    def deco(fn):
+        SPECS[(file, tim)] = (en, rects, note, fn)
+        return fn
+    return deco
+
+
+def disc(img, chap, n):
+    img = erase(img, (88, 16, 210, 54), "diffuse", bright(165), grow=3)
+    kw = dict(fill=(240, 240, 232, 255), stroke=1, sfill=(40, 24, 8, 255), wght=700, minx=0.8)
+    put(img, "Please insert the " + chap, (88, 17, 208, 25), CZ, 17, **kw)
+    put(img, f"[ To DISC {n} ]", (150, 47, 146, 20), CZ, 14, align="r", **kw)
+    return img
+
+
+@spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ]", "88,16,210,54", "陰之章を入れて下さい【DISC 2へ】")
+def _d1(img):
+    return disc(img, "Yin Chapter", 2)
+
+
+@spec("DATS/SYSTEM/DISC.MFP", 2, "Please insert the Evil Chapter / [ To DISC 3 ]", "88,16,210,54", "邪之章を入れて下さい【DISC 3へ】")
+def _d2(img):
+    return disc(img, "Evil Chapter", 3)
+
+
+def mode(img, box):
+    """Most common opaque colour in box (x,y,w,h): the flat background to refill."""
+    x, y, w, h = box
+    px = [p for p in img.crop((x, y, x + w, y + h)).getdata() if p[3]]
+    return max(set(px), key=px.count) if px else (0, 0, 0, 0)
+
+
+# opening keyword cards: two glyph slots (y 20-74, 116-169), white on transparent
+CARDS = {0: "Supreme|Ultimate", 1: "Demonic|Change", 2: "Destiny|Star", 3: "Gehou|Arts", 4: "Kido|Way",
+         5: "Dragon|Veins", 6: "Shiki-|gami", 7: "Bodhi-|sattva", 8: "Eye"}
+CARD_JP = ["太極", "妖變", "宿星", "外法", "鬼道", "龍脈", "式神", "菩薩", "眼"]
+CARD_EN = ["Supreme Ultimate", "Demonic Change", "Destiny Star", "Gehou Arts", "Kido Way", "Dragon Veins",
+           "Shikigami", "Bodhisattva", "Eye"]
+
+
+def card(k):
+    def fn(img):
+        img = erase(img, (0, 0, 96, 192), "clear")
+        slots = [(0, 18, 96, 58), (0, 114, 96, 58)]
+        for i, t in enumerate(CARDS[k].split("|")):
+            sl = slots[i] if k != 8 else (0, 18, 96, 58)
+            put(img, t, sl, CZ, 22, wght=800, fill=(246, 246, 246, 255), shadow=(1, 1, (112, 112, 104, 255)), minx=0.8,
+                min_size=22)
+        return img
+    return fn
+
+
+for _k in range(9):
+    SPECS[("DATY/FIVE_BG/OPENING.MFP", _k)] = (CARD_EN[_k], "0,0,96,192", CARD_JP[_k], card(_k))
+
+MENU_EN = ["Side Trip Settings", "Load Formation", "Check Battlefield", "Story So Far", "Choose Branch",
+           "Record Book", "Next Episode", "Start Battle", "Set Schedule"]
+MENU_JP = ["寄り道設定", "編成読込", "戦場確認", "あらすじ", "分岐選択", "記録辞書", "次の話へ", "戦闘開始", "予定入力"]
+MENU_Y = [(4, 21), (29, 46), (54, 71), (80, 95), (104, 121), (130, 147), (155, 171), (180, 197), (205, 221)]
+MENU_RECTS = ";".join(f"0,{a - 2},126,{b - a + 6}" for a, b in MENU_Y)
+
+
+def menu_sheet(img):
+    for (a, b), t in zip(MENU_Y, MENU_EN):
+        img = erase(img, (0, a - 2, 126, b - a + 6), "clear")
+        put(img, t, (2, a - 1, 122, 20), PB, 17, align="l", fill=(240, 248, 232, 255), stroke=1,
+            sfill=(32, 32, 40, 255), shadow=(1, 1, (16, 16, 8, 255)), minx=0.8)
+    return img
+
+
+for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 6), ("DATY/FIVE_BG/HENSEI.MFP", 8)):
+    SPECS[(_f, _k)] = ("; ".join(MENU_EN), MENU_RECTS, " ".join(MENU_JP), menu_sheet)
+
+
+def order_cards(img):
+    """出陣 / 強制 / 待機 cards: 3x5 pixel words, vertical, on each card."""
+    words = [("GO", (232, 240, 255, 255), (24, 40, 160, 255)), ("MOVE", (232, 240, 255, 255), (24, 40, 160, 255)),
+             ("WAIT", (24, 40, 200, 255), (232, 240, 255, 255))]
+    for i, (w, ink, bg) in enumerate(words):
+        cx = 16 + 32 * i
+        img = erase(img, (cx - 7, 6, 14, 21), "diffuse", (lambda r: r[..., 0] > 120) if i < 2 else (lambda r: r[..., 0] < 150),
+                    grow=0)
+        lay = Image.new("RGBA", (4 * len(w), 5), (0, 0, 0, 0))
+        pix(lay, w, 0, 0, ink)
+        lay = lay.rotate(-90, expand=True).crop((0, 0, 5, 4 * len(w) - 1))
+        img.alpha_composite(lay, (cx - 2, 17 - lay.height // 2))
+    return img
+
+
+SPECS[("DATY/FIVE_BG/DETAILS.MFP", 12)] = ("Go / Move / Wait", "4,4,86,24", "出陣 強制 待機", order_cards)
+SPECS[("DATY/FIVE_BG/HENSEI.MFP", 7)] = ("Go / Move / Wait", "4,4,86,24", "出陣 強制 待機", order_cards)
+
+
+def name_plate(first, last):
+    def fn(img):
+        img = erase(img, (0, 0, 49, 186), "clear")
+        kw = dict(font=PB, fill=(240, 0, 0, 255), minx=0.85)
+        put(img, first, (0, 8, 49, 84), size=22, **kw)
+        put(img, last, (0, 100, 49, 70), size=22, **kw)
+        return img
+    return fn
+
+
+SPECS[("DATY/FIVE_BG/NAME.MFP", 0)] = ("Kyogo|Horaiji", "0,0,49,186", "蓬莱寺 京梧", name_plate("Kyogo", "Horaiji"))
+SPECS[("DATY/FIVE_BG/NAME.MFP", 1)] = ("Aoi|Misato", "0,0,49,186", "美里 藍", name_plate("Aoi", "Misato"))
+SPECS[("DATY/FIVE_BG/CHNAME7.MFP", 1)] = ("Aoi|Misato", "0,0,49,186", "美里 藍", name_plate("Aoi", "Misato"))
+
+
+TITLE = dict(fill=(246, 244, 240, 255), stroke=2, sfill=(24, 16, 16, 255), wght=700)
+
+
+def title_fn(erases, puts, thr=205):
+    """erases: [(x,y,w,h)]; puts: [(text, box, size, align)] (Cinzel white, dark outline)."""
+    def fn(img):
+        for b in erases:
+            img = erase(img, b[:4], "diffuse", bright(b[4] if len(b) > 4 else thr), grow=3)
+        for t, box, size, al in puts:
+            put(img, t, box, CZ, size, align=al, minx=0.8, **TITLE)
+        return img
+    return fn
+
+
+_hall = title_fn([(138, 16, 44, 122)], [("Hall of|Clashing|Swords", (96, 16, 128, 84), 24, "c")])
+for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 15), ("DATY/FIVE_BG/HENSEI.MFP", 9), ("DATY/SHOP/Y_BG.MFP", 38)):
+    SPECS[(_f, _k)] = ("Hall of Clashing Swords", "138,16,44,122", "剣戟之間", _hall)
+_RT = "276,10,44,134"
+SPECS[("DATY/SHOP/Y_BG.MFP", 39)] = ("Ryusenji Temple Basement", _RT, "龍泉寺地下", title_fn(
+    [(274, 8, 46, 138, 170)], [("Ryusenji Temple|Basement", (110, 14, 200, 56), 24, "r")]))
+SPECS[("DATY/SHOP/Y_BG.MFP", 40)] = ("Oni Cave", _RT, "鬼岩窟", title_fn(
+    [(274, 8, 46, 100, 170)], [("Oni Cave", (110, 14, 200, 30), 28, "r")]))
+SPECS[("DATY/SHOP/Y_BG.MFP", 41)] = ("Mount Konron", _RT, "崑崙山", title_fn(
+    [(274, 8, 46, 90)], [("Mount Konron", (110, 14, 200, 30), 28, "r")], thr=225))
+SPECS[("DATY/SHOP/Y_BG.MFP", 53)] = ("Ramen Den / Fight!!", "12,10,100,112;240,10,76,130", "闘将!! 拉麺洞", title_fn(
+    [(14, 12, 92, 116, 236), (242, 10, 74, 138, 236)],
+    [("Ramen|Den", (8, 14, 104, 100), 30, "c"), ("Fight!!", (180, 14, 134, 40), 30, "r")], thr=215))
+_H = [("Ryusenji|Temple|Basement", "龍泉寺地下"), ("Oni|Cave", "鬼岩窟"), ("Mount|Konron", "崑崙山"), ("Ramen Den|Fight!!", "闘将!! 拉麺洞")]
+for _k, (_t, _jp) in enumerate(_H):
+    SPECS[("DATY/SHOP/HOLYLAND.MFP", _k)] = (_t.replace("|", " "), "56,2,45,148;4,2,94,60", _jp, title_fn(
+        [(58, 2, 42, 146, {2: 225, 3: 236}.get(_k, 170))], [(_t, (4, 4, 94, 60), 16, "r")], thr=215))
+
+SIKI_ANG = 21.4
+SIKI_C = [(23.5, 14.5), (56, 28.5), (89, 41.5), (125, 53.5), (156, 66.5), (188, 79)]
+
+
+def siki_elements(img):
+    bg = (240, 240, 232, 255)
+    px = img.load()
+    for y in range(img.height):
+        for x in range(img.width):
+            p = px[x, y]
+            if p[3] and p[0] < 215 and any(abs(x - cx) < 13 and abs(y - cy) < 12 for cx, cy in SIKI_C):
+                px[x, y] = bg
+    for (cx, cy), t in zip(SIKI_C, ["Wood", "Fire", "Earth", "Metal", "Water", "None"]):
+        lay = label(t, PB, 11, fill=(16, 16, 8, 255)).rotate(-SIKI_ANG, resample=Image.BICUBIC, expand=True)
+        img.alpha_composite(lay, (round(cx - lay.width / 2), round(cy - lay.height / 2) + 1))
+    return img
+
+
+SPECS[("DATY/COMP/SIKI.MFP", 4)] = ("Wood Fire Earth Metal Water None", "0,0,220,93", "木火土金水無", siki_elements)
+
+
+def siki_rei(img):
+    # the yellow band carries one 8x8 glyph at about (22..30, 17..24): refill with the band's colour, write SPIRIT
+    img = erase(img, (19, 14, 14, 14), "diffuse", lambda r: r[..., :3].max(axis=2) < 70, grow=1)
+    lay = Image.new("RGBA", (23, 5), (0, 0, 0, 0))
+    pix(lay, "SPIRIT"[:6], 0, 0, (24, 16, 0, 255))
+    img.alpha_composite(lay.rotate(-14, resample=Image.BICUBIC, expand=True), (19, 14))
+    return img
+
+
+# SIKI 15 (one ~8 px glyph on a gold ruler) is left as is: nothing legible fits.
+
+
+def siki_four(img):
+    img = erase(img, (0, 0, 256, 64), "clear")
+    for i, t in enumerate(["Curse", "Mind", "Charm", "Tag"]):
+        halo = Image.new("RGBA", (64, 64), (0, 0, 0, 0))
+        put(halo, t, (2, 14, 60, 36), KA, 24, fill=(214, 214, 214, 255), stroke=3, sfill=(40, 40, 40, 255), minx=0.8)
+        img.alpha_composite(halo, (64 * i, 0))
+    return img
+
+
+SPECS[("DATY/COMP/SIKI.MFP", 20)] = ("Curse Mind Charm Tag", "0,0,256,64", "呪 念 符 札", siki_four)
+
+
+def orb(word):
+    def fn(img):
+        # the kanji is too tangled with the orb shading to lift: a dark label plate inside the orb, light word on it
+        d = ImageDraw.Draw(img)
+        base = img.getpixel((12, 3))
+        d.rectangle([3, 4, 20, 19], fill=tuple(int(c * 0.35) for c in base[:3]) + (255,))
+        w = 4 * len(word) - 1
+        pix(img, word, (24 - w) // 2, 10, (216, 232, 224, 255))
+        return img
+    return fn
+
+
+for _i, (_w, _jp) in enumerate([("LOVE", "愛"), ("WORRY", "悩"), ("JOY", "喜"), ("PAL", "友"), ("PITY", "同"),
+                                ("SAD", "悲"), ("COLD", "冷"), ("ANGER", "怒")]):
+    SPECS[("DATS/ADV/ADVSYS.MFP", 7 + _i)] = (_w.capitalize(), "3,5,18,14", _jp, orb(_w))
+
+
+def sim_pack(img):
+    # (box to refill, new text, size, colour of the glyph) - the old glyph pixels are replaced by the plate's background
+    items = [((188, 6, 28, 16), "Duel", 11), ((190, 23, 34, 34), "BAN", 13), ((224, 120, 26, 11), "Evade", 9),
+             ((227, 133, 20, 11), "Miss", 9), ((224, 188, 28, 12), "Tiles", 9)]
+    for box, t, s in items:
+        x, y, w, h = box
+        sub = img.crop((x, y, x + w, y + h))
+        px = sorted([p for p in sub.getdata() if p[3]], key=lambda p: sum(p[:3]))
+        bg = max(set(px), key=px.count)
+        light = px[-1]
+        mid = px[len(px) * 2 // 3]
+        img = erase(img, box, "fill", fill=bg)
+        put(img, t, box, PB, s, fill=light, stroke=0, shadow=(1, 1, (60, 36, 12, 255)), minx=0.8)
+    return img
+
+
+SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("Duel; Ban; Evade; Miss; Tiles", "188,6,28,16;190,23,34,34;224,120,26,11;227,133,20,11;224,188,28,12",
+                                      "熱戦 禁 見切り ミス マスく", sim_pack)
+
+
+def main(only=None):
+    out_dir = os.path.join(gfx.GFX, "out", "menus")
+    os.makedirs(out_dir, exist_ok=True)
+    rows = ["file\ttim\tclass\ten\trects\tnote"]
+    for (rel, k), (en, rects, note, fn) in SPECS.items():
+        if only and only not in rel:
+            continue
+        orig = gfx.original(rel, k)
+        img = fn(orig.copy())
+        out, rects = finish(img, rel, k)
+        out.save(os.path.join(out_dir, gfx.key(rel, k) + ".png"))
+        rows.append(f"{rel}\t{k}\tmenus\t{en}\t{rects}\t{note}")
+    if not only:
+        with open(os.path.join(gfx.GFX, "menus.tsv"), "w", encoding="utf-8", newline="") as f:
+            f.write("\n".join(rows) + "\n")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1] if len(sys.argv) > 1 else None)

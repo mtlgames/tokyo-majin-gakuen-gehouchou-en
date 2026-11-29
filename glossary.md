@@ -194,6 +194,24 @@ a term across rows)
 - 昏倒 -> Stun / Stunned (status; not "faint(ing)"); "knock out" allowed in skill flavour text.
 - 崩し(状態) -> Break / Broken (status; not "stagger"); 体勢を崩す in flavour text -> "unbalance".
 
+## Graphics-only terms (drawn art, `gfx/*.tsv`; a list so `check` does not bind them; script text wins if it differs)
+- Episode titles (GRP.MFP cards, EFCEAT title cards; `tools/gfx_episodes.py` EN): 縁 Bonds, 妖變 Uncanny Change,
+  白蛇抄 The White Serpent, 付喪 Tsukumo, 刺客 Assassin, 妖洛行 Demon Parade, 夜祭 Night Festival, 月嘯 Howling Moon,
+  蛍 Firefly, 紅絢 Crimson, 燧火 Signal Fire, 螺旋 Spiral, 因果 Cause and Effect, 外法 Forbidden Arts, 異端 Heresy,
+  情歌 Love Song, 血契 Blood Pact, 群狼 Wolf Pack, 菩薩眼 Bodhisattva Eye, 傀儡 Puppet, 残照 Afterglow, 魔教 Demon Cult,
+  慟哭 Lament, 虚空 The Void, 無双 Peerless, 剣客 Swordsman, 呪禁 Curse Seal, 蟲姫 Insect Princess, 前夜 The Eve,
+  黄龍 Golden Dragon, 真神 Magami, 幻燈 Magic Lantern, 遠雷 Distant Thunder; 第N話 Episode N, 前編/後編 Part 1/2,
+  外伝壱話 Side Story 1, 最終話 Final Episode.
+- Discs: 陰之章 Yin Chapter, 邪之章 Evil Chapter. Save cards: 無題 Untitled, 不可 Unusable.
+- Turn banners: 味方行動 Ally Turn, 敵行動 Enemy Turn, 勝負 Fight!. Battle cards: 勝利条件 Victory Condition; places as
+  `gfx/cards.tsv` (e.g. 小塚原刑場 Kozukappara Grounds, 鈴ヶ森刑場 Suzugamori Grounds, 龍泉寺地下 Ryusenji Temple Basement).
+- Hub buttons: 寄り道設定 Side Trip Settings, 編成読込 Load Formation, 戦場確認 Check Battlefield, あらすじ Story So Far,
+  分岐選択 Choose Branch, 記録辞書 Record Book, 次の話へ Next Episode, 戦闘開始 Start Battle, 予定入力 Set Schedule;
+  剣戟之間 Hall of Clashing Swords, 闘将!! 拉麺洞 Fight!! Ramen Den.
+- Help labels (EFCEAT): 式神弱点 Shikigami Weakness, 五行属性 Five Phases, 技型 Skill Form, 効果力 Effect Power,
+  状態不能 Disabled, 支援回復 Support/Heal, 方向キー D-Pad; emotion orbs 愛 悩 喜 友 同 悲 冷 怒 LOVE WORRY JOY PAL PITY
+  SAD COLD ANGER.
+
 ## Items / skills / terms
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|

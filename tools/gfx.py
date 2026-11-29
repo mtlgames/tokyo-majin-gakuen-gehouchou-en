@@ -28,20 +28,64 @@ GFX = os.path.join(REPO, "gfx")
 FONTS = os.path.join(REPO, "fonts")
 
 
+_OFFS = {}
+
+
+def offsets(data):
+    """TIM start offsets in tim.scan order, without decoding pixels (cached per content)."""
+    h = hash(bytes(data))
+    if h not in _OFFS:
+        out, off = [], 0
+        while off + 8 <= len(data):
+            if _header_end(data, off):
+                out.append(off)
+                off = (_header_end(data, off) + 3) & ~3
+            else:
+                off += 4
+        _OFFS[h] = out
+    return _OFFS[h]
+
+
+def _header_end(data, off):
+    """End offset of a well-formed TIM at off (same rules as tim.parse), else 0."""
+    if off + 8 > len(data) or struct.unpack_from("<I", data, off)[0] != 0x10:
+        return 0
+    flags = struct.unpack_from("<I", data, off + 4)[0]
+    if flags & ~0xB or (flags & 7) > 3:
+        return 0
+    p = off + 8
+    if flags & 8:
+        if p + 12 > len(data):
+            return 0
+        blen, _, _, cw, ch = struct.unpack_from("<IHHHH", data, p)
+        if blen != 12 + cw * ch * 2 or cw == 0 or ch == 0 or cw > 1024 or ch > 512 or p + blen > len(data):
+            return 0
+        p += blen
+    elif (flags & 7) < 2:
+        return 0
+    if p + 12 > len(data):
+        return 0
+    blen, _, _, w16, h = struct.unpack_from("<IHHHH", data, p)
+    if blen != 12 + w16 * h * 2 or w16 == 0 or h == 0 or w16 > 1024 or h > 512 or p + blen > len(data):
+        return 0
+    return p + blen
+
+
 def find(data, k):
     """-> (info, image, clut [u16], pix_off, w16) of TIM #k in a 4-aligned scan of data (tim.scan order)."""
-    for n, (info, img) in enumerate(tim.scan(data)):
-        if n == k:
-            o = info["off"]
-            flags = struct.unpack_from("<I", data, o + 4)[0]
-            p, clut = o + 8, []
-            if flags & 8:
-                blen, _, _, cw, ch = struct.unpack_from("<IHHHH", data, p)
-                clut = list(struct.unpack_from(f"<{cw * ch}H", data, p + 12))
-                p += blen
-            w16 = struct.unpack_from("<H", data, p + 8)[0]
-            return info, img, clut, p + 12, w16
-    raise KeyError(f"no TIM #{k}")
+    offs = offsets(data)
+    if k >= len(offs):
+        raise KeyError(f"no TIM #{k}")
+    _, info, img = tim.parse(data, offs[k])
+    o = info["off"]
+    flags = struct.unpack_from("<I", data, o + 4)[0]
+    p, clut = o + 8, []
+    if flags & 8:
+        blen, _, _, cw, ch = struct.unpack_from("<IHHHH", data, p)
+        clut = list(struct.unpack_from(f"<{cw * ch}H", data, p + 12))
+        p += blen
+    w16 = struct.unpack_from("<H", data, p + 8)[0]
+    return info, img, clut, p + 12, w16
 
 
 def key(rel, k):
@@ -247,6 +291,8 @@ def _selftest():
         original(rel, k).save(p)
         po, pix = encode(p, data, k)  # the original image re-encodes to its own bytes
         assert data[po:po + len(pix)] == pix
+    ads = open(os.path.join(TREE, "DATS/ADV/ADVSYS.MFP"), "rb").read()
+    assert offsets(ads) == [i["off"] for i, _ in tim.scan(ads)]  # header walk = tim.scan numbering
     print("selftest ok")
 
 

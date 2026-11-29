@@ -1,0 +1,25 @@
+file	tim	class	en	rects	note
+DATS/EFFECT/EFCEAT.MFP	397	label	Wood / Fire / Earth / Metal / Water		木属性 火属性 土属性 金属性 水属性
+DATS/EFFECT/EFCEAT.MFP	398	label	Hiyu; Level, Shikigami Weakness, Experience, Attack, Defense, Spirit, AP, HP, Five Phases		緋勇 レベル 式神弱点 経験値 攻撃力 防御力 精神力 行動力 生命力 五行属性
+DATS/EFFECT/EFCEAT.MFP	399	label	Ronin; Skill No., Five Phases, Skill Form, Skill Level, Effect Power, AP Cost, Range, Element, Class, Target Area		浪人 技番号 五行属性 技型 技レベル 効果力 消費行動力 射程 属性 種別 攻撃個所
+DATS/EFFECT/EFCEAT.MFP	400	label	Disabled / Support/Heal / Class		状態不能 支援回復 種別
+DATS/EFFECT/EFCEAT.MFP	401	label	D-Pad; <symbol> Button; SELECT Button; START Button		方向キー ○ボタン ×ボタン □ボタン △ボタン SELECTボタン STARTボタン
+DATS/EFFECT/EFCEAT.MFP	396	label	Next / End (next to the button icons; the rest of the sheet is sprites)		次へ 終了
+DATS/EFFECT/EFCEAT.MFP	403	label	Battle 2; tags 1-12; Next / End		第弐戦 壱弐参四伍六七八九拾 拾壱 拾弐 次へ 終了
+DATS/EFFECT/EFCEAT.MFP	464	label	End your party's turn? Yes No		味方のターンを終了しますか？ はい いいえ
+DATS/EFFECT/EFCEAT.MFP	521	label	Thank you for playing Gehouchou for so long! - The Majin Staff -		長い時間 外法帖を 遊んで頂き ありがとうございます ―魔人スタッフ一同―
+DATS/EFFECT/EFCEAT.MFP	183	label	Awaken—		目醒めよ―
+DATS/EFFECT/EFCEAT.MFP	184	label	Awaken—		目醒めよ―
+DATS/EFFECT/EFCEAT.MFP	185	label	Awaken—		目醒めよ―
+DATS/EFFECT/EFCEAT.MFP	186	label	Awaken—		目醒めよ―
+DATS/EFFECT/EFCEAT.MFP	373	label	Awaken—		目醒めよ― (red, vertical)
+DATS/EFFECT/EFCEAT.MFP	374	label	Awaken (6 dissolve frames; the dash at x>=190 is untouched)		目醒めよ
+DATS/EFFECT/EFCEAT.MFP	377	label	ARSON / THEFT		火盗 (lantern)
+DATS/EFFECT/EFCEAT.MFP	470	label	(cleaned: slivers of the lantern lettering at the sheet edge)		大盗 (partial)
+DATS/EFFECT/EFCEAT.MFP	237	label	Exquisite Sword / Single Flash		絶妙剣 一閃
+DATS/EFFECT/EFCEAT.MFP	88	label	Courage / Friendship / Love		勇気 友情 愛
+DATS/EFFECT/EFCEAT.MFP	234	label	Full of Energy!! / Full of Courage		元気満々!! 勇気満円
+DATS/EFFECT/EFCEAT.MFP	202	label	Yamato Shrine plaque; Seal		大和神社 封
+DATS/EFFECT/EFCEAT.MFP	547	label	[Dragon] I am the Dragon...		【竜】わらわが竜じゃ・・・。
+DATS/EFFECT/EFCEAT.MFP	551	label	[Hirasaka] Darkness beckons...		【比良坂】闇が誘う・・・・。
+DATS/EFFECT/EFCEAT.MFP	465	label	Move Skill Item Equip Wait Next End		移動 技 道具 装備 待機 次へ 終了
