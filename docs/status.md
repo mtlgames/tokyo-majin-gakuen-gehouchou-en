@@ -18,7 +18,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
   - Regen: earlier 0xC0000142 failures were machine contention (another project's emulators); retry -j 4 fixed 579.
     10 route entries always "fail" (no `warp: ok`; reijou_battle, reijou_party_battle, name_entry, ep1_end_movie,
     ep1_end_save, ep10_end_save, ending_324/333, b000_tactics, b000_roster): their states are older.
-  - **Running at session end:** `tools/tour.py -j 4` (log `work/qa/tour_all.log`, ends with `tour_exit`). Then
+  - **Running at session end:** `tools/tour.py -j 4` (log `work/qa/tour_all.log`, ends with `tour_exit`; do not build while it runs; if it died, rerun it). Then
     `qa_gate init --build build/tmgg_en_disc1.bin`, `tools/vqa.py -j 4`, fix.
 - **Session bh (Phase 8):** a previous worker's vqa run (verdicts in `work/qa/tour/verdicts/`, 970 of 1409 sheets
   reviewed, 316 not ok) found these; status of each:
