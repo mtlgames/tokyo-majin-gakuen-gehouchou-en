@@ -199,12 +199,38 @@ def disc(img, chap, n):
 
 # cover calligraphy: the big 陰 / 邪 top left is the first letter of the prompt line (in the English line already);
 # bottom right reads right to left 鬼道衆之系譜 / 志士達之系譜, "Lineage of the Kido Clan / Shishi"
-DISC_ART = (18, 14, 70, 74), (95, 140, 188, 70)
+DISC_ART = (18, 14, 70, 74), (95, 132, 188, 78)
 
 
-def disc_art(img, who):
-    for b in DISC_ART:
-        img = erase(img, b, "diffuse", bright(170), grow=2)
+def ink(r):
+    """White calligraphy or its near-black, grey drop shadow."""
+    rgb = r[..., :3]
+    return bright(170)(r) | ((rgb.max(axis=2) < 80) & (np.ptp(rgb, axis=2) < 30))
+
+
+def patch(img, box, pred, dy, grow=2):
+    """Replace pred pixels in box (grown) with the pixels dy rows below: keeps the gold-leaf texture."""
+    x, y, w, h = box
+    a = np.array(img)
+    mask = pred(a[y:y + h, x:x + w].astype(float))
+    for _ in range(grow):
+        m = mask.copy()
+        m[1:] |= mask[:-1]
+        m[:-1] |= mask[1:]
+        m[:, 1:] |= mask[:, :-1]
+        m[:, :-1] |= mask[:, 1:]
+        mask = m
+    a[y:y + h, x:x + w][mask] = a[y + dy:y + dy + h, x:x + w][mask]
+    return Image.fromarray(a)
+
+
+def disc_art(img, who, gold):
+    if gold:  # disc 2's 陰 and its drop shadow lie on gold leaf: the same texture from below
+        img = patch(img, DISC_ART[0], ink, 106)
+        img = erase(img, DISC_ART[1], "diffuse", ink, grow=2)
+    else:  # disc 3: white glyphs on a dark sky and figures, no shadow to remove
+        for b in DISC_ART:
+            img = erase(img, b, "diffuse", bright(170), grow=2)
     kw = dict(fill=(248, 248, 240, 255), stroke=2, sfill=(24, 16, 8, 255), wght=700)
     put(img, "Lineage of the", (130, 156, 186, 18), CZ, 15, align="r", **kw)
     put(img, who, (110, 174, 206, 36), CZ, 34, align="r", minx=0.8, **kw)
@@ -214,13 +240,13 @@ def disc_art(img, who):
 @spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ] / Lineage of the Kido Clan", "",
       "陰之章を入れて下さい【DISC 2へ】 鬼道衆之系譜")
 def _d1(img):
-    return disc_art(disc(img, "Yin Chapter", 2), "Kido Clan")
+    return disc_art(disc(img, "Yin Chapter", 2), "Kido Clan", True)
 
 
 @spec("DATS/SYSTEM/DISC.MFP", 2, "Please insert the Evil Chapter / [ To DISC 3 ] / Lineage of the Shishi", "",
       "邪之章を入れて下さい【DISC 3へ】 志士達之系譜")
 def _d2(img):
-    return disc_art(disc(img, "Evil Chapter", 3), "Shishi")
+    return disc_art(disc(img, "Evil Chapter", 3), "Shishi", False)
 
 
 def mode(img, box):
@@ -468,6 +494,37 @@ def button_help(img):
                 near = any((xx + a, yy + b) in ink for a in (-1, 0, 1) for b in (-1, 0, 1))
                 px[xx, yy] = white if (xx, yy) in ink else dark if near else clear
     return img
+
+
+# Sword-grade badges (DETAILS 5 = HENSEI 2): 15 cells of 8 px at x 84, y 12-23, shown with CLUT 27 (grey ramp: index
+# 0 clear, 1 near-black, 8-15 grey to white), 3 cells per grade beside the item name: 新_物 上手物 業_物 大業物 神代物.
+# CLUT 0 has 8-15 all transparent, so ink is drawn transparent: gfx.encode keeps the old index (the kanji strokes
+# were 14, white) or writes 8 (grey 152).
+GRADES = ["NEW", "FINE", "SHARP", "GREAT", "DIVINE"]
+
+
+def sword_grades(img, rel, k):
+    c0 = [gfx.colour(v) for v in gfx.find(open(os.path.join(gfx.TREE, rel), "rb").read(), k)[2][:16]]
+    white, dark, clear = (0, 0, 0, 0), c0[1], c0[0]
+    assert c0.count(dark) == c0.count(clear) == 1 and c0[8] == white
+    px = img.load()
+    for n, word in enumerate(GRADES):
+        x0, y0, w = 84 + 24 * n, 12, 24
+        ink, x = set(), x0 + (w - (4 * len(word) - 1)) // 2
+        for ch in word:
+            for gy, row in enumerate(P35[ch]):
+                ink |= {(x + gx, y0 + 1 + 2 * gy + d) for gx, v in enumerate(row) if v == "#" for d in (0, 1)}
+            x += 4
+        for yy in range(y0, y0 + 12):
+            for xx in range(x0, x0 + w):
+                near = any((xx + a, yy + b) in ink for a in (-1, 0, 1) for b in (-1, 0, 1))
+                px[xx, yy] = white if (xx, yy) in ink else dark if near else clear
+    return img
+
+
+for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 5), ("DATY/FIVE_BG/HENSEI.MFP", 2)):
+    SPECS[(_f, _k)] = ("sword grades: " + " ".join(GRADES), "", "新_物 上手物 業_物 大業物 神代物",
+                       lambda img, _f=_f, _k=_k: sword_grades(img, _f, _k))
 
 
 def via_clut(img, rel, k, n, box, fn):

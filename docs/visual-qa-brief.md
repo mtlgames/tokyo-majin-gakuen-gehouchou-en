@@ -32,7 +32,10 @@ Standing non-bugs, `ok`:
 - the formation / schedule button help in tiny caps (OFF INFO EQP GO VIEW START BACK ...: D27);
 - the schedule activity tabs (L2/R2 panel) as 2x2-letter words (Rest, Spar, Lore, Roam ...: D23), and the equip
   slot tabs the same way (`Wp/n`, `Ac/c1`, `Ac/c2`, `Sh/ik`: D23);
-- battle b394: empty help box + white bar at the bottom left (the original ROM shows the same).
+- battle b394: empty help box + white bar at the bottom left (the original ROM shows the same);
+- a space before `】` in a speaker plate with an odd-length name (`【Kikyo 】`: fixed 16 px cells, D29);
+- the location caption at the top right drawn as turned letters reading top to bottom (D28);
+- a short last page (one or two words) after a split sentence: tracked in `docs/polish.md` (orphan pages).
 
 ## Verdicts
 Your final message is only the verdict file, one line per id in the chunk, nothing else:

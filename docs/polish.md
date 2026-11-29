@@ -1,6 +1,8 @@
 # Polish pass
 
 Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The release script refuses to run while any line is unticked.
+
+- [ ] Orphan pages game-wide: `python -X utf8 tools/orphans.py --count` = 3317 (English page split where the JP is one page, last page <= 14 letters); tighten the `tl` with translator batches so the page fits (dialogue: 36 letters, 35 on a window's last line).
 - [ ] b001: `SC_S/11/38/0` - 遠慮しないで - "don't hold back" sounds odd for offering medicine. - "Please, don't be shy." (44/1 already says this) or "Go on, take it."
 - [ ] b001: `SC_S/11/47/2` - 大丈夫なようだな - "ya'll" reads as "y'all". - "Still, lookin' at ya, seems you'll be just fine."
 - [ ] b001: `SC_S/11/21/0` - これでも、医術の心得はあります - The "I may not look it" nuance of これでも is dropped. - "Don't worry. / I may not look it, but I know medicine."
