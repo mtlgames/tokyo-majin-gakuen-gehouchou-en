@@ -68,6 +68,9 @@ b000_waza save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w4
 b000_tri save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,triangle,w300
 b000_start save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,start,w300
 b000_square save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle,w400,square,w300
+# 戦術指南 tutorial page (EFCSLG MSCD, battle heap: hung when STATIC.FPK grew, docs/re/font.md): play session tc
+b000_tactics save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,triangle*8,w400,up*8,w400,circle*8,w1600,circle*8,w1600,circle*8,w2400
+b000_roster save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,triangle*8,w400,down*8,w200,circle*8,w2400
 b001 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=1 route=w900
 b002 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=2 route=w900
 b003 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=3 route=w900

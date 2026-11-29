@@ -95,8 +95,8 @@ original and the build.
 `DAT/MAP/BATTLE.MFP` (502 entries: map captions `【場所】甲州街道【勝利条件】全ての敵を倒せ！`), `DAT/MAP/REI_ENEM.MFP`
 (944: enemy skill names + readings), `DATS/EFFECT/EFCSLG.MFP` (battle tutorial pages), `DATS/EFFECT/EFCADV.MFP`
 (chapter title cards `～東京魔人學園外法帖～ ≪終幕之儀≫`, per-episode cast credits `出演`). Text instruction:
-`08 00 <u16 slot> <u16 len incl NUL> <SJIS bytes + NUL> pad to 4`. Longer strings shift the code after them:
-jump/label format still to read (phase 4) before growing any; until then a string can use its padded slot.
+`08 00 <u16 slot> <u16 len incl NUL> <SJIS bytes + NUL> pad to 4`. Jumps: op 5, u32 from the code start
+(formats.md §MSCD). EFCADV and EFCSLG strings grow (`insert.GROWN_MSCD`, 40 letters); BATTLE/REI_ENEM stay in place.
 
 ## EXE and overlays (`tools/mips.py`)
 

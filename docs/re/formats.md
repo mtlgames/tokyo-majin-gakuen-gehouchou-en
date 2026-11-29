@@ -27,11 +27,16 @@ id = scene number) holds one flag-1 MFP per scene.
 Some files' count/size table holds odd values (E_ALL: one size reads as text bytes): treat the header as a hint
 and locate records by stride; phase 4 pins each file.
 
-## MSCD (guess from reading)
+## MSCD (verified: VM read, `tools/mscd.py` walks every entry of EFCADV/EFCSLG/EFCSIKI/BATTLE/REI_ENEM)
 
-Entry magic `MSCD`, u32 3, u32 size, u32 0x12, ...: a u16-word bytecode (instructions like `07 00 <op> 00 <u32>`,
-`0b 00 ..`, `0c 00 ..`). Text instruction `08 00 <u16 slot> <u16 len incl. NUL> <SJIS + NUL> <pad to 4>`. Used by
-`DAT/MAP/BATTLE.MFP`, `REI_ENEM.MFP`, `DATS/EFFECT/EFCSLG.MFP`, `EFCADV.MFP`, `EFCSIKI.MFP`.
+Entry magic `MSCD`, u32 3, u32 size (= code end), u32 ?; code from 0x10. VM `SLPS 0x8003A314`, dispatch table
+0x800111B8 (ops 5-14), each instruction 4-aligned (pad bytes are not always 0): 5 jump `u32 @4` = target offset
+from the code start (0x10; targets land on an instruction or the end) 8 bytes; 6 host command `4 + u16 @2`;
+7 variable op 12 (sub-op u16 @4, table 0x800111E0); 8 text `08 00 <u16 slot> <u16 len incl. NUL> <SJIS + NUL>`
+(VM stores the string pointer in slot table [slot]); 9 compare 12 (true -> skip the next instruction); 10/11/12/13/14
+host commands of 4/8/12/16/20 bytes (VM yields with the pointer; the args are (flag, value) u16 pairs, no offsets
+seen). Only op 5 carries an address, so strings can grow: `mscd.rebuild` re-lays the code and relocates jumps.
+Used by `DAT/MAP/BATTLE.MFP`, `REI_ENEM.MFP`, `DATS/EFFECT/EFCSLG.MFP`, `EFCADV.MFP`, `EFCSIKI.MFP`.
 
 ## FPK font pack (verified on OPEN.FPK, ALL_ITEM.FPK, FONT1.FPK)
 

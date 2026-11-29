@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parent
 sys.path.insert(0, str(ROOT / "tools"))
 import check_rom  # noqa: E402
 import insert  # noqa: E402
+import writecheck  # noqa: E402
 import xml.etree.ElementTree as ET  # noqa: E402
 
 MKPSXISO = ROOT / "tools/mkpsxiso/mkpsxiso-2.30-win64"
@@ -88,6 +89,8 @@ def main():
             out_dir = ROOT / "work/patch"
             argv = [str(out_dir)] + [f"--qa={q}" for q in args.qa] + (["--marker", *args.marker] if args.marker is not None else []) + (["--fill"] if args.fill else [])
             patched = {rel: out_dir / rel for rel in insert.main(argv)}
+            if writecheck.main(str(out_dir), list(patched)):  # romdiff stand-in: no byte changed outside what insert may touch
+                return 1
         # the unpacked tree stays pristine: patched files live in work/patch and the build layout points at them
         out = ROOT / (f"work/identity/disc{n}.bin" if args.identity else f"build/tmgg_en_disc{n}.bin")
         exe = f"SLPS_033.3{n - 1}"  # same EXE bytes on every disc, named per disc

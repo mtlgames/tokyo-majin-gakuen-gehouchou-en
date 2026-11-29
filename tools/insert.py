@@ -20,6 +20,7 @@ sys.path.insert(0, HERE)
 import cn2  # noqa: E402
 import font  # noqa: E402
 import mfp  # noqa: E402
+import mscd  # noqa: E402
 import scene  # noqa: E402
 from extract import CMD_TOKEN, TBL, script_encode  # noqa: E402
 
@@ -169,11 +170,18 @@ TAG = re.compile(r"【([^】]*)】")
 # the JP bytes: file -> (entry index, entry offset, end, max English bytes). NAME.MFP is read whole into the heap.
 # NAME.MFP entry 3 = 出身地 province picker, 7 letters per column (docs/boxes/name_province.png)
 GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
+# MSCD files whose text instructions insert rewrites at any length (tools/mscd.py relocates the jumps): staff roll /
+# cast credits / chapter cards (EFCADV), battle tutorial and 方陣技 cut-ins (EFCSLG). Lines are centred or start
+# left on the 320-px screen: 40 letters (docs/boxes.tsv efcadv/efcslg)
+GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40}
 
 
 def grown_max(e):
-    """Byte budget of a data entry inside a GROWN_LISTS entry, else None."""
-    g = GROWN_LISTS.get(e["files"][0] if "files" in e else e["id"].split("@")[0])
+    """Byte budget of a data entry inside a GROWN_LISTS entry or a GROWN_MSCD file, else None."""
+    rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
+    if rel in GROWN_MSCD and e["kind"] == "mscd":
+        return max(GROWN_MSCD[rel], e["max"])
+    g = GROWN_LISTS.get(rel)
     return g[3] if g and g[1] <= e["off"] < g[2] else None
 
 
@@ -287,6 +295,8 @@ def main(argv=None):
     enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings]
              + [forms[o] for o in forms_en])
     forms_drawn = set()
+    open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
+        f"{c:04X}\t{p}\n" for p, c in sorted(enc.map.items(), key=lambda x: x[1]))  # code -> pair, for font bugs
     orig4 = cn2.original()
     sub4 = cn2.build(orig4, {o: enc.page(t, o in forms_en, forms_drawn) for o, t in forms.items()})
 
@@ -370,6 +380,19 @@ def main(argv=None):
             assert f[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
             f[e["off"]:e["off"] + e["max"]] = b
     for rel, new in grown.items():  # after the in-place writes: a grown entry shifts the entries after it
+        if rel in GROWN_MSCD:
+            f = bytes(blob(rel))
+            texts = {}  # MFP entry index -> {instruction offset in the entry: string bytes}
+            for k, (_, lo, size) in enumerate(mfp.parse(f)[1]):
+                for off in [o for o in new if lo <= o < lo + size]:
+                    p = off - lo - 6
+                    assert f[lo + p:lo + p + 2] == b"\x08\0", f"{rel}@{off:X}: no MSCD text instruction"
+                    texts.setdefault(k, {})[p] = new.pop(off)
+            assert not new, f"{rel}: strings outside the entries: {sorted(map(hex, new))}"
+            ents = mfp.parse(f)[1]
+            blob(rel)[:] = mfp.rebuild(f, {k: mscd.rebuild(f[ents[k][1]:ents[k][1] + ents[k][2]], t)
+                                           for k, t in texts.items()})
+            continue
         k, lo, hi, _ = GROWN_LISTS[rel]
         f = bytes(blob(rel))
         _, ents = mfp.parse(f)

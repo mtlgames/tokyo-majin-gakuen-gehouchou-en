@@ -1,0 +1,96 @@
+"""MSCD bytecode walker (docs/re/formats.md §MSCD; VM at SLPS 0x8003A314, jump table 0x800111B8).
+
+    python -X utf8 tools/mscd.py FILE.MFP   # walks every MSCD entry, prints op counts and jump targets check
+
+Header: 'MSCD', u32 3, u32 size, u32 ?; code from 0x10. Instructions (u16 op first, each 4-aligned):
+  5 jump: u32 @4 = target offset from the code (0x10)     6 host command: u16 @2 = arg bytes, 4 + that
+  7 var op 12   8 text: u16 slot, u16 len incl NUL, 6 + len   9 compare (skips the next instruction) 12
+  10 host 4   11 host 8   12 host 12   13 host 16   14 host 20
+"""
+import sys
+
+FIXED = {7: 12, 9: 12, 10: 4, 11: 8, 12: 12, 13: 16, 14: 20, 5: 8}
+
+
+def walk(m):
+    """MSCD entry bytes -> [(offset, op, length)]; raises on an unknown op or a walk that misses the end."""
+    end = int.from_bytes(m[8:12], "little")
+    pos, out = 0x10, []
+    while pos < end:
+        op = int.from_bytes(m[pos:pos + 2], "little")
+        if op == 6:
+            n = 4 + int.from_bytes(m[pos + 2:pos + 4], "little")
+        elif op == 8:
+            n = 6 + int.from_bytes(m[pos + 4:pos + 6], "little")
+        elif op in FIXED:
+            n = FIXED[op]
+        else:
+            raise ValueError(f"op {op} at {pos:#x}")
+        out.append((pos, op, n))
+        pos = (pos + n + 3) & -4
+    if pos != end:
+        raise ValueError(f"walk ends at {pos:#x}, size {end:#x}")
+    return out
+
+
+def target(m, pos):
+    """Jump target as an entry offset: the u32 counts from the code start (0x10); every target in EFCADV/EFCSLG/
+    EFCSIKI lands on an instruction or the end."""
+    return 0x10 + int.from_bytes(m[pos + 4:pos + 8], "little")
+
+
+def rebuild(m, texts):
+    """texts: {offset of an op-8 instruction: new string bytes (no NUL)} -> new entry, jumps relocated."""
+    ins = walk(m)
+    size = int.from_bytes(m[8:12], "little")
+    new, moved = bytearray(m[:0x10]), {}
+    for p, op, n in ins:
+        moved[p] = len(new)
+        if p in texts:
+            s = texts.pop(p) + b"\0"
+            new += m[p:p + 4] + len(s).to_bytes(2, "little") + s
+        else:
+            new += m[p:(p + n + 3) & -4]  # pad bytes are not always 0 (stale bytes after a shortened string)
+        new += b"\0" * ((-len(new)) % 4)
+    assert not texts, f"no text instruction at {sorted(map(hex, texts))}"
+    moved[size] = len(new)
+    for p, op, n in ins:
+        if op == 5:
+            t = target(m, p)
+            assert t in moved, f"jump at {p:#x} to {t:#x}: no instruction start"
+            q = moved[p]
+            new[q + 4:q + 8] = (moved[t] - 0x10).to_bytes(4, "little")
+    new[8:12] = len(new).to_bytes(4, "little")
+    return bytes(new + m[size:])  # bytes after the code (MFP entry padding) stay
+
+
+def main():
+    sys.path.insert(0, __file__.rsplit("\\", 1)[0].rsplit("/", 1)[0])
+    import mfp
+    from collections import Counter
+    d = open(sys.argv[1], "rb").read()
+    ops, bad, n = Counter(), 0, 0
+    for _, o, s in mfp.parse(d)[1]:
+        m = d[o:o + s]
+        if m[:4] != b"MSCD":
+            continue
+        n += 1
+        try:
+            ins = walk(m)
+        except ValueError as e:
+            print(f"entry @{o:#x}: {e}")
+            bad += 1
+            continue
+        starts = {p for p, _, _ in ins} | {int.from_bytes(m[8:12], "little")}
+        for p, op, _ in ins:
+            ops[op] += 1
+            if op == 5 and target(m, p) not in starts:
+                print(f"entry @{o:#x}: jump at {p:#x} -> {target(m, p):#x} not an instruction")
+                bad += 1
+        assert rebuild(m, {}) == m, f"entry @{o:#x}: identity rebuild differs"
+    print(f"{n} MSCD entries, {bad} bad; ops {dict(sorted(ops.items()))}")
+    return 1 if bad else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

@@ -2,10 +2,26 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 7. Insert, fit, check (Phase 6 done in session aw: all scene text translated, 105.0k / 109.9k units;
-  left = held efcadv.mscd, part of efcslg.mscd, name.4 = Phase 7 field work below).
-  Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`
-  (only the held b402-b407 may show).
+- **Phase:** 7. Insert, fit, check (all 109,861 units translated and merged; build green with writecheck).
+  Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session ay (Phase 7):** done, committed:
+  - **MSCD read** (`tools/mscd.py`, docs/re/formats.md §MSCD): VM ops 5-14, only op 5 (jump, u32 from code start
+    0x10) holds an address. `insert.GROWN_MSCD` rebuilds EFCADV/EFCSLG entries with any-length strings (40-letter
+    budget, `grown_max`), jumps relocated; test `test_mscd_walk_and_grow`.
+  - **b402-b407 merged** (+ rv fixes; 2 glossary waivers for credit lines that wrap a name). No unmerged rows left.
+  - **Battle heap re-checked:** STATIC.FPK 1771 -> 1960 (+189); cold-boot b000: 戦術指南 topic 1 page draws
+    (`work/play/p7t` 0004), 志士一覧 opens same as JP (`work/play/p7o` 0003 = JP). Scenes `b000_tactics`,
+    `b000_roster` added (routes need `*8` holds; tap timing from regen still lands on the unit menu: use play.py).
+  - **Write-level check** `tools/writecheck.py` (romdiff stand-in, run by build.py after insert): every written
+    file is in-place inside string slots, a glyph pack, or a rebuilt MFP whose changed entries insert owns.
+    62 files, 0 problems. check.py: 0 problems.
+  - Staff roll shot (`work/qa/p7/ending_sheet.png`): English draws, centred; **font bug**: some digraphs white /
+    kanji (docs/re/font.md §Staff roll: VRAM glyph read-back, same family as the name-entry bug).
+  - insert writes `work/digraphs.tsv` (code -> letter pair) for font bugs.
+- **Phase 7 left (session ay end):** (a) staff-roll / name-entry glyph source (font.md: dump VRAM at the roll,
+  find the atlas upload); (b) D4 short forms below (name labels, STAT_SCR technique names, default name "Tats");
+  (c) b400 provinces not yet seen in game. Then Phase 8. Episode-end credits (`ep10_end_save` f16800,
+  `work/qa/p7/ep10_end_save`) not looked at yet.
 - **Session ax (Phase 7, worker ended at context limit):** `build.py` is green again (it failed: SC_S 71 script
   over the guessed cap). Done, committed:
   - **Scene caps measured** (`docs/re/font.md` §Limits, §Heap, new `tools/heap.py RAM.bin`): the scene is one

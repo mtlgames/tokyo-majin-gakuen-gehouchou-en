@@ -41,3 +41,4 @@ references/pipeline.md §Width gate: in-place data markers lose their tag in nar
 - references/translation.md §Review: reviewer fixes target the copy of a shared line in context (dedup'd batch rows); merging by batch row would change every copy. Needs a per-copy merge (here batches.py merge --single).
 - references/translation.md: a batch whose merge failed its check was never merged and nothing noticed (b087: 162 SC_S/81 rows untranslated for days); sweep for translated batch rows with no English in script/ (tools/unmerged.py) before calling Phase 6 done.
 - scripts/review_agent.py: bulk runs failed silently ("FAILED" with empty stderr) after a rate/usage limit; rerun the missing ones later.
+- references/platform-ps1.md: PCSX-Redux watch.lua on a RAM range logs DMA writes too (pc of the caller, "DMA channel 3 write" = CD sector into RAM): a quick way to find which file load filled a buffer.

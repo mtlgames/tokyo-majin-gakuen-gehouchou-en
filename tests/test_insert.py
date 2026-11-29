@@ -53,6 +53,33 @@ def test_mfp_rebuild_roundtrips():
 
 
 @need_disc
+def test_mscd_walk_and_grow():
+    """Every EFCADV/EFCSLG MSCD entry walks to its end and rebuilds identically; a grown string shifts the code
+    after it and every jump still lands on the same instruction."""
+    import mscd
+    for rel in ("DATS/EFFECT/EFCADV.MFP", "DATS/EFFECT/EFCSLG.MFP"):
+        data = open(TREE / rel, "rb").read()
+        for _, o, s in mfp.parse(data)[1]:
+            m = data[o:o + s]
+            if m[:4] == b"MSCD":
+                assert mscd.rebuild(m, {}) == m, (rel, o)
+    data = open(TREE / "DATS/EFFECT/EFCADV.MFP", "rb").read()
+    _, o, s = mfp.parse(data)[1][12]
+    m = data[o:o + s]
+    ins = mscd.walk(m)
+    text = next(p for p, op, _ in ins if op == 8)
+    new = mscd.rebuild(m, {text: b"A" * 61})
+    after = mscd.walk(new)
+    assert [op for _, op, _ in after] == [op for _, op, _ in ins]
+    pos = dict(zip((p for p, _, _ in ins), (p for p, _, _ in after)))
+    pos[int.from_bytes(m[8:12], "little")] = len(new) - (len(m) - int.from_bytes(m[8:12], "little"))
+    for (p, op, _), (q, _, _) in zip(ins, after):
+        if op == 5:
+            assert mscd.target(new, q) == pos[mscd.target(m, p)]
+    assert new[text + 6:text + 6 + 62] == b"A" * 61 + b"\0"
+
+
+@need_disc
 def test_embedded_fpk_entries_are_glyph_packs():
     """insert.EMBEDDED_FPK names MFP entries that are FPKs (the disc-swap box drew white without its pack)."""
     from insert import EMBEDDED_FPK

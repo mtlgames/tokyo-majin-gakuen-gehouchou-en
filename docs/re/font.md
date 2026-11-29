@@ -73,6 +73,13 @@ Fonts the screens draw from (marker build shows English in each):
   0x8013B24A.. in `work/qa/m5n/talk_ram/ram_030200.bin`, alternating 88BA 絢 / 8BA7 匡 = the marker name's digraph
   codes rendered from a kanji font): this is why `#0` draws as 絢 there. Find who fills that buffer (write watch)
   and from which font (NAME.MFP entry 5?) to fix the open name-entry bug.
+- **Staff roll (EFCADV entry 12, `ending_324` f27000-33000, session ay)**: draws English, but some digraphs show a
+  white box (`21`, `OX` of "21st Century FOX") or a kanji (`Ta` of "Tamotsu"). Its JP glyphs are FONT1+FONT2 codes
+  (732 + 22 of 754). At the roll, RAM holds ALL_ITEM.FPK (0x8013A514, built: has `Ta`, lacks `21`/`OX`) and the
+  SC_S 324 subset (0x8010EE40, 744). The kanji `Ta` sits at 0x8013A388 byte-equal to the original FONT2 glyph, which
+  is nowhere on the built disc: written by 0x8003418C (VRAM 4bpp -> RAM 2bpp read-back), first at f3476 = the same
+  RAM glyph-buffer family as the name-entry bug. Next: dump VRAM at the roll (where the glyph atlas lives, who
+  uploads it from which file), then put the roll's digraphs in that source.
 
 ## Dialogue box (measured, `work/qa/m5/s21/f004500.png` zoom)
 

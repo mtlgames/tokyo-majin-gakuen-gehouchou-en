@@ -50,7 +50,7 @@ chars with 2+ hiragana ending at a NUL (the test re-checks this). Font packs ins
   The marker build shows them as Japanese that never appears; mark them `noise` then.
 - Lists after `_` in segments (hometown provinces SC_S 141 seg 139, cast lists) are inside the page text as
   `[00]`-separated runs: their indexing is still unread (docs/re/text.md).
-- MSCD strings can't grow until its jump format is read; EXE strings need relocation past `max`.
+- MSCD strings grow in EFCADV/EFCSLG (`tools/mscd.py`, jumps relocated); EXE strings need relocation past `max`.
 - Item records (`extract.ITEM_FILES`) are `owner b1 b2 name[14] NUL`: b1/b2 often read as text (`Z黄龍`,
   `←魚の骨`) and names with kanji outside FONT1/2 lost their head (`桃園符` -> `符`). `extract.name14` snaps
   15/16-byte and truncated fields to the 14-byte name (338 entries, session i); `COMPOSE.MFP@B09` is now 大日如来.
