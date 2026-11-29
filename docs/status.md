@@ -2,8 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bi: hub cells + title cards fixed; full re-tour + vqa next. Build disc 1
-  `74b7f1ab` (330b2d3+), writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Phase:** 8. QA in the emulator (session bj: fixes below built; regen + re-tour running, then vqa. Build disc 1
+  `cb6ff046`, writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Session bj (Phase 8):**
+  - Last session's tour had failed (795/831, machine contention); rerun stopped for these fixes, then rebuilt.
+  - FIXED + seen (`work/qa/regen/hensei`, `sched_r1`): button-help glyph cells (D27: OFF INFO EQP / GO VIEW;
+    START INFO EQP / BACK VIEW), plaque "Deployed" (`gfx_menus.button_help`, `via_clut` edits a TIM in its game CLUT).
+  - FIXED: disc-swap art (D27), b017 terrain 瓦 "Roof", kawaraban #11-#20 (raw [20] prefix dropped: aligned),
+    page splits / icon collisions SC_S 21/151 (East India), 101, 103, 104 x2; glossary: "Shiki Rasha" = 14-letter
+    item-field short form.
+  - Waive candidates (game behaviour / data): b394 (empty help + white bar: same on the original ROM,
+    `work/qa/orig_b394/final.png`); 緋勇 龍斗 / 0月0日 in eq_test/hensei come from the JP save card the warp uses
+    (the English default name is Hiyu / Tats); ep1_end_movie FMV text (video).
+  - Open: equip-list tags 新 物 (source not in DETAILS/HENSEI TIM 0 or EQUIP*.MFP; look in VRAM of eq_test).
+  - **Running at session end:** regen all + `tools/tour.py -j 4` (`work/qa/regen_all.log`, `work/qa/tour_all.log`
+    ends with `tour_exit`). Then `qa_gate init --build build/tmgg_en_disc1.bin`, `tools/vqa.py -j 4`, fix.
 - **Session bi (Phase 8):**
   - Hub menu FIXED (seen `work/qa/regen/hub/warp.png`): OV_DTL draws single 25x25 cells via `0x800ED394(prim, col,
     row, x, y)` with an `addiu a3,zero,x` per cell (3 menus, 33 calls): `insert.CELL_X` moves them to a 25 px pitch,
