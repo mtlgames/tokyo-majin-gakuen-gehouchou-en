@@ -73,7 +73,8 @@ def todo() -> list:
 
 def apply(ch: str) -> int:
     """Fixes of one story report -> batch work/tl/rv_<ch> with only those rows (source rows from the b*.tsv)."""
-    fx = fixes((REP / f"{ch}.md").read_text("utf-8"))
+    # 【Name】 inside a row is the continuation-page speaker tag the renderer adds; reviewers copy it into fixes
+    fx = {k: re.sub(r"\s*【[^】]*】\s*", " ", v).strip() for k, v in fixes((REP / f"{ch}.md").read_text("utf-8")).items()}
     src = {}
     for p in sorted(TL.glob("b*.tsv")):
         if not p.name.endswith(".out.tsv"):
