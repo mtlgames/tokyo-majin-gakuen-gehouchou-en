@@ -2,8 +2,31 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bj: fixes below built; regen + re-tour running, then vqa. Build disc 1
-  `cb6ff046`, writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Phase:** 8. QA in the emulator (session bk: vqa of the full tour done, fixes below built; build disc 1
+  `76355bcd`+SC_S/93 fix, check.py 0, smoke ok).
+- **Session bk (Phase 8):**
+  - Full tour 831/831 (the 10 late scenes toured after regen `--frames 40000`); `qa_gate init --build`; `tools/vqa.py`
+    reviewed the 329 sheets without a verdict. Open issues (verdicts in `work/qa/tour/verdicts/`, list:
+    `grep ISSUE work/qa/vqa.log`):
+  - FIXED (built, re-tour of the 22 touched scenes ran at session end: `work/qa/tour_fix.log`): **D9 furigana never
+    blanked** (4036 item.30 / item.ruby / skill.44 fields kept JP: しょうだ, ひふだ, しきらしゃ): `insert.FURIGANA_GROUPS`
+    now writes them as `　` x max/2 when `en` is empty (not under `--no-en`). Orphan pages of s73 s81 s92 s93 s303
+    y1011 y1018 y1313 y1317 y2726 (+ SC_S/111, SC_I 2311/2611 from the last session). ending_333 prompt indented to
+    centre; config ` Frame` gets a space after the number.
+  - **Orphan pages game-wide: `python -X utf8 tools/orphans.py --count` = ~3050** (English page split where the JP
+    is one page, last page <= 14 letters). polish.md item; needs translator batches (dialogue line max 36 is a
+    hard cell limit). Not a phase 8 blocker per sheet, but vqa flags each one it sees.
+  - Open graphics (D5 = all graphics text English): **sword-grade badges** 新_物 上手物 業_物 大業物 神代物 in the equip
+    list (source FOUND: DETAILS.MFP 5 / HENSEI.MFP 2, `docs/re/graphics.md`; 3 cells ~8 px per grade: suggest tiny
+    caps NEW FINE SHARP GREAT DIVINE via `gfx_menus`); **yorimichi signboards** 如月骨董品店 / 瓦版屋 / 霊場 / 式神創成;
+    **next_episode map labels** 江戸城, 浦賀..; **disc_prompt** dark patches where 陰 was erased (x30-80 y15-90).
+  - Open engine: **vertical location captions** in 2-letter cells split words (s13, s141, s81, y710, y1118; boxes.tsv
+    `caption` note: "consider horizontal captions"). Options: horizontal caption (engine) or whole-word cells.
+  - Recheck: kawaraban_read #13/#14 still ~8 px right (sheet unchanged since the bj fix: fix did not take?).
+  - Standing non-bugs added to `docs/visual-qa-brief.md`: equip slot tabs Wp/n Ac/c1.. (D23), b394 (as original).
+    Old `issue` verdicts for these and for `Shiki Rasha` stay until the sheet is re-reviewed: after the re-tour run
+    `qa_gate init --build build/tmgg_en_disc1.bin` and `tools/vqa.py -j 4` (re-reviews changed sheets only; for
+    unchanged sheets with a stale issue, write a lead verdict file `work/qa/tour/verdicts/zz_lead.tsv`).
 - **Session bj (Phase 8):**
   - Last session's tour had failed (795/831, machine contention); rerun stopped for these fixes, then rebuilt.
   - FIXED + seen (`work/qa/regen/hensei`, `sched_r1`): button-help glyph cells (D27: OFF INFO EQP / GO VIEW;

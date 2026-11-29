@@ -30,7 +30,9 @@ Standing non-bugs, `ok`:
 - the hero's name 緋勇 龍斗 and a 0月 0日 date in menus: the warp's save card was made in Japanese (player data);
 - `Shiki Rasha` in 14-letter item-name fields (glossary short form); Japanese text baked into FMV videos;
 - the formation / schedule button help in tiny caps (OFF INFO EQP GO VIEW START BACK ...: D27);
-- the schedule activity tabs (L2/R2 panel) as 2x2-letter words (Rest, Spar, Lore, Roam ...: D23).
+- the schedule activity tabs (L2/R2 panel) as 2x2-letter words (Rest, Spar, Lore, Roam ...: D23), and the equip
+  slot tabs the same way (`Wp/n`, `Ac/c1`, `Ac/c2`, `Sh/ik`: D23);
+- battle b394: empty help box + white bar at the bottom left (the original ROM shows the same).
 
 ## Verdicts
 Your final message is only the verdict file, one line per id in the chunk, nothing else:
