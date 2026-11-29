@@ -435,7 +435,7 @@ def main(argv=None):
     opts_en = {k: {e["off"]: en_of(e) for e in v if en_of(e)} for k, v in opts.items()}
     used = jp_used()
     enc = Encoder(used)
-    enc.plan([t for t, english in pages.values() if english] + [t for _, _, t in strings]
+    enc.plan([t for t, english in pages.values() if english] + [("{fi}" if e.get("rot") else "") + t for _, e, t in strings]
              + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()])
     forms_drawn = set()
     open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
@@ -529,7 +529,7 @@ def main(argv=None):
     for d, e, text in strings:
         jp = TBL.encode(e["jp"])
         new_drawn = set()
-        b = enc.run(text, True, new_drawn)
+        b = enc.run(text, True, new_drawn, e.get("rot", False))  # rot: a vertical label, glyphs turned (D28)
         # drawn_as: the JP text whose packs draw this string (a slot reused for another screen: CODE_PATCHES)
         drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn))
         if e["id"] in moved:  # written to FREE_EXE, references repointed, old slot zeroed
