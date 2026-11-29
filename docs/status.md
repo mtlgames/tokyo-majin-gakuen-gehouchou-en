@@ -9,8 +9,20 @@ Updated at the end of every session. Keep it to what the next session needs; his
   into the 6 JSONs (batches b479-b486). BATTLE/REI_ENEM in `insert.GROWN_MSCD` + `GROWN_ONE` (only max-2 strings
   grow; growing all would turn 616 in-place cuts into glossary errors). Seen: b005 terrain "Dirt", b036 "Road" +
   unit panel "Samur." (panel name = 3 cells / 6 letters; "Samurai" drew a white 4th block). (5) 大 in the unit
-  panel is in the original too (`work/qa/b036_panel_orig.png`): a per-unit big kanji, still Japanese; next is
-  finding its source (EXE table 0x8001005C?) and deciding English. Stale states: regen all before the tour.
+  panel is in the original too (`work/qa/b036_panel_orig.png`) and is a pictogram (stick figure, green head dot in
+  the EFCEAT 402 tutorial art), not text: (5) closed. (4) b000_tri/start/square/waza routes now hold keys `*8`
+  (1-frame taps were missed); regen shows circle opens the unit command menu, so tri/start/square still need a
+  cancel (cross*8) before their key, and waza's down*8 lands on an enemy ("You cannot control enemy units").
+  - **Next (fix first): same blind spot in code files.** `python -X utf8 tools/one_char.py` lists 96 referenced
+    one-char strings not in the JSON. Real UI ones: SLPS data 0x800E3xxx (battle command plaque **技** at
+    0x800E3294, still Japanese in game `work/qa/b000tri_z.png`, pointer .word EXE+0xC53FC, 4-byte slot; also 技 at
+    0x800E34E4/35A4, 禁, 偶, ？, 強/弱, 陰/陽, 文 x3, 雹, 劉, は, 階, 合, kanji numerals 零..九 x2 + 壱..九,
+    fullwidth ０-９), OV_ADV 0x800ED46C.. (王地天道月 力龍 冷悲同友喜悩愛 遅速 ★), OV_MEM 〇..九, OV_SLG 【】『』.
+    Hits at SLPS 0x8002-0x8003xxxx are code (chance). Plan: extractor adds them (kind exe, max 2), translate;
+    plaque labels need 4 letters = 2 cells = 5 bytes: repoint the .word to a free slot (unused printf format
+    "now = %d , max = %d\n" at 0x80012EAC, 21 bytes, only printf at 0x800A8144 reads it). 技 plaque: "Arts"
+    (default taken, D23 short form; 4-letter plaque). Check each in game (cold boot, warp).
+  Stale states: regen all before the tour.
 - **Session be (Phase 8, battle HUD; notes `docs/re/hud.md`):**
   - Fixed (1) turn counter: 第/戦 are SIM_PACK sprites (were drawn as "Duel"), now "Rd" + blank (D25); number in
     digits via `insert.CODE_PATCHES` (12 EXE words, writecheck allows them) + numeral table / debug string as digit
