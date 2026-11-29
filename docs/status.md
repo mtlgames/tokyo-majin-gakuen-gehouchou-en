@@ -2,8 +2,24 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bh: choice menus extracted + translated; fix the vqa issues below,
-  then re-tour + vqa. Build disc 1 `b8dd34d3` (5f822f7), writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Phase:** 8. QA in the emulator (session bi: hub cells + title cards fixed; full re-tour + vqa next. Build disc 1
+  `74b7f1ab` (330b2d3+), writecheck 86 files 0 problems, check.py 0, smoke ok).
+- **Session bi (Phase 8):**
+  - Hub menu FIXED (seen `work/qa/regen/hub/warp.png`): OV_DTL draws single 25x25 cells via `0x800ED394(prim, col,
+    row, x, y)` with an `addiu a3,zero,x` per cell (3 menus, 33 calls): `insert.CELL_X` moves them to a 25 px pitch,
+    centred; `gfx_menus.MENU_CELLS` draws one word per cell group (Set Schedule, Side Trip, Save, Load, Settings, Next
+    Episode, Formation, Start Battle). Glossary hub line corrected (記録 = Save, 読込 = Load...).
+  - Signal Fire title card FIXED in source (all 144-wide EFCEAT title cards now keep ink in x<80, full height,
+    squeeze long words, "Bodhi- sattva"): check adv_select / s121 sheets of the new tour.
+  - Glossary: agents' choice-menu terms added as an unbound list (a table row flagged valid context variants).
+  - Formation legend (解 詳 装 / 出 + 2-cell word) source FOUND: DETAILS/HENSEI TIM 0, 12x12 glyph grid
+    (docs/re/graphics.md). Next: redraw it (cells are drawn singly at 12 px: English needs a tiny pixel font
+    abbreviation per cell; the same cells form 2-cell words 装備 詳細 戻る 実行 in the schedule / equip help).
+  - Regen: earlier 0xC0000142 failures were machine contention (another project's emulators); retry -j 4 fixed 579.
+    10 route entries always "fail" (no `warp: ok`; reijou_battle, reijou_party_battle, name_entry, ep1_end_movie,
+    ep1_end_save, ep10_end_save, ending_324/333, b000_tactics, b000_roster): their states are older.
+  - **Running at session end:** `tools/tour.py -j 4` (log `work/qa/tour_all.log`, ends with `tour_exit`). Then
+    `qa_gate init --build build/tmgg_en_disc1.bin`, `tools/vqa.py -j 4`, fix.
 - **Session bh (Phase 8):** a previous worker's vqa run (verdicts in `work/qa/tour/verdicts/`, 970 of 1409 sheets
   reviewed, 316 not ok) found these; status of each:
   - **Choice menus (~250 sheets): FIXED.** Options live in scene sub-entry 0 (34-byte slots), never extracted:
