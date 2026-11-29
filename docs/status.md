@@ -2,8 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bk: vqa of the full tour done, fixes below built; build disc 1
-  `76355bcd`+SC_S/93 fix, check.py 0, smoke ok).
+- **Phase:** 8. QA in the emulator (session bl: the 17 open vqa issues fixed or ruled; full regen + tour on the
+  new build, then vqa).
+- **Session bl (Phase 8):** fixes for every `not ok` sheet of session bk (`grep ISSUE work/qa/vqa2.log`):
+  - **Vertical location captions** (s13 s141 s172 y710 y1118 adv_*): `font.digraph_rot` + `insert.Encoder` draw
+    {fi}..{fo*} text with letters turned 90 degrees clockwise (reads down like a book spine; D28). Seen: s172
+    `work/qa/tour/s172/f000150.png` "Behind Sensoji—6 p.m.". 434 extra digraph codes.
+  - **Page-wait cursor over the last letter** ("without all", SC_S/111): `batches.fill` keeps a window's last line
+    to 35 letters; `batches.py render` re-rendered 189 files. Orphan pages 3059 -> 3317: now a `docs/polish.md`
+    line (phase 9 gate), and a standing non-bug in the vqa brief.
+  - Kawaraban #11-#23 left-shifted 8 px: the list centres by byte length; en padded with `　` to 6 bytes (tl kept).
+  - Disc-swap art (disc 2 prompt): 陰's drop shadow erased by copying the gold leaf from below (`gfx_menus.patch`).
+  - Sword-grade badges -> 3x10 caps NEW FINE SHARP GREAT DIVINE (CLUT 27; ink written as CLUT-0 transparent, so
+    index 8 grey or the kanji's old 14 white). Side-trip signboards (YORI_1/2 TIM 0) and next-episode map labels
+    (BGPIC 30: Uraga, Edo Castle) redrawn (`gfx_menus`). Not yet seen in game.
+  - Ruled standing non-bugs (D29): `【Kikyo 】` odd-name plate padding; turned captions; orphan pages (polish.md).
 - **Session bk (Phase 8):**
   - Full tour 831/831 (the 10 late scenes toured after regen `--frames 40000`); `qa_gate init --build`; `tools/vqa.py`
     reviewed the 329 sheets without a verdict. Open issues (verdicts in `work/qa/tour/verdicts/`, list:
