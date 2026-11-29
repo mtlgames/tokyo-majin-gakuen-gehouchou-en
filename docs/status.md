@@ -18,8 +18,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     `gfx_news.turned()`: wide blocks set turned (upright in game), narrow strips spine-style; checked on issue 4/8.
     **All 23 issues + NEWS.MFP page (group `newsmfp`, Gotenyama special, 480x1024 2x4 stitch) drawn**; 鬼 -> Oni
     per glossary. Build `1e332bba` disc 1: 699 images, writecheck 83 files 0 problems, smoke ok. Graphics left:
-    none known; in-game check of the news pages pending (never opened). Agent terms in `work/gfx/news_terms.tsv`
-    (gitignored scratch): add the useful ones to glossary.md "Graphics-only terms". Issue 18/19 No. box reads 第壱号.
+    none known; in-game check of the news pages pending (never opened). Agent terms in `gfx/news/terms.tsv`: add the useful ones to glossary.md "Graphics-only terms". Issue 18/19 No. box reads 第壱号.
     The tour sheets predate this build (only kawaraban-related sheets could differ): re-tour before the final init.
   - **Tour:** regen 815/825 (failures: reijou_battle, reijou_party_battle, name_entry, ep1_end_movie,
     ep1_end_save, ep10_end_save, ending_324, ending_333, b000_tactics, b000_roster: all 10 ok with
