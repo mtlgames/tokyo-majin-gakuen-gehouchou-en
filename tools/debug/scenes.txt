@@ -56,6 +56,13 @@ town save 4 card=work/saves/ep02_end.mcd
 # up to the save prompt. The disc-3 title menu differs (New Game route lands in load): ADV entries stay on disc 1.
 movie mode 14
 name_entry adv 0 11 route=r1*720
+# ADV system keys mid-scene (text speed 遅/速/自動, backlog ★感情入力 + emotion names: which key opens which?)
+adv_start adv 0 111 route=w900,start*8,w400
+adv_tri adv 0 111 route=w900,triangle*8,w400
+adv_select adv 0 111 route=w900,select*8,w400
+adv_square adv 0 111 route=w900,square*8,w400
+adv_square2 adv 0 111 route=w900,square*8,w300,square*8,w400
+adv_square3 adv 0 111 route=w900,square*8,w300,square*8,w300,square*8,w400
 ep1_end_movie adv 0 13 until=14 after=300
 ep1_end_save adv 0 13 until=7 after=300
 ep10_end_save adv 0 103 until=7 after=300

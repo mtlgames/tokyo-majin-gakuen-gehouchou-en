@@ -38,6 +38,10 @@ def slots():
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
     for addr, _, _ in insert.CODE_PATCHES:  # the turn-counter code words
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
+    for e, _, new, patches in insert.moves(insert.load_docs("data/*.json")):  # MOVED labels: new slot + repointed refs
+        out.setdefault(insert.EXE, []).append((insert.exe_off(new), insert.exe_off(new) + insert.MOVED[e["id"]]))
+        for rel, off, _ in patches:
+            out.setdefault(rel, []).append((off, off + 4))
     import gfx  # TIM pixel data the English images replace
     for rel, r in gfx.slots().items():
         out.setdefault(rel, []).extend(r)

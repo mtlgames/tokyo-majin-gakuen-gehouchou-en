@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bf: extractor blind spot fixed; tour + visual QA still to run, see below.
-  Build disc 1 `850ad086`, writecheck 83 files 0 problems, check.py 0).
+- **Phase:** 8. QA in the emulator (session bg: one-char code strings done; regen + tour + visual QA next.
+  Build disc 1 `46e2eee1`, writecheck 86 files 0 problems, check.py 0).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session bg (Phase 8):** one-char code strings (D26): `extract.sites` CODE1 + `one_ok` (own file / EXE ref,
+  overlay strings before the first code site, EXE code 0x80018000-0x800D0000 skipped) added 66 entries (b487).
+  `insert.MOVED` + `FREE_EXE` (6 SDK printf formats) relocate pointer-passed labels with full English, refs
+  repointed (`lui_of` asserts each lui serves only its addiu); writecheck allows them. Seen: battle plaque "Arts"
+  (`work/qa/b000tri_arts.png`). Not seen yet: 四大 birthday plate (name entry flow in `work/play/ne` no longer
+  reaches it on this build: the route skipped birthday), 遅/速 (square in ADV toggles only Auto:
+  `adv_square*` scenes), backlog emotion names, 階/合 (EXE 0x800A4120, a count + unit at y 0xB6), は (slot 0x83
+  x 0x3E y 2), 禁 (EXE 0x80023E38 inline copy, unit panel?), 陰/陽 (EXE 0x80088938). `one_char.py` now lists only
+  symbols (【】『』★？　０-９) and chance hits. New scenes: `adv_start/tri/select/square[2,3]`.
+  - **Next:** regen all states on this build, `tools/tour.py` all, `qa_gate init --build`, `tools/vqa.py` every
+    chunk; look for the D26 labels above in the sheets.
 - **Session bf (Phase 8):** (3) done: `extract.sites()` scans one-char MSCD strings; `extract.py --add` merged 286
   into the 6 JSONs (batches b479-b486). BATTLE/REI_ENEM in `insert.GROWN_MSCD` + `GROWN_ONE` (only max-2 strings
   grow; growing all would turn 616 in-place cuts into glossary errors). Seen: b005 terrain "Dirt", b036 "Road" +

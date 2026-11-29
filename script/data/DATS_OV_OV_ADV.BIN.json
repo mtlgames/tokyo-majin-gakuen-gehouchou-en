@@ -375,6 +375,76 @@
    "tl": "Hi-chan"
   },
   {
+   "id": "DATS/OV/OV_ADV.BIN@8A4",
+   "path": "",
+   "off": 2212,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED46C",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F0C"
+   ],
+   "jp": "王",
+   "en": "King",
+   "tl": "King"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8A8",
+   "path": "",
+   "off": 2216,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED470",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F08"
+   ],
+   "jp": "地",
+   "en": "Earth",
+   "tl": "Earth"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8AC",
+   "path": "",
+   "off": 2220,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED474",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F04"
+   ],
+   "jp": "天",
+   "en": "Heaven",
+   "tl": "Heaven"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8B0",
+   "path": "",
+   "off": 2224,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED478",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F00"
+   ],
+   "jp": "道",
+   "en": "Way",
+   "tl": "Way"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@8B4",
+   "path": "",
+   "off": 2228,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED47C",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+14388"
+   ],
+   "jp": "月",
+   "en": "/",
+   "tl": "/"
+  },
+  {
    "id": "DATS/OV/OV_ADV.BIN@8B8",
    "path": "",
    "off": 2232,
@@ -417,6 +487,148 @@
    "tl": "Saka"
   },
   {
+   "id": "DATS/OV/OV_ADV.BIN@AAC",
+   "path": "",
+   "off": 2732,
+   "max": 2,
+   "kind": "noise",
+   "note": "lookup key: strncmp against the player's name chars after 坂本 (OV_ADV 0x80102228); stays JP",
+   "addr": "800ED674",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+15660",
+    "DATS/OV/OV_ADV.BIN+15684"
+   ],
+   "jp": "力",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AB0",
+   "path": "",
+   "off": 2736,
+   "max": 2,
+   "kind": "noise",
+   "note": "lookup key: strncmp against the player's name chars after 坂本 (OV_ADV 0x80102270); stays JP",
+   "addr": "800ED678",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+156A8",
+    "DATS/OV/OV_ADV.BIN+156CC"
+   ],
+   "jp": "龍",
+   "en": ""
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AE4",
+   "path": "",
+   "off": 2788,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6AC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F38"
+   ],
+   "jp": "怒",
+   "en": "Anger",
+   "tl": "Anger"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AE8",
+   "path": "",
+   "off": 2792,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6B0",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F34"
+   ],
+   "jp": "冷",
+   "en": "Cold",
+   "tl": "Cold"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AEC",
+   "path": "",
+   "off": 2796,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6B4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F30"
+   ],
+   "jp": "悲",
+   "en": "Sad",
+   "tl": "Sad"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AF0",
+   "path": "",
+   "off": 2800,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6B8",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F2C"
+   ],
+   "jp": "同",
+   "en": "Pity",
+   "tl": "Pity"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AF4",
+   "path": "",
+   "off": 2804,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6BC",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F28"
+   ],
+   "jp": "友",
+   "en": "Pal",
+   "tl": "Pal"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AF8",
+   "path": "",
+   "off": 2808,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6C0",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F24"
+   ],
+   "jp": "喜",
+   "en": "Joy",
+   "tl": "Joy"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@AFC",
+   "path": "",
+   "off": 2812,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6C4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F20"
+   ],
+   "jp": "悩",
+   "en": "Worry",
+   "tl": "Worry"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B00",
+   "path": "",
+   "off": 2816,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6C8",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16F1C"
+   ],
+   "jp": "愛",
+   "en": "Love",
+   "tl": "Love"
+  },
+  {
    "id": "DATS/OV/OV_ADV.BIN@B04",
    "path": "",
    "off": 2820,
@@ -457,6 +669,34 @@
    "jp": "★質問入力",
    "en": "*Question",
    "tl": "*Question"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B2C",
+   "path": "",
+   "off": 2860,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6F4",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+163E0"
+   ],
+   "jp": "遅",
+   "en": "Slow",
+   "tl": "Slow"
+  },
+  {
+   "id": "DATS/OV/OV_ADV.BIN@B30",
+   "path": "",
+   "off": 2864,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ED6F8",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+1640C"
+   ],
+   "jp": "速",
+   "en": "Fast",
+   "tl": "Fast"
   },
   {
    "id": "DATS/OV/OV_ADV.BIN@B34",

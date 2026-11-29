@@ -76,6 +76,157 @@
    "tl": "Bad"
   },
   {
+   "id": "DATS/OV/OV_MEM.BIN@158",
+   "path": "",
+   "off": 344,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD20",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5590",
+    "DATS/OV/OV_TALK.BIN.w+1D78"
+   ],
+   "jp": "九",
+   "en": "9",
+   "tl": "9"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@15C",
+   "path": "",
+   "off": 348,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD24",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+558C"
+   ],
+   "jp": "八",
+   "en": "8",
+   "tl": "8"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@160",
+   "path": "",
+   "off": 352,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD28",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN.w+16DB4",
+    "DATS/OV/OV_MEM.BIN.w+5588",
+    "DATS/OV/OV_TALK.BIN.w+1D74"
+   ],
+   "jp": "七",
+   "en": "7",
+   "tl": "7"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@164",
+   "path": "",
+   "off": 356,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD2C",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5584",
+    "DATY/OV/OV_DTL.BIN+FA18"
+   ],
+   "jp": "六",
+   "en": "6",
+   "tl": "6"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@168",
+   "path": "",
+   "off": 360,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD30",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5580",
+    "DATS/OV/OV_TALK.BIN.w+1D70"
+   ],
+   "jp": "五",
+   "en": "5",
+   "tl": "5"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@16C",
+   "path": "",
+   "off": 364,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD34",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+557C",
+    "DATY/OV/OV_DTL.BIN+FADC"
+   ],
+   "jp": "四",
+   "en": "4",
+   "tl": "4"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@170",
+   "path": "",
+   "off": 368,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD38",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5578",
+    "DATS/OV/OV_TALK.BIN.w+1D6C"
+   ],
+   "jp": "三",
+   "en": "3",
+   "tl": "3"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@174",
+   "path": "",
+   "off": 372,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD3C",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+5574",
+    "DATY/OV/OV_DTL.BIN+FBAC"
+   ],
+   "jp": "二",
+   "en": "2",
+   "tl": "2"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@178",
+   "path": "",
+   "off": 376,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD40",
+   "refs": [
+    "DATS/OV/OV_ADV.BIN+22B8",
+    "DATS/OV/OV_MEM.BIN.w+5570",
+    "DATS/OV/OV_TALK.BIN.w+1D68"
+   ],
+   "jp": "一",
+   "en": "1",
+   "tl": "1"
+  },
+  {
+   "id": "DATS/OV/OV_MEM.BIN@17C",
+   "path": "",
+   "off": 380,
+   "max": 2,
+   "kind": "exe",
+   "addr": "800ECD44",
+   "refs": [
+    "DATS/OV/OV_MEM.BIN.w+556C",
+    "DATY/OV/OV_DTL.BIN+FC7C"
+   ],
+   "jp": "〇",
+   "en": "0",
+   "tl": "0"
+  },
+  {
    "id": "DATS/OV/OV_MEM.BIN@24D9",
    "path": "",
    "off": 9433,

@@ -191,17 +191,39 @@ def sites(d, rel):
             extra["term"] = "eof"  # fills its container entry exactly, no NUL
         out.append((s, e, kind, extra))
         done = e
+    spans = [(s, e) for s, e, _, _ in out]
     if not is_code(rel):  # one-char MSCD strings (土 terrain, 侍 units): too short for the 2-char seeds
-        spans = [(s, e) for s, e, _, _ in out]
         for m in MSCD1.finditer(d):
             s = m.start(1)
             if _sjis(d[s:s + 2]) and TBL.dec.get(bytes(d[s:s + 2])) and not any(a <= s <= b for a, b in spans):
                 out.append((s, s + 2, "mscd", {"slot": struct.unpack_from("<H", d, s - 4)[0]}))
-        out.sort()
+    else:  # one-kanji/kana code strings (技 plaque, numeral tables): data_json keeps those code points at
+        for m in CODE1.finditer(d):
+            s = m.start(1)
+            if (s % 4 == 0 or (s % 2 == 0 and d[s - 1] == 0)) and KANJI1.match(TBL.dec.get(bytes(d[s:s + 2]), "")) and not any(a <= s < b for a, b in spans):
+                out.append((s, s + 2, "exe", {"one": True}))
+    out.sort()
     return out
 
 
 MSCD1 = re.compile(rb"\x08\x00..\x03\x00(..)\x00", re.S)
+CODE1 = re.compile(rb"(?=([\x81-\x9f\xe0-\xef][\x40-\xfc])\x00)")  # after a NUL or 4-aligned (怒 after a .word)
+KANJI1 = re.compile(r"[ぁ-ヶ〇一-龥]$")
+
+
+def one_ok(rel, a, refs):
+    """A one-char code string is real when its own file or the resident EXE points at it, outside EXE code
+    (0x80018000-0x800D0000 hits are instruction bytes; overlay strings sit before the overlay's first lui+lo16 site;
+    overlays share one base, so another overlay's ref is chance)."""
+    if rel == EXE and 0x80018000 <= a < 0x800D0000:
+        return False
+    if rel != EXE:
+        if addr(rel, 0) is None:  # OV_TALK: base unknown
+            return False
+        sites_ = [int(s.split("+")[1], 16) for ss in code_refs().values() for s in ss if s.startswith(rel + "+")]
+        if a - addr(rel, 0) >= min(sites_, default=0):
+            return False
+    return any(r.split("+")[0].split(".w")[0] in (rel, EXE) for r in refs)
 
 
 _REFS = None
@@ -258,6 +280,9 @@ def data_json(rels):
     for path, base, d in leaves(rels[0]):
         for s, e, kind, extra in sites(d, rels[0]):
             s = name14(d, s, e, kind, rels[0])
+            if extra.pop("one", None) and not one_ok(rels[0], addr(rels[0], base + s) or 0,
+                                                     code_refs().get(addr(rels[0], base + s), [])):
+                continue
             if kind == "exe" and addr(rels[0], base + s) is not None:
                 a = addr(rels[0], base + s)
                 extra["addr"] = f"{a:08X}"

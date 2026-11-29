@@ -194,14 +194,86 @@ CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0
                 (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
                 (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034)]
 EXE = "SLPS_033.30"
+# One-cell code labels whose English needs more than the 2 JP bytes (技 -> Arts): written into free EXE space and
+# every reference repointed (.word, or lui + addiu whose lui serves only that addiu). Only labels passed by pointer
+# to a draw call (0x8003557C / 0x80035F30); inline 3-byte copies (禁 奇 偶) can't move. Entry id -> byte budget.
+MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,  # 技 plaque, equip tabs x2
+         "SLPS_033.30@D3E90": 6, "SLPS_033.30@D4228": 6, "SLPS_033.30@D4264": 6,  # 文 mon
+         "SLPS_033.30@D3F40": 6, "SLPS_033.30@D3F44": 6,  # 陽 陰
+         "SLPS_033.30@D4064": 6, "SLPS_033.30@D40B0": 6, "SLPS_033.30@D3E68": 6,  # 雹 劉 (name lists)
+         "DATS/OV/OV_ADV.BIN@B2C": 6, "DATS/OV/OV_ADV.BIN@B30": 6,  # 遅 速 text speed
+         # 四大 on the birthday plate (王 地 天 道: King Earth Heaven Way), backlog emotion names (怒 .. 愛)
+         **{f"DATS/OV/OV_ADV.BIN@{o:X}": 8 for o in (0x8A4, 0x8A8, 0x8AC, 0x8B0, *range(0xAE4, 0xB04, 4))}}
+# SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
+FREE_EXE = [(0x80013AA4, b"GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x\n"),
+            (0x80013930, b"SetGraphDebug:level:%d,type:%d reverse:%d\n"),
+            (0x800134F4, b"CD_newmedia: Read error (PT:%08x)\n"), (0x8001354C, b"CD_newmedia: %d dir entries found\n"),
+            (0x80013454, b"CdSearchFile: searching %s...\n"), (0x800135D0, b"CD_cachefile: %d files found\n")]
 
 
 def exe_off(addr):
     return addr - 0x80010000 + 0x800
 
 
+def lui_of(code, lo):
+    """File offset of the lui that the lo16 instruction at `lo` pairs with; asserts no other instruction uses it."""
+    w = int.from_bytes(code[lo:lo + 4], "little")
+    rs = (w >> 21) & 31
+    assert w >> 26 == 0x09, f"{lo:X}: not addiu"
+    for i in range(lo - 4, lo - 33 * 4, -4):
+        v = int.from_bytes(code[i:i + 4], "little")
+        if v >> 26 == 0x0F and (v >> 16) & 31 == rs:
+            break
+        assert not ((v >> 26) in (0x08, 0x09, 0x0D, 0x0F, 0x20, 0x21, 0x23, 0x24, 0x25) and (v >> 16) & 31 == rs), \
+            f"{lo:X}: base register rewritten before the lui"
+    else:
+        raise AssertionError(f"{lo:X}: no lui")
+    for j in range(i + 4, i + 33 * 4, 4):  # other users of the lui value before the register is rewritten
+        v = int.from_bytes(code[j:j + 4], "little")
+        op = v >> 26
+        if j != lo and op in (0x09, 0x0D, 0x20, 0x21, 0x23, 0x24, 0x25, 0x28, 0x29, 0x2B) and (v >> 21) & 31 == rs:
+            raise AssertionError(f"lui at {i:X} also serves {j:X}")
+        if j >= lo and op in (0x08, 0x09, 0x0D, 0x0F, 0x20, 0x21, 0x23, 0x24, 0x25) and (v >> 16) & 31 == rs:
+            break
+        if j >= lo and op == 0 and (v >> 11) & 31 == rs and v & 0x3F not in (0x08, 0x09):  # R-type writes rd
+            break
+    return i
+
+
+def moves(docs):
+    """[(entry, rel, new address, [(rel, file offset, new word)])] for the MOVED entries (packed into FREE_EXE)."""
+    exe = open(os.path.join(TREE, EXE), "rb").read()
+    assert all(exe[exe_off(a):exe_off(a) + len(s)] == s for a, s in FREE_EXE), "FREE_EXE: not the original bytes"
+    free = [[a, a + len(s)] for a, s in FREE_EXE]
+    out = []
+    for d in docs:
+        for e in d["entries"]:
+            if e["id"] not in MOVED:
+                continue
+            n = MOVED[e["id"]]
+            slot = next(f for f in free if f[1] - f[0] >= n)
+            new, slot[0] = slot[0], slot[0] + n
+            patches = []
+            for r in e["refs"]:
+                rel, off = r.split("+")
+                off = int(off, 16)
+                code = open(os.path.join(TREE, rel.replace(".w", "")), "rb").read()
+                if rel.endswith(".w"):
+                    patches.append((rel[:-2], off, new))
+                    continue
+                lui = int.from_bytes(code[lui_of(code, off):][:4], "little")
+                lo = int.from_bytes(code[off:off + 4], "little")
+                hi = (new + 0x8000) >> 16
+                patches.append((rel, lui_of(code, off), (lui & 0xFFFF0000) | hi))
+                patches.append((rel, off, (lo & 0xFFFF0000) | (new & 0xFFFF)))
+            out.append((e, d["files"][0], new, patches))
+    return out
+
+
 def grown_max(e):
-    """Byte budget of a data entry inside a GROWN_LISTS entry or a GROWN_MSCD file, else None."""
+    """Byte budget of a data entry inside a GROWN_LISTS entry or a GROWN_MSCD file or MOVED, else None."""
+    if e["id"] in MOVED:
+        return MOVED[e["id"]] - 1  # NUL
     rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
     if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2):
         return max(GROWN_MSCD[rel], e["max"])
@@ -402,12 +474,24 @@ def main(argv=None):
 
     drawn_by = []  # (codes the Japanese drew, codes the new text draws) per changed data string
     grown = {}  # file -> {offset in file: new string bytes} for GROWN_LISTS records
+    moved = {e["id"]: (new, patches) for e, _, new, patches in moves(data_docs)}
     for d, e, text in strings:
         jp = TBL.encode(e["jp"])
         new_drawn = set()
         b = enc.run(text, True, new_drawn)
         # drawn_as: the JP text whose packs draw this string (a slot reused for another screen: CODE_PATCHES)
         drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn))
+        if e["id"] in moved:  # written to FREE_EXE, references repointed, old slot zeroed
+            new, patches = moved[e["id"]]
+            assert len(b) <= grown_max(e) and b"\0" not in b, f"{e['id']}: {len(b)} bytes > moved max"
+            f = blob(EXE)
+            f[exe_off(new):exe_off(new) + MOVED[e["id"]]] = b.ljust(MOVED[e["id"]], b"\0")
+            for rel in d["files"]:
+                assert blob(rel)[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
+                blob(rel)[e["off"]:e["off"] + e["max"]] = bytes(e["max"])
+            for rel, off, word in patches:
+                blob(rel)[off:off + 4] = word.to_bytes(4, "little")
+            continue
         if (mx := grown_max(dict(e, files=d["files"]))) is not None:
             assert len(b) <= mx and b"\0" not in b, f"{e['id']}: {len(b)} bytes > grown max {mx}"
             for rel in d["files"]:
