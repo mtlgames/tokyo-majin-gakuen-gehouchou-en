@@ -181,6 +181,20 @@ GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/S
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
+# Battle turn counter (第N戦 top-left, EXE 0x80024A08): kanji numerals -> digits. Tens " t" come from the numeral
+# table 0x800D4D28 (now " 1".." 9","10", + "0 " at 0x4D3C), units "u " from the debug string 0x80012EC4 (now
+# "1 ".."9 ", " 1"); 11-19 and 21+ draw two cells, not three (docs/re/hud.md). (address, original, new word)
+CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0x94822ED6),
+                (0x80024A64, 0x24844D3A, 0x24842ED6), (0x80024AFC, 0x94440014, 0x94440016),
+                (0x80024B38, 0x94640014, 0x3C048001), (0x80024B58, 0x00431021, 0x00441021),
+                (0x80024B60, 0x804A0000, 0x804A2EC2), (0x80024B64, 0x804B0001, 0x804B2EC3),
+                (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
+                (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034)]
+EXE = "SLPS_033.30"
+
+
+def exe_off(addr):
+    return addr - 0x80010000 + 0x800
 
 
 def grown_max(e):
@@ -389,7 +403,8 @@ def main(argv=None):
         jp = TBL.encode(e["jp"])
         new_drawn = set()
         b = enc.run(text, True, new_drawn)
-        drawn_by.append(({c for c in map(code_of, RAW.sub("", e["jp"])) if c} - {0x8140}, new_drawn))
+        # drawn_as: the JP text whose packs draw this string (a slot reused for another screen: CODE_PATCHES)
+        drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn))
         if (mx := grown_max(dict(e, files=d["files"]))) is not None:
             assert len(b) <= mx and b"\0" not in b, f"{e['id']}: {len(b)} bytes > grown max {mx}"
             for rel in d["files"]:
@@ -402,6 +417,12 @@ def main(argv=None):
             f = blob(rel)
             assert f[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
             f[e["off"]:e["off"] + e["max"]] = b
+    if not args.no_en:
+        f = blob(EXE)
+        for addr, old, new in CODE_PATCHES:
+            o = exe_off(addr)
+            assert f[o:o + 4] == old.to_bytes(4, "little"), f"EXE {addr:08X}: not the original code"
+            f[o:o + 4] = new.to_bytes(4, "little")
     for rel, new in grown.items():  # after the in-place writes: a grown entry shifts the entries after it
         if rel in GROWN_MSCD:
             f = bytes(blob(rel))

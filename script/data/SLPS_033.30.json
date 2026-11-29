@@ -223,8 +223,8 @@
     "SLPS_033.30.w+C557C"
    ],
    "jp": "【戦闘の流れ】【戦術指南】",
-   "en": "【Turn Flow】【Tactics】",
-   "tl": "【Turn Flow】【Tactics】"
+   "en": "[Turn Flow] [Tactics]",
+   "tl": "[Turn Flow] [Tactics]"
   },
   {
    "id": "SLPS_033.30@F94",
@@ -841,8 +841,8 @@
     "SLPS_033.30.w+C561C"
    ],
    "jp": "【リピート速度】",
-   "en": "【Repeat Rate】",
-   "tl": "【Repeat Rate】"
+   "en": "[Repeat Rate]",
+   "tl": "[Repeat Rate]"
   },
   {
    "id": "SLPS_033.30@1500",
@@ -1605,13 +1605,15 @@
    "path": "",
    "off": 14020,
    "max": 24,
-   "kind": "noise",
+   "kind": "exe",
    "addr": "80012EC4",
    "refs": [
     "SLPS_033.30+98994"
    ],
+   "note": "debug printf format reused as the turn counter's units table (insert.CODE_PATCHES): one cell per entry",
+   "drawn_as": "壱弐参四伍六七八九拾",
    "jp": "敵人数 = %d , 霊場 = %d[0A]",
-   "en": ""
+   "en": "1 2 3 4 5 6 7 8 9  1"
   },
   {
    "id": "SLPS_033.30@36FC",
@@ -3049,11 +3051,12 @@
    "id": "SLPS_033.30@C5528",
    "path": "",
    "off": 808232,
-   "max": 20,
-   "kind": "noise",
+   "max": 22,
+   "kind": "exe",
    "addr": "800D4D28",
-   "jp": "壱弐参四伍六七八九拾",
-   "en": ""
+   "note": "turn counter numerals (insert.CODE_PATCHES): one cell per entry, + \"0 \" in the 2 padding bytes after",
+   "jp": "壱弐参四伍六七八九拾[00][00]",
+   "en": " 1 2 3 4 5 6 7 8 9100 "
   },
   {
    "id": "SLPS_033.30@C5CEB",

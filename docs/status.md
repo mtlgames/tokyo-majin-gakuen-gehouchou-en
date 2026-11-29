@@ -2,9 +2,27 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bd: news graphics, tour and visual QA in progress, see below; Phase 7 re-closed session bb after the phase-7 review: build green,
-  writecheck 63 files 0 problems, check.py incl. box gate 0 problems, smoke ok; build disc 1 `0912385b`).
+- **Phase:** 8. QA in the emulator (session be: battle HUD fixes from the vqa trial; tour + visual QA still to run, see below.
+  Build disc 1 `da966c4d`, writecheck 83 files 0 problems, check.py 0, smoke ok).
   Progress: `python -X utf8 tools/batches.py progress`; unmerged batch rows: `python -X utf8 tools/unmerged.py`.
+- **Session be (Phase 8, battle HUD; notes `docs/re/hud.md`):**
+  - Fixed (1) turn counter: 第/戦 are SIM_PACK sprites (were drawn as "Duel"), now "Rd" + blank (D25); number in
+    digits via `insert.CODE_PATCHES` (12 EXE words, writecheck allows them) + numeral table / debug string as digit
+    tables (JSON `drawn_as` field: packs of another string). Seen 2-41 (`work/qa/tseq*`, `tools/lua/turn_seq.lua`).
+  - Fixed (2) `[Turn Flow ]`: odd-length 【term】 padded a space inside the bracket; inline odd terms now ASCII
+    `[term]` (SLPS F78 x2, Repeat Rate, EFCSLG tutorial terms, BATTLE 【Victory】 x502). Plates 【Name】 untouched.
+    `batches.data_bytes` now counts ASCII [ ] as letters (as the encoder does).
+  - **Next, (3) extractor blind spot (fix first):** one-kanji MSCD strings are not extracted (text op `08 00 xx 00
+    xx 00` + 1 SJIS char + NUL): BATTLE.MFP 240 (terrain 雪 溝 泥 土 板 畳 道 沼 木..., units 侍 鴉 蛾 顎 ...: b005's
+    土 terrain label), REI_ENEM 11 (顎), EFCSLG 17 (五行 木火土金水), EFCADV 2, SIKI_SCR 6, STAT_SCR 10. Sweep code:
+    regex `rb'\x08\x00.\x00.\x00([\x81-\x9f\xe0-\xef][\x40-\xfc])\x00'` at offsets not in the JSON. Add them in
+    extract.py (min length), translate; BATTLE/REI_ENEM are in place (2 bytes = 1 cell = 2 letters): grow them
+    (add to `insert.GROWN_MSCD`, check the battle heap per D24) rather than 2-letter cuts.
+  - Still open from the trial: (4) b000_start / b000_tri sheets: help box stays up (fix scene routes);
+    (5) b000_waza unit panel 大 beside "Thug": EXE noise table 0x8001005C `命生健大勇刃刀拳力剣耐...` (25 kanji,
+    ref 0x8001656C) is the likely source: compare with the original, translate as a 1-cell table if it is a trait.
+  - Then: regen all states on this build, `tools/tour.py` (incl. the 10 left below), `qa_gate init --build`,
+    `tools/vqa.py` for every chunk.
 - **Session bd (Phase 8):** wave 1 committed (b806950); haiku (EFCEAT 337-372) + captions (522-546, 548-550)
   redrawn (553 images, 5ef3812); 第N戦 label is EFCEAT 403 (efceat_misc, done). News: `tools/gfx_news.py` +
   `gfx/news/NN.txt` per issue (README there; page = 360x768 upright from TIMs b+3,2,1 | left half of b+7,6,5;

@@ -176,7 +176,8 @@ def dup_key(u):
 def data_bytes(en):
     """In-place byte count of an English data string: ASCII runs pair into 2-byte digraphs, kept chars 2 bytes."""
     n = 0
-    for m in re.finditer(r"\[[0-9A-Fa-f]{2}\]|[^\[\]【】Ψσ　]+|.", en):
+    # as insert.Encoder.chunks: a raw [xx] byte first, else every CHARSET char (ASCII [ ] too) joins the letter run
+    for m in re.finditer(r"\[[0-9A-Fa-f]{2}\]|(?:(?!\[[0-9A-Fa-f]{2}\])[ -~…—éè])+|.", en):
         s = m[0]
         n += 1 if RAWB.fullmatch(s) else 2 if s in KEEP_CHARS else len(s) + len(s) % 2
     return n

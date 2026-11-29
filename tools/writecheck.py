@@ -36,6 +36,8 @@ def slots():
             if e["kind"] != "noise":
                 for rel in d["files"]:
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
+    for addr, _, _ in insert.CODE_PATCHES:  # the turn-counter code words
+        out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
     import gfx  # TIM pixel data the English images replace
     for rel, r in gfx.slots().items():
         out.setdefault(rel, []).extend(r)
