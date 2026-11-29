@@ -2,7 +2,8 @@
 
     python -X utf8 tools/batches.py split [--size 3500] [--only PREFIX]  work/tl/bNNN.tsv + build/terms_bNNN.txt
     python -X utf8 tools/batches.py check [bNNN ...]   a batch's .out.tsv; with no batch, all shipped English (check.py)
-    python -X utf8 tools/batches.py merge bNNN ... [--overwrite]   check, then write the English into script/
+    python -X utf8 tools/batches.py merge bNNN ... [--overwrite] [--single]   check, then write the English into script/
+                                       (--single: only the named units, not their identical copies)
     python -X utf8 tools/batches.py speakers           speaker tags with no row in glossary.md ## Speakers
     python -X utf8 tools/batches.py progress           translated / total units and JP chars, per bank / group
 
@@ -409,9 +410,11 @@ def apply(u, en, speakers):
         e["en"] = en
 
 
-def merge(new, overwrite, by_id, dups, speakers):
-    """Refuses to replace different English unless told to, before anything is written."""
-    targets = [(x, en) for i, en in new.items() for x in dups[dup_key(by_id[i])]]
+def merge(new, overwrite, by_id, dups, speakers, single=False):
+    """Refuses to replace different English unless told to, before anything is written.
+    single: write only the named unit, not its identical copies (a context fix to one copy of a shared line;
+    re-merging the batch that owns the line with --overwrite would undo it)."""
+    targets = [(x, en) for i, en in new.items() for x in ([by_id[i]] if single else dups[dup_key(by_id[i])])]
     if not overwrite:
         for u, en in targets:
             if current(u) and current(u) != en:
@@ -468,7 +471,8 @@ def main(argv):
         print(f"render: {len(changed)} files changed")
         return 0
     overwrite = "--overwrite" in args
-    names = [a for a in args if a != "--overwrite"]
+    single = "--single" in args
+    names = [a for a in args if a not in ("--overwrite", "--single")]
     if cmd == "check" and not names:
         bad = [f"{u['id']}: {p}: {current(u)!r}" for u in by_id.values() if current(u)
                for p in problems(u, current(u), gl)]
@@ -487,7 +491,7 @@ def main(argv):
         if cmd == "merge" and not bad:
             add_speakers({i[4:]: en for i, en in rows.items() if i.startswith("spk:")})
             gl = glossary()
-            merge({i: en for i, en in rows.items() if not i.startswith("spk:")}, overwrite, by_id, dups, gl[1])
+            merge({i: en for i, en in rows.items() if not i.startswith("spk:")}, overwrite, by_id, dups, gl[1], single)
     return 1 if failed else 0
 
 

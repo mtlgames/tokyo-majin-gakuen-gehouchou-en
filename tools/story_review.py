@@ -3,6 +3,7 @@
     python -X utf8 tools/chapters.py && python -X utf8 $SKILL/scripts/qa_gate.py init work/qa/story/manifest.tsv work/qa/story/chapters --glob "*.txt"
     python -X utf8 tools/story_review.py run [CHAPTER ..] [--jobs 4] [--spec claude]  # chapters with no current verdict
     python -X utf8 tools/story_review.py apply [CHAPTER ..]  # ```fixes -> work/tl/rv_<chapter>; then batches.py merge --overwrite
+        # rows that are copies of a shared line -> work/tl/rv_<chapter>_ctx: batches.py merge --overwrite --single
     python -X utf8 tools/story_review.py polish              # Minors of every batch + story report -> docs/polish.md (new ids)
 
 Reports: work/qa/story/reports/<chapter>.md. `run` writes the verdict from each report's Assessment into
@@ -77,11 +78,13 @@ def apply(ch: str) -> int:
             for l in p.read_text("utf-8").splitlines():
                 if l.split("\t")[0] in fx:
                     src.setdefault(l.split("\t")[0], l)
-    if not src:
-        return 0
-    (TL / f"rv_{ch}.tsv").write_text("".join(l + "\n" for l in src.values()), "utf-8", newline="\n")
-    (TL / f"rv_{ch}.out.tsv").write_text("".join(f"{k}\t{fx[k]}\n" for k in src), "utf-8", newline="\n")
-    return len(src)
+    # ids that are no batch row are copies of a shared line: rv_<ch>_ctx, merged with --single
+    ctx = [k for k in fx if k not in src]
+    for name, rows in ((f"rv_{ch}", list(src)), (f"rv_{ch}_ctx", ctx)):
+        if rows:
+            (TL / f"{name}.tsv").write_text("".join((src.get(k, k)) + "\n" for k in rows), "utf-8", newline="\n")
+            (TL / f"{name}.out.tsv").write_text("".join(f"{k}\t{fx[k]}\n" for k in rows), "utf-8", newline="\n")
+    return len(fx)
 
 
 def minors(text: str) -> list:
