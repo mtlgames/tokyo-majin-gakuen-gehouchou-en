@@ -96,8 +96,9 @@ def main():
         for b, s in picked:
             left = [g for bb, ss, g in sorted(segs) if (bb, ss) == (b, s) and g and key(b, s, g) not in seen
                     and not (OUT / f"{b}_{s}" / f"s{g}").is_dir()]
-            # big scenes get one start per 60 unshown segments, spaced out, so they don't make a long tail of rounds
-            for i in range(0, len(left), 60):
+            # one start per 10 unshown segments, spaced out: a round lasts as long as its slowest run anyway, and the
+            # tail is short branches (4-segment groups in SC_S/212) that one start per scene per round crawls through
+            for i in range(0, len(left), 10):
                 todo.append(((b, s), left[i]))
         print(f"shift round {r + 1}: {len(todo)} runs, {len(seen)} shown", flush=True)
         if not todo:

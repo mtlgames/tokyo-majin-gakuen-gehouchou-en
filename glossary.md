@@ -205,7 +205,7 @@ a term across rows)
 - Discs: 陰之章 Yin Chapter, 邪之章 Evil Chapter. Save cards: 無題 Untitled, 不可 Unusable.
 - Turn banners: 味方行動 Ally Turn, 敵行動 Enemy Turn, 勝負 Fight!. Battle cards: 勝利条件 Victory Condition; places as
   `gfx/cards.tsv` (e.g. 小塚原刑場 Kozukappara Grounds, 鈴ヶ森刑場 Suzugamori Grounds, 龍泉寺地下 Ryusenji Temple Basement).
-- Hub buttons (the menus draw single-word cells: insert.CELL_X): 予定入力 Set Schedule, 寄り道 Side Trip, 記録 Save,
+- Hub buttons (the menus draw single-word cells: insert.CELL_X): 予定入力 Set Schedule, 寄り道 Detour (the 寄り道 screen's plaque is EXE text, 6 bytes max), 記録 Save,
   読込 Load, 設定 Settings, 次の話へ Next Episode, 編成 Formation, 戦闘開始 Start Battle; unused rows 戦場確認 Check
   Battlefield, あらすじ Story So Far, 分岐選択 Choose Branch, 辞書 Book;
   剣戟之間 Hall of Clashing Swords, 闘将!! 拉麺洞 Fight!! Ramen Den.

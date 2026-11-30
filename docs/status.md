@@ -2,9 +2,20 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bo: left: text coverage tail + waivers `docs/text_unshown.tsv`).
-- **Session bo (Phase 8):** build disc 1 `f5a03d24`, smoke ok, `qa_gate check` exit 0 (1423 sheets), inkbox gate
-  7 rows all centred (`python -X utf8 tools/inkbox_gate.py`).
+- **Phase:** 9. Release (Phase 8 done-when met in session bo; next: polish.md, story-pass currency, release script).
+- **Next (Phase 9):** `docs/polish.md` has **5069 unticked lines** (orphan pages line + reviewer Minors): fix or
+  `waived: reason` each (translator batches for the Minors), keeping every chapter's story-pass verdict current
+  (`qa_gate.py check work/qa/story/manifest.tsv ...`). Then `tools/release.py` (does not exist yet: write it per the
+  skill §Release: qa_gate on both manifests, `tools/cover.py --report-only` (textcover), boxes, inkbox_gate, jp_left,
+  debug tool off, xdelta per .bin + re-apply verify, zip = patch + README with base hashes). Known gaps for jp_left
+  to settle: one-char EXE strings never seen (四大 birthday plate in OV_ADV, 遅/速, 階/合, 禁, 陰/陽: session bg).
+- **Session bo (Phase 8, done):** build disc 1 `42f74574` (disc 2 `db1be787`, disc 3 `6d40ca48`), smoke ok,
+  `qa_gate check work/qa/tour/manifest.tsv work/qa/tour/verdicts` exit 0 (1423 sheets, stamped this build),
+  inkbox gate 7 rows all centred (`python -X utf8 tools/inkbox_gate.py`), **text coverage 14827/14827, textcover
+  exit 0, no waivers** (`python -X utf8 tools/cover.py --report-only`; scope: ADV scenario segments only; data
+  tables / EXE / MSCD text stand on boxes.tsv shots + tour vqa).
+  - 寄り道 is now **Detour** everywhere (hub graphic said Side Trip, the 寄り道 screen plaque is 6-byte EXE text
+    "Detour"); glossary updated. Signboards (`yorimichi`) and next-episode map labels (`next_episode`) seen English.
   - Session bn's leftovers were done by an unlogged worker (commits 1c15e9f, e44881a): shop buy list drops the price
     unit, battle 'cannot control' box centred, stress entries toured + vqa'd, `cover.py --shift` segment warp.
   - Hub menu: "Side Trip" sat 5 px left (its 3 cells are left of the column centre, like 寄り道 in the original):
@@ -13,7 +24,7 @@ Updated at the end of every session. Keep it to what the next session needs; his
     (`work/qa/disc_box`, lid_at.lua). Title menu checked by compare with the JP (same centres 47/271; art behind it
     defeats inkbox). Kawaraban grid is left-aligned by design (6-byte padded cells), no row.
   - **Coverage:** `cover.py --shift` resumable (tried segments = `work/qa/cover/<scene>/s<seg>/`); now one start
-    per 60 unshown segments per scene per round. Runs on a copy `work/cover_build/` so build/ can be rebuilt.
+    per 10 unshown segments per scene per round (finished in 13 rounds; every start showed its own segment). Runs on a copy `work/cover_build/` so build/ can be rebuilt.
     Start detached: `Start-Process python -ArgumentList '-X','utf8','tools/cover.py','--shift','80','-j','6','--cue',
     'work/cover_build/tmgg_en_disc1.cue' -WindowStyle Hidden -RedirectStandardOutput work\qa\cover_shiftN.log`.
     If killed, delete the partial `s*` dirs (no "final frame"/"no new segment" in log.txt) before restarting.
