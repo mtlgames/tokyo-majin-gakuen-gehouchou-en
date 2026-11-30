@@ -20,4 +20,6 @@
 0x136C  bits story flags (EXE 0x800459DC set_flag(id, on) -> bit array at B+0x126C; ~0x1B8 ids)        code
 #       flag 100+i = party unit i joined (record 0x13C + i*0x2C; EXE 0x8006CC7C); 0x1378=0xFFF0, 0x137A=0xFFFF,
 #       0x137C=0x000F sets all 32 (entry hensei_party shows 16 units on the 編成 grid)                        verified
+0x1CF8  u32  money (文); the shop shows 8 digits, 99999999 at most (0x1CA0-0x1D00 also holds words that hang the
+#       hub when poked: leave the rest alone)                                                           verified
 0x1EBB  u8   XOR of block[0x100:0x1EBB]; 0x1EBC u8 SUM (low 8 bits) of the same range                    verified

@@ -9,6 +9,7 @@
 --   save M       Continue from the card's slot-1 file (lands in mode 2 hub, 4 town or 0 battle), expect mode M.
 -- Options (key=value, any kind): route=TAPS played after landing, before the check (see play());
 -- until=M then taps R1+circle until the game reaches mode M (after=N frames before the shot, default 60);
+-- name=HEX (adv kind: 8 SJIS bytes written as surname and given name at release, stress case);
 -- hub=S (save kind, hub landing) sets the OV_DTL hub state byte to S before the route (0x11 = 寄り道 menu);
 -- dark=1 accepts a screen that stays black (known gaps only, see scenes.txt); card=/disc= are read by regen.py (card to boot with, disc 1-3); ep=/part= (mode kind) set G+0x110/0x112.
 -- Every kind logs "warp: ok" only after the RAM check passes; tools/debug/regen.py asserts on it.
@@ -112,7 +113,16 @@ L.on_frame(function(n)
   end
   if state == "hold" then
     w16(m, o + 0x10c, bank); w16(m, o + 0x10e, id); w16(m, o + 0x110, ep); w16(m, o + 0x112, part)
-    if n >= at then landed(n, 0); L.log("warp: released at frame " .. n) end
+    if n >= at then
+      landed(n, 0); L.log("warp: released at frame " .. n)
+      -- name=HEX (8 SJIS bytes): stress case, surname and given name (save block +0x110 / +0x126, RAM 0x801FCCDC)
+      if opt.name then
+        for i = 0, 7 do
+          local b = tonumber(opt.name:sub(i * 2 + 1, i * 2 + 2), 16)
+          m[0x1FCDEC + i] = b; m[0x1FCE02 + i] = b
+        end
+      end
+    end
   end
   if state == "land" and n >= at then
     -- hub=S: the between-episode hub is OV_DTL; its state byte *(*(u32 *)0x8010B8B8) picks the screen (0x11 寄り道)

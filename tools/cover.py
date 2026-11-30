@@ -49,7 +49,14 @@ def run(scene, cue, frames, scenes):
            "--var", f"SCENE='{name}'", "--var", f"SCENES=[[{scenes.as_posix()}]]"]
     p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     log = (out / "log.txt").read_text(encoding="utf-8", errors="replace") if (out / "log.txt").is_file() else ""
-    return name, log.count("TEXT "), "cover: left ADV" in log, p.returncode
+    return name, log.count("TEXT "), "cover: no new segment" in log, p.returncode
+
+
+def done(b, s):
+    """A finished earlier run of this scene (its log saw text and reached its end): --resume skips it."""
+    log = OUT / f"{b}_{s}" / "log.txt"
+    t = log.read_text(encoding="utf-8", errors="replace") if log.is_file() else ""
+    return "TEXT " in t and ("final frame" in t or "cover: no new segment" in t)
 
 
 def main():
@@ -59,6 +66,7 @@ def main():
     ap.add_argument("-j", type=int, default=4)
     ap.add_argument("--frames", type=int, default=60000)
     ap.add_argument("--report-only", action="store_true", help="skip the runs, report on the logs there are")
+    ap.add_argument("--resume", action="store_true", help="skip scenes whose last run finished")
     a = ap.parse_args()
     segs = segments()
     assert all(g < 0x1000 and s < 0x1000 for _, s, g in segs), "key fields overflow"
@@ -69,7 +77,8 @@ def main():
     allsc = sorted({(b, s) for b, s, _ in segs})
     scenes.write_text("".join(f"{b}_{s} adv {BANKS[b]} {s} until=99\n" for b, s in allsc), encoding="utf-8")
     if not a.report_only:
-        todo = [x for x in allsc if not a.names or any(fnmatch.fnmatch(f"{x[0]}/{x[1]}", g) for g in a.names)]
+        todo = [x for x in allsc if (not a.names or any(fnmatch.fnmatch(f"{x[0]}/{x[1]}", g) for g in a.names))
+                and not (a.resume and done(*x))]
         print(f"{len(todo)} scenes, {a.j} at a time", flush=True)
         with ThreadPoolExecutor(a.j) as ex:
             for name, n, left, rc in ex.map(lambda x: run(x, a.cue, a.frames, scenes), todo):

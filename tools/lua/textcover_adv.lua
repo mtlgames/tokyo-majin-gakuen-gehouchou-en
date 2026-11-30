@@ -4,8 +4,8 @@
 -- interpreter); a pointer that matches a segment start of the table is logged. Bank and scene id come from
 -- G = *(u32 *)0x800E3BE0 (+0x10c, +0x10e). Key = bank << 24 | scene << 12 | segment (tools/cover.py writes the
 -- matching work/qa/cover/strings.tsv). Other overlays load at the same base: check OV_ADV's code words first.
--- STOP=1: end the run once the game has been out of ADV (mode 2) for 600 frames after the first segment.
-local seen, last, out, any = {}, -1, 0, false
+-- STOP=1: end the run once no new segment has started for IDLE frames (default 9000) after the first one.
+local seen, last, out, any, cnt, idle_from = {}, -1, -1, false, 0, 0
 local function u16(m, a) a = a & 0x1fffff; return m[a] + m[a + 1] * 256 end
 local function u32(m, a) return u16(m, a) + u16(m, a + 2) * 65536 end
 L.on_frame(function(n)
@@ -24,13 +24,14 @@ L.on_frame(function(n)
         if t + u16(m, t + 2 * seg) * 4 ~= p then seg = nil end
         if seg then
           local key = (m[(g & 0x1fffff) + 0x10c] << 24) | (u16(m, g + 0x10e) << 12) | (seg & 0xfff)
-          if not seen[key] then seen[key] = true; any = true; L.log(string.format("TEXT %X", key)) end
+          if not seen[key] then seen[key] = true; any = true; cnt = cnt + 1; L.log(string.format("TEXT %X", key)) end
         end
       end
     end
   end
   if STOP and any then
-    if u16(m, g + 0x100) == 2 then out = 0 else out = out + 1 end
-    if out >= 600 then L.log("cover: left ADV at frame " .. n); L.finish(0) end
+    -- the hub runs in mode 2 like ADV, so a mode test never fires: stop once no new segment came for IDLE frames
+    if out ~= cnt then out = cnt; idle_from = n end
+    if n - idle_from >= (IDLE or 9000) then L.log("cover: no new segment since frame " .. idle_from); L.finish(0) end
   end
 end)
