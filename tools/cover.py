@@ -11,6 +11,7 @@ Waivers: docs/text_unshown.tsv. Exit = textcover.py's (1 while any segment is ne
 import argparse
 import fnmatch
 import json
+import re
 import subprocess
 import sys
 from concurrent.futures import ThreadPoolExecutor
@@ -21,6 +22,7 @@ from regen import ROOT, SKILL, pick_cue  # noqa: E402
 
 BANKS = {"SC_S": 0, "SC_Y": 1, "SC_I": 2}  # G+0x10c (docs/re/debug.md)
 OUT = ROOT / "work" / "qa" / "cover"
+IDLE = 9000
 
 
 def segments():
@@ -37,19 +39,25 @@ def key(b, s, g):
     return BANKS[b] << 24 | s << 12 | g
 
 
-def run(scene, cue, frames, scenes):
+def shown():
+    """Keys every log under OUT has logged."""
+    return {int(k, 16) for f in OUT.rglob("log.txt")
+            for k in re.findall(r"^TEXT ([0-9A-F]+)", f.read_text(encoding="utf-8", errors="replace"), re.M)}
+
+
+def run(scene, cue, frames, scenes, shift=0):
     b, s = scene
     name = f"{b}_{s}"
-    out = OUT / name
+    out = OUT / name / f"s{shift}" if shift else OUT / name
     (out / "log.txt").unlink(missing_ok=True)
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "emu.py"), str(pick_cue(cue, 1)),
            "--out", str(out), "--frames", str(frames),
            "--script", str(ROOT / "tools/lua/redux_getlocl.lua"), "--script", str(ROOT / "tools/debug/warp.lua"),
            "--script", str(ROOT / "tools/lua/textcover_adv.lua"), "--var", "STOP=1",
-           "--var", f"SCENE='{name}'", "--var", f"SCENES=[[{scenes.as_posix()}]]"]
+           "--var", f"SCENE='{name}'", "--var", f"SCENES=[[{scenes.as_posix()}]]", "--var", f"SHIFT={shift}", "--var", f"IDLE={IDLE}"]
     p = subprocess.run(cmd, capture_output=True, text=True, encoding="utf-8", errors="replace")
     log = (out / "log.txt").read_text(encoding="utf-8", errors="replace") if (out / "log.txt").is_file() else ""
-    return name, log.count("TEXT "), "cover: no new segment" in log, p.returncode
+    return f"{name}+{shift}", log.count("TEXT "), "cover: no new segment" in log, p.returncode
 
 
 def done(b, s):
@@ -67,7 +75,12 @@ def main():
     ap.add_argument("--frames", type=int, default=60000)
     ap.add_argument("--report-only", action="store_true", help="skip the runs, report on the logs there are")
     ap.add_argument("--resume", action="store_true", help="skip scenes whose last run finished")
+    ap.add_argument("--shift", type=int, default=0, metavar="ROUNDS",
+                    help="segment warp: ROUNDS rounds, each one run per scene from its lowest unshown, untried segment")
+    ap.add_argument("--idle", type=int, default=9000, help="frames with no new segment before a run stops")
     a = ap.parse_args()
+    global IDLE
+    IDLE = a.idle
     segs = segments()
     assert all(g < 0x1000 and s < 0x1000 for _, s, g in segs), "key fields overflow"
     OUT.mkdir(parents=True, exist_ok=True)
@@ -76,9 +89,23 @@ def main():
     scenes = OUT / "scenes.txt"
     allsc = sorted({(b, s) for b, s, _ in segs})
     scenes.write_text("".join(f"{b}_{s} adv {BANKS[b]} {s} until=99\n" for b, s in allsc), encoding="utf-8")
-    if not a.report_only:
-        todo = [x for x in allsc if (not a.names or any(fnmatch.fnmatch(f"{x[0]}/{x[1]}", g) for g in a.names))
-                and not (a.resume and done(*x))]
+    picked = [x for x in allsc if not a.names or any(fnmatch.fnmatch(f"{x[0]}/{x[1]}", g) for g in a.names)]
+    for r in range(a.shift if not a.report_only else 0):
+        seen = shown()
+        todo = []
+        for b, s in picked:
+            left = [g for bb, ss, g in sorted(segs) if (bb, ss) == (b, s) and g and key(b, s, g) not in seen
+                    and not (OUT / f"{b}_{s}" / f"s{g}").is_dir()]
+            if left:
+                todo.append(((b, s), left[0]))
+        print(f"shift round {r + 1}: {len(todo)} runs, {len(seen)} shown", flush=True)
+        if not todo:
+            break
+        with ThreadPoolExecutor(a.j) as ex:
+            for name, n, left, rc in ex.map(lambda x: run(x[0], a.cue, a.frames, scenes, x[1]), todo):
+                print(f"{name}\t{n} segments\t{'end' if left else 'frames'}\texit {rc}", flush=True)
+    if not a.report_only and not a.shift:
+        todo = [x for x in picked if not (a.resume and done(*x))]
         print(f"{len(todo)} scenes, {a.j} at a time", flush=True)
         with ThreadPoolExecutor(a.j) as ex:
             for name, n, left, rc in ex.map(lambda x: run(x, a.cue, a.frames, scenes), todo):

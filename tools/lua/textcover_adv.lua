@@ -5,7 +5,10 @@
 -- G = *(u32 *)0x800E3BE0 (+0x10c, +0x10e). Key = bank << 24 | scene << 12 | segment (tools/cover.py writes the
 -- matching work/qa/cover/strings.tsv). Other overlays load at the same base: check OV_ADV's code words first.
 -- STOP=1: end the run once no new segment has started for IDLE frames (default 9000) after the first one.
+-- SHIFT=K (segment warp): when the scene's table first appears, rotate its n segment starts by K (u16[i] =
+-- orig[(i + K) % n]), so the flow program's segment i plays segment i + K; logged keys undo the rotation.
 local seen, last, out, any, cnt, idle_from = {}, -1, -1, false, 0, 0
+local shifted, nseg = nil, 0
 local function u16(m, a) a = a & 0x1fffff; return m[a] + m[a + 1] * 256 end
 local function u32(m, a) return u16(m, a) + u16(m, a + 2) * 65536 end
 L.on_frame(function(n)
@@ -18,10 +21,21 @@ L.on_frame(function(n)
       -- the read pointer stops just past the segment's `_`, which is the next segment's start when `_` ends a
       -- 4-byte word: so a pointer alone can't tell; the flow VM passes ctx+0xa6 as the segment (0 at scene start)
       local p, t, seg = u32(m, ctx + 0xbc), u32(m, ctx + 0x90), u16(m, ctx + 0xa6)
+      if SHIFT and SHIFT > 0 and shifted ~= t and t >= 0x80000000 and t < 0x80200000 and u16(m, t) > 0 then
+        shifted, nseg = t, u16(m, t) * 2
+        local o = {}
+        for i = 0, nseg - 1 do o[i] = u16(m, t + 2 * i) end
+        for i = 0, nseg - 1 do
+          local v, a = o[(i + SHIFT) % nseg], (t + 2 * i) & 0x1fffff
+          m[a], m[a + 1] = v & 0xff, v >> 8
+        end
+        L.log(string.format("cover: shifted %d segments by %d at frame %d (seg %d, p %X)", nseg, SHIFT, n, seg, p))
+      end
       local now = p * 4096 + seg
-      if now ~= last and t >= 0x80000000 and t < 0x80200000 and seg < u16(m, t) * 2 then
+      if now ~= last and t >= 0x80000000 and t < 0x80200000 and seg < (shifted == t and nseg or u16(m, t) * 2) then
         last = now
         if t + u16(m, t + 2 * seg) * 4 ~= p then seg = nil end
+        if seg and shifted == t then seg = (seg + SHIFT) % nseg end
         if seg then
           local key = (m[(g & 0x1fffff) + 0x10c] << 24) | (u16(m, g + 0x10e) << 12) | (seg & 0xfff)
           if not seen[key] then seen[key] = true; any = true; cnt = cnt + 1; L.log(string.format("TEXT %X", key)) end
