@@ -73,8 +73,8 @@
   {
    "id": "SC_S/202/0/11",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}お前が入れたつもりなくても、{r}そんな棒で突付かれたら痛いだろ。{w}{c}",
-   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Even if ya didn't mean to, gettin'{r}jabbed with a staff like that's{w}{c}【Kazamatsuri】{r}gotta hurt.{w}{c}",
-   "tl": "Even if ya didn't mean to, gettin' jabbed with a staff like that's gotta hurt."
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Meant to or not, gettin' jabbed with{r}a staff like that's gotta hurt.{w}{c}",
+   "tl": "Meant to or not, gettin' jabbed with a staff like that's gotta hurt."
   },
   {
    "id": "SC_S/202/0/12",
@@ -219,8 +219,8 @@
   {
    "id": "SC_S/202/10/1",
    "jp": "{ef10x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}何で、そんな事いえんだよォ。{w}{c}",
-   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}How can you say that?{w}{c}",
-   "tl": "How can you say that?"
+   "en": "{ef10x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}How can ya say that, huh?{w}{c}",
+   "tl": "How can ya say that, huh?"
   },
   {
    "id": "SC_S/202/10/2",
@@ -261,27 +261,27 @@
   {
    "id": "SC_S/202/10/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}それじゃ、村に戻るとしよう。{r}人が来ると厄介だ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Well then, let's head back to the{r}village. It'll be trouble if{w}{c}【Kudo】{r}someone comes.{w}{c}",
-   "tl": "Well then, let's head back to the village. It'll be trouble if someone comes."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Now then, back to the village. It'll{r}be trouble if someone comes.{w}{c}",
+   "tl": "Now then, back to the village. It'll be trouble if someone comes."
   },
   {
    "id": "SC_S/202/10/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そうだね、一応、縄をかけて、{r}{l}駕籠{(}か　ご{)}にでも乗ってもらうとしようか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Right. We'll tie her up, just in{r}case, and have her ride in a{w}{c}【Kikyo】{r}palanquin.{w}{c}",
-   "tl": "Right. We'll tie her up, just in case, and have her ride in a palanquin."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Right. We'll tie her up, just in{r}case, and put her in a palanquin.{w}{c}",
+   "tl": "Right. We'll tie her up, just in case, and put her in a palanquin."
   },
   {
    "id": "SC_S/202/10/10",
    "jp": "【桔梗】{r}天戒様がお待ちだよ―――、{r}あんたのその《菩薩眼》の《力》をね。{w}{c}",
-   "en": "【Kikyo】{r}Tenkai-sama awaits you—you and the{r}power of that Bodhisattva Eye of{w}{c}【Kikyo】{r}yours.{w}{c}",
-   "tl": "Tenkai-sama awaits you—you and the power of that Bodhisattva Eye of yours."
+   "en": "【Kikyo】{r}Tenkai-sama awaits you—and the power{r}of your Bodhisattva Eye.{w}{c}",
+   "tl": "Tenkai-sama awaits you—and the power of your Bodhisattva Eye."
   },
   {
    "id": "SC_S/202/10/11",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se29}{sbr1}{se30}{sbr2}{se212}{sbr3}{se59}{fz}{sbi3}{bk2}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi5}{bg4363}{fi}九角屋敷内―――夕七ツ刻{focw30}{sbi0}{bk1}{w40}【九桐】{r}若―――、{r}只今、戻りました。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se29}{sbr1}{se30}{sbr2}{se212}{sbr3}{se59}{fz}{sbi3}{bk2}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi5}{bg4363}{fi}Kozunu Manor—4 p.m.{focw30}{sbi0}{bk1}{w40}【Kudo】{r}Young lord—, we have returned.{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se29}{sbr1}{se30}{sbr2}{se212}{sbr3}{se59}{fz}{sbi3}{bk2}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi5}{bg4363}{fi}Kozunu Manor—4 p.m.{focw30}{sbi0}{bk1}{w40}【Kudo】{r}Young lord—we have returned.{w}{c}",
    "tl_cap": "Kozunu Manor—4 p.m.",
-   "tl": "Young lord—, we have returned."
+   "tl": "Young lord—we have returned."
   },
   {
    "id": "SC_S/202/10/12",
@@ -310,8 +310,8 @@
   {
    "id": "SC_S/202/10/16",
    "jp": "【九角】{r}見たところ、龍閃組と{r}闘りあったような形跡もないな。{w}{c}",
-   "en": "【Kozunu】{r}From the look of it, there's no sign{r}you clashed with the Ryusengumi,{w}{c}【Kozunu】{r}either.{w}{c}",
-   "tl": "From the look of it, there's no sign you clashed with the Ryusengumi, either."
+   "en": "【Kozunu】{r}From the look of it, you didn't{r}clash with the Ryusengumi either.{w}{c}",
+   "tl": "From the look of it, you didn't clash with the Ryusengumi either."
   },
   {
    "id": "SC_S/202/10/17",
@@ -356,8 +356,8 @@
   {
    "id": "SC_S/202/12/1",
    "jp": "【九角】{r}そう答えてくれるのならば、{r}頼んだこちらも気が楽だ。{w}{c}",
-   "en": "【Kozunu】{r}but if that's your answer, it puts{r}my mind at ease for asking.{w}{c}",
-   "tl": "but if that's your answer, it puts my mind at ease for asking."
+   "en": "【Kozunu】{r}but if that's your answer, I feel{r}better for having asked.{w}{c}",
+   "tl": "but if that's your answer, I feel better for having asked."
   },
   {
    "id": "SC_S/202/12/2",
@@ -384,8 +384,8 @@
   {
    "id": "SC_S/202/14/1",
    "jp": "【九角】{r}そう答えてくれるのならば、{r}頼んだこちらも気が楽だ。{w}{c}",
-   "en": "【Kozunu】{r}but if that's your answer, it puts{r}my mind at ease for asking.{w}{c}",
-   "tl": "but if that's your answer, it puts my mind at ease for asking."
+   "en": "【Kozunu】{r}but if that's your answer, I feel{r}better for having asked.{w}{c}",
+   "tl": "but if that's your answer, I feel better for having asked."
   },
   {
    "id": "SC_S/202/14/2",
@@ -504,8 +504,8 @@
   {
    "id": "SC_S/202/20/4",
    "jp": "【九桐】{r}はッ。{w}{c}",
-   "en": "【Kudo】{r}Yes, sir.{w}{c}",
-   "tl": "Yes, sir."
+   "en": "【Kudo】{r}Yes, my lord.{w}{c}",
+   "tl": "Yes, my lord."
   },
   {
    "id": "SC_S/202/20/5",
@@ -594,14 +594,14 @@
   {
    "id": "SC_S/202/20/19",
    "jp": "【風祭】{r}御屋形様ッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Master.{w}{c}",
-   "tl": "Master."
+   "en": "【Kazamatsuri】{r}Master!{w}{c}",
+   "tl": "Master!"
   },
   {
    "id": "SC_S/202/20/20",
    "jp": "{sbr3}{se107}【九角】{r}全ては、明日だ―――。{w}{c}",
-   "en": "{sbr3}{se107}【Kozunu】{r}Everything waits until tomorrow—.{w}{c}",
-   "tl": "Everything waits until tomorrow—."
+   "en": "{sbr3}{se107}【Kozunu】{r}Everything waits until tomorrow—{w}{c}",
+   "tl": "Everything waits until tomorrow—"
   },
   {
    "id": "SC_S/202/20/21",
@@ -648,8 +648,8 @@
   {
    "id": "SC_S/202/20/28",
    "jp": "{sbo3}{bk2}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{sbr0}{se01}{sbr1}{se06}{sbr2}{se03}{fy}{mi3}{mu11}{ef01x+000y+000w+000h+000s3bi3}{bg4357}{sbi0}{bk0}{w100}{sbo0}{bk0}【桔梗】{r}さッ、こっちだよ―――。{w}{c}",
-   "en": "{sbo3}{bk2}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{sbr0}{se01}{sbr1}{se06}{sbr2}{se03}{fy}{mi3}{mu11}{ef01x+000y+000w+000h+000s3bi3}{bg4357}{sbi0}{bk0}{w100}{sbo0}{bk0}【Kikyo】{r}Come on, this way—.{w}{c}",
-   "tl": "Come on, this way—."
+   "en": "{sbo3}{bk2}{sbi0}{bk3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk3}{sbr0}{se01}{sbr1}{se06}{sbr2}{se03}{fy}{mi3}{mu11}{ef01x+000y+000w+000h+000s3bi3}{bg4357}{sbi0}{bk0}{w100}{sbo0}{bk0}【Kikyo】{r}Come on, this way—{w}{c}",
+   "tl": "Come on, this way—"
   },
   {
    "id": "SC_S/202/20/29",
@@ -660,8 +660,8 @@
   {
    "id": "SC_S/202/20/30",
    "jp": "【桔梗】{r}仮にも今まで何度も苦戦を{r}強いられた敵のひとりだよ。{w}{c}",
-   "en": "【Kikyo】{r}She's one of the enemies who's given{r}us a hard fight time and again,{w}{c}【Kikyo】{r}after all.{w}{c}",
-   "tl": "She's one of the enemies who's given us a hard fight time and again, after all."
+   "en": "【Kikyo】{r}She's an enemy who's given us a hard{r}fight time and again, after all.{w}{c}",
+   "tl": "She's an enemy who's given us a hard fight time and again, after all."
   },
   {
    "id": "SC_S/202/20/31",
@@ -860,8 +860,8 @@
   {
    "id": "SC_S/202/30/9",
    "jp": "【子供たちの声】{r}とおで{l}遠里{(}とおざと{)}―――、{r}わーいッ！！{w}{c}",
-   "en": "【Children's Voices】{r}ten makes far away—, yaaay!!{w}{c}",
-   "tl": "ten makes far away—, yaaay!!"
+   "en": "【Children's Voices】{r}ten, far, far away—yaaay!!{w}{c}",
+   "tl": "ten, far, far away—yaaay!!"
   },
   {
    "id": "SC_S/202/30/10",
@@ -938,8 +938,8 @@
   {
    "id": "SC_S/202/30/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【桔梗】{r}さあ、行くよ。{r}離れは、こっちさ―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Come on, let's go. The detached{r}manor's this way—.{w}{c}",
-   "tl": "Come on, let's go. The detached manor's this way—."
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Come on, let's go. The detached{r}manor's this way—{w}{c}",
+   "tl": "Come on, let's go. The detached manor's this way—"
   },
   {
    "id": "SC_S/202/30/23",
@@ -975,8 +975,8 @@
   {
    "id": "SC_S/202/30/28",
    "jp": "【桔梗】{r}まあ、借りてきた猫でいてくれるなら{r}こっちも扱いやすいってもんさ。{w}{c}",
-   "en": "【Kikyo】{r}Well, if you keep as meek as a{r}borrowed cat, that makes things{w}{c}【Kikyo】{r}easier for us too.{w}{c}",
-   "tl": "Well, if you keep as meek as a borrowed cat, that makes things easier for us too."
+   "en": "【Kikyo】{r}Well, if you stay meek as a kitten,{r}that makes it easier for us too.{w}{c}",
+   "tl": "Well, if you stay meek as a kitten, that makes it easier for us too."
   },
   {
    "id": "SC_S/202/30/29",
@@ -999,8 +999,8 @@
   {
    "id": "SC_S/202/30/32",
    "jp": "【桔梗】{r}天戒様が、あんたを使うまで{r}大人しくしているんだね―――。{w}{c}",
-   "en": "【Kikyo】{r}Keep quiet until Tenkai-sama has use{r}for you—.{w}{c}",
-   "tl": "Keep quiet until Tenkai-sama has use for you—."
+   "en": "【Kikyo】{r}Keep quiet until Tenkai-sama has use{r}for you—{w}{c}",
+   "tl": "Keep quiet until Tenkai-sama has use for you—"
   },
   {
    "id": "SC_S/202/30/33",
@@ -1218,8 +1218,8 @@
   {
    "id": "SC_S/202/40/1",
    "jp": "{mi3}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}近頃、{l}双羅山{(}ふたらやま{)}で、獣の死骸を見たと{r}いう報告が相次いでいる。{w}{c}",
-   "en": "{mi3}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Lately we've had one report after{r}another of animal carcasses seen on{w}{c}【Kozunu】{r}Mount Futara.{w}{c}",
-   "tl": "Lately we've had one report after another of animal carcasses seen on Mount Futara."
+   "en": "{mi3}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Lately we keep getting reports of{r}animal carcasses on Mount Futara.{w}{c}",
+   "tl": "Lately we keep getting reports of / animal carcasses on Mount Futara."
   },
   {
    "id": "SC_S/202/40/2",
@@ -1260,8 +1260,8 @@
   {
    "id": "SC_S/202/40/8",
    "jp": "【九角】{r}離れの屋敷には、{r}{l}美里　藍{(}あのおんな{)}がいる。{w}{c}",
-   "en": "【Kozunu】{r}Aoi Misato is in the detached{r}manor.{w}{c}",
-   "tl": "Aoi Misato is in the detached manor."
+   "en": "【Kozunu】{r}but that woman, Aoi Misato, is in{r}the detached manor.{w}{c}",
+   "tl": "but that woman, Aoi Misato, is in the detached manor."
   },
   {
    "id": "SC_S/202/40/9",
@@ -1625,8 +1625,8 @@
   {
    "id": "SC_S/202/61/1",
    "jp": "【美里】{r}あなたたちに幕府の為に闘っていると{r}思われても仕方ないでしょう・・・。{w}{c}",
-   "en": "【Misato】{r}I suppose it can't be helped if you{r}think I'm fighting for the{w}{c}【Misato】{r}shogunate...{w}{c}",
-   "tl": "I suppose it can't be helped if you think I'm fighting for the shogunate..."
+   "en": "【Misato】{r}I can't blame you for thinking{r}I fight for the shogunate...{w}{c}",
+   "tl": "I can't blame you for thinking / I fight for the shogunate..."
   },
   {
    "id": "SC_S/202/61/2",
@@ -1637,20 +1637,20 @@
   {
    "id": "SC_S/202/61/3",
    "jp": "【美里】{r}{l}龍閃組{(}わたしたち{)}の目的は、{r}幕敵を斃すためではないと。{w}{c}",
-   "en": "【Misato】{r}The Ryusengumi's purpose isn't to{r}strike down the shogunate's{w}{c}【Misato】{r}enemies.{w}{c}",
-   "tl": "The Ryusengumi's purpose isn't to strike down the shogunate's enemies."
+   "en": "【Misato】{r}The Ryusengumi's aim isn't to{r}strike down the shogunate's foes.{w}{c}",
+   "tl": "The Ryusengumi's aim isn't to / strike down the shogunate's foes."
   },
   {
    "id": "SC_S/202/61/4",
    "jp": "【美里】{r}誰もが平和に穏やかに過ごせる{r}世の中を創りたい―――、{w}{c}",
-   "en": "【Misato】{r}We want to make a world where{r}everyone can live in peace and{w}{c}【Misato】{r}calm—,{w}{c}",
-   "tl": "We want to make a world where everyone can live in peace and calm—,"
+   "en": "【Misato】{r}We want a world where everyone{r}can live in peace and calm—,{w}{c}",
+   "tl": "We want a world where everyone / can live in peace and calm—,"
   },
   {
    "id": "SC_S/202/61/5",
    "jp": "【美里】{r}そのために、この江戸を―――{r}大切なものを護りたいだけなんです。{w}{c}",
-   "en": "【Misato】{r}and for that, we only want to{r}protect this Edo—the things that{w}{c}【Misato】{r}are precious.{w}{c}",
-   "tl": "and for that, we only want to protect this Edo—the things that are precious."
+   "en": "【Misato】{r}and for that, we only want to{r}protect this Edo—what is precious.{w}{c}",
+   "tl": "and for that, we only want to / protect this Edo—what is precious."
   },
   {
    "id": "SC_S/202/61/6",
@@ -1667,8 +1667,8 @@
   {
    "id": "SC_S/202/61/8",
    "jp": "【美里】{r}あなたにもあるでしょう？{r}護りたい大切なものが―――。{w}{c}",
-   "en": "【Misato】{r}You have them too, don't you?{r}Precious things you want to{w}{c}【Misato】{r}protect—.{w}{c}",
-   "tl": "You have them too, don't you? Precious things you want to protect—."
+   "en": "【Misato】{r}You have them too, don't you?{r}Precious things to protect—.{w}{c}",
+   "tl": "You have them too, don't you? / Precious things to protect—."
   },
   {
    "id": "SC_S/202/61/9",
@@ -1696,8 +1696,8 @@
   {
    "id": "SC_S/202/62/3",
    "jp": "【美里】{r}どうして、あなたたちは、{r}人の命を奪うの？{w}{c}",
-   "en": "【Misato】{r}Why do you people take people's{r}lives?{w}{c}",
-   "tl": "Why do you people take people's lives?"
+   "en": "【Misato】{r}Why do you take people's lives?{w}{c}",
+   "tl": "Why do you take people's lives?"
   },
   {
    "id": "SC_S/202/62/4",
@@ -1725,8 +1725,8 @@
   {
    "id": "SC_S/202/63/3",
    "jp": "【美里】{r}どうして、あなたたちは、{r}人の命を奪うの？{w}{c}",
-   "en": "【Misato】{r}Why do you people take people's{r}lives?{w}{c}",
-   "tl": "Why do you people take people's lives?"
+   "en": "【Misato】{r}Why do you take people's lives?{w}{c}",
+   "tl": "Why do you take people's lives?"
   },
   {
    "id": "SC_S/202/63/4",
@@ -1754,8 +1754,8 @@
   {
    "id": "SC_S/202/64/3",
    "jp": "【美里】{r}どうして、あなたたちは、{r}人の命を奪うの？{w}{c}",
-   "en": "【Misato】{r}Why do you people take people's{r}lives?{w}{c}",
-   "tl": "Why do you people take people's lives?"
+   "en": "【Misato】{r}Why do you take people's lives?{w}{c}",
+   "tl": "Why do you take people's lives?"
   },
   {
    "id": "SC_S/202/64/4",
@@ -1783,8 +1783,8 @@
   {
    "id": "SC_S/202/65/3",
    "jp": "【美里】{r}どうして、あなたたちは、{r}人の命を奪うの？{w}{c}",
-   "en": "【Misato】{r}Why do you people take people's{r}lives?{w}{c}",
-   "tl": "Why do you people take people's lives?"
+   "en": "【Misato】{r}Why do you take people's lives?{w}{c}",
+   "tl": "Why do you take people's lives?"
   },
   {
    "id": "SC_S/202/65/4",
@@ -1995,8 +1995,8 @@
   {
    "id": "SC_S/202/81/0",
    "jp": "【美里】{r}痛みと悲しみを刃に変えてしまえば{r}それはまた、新たな悲しみを生むだけ。{w}{c}",
-   "en": "【Misato】{r}If you turn pain and sorrow into a{r}blade, it only gives birth to new{w}{c}【Misato】{r}sorrow.{w}{c}",
-   "tl": "If you turn pain and sorrow into a blade, it only gives birth to new sorrow."
+   "en": "【Misato】{r}If you turn pain and sorrow into a{r}blade, it only breeds new sorrow.{w}{c}",
+   "tl": "If you turn pain and sorrow into a / blade, it only breeds new sorrow."
   },
   {
    "id": "SC_S/202/81/1",
@@ -2013,8 +2013,8 @@
   {
    "id": "SC_S/202/81/3",
    "jp": "【美里】{r}そうする事が、あなたにとっての{r}正義だというの・・・？{w}{c}",
-   "en": "【Misato】{r}You say that doing so is justice,{r}for you...?{w}{c}",
-   "tl": "You say that doing so is justice, for you...?"
+   "en": "【Misato】{r}Is that what justice means to{r}you...?{w}{c}",
+   "tl": "Is that what justice means to you...?"
   },
   {
    "id": "SC_S/202/81/4",
@@ -2092,8 +2092,8 @@
   {
    "id": "SC_S/202/86/0",
    "jp": "【美里】{r}それならば、なぜあなたは、{r}彼らと一緒に行動しているの？{w}{c}",
-   "en": "【Misato】{r}Then why are you acting together{r}with them?{w}{c}",
-   "tl": "Then why are you acting together with them?"
+   "en": "【Misato】{r}Then why are you siding with them?{w}{c}",
+   "tl": "Then why are you siding with them?"
   },
   {
    "id": "SC_S/202/86/1",
@@ -2115,8 +2115,8 @@
   {
    "id": "SC_S/202/87/0",
    "jp": "【美里】{r}それならば、なぜあなたは、{r}彼らと一緒に行動しているの？{w}{c}",
-   "en": "【Misato】{r}Then why are you acting together{r}with them?{w}{c}",
-   "tl": "Then why are you acting together with them?"
+   "en": "【Misato】{r}Then why are you siding with them?{w}{c}",
+   "tl": "Then why are you siding with them?"
   },
   {
    "id": "SC_S/202/87/1",
@@ -2138,8 +2138,8 @@
   {
    "id": "SC_S/202/88/0",
    "jp": "【美里】{r}それならば、何故あなたは、{r}彼らと一緒に行動しているの？{w}{c}",
-   "en": "【Misato】{r}Then why are you acting together{r}with them?{w}{c}",
-   "tl": "Then why are you acting together with them?"
+   "en": "【Misato】{r}Then why are you siding with them?{w}{c}",
+   "tl": "Then why are you siding with them?"
   },
   {
    "id": "SC_S/202/88/1",
@@ -2161,8 +2161,8 @@
   {
    "id": "SC_S/202/89/0",
    "jp": "【美里】{r}それならば、何故あなたは、{r}彼らと一緒に行動しているの？{w}{c}",
-   "en": "【Misato】{r}Then why are you acting together{r}with them?{w}{c}",
-   "tl": "Then why are you acting together with them?"
+   "en": "【Misato】{r}Then why are you siding with them?{w}{c}",
+   "tl": "Then why are you siding with them?"
   },
   {
    "id": "SC_S/202/89/1",
@@ -2349,8 +2349,8 @@
   {
    "id": "SC_S/202/93/1",
    "jp": "{ef01x+000y+000w+000h+000s3bi5}{bg5277}{w40}【九角】{r}九角の求めていた美里が、{r}ついにこの村へと帰ってきました。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bi5}{bg5277}{w40}【Kozunu】{r}The Misato the Kozunu sought has at{r}last come back to this village.{w}{c}",
-   "tl": "The Misato the Kozunu sought has at last come back to this village."
+   "en": "{ef01x+000y+000w+000h+000s3bi5}{bg5277}{w40}【Kozunu】{r}The Misato House Kozunu sought has{r}at last come back to this village.{w}{c}",
+   "tl": "The Misato House Kozunu sought has at last come back to this village."
   },
   {
    "id": "SC_S/202/93/2",
@@ -2603,8 +2603,8 @@
   {
    "id": "SC_S/202/103/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}何、深く考えずともよい。{r}兄でも、妹でも―――、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Now, don't think too hard about it.{r}An older brother, a younger{w}{c}【Kozunu】{r}sister—,{w}{c}",
-   "tl": "Now, don't think too hard about it. An older brother, a younger sister—,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}No need to think hard. An older{r}brother, a younger sister—,{w}{c}",
+   "tl": "No need to think hard. An older / brother, a younger sister—,"
   },
   {
    "id": "SC_S/202/103/6",
@@ -2615,8 +2615,8 @@
   {
    "id": "SC_S/202/103/7",
    "jp": "【九角】{r}離ればなれで、今まで声を聞いた事{r}すらないような仲でも構わん。{w}{c}",
-   "en": "【Kozunu】{r}or someone you've been separated{r}from and never even heard the voice{w}{c}【Kozunu】{r}of.{w}{c}",
-   "tl": "or someone you've been separated from and never even heard the voice of."
+   "en": "【Kozunu】{r}or one parted from you, whose voice{r}you have never even heard.{w}{c}",
+   "tl": "or one parted from you, whose voice / you have never even heard."
   },
   {
    "id": "SC_S/202/103/8",
@@ -2694,8 +2694,8 @@
   {
    "id": "SC_S/202/108/1",
    "jp": "【九角】{r}確かに、そういう事もあろうな。{r}自分に近いものだからこそ、{w}{c}",
-   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to{w}{c}【Kozunu】{r}oneself,{w}{c}",
-   "tl": "Yes, that can happen too. Precisely because they're so close to oneself,"
+   "en": "【Kozunu】{r}Yes, that may be. Precisely because{r}they are so close to oneself,{w}{c}",
+   "tl": "Yes, that may be. Precisely because / they are so close to oneself,"
   },
   {
    "id": "SC_S/202/108/2",
@@ -2734,8 +2734,8 @@
   {
    "id": "SC_S/202/110/1",
    "jp": "【九角】{r}確かに、そういう事もあろうな。{r}自分に近いものだからこそ、{w}{c}",
-   "en": "【Kozunu】{r}Yes, that can happen too. Precisely{r}because they're so close to{w}{c}【Kozunu】{r}oneself,{w}{c}",
-   "tl": "Yes, that can happen too. Precisely because they're so close to oneself,"
+   "en": "【Kozunu】{r}Yes, that may be. Precisely because{r}they are so close to oneself,{w}{c}",
+   "tl": "Yes, that may be. Precisely because / they are so close to oneself,"
   },
   {
    "id": "SC_S/202/110/2",
@@ -2809,8 +2809,8 @@
   {
    "id": "SC_S/202/113/5",
    "jp": "【九角】{r}しかし一方で{r}この村の住人たちを見渡せば、{w}{c}",
-   "en": "【Kozunu】{r}Yet on the other hand, when I look{r}out over the people of this{w}{c}【Kozunu】{r}village,{w}{c}",
-   "tl": "Yet on the other hand, when I look out over the people of this village,"
+   "en": "【Kozunu】{r}Yet on the other hand, when I look{r}over the people of this village,{w}{c}",
+   "tl": "Yet on the other hand, when I look / over the people of this village,"
   },
   {
    "id": "SC_S/202/113/6",
@@ -2833,8 +2833,8 @@
   {
    "id": "SC_S/202/113/9",
    "jp": "【九角】{r}他人に命すら賭ける事のできる{r}人同士のつながりと―――、{w}{c}",
-   "en": "【Kozunu】{r}and the bond between people who{r}would even stake their lives for{w}{c}【Kozunu】{r}another—,{w}{c}",
-   "tl": "and the bond between people who would even stake their lives for another—,"
+   "en": "【Kozunu】{r}and the bond of those who'd stake{r}their very lives for others—,{w}{c}",
+   "tl": "and the bond of those who'd stake / their very lives for others—,"
   },
   {
    "id": "SC_S/202/113/10",
@@ -2961,14 +2961,14 @@
   {
    "id": "SC_S/202/117/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}ほう、良く分かるか―――。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Oh, you know it well—.{w}{c}",
-   "tl": "Oh, you know it well—."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Oh, so you know—{w}{c}",
+   "tl": "Oh, so you know—"
   },
   {
    "id": "SC_S/202/117/1",
    "jp": "【九角】{r}お前もこの村の下忍たちと同じ、{r}純朴な心を持っているのだな・・・。{w}{c}",
-   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this{w}{c}【Kozunu】{r}village...{w}{c}",
-   "tl": "You have the same simple heart as the lesser ninjas of this village..."
+   "en": "【Kozunu】{r}You share the simple heart of this{r}village's lesser ninjas...{w}{c}",
+   "tl": "You share the simple heart of this / village's lesser ninjas..."
   },
   {
    "id": "SC_S/202/117/2",
@@ -3012,14 +3012,14 @@
   {
    "id": "SC_S/202/120/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}ほう、良く分かるか―――。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Oh, you know it well—.{w}{c}",
-   "tl": "Oh, you know it well—."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Oh, so you know—{w}{c}",
+   "tl": "Oh, so you know—"
   },
   {
    "id": "SC_S/202/120/1",
    "jp": "【九角】{r}お前もこの村の下忍たちと同じ、{r}純朴な心を持っているのだな・・・。{w}{c}",
-   "en": "【Kozunu】{r}You have the same simple heart as{r}the lesser ninjas of this{w}{c}【Kozunu】{r}village...{w}{c}",
-   "tl": "You have the same simple heart as the lesser ninjas of this village..."
+   "en": "【Kozunu】{r}You share the simple heart of this{r}village's lesser ninjas...{w}{c}",
+   "tl": "You share the simple heart of this / village's lesser ninjas..."
   },
   {
    "id": "SC_S/202/120/2",
@@ -3120,8 +3120,8 @@
   {
    "id": "SC_S/202/126/1",
    "jp": "【九角】{r}山奥とはいえ、敵に居場所を{r}教えるのにつながる。{w}{c}",
-   "en": "【Kozunu】{r}even this deep in the mountains,{r}leads to telling the enemy where we{w}{c}【Kozunu】{r}are.{w}{c}",
-   "tl": "even this deep in the mountains, leads to telling the enemy where we are."
+   "en": "【Kozunu】{r}even this deep in the mountains,{r}tells the enemy where we are.{w}{c}",
+   "tl": "even this deep in the mountains, / tells the enemy where we are."
   },
   {
    "id": "SC_S/202/126/2",
@@ -3144,8 +3144,8 @@
   {
    "id": "SC_S/202/126/5",
    "jp": "【九角】{r}そのために夜目を鍛え、{r}それによる見張りにこだわる。{w}{c}",
-   "en": "【Kozunu】{r}For that, they train their night{r}vision and insist on keeping watch{w}{c}【Kozunu】{r}by it.{w}{c}",
-   "tl": "For that, they train their night vision and insist on keeping watch by it."
+   "en": "【Kozunu】{r}So they train their night vision{r}and insist on keeping watch by it.{w}{c}",
+   "tl": "So they train their night vision / and insist on keeping watch by it."
   },
   {
    "id": "SC_S/202/126/6",
@@ -3168,8 +3168,8 @@
   {
    "id": "SC_S/202/126/9",
    "jp": "【下忍の声】{r}通すなッ―――、{r}一歩も通すなァッ！！{w}{c}",
-   "en": "【Lesser Ninja's Voice】{r}Don't let it through—, don't let it{r}take one step!!{w}{c}",
-   "tl": "Don't let it through—, don't let it take one step!!"
+   "en": "【Lesser Ninja's Voice】{r}Don't let it pass—not one step!!{w}{c}",
+   "tl": "Don't let it pass—not one step!!"
   },
   {
    "id": "SC_S/202/126/10",
@@ -3198,8 +3198,8 @@
   {
    "id": "SC_S/202/126/14",
    "jp": "【下忍】{r}敵襲にございますッ。{r}ここにおられては、危険ですッ。{w}{c}",
-   "en": "【Lesser Ninja】{r}We're under attack! It's not safe{r}for you here!{w}{c}",
-   "tl": "We're under attack! It's not safe / for you here!"
+   "en": "【Lesser Ninja】{r}We're under attack, Master! You're{r}in danger here!{w}{c}",
+   "tl": "We're under attack, Master! You're in danger here!"
   },
   {
    "id": "SC_S/202/126/15",
@@ -3360,8 +3360,8 @@
   {
    "id": "SC_S/202/126/41",
    "jp": "【九角】{r}化け物よ。貴様も人の端くれならば、{r}俺のいっておる事を多少は解せよう。{w}{c}",
-   "en": "【Kozunu】{r}Monster. If you're even a shred of a{r}man, you can grasp some of what I'm{w}{c}【Kozunu】{r}saying.{w}{c}",
-   "tl": "Monster. If you're even a shred of a man, you can grasp some of what I'm saying."
+   "en": "【Kozunu】{r}Monster. If you're any part a man,{r}you can grasp some of what I say.{w}{c}",
+   "tl": "Monster. If you're any part a man, / you can grasp some of what I say."
   },
   {
    "id": "SC_S/202/126/42",
@@ -3425,8 +3425,8 @@
   {
    "id": "SC_S/202/127/2",
    "jp": "【九角】{r}何、下忍を信用していない訳ではない。{r}何事も起きぬ事を祈ろうではないか。{w}{c}",
-   "en": "【Kozunu】{r}It's not that I don't trust the{r}lesser ninjas. Let us pray nothing{w}{c}【Kozunu】{r}happens.{w}{c}",
-   "tl": "It's not that I don't trust the lesser ninjas. Let us pray nothing happens."
+   "en": "【Kozunu】{r}I don't distrust the lesser ninjas.{r}Let us pray nothing happens.{w}{c}",
+   "tl": "I don't distrust the lesser ninjas. / Let us pray nothing happens."
   },
   {
    "id": "SC_S/202/127/3",
@@ -3613,8 +3613,8 @@
   {
    "id": "SC_S/202/137/1",
    "jp": "【九桐】{r}村にひとつ、感じ慣れない氣が{r}増えたせいか、否か・・・。{w}{c}",
-   "en": "【Kudo】{r}Maybe it's because there's one more{r}unfamiliar ki in the village, or{w}{c}【Kudo】{r}maybe not...{w}{c}",
-   "tl": "Maybe it's because there's one more unfamiliar ki in the village, or maybe not..."
+   "en": "【Kudo】{r}Maybe it's the new, unfamiliar ki{r}in the village. Or maybe not...{w}{c}",
+   "tl": "Maybe it's the new, unfamiliar ki / in the village. Or maybe not..."
   },
   {
    "id": "SC_S/202/137/2",
@@ -3662,14 +3662,14 @@
   {
    "id": "SC_S/202/137/9",
    "jp": "【九桐】{r}山に棲む《人ならざる者》の{r}仕業だと見ているらしい・・・。{w}{c}",
-   "en": "【Kudo】{r}he seems to think it's the work of{r}some inhuman being living in the{w}{c}【Kudo】{r}mountains...{w}{c}",
-   "tl": "he seems to think it's the work of some inhuman being living in the mountains..."
+   "en": "【Kudo】{r}he suspects some inhuman being{r}living in the mountains...{w}{c}",
+   "tl": "he suspects some inhuman being / living in the mountains..."
   },
   {
    "id": "SC_S/202/137/10",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}お前は知っているか？{r}山には、人知の及ばぬような、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Do you know? That in the mountains,{r}beyond human knowledge,{w}{c}",
-   "tl": "Do you know? That in the mountains, beyond human knowledge,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Do you know... that in the{r}mountains, beyond human knowledge,{w}{c}",
+   "tl": "Do you know... that in the mountains, beyond human knowledge,"
   },
   {
    "id": "SC_S/202/137/11",
@@ -3735,8 +3735,8 @@
   {
    "id": "SC_S/202/142/1",
    "jp": "【九桐】{r}いざという時が来るかも知れん。{r}どれ、俺が手早く説明しようか。{w}{c}",
-   "en": "【Kudo】{r}The moment may come. Here, let me{r}explain quickly.{w}{c}",
-   "tl": "The moment may come. Here, let me explain quickly."
+   "en": "【Kudo】{r}A time may come when it matters.{r}Here, let me explain quickly.{w}{c}",
+   "tl": "A time may come when it matters. Here, let me explain quickly."
   },
   {
    "id": "SC_S/202/142/2",
@@ -3752,8 +3752,8 @@
   {
    "id": "SC_S/202/143/1",
    "jp": "【九桐】{r}いざという時が来るかも知れん。{r}どれ、俺が手早く説明しようか。{w}{c}",
-   "en": "【Kudo】{r}The moment may come. Here, let me{r}explain quickly.{w}{c}",
-   "tl": "The moment may come. Here, let me explain quickly."
+   "en": "【Kudo】{r}A time may come when it matters.{r}Here, let me explain quickly.{w}{c}",
+   "tl": "A time may come when it matters. Here, let me explain quickly."
   },
   {
    "id": "SC_S/202/143/2",
@@ -3769,8 +3769,8 @@
   {
    "id": "SC_S/202/144/1",
    "jp": "【九桐】{r}いざという時が来るかも知れん。{r}どれ、俺が手早く説明しようか。{w}{c}",
-   "en": "【Kudo】{r}The moment may come. Here, let me{r}explain quickly.{w}{c}",
-   "tl": "The moment may come. Here, let me explain quickly."
+   "en": "【Kudo】{r}A time may come when it matters.{r}Here, let me explain quickly.{w}{c}",
+   "tl": "A time may come when it matters. Here, let me explain quickly."
   },
   {
    "id": "SC_S/202/144/2",
@@ -3786,8 +3786,8 @@
   {
    "id": "SC_S/202/145/1",
    "jp": "【九桐】{r}いざという時が来るかも知れん。{r}どれ、俺が手早く説明しようか。{w}{c}",
-   "en": "【Kudo】{r}The moment may come. Here, let me{r}explain quickly.{w}{c}",
-   "tl": "The moment may come. Here, let me explain quickly."
+   "en": "【Kudo】{r}A time may come when it matters.{r}Here, let me explain quickly.{w}{c}",
+   "tl": "A time may come when it matters. Here, let me explain quickly."
   },
   {
    "id": "SC_S/202/145/2",
@@ -3803,8 +3803,8 @@
   {
    "id": "SC_S/202/146/1",
    "jp": "【九桐】{r}いざという時が来るかも知れん。{r}どれ、俺が手早く説明しようか。{w}{c}",
-   "en": "【Kudo】{r}The moment may come. Here, let me{r}explain quickly.{w}{c}",
-   "tl": "The moment may come. Here, let me explain quickly."
+   "en": "【Kudo】{r}A time may come when it matters.{r}Here, let me explain quickly.{w}{c}",
+   "tl": "A time may come when it matters. Here, let me explain quickly."
   },
   {
    "id": "SC_S/202/146/2",
@@ -3855,14 +3855,14 @@
   {
    "id": "SC_S/202/148/5",
    "jp": "【九桐】{r}山は神の鎮座する神界であり、{r}死霊の渦巻く他界でもあった訳だ。{w}{c}",
-   "en": "【Kudo】{r}and the mountains were the divine{r}realm where the gods sat, and the{w}{c}【Kudo】{r}other world where spirits of the{r}dead swirled.{w}{c}",
-   "tl": "and the mountains were the divine realm where the gods sat, and the other world where spirits of the dead swirled."
+   "en": "【Kudo】{r}and the mountains were the divine{r}realm where the gods dwelt, and the{w}{c}【Kudo】{r}other world where spirits of the{r}dead swirled.{w}{c}",
+   "tl": "and the mountains were the divine realm where the gods dwelt, and the other world where spirits of the dead swirled."
   },
   {
    "id": "SC_S/202/148/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg4396}【九桐】{r}神と死者の氣が{l}薄靄{(}うすもや{)}の{r}如く立ち込める山中―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg4396}【Kudo】{r}Deep in mountains where the ki of{r}gods and the dead hangs like a thin{w}{c}【Kudo】{r}mist—.{w}{c}",
-   "tl": "Deep in mountains where the ki of gods and the dead hangs like a thin mist—."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef12x+000y+000w+000h+000s3bi3}{bg4396}【Kudo】{r}Mountains where the ki of gods and{r}the dead hangs like a thin mist—.{w}{c}",
+   "tl": "Mountains where the ki of gods and / the dead hangs like a thin mist—."
   },
   {
    "id": "SC_S/202/148/7",
@@ -3920,8 +3920,8 @@
   {
    "id": "SC_S/202/149/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}隙をつかれ、自らの領域に人外の者を{r}導き入れてしまったとすれば、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Caught off guard, having led an{r}inhuman thing into their own{w}{c}【Kudo】{r}territory,{w}{c}",
-   "tl": "Caught off guard, having led an inhuman thing into their own territory,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}If they're caught off guard and let{r}an inhuman thing into their realm,{w}{c}",
+   "tl": "If they're caught off guard and let / an inhuman thing into their realm,"
   },
   {
    "id": "SC_S/202/149/4",
@@ -4059,8 +4059,8 @@
   {
    "id": "SC_S/202/155/1",
    "jp": "【九桐】{r}まァ、そういわずにここへ腰掛けて{r}夜滝を眺めてみろ。{w}{c}",
-   "en": "【Kudo】{r}Well, don't say that. Sit down here{r}and take a look at the falls by{w}{c}【Kudo】{r}night.{w}{c}",
-   "tl": "Well, don't say that. Sit down here and take a look at the falls by night."
+   "en": "【Kudo】{r}Well, don't say that. Sit here and{r}take in the falls by night.{w}{c}",
+   "tl": "Well, don't say that. Sit here and / take in the falls by night."
   },
   {
    "id": "SC_S/202/155/2",
@@ -4099,8 +4099,8 @@
   {
    "id": "SC_S/202/157/1",
    "jp": "【九桐】{r}まァ、そういわずにここへ腰掛けて{r}夜滝を眺めてみろ。{w}{c}",
-   "en": "【Kudo】{r}Well, don't say that. Sit down here{r}and take a look at the falls by{w}{c}【Kudo】{r}night.{w}{c}",
-   "tl": "Well, don't say that. Sit down here and take a look at the falls by night."
+   "en": "【Kudo】{r}Well, don't say that. Sit here and{r}take in the falls by night.{w}{c}",
+   "tl": "Well, don't say that. Sit here and / take in the falls by night."
   },
   {
    "id": "SC_S/202/157/2",
@@ -4122,8 +4122,8 @@
   {
    "id": "SC_S/202/158/1",
    "jp": "【九桐】{r}まァ、そういわずにここへ腰掛けて{r}夜滝を眺めてみろ。{w}{c}",
-   "en": "【Kudo】{r}Well, don't say that. Sit down here{r}and take a look at the falls by{w}{c}【Kudo】{r}night.{w}{c}",
-   "tl": "Well, don't say that. Sit down here and take a look at the falls by night."
+   "en": "【Kudo】{r}Well, don't say that. Sit here and{r}take in the falls by night.{w}{c}",
+   "tl": "Well, don't say that. Sit here and / take in the falls by night."
   },
   {
    "id": "SC_S/202/158/2",
@@ -4204,8 +4204,8 @@
   {
    "id": "SC_S/202/160/1",
    "jp": "【九桐】{r}そう胸を張れるとは、{r}なかなか、大したものだな。{w}{c}",
-   "en": "【Kudo】{r}To puff out your chest like{r}that—that's quite something.{w}{c}",
-   "tl": "To puff out your chest like that—that's quite something."
+   "en": "【Kudo】{r}To say that so proudly—that's quite{r}something.{w}{c}",
+   "tl": "To say that so proudly—that's quite something."
   },
   {
    "id": "SC_S/202/160/2",
@@ -4243,8 +4243,8 @@
   {
    "id": "SC_S/202/163/1",
    "jp": "【九桐】{r}そう胸を張れるとは、{r}なかなか、大したものだな。{w}{c}",
-   "en": "【Kudo】{r}To puff out your chest like{r}that—that's quite something.{w}{c}",
-   "tl": "To puff out your chest like that—that's quite something."
+   "en": "【Kudo】{r}To say that so proudly—that's quite{r}something.{w}{c}",
+   "tl": "To say that so proudly—that's quite something."
   },
   {
    "id": "SC_S/202/163/2",
@@ -4380,8 +4380,8 @@
   {
    "id": "SC_S/202/170/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}この村全部の信頼とともに、{r}重過ぎる矛盾をも、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Along with the trust of this whole{r}village, a contradiction far too{w}{c}【Kudo】{r}heavy—{w}{c}",
-   "tl": "Along with the trust of this whole village, a contradiction far too heavy—"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}With the whole village's trust, a{r}contradiction far too heavy—{w}{c}",
+   "tl": "With the whole village's trust, a / contradiction far too heavy—"
   },
   {
    "id": "SC_S/202/170/2",
@@ -4403,8 +4403,8 @@
   {
    "id": "SC_S/202/171/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/171/2",
@@ -4426,8 +4426,8 @@
   {
    "id": "SC_S/202/172/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/172/2",
@@ -4449,8 +4449,8 @@
   {
    "id": "SC_S/202/173/1",
    "jp": "【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/173/2",
@@ -4530,14 +4530,14 @@
   {
    "id": "SC_S/202/176/1",
    "jp": "【九桐】{r}だが―――、{w}{c}",
-   "en": "【Kudo】{r}But—,{w}{c}",
-   "tl": "But—,"
+   "en": "【Kudo】{r}But—{w}{c}",
+   "tl": "But—"
   },
   {
    "id": "SC_S/202/176/2",
    "jp": "【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/176/3",
@@ -4559,14 +4559,14 @@
   {
    "id": "SC_S/202/177/1",
    "jp": "【九桐】{r}だが―――、{w}{c}",
-   "en": "【Kudo】{r}But—,{w}{c}",
-   "tl": "But—,"
+   "en": "【Kudo】{r}But—{w}{c}",
+   "tl": "But—"
   },
   {
    "id": "SC_S/202/177/2",
    "jp": "【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/177/3",
@@ -4582,8 +4582,8 @@
   {
    "id": "SC_S/202/178/0",
    "jp": "【九桐】{r}柱の足りない{l}堂宇{(}どうう{)}が、どうして{r}集う人々の重みを支えられようか。{w}{c}",
-   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of the people who gather{w}{c}【Kudo】{r}there?{w}{c}",
-   "tl": "How can a hall short of pillars bear the weight of the people who gather there?"
+   "en": "【Kudo】{r}How can a hall short of pillars bear{r}the weight of all who gather there?{w}{c}",
+   "tl": "How can a hall short of pillars bear / the weight of all who gather there?"
   },
   {
    "id": "SC_S/202/178/1",
@@ -4599,8 +4599,8 @@
   {
    "id": "SC_S/202/179/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}それが、今の若の―――、{r}そしてこの村の姿だ・・・。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}That's the young lord now—, and how{r}this village is...{w}{c}",
-   "tl": "That's the young lord now—, and how this village is..."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}That's the young lord as he is{r}now—and this village as it is...{w}{c}",
+   "tl": "That's the young lord as he is now—and this village as it is..."
   },
   {
    "id": "SC_S/202/179/1",
@@ -4617,8 +4617,8 @@
   {
    "id": "SC_S/202/179/3",
    "jp": "【九桐】{r}{pr19}―――。{w}{c}",
-   "en": "【Kudo】{r}{pr19}—.{w}{c}",
-   "tl": "{pr19}—."
+   "en": "【Kudo】{r}{pr19}—{w}{c}",
+   "tl": "{pr19}—"
   },
   {
    "id": "SC_S/202/179/4",
@@ -4640,14 +4640,14 @@
   {
    "id": "SC_S/202/180/1",
    "jp": "【九桐】{r}お前ならば、と―――{r}そう思っていた。{w}{c}",
-   "en": "【Kudo】{r}I thought—, maybe you...{w}{c}",
-   "tl": "I thought—, maybe you..."
+   "en": "【Kudo】{r}I thought—if anyone, it would be{r}you...{w}{c}",
+   "tl": "I thought—if anyone, it would be you..."
   },
   {
    "id": "SC_S/202/180/2",
    "jp": "【九桐】{r}お前にならば、話せるとな・・・。{w}{c}",
-   "en": "【Kudo】{r}that I could talk to you...{w}{c}",
-   "tl": "that I could talk to you..."
+   "en": "【Kudo】{r}that you were the one I could talk{r}to...{w}{c}",
+   "tl": "that you were the one I could talk to..."
   },
   {
    "id": "SC_S/202/180/3",
@@ -4685,14 +4685,14 @@
   {
    "id": "SC_S/202/183/1",
    "jp": "【九桐】{r}お前ならば、と―――{r}そう思っていた。{w}{c}",
-   "en": "【Kudo】{r}I thought—, maybe you...{w}{c}",
-   "tl": "I thought—, maybe you..."
+   "en": "【Kudo】{r}I thought—if anyone, it would be{r}you...{w}{c}",
+   "tl": "I thought—if anyone, it would be you..."
   },
   {
    "id": "SC_S/202/183/2",
    "jp": "【九桐】{r}お前にならば、話せるとな・・・。{w}{c}",
-   "en": "【Kudo】{r}that I could talk to you...{w}{c}",
-   "tl": "that I could talk to you..."
+   "en": "【Kudo】{r}that you were the one I could talk{r}to...{w}{c}",
+   "tl": "that you were the one I could talk to..."
   },
   {
    "id": "SC_S/202/183/3",
@@ -4799,8 +4799,8 @@
   {
    "id": "SC_S/202/189/2",
    "jp": "【九桐】{r}庇護する対象としてではなく、{r}また{l}命{(}めい{)}を下す部下としてだけでなく、{w}{c}",
-   "en": "【Kudo】{r}Not as someone to protect, and not{r}only as a subordinate to give{w}{c}【Kudo】{r}orders to,{w}{c}",
-   "tl": "Not as someone to protect, and not only as a subordinate to give orders to,"
+   "en": "【Kudo】{r}Not as someone to protect, nor only{r}as a subordinate to command,{w}{c}",
+   "tl": "Not as someone to protect, nor only / as a subordinate to command,"
   },
   {
    "id": "SC_S/202/189/3",
@@ -4841,20 +4841,20 @@
   {
    "id": "SC_S/202/189/9",
    "jp": "【九桐】{r}ついに山にいるのに飽きて{r}里に降りてきたか・・・。{w}{c}",
-   "en": "【Kudo】{r}So you finally got tired of the{r}mountains and came down to the{w}{c}【Kudo】{r}village...{w}{c}",
-   "tl": "So you finally got tired of the mountains and came down to the village..."
+   "en": "【Kudo】{r}Finally tired of the mountains,{r}you've come down to the village...{w}{c}",
+   "tl": "Finally tired of the mountains, / you've come down to the village..."
   },
   {
    "id": "SC_S/202/189/10",
    "jp": "【九桐】{r}無駄な殺生を巻き起こしている、{r}不届きな《人ならざる者》よッ。{w}{c}",
-   "en": "【Kudo】{r}You wicked inhuman thing, causing{r}needless slaughter.{w}{c}",
-   "tl": "You wicked inhuman thing, causing needless slaughter."
+   "en": "【Kudo】{r}You wicked inhuman thing, sowing{r}needless slaughter!{w}{c}",
+   "tl": "You wicked inhuman thing, sowing needless slaughter!"
   },
   {
    "id": "SC_S/202/189/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch01901}【九桐】{r}最初に当たったのが俺と{r}{pr19}とは―――、不運な奴。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}The first ones you run into are{r}{pr19} and me—, unlucky for{w}{c}【Kudo】{r}you.{w}{c}",
-   "tl": "The first ones you run into are {pr19} and me—, unlucky for you."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg5238}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch01901}【Kudo】{r}Unlucky for you, the first you meet{r}are {pr19} and me.{w}{c}",
+   "tl": "Unlucky for you, the first you meet / are {pr19} and me."
   },
   {
    "id": "SC_S/202/189/12",

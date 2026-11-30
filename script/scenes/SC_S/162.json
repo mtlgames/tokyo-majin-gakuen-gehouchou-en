@@ -17,15 +17,15 @@
   {
    "id": "SC_S/162/2/0",
    "jp": "{fz}{ef14x+000y+000w+000h+000s3bi3}{bg4381}{fi}仙台堀脇―――夜四ツ刻{focw30}{mi0}{mu41}【浪人風の男・壱】{r}な、何だこいつら！？{w}{c}",
-   "en": "{fz}{ef14x+000y+000w+000h+000s3bi3}{bg4381}{fi}Sendai Canal—10 p.m.{focw30}{mi0}{mu41}【Ronin-Like Man 1】{r}Wh-What the hell are these people?!{w}{c}",
+   "en": "{fz}{ef14x+000y+000w+000h+000s3bi3}{bg4381}{fi}Sendai Canal—10 p.m.{focw30}{mi0}{mu41}【Ronin-Like Man 1】{r}Sendai Canal—10 p.m.{r}Wh-What the hell are these guys?!{w}{c}",
    "tl_cap": "Sendai Canal—10 p.m.",
-   "tl": "Wh-What the hell are these people?!"
+   "tl": "Sendai Canal—10 p.m. / Wh-What the hell are these guys?!"
   },
   {
    "id": "SC_S/162/2/1",
    "jp": "【浪人風の男・弐】{r}あ、兄貴、{r}めちゃくちゃ強いよ！？{w}{c}",
-   "en": "【Ronin-Like Man 2】{r}B-Big brother, they're way too{r}strong!{w}{c}",
-   "tl": "B-Big brother, they're way too strong!"
+   "en": "【Ronin-Like Man 2】{r}B-Boss, they're way too{r}strong!{w}{c}",
+   "tl": "B-Boss, they're way too / strong!"
   },
   {
    "id": "SC_S/162/2/2",
@@ -675,8 +675,8 @@
   {
    "id": "SC_S/162/24/15",
    "jp": "【桔梗】{r}ここは―――{r}あの《{l}大蛇{(}おろち{)}屋敷》！！{w}{c}",
-   "en": "【Kikyo】{r}This is— that \"Serpent Mansion\"!!{w}{c}",
-   "tl": "This is— that \"Serpent Mansion\"!!"
+   "en": "【Kikyo】{r}This is— the Serpent Mansion!!{w}{c}",
+   "tl": "This is— the Serpent Mansion!!"
   },
   {
    "id": "SC_S/162/24/16",
@@ -705,8 +705,8 @@
   {
    "id": "SC_S/162/24/20",
    "jp": "【桔梗】{r}昔、ここらを散策してる時に、{r}ちょっとした伝承を聞いたのさ。{w}{c}",
-   "en": "【Kikyo】{r}A while back, when I was strolling{r}around these parts, I heard a{w}{c}【Kikyo】{r}little legend.{w}{c}",
-   "tl": "A while back, when I was strolling around these parts, I heard a little legend."
+   "en": "【Kikyo】{r}Once, strolling around these parts,{r}I heard a little legend.{w}{c}",
+   "tl": "Once, strolling around these parts, / I heard a little legend."
   },
   {
    "id": "SC_S/162/24/21",
@@ -722,8 +722,8 @@
   {
    "id": "SC_S/162/25/0",
    "jp": "{sbr0}{se001}{fy}{ef12x+000y+000w+000h+000s3bi3}{bg5041}【桔梗】{r}この近く―――宋慶寺の連なりに{r}昔、ある旗本の家があったのさ。{w}{c}",
-   "en": "{sbr0}{se001}{fy}{ef12x+000y+000w+000h+000s3bi3}{bg5041}【Kikyo】{r}near here, along the row of Sokeiji{r}Temple, there once stood a{w}{c}【Kikyo】{r}bannerman's house.{w}{c}",
-   "tl": "near here, along the row of Sokeiji Temple, there once stood a bannerman's house."
+   "en": "{sbr0}{se001}{fy}{ef12x+000y+000w+000h+000s3bi3}{bg5041}【Kikyo】{r}near here, among the temples by{r}Sokeiji, there once stood a{w}{c}【Kikyo】{r}bannerman's house.{w}{c}",
+   "tl": "near here, among the temples by Sokeiji, there once stood a bannerman's house."
   },
   {
    "id": "SC_S/162/25/1",
@@ -973,8 +973,8 @@
   {
    "id": "SC_S/162/32/1",
    "jp": "【桔梗】{r}あたしの弱さ―――の様にさ。{w}{c}",
-   "en": "【Kikyo】{r}Like a weakness of mine—is that it?{w}{c}",
-   "tl": "Like a weakness of mine—is that it?"
+   "en": "【Kikyo】{r}Like it's a weakness of mine.{w}{c}",
+   "tl": "Like it's a weakness of mine."
   },
   {
    "id": "SC_S/162/32/2",
@@ -1047,8 +1047,8 @@
   {
    "id": "SC_S/162/36/2",
    "jp": "{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef14x+000y+000w+000h+000s3ci4}{ch03100}{mi3}{mu41}【嵐王】{r}蛇の祟りが起こす病とは、{r}良い事を聞かせてもらった。{w}{c}",
-   "en": "{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef14x+000y+000w+000h+000s3ci4}{ch03100}{mi3}{mu41}【Ran'o】{r}A sickness brought on by a snake's{r}curse... I am glad to have heard{w}{c}【Ran'o】{r}that.{w}{c}",
-   "tl": "A sickness brought on by a snake's curse... I am glad to have heard that."
+   "en": "{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef14x+000y+000w+000h+000s3ci4}{ch03100}{mi3}{mu41}【Ran'o】{r}A sickness born of a snake's{r}curse... A useful thing to hear.{w}{c}",
+   "tl": "A sickness born of a snake's / curse... A useful thing to hear."
   },
   {
    "id": "SC_S/162/36/3",
@@ -1089,8 +1089,8 @@
   {
    "id": "SC_S/162/36/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03102}【嵐王】{r}それは悪い事をしたな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03102}【Ran'o】{r}Then I have done you a wrong.{w}{c}",
-   "tl": "Then I have done you a wrong."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03102}【Ran'o】{r}Then that was wrong of me.{w}{c}",
+   "tl": "Then that was wrong of me."
   },
   {
    "id": "SC_S/162/36/10",
@@ -1113,14 +1113,14 @@
   {
    "id": "SC_S/162/36/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}いや―――これで今回の策に{r}新しき展望を望めるやもしれぬ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}No— With this, our current plan may{r}well gain a new prospect.{w}{c}",
-   "tl": "No— With this, our current plan may well gain a new prospect."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}No— This may open new possibilities{r}for our current plan.{w}{c}",
+   "tl": "No— This may open new possibilities for our current plan."
   },
   {
    "id": "SC_S/162/36/14",
    "jp": "【風祭】{r}今回の―――策？{w}{c}",
-   "en": "【Kazamatsuri】{r}Our current—plan?{w}{c}",
-   "tl": "Our current—plan?"
+   "en": "【Kazamatsuri】{r}This plan—of yours?{w}{c}",
+   "tl": "This plan—of yours?"
   },
   {
    "id": "SC_S/162/36/15",
@@ -1131,8 +1131,8 @@
   {
    "id": "SC_S/162/36/16",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}この《屋敷》に{r}{l}籠{(}こ{)}もる念―――、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}The thoughts that linger in this{r}\"mansion\"—{w}{c}",
-   "tl": "The thoughts that linger in this \"mansion\"—"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}The rancor that lingers in this{r}\"mansion\"—{w}{c}",
+   "tl": "The rancor that lingers in this / \"mansion\"—"
   },
   {
    "id": "SC_S/162/36/17",
@@ -1143,8 +1143,8 @@
   {
    "id": "SC_S/162/36/18",
    "jp": "【嵐王】{r}いとも容易くこの江戸を、{r}{l}混沌{(}こんとん{)}に{l}陥{(}おとしい{)}れる事ができようぞ。{w}{c}",
-   "en": "【Ran'o】{r}we could plunge this Edo into chaos{r}with the greatest of ease.{w}{c}",
-   "tl": "we could plunge this Edo into chaos with the greatest of ease."
+   "en": "【Ran'o】{r}we could plunge all of Edo into{r}chaos with the greatest of ease.{w}{c}",
+   "tl": "we could plunge all of Edo into chaos with the greatest of ease."
   },
   {
    "id": "SC_S/162/36/19",
@@ -1155,8 +1155,8 @@
   {
    "id": "SC_S/162/36/20",
    "jp": "【嵐王】{r}いかにも。この屋敷のように{r}淀んだ念の溜まった場所は幾つもある。{w}{c}",
-   "en": "【Ran'o】{r}Indeed. There are many places like{r}this mansion, where stagnant{w}{c}【Ran'o】{r}thoughts have pooled.{w}{c}",
-   "tl": "Indeed. There are many places like this mansion, where stagnant thoughts have pooled."
+   "en": "【Ran'o】{r}Indeed. Many places like this one{r}hold pools of stagnant rancor.{w}{c}",
+   "tl": "Indeed. Many places like this one / hold pools of stagnant rancor."
   },
   {
    "id": "SC_S/162/36/21",
@@ -1264,8 +1264,8 @@
   {
    "id": "SC_S/162/41/1",
    "jp": "【嵐王】{r}{pr31}には我が意、{r}汲んではもらえぬか。{w}{c}",
-   "en": "【Ran'o】{r}So {pr31} cannot grasp my{r}intent, then.{w}{c}",
-   "tl": "So {pr31} cannot grasp my intent, then."
+   "en": "【Ran'o】{r}So you cannot grasp my intent,{r}{pr31}?{w}{c}",
+   "tl": "So you cannot grasp my intent, {pr31}?"
   },
   {
    "id": "SC_S/162/41/2",
@@ -1281,8 +1281,8 @@
   {
    "id": "SC_S/162/42/1",
    "jp": "【嵐王】{r}{pr31}には我が意、{r}汲んではもらえぬか。{w}{c}",
-   "en": "【Ran'o】{r}So {pr31} cannot grasp my{r}intent, then.{w}{c}",
-   "tl": "So {pr31} cannot grasp my intent, then."
+   "en": "【Ran'o】{r}So you cannot grasp my intent,{r}{pr31}?{w}{c}",
+   "tl": "So you cannot grasp my intent, {pr31}?"
   },
   {
    "id": "SC_S/162/42/2",
@@ -1298,8 +1298,8 @@
   {
    "id": "SC_S/162/43/1",
    "jp": "【嵐王】{r}{pr31}には我が意、{r}汲んではもらえぬか。{w}{c}",
-   "en": "【Ran'o】{r}So {pr31} cannot grasp my{r}intent, then.{w}{c}",
-   "tl": "So {pr31} cannot grasp my intent, then."
+   "en": "【Ran'o】{r}So you cannot grasp my intent,{r}{pr31}?{w}{c}",
+   "tl": "So you cannot grasp my intent, {pr31}?"
   },
   {
    "id": "SC_S/162/43/2",
@@ -1315,8 +1315,8 @@
   {
    "id": "SC_S/162/44/1",
    "jp": "【嵐王】{r}{pr31}には我が意、{r}汲んではもらえぬか。{w}{c}",
-   "en": "【Ran'o】{r}So {pr31} cannot grasp my{r}intent, then.{w}{c}",
-   "tl": "So {pr31} cannot grasp my intent, then."
+   "en": "【Ran'o】{r}So you cannot grasp my intent,{r}{pr31}?{w}{c}",
+   "tl": "So you cannot grasp my intent, {pr31}?"
   },
   {
    "id": "SC_S/162/44/2",
@@ -1403,8 +1403,8 @@
   {
    "id": "SC_S/162/46/11",
    "jp": "【桔梗】{r}とにかく、今夜はもう十分だ。{r}あたしたちも村へ戻るとしよう―――。{w}{c}",
-   "en": "【Kikyo】{r}Anyway, that's quite enough for{r}tonight. Let's head back to the{w}{c}【Kikyo】{r}village too—{w}{c}",
-   "tl": "Anyway, that's quite enough for tonight. Let's head back to the village too—"
+   "en": "【Kikyo】{r}Anyway, enough for tonight. Let's{r}head back to the village too—{w}{c}",
+   "tl": "Anyway, enough for tonight. Let's / head back to the village too—"
   },
   {
    "id": "SC_S/162/46/12",
@@ -1414,15 +1414,15 @@
   {
    "id": "SC_S/162/47/0",
    "jp": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se005}{sbr3}{se046}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4454}{fi}小石川―――夜四ツ刻{focw30}{mi0}{mu41}【浪人風の男・壱】{r}な、なんだこいつら！？{w}{c}",
-   "en": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se005}{sbr3}{se046}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4454}{fi}Koishikawa—10 p.m.{focw30}{mi0}{mu41}【Ronin-Like Man 1】{r}Wh-What the hell are these people?!{w}{c}",
+   "en": "{sbr0}{se001}{sbr1}{se003}{sbr2}{se005}{sbr3}{se046}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4454}{fi}Koishikawa—10 p.m.{focw30}{mi0}{mu41}【Ronin-Like Man 1】{r}Koishikawa—10 p.m.{r}Wh-What the hell are these guys?!{w}{c}",
    "tl_cap": "Koishikawa—10 p.m.",
-   "tl": "Wh-What the hell are these people?!"
+   "tl": "Koishikawa—10 p.m. / Wh-What the hell are these guys?!"
   },
   {
    "id": "SC_S/162/47/1",
    "jp": "【浪人風の男・弐】{r}あ、兄貴、{r}めちゃくちゃ強いよ！？{w}{c}",
-   "en": "【Ronin-Like Man 2】{r}B-Big brother, they're way too{r}strong!{w}{c}",
-   "tl": "B-Big brother, they're way too strong!"
+   "en": "【Ronin-Like Man 2】{r}B-Boss, they're way too{r}strong!{w}{c}",
+   "tl": "B-Boss, they're way too / strong!"
   },
   {
    "id": "SC_S/162/47/2",
@@ -1475,8 +1475,8 @@
   {
    "id": "SC_S/162/47/10",
    "jp": "【九桐】{r}俺の方は一向に構わないが、今度は{r}手加減してやれるかどうか・・・。{w}{c}",
-   "en": "【Kudo】{r}I don't mind one bit, but this time{r}I'm not sure I can go easy on{w}{c}【Kudo】{r}you...{w}{c}",
-   "tl": "I don't mind one bit, but this time I'm not sure I can go easy on you..."
+   "en": "【Kudo】{r}Fine by me, but this time I'm not{r}sure I can go easy on you...{w}{c}",
+   "tl": "Fine by me, but this time I'm not / sure I can go easy on you..."
   },
   {
    "id": "SC_S/162/47/11",
@@ -1493,8 +1493,8 @@
   {
    "id": "SC_S/162/47/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}そうそう、人間、素直が一番だ。{r}それじゃ、まずは―――、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}That's it, honesty is a man's best{r}policy. Well then, first—{w}{c}",
-   "tl": "That's it, honesty is a man's best policy. Well then, first—"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}That's it, honesty is the best{r}policy. Well then, first—{w}{c}",
+   "tl": "That's it, honesty is the best policy. Well then, first—"
   },
   {
    "id": "SC_S/162/47/14",
@@ -1534,8 +1534,8 @@
   {
    "id": "SC_S/162/48/0",
    "jp": "【御神槌】{r}何故ですッ、{pr21}・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}Why not, {pr21}...?{w}{c}",
-   "tl": "Why not, {pr21}...?"
+   "en": "【Mikazuchi】{r}Why not, {pr21}...?!{w}{c}",
+   "tl": "Why not, {pr21}...?!"
   },
   {
    "id": "SC_S/162/48/1",
@@ -1612,8 +1612,8 @@
   {
    "id": "SC_S/162/48/13",
    "jp": "【浪人風の男・壱】{r}あ、あっしらは{r}あの方に雇われて、{w}{c}",
-   "en": "【Ronin-Like Man 1】{r}W-We're hired by that gentleman,{w}{c}",
-   "tl": "W-We're hired by that gentleman,"
+   "en": "【Ronin-Like Man 1】{r}W-We work for that gentleman,{w}{c}",
+   "tl": "W-We work for that gentleman,"
   },
   {
    "id": "SC_S/162/48/14",
@@ -1773,8 +1773,8 @@
   {
    "id": "SC_S/162/49/12",
    "jp": "【浪人風の男・壱】{r}あ、あっしらは{r}あの方に雇われて、{w}{c}",
-   "en": "【Ronin-Like Man 1】{r}W-We're hired by that gentleman,{w}{c}",
-   "tl": "W-We're hired by that gentleman,"
+   "en": "【Ronin-Like Man 1】{r}W-We work for that gentleman,{w}{c}",
+   "tl": "W-We work for that gentleman,"
   },
   {
    "id": "SC_S/162/49/13",
@@ -1809,8 +1809,8 @@
   {
    "id": "SC_S/162/49/18",
    "jp": "【御神槌】{r}まさか―――知らないのですか？{w}{c}",
-   "en": "【Mikazuchi】{r}Surely—you do not know?{w}{c}",
-   "tl": "Surely—you do not know?"
+   "en": "【Mikazuchi】{r}Do not tell me—you do not know?{w}{c}",
+   "tl": "Do not tell me—you do not know?"
   },
   {
    "id": "SC_S/162/49/19",
@@ -1892,8 +1892,8 @@
   {
    "id": "SC_S/162/50/2",
    "jp": "【九桐】{r}わかった事といえば、あの侍が{r}井上{l}重久{(}しげひさ{)}だという事かくらいか。{w}{c}",
-   "en": "【Kudo】{r}All we learned was that the samurai{r}is Shigehisa Inoue, and that's{w}{c}【Kudo】{r}about it.{w}{c}",
-   "tl": "All we learned was that the samurai is Shigehisa Inoue, and that's about it."
+   "en": "【Kudo】{r}All we learned was that the samurai{r}is Shigehisa Inoue. That's it.{w}{c}",
+   "tl": "All we learned was that the samurai / is Shigehisa Inoue. That's it."
   },
   {
    "id": "SC_S/162/50/3",
@@ -1963,14 +1963,14 @@
   {
    "id": "SC_S/162/52/2",
    "jp": "【九角】{r}ちょっとした闘いがあったようだが{r}皆無事で何よりだった。{w}{c}",
-   "en": "【Kozunu】{r}It seems there was a bit of a fight,{r}but I'm glad everyone is safe.{w}{c}",
-   "tl": "It seems there was a bit of a fight, but I'm glad everyone is safe."
+   "en": "【Kozunu】{r}It seems there was a bit of a fight,{r}but I am glad everyone is safe.{w}{c}",
+   "tl": "It seems there was a bit of a fight, / but I am glad everyone is safe."
   },
   {
    "id": "SC_S/162/52/3",
    "jp": "【九角】{r}どうだ{pr17}、{r}鬼道衆としての闘いにはもう慣れたか？{w}{c}",
-   "en": "【Kozunu】{r}Well, {pr17}? Have you grown used{r}to fighting as one of the Kido{w}{c}【Kozunu】{r}Clan?{w}{c}",
-   "tl": "Well, {pr17}? Have you grown used to fighting as one of the Kido Clan?"
+   "en": "【Kozunu】{r}Well, {pr17}? Have you grown used{r}to fighting for the Kido Clan?{w}{c}",
+   "tl": "Well, {pr17}? Have you grown used to fighting for the Kido Clan?"
   },
   {
    "id": "SC_S/162/52/4",
@@ -2193,8 +2193,8 @@
   {
    "id": "SC_S/162/62/15",
    "jp": "【御神槌】{r}これは{l}蛇足{(}だそく{)}やもしれませぬが、{w}{c}",
-   "en": "【Mikazuchi】{r}This may be needless, but{w}{c}",
-   "tl": "This may be needless, but"
+   "en": "【Mikazuchi】{r}This may be superfluous, but{w}{c}",
+   "tl": "This may be superfluous, but"
   },
   {
    "id": "SC_S/162/62/16",
@@ -2223,8 +2223,8 @@
   {
    "id": "SC_S/162/62/20",
    "jp": "【九角】{r}《神隠し》の件もやはり{r}そいつが黒幕か？{w}{c}",
-   "en": "【Kozunu】{r}Is he the one behind the spiritings{r}away after all?{w}{c}",
-   "tl": "Is he the one behind the spiritings away after all?"
+   "en": "【Kozunu】{r}Is he the one behind the spiriting{r}away after all?{w}{c}",
+   "tl": "Is he the one behind the spiriting away after all?"
   },
   {
    "id": "SC_S/162/62/21",
@@ -2271,14 +2271,14 @@
   {
    "id": "SC_S/162/63/2",
    "jp": "【九角】{r}ちょっとした闘いがあったようだが{r}皆無事で何よりだった。{w}{c}",
-   "en": "【Kozunu】{r}It seems there was a bit of a fight,{r}but I'm glad everyone is safe.{w}{c}",
-   "tl": "It seems there was a bit of a fight, but I'm glad everyone is safe."
+   "en": "【Kozunu】{r}It seems there was a bit of a fight,{r}but I am glad everyone is safe.{w}{c}",
+   "tl": "It seems there was a bit of a fight, / but I am glad everyone is safe."
   },
   {
    "id": "SC_S/162/63/3",
    "jp": "【九角】{r}どうだ{pr17}、{r}鬼道衆としての闘いにはもう慣れたか？{w}{c}",
-   "en": "【Kozunu】{r}Well, {pr17}? Have you grown used{r}to fighting as one of the Kido{w}{c}【Kozunu】{r}Clan?{w}{c}",
-   "tl": "Well, {pr17}? Have you grown used to fighting as one of the Kido Clan?"
+   "en": "【Kozunu】{r}Well, {pr17}? Have you grown used{r}to fighting for the Kido Clan?{w}{c}",
+   "tl": "Well, {pr17}? Have you grown used to fighting for the Kido Clan?"
   },
   {
    "id": "SC_S/162/63/4",
@@ -2423,14 +2423,14 @@
   {
    "id": "SC_S/162/73/2",
    "jp": "【桔梗】{r}ただ、やはり{l}巷{(}ちまた{)}で{r}流行っている《神隠し》―――、{w}{c}",
-   "en": "【Kikyo】{r}But those spiritings away going{r}around town—{w}{c}",
-   "tl": "But those spiritings away going around town—"
+   "en": "【Kikyo】{r}But all this spiriting away going{r}around town—{w}{c}",
+   "tl": "But all this spiriting away going around town—"
   },
   {
    "id": "SC_S/162/73/3",
    "jp": "【桔梗】{r}これは明らかに、{r}誰かの仕業って感じだよ。{w}{c}",
-   "en": "【Kikyo】{r}those are clearly somebody's doing,{r}I'd say.{w}{c}",
-   "tl": "those are clearly somebody's doing, I'd say."
+   "en": "【Kikyo】{r}this is clearly somebody's doing,{r}I'd say.{w}{c}",
+   "tl": "this is clearly somebody's doing, I'd say."
   },
   {
    "id": "SC_S/162/73/4",
@@ -2453,14 +2453,14 @@
   {
    "id": "SC_S/162/73/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}めちゃくちゃ弱かったけどな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}They sure were weak, though.{w}{c}",
-   "tl": "They sure were weak, though."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}They were crazy weak, though.{w}{c}",
+   "tl": "They were crazy weak, though."
   },
   {
    "id": "SC_S/162/73/8",
    "jp": "【風祭】{r}けど、あいつら確か{r}《井上様》とかいってた。{w}{c}",
-   "en": "【Kazamatsuri】{r}But those guys said somethin' about{r}\"Lord Inoue.\"{w}{c}",
-   "tl": "But those guys said somethin' about \"Lord Inoue.\""
+   "en": "【Kazamatsuri】{r}But those guys said somethin' about{r}\"Inoue-sama.\"{w}{c}",
+   "tl": "But those guys said somethin' about / \"Inoue-sama.\""
   },
   {
    "id": "SC_S/162/73/9",
@@ -2495,8 +2495,8 @@
   {
    "id": "SC_S/162/73/14",
    "jp": "【九角】{r}《神隠し》の件は{r}―――やはりそいつが？{w}{c}",
-   "en": "【Kozunu】{r}The spiritings away— Is he behind{r}them after all?{w}{c}",
-   "tl": "The spiritings away— Is he behind them after all?"
+   "en": "【Kozunu】{r}The spiriting away— Is he behind it{r}after all?{w}{c}",
+   "tl": "The spiriting away— Is he behind it after all?"
   },
   {
    "id": "SC_S/162/73/15",
@@ -2608,8 +2608,8 @@
   {
    "id": "SC_S/162/74/13",
    "jp": "【嵐王】{r}―――御意に。{w}{c}",
-   "en": "【Ran'o】{r}—As you say.{w}{c}",
-   "tl": "—As you say."
+   "en": "【Ran'o】{r}—Indeed, young lord.{w}{c}",
+   "tl": "—Indeed, young lord."
   },
   {
    "id": "SC_S/162/74/14",
@@ -2620,8 +2620,8 @@
   {
    "id": "SC_S/162/74/15",
    "jp": "【九角】{r}小石川の件は引き続き、{r}{pr17}たちに任せよう。{w}{c}",
-   "en": "【Kozunu】{r}The Koishikawa matter we will keep{r}leaving to {pr17} and the others.{w}{c}",
-   "tl": "The Koishikawa matter we will keep leaving to {pr17} and the others."
+   "en": "【Kozunu】{r}The Koishikawa matter stays with{r}{pr17} and the others.{w}{c}",
+   "tl": "The Koishikawa matter stays with / {pr17} and the others."
   },
   {
    "id": "SC_S/162/74/16",
@@ -2632,8 +2632,8 @@
   {
    "id": "SC_S/162/74/17",
    "jp": "【鬼道衆】{r}はッ―――。{w}{c}",
-   "en": "【Kido Clan】{r}Yes, sir—{w}{c}",
-   "tl": "Yes, sir—"
+   "en": "【Kido Clan】{r}Yes, my lord—{w}{c}",
+   "tl": "Yes, my lord—"
   },
   {
    "id": "SC_S/162/74/18",
@@ -2692,8 +2692,8 @@
   {
    "id": "SC_S/162/75/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk3}{w40}{sbo0}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}そう殺気立つ事もあるまい。{r}ここは神に祈りを捧げる場であろう？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk3}{w40}{sbo0}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}No need to be so murderous. This is{r}a place for offering prayers to{w}{c}【Ran'o】{r}God, is it not?{w}{c}",
-   "tl": "No need to be so murderous. This is a place for offering prayers to God, is it not?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk3}{w40}{sbo0}{bk3}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}No need to bristle so. Is this not a{r}place for prayers to God?{w}{c}",
+   "tl": "No need to bristle so. Is this not a place for prayers to God?"
   },
   {
    "id": "SC_S/162/75/9",
@@ -2770,8 +2770,8 @@
   {
    "id": "SC_S/162/75/21",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}御神槌よ、{r}《大蛇》の呪いを使え。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Mikazuchi, use the \"Serpent's\"{r}curse.{w}{c}",
-   "tl": "Mikazuchi, use the \"Serpent's\" curse."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Mikazuchi, use the giant serpent's{r}curse.{w}{c}",
+   "tl": "Mikazuchi, use the giant serpent's curse."
   },
   {
    "id": "SC_S/162/75/22",
@@ -3210,8 +3210,8 @@
   {
    "id": "SC_S/162/87/10",
    "jp": "【風祭】{r}ふん、怪しいな。{r}手っ取り早く、痛い目見るか―――？{w}{c}",
-   "en": "【Kazamatsuri】{r}Hmph, real suspicious. Want me to{r}just rough ya up and get it over{w}{c}【Kazamatsuri】{r}with—?{w}{c}",
-   "tl": "Hmph, real suspicious. Want me to just rough ya up and get it over with—?"
+   "en": "【Kazamatsuri】{r}Hmph, real suspicious. Want me to{r}just rough ya up and be done—?{w}{c}",
+   "tl": "Hmph, real suspicious. Want me to / just rough ya up and be done—?"
   },
   {
    "id": "SC_S/162/87/11",
@@ -3245,8 +3245,8 @@
   {
    "id": "SC_S/162/88/4",
    "jp": "【桔梗】{r}怯えさせてるのはアンタだよ、{r}―――坊や。{w}{c}",
-   "en": "【Kikyo】{r}You're the one scaring him, —little{r}boy.{w}{c}",
-   "tl": "You're the one scaring him, —little boy."
+   "en": "【Kikyo】{r}You're the one scaring him—little{r}boy.{w}{c}",
+   "tl": "You're the one scaring him—little boy."
   },
   {
    "id": "SC_S/162/88/5",
@@ -3305,8 +3305,8 @@
   {
    "id": "SC_S/162/88/14",
    "jp": "【桔梗】{r}無理な事はいわない、{r}知ってる事だけでいいんだからさ。{w}{c}",
-   "en": "【Kikyo】{r}I won't ask for anything you can't{r}do. Just what you know will be{w}{c}【Kikyo】{r}fine.{w}{c}",
-   "tl": "I won't ask for anything you can't do. Just what you know will be fine."
+   "en": "【Kikyo】{r}I won't ask the impossible. Just{r}tell us what you know, that's all.{w}{c}",
+   "tl": "I won't ask the impossible. Just / tell us what you know, that's all."
   },
   {
    "id": "SC_S/162/88/15",
@@ -3323,8 +3323,8 @@
   {
    "id": "SC_S/162/88/17",
    "jp": "【手伝いの若者】{r}あ、先生といっても、老先生は{r}遠方に出掛けていて、{w}{c}",
-   "en": "【Young Helper】{r}Ah, by doctor, I mean... the old{r}doctor has gone away on a long{w}{c}【Young Helper】{r}journey,{w}{c}",
-   "tl": "Ah, by doctor, I mean... the old doctor has gone away on a long journey,"
+   "en": "【Young Helper】{r}Ah, by doctor, I mean... the old{r}doctor is away on a long journey,{w}{c}",
+   "tl": "Ah, by doctor, I mean... the old / doctor is away on a long journey,"
   },
   {
    "id": "SC_S/162/88/18",
@@ -3406,8 +3406,8 @@
   {
    "id": "SC_S/162/89/6",
    "jp": "【桔梗】{r}怯えさせてるのはアンタだよ、{r}―――坊や。{w}{c}",
-   "en": "【Kikyo】{r}You're the one scaring him, —little{r}boy.{w}{c}",
-   "tl": "You're the one scaring him, —little boy."
+   "en": "【Kikyo】{r}You're the one scaring him—little{r}boy.{w}{c}",
+   "tl": "You're the one scaring him—little boy."
   },
   {
    "id": "SC_S/162/89/7",
@@ -3466,8 +3466,8 @@
   {
    "id": "SC_S/162/89/16",
    "jp": "【桔梗】{r}無理な事はいわない、{r}知ってる事だけでいいんだからさ。{w}{c}",
-   "en": "【Kikyo】{r}I won't ask for anything you can't{r}do. Just what you know will be{w}{c}【Kikyo】{r}fine.{w}{c}",
-   "tl": "I won't ask for anything you can't do. Just what you know will be fine."
+   "en": "【Kikyo】{r}I won't ask the impossible. Just{r}tell us what you know, that's all.{w}{c}",
+   "tl": "I won't ask the impossible. Just / tell us what you know, that's all."
   },
   {
    "id": "SC_S/162/89/17",
@@ -3484,8 +3484,8 @@
   {
    "id": "SC_S/162/89/19",
    "jp": "【手伝いの若者】{r}あ、先生といっても、老先生は{r}遠方に出掛けていて、{w}{c}",
-   "en": "【Young Helper】{r}Ah, by doctor, I mean... the old{r}doctor has gone away on a long{w}{c}【Young Helper】{r}journey,{w}{c}",
-   "tl": "Ah, by doctor, I mean... the old doctor has gone away on a long journey,"
+   "en": "【Young Helper】{r}Ah, by doctor, I mean... the old{r}doctor is away on a long journey,{w}{c}",
+   "tl": "Ah, by doctor, I mean... the old / doctor is away on a long journey,"
   },
   {
    "id": "SC_S/162/89/20",
@@ -3554,8 +3554,8 @@
   {
    "id": "SC_S/162/91/3",
    "jp": "【手伝いの若者】{r}《神隠し》の事なら、この前買った{r}この瓦版に―――。{w}{c}",
-   "en": "【Young Helper】{r}if it's about the spiritings away,{r}this broadsheet I bought the other{w}{c}【Young Helper】{r}day—{w}{c}",
-   "tl": "if it's about the spiritings away, this broadsheet I bought the other day—"
+   "en": "【Young Helper】{r}as for the spiritings away, this{r}broadsheet I bought recently—{w}{c}",
+   "tl": "as for the spiritings away, this / broadsheet I bought recently—"
   },
   {
    "id": "SC_S/162/91/4",
@@ -3584,14 +3584,14 @@
   {
    "id": "SC_S/162/91/8",
    "jp": "【手伝いの若者】{r}いえ、あなた方が悪い事を{r}しているようには、{w}{c}",
-   "en": "【Young Helper】{r}Well, you did not look like people{r}who were doing anything wrong,{w}{c}",
-   "tl": "Well, you did not look like people who were doing anything wrong,"
+   "en": "【Young Helper】{r}Well, it did not look to me as if{r}you were{w}{c}",
+   "tl": "Well, it did not look to me as if you were"
   },
   {
    "id": "SC_S/162/91/9",
    "jp": "【手伝いの若者】{r}―――見えませんでしたし、{w}{c}",
-   "en": "【Young Helper】{r}—to me,{w}{c}",
-   "tl": "—to me,"
+   "en": "【Young Helper】{r}—doing anything wrong,{w}{c}",
+   "tl": "—doing anything wrong,"
   },
   {
    "id": "SC_S/162/91/10",
@@ -3608,8 +3608,8 @@
   {
    "id": "SC_S/162/91/12",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}こりゃ参ったな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Well, this is awkward.{w}{c}",
-   "tl": "Well, this is awkward."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Well, how about that.{w}{c}",
+   "tl": "Well, how about that."
   },
   {
    "id": "SC_S/162/91/13",
@@ -3686,20 +3686,20 @@
   {
    "id": "SC_S/162/92/4",
    "jp": "{mi0}{mu42}{ef01x+000y+000w+000h+000s3ci3}{ch02101}【御神槌】{r}この恰好―――、{w}{c}",
-   "en": "{mi0}{mu42}{ef01x+000y+000w+000h+000s3ci3}{ch02101}【Mikazuchi】{r}This appearance of mine—{w}{c}",
-   "tl": "This appearance of mine—"
+   "en": "{mi0}{mu42}{ef01x+000y+000w+000h+000s3ci3}{ch02101}【Mikazuchi】{r}These clothes of mine—{w}{c}",
+   "tl": "These clothes of mine—"
   },
   {
    "id": "SC_S/162/92/5",
    "jp": "【御神槌】{r}いっそ、切支丹でなければと、{r}思った事がないといえば嘘になります。{w}{c}",
-   "en": "【Mikazuchi】{r}I would be lying if I said I had{r}never wished I were not a{w}{c}【Mikazuchi】{r}Christian.{w}{c}",
-   "tl": "I would be lying if I said I had never wished I were not a Christian."
+   "en": "【Mikazuchi】{r}I would be lying if I said I never{r}wished I were not a Christian.{w}{c}",
+   "tl": "I would be lying if I said I never / wished I were not a Christian."
   },
   {
    "id": "SC_S/162/92/6",
    "jp": "【御神槌】{r}ですがそんな事・・・、{r}できる訳がありませんよね？{w}{c}",
-   "en": "【Mikazuchi】{r}But such a thing... I could never{r}do, could I?{w}{c}",
-   "tl": "But such a thing... I could never do, could I?"
+   "en": "【Mikazuchi】{r}But I could never do such a thing...{r}could I?{w}{c}",
+   "tl": "But I could never do such a thing... could I?"
   },
   {
    "id": "SC_S/162/92/7",
@@ -3777,8 +3777,8 @@
   {
    "id": "SC_S/162/97/1",
    "jp": "【御神槌】{r}あなたのいう事も{r}わからなくはありません。{w}{c}",
-   "en": "【Mikazuchi】{r}I can understand what you mean.{w}{c}",
-   "tl": "I can understand what you mean."
+   "en": "【Mikazuchi】{r}I do not entirely disagree with{r}you.{w}{c}",
+   "tl": "I do not entirely disagree with you."
   },
   {
    "id": "SC_S/162/97/2",
@@ -3811,8 +3811,8 @@
   {
    "id": "SC_S/162/99/1",
    "jp": "【御神槌】{r}あなたのいう事も{r}わからなくはありません。{w}{c}",
-   "en": "【Mikazuchi】{r}I can understand what you mean.{w}{c}",
-   "tl": "I can understand what you mean."
+   "en": "【Mikazuchi】{r}I do not entirely disagree with{r}you.{w}{c}",
+   "tl": "I do not entirely disagree with you."
   },
   {
    "id": "SC_S/162/99/2",
@@ -3953,8 +3953,8 @@
   {
    "id": "SC_S/162/107/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何だよッ！！{r}俺は本当の事―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just sayin' the{r}truth—{w}{c}",
-   "tl": "Wh-What?! I was just sayin' the truth—"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just tellin' the{r}truth—{w}{c}",
+   "tl": "Wh-What?! I was just tellin' the truth—"
   },
   {
    "id": "SC_S/162/107/1",
@@ -3975,8 +3975,8 @@
   {
    "id": "SC_S/162/109/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何だよッ！！{r}俺は本当の事―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just sayin' the{r}truth—{w}{c}",
-   "tl": "Wh-What?! I was just sayin' the truth—"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just tellin' the{r}truth—{w}{c}",
+   "tl": "Wh-What?! I was just tellin' the truth—"
   },
   {
    "id": "SC_S/162/109/1",
@@ -3986,8 +3986,8 @@
   {
    "id": "SC_S/162/110/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何だよッ！！{r}俺は本当の事―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just sayin' the{r}truth—{w}{c}",
-   "tl": "Wh-What?! I was just sayin' the truth—"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just tellin' the{r}truth—{w}{c}",
+   "tl": "Wh-What?! I was just tellin' the truth—"
   },
   {
    "id": "SC_S/162/110/1",
@@ -3997,8 +3997,8 @@
   {
    "id": "SC_S/162/111/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な、何だよッ！！{r}俺は本当の事―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just sayin' the{r}truth—{w}{c}",
-   "tl": "Wh-What?! I was just sayin' the truth—"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh-What?! I was just tellin' the{r}truth—{w}{c}",
+   "tl": "Wh-What?! I was just tellin' the truth—"
   },
   {
    "id": "SC_S/162/111/1",
@@ -4112,8 +4112,8 @@
   {
    "id": "SC_S/162/116/3",
    "jp": "【代理の医者】{r}なんでお前たちなんぞの・・・、{w}{c}",
-   "en": "【Stand-in Doctor】{r}Why would I for the likes of you...{w}{c}",
-   "tl": "Why would I for the likes of you..."
+   "en": "【Stand-in Doctor】{r}Why should I do anything for the{r}likes of you...{w}{c}",
+   "tl": "Why should I do anything for the likes of you..."
   },
   {
    "id": "SC_S/162/116/4",
@@ -4130,8 +4130,8 @@
   {
    "id": "SC_S/162/116/6",
    "jp": "【浪人風の男・壱】{r}あの療養所は{r}切支丹を{l}匿{(}かくま{)}っている―――ってよ。{w}{c}",
-   "en": "【Ronin-Like Man 1】{r}that the clinic's been hidin'{r}Christians—like that.{w}{c}",
-   "tl": "that the clinic's been hidin' Christians—like that."
+   "en": "【Ronin-Like Man 1】{r}that the clinic's been hidin'{r}Christians, see.{w}{c}",
+   "tl": "that the clinic's been hidin' Christians, see."
   },
   {
    "id": "SC_S/162/116/7",
@@ -4148,8 +4148,8 @@
   {
    "id": "SC_S/162/116/9",
    "jp": "【浪人風の男・壱】{r}放っておきゃ、{r}勝手にくたばる病人と引き換えに、{w}{c}",
-   "en": "【Ronin-Like Man 1】{r}In exchange for sick folks who'd{r}kick the bucket on their own{w}{c}【Ronin-Like Man 1】{r}anyway,{w}{c}",
-   "tl": "In exchange for sick folks who'd kick the bucket on their own anyway,"
+   "en": "【Ronin-Like Man 1】{r}In exchange for sick folks who'd{r}croak on their own anyway,{w}{c}",
+   "tl": "In exchange for sick folks who'd / croak on their own anyway,"
   },
   {
    "id": "SC_S/162/116/10",
@@ -4254,8 +4254,8 @@
   {
    "id": "SC_S/162/118/4",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}俺はな、卑怯な手段は好きだが{r}根っ子まで腐った卑怯な野郎は、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Listen. I like dirty tricks, but a{r}dirty bastard who's rotten to the{w}{c}【Kazamatsuri】{r}core,{w}{c}",
-   "tl": "Listen. I like dirty tricks, but a dirty bastard who's rotten to the core,"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Me, I like dirty tricks, but a dirty{r}bastard rotten to the core,{w}{c}",
+   "tl": "Me, I like dirty tricks, but a dirty / bastard rotten to the core,"
   },
   {
    "id": "SC_S/162/118/5",
@@ -4289,8 +4289,8 @@
   {
    "id": "SC_S/162/119/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}おとぼけは{r}無しにしてもらうよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Let's not have any playing dumb.{w}{c}",
-   "tl": "Let's not have any playing dumb."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}None of that playing dumb, now.{w}{c}",
+   "tl": "None of that playing dumb, now."
   },
   {
    "id": "SC_S/162/119/1",
@@ -4385,8 +4385,8 @@
   {
    "id": "SC_S/162/119/16",
    "jp": "【代理の医者】{r}そう―――あの島原の乱の後、{r}全国の切支丹を根絶やしにするべく、{w}{c}",
-   "en": "【Stand-in Doctor】{r}Yes— After the Shimabara Rebellion,{r}to wipe out every Christian in the{w}{c}【Stand-in Doctor】{r}land,{w}{c}",
-   "tl": "Yes— After the Shimabara Rebellion, to wipe out every Christian in the land,"
+   "en": "【Stand-in Doctor】{r}Yes— After the Shimabara Rebellion,{r}to wipe out every Christian,{w}{c}",
+   "tl": "Yes— After the Shimabara Rebellion, / to wipe out every Christian,"
   },
   {
    "id": "SC_S/162/119/17",
@@ -4415,8 +4415,8 @@
   {
    "id": "SC_S/162/119/21",
    "jp": "【代理の医者】{r}人を{l}責{(}せ{)}め{l}苛{(}さいな{)}む事に{l}愉悦{(}ゆえつ{)}を感じ、{r}そして、それを生き甲斐とする。{w}{c}",
-   "en": "【Stand-in Doctor】{r}He found pleasure in tormenting{r}people, and made it his reason for{w}{c}【Stand-in Doctor】{r}living.{w}{c}",
-   "tl": "He found pleasure in tormenting people, and made it his reason for living."
+   "en": "【Stand-in Doctor】{r}He delighted in tormenting people,{r}and lived for it.{w}{c}",
+   "tl": "He delighted in tormenting people, / and lived for it."
   },
   {
    "id": "SC_S/162/119/22",
@@ -4457,8 +4457,8 @@
   {
    "id": "SC_S/162/119/28",
    "jp": "【代理の医者】{r}この男がその地獄を{r}この世に甦らせたのじゃよ。{w}{c}",
-   "en": "【Stand-in Doctor】{r}This man has brought that hell back{r}to this world.{w}{c}",
-   "tl": "This man has brought that hell back to this world."
+   "en": "【Stand-in Doctor】{r}It is this man who has brought that{r}hell back into this world.{w}{c}",
+   "tl": "It is this man who has brought that hell back into this world."
   },
   {
    "id": "SC_S/162/119/29",
@@ -4475,14 +4475,14 @@
   {
    "id": "SC_S/162/119/31",
    "jp": "【代理の医者】{r}じゃが、あの井上・・・、{r}井上重久の所行はの、{w}{c}",
-   "en": "【Stand-in Doctor】{r}But that Inoue... what Shigehisa{r}Inoue does,{w}{c}",
-   "tl": "But that Inoue... what Shigehisa Inoue does,"
+   "en": "【Stand-in Doctor】{r}But that Inoue... what Shigehisa{r}Inoue does...{w}{c}",
+   "tl": "But that Inoue... what Shigehisa Inoue does..."
   },
   {
    "id": "SC_S/162/119/32",
    "jp": "【代理の医者】{r}地獄だよ、地獄そのものなのだ。{w}{c}",
-   "en": "【Stand-in Doctor】{r}is hell. It is hell itself.{w}{c}",
-   "tl": "is hell. It is hell itself."
+   "en": "【Stand-in Doctor】{r}That is hell. Hell itself.{w}{c}",
+   "tl": "That is hell. Hell itself."
   },
   {
    "id": "SC_S/162/119/33",
@@ -4517,8 +4517,8 @@
   {
    "id": "SC_S/162/119/38",
    "jp": "【代理の医者】{r}{l}切{(}・{)}{l}支{(}・{)}{l}丹{(}・{)}{l}の{(}・{)}{l}代{(}・{)}{l}わ{(}・{)}{l}り{(}・{)}{l}の{(}・{)}{l}身{(}・{)}{l}体{(}・{)}{l}を{(}・{)}。{w}{c}",
-   "en": "【Stand-in Doctor】{r}bodies to stand in for Christians.{w}{c}",
-   "tl": "bodies to stand in for Christians."
+   "en": "【Stand-in Doctor】{r}bodies to stand in—for Christians.{w}{c}",
+   "tl": "bodies to stand in—for Christians."
   },
   {
    "id": "SC_S/162/119/39",
@@ -4634,8 +4634,8 @@
   {
    "id": "SC_S/162/122/0",
    "jp": "【風祭】{r}よおォォしッ、{r}俺は右手をやる。{w}{c}",
-   "en": "【Kazamatsuri】{r}Riiight! I'll take his right arm.{w}{c}",
-   "tl": "Riiight! I'll take his right arm."
+   "en": "【Kazamatsuri】{r}Allll right! I'll take his right{r}arm.{w}{c}",
+   "tl": "Allll right! I'll take his right arm."
   },
   {
    "id": "SC_S/162/122/1",
@@ -4651,8 +4651,8 @@
   {
    "id": "SC_S/162/123/0",
    "jp": "【風祭】{r}よおォォしッ、{r}俺は右手をやる。{w}{c}",
-   "en": "【Kazamatsuri】{r}Riiight! I'll take his right arm.{w}{c}",
-   "tl": "Riiight! I'll take his right arm."
+   "en": "【Kazamatsuri】{r}Allll right! I'll take his right{r}arm.{w}{c}",
+   "tl": "Allll right! I'll take his right arm."
   },
   {
    "id": "SC_S/162/123/1",
@@ -4668,8 +4668,8 @@
   {
    "id": "SC_S/162/124/0",
    "jp": "【風祭】{r}よおォォしッ、{r}俺は右手をやる。{w}{c}",
-   "en": "【Kazamatsuri】{r}Riiight! I'll take his right arm.{w}{c}",
-   "tl": "Riiight! I'll take his right arm."
+   "en": "【Kazamatsuri】{r}Allll right! I'll take his right{r}arm.{w}{c}",
+   "tl": "Allll right! I'll take his right arm."
   },
   {
    "id": "SC_S/162/124/1",
@@ -5018,8 +5018,8 @@
   {
    "id": "SC_S/162/140/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02106}【御神槌】{r}ただ見守っているだけならば、{r}路傍の石にだってできる。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02106}【Mikazuchi】{r}If all He does is watch over us, a{r}stone by the roadside could do as{w}{c}【Mikazuchi】{r}much.{w}{c}",
-   "tl": "If all He does is watch over us, a stone by the roadside could do as much."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02106}【Mikazuchi】{r}If He only watches over us,{r}a roadside stone could do as much.{w}{c}",
+   "tl": "If He only watches over us, / a roadside stone could do as much."
   },
   {
    "id": "SC_S/162/140/1",
@@ -5096,8 +5096,8 @@
   {
    "id": "SC_S/162/140/13",
    "jp": "【九桐】{r}一旦、村へ戻り{r}若の指示を仰ごう―――。{w}{c}",
-   "en": "【Kudo】{r}Let's head back to the village for{r}now and ask the young lord for{w}{c}【Kudo】{r}orders—{w}{c}",
-   "tl": "Let's head back to the village for now and ask the young lord for orders—"
+   "en": "【Kudo】{r}Let's go back to the village and{r}ask the young lord for orders—{w}{c}",
+   "tl": "Let's go back to the village and / ask the young lord for orders—"
   },
   {
    "id": "SC_S/162/140/14",
@@ -5139,8 +5139,8 @@
   {
    "id": "SC_S/162/146/1",
    "jp": "【御神槌】{r}ここが嵐王殿のいっていた、{r}《{l}大蛇{(}おろち{)}》の呪いの―――。{w}{c}",
-   "en": "【Mikazuchi】{r}This is the \"Serpent's\" curse that{r}Ran'o-dono spoke of—{w}{c}",
-   "tl": "This is the \"Serpent's\" curse that Ran'o-dono spoke of—"
+   "en": "【Mikazuchi】{r}This is where the \"Serpent's\" curse{r}that Ran'o-dono spoke of—{w}{c}",
+   "tl": "This is where the \"Serpent's\" curse / that Ran'o-dono spoke of—"
   },
   {
    "id": "SC_S/162/146/2",
@@ -5157,8 +5157,8 @@
   {
    "id": "SC_S/162/146/4",
    "jp": "【御神槌】{r}大蛇よ・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}O Serpent...{w}{c}",
-   "tl": "O Serpent..."
+   "en": "【Mikazuchi】{r}O giant serpent...{w}{c}",
+   "tl": "O giant serpent..."
   },
   {
    "id": "SC_S/162/146/5",
@@ -5181,8 +5181,8 @@
   {
    "id": "SC_S/162/146/8",
    "jp": "【御神槌】{r}呪われし、徳川の世を覆う―――、{w}{c}",
-   "en": "【Mikazuchi】{r}to cover the accursed Tokugawa{r}world—{w}{c}",
-   "tl": "to cover the accursed Tokugawa world—"
+   "en": "【Mikazuchi】{r}to blanket the accursed Tokugawa{r}realm—{w}{c}",
+   "tl": "to blanket the accursed Tokugawa realm—"
   },
   {
    "id": "SC_S/162/146/9",
@@ -5198,9 +5198,9 @@
   {
    "id": "SC_S/162/147/0",
    "jp": "{fq}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5257}{w90}{ef01x+000y+000w+000h+000s3bo4}{w120}{fx}{sbr0}{se105}{sbr1}{se078}{sbr2}{se110}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w30}{fi}九角屋敷―――宵五ツ刻{focw40}{mi0}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}御神槌はまだ戻らんのか？{w}{c}",
-   "en": "{fq}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5257}{w90}{ef01x+000y+000w+000h+000s3bo4}{w120}{fx}{sbr0}{se105}{sbr1}{se078}{sbr2}{se110}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w30}{fi}Kozunu Manor—8 p.m.{focw40}{mi0}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Mikazuchi is still not back?{w}{c}",
+   "en": "{fq}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg5257}{w90}{ef01x+000y+000w+000h+000s3bo4}{w120}{fx}{sbr0}{se105}{sbr1}{se078}{sbr2}{se110}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg4364}{w30}{fi}Kozunu Manor—8 p.m.{focw40}{mi0}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Kozunu Manor—8 p.m.{r}Has Mikazuchi still not returned?{w}{c}",
    "tl_cap": "Kozunu Manor—8 p.m.",
-   "tl": "Mikazuchi is still not back?"
+   "tl": "Kozunu Manor—8 p.m. / Has Mikazuchi still not returned?"
   },
   {
    "id": "SC_S/162/147/1",
@@ -5241,8 +5241,8 @@
   {
    "id": "SC_S/162/147/7",
    "jp": "【九角】{r}徳川を呪う死者たちは{r}怨霊と化して我らの力となり、{w}{c}",
-   "en": "【Kozunu】{r}The dead who curse the Tokugawa will{r}become vengeful spirits and lend us{w}{c}【Kozunu】{r}their power,{w}{c}",
-   "tl": "The dead who curse the Tokugawa will become vengeful spirits and lend us their power,"
+   "en": "【Kozunu】{r}Cursing the Tokugawa, the dead will{r}rise as vengeful spirits for us,{w}{c}",
+   "tl": "Cursing the Tokugawa, the dead will / rise as vengeful spirits for us,"
   },
   {
    "id": "SC_S/162/147/8",
@@ -5295,8 +5295,8 @@
   {
    "id": "SC_S/162/147/16",
    "jp": "【御神槌】{r}まず、御神槌は先頃《大蛇屋敷》にて、{r}蛇の呪いを解放し、{w}{c}",
-   "en": "【Mikazuchi】{r}First, at the Serpent Mansion,{r}Mikazuchi has recently released the{w}{c}【Mikazuchi】{r}snake's curse,{w}{c}",
-   "tl": "First, at the Serpent Mansion, Mikazuchi has recently released the snake's curse,"
+   "en": "【Mikazuchi】{r}First, at the Serpent Mansion,{r}Mikazuchi freed the snake's curse,{w}{c}",
+   "tl": "First, at the Serpent Mansion, / Mikazuchi freed the snake's curse,"
   },
   {
    "id": "SC_S/162/147/17",
@@ -5307,8 +5307,8 @@
   {
    "id": "SC_S/162/147/18",
    "jp": "【風祭】{r}何だって―――！？{w}{c}",
-   "en": "【Kazamatsuri】{r}What did you say—?!{w}{c}",
-   "tl": "What did you say—?!"
+   "en": "【Kazamatsuri】{r}Whaddaya mean—?!{w}{c}",
+   "tl": "Whaddaya mean—?!"
   },
   {
    "id": "SC_S/162/147/19",
@@ -5325,8 +5325,8 @@
   {
    "id": "SC_S/162/147/21",
    "jp": "【御神槌】{r}一見、疫病が如く発熱し、嘔吐、下痢を{r}起こしますが、{w}{c}",
-   "en": "【Mikazuchi】{r}at first glance it brings fever,{r}vomiting and diarrhea as a plague{w}{c}【Mikazuchi】{r}would,{w}{c}",
-   "tl": "at first glance it brings fever, vomiting and diarrhea as a plague would,"
+   "en": "【Mikazuchi】{r}it seems a plague at first, bringing{r}fever, vomiting and diarrhea,{w}{c}",
+   "tl": "it seems a plague at first, bringing / fever, vomiting and diarrhea,"
   },
   {
    "id": "SC_S/162/147/22",
@@ -5343,8 +5343,8 @@
   {
    "id": "SC_S/162/147/24",
    "jp": "【御神槌】{r}江戸は遠からず、徳川の世を支え{r}る事、できなくなるでしょう。{w}{c}",
-   "en": "【Mikazuchi】{r}and before long, Edo will no longer{r}be able to hold up the Tokugawa{w}{c}【Mikazuchi】{r}world.{w}{c}",
-   "tl": "and before long, Edo will no longer be able to hold up the Tokugawa world."
+   "en": "【Mikazuchi】{r}and before long, Edo will be unable{r}to uphold the Tokugawa world.{w}{c}",
+   "tl": "and before long, Edo will be unable / to uphold the Tokugawa world."
   },
   {
    "id": "SC_S/162/147/25",
@@ -5737,8 +5737,8 @@
   {
    "id": "SC_S/162/151/19",
    "jp": "【九角】{r}死にたくなければ、{r}何処へなりとも失せるがいい。{w}{c}",
-   "en": "【Kozunu】{r}If you don't want to die, get out of{r}here, wherever you like.{w}{c}",
-   "tl": "If you don't want to die, get out of here, wherever you like."
+   "en": "【Kozunu】{r}If you value your lives, begone. Go{r}wherever you please.{w}{c}",
+   "tl": "If you value your lives, begone. Go wherever you please."
   },
   {
    "id": "SC_S/162/151/20",
@@ -5749,8 +5749,8 @@
   {
    "id": "SC_S/162/151/21",
    "jp": "【侍・弐】{r}ふ、ふん。ここをただの{r}武家屋敷だと思うなよッ！？{w}{c}",
-   "en": "【Samurai 2】{r}H-Hmph. Don't think this is just any{r}old samurai mansion!?{w}{c}",
-   "tl": "H-Hmph. Don't think this is just any old samurai mansion!?"
+   "en": "【Samurai 2】{r}H-Hmph. Don't think this is just any{r}old samurai mansion?!{w}{c}",
+   "tl": "H-Hmph. Don't think this is just any / old samurai mansion?!"
   },
   {
    "id": "SC_S/162/151/22",
@@ -5874,8 +5874,8 @@
   {
    "id": "SC_S/162/153/8",
    "jp": "【御神槌】{r}私はこの手で、呪いを解放し、{r}人々を苦しめる事に手を貸したのです。{w}{c}",
-   "en": "【Mikazuchi】{r}With these hands I released that{r}curse, and helped bring suffering{w}{c}【Mikazuchi】{r}upon people.{w}{c}",
-   "tl": "With these hands I released that curse, and helped bring suffering upon people."
+   "en": "【Mikazuchi】{r}With these hands I freed the curse{r}and helped make people suffer.{w}{c}",
+   "tl": "With these hands I freed the curse / and helped make people suffer."
   },
   {
    "id": "SC_S/162/153/9",
@@ -6092,8 +6092,8 @@
   {
    "id": "SC_S/162/163/4",
    "jp": "{mi3}{mu29}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}ここは私一人で充分です。{w}{c}",
-   "en": "{mi3}{mu29}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}I am quite enough here on my own.{w}{c}",
-   "tl": "I am quite enough here on my own."
+   "en": "{mi3}{mu29}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}I alone will suffice here.{w}{c}",
+   "tl": "I alone will suffice here."
   },
   {
    "id": "SC_S/162/163/5",
@@ -6280,8 +6280,8 @@
   {
    "id": "SC_S/162/167/1",
    "jp": "【御神槌】{r}―――そうでした。{w}{c}",
-   "en": "【Mikazuchi】{r}—That is right.{w}{c}",
-   "tl": "—That is right."
+   "en": "【Mikazuchi】{r}—Of course. I had forgotten.{w}{c}",
+   "tl": "—Of course. I had forgotten."
   },
   {
    "id": "SC_S/162/167/2",
@@ -6548,8 +6548,8 @@
   {
    "id": "SC_S/162/175/4",
    "jp": "{mi3}{mu29}{ef01x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}ここは私一人で充分です。{w}{c}",
-   "en": "{mi3}{mu29}{ef01x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}I am quite enough here on my own.{w}{c}",
-   "tl": "I am quite enough here on my own."
+   "en": "{mi3}{mu29}{ef01x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}I alone will suffice here.{w}{c}",
+   "tl": "I alone will suffice here."
   },
   {
    "id": "SC_S/162/175/5",
@@ -6616,8 +6616,8 @@
   {
    "id": "SC_S/162/179/2",
    "jp": "{mi0}{mu47}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【御神槌】{r}さ、ここは私一人で充分です。{w}{c}",
-   "en": "{mi0}{mu47}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}Now, I am quite enough here on my{r}own.{w}{c}",
-   "tl": "Now, I am quite enough here on my own."
+   "en": "{mi0}{mu47}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch02100}【Mikazuchi】{r}Now, I alone will suffice here.{w}{c}",
+   "tl": "Now, I alone will suffice here."
   },
   {
    "id": "SC_S/162/179/3",
@@ -6634,8 +6634,8 @@
   {
    "id": "SC_S/162/179/5",
    "jp": "【御神槌】{r}私を{l}信{(}・{)}{l}じ{(}・{)}{l}て{(}・{)}ください。{w}{c}",
-   "en": "【Mikazuchi】{r}Please, trust me.{w}{c}",
-   "tl": "Please, trust me."
+   "en": "【Mikazuchi】{r}Please—you must trust me.{w}{c}",
+   "tl": "Please—you must trust me."
   },
   {
    "id": "SC_S/162/179/6",
@@ -6657,8 +6657,8 @@
   {
    "id": "SC_S/162/180/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01705}【九角】{r}まったく、振り返ってお前がいないのに{r}気付いた時は、肝を冷やしたぞ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}Honestly, when I looked back and saw{r}you were gone, it gave me a chill.{w}{c}",
-   "tl": "Honestly, when I looked back and saw you were gone, it gave me a chill."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}When I looked back and saw you gone,{r}my heart nearly stopped.{w}{c}",
+   "tl": "When I looked back and saw you gone, my heart nearly stopped."
   },
   {
    "id": "SC_S/162/180/2",
@@ -6736,8 +6736,8 @@
   {
    "id": "SC_S/162/185/1",
    "jp": "【九角】{r}そんなお前の言葉だからこそ、{r}御神槌は耳を傾けたのかもしれんな。{w}{c}",
-   "en": "【Kozunu】{r}Perhaps it is because those words{r}came from you that Mikazuchi{w}{c}【Kozunu】{r}listened.{w}{c}",
-   "tl": "Perhaps it is because those words came from you that Mikazuchi listened."
+   "en": "【Kozunu】{r}Perhaps Mikazuchi listened because{r}those words came from you.{w}{c}",
+   "tl": "Perhaps Mikazuchi listened because / those words came from you."
   },
   {
    "id": "SC_S/162/185/2",
@@ -6753,8 +6753,8 @@
   {
    "id": "SC_S/162/186/1",
    "jp": "【九角】{r}そんなお前の言葉だからこそ、{r}御神槌は耳を傾けたのかもしれんな。{w}{c}",
-   "en": "【Kozunu】{r}Perhaps it is because those words{r}came from you that Mikazuchi{w}{c}【Kozunu】{r}listened.{w}{c}",
-   "tl": "Perhaps it is because those words came from you that Mikazuchi listened."
+   "en": "【Kozunu】{r}Perhaps Mikazuchi listened because{r}those words came from you.{w}{c}",
+   "tl": "Perhaps Mikazuchi listened because / those words came from you."
   },
   {
    "id": "SC_S/162/186/2",
@@ -6809,8 +6809,8 @@
   {
    "id": "SC_S/162/190/2",
    "jp": "【九角】{r}俺には、な・・・。{w}{c}",
-   "en": "【Kozunu】{r}Not I...{w}{c}",
-   "tl": "Not I..."
+   "en": "【Kozunu】{r}Not me, at least...{w}{c}",
+   "tl": "Not me, at least..."
   },
   {
    "id": "SC_S/162/190/3",
@@ -6874,8 +6874,8 @@
   {
    "id": "SC_S/162/192/3",
    "jp": "【桔梗】{r}ねェ、{pr18}。{r}様子を見てきちゃくれないかい？{w}{c}",
-   "en": "【Kikyo】{r}Say, {pr18}. Would you go{r}and see how he's doing?{w}{c}",
-   "tl": "Say, {pr18}. Would you go and see how he's doing?"
+   "en": "【Kikyo】{r}Say, {pr18}. Be a dear and{r}go check on him, would you?{w}{c}",
+   "tl": "Say, {pr18}. Be a dear and go check on him, would you?"
   },
   {
    "id": "SC_S/162/192/4",
@@ -6940,8 +6940,8 @@
   {
    "id": "SC_S/162/193/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci4}{ch03100}【嵐王】{r}そう殺気立つ事もあるまい。{r}ここは神に祈りを捧げる場であろう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci4}{ch03100}【Ran'o】{r}No need to be so murderous. This is{r}a place for offering prayers to{w}{c}【Ran'o】{r}God.{w}{c}",
-   "tl": "No need to be so murderous. This is a place for offering prayers to God."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbr0}{se211}{esc317}{w15}{sbo3}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci4}{ch03100}【Ran'o】{r}No need for such bloodlust. This is{r}a place of prayer, is it not?{w}{c}",
+   "tl": "No need for such bloodlust. This is / a place of prayer, is it not?"
   },
   {
    "id": "SC_S/162/193/10",
@@ -6952,14 +6952,14 @@
   {
    "id": "SC_S/162/193/11",
    "jp": "【嵐王】{r}儂の事などどうでもよい。{w}{c}",
-   "en": "【Ran'o】{r}What I am matters not.{w}{c}",
-   "tl": "What I am matters not."
+   "en": "【Ran'o】{r}Who I am matters not.{w}{c}",
+   "tl": "Who I am matters not."
   },
   {
    "id": "SC_S/162/193/12",
    "jp": "【嵐王】{r}それよりも、今こそお前の積年の{r}恨みを晴らすとき―――、{w}{c}",
-   "en": "【Ran'o】{r}More importantly, now is the time to{r}avenge your long years of grudges—{w}{c}",
-   "tl": "More importantly, now is the time to avenge your long years of grudges—"
+   "en": "【Ran'o】{r}More importantly, now is the time to{r}settle your long-held grudge—{w}{c}",
+   "tl": "More importantly, now is the time to settle your long-held grudge—"
   },
   {
    "id": "SC_S/162/193/13",
@@ -7000,8 +7000,8 @@
   {
    "id": "SC_S/162/193/19",
    "jp": "【嵐王】{r}そうだ。徳川に{l}虐{(}しいた{)}げられ{r}踏み{l}躙{(}にじ{)}られてきた切支丹たちの―――{w}{c}",
-   "en": "【Ran'o】{r}Yes. For the Christians the Tokugawa{r}have oppressed and trampled{w}{c}【Ran'o】{r}underfoot—{w}{c}",
-   "tl": "Yes. For the Christians the Tokugawa have oppressed and trampled underfoot—"
+   "en": "【Ran'o】{r}Yes. For the Christians the Tokugawa{r}have oppressed and trampled—{w}{c}",
+   "tl": "Yes. For the Christians the Tokugawa / have oppressed and trampled—"
   },
   {
    "id": "SC_S/162/193/20",
@@ -7012,8 +7012,8 @@
   {
    "id": "SC_S/162/193/21",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}御神槌よ、{r}《大蛇》の呪いを使え。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Mikazuchi, use the \"Serpent's\"{r}curse.{w}{c}",
-   "tl": "Mikazuchi, use the \"Serpent's\" curse."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Mikazuchi, use the giant serpent's{r}curse.{w}{c}",
+   "tl": "Mikazuchi, use the giant serpent's curse."
   },
   {
    "id": "SC_S/162/193/22",
@@ -7030,14 +7030,14 @@
   {
    "id": "SC_S/162/193/24",
    "jp": "【嵐王】{r}お主の神を{l}愚弄{(}ぐろう{)}する者どもに、{r}使徒たるお主が{l}鉄槌{(}てっつい{)}を下してやるのだ。{w}{c}",
-   "en": "【Ran'o】{r}Upon those who mock your God, you,{r}His apostle, shall bring down the{w}{c}【Ran'o】{r}hammer.{w}{c}",
-   "tl": "Upon those who mock your God, you, His apostle, shall bring down the hammer."
+   "en": "【Ran'o】{r}As His apostle, bring the hammer{r}down on those who mock your God.{w}{c}",
+   "tl": "As His apostle, bring the hammer / down on those who mock your God."
   },
   {
    "id": "SC_S/162/193/25",
    "jp": "【御神槌】{r}徳川に・・・、{r}私があの{l}傲慢{(}ごうまん{)}な者たちに鉄槌を・・・？{w}{c}",
-   "en": "【Mikazuchi】{r}Upon the Tokugawa... I, bring down{r}the hammer upon those arrogant{w}{c}【Mikazuchi】{r}men...?{w}{c}",
-   "tl": "Upon the Tokugawa... I, bring down the hammer upon those arrogant men...?"
+   "en": "【Mikazuchi】{r}The Tokugawa... I, bring the hammer{r}down on those arrogant men...?{w}{c}",
+   "tl": "The Tokugawa... I, bring the hammer / down on those arrogant men...?"
   },
   {
    "id": "SC_S/162/193/26",
@@ -7060,8 +7060,8 @@
   {
    "id": "SC_S/162/193/29",
    "jp": "【嵐王】{r}ほう・・・見てみろ。{w}{c}",
-   "en": "【Ran'o】{r}Oh... look.{w}{c}",
-   "tl": "Oh... look."
+   "en": "【Ran'o】{r}Hoh... look at that.{w}{c}",
+   "tl": "Hoh... look at that."
   },
   {
    "id": "SC_S/162/193/30",
@@ -7240,8 +7240,8 @@
   {
    "id": "SC_S/162/199/0",
    "jp": "【御神槌】{r}そうですか・・・。{r}薄々、そんな気はしていました。{w}{c}",
-   "en": "【Mikazuchi】{r}I see... I had a faint feeling it{r}was so.{w}{c}",
-   "tl": "I see... I had a faint feeling it was so."
+   "en": "【Mikazuchi】{r}I see... I had half suspected as{r}much.{w}{c}",
+   "tl": "I see... I had half suspected as much."
   },
   {
    "id": "SC_S/162/199/1",
@@ -7257,8 +7257,8 @@
   {
    "id": "SC_S/162/200/0",
    "jp": "【御神槌】{r}そうですか・・・。{r}薄々、そんな気はしていました。{w}{c}",
-   "en": "【Mikazuchi】{r}I see... I had a faint feeling it{r}was so.{w}{c}",
-   "tl": "I see... I had a faint feeling it was so."
+   "en": "【Mikazuchi】{r}I see... I had half suspected as{r}much.{w}{c}",
+   "tl": "I see... I had half suspected as much."
   },
   {
    "id": "SC_S/162/200/1",
@@ -7302,8 +7302,8 @@
   {
    "id": "SC_S/162/203/1",
    "jp": "【御神槌】{r}何一つ、果たすことも出来ずに{r}この命を落としていた事でしょう。{w}{c}",
-   "en": "【Mikazuchi】{r}I would surely have lost my life{r}without accomplishing a single{w}{c}【Mikazuchi】{r}thing.{w}{c}",
-   "tl": "I would surely have lost my life without accomplishing a single thing."
+   "en": "【Mikazuchi】{r}I would surely have died without{r}accomplishing a single thing.{w}{c}",
+   "tl": "I would surely have died without / accomplishing a single thing."
   },
   {
    "id": "SC_S/162/203/2",
@@ -7314,14 +7314,14 @@
   {
    "id": "SC_S/162/203/3",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se211}{sbr3}{se215}{ef12x+000y+000w+000h+000s3bi3}{bg5102}{mi0}{mu46}【御神槌】{r}私は以前、この村よりももっと{r}小さな山村で宣教師をしていました。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se211}{sbr3}{se215}{ef12x+000y+000w+000h+000s3bi3}{bg5102}{mi0}{mu46}【Mikazuchi】{r}Before, I was a missionary in a{r}mountain village even smaller than{w}{c}【Mikazuchi】{r}this one.{w}{c}",
-   "tl": "Before, I was a missionary in a mountain village even smaller than this one."
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr0}{se211}{sbr3}{se215}{ef12x+000y+000w+000h+000s3bi3}{bg5102}{mi0}{mu46}【Mikazuchi】{r}I was once a missionary in a{r}mountain village smaller than this.{w}{c}",
+   "tl": "I was once a missionary in a / mountain village smaller than this."
   },
   {
    "id": "SC_S/162/203/4",
    "jp": "【御神槌】{r}町からは遠く離れ、娯楽など何も{r}ないような静かな村でした。{w}{c}",
-   "en": "【Mikazuchi】{r}It was a quiet village far from any{r}town, with nothing at all for{w}{c}【Mikazuchi】{r}amusement.{w}{c}",
-   "tl": "It was a quiet village far from any town, with nothing at all for amusement."
+   "en": "【Mikazuchi】{r}It was quiet, far from any town,{r}with nothing for amusement.{w}{c}",
+   "tl": "It was quiet, far from any town, with nothing for amusement."
   },
   {
    "id": "SC_S/162/203/5",
@@ -7350,8 +7350,8 @@
   {
    "id": "SC_S/162/203/9",
    "jp": "【御神槌】{r}その頃の私は主の存在を確かに―――{r}そしてとても身近に感じていました。{w}{c}",
-   "en": "【Mikazuchi】{r}In those days I felt the Lord's{r}presence surely—and very close to{w}{c}【Mikazuchi】{r}me.{w}{c}",
-   "tl": "In those days I felt the Lord's presence surely—and very close to me."
+   "en": "【Mikazuchi】{r}In those days I felt the Lord's{r}presence surely—and so near.{w}{c}",
+   "tl": "In those days I felt the Lord's presence surely—and so near."
   },
   {
    "id": "SC_S/162/203/10",
@@ -7368,8 +7368,8 @@
   {
    "id": "SC_S/162/203/12",
    "jp": "{esc109}{w20}【御神槌】{r}火をかけられた村の変わり果てた姿と、{r}そこに繰り広げられた地獄絵図でした。{w}{c}",
-   "en": "{esc109}{w20}【Mikazuchi】{r}was my village, set on fire and{r}changed beyond recognition, and a{w}{c}【Mikazuchi】{r}picture of hell playing out there.{w}{c}",
-   "tl": "was my village, set on fire and changed beyond recognition, and a picture of hell playing out there."
+   "en": "{esc109}{w20}【Mikazuchi】{r}was my village, set on fire and{r}changed beyond recognition, and a{w}{c}【Mikazuchi】{r}living hell unfolding there.{w}{c}",
+   "tl": "was my village, set on fire and changed beyond recognition, and a living hell unfolding there."
   },
   {
    "id": "SC_S/162/203/13",
@@ -7410,8 +7410,8 @@
   {
    "id": "SC_S/162/203/19",
    "jp": "【御神槌】{r}私と村人たちの罪状とやらを{r}突き付けられました。{w}{c}",
-   "en": "【Mikazuchi】{r}and the so-called crimes of the{r}villagers and myself were thrust{w}{c}【Mikazuchi】{r}before me.{w}{c}",
-   "tl": "and the so-called crimes of the villagers and myself were thrust before me."
+   "en": "【Mikazuchi】{r}and the so-called charges against us{r}all were thrust before me.{w}{c}",
+   "tl": "and the so-called charges against us all were thrust before me."
   },
   {
    "id": "SC_S/162/203/20",
@@ -7422,8 +7422,8 @@
   {
    "id": "SC_S/162/203/21",
    "jp": "【御神槌】{r}それが徳川が私に押した、{r}消えることのない{l}烙印{(}らくいん{)}です。{w}{c}",
-   "en": "【Mikazuchi】{r}That is the brand the Tokugawa{r}burned into me, one that can never{w}{c}【Mikazuchi】{r}be erased.{w}{c}",
-   "tl": "That is the brand the Tokugawa burned into me, one that can never be erased."
+   "en": "【Mikazuchi】{r}That is the brand the Tokugawa{r}burned into me, never to be erased.{w}{c}",
+   "tl": "That is the brand the Tokugawa burned into me, never to be erased."
   },
   {
    "id": "SC_S/162/203/22",
@@ -7482,8 +7482,8 @@
   {
    "id": "SC_S/162/203/31",
    "jp": "{w30}{mo3}{ef01x+000y+000w+000h+000s3bi3}{bg5190}{w20}{sbi0}{bk2}【御神槌】{r}この、珠の―――。{w}{c}",
-   "en": "{w30}{mo3}{ef01x+000y+000w+000h+000s3bi3}{bg5190}{w20}{sbi0}{bk2}【Mikazuchi】{r}This, orb—{w}{c}",
-   "tl": "This, orb—"
+   "en": "{w30}{mo3}{ef01x+000y+000w+000h+000s3bi3}{bg5190}{w20}{sbi0}{bk2}【Mikazuchi】{r}This... orb—{w}{c}",
+   "tl": "This... orb—"
   },
   {
    "id": "SC_S/162/203/32",
@@ -7708,8 +7708,8 @@
   {
    "id": "SC_S/162/205/8",
    "jp": "【蛇柄目玉男】{r}そ、そんな事いわれたのァ、{r}お、俺ァ、初めてだァッ。{w}{c}",
-   "en": "【Snakeskin Eyeball Man】{r}N-Nobody's ever, ever said that to{r}meee.{w}{c}",
-   "tl": "N-Nobody's ever, ever said that to meee."
+   "en": "【Snakeskin Eyeball Man】{r}N-Nobody's ever said that to m-meee{r}before!{w}{c}",
+   "tl": "N-Nobody's ever said that to m-meee before!"
   },
   {
    "id": "SC_S/162/205/9",
@@ -7840,14 +7840,14 @@
   {
    "id": "SC_S/162/205/30",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04300}【百鬼】{r}イ、イライラするッ！！{r}こんな時にゃァ、拷問が一ッ番ッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04300}【Nakiri】{r}I-It's gettin' on my nerves!! Times{r}like this, torture's the bessst{w}{c}【Nakiri】{r}thing!!{w}{c}",
-   "tl": "I-It's gettin' on my nerves!! Times like this, torture's the bessst thing!!"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04300}【Nakiri】{r}I-I'm so ticked off!! Times like{r}this, torture's the bessst!!{w}{c}",
+   "tl": "I-I'm so ticked off!! Times like this, torture's the bessst!!"
   },
   {
    "id": "SC_S/162/205/31",
    "jp": "【百鬼】{r}俺サマにも拷問させろォ。{r}なぶらせろ、ねぶらせろォォ・・・。{w}{c}",
-   "en": "【Nakiri】{r}Let the great me do some torturin'{r}too. Let me toy with 'em, let me{w}{c}【Nakiri】{r}lick 'eeem...{w}{c}",
-   "tl": "Let the great me do some torturin' too. Let me toy with 'em, let me lick 'eeem..."
+   "en": "【Nakiri】{r}Let the great me torture too. Let me{r}toy with 'em, lick 'eeem...{w}{c}",
+   "tl": "Let the great me torture too. Let me toy with 'em, lick 'eeem..."
   },
   {
    "id": "SC_S/162/205/32",
@@ -7888,8 +7888,8 @@
   {
    "id": "SC_S/162/205/38",
    "jp": "【風祭】{r}てめェみたいにむかつく奴は、例え{r}拷問に関係無くても、ぶっ殺す！！{w}{c}",
-   "en": "【Kazamatsuri】{r}A guy as damn irritatin' as you,{r}I'll kill even if this got nothin'{w}{c}【Kazamatsuri】{r}to do with torture!!{w}{c}",
-   "tl": "A guy as damn irritatin' as you, I'll kill even if this got nothin' to do with torture!!"
+   "en": "【Kazamatsuri】{r}Torture or not, a guy as damn{r}irritatin' as you, I'm gonna kill!!{w}{c}",
+   "tl": "Torture or not, a guy as damn irritatin' / as you, I'm gonna kill!!"
   },
   {
    "id": "SC_S/162/205/39",
@@ -7900,8 +7900,8 @@
   {
    "id": "SC_S/162/205/40",
    "jp": "{sbi0}{bk1}{ef52x+001y+000w+000h+000s3ci3}{ch04302}【百鬼】{r}ハナっからそう来ィやがれってんだよッ{r}小鬼どもォ―――。{w}{c}",
-   "en": "{sbi0}{bk1}{ef52x+001y+000w+000h+000s3ci3}{ch04302}【Nakiri】{r}Shoulda come at me like that from{r}the staaart, ya little oni—{w}{c}",
-   "tl": "Shoulda come at me like that from the staaart, ya little oni—"
+   "en": "{sbi0}{bk1}{ef52x+001y+000w+000h+000s3ci3}{ch04302}【Nakiri】{r}Shoulda come at me like that from{r}the staaart, ya little runts—{w}{c}",
+   "tl": "Shoulda come at me like that from / the staaart, ya little runts—"
   },
   {
    "id": "SC_S/162/205/41",
@@ -7924,8 +7924,8 @@
   {
    "id": "SC_S/162/205/44",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01701}【九角】{r}百鬼とかいったな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}Nakiri, you said?{w}{c}",
-   "tl": "Nakiri, you said?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}Nakiri, was it?{w}{c}",
+   "tl": "Nakiri, was it?"
   },
   {
    "id": "SC_S/162/205/45",
@@ -7936,8 +7936,8 @@
   {
    "id": "SC_S/162/205/46",
    "jp": "【九角】{r}暗い欲望に{l}穢{(}けが{)}れた貴様らごときの剣で{r}鬼が斬れるか―――。{w}{c}",
-   "en": "【Kozunu】{r}Can a sword like yours, stained by{r}dark desires, cut down an oni—{w}{c}",
-   "tl": "Can a sword like yours, stained by dark desires, cut down an oni—"
+   "en": "【Kozunu】{r}Can swords like yours, stained by{r}dark desires, cut down an oni—{w}{c}",
+   "tl": "Can swords like yours, stained by / dark desires, cut down an oni—"
   },
   {
    "id": "SC_S/162/205/47",

@@ -41,8 +41,8 @@
   {
    "id": "SC_S/132/2/4",
    "jp": "【京梧】{r}そうだ、こいつが俺の答えだ。{r}俺は、俺の信じる剣の道を貫く。{w}{c}",
-   "en": "【Kyogo】{r}That's right, this is my answer.{r}I'll stick to the way of the sword{w}{c}【Kyogo】{r}I believe in.{w}{c}",
-   "tl": "That's right, this is my answer. I'll stick to the way of the sword I believe in."
+   "en": "【Kyogo】{r}Yeah, this is my answer. I'll keep{r}to the sword I believe in.{w}{c}",
+   "tl": "Yeah, this is my answer. / I'll keep to the sword I believe in."
   },
   {
    "id": "SC_S/132/2/5",
@@ -59,8 +59,8 @@
   {
    "id": "SC_S/132/2/7",
    "jp": "【神夷　京士浪】{r}ふっふっふっ、遂に、俺は{r}見い{l}出{(}だ{)}せたのか・・・。{w}{c}",
-   "en": "【Kyoshiro Kamui】{r}Heh heh heh, so at last I have found{r}him...{w}{c}",
-   "tl": "Heh heh heh, so at last I have found him..."
+   "en": "【Kyoshiro Kamui】{r}Heh heh heh... Have I... found him{r}at last...?{w}{c}",
+   "tl": "Heh heh heh... Have I... found him / at last...?"
   },
   {
    "id": "SC_S/132/2/8",
@@ -71,8 +71,8 @@
   {
    "id": "SC_S/132/2/9",
    "jp": "{sbo3}{bk2}{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch04400}【神夷　京士浪】{r}御主に、我が剣を伝えよう。{r}我が流派に伝わる剣術を―――。{w}{c}",
-   "en": "{sbo3}{bk2}{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch04400}【Kyoshiro Kamui】{r}I shall pass my sword on to you. The{r}swordsmanship handed down in my{w}{c}【Kyoshiro Kamui】{r}school—{w}{c}",
-   "tl": "I shall pass my sword on to you. The swordsmanship handed down in my school—"
+   "en": "{sbo3}{bk2}{mi0}{mu25}{ef14x+000y+000w+000h+000s3ci3}{ch04400}【Kyoshiro Kamui】{r}I shall pass my sword to you. The{r}art handed down in my school—{w}{c}",
+   "tl": "I shall pass my sword to you. The art handed down in my school—"
   },
   {
    "id": "SC_S/132/2/10",
@@ -107,14 +107,14 @@
   {
    "id": "SC_S/132/2/15",
    "jp": "【神夷　京士浪】{r}継ぐ者のおらぬ剣など、{r}只の{l}陽炎{(}かげろう{)}に過ぎぬ。{w}{c}",
-   "en": "【Kyoshiro Kamui】{r}A sword with no one to inherit it is{r}nothing but a heat haze.{w}{c}",
-   "tl": "A sword with no one to inherit it is nothing but a heat haze."
+   "en": "【Kyoshiro Kamui】{r}A sword with no one to inherit it is{r}nothing but a mirage.{w}{c}",
+   "tl": "A sword with no one to inherit it is / nothing but a mirage."
   },
   {
    "id": "SC_S/132/2/16",
    "jp": "【神夷　京士浪】{r}陽炎を{l}留{(}とど{)}めておく法は、{r}この世にはない・・・。{w}{c}",
-   "en": "【Kyoshiro Kamui】{r}There is no way in this world to{r}hold a heat haze in place...{w}{c}",
-   "tl": "There is no way in this world to hold a heat haze in place..."
+   "en": "【Kyoshiro Kamui】{r}There is no way in this world to{r}hold a mirage in place...{w}{c}",
+   "tl": "There is no way in this world to / hold a mirage in place..."
   },
   {
    "id": "SC_S/132/2/17",
@@ -125,8 +125,8 @@
   {
    "id": "SC_S/132/2/18",
    "jp": "【神夷　京士浪】{r}俺は、ここで死ぬ。だが、俺の技は{r}御主の{l}糧{(}かて{)}となる事ができる。{w}{c}",
-   "en": "【Kyoshiro Kamui】{r}I die here. But my skills can become{r}your nourishment.{w}{c}",
-   "tl": "I die here. But my skills can become your nourishment."
+   "en": "【Kyoshiro Kamui】{r}I die here. But my skills can become{r}your strength.{w}{c}",
+   "tl": "I die here. But my skills can become your strength."
   },
   {
    "id": "SC_S/132/2/19",
@@ -197,8 +197,8 @@
   {
    "id": "SC_S/132/2/30",
    "jp": "【神夷　京士浪】{r}そして、できる事なら、俺の技を{r}{l}後世{(}こうせい{)}に伝えていって欲しい。{w}{c}",
-   "en": "【Kyoshiro Kamui】{r}And if you can, I want you to hand{r}my skills down to later ages.{w}{c}",
-   "tl": "And if you can, I want you to hand my skills down to later ages."
+   "en": "【Kyoshiro Kamui】{r}And, if you can, I ask that you pass{r}my skills on to future generations.{w}{c}",
+   "tl": "And, if you can, I ask that you pass / my skills on to future generations."
   },
   {
    "id": "SC_S/132/2/31",
@@ -263,8 +263,8 @@
   {
    "id": "SC_S/132/2/41",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg5220}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【美里】{r}夢や希望も、時代を越えて、{r}人から人に受け継がれていく。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg5220}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Dreams and hopes are handed down{r}from person to person, across the{w}{c}【Misato】{r}ages.{w}{c}",
-   "tl": "Dreams and hopes are handed down from person to person, across the ages."
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg5220}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00203}【Misato】{r}Dreams and hopes, too, pass from{r}person to person across the ages.{w}{c}",
+   "tl": "Dreams and hopes, too, pass from person to person across the ages."
   },
   {
    "id": "SC_S/132/2/42",
@@ -615,8 +615,8 @@
   {
    "id": "SC_S/132/22/8",
    "jp": "{mo3}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5101}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5100}{ef14x+000y+000w+000h+000s3ci3}{ch03700}{mi3}{mu27}{xa30545}【{l}紅蓮{(}ぐれん{)}の髪の男】{r}ヒトよ―――死すべき者よ。{w}{c}",
-   "en": "{mo3}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5101}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5100}{ef14x+000y+000w+000h+000s3ci3}{ch03700}{mi3}{mu27}{xa30545}【Crimson-Haired Man】{r}Humans—you who must die.{w}{c}",
-   "tl": "Humans—you who must die."
+   "en": "{mo3}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5101}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5100}{ef14x+000y+000w+000h+000s3ci3}{ch03700}{mi3}{mu27}{xa30545}【Crimson-Haired Man】{r}Humans—O mortal ones.{w}{c}",
+   "tl": "Humans—O mortal ones."
   },
   {
    "id": "SC_S/132/22/9",
@@ -681,8 +681,8 @@
   {
    "id": "SC_S/132/22/19",
    "jp": "【紅蓮の髪の男】{r}何故、この江戸で、様々な怪異が{r}起こったか―――。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}Why did so many strange things{r}happen in this Edo—{w}{c}",
-   "tl": "Why did so many strange things happen in this Edo—"
+   "en": "【Crimson-Haired Man】{r}Why did so many strange things{r}happen here in Edo—{w}{c}",
+   "tl": "Why did so many strange things / happen here in Edo—"
   },
   {
    "id": "SC_S/132/22/20",
@@ -711,8 +711,8 @@
   {
    "id": "SC_S/132/22/24",
    "jp": "【紅蓮の髪の男】{r}この江戸を走る龍脈を乱す為に{r}よく働いてくれたわ。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}You worked well to disturb the{r}dragon veins that run through this{w}{c}【Crimson-Haired Man】{r}Edo.{w}{c}",
-   "tl": "You worked well to disturb the dragon veins that run through this Edo."
+   "en": "【Crimson-Haired Man】{r}You worked well to disturb the{r}dragon veins running through Edo.{w}{c}",
+   "tl": "You worked well to disturb the dragon veins running through Edo."
   },
   {
    "id": "SC_S/132/22/25",
@@ -734,8 +734,8 @@
   {
    "id": "SC_S/132/23/1",
    "jp": "【紅蓮の髪の男】{r}己の真の立場を解した途端、{r}その{l}様{(}ざま{)}とはな・・・。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you end up like that...{w}{c}",
-   "tl": "The moment you grasp your true place, you end up like that..."
+   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you fall apart like this...{w}{c}",
+   "tl": "The moment you grasp your true / place, you fall apart like this..."
   },
   {
    "id": "SC_S/132/23/2",
@@ -751,8 +751,8 @@
   {
    "id": "SC_S/132/24/1",
    "jp": "【紅蓮の髪の男】{r}己の真の立場を解した途端、{r}その{l}様{(}ざま{)}とはな・・・。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you end up like that...{w}{c}",
-   "tl": "The moment you grasp your true place, you end up like that..."
+   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you fall apart like this...{w}{c}",
+   "tl": "The moment you grasp your true / place, you fall apart like this..."
   },
   {
    "id": "SC_S/132/24/2",
@@ -785,8 +785,8 @@
   {
    "id": "SC_S/132/26/1",
    "jp": "【紅蓮の髪の男】{r}己の真の立場を解した途端、{r}その{l}様{(}ざま{)}とはな・・・。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you end up like that...{w}{c}",
-   "tl": "The moment you grasp your true place, you end up like that..."
+   "en": "【Crimson-Haired Man】{r}The moment you grasp your true{r}place, you fall apart like this...{w}{c}",
+   "tl": "The moment you grasp your true / place, you fall apart like this..."
   },
   {
    "id": "SC_S/132/26/2",
@@ -825,8 +825,8 @@
   {
    "id": "SC_S/132/28/1",
    "jp": "【紅蓮の髪の男】{r}俺の操る盤上の遊戯で幾多の殺生を犯し{r}罪を重ねた己の身を歎くがいいッ。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}Lament yourselves, who have killed{r}so many and piled up sins in the{w}{c}【Crimson-Haired Man】{r}game on the board I control!{w}{c}",
-   "tl": "Lament yourselves, who have killed so many and piled up sins in the game on the board I control!"
+   "en": "【Crimson-Haired Man】{r}Lament, pawns on my board, the sins{r}you heaped up with so much killing!{w}{c}",
+   "tl": "Lament, pawns on my board, the sins / you heaped up with so much killing!"
   },
   {
    "id": "SC_S/132/28/2",
@@ -953,8 +953,8 @@
   {
    "id": "SC_S/132/32/8",
    "jp": "【柳生　宗祟】{r}願いだの信じる心だの{r}下らぬものに{l}囚{(}とら{)}われる。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}They are bound by worthless things{r}like wishes and believing hearts.{w}{c}",
-   "tl": "They are bound by worthless things like wishes and believing hearts."
+   "en": "【Munetaka Yagyu】{r}They are bound by worthless things{r}like wishes and faith.{w}{c}",
+   "tl": "They are bound by worthless things / like wishes and faith."
   },
   {
    "id": "SC_S/132/32/9",
@@ -1066,8 +1066,8 @@
   {
    "id": "SC_S/132/39/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}ほう、まだそのような顔ができるか。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh, you can still make such a face?{w}{c}",
-   "tl": "Oh, you can still make such a face?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Oh? You can still wear that look?{w}{c}",
+   "tl": "Oh? You can still wear that look?"
   },
   {
    "id": "SC_S/132/39/1",
@@ -1146,8 +1146,8 @@
   {
    "id": "SC_S/132/43/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗祟】{r}何故、{l}戦{(}いくさ{)}が生まれる？{r}何故、人は裏切る？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Why does war arise? Why do people{r}betray?{w}{c}",
-   "tl": "Why does war arise? Why do people betray?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Why does war arise? Why do people{r}betray one another?{w}{c}",
+   "tl": "Why does war arise? Why do people / betray one another?"
   },
   {
    "id": "SC_S/132/43/1",
@@ -1181,8 +1181,8 @@
   {
    "id": "SC_S/132/44/1",
    "jp": "【美里】{r}いわれない事で命を落としたり、{r}身分や貧富の差で区別されず、{w}{c}",
-   "en": "【Misato】{r}that no one will lose their life for{r}no reason, or be set apart by rank{w}{c}【Misato】{r}or wealth,{w}{c}",
-   "tl": "that no one will lose their life for no reason, or be set apart by rank or wealth,"
+   "en": "【Misato】{r}that no one will die needlessly, or{r}be set apart by rank or wealth,{w}{c}",
+   "tl": "that no one will die needlessly, or be set apart by rank or wealth,"
   },
   {
    "id": "SC_S/132/44/2",
@@ -1217,8 +1217,8 @@
   {
    "id": "SC_S/132/44/7",
    "jp": "【時諏佐】{r}誰もが信じあい、平穏に{r}暮らせる世の中を創るためにね。{w}{c}",
-   "en": "【Tokisuza】{r}To build a world where everyone{r}trusts each other and lives in{w}{c}【Tokisuza】{r}peace.{w}{c}",
-   "tl": "To build a world where everyone trusts each other and lives in peace."
+   "en": "【Tokisuza】{r}To build a world where all trust{r}each other and live in peace.{w}{c}",
+   "tl": "To build a world where all trust each other and live in peace."
   },
   {
    "id": "SC_S/132/44/8",
@@ -1235,8 +1235,8 @@
   {
    "id": "SC_S/132/44/10",
    "jp": "【時諏佐】{r}こんな{l}宿場町{(}しゅくばまち{)}の片隅にでさえ、{r}そういう事を願う人間がいるんだ。{w}{c}",
-   "en": "【Tokisuza】{r}Even in a corner of a post town like{r}this, there are people who wish for{w}{c}【Tokisuza】{r}that.{w}{c}",
-   "tl": "Even in a corner of a post town like this, there are people who wish for that."
+   "en": "【Tokisuza】{r}Even in a corner of a post town like{r}this, people wish for that.{w}{c}",
+   "tl": "Even in a corner of a post town like this, people wish for that."
   },
   {
    "id": "SC_S/132/44/11",
@@ -1377,8 +1377,8 @@
   {
    "id": "SC_S/132/46/12",
    "jp": "【柳生　宗祟】{r}そして、その愚かな希望とやらも、{r}死ねば、ただの幻よ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}And that foolish hope of yours is{r}nothing but an illusion once you{w}{c}【Munetaka Yagyu】{r}are dead.{w}{c}",
-   "tl": "And that foolish hope of yours is nothing but an illusion once you are dead."
+   "en": "【Munetaka Yagyu】{r}And that foolish hope of yours is a{r}mere illusion once you die.{w}{c}",
+   "tl": "And that foolish hope of yours is a mere illusion once you die."
   },
   {
    "id": "SC_S/132/46/13",
@@ -1419,8 +1419,8 @@
   {
    "id": "SC_S/132/46/19",
    "jp": "【柳生　宗祟】{r}{l}憤{(}ふん{)}ッ！！{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph!!{w}{c}",
-   "tl": "Hmph!!"
+   "en": "【Munetaka Yagyu】{r}Hah!!{w}{c}",
+   "tl": "Hah!!"
   },
   {
    "id": "SC_S/132/46/20",
@@ -1461,8 +1461,8 @@
   {
    "id": "SC_S/132/46/26",
    "jp": "{sbi0}{bk1}【頭に響く女の声】{r}あなたたち{l}だ{(}・{)}{l}け{(}・{)}では、{r}この人には勝てない・・・。{w}{c}",
-   "en": "{sbi0}{bk1}【Woman's Voice in His Head】{r}You can't beat this man by{r}yourselves...{w}{c}",
-   "tl": "You can't beat this man by yourselves..."
+   "en": "{sbi0}{bk1}【Woman's Voice in His Head】{r}You can't beat this man... not by{r}yourselves alone...{w}{c}",
+   "tl": "You can't beat this man... not by / yourselves alone..."
   },
   {
    "id": "SC_S/132/46/27",
@@ -1509,8 +1509,8 @@
   {
    "id": "SC_S/132/46/34",
    "jp": "【京梧】{r}ひ・・・ひと{l}太刀{(}た　ち{)}だと・・・。{w}{c}",
-   "en": "【Kyogo】{r}O... One stroke...{w}{c}",
-   "tl": "O... One stroke..."
+   "en": "【Kyogo】{r}O... One stroke...!?{w}{c}",
+   "tl": "O... One stroke...!?"
   },
   {
    "id": "SC_S/132/46/35",
@@ -1557,8 +1557,8 @@
   {
    "id": "SC_S/132/46/42",
    "jp": "【柳生　宗祟】{r}無限の命を持つ俺を斃す事など{r}誰にもできぬわ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}No one can defeat me, who has{r}infinite life.{w}{c}",
-   "tl": "No one can defeat me, who has infinite life."
+   "en": "【Munetaka Yagyu】{r}No one can defeat me—I, who possess{r}infinite life.{w}{c}",
+   "tl": "No one can defeat me—I, who possess infinite life."
   },
   {
    "id": "SC_S/132/46/43",
@@ -1651,8 +1651,8 @@
   {
    "id": "SC_S/132/48/1",
    "jp": "【柳生　宗祟】{r}そうだ{pm}よ、お前のその姿こそ、{r}紛れもない、ニンゲンの姿よ―――。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Yes, {pm}, that very figure of{r}yours is undeniably the figure of a{w}{c}【Munetaka Yagyu】{r}human—{w}{c}",
-   "tl": "Yes, {pm}, that very figure of yours is undeniably the figure of a human—"
+   "en": "【Munetaka Yagyu】{r}Yes, {pm}, that figure of yours{r}is unmistakably human—{w}{c}",
+   "tl": "Yes, {pm}, that figure of yours is unmistakably human—"
   },
   {
    "id": "SC_S/132/48/2",
@@ -1668,8 +1668,8 @@
   {
    "id": "SC_S/132/49/1",
    "jp": "【柳生　宗祟】{r}そう、お前は死すべきとき、{r}死すべき理由で消滅するのだ・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish at the hour{r}you must die, for the reason you{w}{c}【Munetaka Yagyu】{r}must die...{w}{c}",
-   "tl": "Yes, you shall vanish at the hour you must die, for the reason you must die..."
+   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish when and why{r}you must die...{w}{c}",
+   "tl": "Yes, you shall vanish when and why you must die..."
   },
   {
    "id": "SC_S/132/49/2",
@@ -1685,8 +1685,8 @@
   {
    "id": "SC_S/132/50/1",
    "jp": "【柳生　宗祟】{r}そうだ{pm}よ、お前のその姿こそ、{r}紛れもない、ニンゲンの姿よ―――。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Yes, {pm}, that very figure of{r}yours is undeniably the figure of a{w}{c}【Munetaka Yagyu】{r}human—{w}{c}",
-   "tl": "Yes, {pm}, that very figure of yours is undeniably the figure of a human—"
+   "en": "【Munetaka Yagyu】{r}Yes, {pm}, that figure of yours{r}is unmistakably human—{w}{c}",
+   "tl": "Yes, {pm}, that figure of yours is unmistakably human—"
   },
   {
    "id": "SC_S/132/50/2",
@@ -1725,8 +1725,8 @@
   {
    "id": "SC_S/132/52/1",
    "jp": "【柳生　宗祟】{r}そう、お前は死すべきとき、{r}死すべき理由で消滅するのだ・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish at the hour{r}you must die, for the reason you{w}{c}【Munetaka Yagyu】{r}must die...{w}{c}",
-   "tl": "Yes, you shall vanish at the hour you must die, for the reason you must die..."
+   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish when and why{r}you must die...{w}{c}",
+   "tl": "Yes, you shall vanish when and why you must die..."
   },
   {
    "id": "SC_S/132/52/2",
@@ -1765,8 +1765,8 @@
   {
    "id": "SC_S/132/54/1",
    "jp": "【柳生　宗祟】{r}そう、お前は死すべきとき、{r}死すべき理由で消滅するのだ・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish at the hour{r}you must die, for the reason you{w}{c}【Munetaka Yagyu】{r}must die...{w}{c}",
-   "tl": "Yes, you shall vanish at the hour you must die, for the reason you must die..."
+   "en": "【Munetaka Yagyu】{r}Yes, you shall vanish when and why{r}you must die...{w}{c}",
+   "tl": "Yes, you shall vanish when and why you must die..."
   },
   {
    "id": "SC_S/132/54/2",
@@ -1782,8 +1782,8 @@
   {
    "id": "SC_S/132/55/1",
    "jp": "【柳生　宗祟】{r}お前は死すべきとき、{r}死すべき理由で消滅するのだからな。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}For you shall vanish at the hour you{r}must die, for the reason you must{w}{c}【Munetaka Yagyu】{r}die.{w}{c}",
-   "tl": "For you shall vanish at the hour you must die, for the reason you must die."
+   "en": "【Munetaka Yagyu】{r}For you shall vanish when and why{r}you must die.{w}{c}",
+   "tl": "For you shall vanish when and why you must die."
   },
   {
    "id": "SC_S/132/55/2",
@@ -1805,8 +1805,8 @@
   {
    "id": "SC_S/132/56/2",
    "jp": "【柳生　宗祟】{r}お前らの闘いにより、乱れた{r}邪悪なる龍の氣が、世を覆うのだ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}The evil dragon's ki, disturbed by{r}your battles, shall cover the{w}{c}【Munetaka Yagyu】{r}world.{w}{c}",
-   "tl": "The evil dragon's ki, disturbed by your battles, shall cover the world."
+   "en": "【Munetaka Yagyu】{r}The evil dragon ki your battles{r}stirred up shall cover the world.{w}{c}",
+   "tl": "The evil dragon ki your battles stirred up shall cover the world."
   },
   {
    "id": "SC_S/132/56/3",
@@ -2055,8 +2055,8 @@
   {
    "id": "SC_S/132/58/17",
    "jp": "【柳生　宗祟】{r}その為に、{r}俺が送り込んだ{l}尖兵{(}せんぺい{)}よ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}That is the vanguard I sent in for{r}that purpose.{w}{c}",
-   "tl": "That is the vanguard I sent in for that purpose."
+   "en": "【Munetaka Yagyu】{r}He is the vanguard I sent in for{r}that very purpose.{w}{c}",
+   "tl": "He is the vanguard I sent in for that very purpose."
   },
   {
    "id": "SC_S/132/58/18",
@@ -2103,8 +2103,8 @@
   {
    "id": "SC_S/132/58/25",
    "jp": "【雄慶】{r}まさか、{l}式神{(}しきがみ{)}を{l}遣{(}つか{)}って・・・。{w}{c}",
-   "en": "【Yukei】{r}Don't tell me—using the{r}shikigami...{w}{c}",
-   "tl": "Don't tell me—using the shikigami..."
+   "en": "【Yukei】{r}Can it be—using the shikigami...{w}{c}",
+   "tl": "Can it be—using the shikigami..."
   },
   {
    "id": "SC_S/132/58/26",
@@ -2186,8 +2186,8 @@
   {
    "id": "SC_S/132/59/2",
    "jp": "【雄慶】{r}まさか、黒蝿翁・・・貴様がッ。{w}{c}",
-   "en": "【Yukei】{r}Don't tell me, Kokujo-o... this is{r}your doing!{w}{c}",
-   "tl": "Don't tell me, Kokujo-o... this is / your doing!"
+   "en": "【Yukei】{r}Can it be, Kokujo-o... this is{r}your doing!{w}{c}",
+   "tl": "Can it be, Kokujo-o... this is / your doing!"
   },
   {
    "id": "SC_S/132/59/3",
@@ -2233,8 +2233,8 @@
   {
    "id": "SC_S/132/60/0",
    "jp": "【支奴】{r}あちきは・・・。{w}{c}",
-   "en": "【Shido】{r}I daresay I...{w}{c}",
-   "tl": "I daresay I..."
+   "en": "【Shido】{r}I... I...{w}{c}",
+   "tl": "I... I..."
   },
   {
    "id": "SC_S/132/60/1",
@@ -2304,14 +2304,14 @@
   {
    "id": "SC_S/132/61/1",
    "jp": "【支奴】{r}あんたのその{l}瞳{(}め{)}が{r}あちきに気付かせてくれたんです。{w}{c}",
-   "en": "【Shido】{r}Those eyes of yours made me realize{r}it.{w}{c}",
-   "tl": "Those eyes of yours made me realize it."
+   "en": "【Shido】{r}Your eyes are what made me see it.{w}{c}",
+   "tl": "Your eyes are what made me see it."
   },
   {
    "id": "SC_S/132/61/2",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをね・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line..."
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake..."
   },
   {
    "id": "SC_S/132/61/3",
@@ -2327,14 +2327,14 @@
   {
    "id": "SC_S/132/62/1",
    "jp": "【支奴】{r}あんたのその{l}瞳{(}め{)}が{r}あちきに気付かせてくれたんです。{w}{c}",
-   "en": "【Shido】{r}Those eyes of yours made me realize{r}it.{w}{c}",
-   "tl": "Those eyes of yours made me realize it."
+   "en": "【Shido】{r}Your eyes are what made me see it.{w}{c}",
+   "tl": "Your eyes are what made me see it."
   },
   {
    "id": "SC_S/132/62/2",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをね・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line..."
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake..."
   },
   {
    "id": "SC_S/132/62/3",
@@ -2344,14 +2344,14 @@
   {
    "id": "SC_S/132/63/0",
    "jp": "【支奴】{r}ええ、あんたのおかげで、あちきは{r}ようやく気付く事ができたんです。{w}{c}",
-   "en": "【Shido】{r}Yes, thanks to you, I could finally{r}realize it.{w}{c}",
-   "tl": "Yes, thanks to you, I could finally realize it."
+   "en": "【Shido】{r}Yes, thanks to you, I was finally{r}able to see it.{w}{c}",
+   "tl": "Yes, thanks to you, I was finally able to see it."
   },
   {
    "id": "SC_S/132/63/1",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをね・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line..."
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake..."
   },
   {
    "id": "SC_S/132/63/2",
@@ -2367,14 +2367,14 @@
   {
    "id": "SC_S/132/64/1",
    "jp": "【支奴】{r}あんたのその{l}瞳{(}め{)}が{r}あちきに気付かせてくれたんです。{w}{c}",
-   "en": "【Shido】{r}Those eyes of yours made me realize{r}it.{w}{c}",
-   "tl": "Those eyes of yours made me realize it."
+   "en": "【Shido】{r}Your eyes are what made me see it.{w}{c}",
+   "tl": "Your eyes are what made me see it."
   },
   {
    "id": "SC_S/132/64/2",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをね・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line..."
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake..."
   },
   {
    "id": "SC_S/132/64/3",
@@ -2390,14 +2390,14 @@
   {
    "id": "SC_S/132/65/1",
    "jp": "【支奴】{r}ですが、あちきはあんたと一緒に{r}いる事で、気付く事ができたんですッ。{w}{c}",
-   "en": "【Shido】{r}But by being with you, I could{r}realize it!{w}{c}",
-   "tl": "But by being with you, I could realize it!"
+   "en": "【Shido】{r}But by being with you, I came to see{r}it!{w}{c}",
+   "tl": "But by being with you, I came to see it!"
   },
   {
    "id": "SC_S/132/65/2",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをッ・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...!{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line...!"
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...!{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake...!"
   },
   {
    "id": "SC_S/132/65/3",
@@ -2419,14 +2419,14 @@
   {
    "id": "SC_S/132/66/2",
    "jp": "【支奴】{r}あちきはあんたと一緒にいる事で、{r}気付く事ができたんですッ。{w}{c}",
-   "en": "【Shido】{r}By being with you, I could realize{r}it!{w}{c}",
-   "tl": "By being with you, I could realize it!"
+   "en": "【Shido】{r}By being with you, I came to see{r}it!{w}{c}",
+   "tl": "By being with you, I came to see it!"
   },
   {
    "id": "SC_S/132/66/3",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをッ・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...!{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line...!"
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...!{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake...!"
   },
   {
    "id": "SC_S/132/66/4",
@@ -2442,14 +2442,14 @@
   {
    "id": "SC_S/132/67/1",
    "jp": "【支奴】{r}ですが、あちきはあんたと一緒に{r}いる事で、気付く事ができたんですッ。{w}{c}",
-   "en": "【Shido】{r}But by being with you, I could{r}realize it!{w}{c}",
-   "tl": "But by being with you, I could realize it!"
+   "en": "【Shido】{r}But by being with you, I came to see{r}it!{w}{c}",
+   "tl": "But by being with you, I came to see it!"
   },
   {
    "id": "SC_S/132/67/2",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをッ・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...!{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line...!"
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...!{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake...!"
   },
   {
    "id": "SC_S/132/67/3",
@@ -2471,14 +2471,14 @@
   {
    "id": "SC_S/132/68/2",
    "jp": "【支奴】{r}あちきはあんたと一緒にいる事で、{r}気付く事ができたんです。{w}{c}",
-   "en": "【Shido】{r}By being with you, I could realize{r}it.{w}{c}",
-   "tl": "By being with you, I could realize it."
+   "en": "【Shido】{r}By being with you, I came to see{r}it.{w}{c}",
+   "tl": "By being with you, I came to see it."
   },
   {
    "id": "SC_S/132/68/3",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをッ・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...!{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line...!"
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...!{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake...!"
   },
   {
    "id": "SC_S/132/68/4",
@@ -2500,14 +2500,14 @@
   {
    "id": "SC_S/132/69/2",
    "jp": "【支奴】{r}あちきはあんたと一緒にいる事で、{r}気付く事ができたんです。{w}{c}",
-   "en": "【Shido】{r}By being with you, I could realize{r}it.{w}{c}",
-   "tl": "By being with you, I could realize it."
+   "en": "【Shido】{r}By being with you, I came to see{r}it.{w}{c}",
+   "tl": "By being with you, I came to see it."
   },
   {
    "id": "SC_S/132/69/3",
    "jp": "【支奴】{r}あんたたちがなぜ身体を{l}擲{(}なげう{)}ち、{r}魂を賭けて闘っているかをッ・・・。{w}{c}",
-   "en": "【Shido】{r}Why you all throw your bodies in and{r}fight with your souls on the{w}{c}【Shido】{r}line...!{w}{c}",
-   "tl": "Why you all throw your bodies in and fight with your souls on the line...!"
+   "en": "【Shido】{r}Why you all throw yourselves in,{r}fighting with souls at stake...!{w}{c}",
+   "tl": "Why you all throw yourselves in, fighting with souls at stake...!"
   },
   {
    "id": "SC_S/132/69/4",
@@ -2565,8 +2565,8 @@
   {
    "id": "SC_S/132/70/8",
    "jp": "【柳生　宗祟】{r}宿主の陰氣を増幅し、{r}それを吸い込んで、際限なく成長する。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}It amplifies its host's dark ki,{r}absorbs it, and grows without{w}{c}【Munetaka Yagyu】{r}limit.{w}{c}",
-   "tl": "It amplifies its host's dark ki, absorbs it, and grows without limit."
+   "en": "【Munetaka Yagyu】{r}It amplifies its host's dark ki,{r}absorbs it, and grows endlessly.{w}{c}",
+   "tl": "It amplifies its host's dark ki, absorbs it, and grows endlessly."
   },
   {
    "id": "SC_S/132/70/9",
@@ -2613,8 +2613,8 @@
   {
    "id": "SC_S/132/70/16",
    "jp": "【柳生　宗祟】{r}絶望の淵から救い出し、{r}強靭なる肉体を授けた俺の《力》に。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}To my \"power,\" which saved them from{r}the abyss of despair and gave them{w}{c}【Munetaka Yagyu】{r}mighty bodies.{w}{c}",
-   "tl": "To my \"power,\" which saved them from the abyss of despair and gave them mighty bodies."
+   "en": "【Munetaka Yagyu】{r}To my \"power,\" which raised them{r}from despair into mighty bodies.{w}{c}",
+   "tl": "To my \"power,\" which raised them from despair into mighty bodies."
   },
   {
    "id": "SC_S/132/70/17",
@@ -2697,8 +2697,8 @@
   {
    "id": "SC_S/132/70/30",
    "jp": "【京梧】{r}そんな呪文に{r}負けんじゃねェぞッ！！{w}{c}",
-   "en": "【Kyogo】{r}Don't lose to some curse like{r}that!!{w}{c}",
-   "tl": "Don't lose to some curse like that!!"
+   "en": "【Kyogo】{r}Don't you let some damn spell beat{r}you!!{w}{c}",
+   "tl": "Don't you let some damn spell beat you!!"
   },
   {
    "id": "SC_S/132/70/31",

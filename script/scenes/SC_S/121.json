@@ -32,8 +32,8 @@
   {
    "id": "SC_S/121/0/4",
    "jp": "【小鈴】{r}京梧と{pr04}も、火事の{r}後片付けから、まだ戻ってないし。{w}{c}",
-   "en": "【Kosuzu】{r}Kyogo and {pr04} aren't back{r}from cleaning up after the fire{w}{c}【Kosuzu】{r}yet, either.{w}{c}",
-   "tl": "Kyogo and {pr04} aren't back from cleaning up after the fire yet, either."
+   "en": "【Kosuzu】{r}Kyogo and {pr04} still aren't{r}back from the fire cleanup.{w}{c}",
+   "tl": "Kyogo and {pr04} still aren't back from the fire cleanup."
   },
   {
    "id": "SC_S/121/0/5",
@@ -156,8 +156,8 @@
   {
    "id": "SC_S/121/3/2",
    "jp": "【番衆・壱】{r}少し前に、この近辺で、二人を{r}目撃したという情報が入っている。{w}{c}",
-   "en": "【Guard 1】{r}Word came in that the two were{r}sighted near here a short while{w}{c}【Guard 1】{r}ago.{w}{c}",
-   "tl": "Word came in that the two were sighted near here a short while ago."
+   "en": "【Guard 1】{r}Word came that the two were sighted{r}near here a short while ago.{w}{c}",
+   "tl": "Word came that the two were sighted near here a short while ago."
   },
   {
    "id": "SC_S/121/3/3",
@@ -540,8 +540,8 @@
   {
    "id": "SC_S/121/16/8",
    "jp": "【美里】{r}小鈴ちゃん、大丈夫ッ。{w}{c}",
-   "en": "【Misato】{r}Kosuzu-chan, it's all right.{w}{c}",
-   "tl": "Kosuzu-chan, it's all right."
+   "en": "【Misato】{r}Kosuzu-chan, are you all right!?{w}{c}",
+   "tl": "Kosuzu-chan, are you all right!?"
   },
   {
    "id": "SC_S/121/16/9",
@@ -582,8 +582,8 @@
   {
    "id": "SC_S/121/16/15",
    "jp": "【雄慶】{r}俺が、外へ出て、{r}{l}彼奴{(}きゃつ{)}らを迎え討つ。{w}{c}",
-   "en": "【Yukei】{r}I shall go out and meet those men.{w}{c}",
-   "tl": "I shall go out and meet those men."
+   "en": "【Yukei】{r}I shall go out and take them on.{w}{c}",
+   "tl": "I shall go out and take them on."
   },
   {
    "id": "SC_S/121/16/16",
@@ -624,8 +624,8 @@
   {
    "id": "SC_S/121/16/22",
    "jp": "【雄慶】{r}大切な友や大切な仲間たちを護れる{r}のであれば、それは闘う意味がある。{w}{c}",
-   "en": "【Yukei】{r}if I can protect my dear friends and{r}comrades, then there is meaning in{w}{c}【Yukei】{r}the fight.{w}{c}",
-   "tl": "if I can protect my dear friends and comrades, then there is meaning in the fight."
+   "en": "【Yukei】{r}if I can protect my dear friends and{r}comrades, the fight has meaning.{w}{c}",
+   "tl": "if I can protect my dear friends and comrades, the fight has meaning."
   },
   {
    "id": "SC_S/121/16/23",
@@ -648,8 +648,8 @@
   {
    "id": "SC_S/121/16/26",
    "jp": "【雄慶】{r}思い起こせば、不思議な男だ。{w}{c}",
-   "en": "【Yukei】{r}Looking back, he is a strange man.{w}{c}",
-   "tl": "Looking back, he is a strange man."
+   "en": "【Yukei】{r}Now that I think of it, he is a{r}strange man.{w}{c}",
+   "tl": "Now that I think of it, he is a strange man."
   },
   {
    "id": "SC_S/121/16/27",
@@ -762,8 +762,8 @@
   {
    "id": "SC_S/121/16/45",
    "jp": "【雄慶】{r}その代わり、無理はするな。{r}危なくなったら逃げろ。{w}{c}",
-   "en": "【Yukei】{r}But in return, do not push{r}yourselves. If it gets dangerous,{w}{c}【Yukei】{r}run.{w}{c}",
-   "tl": "But in return, do not push yourselves. If it gets dangerous, run."
+   "en": "【Yukei】{r}In return, do not push yourselves.{r}If it gets dangerous, run.{w}{c}",
+   "tl": "In return, do not push yourselves. If it gets dangerous, run."
   },
   {
    "id": "SC_S/121/16/46",
@@ -786,8 +786,8 @@
   {
    "id": "SC_S/121/16/49",
    "jp": "【雄慶】{r}拙僧が成敗してくれるわッ！！{w}{c}",
-   "en": "【Yukei】{r}This humble monk shall punish you!!{w}{c}",
-   "tl": "This humble monk shall punish you!!"
+   "en": "【Yukei】{r}This humble monk shall strike you{r}down!!{w}{c}",
+   "tl": "This humble monk shall strike you down!!"
   },
   {
    "id": "SC_S/121/16/50",
@@ -810,8 +810,8 @@
   {
    "id": "SC_S/121/16/53",
    "jp": "【雄慶】{r}一切の{l}有偽{(}う　い{)}の法は、{r}夢と幻と泡と影の如く。{w}{c}",
-   "en": "【Yukei】{r}All conditioned dharmas are like a{r}dream, an illusion, a bubble, a{w}{c}【Yukei】{r}shadow.{w}{c}",
-   "tl": "All conditioned dharmas are like a dream, an illusion, a bubble, a shadow."
+   "en": "【Yukei】{r}All conditioned dharmas are like a{r}dream, illusion, bubble, shadow.{w}{c}",
+   "tl": "All conditioned dharmas are like a dream, illusion, bubble, shadow."
   },
   {
    "id": "SC_S/121/16/54",
@@ -834,8 +834,8 @@
   {
    "id": "SC_S/121/16/57",
    "jp": "【火盗改方同心】{r}訳の判らぬ事を・・・。{r}おいッ、皆の者ッ！！{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}Such gibberish... Hey, everyone!!{w}{c}",
-   "tl": "Such gibberish... Hey, everyone!!"
+   "en": "【Arson and Theft Patrol Constable】{r}Such gibberish... Men!!{w}{c}",
+   "tl": "Such gibberish... Men!!"
   },
   {
    "id": "SC_S/121/16/58",
@@ -846,8 +846,8 @@
   {
    "id": "SC_S/121/16/59",
    "jp": "【火盗改たちの声】{r}おォッ！！{w}{c}",
-   "en": "【Patrol Officers' Voices】{r}Yeaaah!!{w}{c}",
-   "tl": "Yeaaah!!"
+   "en": "【Patrol Officers' Voices】{r}Hraaah!!{w}{c}",
+   "tl": "Hraaah!!"
   },
   {
    "id": "SC_S/121/16/60",
@@ -1006,8 +1006,8 @@
   {
    "id": "SC_S/121/24/0",
    "jp": "【美里】{r}あなたが戻ってきてくれただけで{r}私、とても心強いわ・・・。{w}{c}",
-   "en": "【Misato】{r}Just having you back makes me feel{r}so much stronger...{w}{c}",
-   "tl": "Just having you back makes me feel so much stronger..."
+   "en": "【Misato】{r}Just having you back makes me feel{r}so reassured...{w}{c}",
+   "tl": "Just having you back makes me feel so reassured..."
   },
   {
    "id": "SC_S/121/24/1",
@@ -1017,8 +1017,8 @@
   {
    "id": "SC_S/121/25/0",
    "jp": "【美里】{r}あなたが戻ってきてくれただけで{r}私、とても心強いわ・・・。{w}{c}",
-   "en": "【Misato】{r}Just having you back makes me feel{r}so much stronger...{w}{c}",
-   "tl": "Just having you back makes me feel so much stronger..."
+   "en": "【Misato】{r}Just having you back makes me feel{r}so reassured...{w}{c}",
+   "tl": "Just having you back makes me feel so reassured..."
   },
   {
    "id": "SC_S/121/25/1",
@@ -1052,8 +1052,8 @@
   {
    "id": "SC_S/121/26/4",
    "jp": "【若い女の声】{r}援軍は、{r}それだけではありませんッ。{w}{c}",
-   "en": "【Young Woman's Voice】{r}They're not the only{r}reinforcements!{w}{c}",
-   "tl": "They're not the only reinforcements!"
+   "en": "【Young Woman's Voice】{r}They are not the only{r}reinforcements!{w}{c}",
+   "tl": "They are not the only / reinforcements!"
   },
   {
    "id": "SC_S/121/26/5",
@@ -1070,14 +1070,14 @@
   {
    "id": "SC_S/121/26/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01500}{xa30226}【金髪の少女】{r}先ほどは失礼をしました。{r}このミフユという人の{l}肉体{(}カラダ{)}―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01500}{xa30226}【Golden-Haired Girl】{r}Forgive me for earlier. This body of{r}the one called Mifuyu—{w}{c}",
-   "tl": "Forgive me for earlier. This body of the one called Mifuyu—"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01500}{xa30226}【Golden-Haired Girl】{r}Forgive me for earlier. This body,{r}belonging to the one called Mifuyu—{w}{c}",
+   "tl": "Forgive me for earlier. This body, belonging to the one called Mifuyu—"
   },
   {
    "id": "SC_S/121/26/8",
    "jp": "【金髪の少女】{r}相性が良いとはいえ、借り物で{r}ある事には変わりないので・・・、{w}{c}",
-   "en": "【Golden-Haired Girl】{r}we may be well matched, but it is{r}still borrowed, so...{w}{c}",
-   "tl": "we may be well matched, but it is still borrowed, so..."
+   "en": "【Golden-Haired Girl】{r}though it suits me well, it is still{r}borrowed, so...{w}{c}",
+   "tl": "though it suits me well, it is still borrowed, so..."
   },
   {
    "id": "SC_S/121/26/9",
@@ -1088,8 +1088,8 @@
   {
    "id": "SC_S/121/26/10",
    "jp": "【金髪の少女】{r}ふふふッ。{w}{c}",
-   "en": "【Golden-Haired Girl】{r}Hee hee.{w}{c}",
-   "tl": "Hee hee."
+   "en": "【Golden-Haired Girl】{r}Heh heh.{w}{c}",
+   "tl": "Heh heh."
   },
   {
    "id": "SC_S/121/26/11",
@@ -1202,8 +1202,8 @@
   {
    "id": "SC_S/121/26/29",
    "jp": "【ピセル】{r}己の正義を信じて闘わねば、一層{r}多くの犠牲を生んでしまう事、{w}{c}",
-   "en": "【Pisel】{r}that unless one fights believing in{r}one's own justice, still more will{w}{c}【Pisel】{r}be sacrificed,{w}{c}",
-   "tl": "that unless one fights believing in one's own justice, still more will be sacrificed,"
+   "en": "【Pisel】{r}that unless one fights believing in{r}one's justice, more will be lost,{w}{c}",
+   "tl": "that unless one fights believing in one's justice, more will be lost,"
   },
   {
    "id": "SC_S/121/26/30",
@@ -1214,8 +1214,8 @@
   {
    "id": "SC_S/121/26/31",
    "jp": "【ピセル】{r}一刻も早くそういった現状を{r}打破するべく闘う者が必要なのです。{w}{c}",
-   "en": "【Pisel】{r}There must be those who fight to{r}break free of such a state as soon{w}{c}【Pisel】{r}as possible.{w}{c}",
-   "tl": "There must be those who fight to break free of such a state as soon as possible."
+   "en": "【Pisel】{r}There must be those who fight to{r}break free of this state at once.{w}{c}",
+   "tl": "There must be those who fight to break free of this state at once."
   },
   {
    "id": "SC_S/121/26/32",
@@ -1237,14 +1237,14 @@
   {
    "id": "SC_S/121/27/1",
    "jp": "【ピセル】{r}久々に真の《騎士》の魂を{r}垣間見れた気がします。{w}{c}",
-   "en": "【Pisel】{r}I feel I have glimpsed the soul of a{r}true \"knight\" for the first time in{w}{c}【Pisel】{r}long years.{w}{c}",
-   "tl": "I feel I have glimpsed the soul of a true \"knight\" for the first time in long years."
+   "en": "【Pisel】{r}For the first time in years, I sense{r}the soul of a true \"knight.\"{w}{c}",
+   "tl": "For the first time in years, I sense the soul of a true \"knight.\""
   },
   {
    "id": "SC_S/121/27/2",
    "jp": "【ピセル】{r}まさに神は、それを{l}援護す{(}たすけ{)}るべく、{r}私を再び{l}地{(}こ{)}{l}上{(}こ{)}へ遣わしたのでしょう。{w}{c}",
-   "en": "【Pisel】{r}Surely the Lord sent me back to the{r}earth to aid you.{w}{c}",
-   "tl": "Surely the Lord sent me back to the / earth to aid you."
+   "en": "【Pisel】{r}Surely the Lord sent me back to this{r}earth to aid you.{w}{c}",
+   "tl": "Surely the Lord sent me back to this earth to aid you."
   },
   {
    "id": "SC_S/121/27/3",
@@ -1266,8 +1266,8 @@
   {
    "id": "SC_S/121/28/2",
    "jp": "【ピセル】{r}まさに神は、それを{l}援護す{(}たすけ{)}るべく、{r}私を再び{l}地{(}こ{)}{l}上{(}こ{)}へ遣わしたのでしょう。{w}{c}",
-   "en": "【Pisel】{r}Surely the Lord sent me back to the{r}earth to aid you.{w}{c}",
-   "tl": "Surely the Lord sent me back to the / earth to aid you."
+   "en": "【Pisel】{r}Surely the Lord sent me back to this{r}earth to aid you.{w}{c}",
+   "tl": "Surely the Lord sent me back to this earth to aid you."
   },
   {
    "id": "SC_S/121/28/3",
@@ -1277,8 +1277,8 @@
   {
    "id": "SC_S/121/29/0",
    "jp": "【ピセル】{r}遠く離れたこの地にも志を{r}同じくする者がいたとは。{w}{c}",
-   "en": "【Pisel】{r}To think that in this land so far{r}away, there were those who share my{w}{c}【Pisel】{r}ideals.{w}{c}",
-   "tl": "To think that in this land so far away, there were those who share my ideals."
+   "en": "【Pisel】{r}To think there are those in this{r}distant land who share my ideals.{w}{c}",
+   "tl": "To think there are those in this distant land who share my ideals."
   },
   {
    "id": "SC_S/121/29/1",
@@ -1289,8 +1289,8 @@
   {
    "id": "SC_S/121/29/2",
    "jp": "【ピセル】{r}まさに神は、それを{l}援護す{(}たすけ{)}るべく、{r}私を再び{l}地{(}こ{)}{l}上{(}こ{)}へ遣わしたのでしょう。{w}{c}",
-   "en": "【Pisel】{r}Surely the Lord sent me back to the{r}earth to aid you.{w}{c}",
-   "tl": "Surely the Lord sent me back to the / earth to aid you."
+   "en": "【Pisel】{r}Surely the Lord sent me back to this{r}earth to aid you.{w}{c}",
+   "tl": "Surely the Lord sent me back to this earth to aid you."
   },
   {
    "id": "SC_S/121/29/3",
@@ -1306,8 +1306,8 @@
   {
    "id": "SC_S/121/30/1",
    "jp": "【ピセル】{r}まさに神は、それを{l}援護す{(}たすけ{)}るべく、{r}私を再び{l}地{(}こ{)}{l}上{(}こ{)}へ遣わしたのでしょう。{w}{c}",
-   "en": "【Pisel】{r}Surely the Lord sent me back to the{r}earth to aid you.{w}{c}",
-   "tl": "Surely the Lord sent me back to the / earth to aid you."
+   "en": "【Pisel】{r}Surely the Lord sent me back to this{r}earth to aid you.{w}{c}",
+   "tl": "Surely the Lord sent me back to this earth to aid you."
   },
   {
    "id": "SC_S/121/30/2",
@@ -1317,8 +1317,8 @@
   {
    "id": "SC_S/121/31/0",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01503}【ピセル】{r}貴方のその目に燃える炎は、{r}犠牲を憎むものでしょうか―――、{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01503}【Pisel】{r}Does the fire burning in your eyes{r}hate sacrifice—{w}{c}",
-   "tl": "Does the fire burning in your eyes hate sacrifice—"
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01503}【Pisel】{r}Is the fire burning in your eyes one{r}born of hatred for sacrifice—{w}{c}",
+   "tl": "Is the fire burning in your eyes one born of hatred for sacrifice—"
   },
   {
    "id": "SC_S/121/31/1",
@@ -1346,8 +1346,8 @@
   {
    "id": "SC_S/121/32/1",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01500}【ピセル】{r}ですが、{r}そこでくじけてはなりません。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01500}【Pisel】{r}But you must not give in to it.{w}{c}",
-   "tl": "But you must not give in to it."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01500}【Pisel】{r}But you must not lose heart.{w}{c}",
+   "tl": "But you must not lose heart."
   },
   {
    "id": "SC_S/121/32/2",
@@ -1381,8 +1381,8 @@
   {
    "id": "SC_S/121/33/3",
    "jp": "【ピセル】{r}その考えがままでは、貴方は{r}いつしか自滅に追いやられるでしょう。{w}{c}",
-   "en": "【Pisel】{r}If you keep thinking that way, you{r}will one day be driven to destroy{w}{c}【Pisel】{r}yourself.{w}{c}",
-   "tl": "If you keep thinking that way, you will one day be driven to destroy yourself."
+   "en": "【Pisel】{r}If you keep thinking that way, one{r}day you will destroy yourself.{w}{c}",
+   "tl": "If you keep thinking that way, one day you will destroy yourself."
   },
   {
    "id": "SC_S/121/33/4",
@@ -1444,8 +1444,8 @@
   {
    "id": "SC_S/121/36/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01500}【ピセル】{r}私の力が必要であるならば、{r}然るべき時にこの娘の表へ{l}出{(}い{)}でて、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01500}【Pisel】{r}If you have need of my power, I will{r}come forth from this girl when the{w}{c}【Pisel】{r}time is right,{w}{c}",
-   "tl": "If you have need of my power, I will come forth from this girl when the time is right,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01500}【Pisel】{r}If you need my power, I will come{r}forth from this girl in due time,{w}{c}",
+   "tl": "If you need my power, I will come forth from this girl in due time,"
   },
   {
    "id": "SC_S/121/36/1",
@@ -1486,8 +1486,8 @@
   {
    "id": "SC_S/121/36/7",
    "jp": "【ピセル】{r}是非、貴方たちの《力》となりたい、{r}―――そう思います。{w}{c}",
-   "en": "【Pisel】{r}I truly wish to become your{r}\"power\"—that is how I feel.{w}{c}",
-   "tl": "I truly wish to become your \"power\"—that is how I feel."
+   "en": "【Pisel】{r}I should very much like to become{r}your \"power.\"{w}{c}",
+   "tl": "I should very much like to become your \"power.\""
   },
   {
    "id": "SC_S/121/36/8",
@@ -1640,14 +1640,14 @@
   {
    "id": "SC_S/121/50/0",
    "jp": "【火盗改方同心】{r}おのれ、怪しげなッ。{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}Damn you, you uncanny thing!{w}{c}",
-   "tl": "Damn you, you uncanny thing!"
+   "en": "【Arson and Theft Patrol Constable】{r}Damn you! What devilry is this!?{w}{c}",
+   "tl": "Damn you! What devilry is this!?"
   },
   {
    "id": "SC_S/121/50/1",
    "jp": "【火盗改方同心】{r}{l}夷狄{(}いてき{)}と通じておったとは、ますます{r}逆賊として疑うまでもないッ。{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}In league with barbarians, too!{r}There's no longer any doubt you're{w}{c}【Arson and Theft Patrol Constable】{r}traitors!{w}{c}",
-   "tl": "In league with barbarians, too! There's no longer any doubt you're traitors!"
+   "en": "【Arson and Theft Patrol Constable】{r}In league with barbarians, too!{r}You're traitors beyond all doubt!{w}{c}",
+   "tl": "In league with barbarians, too! / You're traitors beyond all doubt!"
   },
   {
    "id": "SC_S/121/50/2",

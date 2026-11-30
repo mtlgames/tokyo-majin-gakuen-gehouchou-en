@@ -25,8 +25,8 @@
   {
    "id": "SC_S/152/0/3",
    "jp": "【風祭】{r}武士は{l}潔{(}いさぎよ{)}く―――って、{r}寺子屋でも教えてるぜ？{w}{c}",
-   "en": "【Kazamatsuri】{r}\"A samurai faces death with grace\"—{r}they teach that at temple school,{w}{c}【Kazamatsuri】{r}y'know?{w}{c}",
-   "tl": "\"A samurai faces death with grace\"— / they teach that at temple school, y'know?"
+   "en": "【Kazamatsuri】{r}\"A samurai faces death with grace\"—{r}temple school teaches that, y'know?{w}{c}",
+   "tl": "\"A samurai faces death with grace\"— / temple school teaches that, y'know?"
   },
   {
    "id": "SC_S/152/0/4",
@@ -37,14 +37,14 @@
   {
    "id": "SC_S/152/0/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01801}【桔梗】{r}かっさばいちゃまずいだろッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01801}【Kikyo】{r}Hey, we can't have 'em actually slit{r}it!{w}{c}",
-   "tl": "Hey, we can't have 'em actually slit it!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01801}【Kikyo】{r}Hey, we can't have 'em{r}actually slittin' it open!{w}{c}",
+   "tl": "Hey, we can't have 'em / actually slittin' it open!"
   },
   {
    "id": "SC_S/152/0/6",
    "jp": "【人相の悪い武士・壱】{r}ささ、左様だッ！！{w}{c}",
-   "en": "【Mean-Looking Samurai 1】{r}Th-Th-That is right!!{w}{c}",
-   "tl": "Th-Th-That is right!!"
+   "en": "【Mean-Looking Samurai 1】{r}Qu-Qu-Quite so!!{w}{c}",
+   "tl": "Qu-Qu-Quite so!!"
   },
   {
    "id": "SC_S/152/0/7",
@@ -73,8 +73,8 @@
   {
    "id": "SC_S/152/0/11",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}確かあんたたち、{r}さっき{l}小日向{(}こひなた{)}とかいってたね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Come to think of it, you two{r}said Kohinata a while ago.{w}{c}",
-   "tl": "Come to think of it, you two / said Kohinata a while ago."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}If I recall, you two{r}mentioned Kohinata earlier.{w}{c}",
+   "tl": "If I recall, you two / mentioned Kohinata earlier."
   },
   {
    "id": "SC_S/152/0/12",
@@ -103,8 +103,8 @@
   {
    "id": "SC_S/152/0/16",
    "jp": "【風祭】{r}当たっちまったかい、って、{r}お前・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}\"Did I guess right,\"{r}you...{w}{c}",
-   "tl": "\"Did I guess right,\" / you..."
+   "en": "【Kazamatsuri】{r}\"Did I guess right?\"{r}You mean you were just guessin'...?{w}{c}",
+   "tl": "\"Did I guess right?\" / You mean you were just guessin'...?"
   },
   {
    "id": "SC_S/152/0/17",
@@ -139,14 +139,14 @@
   {
    "id": "SC_S/152/0/22",
    "jp": "【桔梗】{r}切支丹の{l}改宗{(}かいしゅう{)}を名目に{r}悪趣味な{l}拷問{(}ごうもん{)}を繰り返した、{w}{c}",
-   "en": "【Kikyo】{r}and, in the name of converting{r}Christians,{w}{c}【Kikyo】{r}tortured them again and again for{r}fun—{w}{c}",
-   "tl": "and, in the name of converting Christians, / tortured them again and again for fun—"
+   "en": "【Kikyo】{r}and, claiming to convert Christians,{r}subjected them to sadistic torture—{w}{c}",
+   "tl": "and, claiming to convert Christians, / subjected them to sadistic torture—"
   },
   {
    "id": "SC_S/152/0/23",
    "jp": "【桔梗】{r}井上{l}筑後守正重{(}ちくごのかみまさしげ{)}の子孫さ。{w}{c}",
-   "en": "【Kikyo】{r}he's that man's descendant:{r}Inoue Chikugo-no-kami Masashige's.{w}{c}",
-   "tl": "he's that man's descendant: / Inoue Chikugo-no-kami Masashige's."
+   "en": "【Kikyo】{r}he's the descendant of that man,{r}Inoue Chikugo-no-kami Masashige.{w}{c}",
+   "tl": "he's the descendant of that man, / Inoue Chikugo-no-kami Masashige."
   },
   {
    "id": "SC_S/152/0/24",
@@ -169,8 +169,8 @@
   {
    "id": "SC_S/152/0/27",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【桔梗】{r}うふふ、何やら面白いもんを{r}拾っちまったようだね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Hee hee, looks like we've{r}picked up something interesting.{w}{c}",
-   "tl": "Hee hee, looks like we've / picked up something interesting."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01802}{xa30285}【Kikyo】{r}Heh heh, looks like we've{r}picked up something interesting.{w}{c}",
+   "tl": "Heh heh, looks like we've / picked up something interesting."
   },
   {
    "id": "SC_S/152/0/28",
@@ -301,8 +301,8 @@
   {
    "id": "SC_S/152/0/49",
    "jp": "{mi3}{mu41}【美冬】{r}幕府の息のかかった者と知りながら、{r}それを{l}嘲弄{(}ちょうろう{)}するとは、大した度胸だな。{w}{c}",
-   "en": "{mi3}{mu41}【Mifuyu】{r}Knowing they were men tied to the{r}shogunate, you mocked them? Bold of{w}{c}【Mifuyu】{r}you.{w}{c}",
-   "tl": "Knowing they were men tied to the / shogunate, you mocked them? Bold of you."
+   "en": "{mi3}{mu41}【Mifuyu】{r}You mocked men you knew served the{r}shogunate? Bold of you.{w}{c}",
+   "tl": "You mocked men you knew served the / shogunate? Bold of you."
   },
   {
    "id": "SC_S/152/0/50",
@@ -359,8 +359,8 @@
   {
    "id": "SC_S/152/2/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}ふん、なめられたものだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Hmph, I am being mocked.{w}{c}",
-   "tl": "Hmph, I am being mocked."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Hmph. You make light of me.{w}{c}",
+   "tl": "Hmph. You make light of me."
   },
   {
    "id": "SC_S/152/2/1",
@@ -370,8 +370,8 @@
   {
    "id": "SC_S/152/3/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}ふん、なめられたものだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Hmph, I am being mocked.{w}{c}",
-   "tl": "Hmph, I am being mocked."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Hmph. You make light of me.{w}{c}",
+   "tl": "Hmph. You make light of me."
   },
   {
    "id": "SC_S/152/3/1",
@@ -398,8 +398,8 @@
   {
    "id": "SC_S/152/5/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}全く、なめられたものだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Honestly, I am being mocked.{w}{c}",
-   "tl": "Honestly, I am being mocked."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Honestly, you make light of me.{w}{c}",
+   "tl": "Honestly, you make light of me."
   },
   {
    "id": "SC_S/152/5/2",
@@ -432,8 +432,8 @@
   {
    "id": "SC_S/152/7/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【美冬】{r}全く、なめられたものだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Honestly, I am being mocked.{w}{c}",
-   "tl": "Honestly, I am being mocked."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01403}【Mifuyu】{r}Honestly, you make light of me.{w}{c}",
+   "tl": "Honestly, you make light of me."
   },
   {
    "id": "SC_S/152/7/2",
@@ -507,8 +507,8 @@
   {
    "id": "SC_S/152/10/6",
    "jp": "【若い僧】{r}そう小耳に挟んで来てみれば、{r}世の中、奇遇な事もあるもんだ。{w}{c}",
-   "en": "【Young Monk】{r}I came after catching wind of it,{r}and what a coincidence I find.{w}{c}",
-   "tl": "I came after catching wind of it, / and what a coincidence I find."
+   "en": "【Young Monk】{r}I came on catching wind of it,{r}and what a small world it is.{w}{c}",
+   "tl": "I came on catching wind of it, / and what a small world it is."
   },
   {
    "id": "SC_S/152/10/7",
@@ -525,14 +525,14 @@
   {
    "id": "SC_S/152/10/9",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01902}【九桐】{r}はははッ、元気だったか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Ha ha ha, have you been well?{w}{c}",
-   "tl": "Ha ha ha, have you been well?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01902}【Kudo】{r}Ha ha ha, how've you been?{w}{c}",
+   "tl": "Ha ha ha, how've you been?"
   },
   {
    "id": "SC_S/152/10/10",
    "jp": "【桔梗】{r}全く・・・江戸に戻ってたんなら、{r}早く村に顔を出しなよ。{w}{c}",
-   "en": "【Kikyo】{r}Honestly... if you were back in Edo,{r}you could've shown your face in the{w}{c}【Kikyo】{r}village.{w}{c}",
-   "tl": "Honestly... if you were back in Edo, / you could've shown your face in the village."
+   "en": "【Kikyo】{r}Honestly... if you were back in Edo,{r}you should've come by the village.{w}{c}",
+   "tl": "Honestly... if you were back in Edo, / you should've come by the village."
   },
   {
    "id": "SC_S/152/10/11",
@@ -573,8 +573,8 @@
   {
    "id": "SC_S/152/10/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}まァ、そういうな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Now, don't say that.{w}{c}",
-   "tl": "Now, don't say that."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Now, now, don't be like that.{w}{c}",
+   "tl": "Now, now, don't be like that."
   },
   {
    "id": "SC_S/152/10/18",
@@ -651,8 +651,8 @@
   {
    "id": "SC_S/152/10/30",
    "jp": "【美冬】{r}私が、ちょっと、人の道というのを{r}教えてやろうと思ってな。{w}{c}",
-   "en": "【Mifuyu】{r}I thought I would teach them{r}a little of the proper way.{w}{c}",
-   "tl": "I thought I would teach them / a little of the proper way."
+   "en": "【Mifuyu】{r}I thought I would teach them{r}a little lesson in common decency.{w}{c}",
+   "tl": "I thought I would teach them / a little lesson in common decency."
   },
   {
    "id": "SC_S/152/10/31",
@@ -693,8 +693,8 @@
   {
    "id": "SC_S/152/10/37",
    "jp": "【九桐】{r}看板が大事なら、{r}手を引く事だな。{w}{c}",
-   "en": "【Kudo】{r}If your dojo's name matters,{r}you'd best back off.{w}{c}",
-   "tl": "If your dojo's name matters, / you'd best back off."
+   "en": "【Kudo】{r}If your dojo's good name matters,{r}you'd best back off.{w}{c}",
+   "tl": "If your dojo's good name matters, / you'd best back off."
   },
   {
    "id": "SC_S/152/10/38",
@@ -717,8 +717,8 @@
   {
    "id": "SC_S/152/10/41",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}敗れた所で、{r}何も失うものなどない。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Should I fall here,{r}I would lose nothing by it.{w}{c}",
-   "tl": "Should I fall here, / I would lose nothing by it."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}Even should I fall,{r}I have nothing to lose.{w}{c}",
+   "tl": "Even should I fall, / I have nothing to lose."
   },
   {
    "id": "SC_S/152/10/42",
