@@ -2,20 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (polish rounds in progress, session br).
-- **Next (Phase 9):** `docs/polish.md` is done: 0 unticked (rounds 1-5 of `tools/polish.py`; the last 87 waived
-  with reasons: every agent fix ran over the 22-letter item box or broke the glossary; orphans 3317 -> 4).
-  Round 4 left 5 lines over 36 cells with {pr49} (name = 11 cells), rebroken by hand.
-  **Story pass (session bs):** run7 (all 90) -> 34 issue, merged; polish r2 had pasted the place caption into 27
-  dialogue tl's (caption shown twice): fixed, `batches.py check` now rejects a tl starting `<tl_cap> / `. run8 -> 12
-  issue, merged (142/63/0: caption copy with other wording, reverted by hand). **run9 (11 changed chapters) was
-  killed (low memory) before any verdict: rerun `story_review.py run --jobs 4`.** S01's only issue is the 13/0/69
-  "Inside Osaka{r}Castle" caption wrap (same since Phase 8, tour-passed): if it stays the only issue, write S01 an
-  ok verdict with that reason. Then `tools/chapters.py` + `qa_gate.py init work/qa/story/manifest.tsv` + `tools/story_review.py
-  run` (changed chapters need a new verdict), build, tour gate: `qa_gate.py waive work/qa/tour/manifest.tsv` with
-  reason (text-only change) after spot regen, then `python -X utf8 tools/release.py` (exists: build, check, smoke,
-  jp_left vs `docs/jp_known.tsv`, every manifest, textcover, inkbox, polish ticked, README, xdelta + verify, zip).
-  Known gaps for jp_left to settle (jp_known.tsv): one-char EXE strings never seen (四大 birthday plate in OV_ADV, 遅/速, 階/合, 禁, 陰/陽: session bg).
+- **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs).
+- **Next:** the user decides on publishing `release/1.0/TMGG_EN_v1.0.zip` (`tools/release.py` exit 0: build disc 1
+  `77dfb842` / 2 `866d210e` / 3 `8b389dca`, check, smoke, jp_left, story gate 90/90, tour gate waived (text-only
+  since toured build `42f74574`; spot regen s171 s181 s192), textcover 14827/14827, inkbox all centred, xdelta
+  re-apply verified). Never publish without the user.
+- **Session bs (done):** `docs/polish.md` 0 unticked (polish rounds 1-5; last 87 waived with reasons: agent fixes ran
+  over the 22-letter item box or broke the glossary; orphans 3317 -> 4). Story pass runs 7-10: polish r2 had pasted
+  place captions into 33 dialogue tl's (caption shown twice; some reworded, e.g. "Ikedaya Inn—Outside"): stripped;
+  `batches.py check` rejects a tl starting `<tl_cap> / ` (reworded copies are not caught). Hand verdicts: S01 ok
+  (13/0/69 "Inside Osaka{r}Castle" caption wrap, same since Phase 8, tour-passed), S25 fixed (its one callback fix).
+  Run review agents at `--jobs 4`: 8 ran the machine out of memory once.
+  Known gaps (jp_known.tsv): one-char EXE strings never seen (四大 birthday plate in OV_ADV, 遅/速, 階/合, 禁, 陰/陽: session bg).
 - **Session bo (Phase 8, done):** build disc 1 `42f74574` (disc 2 `db1be787`, disc 3 `6d40ca48`), smoke ok,
   `qa_gate check work/qa/tour/manifest.tsv work/qa/tour/verdicts` exit 0 (1423 sheets, stamped this build),
   inkbox gate 7 rows all centred (`python -X utf8 tools/inkbox_gate.py`), **text coverage 14827/14827, textcover
