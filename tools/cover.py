@@ -96,8 +96,9 @@ def main():
         for b, s in picked:
             left = [g for bb, ss, g in sorted(segs) if (bb, ss) == (b, s) and g and key(b, s, g) not in seen
                     and not (OUT / f"{b}_{s}" / f"s{g}").is_dir()]
-            if left:
-                todo.append(((b, s), left[0]))
+            # big scenes get one start per 60 unshown segments, spaced out, so they don't make a long tail of rounds
+            for i in range(0, len(left), 60):
+                todo.append(((b, s), left[i]))
         print(f"shift round {r + 1}: {len(todo)} runs, {len(seen)} shown", flush=True)
         if not todo:
             break

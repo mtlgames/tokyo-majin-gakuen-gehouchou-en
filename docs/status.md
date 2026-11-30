@@ -2,7 +2,21 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bn: left: text coverage (segment warp), inkbox rows, stress tour + vqa).
+- **Phase:** 8. QA in the emulator (session bo: left: text coverage tail + waivers `docs/text_unshown.tsv`).
+- **Session bo (Phase 8):** build disc 1 `f5a03d24`, smoke ok, `qa_gate check` exit 0 (1423 sheets), inkbox gate
+  7 rows all centred (`python -X utf8 tools/inkbox_gate.py`).
+  - Session bn's leftovers were done by an unlogged worker (commits 1c15e9f, e44881a): shop buy list drops the price
+    unit, battle 'cannot control' box centred, stress entries toured + vqa'd, `cover.py --shift` segment warp.
+  - Hub menu: "Side Trip" sat 5 px left (its 3 cells are left of the column centre, like 寄り道 in the original):
+    `gfx_menus.MENU_CELLS` 4th field = x shift. inkbox rows added: hub, staff_roll (cold warp ending_324 f30400,
+    `work/qa/staff`), equip_empty (new entry `eq_empty`, 0 item records -> "You have nothing to equip."), disc_box
+    (`work/qa/disc_box`, lid_at.lua). Title menu checked by compare with the JP (same centres 47/271; art behind it
+    defeats inkbox). Kawaraban grid is left-aligned by design (6-byte padded cells), no row.
+  - **Coverage:** `cover.py --shift` resumable (tried segments = `work/qa/cover/<scene>/s<seg>/`); now one start
+    per 60 unshown segments per scene per round. Runs on a copy `work/cover_build/` so build/ can be rebuilt.
+    Start detached: `Start-Process python -ArgumentList '-X','utf8','tools/cover.py','--shift','80','-j','6','--cue',
+    'work/cover_build/tmgg_en_disc1.cue' -WindowStyle Hidden -RedirectStandardOutput work\qa\cover_shiftN.log`.
+    If killed, delete the partial `s*` dirs (no "final frame"/"no new segment" in log.txt) before restarting.
 - **Session bn (Phase 8, worker ended at context limit; NOT rebuilt since bm: build/ is still `3f449ba4`):**
   - **Text coverage run done** (`work/qa/cover_all.log`, 253 scenes + 4 earlier): **2760 / 14827 segments shown**.
     Fixed first: the old STOP never fired (hub is mode 2 like ADV); `textcover_adv.lua` now stops after IDLE=9000
