@@ -2,8 +2,29 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bl: the 17 open vqa issues fixed or ruled; full regen + tour on the
-  new build, then vqa).
+- **Phase:** 8. QA in the emulator (session bm: visual-QA gate green; left: text coverage, inkbox, stress saves).
+- **Session bm (Phase 8):**
+  - Full regen + tour 831/831 (the 10 late entries need `regen.py <names> --frames 40000`), vqa: 30 issues -> s61
+    page split fixed (one page now); the rest re-reviewed by the review agent with lead notes (`tools/vqa.py
+    --recheck work/qa/recheck_notes.tsv`: lead never writes its own ok verdicts, the auto-mode classifier blocks it)
+    -> **`qa_gate check` exit 0, 1409 sheets, build disc 1 `3f449ba4`**. D30: prop calligraphy (s163 talisman) kept.
+    Brief: 大-like stick figure (pictogram, in the original), same tutorial hint at every battle start.
+  - **Text coverage (new):** `tools/cover.py` warps every ADV scene (277), plays it out (R1+circle, first choice)
+    and logs segments via `tools/lua/textcover_adv.lua` (polls ctx+0xbc/+0xa6, no --debugger; matches the
+    exec-hook result exactly on s21, 5x faster). Strings = 14,827 segments (`work/qa/cover/strings.tsv`).
+    **Running at session end:** `python -X utf8 tools/cover.py -j 4` (log `work/qa/cover_all.log`, ends with
+    `cover_exit`; if it died, rerun; `--report-only` reports on the logs there are). Then close gaps: other choice
+    branches (a down+circle variant: add a `pick=` option to warp's until-mode), waive unreachable ones in
+    `docs/text_unshown.tsv` with reasons. Data tables / EXE / MSCD text are not in strings.tsv yet (boxes.tsv shots
+    stand in; add read probes per group if feasible).
+  - **inkbox (started):** choice box ok (`docs/boxes/choice.png` 16,80,288,80 --ink 255,255,255: 16/17). Battle
+    tutorial box b162 f300 (rects 48,73,224,17 / 48,91,224,15 / 48,108,224,16 / 48,127,224,17, --diff 60): odd-
+    length lines ("[Turn Flow] [Tactics]", "for help.") sit 4 px off centre: the game centres by bytes in 2-letter
+    16 px cells, so an odd string pads a space. Fix options: even-length rewrites of centred strings (cheap,
+    `batches` check could flag odd lengths in centred groups) or half-shifted digraphs (costly). Still to measure:
+    battle prompt (ov_slg), disc prompt, kawaraban, hub menu cells, equip red bar, staff roll. Then a
+    `docs/inkbox.tsv` + runner gate.
+  - Stress saves: still only `shop_sell`/`shop_items` (accessories). Needs the item category table (b1 ranges).
 - **Session bl (Phase 8):** fixes for every `not ok` sheet of session bk (`grep ISSUE work/qa/vqa2.log`):
   - **Vertical location captions** (s13 s141 s172 y710 y1118 adv_*): `font.digraph_rot` + `insert.Encoder` draw
     {fi}..{fo*} text with letters turned 90 degrees clockwise (reads down like a book spine; D28). Seen: s172
