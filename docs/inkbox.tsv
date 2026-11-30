@@ -2,3 +2,4 @@
 # The game centres by bytes in 2-letter 16 px cells: an odd-length English string sits 4 px off, so centred strings are kept even.
 choice	work/qa/tour/y1223/f000300.png	16,80,288,80	--ink 255,255,255	choice box, longest option (SC_Y/1223@32, 32 letters)
 battle_tutorial	work/qa/tour/b162/f000300.png	50,74,220,14 50,92,220,14 50,109,220,14 50,127,220,14	--ink 255,255,255 --diff 60 --tol 3	first-battle help box (SLPS_033.30@FAC..@F64, all even since session bn; tol 3: a trailing comma/period leaves its cell's right part blank)
+battle_control	work/qa/tour/b000_waza/f000300.png	50,86,220,16 50,114,220,16	--ink 255,255,255 --diff 60 --tol 4	battle prompt (SLPS_033.30@AC4/@AAC; line 2 sits on the 8 px letter grid with its own x offset, so 4 px is the best fit)
