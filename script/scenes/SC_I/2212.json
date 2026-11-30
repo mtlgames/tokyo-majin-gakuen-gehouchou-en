@@ -7,9 +7,9 @@
   {
    "id": "SC_I/2212/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}広場{focw30}{mi0}{mu11}【子供】{r}ねえ、御屋形様ァ、{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}【Child】{r}Hey, Master,{w}{c}",
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5159}{fi}Village Square{focw30}{mi0}{mu11}【Child】{r}Village Square{r}Hey, Masterrr,{w}{c}",
    "tl_cap": "Village Square",
-   "tl": "Hey, Master,"
+   "tl": "Village Square / Hey, Masterrr,"
   },
   {
    "id": "SC_I/2212/0/1",
@@ -44,8 +44,8 @@
   {
    "id": "SC_I/2212/0/6",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}うむ―――、そうだな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm—I suppose so.{w}{c}",
-   "tl": "Mm—I suppose so."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Mm—let me see.{w}{c}",
+   "tl": "Mm—let me see."
   },
   {
    "id": "SC_I/2212/0/7",
@@ -137,26 +137,26 @@
   {
    "id": "SC_I/2212/3/1",
    "jp": "【九角】{r}確かに、一対一ならともかく、{r}俺たちの敵は他でもない幕府だ。{w}{c}",
-   "en": "【Kozunu】{r}True, one on one is one thing, but{r}our enemy is none other than the{w}{c}【Kozunu】{r}shogunate.{w}{c}",
-   "tl": "True, one on one is one thing, but our enemy is none other than the shogunate."
+   "en": "【Kozunu】{r}One on one is one thing, but our{r}enemy is the shogunate itself.{w}{c}",
+   "tl": "One on one is one thing, but our enemy is the shogunate itself."
   },
   {
    "id": "SC_I/2212/3/2",
    "jp": "【九角】{r}とにかくいくつもの策を用意し、{w}{c}",
-   "en": "【Kozunu】{r}Prepare many plans, whatever{r}happens,{w}{c}",
-   "tl": "Prepare many plans, whatever happens,"
+   "en": "【Kozunu】{r}Prepare plan after plan,{w}{c}",
+   "tl": "Prepare plan after plan,"
   },
   {
    "id": "SC_I/2212/3/3",
    "jp": "【九角】{r}柔軟に対応する事が{r}勝利への鍵となるのは{w}{c}",
-   "en": "【Kozunu】{r}and adapt flexibly—that this is the{r}key to victory{w}{c}",
-   "tl": "and adapt flexibly—that this is the key to victory"
+   "en": "【Kozunu】{r}and stay flexible—that this is the{r}key to victory{w}{c}",
+   "tl": "and stay flexible—that this is the key to victory"
   },
   {
    "id": "SC_I/2212/3/4",
    "jp": "【九角】{r}俺も同意するところだな。{w}{c}",
-   "en": "【Kozunu】{r}is something I agree with as well.{w}{c}",
-   "tl": "is something I agree with as well."
+   "en": "【Kozunu】{r}is something I agree with too.{w}{c}",
+   "tl": "is something I agree with too."
   },
   {
    "id": "SC_I/2212/3/5",
@@ -172,8 +172,8 @@
   {
    "id": "SC_I/2212/4/1",
    "jp": "【九角】{r}仲が悪いように見えて{r}澳継と同じ考えとはな。{w}{c}",
-   "en": "【Kozunu】{r}You seem to be at odds, yet you{r}think like Okitsugu.{w}{c}",
-   "tl": "You seem to be at odds, yet you think like Okitsugu."
+   "en": "【Kozunu】{r}You and Okitsugu seem to clash, yet{r}you think alike.{w}{c}",
+   "tl": "You and Okitsugu seem to clash, yet you think alike."
   },
   {
    "id": "SC_I/2212/4/2",

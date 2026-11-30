@@ -61,8 +61,8 @@
   {
    "id": "SC_S/151/0/9",
    "jp": "{r}天皇を{l}尊{(}たっと{)}び、{l}夷国{(}いこく{)}に討ち勝つ{r}という《{l}尊王攘夷{(}そんのうじょうい{)}》派の旗を{l}掲{(}かか{)}げ、{w}{c}",
-   "en": "{r}into those who raised the banner of{r}\"Revere the Emperor, Expel the{w}{c}Barbarians,\"{w}{c}",
-   "tl": "into those who raised the banner of / \"Revere the Emperor, Expel the Barbarians,\""
+   "en": "{r}into the \"Revere the Emperor, Expel{r}the Barbarians\" faction,{w}{c}",
+   "tl": "into the \"Revere the Emperor, Expel / the Barbarians\" faction,"
   },
   {
    "id": "SC_S/151/0/10",
@@ -85,14 +85,14 @@
   {
    "id": "SC_S/151/0/13",
    "jp": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}次第に、血で血を洗う{l}泥沼{(}どろぬま{)}へと、{r}この{l}日本{(}く　に{)}を導き、{w}{c}",
-   "en": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}and little by little they led Japan{r}into a mire where blood was washed{w}{c}with{r}blood,{w}{c}",
-   "tl": "and little by little they led Japan / into a mire where blood was washed with / blood,"
+   "en": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}and little by little led Japan into{r}a mire of blood washed with blood,{w}{c}",
+   "tl": "and little by little led Japan into / a mire of blood washed with blood,"
   },
   {
    "id": "SC_S/151/0/14",
    "jp": "{r}多くの{l}志士{(}し　し{)}たちの命を奪う事になる。{w}{c}",
-   "en": "{r}taking the lives of many loyal men.{w}{c}",
-   "tl": "taking the lives of many loyal men."
+   "en": "{r}taking the lives of many patriots.{w}{c}",
+   "tl": "taking the lives of many patriots."
   },
   {
    "id": "SC_S/151/0/15",
@@ -109,8 +109,8 @@
   {
    "id": "SC_S/151/0/17",
    "jp": "{r}殺人が思想になったかのように{r}{l}邁進{(}まいしん{)}する者が後を絶たなかった。{w}{c}",
-   "en": "{r}with no end to those who pressed on{r}as if murder itself had become an{w}{c}ideology.{w}{c}",
-   "tl": "with no end to those who pressed on / as if murder itself had become an ideology."
+   "en": "{r}with no end to those who pressed on{r}as if murder itself were a creed.{w}{c}",
+   "tl": "with no end to those who pressed on / as if murder itself were a creed."
   },
   {
    "id": "SC_S/151/0/18",
@@ -145,8 +145,8 @@
   {
    "id": "SC_S/151/0/23",
    "jp": "{r}{l}幕藩{(}ばくはん{)}体制の存続と戦陣の指揮を執るべく{r}{l}大坂城入城{(}おおさかじょうにゅうじょう{)}を{l}余儀{(}よ　ぎ{)}なくされた。{w}{c}",
-   "en": "{r}was forced into Osaka Castle to{r}preserve the shogunal order and{w}{c}command the campaign.{w}{c}",
-   "tl": "was forced into Osaka Castle to / preserve the shogunal order and command the campaign."
+   "en": "{r}had to move to Osaka Castle to{r}preserve the shogunal order and{w}{c}command the campaign.{w}{c}",
+   "tl": "had to move to Osaka Castle to / preserve the shogunal order and command the campaign."
   },
   {
    "id": "SC_S/151/0/24",
@@ -175,8 +175,8 @@
   {
    "id": "SC_S/151/0/28",
    "jp": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}熱き想いを秘めた若者たちは、{r}動乱という闇の中を迷走していた。{w}{c}",
-   "en": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}Young men with burning hearts{r}wandered lost in the darkness of{w}{c}upheaval.{w}{c}",
-   "tl": "Young men with burning hearts / wandered lost in the darkness of upheaval."
+   "en": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}Young men with burning hearts roamed{r}lost in the darkness of upheaval.{w}{c}",
+   "tl": "Young men with burning hearts roamed / lost in the darkness of upheaval."
   },
   {
    "id": "SC_S/151/0/29",
@@ -9113,8 +9113,8 @@
   {
    "id": "SC_S/151/406/1",
    "jp": "【切れ長の目の女】{r}まッ、興味があるなら、この{l}綺傳讀賣{(}きでんよみうり{)}を{r}買っとけば、間違いないけどね。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Well, if you're interested, buy the{r}Tales of Wonder, and you can't go{w}{c}【Almond-Eyed Woman】{r}wrong.{w}{c}",
-   "tl": "Well, if you're interested, buy the Tales of Wonder, and you can't go wrong."
+   "en": "【Almond-Eyed Woman】{r}Well, if you're curious, buy the{r}Tales of Wonder. Can't go wrong.{w}{c}",
+   "tl": "Well, if you're curious, buy the Tales of Wonder. Can't go wrong."
   },
   {
    "id": "SC_S/151/406/2",
@@ -9130,8 +9130,8 @@
   {
    "id": "SC_S/151/407/1",
    "jp": "【切れ長の目の女】{r}まッ、興味があるなら、この{l}綺傳讀賣{(}きでんよみうり{)}を{r}買っとけば、間違いないけどね。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Well, if you're interested, buy the{r}Tales of Wonder, and you can't go{w}{c}【Almond-Eyed Woman】{r}wrong.{w}{c}",
-   "tl": "Well, if you're interested, buy the Tales of Wonder, and you can't go wrong."
+   "en": "【Almond-Eyed Woman】{r}Well, if you're curious, buy the{r}Tales of Wonder. Can't go wrong.{w}{c}",
+   "tl": "Well, if you're curious, buy the Tales of Wonder. Can't go wrong."
   },
   {
    "id": "SC_S/151/407/2",
@@ -9147,8 +9147,8 @@
   {
    "id": "SC_S/151/408/1",
    "jp": "【切れ長の目の女】{r}まッ、興味があるなら、この{l}綺傳讀賣{(}きでんよみうり{)}を{r}買っとけば、間違いないけどね。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Well, if you're interested, buy the{r}Tales of Wonder, and you can't go{w}{c}【Almond-Eyed Woman】{r}wrong.{w}{c}",
-   "tl": "Well, if you're interested, buy the Tales of Wonder, and you can't go wrong."
+   "en": "【Almond-Eyed Woman】{r}Well, if you're curious, buy the{r}Tales of Wonder. Can't go wrong.{w}{c}",
+   "tl": "Well, if you're curious, buy the Tales of Wonder. Can't go wrong."
   },
   {
    "id": "SC_S/151/408/2",
@@ -9158,14 +9158,14 @@
   {
    "id": "SC_S/151/409/0",
    "jp": "【切れ長の目の女】{r}ハッキリしない男ねェ・・・。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Can't make up your mind, can you...{w}{c}",
-   "tl": "Can't make up your mind, can you..."
+   "en": "【Almond-Eyed Woman】{r}What a wishy-washy guy...{w}{c}",
+   "tl": "What a wishy-washy guy..."
   },
   {
    "id": "SC_S/151/409/1",
    "jp": "【切れ長の目の女】{r}まッ、興味があるなら、この{l}綺傳讀賣{(}きでんよみうり{)}を{r}買っとけば、間違いないけどね。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Well, if you're interested, buy the{r}Tales of Wonder, and you can't go{w}{c}【Almond-Eyed Woman】{r}wrong.{w}{c}",
-   "tl": "Well, if you're interested, buy the Tales of Wonder, and you can't go wrong."
+   "en": "【Almond-Eyed Woman】{r}Well, if you're curious, buy the{r}Tales of Wonder. Can't go wrong.{w}{c}",
+   "tl": "Well, if you're curious, buy the Tales of Wonder. Can't go wrong."
   },
   {
    "id": "SC_S/151/409/2",
@@ -9181,8 +9181,8 @@
   {
    "id": "SC_S/151/410/1",
    "jp": "【切れ長の目の女】{r}まッ、興味があるなら、この{l}綺傳讀賣{(}きでんよみうり{)}を{r}買っとけば、間違いないけどね。{w}{c}",
-   "en": "【Almond-Eyed Woman】{r}Well, if you're interested, buy the{r}Tales of Wonder, and you can't go{w}{c}【Almond-Eyed Woman】{r}wrong.{w}{c}",
-   "tl": "Well, if you're interested, buy the Tales of Wonder, and you can't go wrong."
+   "en": "【Almond-Eyed Woman】{r}Well, if you're curious, buy the{r}Tales of Wonder. Can't go wrong.{w}{c}",
+   "tl": "Well, if you're curious, buy the Tales of Wonder. Can't go wrong."
   },
   {
    "id": "SC_S/151/410/2",
@@ -9204,8 +9204,8 @@
   {
    "id": "SC_S/151/411/2",
    "jp": "【杏花】{r}広く庶民に、伝える事を{r}{l}生業{(}なりわい{)}にしてる瓦版屋よ。{w}{c}",
-   "en": "【Kyoka】{r}I spread far and wide to ordinary{r}folk. That's my trade.{w}{c}",
-   "tl": "I spread far and wide to ordinary folk. That's my trade."
+   "en": "【Kyoka】{r}all about what's going on in Edo{r}right now. That's my trade.{w}{c}",
+   "tl": "all about what's going on in Edo right now. That's my trade."
   },
   {
    "id": "SC_S/151/411/3",
@@ -9233,8 +9233,8 @@
   {
    "id": "SC_S/151/412/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【杏花】{r}情報を教えて、それであんたたちが{r}事件に巻き込まれてくれれば、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}If I tell you things and you get{r}yourselves mixed up in some{w}{c}【Kyoka】{r}incident,{w}{c}",
-   "tl": "If I tell you things and you get yourselves mixed up in some incident,"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}If I tell you things and you get{r}dragged into some incident,{w}{c}",
+   "tl": "If I tell you things and you get dragged into some incident,"
   },
   {
    "id": "SC_S/151/412/3",
@@ -9262,8 +9262,8 @@
   {
    "id": "SC_S/151/413/1",
    "jp": "【杏花】{r}情報を教えて、それであんたたちが{r}事件に巻き込まれてくれれば、{w}{c}",
-   "en": "【Kyoka】{r}If I tell you things and you get{r}yourselves mixed up in some{w}{c}【Kyoka】{r}incident,{w}{c}",
-   "tl": "If I tell you things and you get yourselves mixed up in some incident,"
+   "en": "【Kyoka】{r}If I tell you things and you get{r}dragged into some incident,{w}{c}",
+   "tl": "If I tell you things and you get dragged into some incident,"
   },
   {
    "id": "SC_S/151/413/2",
@@ -9285,8 +9285,8 @@
   {
    "id": "SC_S/151/414/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【杏花】{r}情報を教えて、それであんたたちが{r}事件に巻き込まれてくれれば、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}If I tell you things and you get{r}yourselves mixed up in some{w}{c}【Kyoka】{r}incident,{w}{c}",
-   "tl": "If I tell you things and you get yourselves mixed up in some incident,"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}If I tell you things and you get{r}dragged into some incident,{w}{c}",
+   "tl": "If I tell you things and you get dragged into some incident,"
   },
   {
    "id": "SC_S/151/414/1",
@@ -9320,8 +9320,8 @@
   {
    "id": "SC_S/151/415/2",
    "jp": "【杏花】{r}瓦版のいいネタになるし、{r}{l}一石二鳥{(}いっせきにちょう{)}でしょ？{w}{c}",
-   "en": "【Kyoka】{r}it'll make a great story for my{r}broadsheet. Two birds with one{w}{c}【Kyoka】{r}stone, right?{w}{c}",
-   "tl": "it'll make a great story for my broadsheet. Two birds with one stone, right?"
+   "en": "【Kyoka】{r}it's a scoop for my broadsheet. Two{r}birds with one stone, right?{w}{c}",
+   "tl": "it's a scoop for my broadsheet. Two birds with one stone, right?"
   },
   {
    "id": "SC_S/151/415/3",
@@ -9394,14 +9394,14 @@
   {
    "id": "SC_S/151/419/1",
    "jp": "【杏花】{r}情報を教えて、それであんたたちが{r}事件に巻き込まれてくれれば、{w}{c}",
-   "en": "【Kyoka】{r}If I tell you things and you get{r}yourselves mixed up in some{w}{c}【Kyoka】{r}incident,{w}{c}",
-   "tl": "If I tell you things and you get yourselves mixed up in some incident,"
+   "en": "【Kyoka】{r}If I tell you things and you get{r}dragged into some incident,{w}{c}",
+   "tl": "If I tell you things and you get dragged into some incident,"
   },
   {
    "id": "SC_S/151/419/2",
    "jp": "【杏花】{r}瓦版のいいネタになるし、{r}{l}一石二鳥{(}いっせきにちょう{)}でしょ？{w}{c}",
-   "en": "【Kyoka】{r}it'll make a great story for my{r}broadsheet. Two birds with one{w}{c}【Kyoka】{r}stone, right?{w}{c}",
-   "tl": "it'll make a great story for my broadsheet. Two birds with one stone, right?"
+   "en": "【Kyoka】{r}it's a scoop for my broadsheet. Two{r}birds with one stone, right?{w}{c}",
+   "tl": "it's a scoop for my broadsheet. Two birds with one stone, right?"
   },
   {
    "id": "SC_S/151/419/3",

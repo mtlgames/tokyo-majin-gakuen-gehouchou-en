@@ -61,8 +61,8 @@
   {
    "id": "SC_S/21/0/9",
    "jp": "{r}天皇を{l}尊{(}たっと{)}び、{l}夷国{(}いこく{)}に討ち勝つ{r}という《{l}尊王攘夷{(}そんのうじょうい{)}》派の旗を{l}掲{(}かか{)}げ、{w}{c}",
-   "en": "{r}into those who raised the banner of{r}\"Revere the Emperor, Expel the{w}{c}Barbarians,\"{w}{c}",
-   "tl": "into those who raised the banner of / \"Revere the Emperor, Expel the Barbarians,\""
+   "en": "{r}into the \"Revere the Emperor, Expel{r}the Barbarians\" faction,{w}{c}",
+   "tl": "into the \"Revere the Emperor, Expel / the Barbarians\" faction,"
   },
   {
    "id": "SC_S/21/0/10",
@@ -85,14 +85,14 @@
   {
    "id": "SC_S/21/0/13",
    "jp": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}次第に、血で血を洗う{l}泥沼{(}どろぬま{)}へと、{r}この{l}日本{(}く　に{)}を導き、{w}{c}",
-   "en": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}and little by little they led Japan{r}into a mire where blood was washed{w}{c}with{r}blood,{w}{c}",
-   "tl": "and little by little they led Japan / into a mire where blood was washed with / blood,"
+   "en": "{ef12x+000y+000w+320h+000s3bi3}{bg2000}{mi0}{mu12}{r}and little by little led Japan into{r}a mire of blood washed with blood,{w}{c}",
+   "tl": "and little by little led Japan into / a mire of blood washed with blood,"
   },
   {
    "id": "SC_S/21/0/14",
    "jp": "{r}多くの{l}志士{(}し　し{)}たちの命を奪う事になる。{w}{c}",
-   "en": "{r}taking the lives of many loyal men.{w}{c}",
-   "tl": "taking the lives of many loyal men."
+   "en": "{r}taking the lives of many patriots.{w}{c}",
+   "tl": "taking the lives of many patriots."
   },
   {
    "id": "SC_S/21/0/15",
@@ -109,8 +109,8 @@
   {
    "id": "SC_S/21/0/17",
    "jp": "{r}殺人が思想になったかのように{r}{l}邁進{(}まいしん{)}する者が後を絶たなかった。{w}{c}",
-   "en": "{r}with no end to those who pressed on{r}as if murder itself had become an{w}{c}ideology.{w}{c}",
-   "tl": "with no end to those who pressed on / as if murder itself had become an ideology."
+   "en": "{r}with no end to those who pressed on{r}as if murder itself were a creed.{w}{c}",
+   "tl": "with no end to those who pressed on / as if murder itself were a creed."
   },
   {
    "id": "SC_S/21/0/18",
@@ -145,8 +145,8 @@
   {
    "id": "SC_S/21/0/23",
    "jp": "{r}{l}幕藩{(}ばくはん{)}体制の存続と戦陣の指揮を執るべく{r}{l}大坂城入城{(}おおさかじょうにゅうじょう{)}を{l}余儀{(}よ　ぎ{)}なくされた。{w}{c}",
-   "en": "{r}was forced into Osaka Castle to{r}preserve the shogunal order and{w}{c}command the campaign.{w}{c}",
-   "tl": "was forced into Osaka Castle to / preserve the shogunal order and command the campaign."
+   "en": "{r}had to move to Osaka Castle to{r}preserve the shogunal order and{w}{c}command the campaign.{w}{c}",
+   "tl": "had to move to Osaka Castle to / preserve the shogunal order and command the campaign."
   },
   {
    "id": "SC_S/21/0/24",
@@ -175,8 +175,8 @@
   {
    "id": "SC_S/21/0/28",
    "jp": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}熱き想いを秘めた若者たちは、{r}動乱という闇の中を迷走していた。{w}{c}",
-   "en": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}Young men with burning hearts{r}wandered lost in the darkness of{w}{c}upheaval.{w}{c}",
-   "tl": "Young men with burning hearts / wandered lost in the darkness of upheaval."
+   "en": "{w10}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}{r}Young men with burning hearts roamed{r}lost in the darkness of upheaval.{w}{c}",
+   "tl": "Young men with burning hearts roamed / lost in the darkness of upheaval."
   },
   {
    "id": "SC_S/21/0/29",
@@ -202,8 +202,8 @@
   {
    "id": "SC_S/21/3/0",
    "jp": "{sbr0}{se203}{sbr1}{se003}{sbr2}{se002}{sbr3}{se023}{fz}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}内藤新宿―――暮六ツ刻{focw30}【京梧】{r}やれやれ、{r}ようやっと、着いたな。{w}{c}",
-   "en": "{sbr0}{se203}{sbr1}{se003}{sbr2}{se002}{sbr3}{se023}{fz}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku—Nightfall{focw30}【Kyogo】{r}Phew,{r}we finally made it.{w}{c}",
-   "tl_cap": "Naito-Shinjuku—Nightfall",
+   "en": "{sbr0}{se203}{sbr1}{se003}{sbr2}{se002}{sbr3}{se023}{fz}{sbi3}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg0003}{fi}Naito-Shinjuku—6 p.m.{focw30}【Kyogo】{r}Phew,{r}we finally made it.{w}{c}",
+   "tl_cap": "Naito-Shinjuku—6 p.m.",
    "tl": "Phew, / we finally made it."
   },
   {
@@ -262,8 +262,8 @@
   {
    "id": "SC_S/21/4/5",
    "jp": "【美里】{r}内藤家の跡地に作った新しい宿場―――{r}つまり、内藤新宿と名づけられたの。{w}{c}",
-   "en": "【Misato】{r}so as the new post town on the Naito{r}grounds, it was named{w}{c}【Misato】{r}Naito-Shinjuku.{w}{c}",
-   "tl": "so as the new post town on the Naito / grounds, it was named Naito-Shinjuku."
+   "en": "【Misato】{r}so it was named Naito-Shinjuku: the{r}Naito family's new post town.{w}{c}",
+   "tl": "so it was named Naito-Shinjuku: the / Naito family's new post town."
   },
   {
    "id": "SC_S/21/4/6",
@@ -274,8 +274,8 @@
   {
    "id": "SC_S/21/4/7",
    "jp": "【美里】{r}{l}安永{(}あんえい{)}元年に再興してからは、{l}富士山{(}ふじさん{)}や{r}{l}身延山{(}みのべやま{)}へ{l}御遍路{(}おへんろ{)}に行く人たちも増えて、{w}{c}",
-   "en": "【Misato】{r}but since it was revived in An'ei 1,{r}more pilgrims{w}{c}【Misato】{r}head for Mount Fuji and Mount{r}Minobu,{w}{c}",
-   "tl": "but since it was revived in An'ei 1, more pilgrims / head for Mount Fuji and Mount Minobu,"
+   "en": "【Misato】{r}but since its revival in the first{r}year of An'ei, more pilgrims head{w}{c}【Misato】{r}for Mount Fuji and Mount Minobu,{w}{c}",
+   "tl": "but since its revival in the first / year of An'ei, more pilgrims head for Mount Fuji and Mount Minobu,"
   },
   {
    "id": "SC_S/21/4/8",
@@ -363,8 +363,8 @@
   {
    "id": "SC_S/21/5/5",
    "jp": "【軽そうな若い男】{r}まったく、天職とはいえ、{l}岡{(}おか{)}っ{l}引{(}ぴき{)}に{r}なんざなるもんじゃねェぜ。{w}{c}",
-   "en": "【Flippant Young Man】{r}Honestly, calling or not, bein' an{r}okappiki{w}{c}【Flippant Young Man】{r}ain't a job for anybody, I tell ya.{w}{c}",
-   "tl": "Honestly, calling or not, bein' an okappiki / ain't a job for anybody, I tell ya."
+   "en": "【Flippant Young Man】{r}Sure it's my callin', but bein' an{r}okappiki's a lousy job, I tell ya.{w}{c}",
+   "tl": "Sure it's my callin', but bein' an / okappiki's a lousy job, I tell ya."
   },
   {
    "id": "SC_S/21/5/6",
@@ -483,8 +483,8 @@
   {
    "id": "SC_S/21/5/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}【京梧】{r}腹減った、腹減った―――っと。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}【Kyogo】{r}Starvin', starvin'—there we go.{w}{c}",
-   "tl": "Starvin', starvin'—there we go."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}【Kyogo】{r}Man, I'm starvin'... starvin'...{w}{c}",
+   "tl": "Man, I'm starvin'... starvin'..."
   },
   {
    "id": "SC_S/21/5/26",
@@ -537,8 +537,8 @@
   {
    "id": "SC_S/21/5/34",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch06801}【軽そうな若い男】{r}って、ちが～うッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch06801}【Flippant Young Man】{r}Hey, that ain't the point!!{w}{c}",
-   "tl": "Hey, that ain't the point!!"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch06801}【Flippant Young Man】{r}Wait, that ain't riiight!!{w}{c}",
+   "tl": "Wait, that ain't riiight!!"
   },
   {
    "id": "SC_S/21/5/35",
@@ -555,14 +555,14 @@
   {
    "id": "SC_S/21/5/37",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【与助】{r}あッ！！{r}おッ、{l}親分{(}おやぶん{)}～！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Yosuke】{r}Ah!!{r}B-Boss!!{w}{c}",
-   "tl": "Ah!! / B-Boss!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Yosuke】{r}Ah!!{r}B-Bossss!!{w}{c}",
+   "tl": "Ah!! / B-Bossss!!"
   },
   {
    "id": "SC_S/21/5/38",
    "jp": "{mi0}{mu51}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg6224}【十手をさした男】{r}{l}吉原{(}よしわら{)}で{l}仏{(}ほとけ{)}が見つかったんだ。{r}こんな処で油を売ってる暇はないぞ。{w}{c}",
-   "en": "{mi0}{mu51}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg6224}【Man with a Jitte】{r}A body turned up in Yoshiwara.{r}We have no time to dawdle here.{w}{c}",
-   "tl": "A body turned up in Yoshiwara. / We have no time to dawdle here."
+   "en": "{mi0}{mu51}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg6224}【Man with a Jitte】{r}A body turned up in Yoshiwara. We've{r}got no time to stand around here.{w}{c}",
+   "tl": "A body turned up in Yoshiwara. / We've got no time to stand around here."
   },
   {
    "id": "SC_S/21/5/39",
@@ -714,8 +714,8 @@
   {
    "id": "SC_S/21/8/1",
    "jp": "【御厨】{r}意気盛んなのは良いが、あまり、{r}この町で問題を起こしてくれるなよ？{w}{c}",
-   "en": "【Mikuriya】{r}High spirits are fine, but don't go{r}causing trouble in this town, you{w}{c}【Mikuriya】{r}hear?{w}{c}",
-   "tl": "High spirits are fine, but don't go / causing trouble in this town, you hear?"
+   "en": "【Mikuriya】{r}Spirit is fine, but don't go causing{r}trouble in this town, you hear?{w}{c}",
+   "tl": "Spirit is fine, but don't go causing / trouble in this town, you hear?"
   },
   {
    "id": "SC_S/21/8/2",
@@ -725,8 +725,8 @@
   {
    "id": "SC_S/21/9/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}人の趣味を{r}とやかくいうつもりはないが、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}I don't intend to criticize{r}another's tastes, but{w}{c}",
-   "tl": "I don't intend to criticize / another's tastes, but"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}I won't tell a man what his tastes{r}ought to be, but{w}{c}",
+   "tl": "I won't tell a man what his tastes / ought to be, but"
   },
   {
    "id": "SC_S/21/9/1",
@@ -1008,8 +1008,8 @@
   {
    "id": "SC_S/21/20/6",
    "jp": "【美里】{r}私の家も同じ方向だから、{r}途中まで一緒に行きましょう。{w}{c}",
-   "en": "【Misato】{r}My house is in the same direction,{r}so let's walk together part of the{w}{c}【Misato】{r}way.{w}{c}",
-   "tl": "My house is in the same direction, / so let's walk together part of the way."
+   "en": "【Misato】{r}My house is the same way, so let's{r}walk together part of the way.{w}{c}",
+   "tl": "My house is the same way, so let's / walk together part of the way."
   },
   {
    "id": "SC_S/21/20/7",
@@ -1237,8 +1237,8 @@
   {
    "id": "SC_S/21/31/4",
    "jp": "【美里】{r}おいしいって評判なのよ。{w}{c}",
-   "en": "【Misato】{r}It's known for being delicious.{w}{c}",
-   "tl": "It's known for being delicious."
+   "en": "【Misato】{r}Everyone says it's delicious.{w}{c}",
+   "tl": "Everyone says it's delicious."
   },
   {
    "id": "SC_S/21/31/5",
@@ -1376,8 +1376,8 @@
   {
    "id": "SC_S/21/36/2",
    "jp": "【京梧】{r}ありがたく、{l}馳走{(}ゴ　チ{)}になろうぜ。{w}{c}",
-   "en": "【Kyogo】{r}C'mon, let's take her up on the free{r}grub.{w}{c}",
-   "tl": "C'mon, let's take her up on the free grub."
+   "en": "【Kyogo】{r}Let's take her up on the free grub.{w}{c}",
+   "tl": "Let's take her up on the free grub."
   },
   {
    "id": "SC_S/21/36/3",
@@ -1405,8 +1405,8 @@
   {
    "id": "SC_S/21/37/3",
    "jp": "【京梧】{r}ありがたく、{l}馳走{(}ゴ　チ{)}になろうぜ。{w}{c}",
-   "en": "【Kyogo】{r}C'mon, let's take her up on the free{r}grub.{w}{c}",
-   "tl": "C'mon, let's take her up on the free grub."
+   "en": "【Kyogo】{r}Let's take her up on the free grub.{w}{c}",
+   "tl": "Let's take her up on the free grub."
   },
   {
    "id": "SC_S/21/37/4",
@@ -1428,8 +1428,8 @@
   {
    "id": "SC_S/21/38/2",
    "jp": "【京梧】{r}ありがたく、{l}馳走{(}ゴ　チ{)}になろうぜ。{w}{c}",
-   "en": "【Kyogo】{r}C'mon, let's take her up on the free{r}grub.{w}{c}",
-   "tl": "C'mon, let's take her up on the free grub."
+   "en": "【Kyogo】{r}Let's take her up on the free grub.{w}{c}",
+   "tl": "Let's take her up on the free grub."
   },
   {
    "id": "SC_S/21/38/3",
@@ -1457,8 +1457,8 @@
   {
    "id": "SC_S/21/39/3",
    "jp": "【京梧】{r}ありがたく、{l}馳走{(}ゴ　チ{)}になろうぜ。{w}{c}",
-   "en": "【Kyogo】{r}C'mon, let's take her up on the free{r}grub.{w}{c}",
-   "tl": "C'mon, let's take her up on the free grub."
+   "en": "【Kyogo】{r}Let's take her up on the free grub.{w}{c}",
+   "tl": "Let's take her up on the free grub."
   },
   {
    "id": "SC_S/21/39/4",
@@ -1486,8 +1486,8 @@
   {
    "id": "SC_S/21/40/3",
    "jp": "【京梧】{r}ありがたく、{l}馳走{(}ゴ　チ{)}になろうぜ。{w}{c}",
-   "en": "【Kyogo】{r}C'mon, let's take her up on the free{r}grub.{w}{c}",
-   "tl": "C'mon, let's take her up on the free grub."
+   "en": "【Kyogo】{r}Let's take her up on the free grub.{w}{c}",
+   "tl": "Let's take her up on the free grub."
   },
   {
    "id": "SC_S/21/40/4",
@@ -1527,14 +1527,14 @@
   {
    "id": "SC_S/21/42/1",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk1}【美里】{r}ごめんください。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk1}【Misato】{r}Excuse me.{w}{c}",
-   "tl": "Excuse me."
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{sbi0}{bk1}【Misato】{r}Hello?{w}{c}",
+   "tl": "Hello?"
   },
   {
    "id": "SC_S/21/42/2",
    "jp": "{fy}{mi3}{mu26}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{w60}{sbi0}{bk0}{fi}蕎麦屋―――久寿屋店内{foc}{xa30736}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}へい、らっしゃいッ。{w}{c}",
-   "en": "{fy}{mi3}{mu26}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{w60}{sbi0}{bk0}{fi}Kusuya Soba Shop{foc}{xa30736}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Hey, welcome!{w}{c}",
-   "tl_cap": "Kusuya Soba Shop",
+   "en": "{fy}{mi3}{mu26}{ef01x+000y+000w+000h+000s3bi3}{bg4059}{w60}{sbi0}{bk0}{fi}Kusuya Soba Shop—Inside{foc}{xa30736}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Hey, welcome!{w}{c}",
+   "tl_cap": "Kusuya Soba Shop—Inside",
    "tl": "Hey, welcome!"
   },
   {
@@ -1913,8 +1913,8 @@
   {
    "id": "SC_S/21/53/4",
    "jp": "【京梧】{r}{l}有象無象{(}うぞうむぞう{)}とり混ぜて、江戸にゃ{r}五百もの{l}流派{(}りゅうは{)}があるって話だ。{w}{c}",
-   "en": "【Kyogo】{r}The good with the bad, they say{r}Edo's{w}{c}【Kyogo】{r}got some five hundred schools.{w}{c}",
-   "tl": "The good with the bad, they say Edo's / got some five hundred schools."
+   "en": "【Kyogo】{r}Countin' every two-bit outfit, Edo's{r}got five hundred schools, they say.{w}{c}",
+   "tl": "Countin' every two-bit outfit, Edo's / got five hundred schools, they say."
   },
   {
    "id": "SC_S/21/53/5",
@@ -1937,8 +1937,8 @@
   {
    "id": "SC_S/21/53/8",
    "jp": "【京梧】{r}そうだ。{w}{c}",
-   "en": "【Kyogo】{r}I know.{w}{c}",
-   "tl": "I know."
+   "en": "【Kyogo】{r}Hey, I got it.{w}{c}",
+   "tl": "Hey, I got it."
   },
   {
    "id": "SC_S/21/53/9",
@@ -2046,8 +2046,8 @@
   {
    "id": "SC_S/21/58/4",
    "jp": "【京梧】{r}昨日の友は、今日の敵―――、{r}俺も、そういう用心は必要だと思うぜ。{w}{c}",
-   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I'd say that kinda caution's{w}{c}【Kyogo】{r}needed.{w}{c}",
-   "tl": "Yesterday's friend is today's enemy— / I'd say that kinda caution's needed."
+   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I figure that caution's needed too.{w}{c}",
+   "tl": "Yesterday's friend is today's enemy— / I figure that caution's needed too."
   },
   {
    "id": "SC_S/21/58/5",
@@ -2087,8 +2087,8 @@
   {
    "id": "SC_S/21/59/5",
    "jp": "【京梧】{r}昨日の友は、今日の敵―――、{r}俺も、そういう用心は必要だと思うぜ。{w}{c}",
-   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I'd say that kinda caution's{w}{c}【Kyogo】{r}needed.{w}{c}",
-   "tl": "Yesterday's friend is today's enemy— / I'd say that kinda caution's needed."
+   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I figure that caution's needed too.{w}{c}",
+   "tl": "Yesterday's friend is today's enemy— / I figure that caution's needed too."
   },
   {
    "id": "SC_S/21/59/6",
@@ -2122,8 +2122,8 @@
   {
    "id": "SC_S/21/60/4",
    "jp": "【京梧】{r}昨日の友は、今日の敵―――、{r}俺も、そういう用心は必要だと思うぜ。{w}{c}",
-   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I'd say that kinda caution's{w}{c}【Kyogo】{r}needed.{w}{c}",
-   "tl": "Yesterday's friend is today's enemy— / I'd say that kinda caution's needed."
+   "en": "【Kyogo】{r}Yesterday's friend, today's enemy—{r}I'd say that caution's needed.{w}{c}",
+   "tl": "Yesterday's friend, today's enemy— / I'd say that caution's needed."
   },
   {
    "id": "SC_S/21/60/5",
@@ -2133,8 +2133,8 @@
   {
    "id": "SC_S/21/61/0",
    "jp": "【京梧】{r}昨日の友は、今日の敵―――、{r}俺も、そういう用心は必要だと思うぜ。{w}{c}",
-   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I'd say that kinda caution's{w}{c}【Kyogo】{r}needed.{w}{c}",
-   "tl": "Yesterday's friend is today's enemy— / I'd say that kinda caution's needed."
+   "en": "【Kyogo】{r}Yesterday's friend, today's enemy—{r}I'd say that caution's needed.{w}{c}",
+   "tl": "Yesterday's friend, today's enemy— / I'd say that caution's needed."
   },
   {
    "id": "SC_S/21/61/1",
@@ -2168,8 +2168,8 @@
   {
    "id": "SC_S/21/62/4",
    "jp": "【京梧】{r}昨日の友は、今日の敵―――、{r}俺も、そういう用心は必要だと思うぜ。{w}{c}",
-   "en": "【Kyogo】{r}Yesterday's friend is today's enemy—{r}I'd say that kinda caution's{w}{c}【Kyogo】{r}needed.{w}{c}",
-   "tl": "Yesterday's friend is today's enemy— / I'd say that kinda caution's needed."
+   "en": "【Kyogo】{r}Yesterday's friend, today's enemy—{r}I'd say that caution's needed.{w}{c}",
+   "tl": "Yesterday's friend, today's enemy— / I'd say that caution's needed."
   },
   {
    "id": "SC_S/21/62/5",
@@ -2221,8 +2221,8 @@
   {
    "id": "SC_S/21/63/7",
    "jp": "【蕎麦屋の親父】{r}{l}島津{(}しまづ{)}の殿様が、行列を横切った{r}{l}紅毛人{(}こうもうじん{)}を斬り殺したって事件さ。{w}{c}",
-   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some redhaired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
-   "tl": "When the Shimazu lord's men cut down / some redhaired foreigners who crossed his procession."
+   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some red-haired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
+   "tl": "When the Shimazu lord's men cut down / some red-haired foreigners who crossed his procession."
   },
   {
    "id": "SC_S/21/63/8",
@@ -2341,8 +2341,8 @@
   {
    "id": "SC_S/21/63/27",
    "jp": "【京梧】{r}{l}神隠{(}かみかく{)}しに、{l}狐火{(}きつねび{)}に、{r}呪いだと―――、{w}{c}",
-   "en": "【Kyogo】{r}Spirited-away folks, foxfire,{r}curses—{w}{c}",
-   "tl": "Spirited-away folks, foxfire, / curses—"
+   "en": "【Kyogo】{r}Spiritings away, foxfire,{r}curses—{w}{c}",
+   "tl": "Spiritings away, foxfire, / curses—"
   },
   {
    "id": "SC_S/21/63/28",
@@ -2603,8 +2603,8 @@
   {
    "id": "SC_S/21/65/7",
    "jp": "【蕎麦屋の親父】{r}{l}島津{(}しまづ{)}の殿様が、行列を横切った{r}{l}紅毛人{(}こうもうじん{)}を斬り殺したって事件さ。{w}{c}",
-   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some redhaired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
-   "tl": "When the Shimazu lord's men cut down / some redhaired foreigners who crossed his procession."
+   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some red-haired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
+   "tl": "When the Shimazu lord's men cut down / some red-haired foreigners who crossed his procession."
   },
   {
    "id": "SC_S/21/65/8",
@@ -2723,8 +2723,8 @@
   {
    "id": "SC_S/21/65/27",
    "jp": "【京梧】{r}{l}神隠{(}かみかく{)}しに、{l}狐火{(}きつねび{)}に、{r}呪いだと―――、{w}{c}",
-   "en": "【Kyogo】{r}Spirited-away folks, foxfire,{r}curses—{w}{c}",
-   "tl": "Spirited-away folks, foxfire, / curses—"
+   "en": "【Kyogo】{r}Spiritings away, foxfire,{r}curses—{w}{c}",
+   "tl": "Spiritings away, foxfire, / curses—"
   },
   {
    "id": "SC_S/21/65/28",
@@ -2907,8 +2907,8 @@
   {
    "id": "SC_S/21/73/1",
    "jp": "【京梧】{r}あいにく俺は、この目で見たモンしか{r}信じねェ事に決めてんだ。{w}{c}",
-   "en": "【Kyogo】{r}Sorry, but I made up my mind to only{r}believe what I see with my own{w}{c}【Kyogo】{r}eyes.{w}{c}",
-   "tl": "Sorry, but I made up my mind to only / believe what I see with my own eyes."
+   "en": "【Kyogo】{r}Sorry, but I've decided to only{r}believe what my own eyes see.{w}{c}",
+   "tl": "Sorry, but I've decided to only / believe what my own eyes see."
   },
   {
    "id": "SC_S/21/73/2",
@@ -2936,8 +2936,8 @@
   {
    "id": "SC_S/21/74/2",
    "jp": "【京梧】{r}あいにく俺は、この目で見たモンしか{r}信じねェ事に決めてんだ。{w}{c}",
-   "en": "【Kyogo】{r}Sorry, but I made up my mind to only{r}believe what I see with my own{w}{c}【Kyogo】{r}eyes.{w}{c}",
-   "tl": "Sorry, but I made up my mind to only / believe what I see with my own eyes."
+   "en": "【Kyogo】{r}Sorry, but I've decided to only{r}believe what my own eyes see.{w}{c}",
+   "tl": "Sorry, but I've decided to only / believe what my own eyes see."
   },
   {
    "id": "SC_S/21/74/3",
@@ -3045,8 +3045,8 @@
   {
    "id": "SC_S/21/79/3",
    "jp": "【蕎麦屋の親父】{r}夜廻りの後を付いて、火の用心の{r}{l}拍子木{(}ひょうしぎ{)}を鳴らす《送り拍子木》。{w}{c}",
-   "en": "【Soba Shop Owner】{r}the Following Clappers that tail{r}watchmen and clack \"Beware of{w}{c}【Soba Shop Owner】{r}fire.\"{w}{c}",
-   "tl": "the Following Clappers that tail / watchmen and clack \"Beware of fire.\""
+   "en": "【Soba Shop Owner】{r}the Following Clappers that tail{r}watchmen, clacking fire warnings.{w}{c}",
+   "tl": "the Following Clappers that tail / watchmen, clacking fire warnings."
   },
   {
    "id": "SC_S/21/79/4",
@@ -3534,8 +3534,8 @@
   {
    "id": "SC_S/21/83/26",
    "jp": "【美里】{r}待ってて―――。{r}今、救けてあげるわ。{w}{c}",
-   "en": "【Misato】{r}Wait—{r}I'll save you now.{w}{c}",
-   "tl": "Wait— / I'll save you now."
+   "en": "【Misato】{r}Hold on—{r}I'll save you now.{w}{c}",
+   "tl": "Hold on— / I'll save you now."
   },
   {
    "id": "SC_S/21/83/27",
@@ -3854,8 +3854,8 @@
   {
    "id": "SC_S/21/113/0",
    "jp": "【白い着物の女】{r}あたしみたいな{l}年増{(}としま{)}に{r}そんな{l}色目{(}いろめ{)}を使うもんじゃないよ。{w}{c}",
-   "en": "【Woman in a White Kimono】{r}You shouldn't make eyes like that{r}at an old woman like me.{w}{c}",
-   "tl": "You shouldn't make eyes like that / at an old woman like me."
+   "en": "【Woman in a White Kimono】{r}You shouldn't make eyes like that{r}at an older woman like me.{w}{c}",
+   "tl": "You shouldn't make eyes like that / at an older woman like me."
   },
   {
    "id": "SC_S/21/113/1",
@@ -4022,8 +4022,8 @@
   {
    "id": "SC_S/21/125/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【白い着物の女】{r}それがいいよ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【Woman in a White Kimono】{r}That's the spirit.{w}{c}",
-   "tl": "That's the spirit."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03402}【Woman in a White Kimono】{r}That's for the best.{w}{c}",
+   "tl": "That's for the best."
   },
   {
    "id": "SC_S/21/125/1",
@@ -4291,8 +4291,8 @@
   {
    "id": "SC_S/21/132/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【白い着物の女】{r}あァ。まァ、あたしの{r}夢みたいなもんかね。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【Woman in a White Kimono】{r}Yes. Well, I suppose{r}it's a dream of mine.{w}{c}",
-   "tl": "Yes. Well, I suppose / it's a dream of mine."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03404}【Woman in a White Kimono】{r}Mm. Well, I suppose{r}it's a dream of mine.{w}{c}",
+   "tl": "Mm. Well, I suppose / it's a dream of mine."
   },
   {
    "id": "SC_S/21/132/1",
@@ -4303,14 +4303,14 @@
   {
    "id": "SC_S/21/132/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【白い着物の女】{r}あァ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}Yes.{w}{c}",
-   "tl": "Yes."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Woman in a White Kimono】{r}Mm-hm.{w}{c}",
+   "tl": "Mm-hm."
   },
   {
    "id": "SC_S/21/132/3",
    "jp": "【白い着物の女】{r}そいつを叶えるために、{r}あたしは、{l}こ{(}・{)}{l}こ{(}・{)}にいるのさ。{w}{c}",
-   "en": "【Woman in a White Kimono】{r}I'm here to make{r}that dream come true.{w}{c}",
-   "tl": "I'm here to make / that dream come true."
+   "en": "【Woman in a White Kimono】{r}That's why I'm here—{r}to make that dream come true.{w}{c}",
+   "tl": "That's why I'm here— / to make that dream come true."
   },
   {
    "id": "SC_S/21/132/4",
@@ -4712,8 +4712,8 @@
   {
    "id": "SC_S/21/143/22",
    "jp": "【京梧】{r}んなもん、決まってんじゃねェか。{r}闘って、勝った奴が強ェんだよ。{w}{c}",
-   "en": "【Kyogo】{r}Like it ain't obvious. Whoever{r}fights and wins—that's who's{w}{c}【Kyogo】{r}strong.{w}{c}",
-   "tl": "Like it ain't obvious. Whoever fights and wins—that's who's strong."
+   "en": "【Kyogo】{r}Ain't it obvious? Whoever fights{r}and wins—that's who's strong.{w}{c}",
+   "tl": "Ain't it obvious? Whoever fights / and wins—that's who's strong."
   },
   {
    "id": "SC_S/21/143/23",
@@ -4741,8 +4741,8 @@
   {
    "id": "SC_S/21/144/1",
    "jp": "【京梧】{r}まァ、鬼っていっても、{r}幕府を倒そうっていう{l}不逞{(}ふてい{)}の{l}輩{(}やから{)}が{w}{c}",
-   "en": "【Kyogo】{r}Well, these \"oni\" are probably just{r}some lawless bunch out to topple{w}{c}【Kyogo】{r}the shogunate{w}{c}",
-   "tl": "Well, these \"oni\" are probably just some lawless bunch out to topple the shogunate"
+   "en": "【Kyogo】{r}Well, these \"oni\" are just rogues{r}out to topple the shogunate{w}{c}",
+   "tl": "Well, these \"oni\" are just rogues / out to topple the shogunate"
   },
   {
    "id": "SC_S/21/144/2",
@@ -4770,8 +4770,8 @@
   {
    "id": "SC_S/21/145/0",
    "jp": "【京梧】{r}当たり前だろ。{w}{c}",
-   "en": "【Kyogo】{r}Of course.{w}{c}",
-   "tl": "Of course."
+   "en": "【Kyogo】{r}Course there ain't.{w}{c}",
+   "tl": "Course there ain't."
   },
   {
    "id": "SC_S/21/145/1",
@@ -4788,8 +4788,8 @@
   {
    "id": "SC_S/21/145/3",
    "jp": "{mi0}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch03403}【白い着物の女】{r}{l}鬼{(}・{)}{l}は{(}・{)}{l}い{(}・{)}{l}る{(}・{)}よ―――。{r}間違いなくね。{w}{c}",
-   "en": "{mi0}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Woman in a White Kimono】{r}Oni exist—{r}Make no mistake.{w}{c}",
-   "tl": "Oni exist— / Make no mistake."
+   "en": "{mi0}{mu41}{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Woman in a White Kimono】{r}Oni do exist—{r}Make no mistake.{w}{c}",
+   "tl": "Oni do exist— / Make no mistake."
   },
   {
    "id": "SC_S/21/145/4",
@@ -5085,8 +5085,8 @@
   {
    "id": "SC_S/21/148/2",
    "jp": "【美里】{r}この先の{l}四ッ辻{(}よつつじ{)}を左に曲がった先に{r}{l}久寿屋{(}く　す　や{)}というお蕎麦屋さんがあるわ。{w}{c}",
-   "en": "【Misato】{r}Turn left at the crossroads up{r}ahead, and there's a soba shop{w}{c}【Misato】{r}called Kusuya.{w}{c}",
-   "tl": "Turn left at the crossroads up ahead, and there's a soba shop called Kusuya."
+   "en": "【Misato】{r}There's a soba shop called Kusuya{r}left at the crossroads up ahead.{w}{c}",
+   "tl": "There's a soba shop called Kusuya / left at the crossroads up ahead."
   },
   {
    "id": "SC_S/21/148/3",
@@ -5156,8 +5156,8 @@
   {
    "id": "SC_S/21/149/7",
    "jp": "【蕎麦屋の親父】{r}{l}島津{(}しまづ{)}の殿様が、行列を横切った{r}{l}紅毛人{(}こうもうじん{)}を斬り殺したって事件さ。{w}{c}",
-   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some redhaired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
-   "tl": "When the Shimazu lord's men cut down / some redhaired foreigners who crossed his procession."
+   "en": "【Soba Shop Owner】{r}When the Shimazu lord's men cut down{r}some red-haired foreigners who{w}{c}【Soba Shop Owner】{r}crossed his procession.{w}{c}",
+   "tl": "When the Shimazu lord's men cut down / some red-haired foreigners who crossed his procession."
   },
   {
    "id": "SC_S/21/149/8",
@@ -5506,8 +5506,8 @@
   {
    "id": "SC_S/21/153/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【不精髭を生やした男】{r}ふん・・・下らん。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【Unshaven Man】{r}Hmph... Pathetic.{w}{c}",
-   "tl": "Hmph... Pathetic."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【Unshaven Man】{r}Hmph... Ridiculous.{w}{c}",
+   "tl": "Hmph... Ridiculous."
   },
   {
    "id": "SC_S/21/153/1",
@@ -5517,8 +5517,8 @@
   {
    "id": "SC_S/21/154/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【不精髭を生やした男】{r}俺は、お前に用はない。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【Unshaven Man】{r}I've got no business with you.{w}{c}",
-   "tl": "I've got no business with you."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03302}{xa30510}【Unshaven Man】{r}I have no business with you.{w}{c}",
+   "tl": "I have no business with you."
   },
   {
    "id": "SC_S/21/154/1",
@@ -5612,14 +5612,14 @@
   {
    "id": "SC_S/21/161/3",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}{xa30516}【不精髭を生やした男】{r}お前らのような餓鬼の相手を{r}するほど暇じゃない。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}{xa30516}【Unshaven Man】{r}I haven't got time to waste on brats{r}like you.{w}{c}",
-   "tl": "I haven't got time to waste on brats like you."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03300}{xa30516}【Unshaven Man】{r}I have no time to waste on brats{r}like you.{w}{c}",
+   "tl": "I have no time to waste on brats / like you."
   },
   {
    "id": "SC_S/21/161/4",
    "jp": "【不精髭を生やした男】{r}俺に用がなければ、{r}黙っていろ・・・。{w}{c}",
-   "en": "【Unshaven Man】{r}If you've no business with me, keep{r}quiet...{w}{c}",
-   "tl": "If you've no business with me, keep quiet..."
+   "en": "【Unshaven Man】{r}If you have no business with me,{r}keep quiet...{w}{c}",
+   "tl": "If you have no business with me, / keep quiet..."
   },
   {
    "id": "SC_S/21/161/5",
@@ -5690,8 +5690,8 @@
   {
    "id": "SC_S/21/161/16",
    "jp": "【不精髭を生やした男】{r}邪魔したな。{w}{c}",
-   "en": "【Unshaven Man】{r}Sorry for the bother.{w}{c}",
-   "tl": "Sorry for the bother."
+   "en": "【Unshaven Man】{r}I'll be going.{w}{c}",
+   "tl": "I'll be going."
   },
   {
    "id": "SC_S/21/161/17",
@@ -5738,8 +5738,8 @@
   {
    "id": "SC_S/21/161/24",
    "jp": "【蕎麦屋の親父】{r}大変な人間嫌いで、{r}有名でしてね。{w}{c}",
-   "en": "【Soba Shop Owner】{r}He's famous for hatin' people{r}something awful.{w}{c}",
-   "tl": "He's famous for hatin' people something awful."
+   "en": "【Soba Shop Owner】{r}He's famous for hatin' people{r}somethin' awful.{w}{c}",
+   "tl": "He's famous for hatin' people / somethin' awful."
   },
   {
    "id": "SC_S/21/161/25",
@@ -5750,8 +5750,8 @@
   {
    "id": "SC_S/21/161/26",
    "jp": "【蕎麦屋の親父】{r}夜になると、ああやって、酒を買いに{r}町に出て来るみたいなんでさ。{w}{c}",
-   "en": "【Soba Shop Owner】{r}and only comes out into town at{r}night to buy sake like that, it{w}{c}【Soba Shop Owner】{r}seems.{w}{c}",
-   "tl": "and only comes out into town at night to buy sake like that, it seems."
+   "en": "【Soba Shop Owner】{r}and only comes into town at night{r}to buy sake like that, it seems.{w}{c}",
+   "tl": "and only comes into town at night / to buy sake like that, it seems."
   },
   {
    "id": "SC_S/21/161/27",
@@ -5981,14 +5981,14 @@
   {
    "id": "SC_S/21/164/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【京梧】{r}最近は、町中だけじゃなく、峠の{r}茶屋なんかも危ねェらしいからなァ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Hear it ain't safe lately, and not{r}just in town—even the teahouses up{w}{c}【Kyogo】{r}on the passes.{w}{c}",
-   "tl": "Hear it ain't safe lately, and not just in town—even the teahouses up on the passes."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00106}【Kyogo】{r}Hear even the pass teahouses ain't{r}safe lately, never mind town.{w}{c}",
+   "tl": "Hear even the pass teahouses ain't / safe lately, never mind town."
   },
   {
    "id": "SC_S/21/164/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【白い着物の女】{r}あはは。この{l}御時世{(}ごじせい{)}だ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【Woman in a White Kimono】{r}Ahaha. It's that kind of age.{w}{c}",
-   "tl": "Ahaha. It's that kind of age."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03402}{xa30525}【Woman in a White Kimono】{r}Ahaha. Sign of the times.{w}{c}",
+   "tl": "Ahaha. Sign of the times."
   },
   {
    "id": "SC_S/21/164/5",
@@ -6047,8 +6047,8 @@
   {
    "id": "SC_S/21/164/14",
    "jp": "【白い着物の女】{r}人も少なくなって、{r}静かだったんだけどねェ。{w}{c}",
-   "en": "【Woman in a White Kimono】{r}there have been fewer people around,{r}and it's been quiet.{w}{c}",
-   "tl": "there have been fewer people around, and it's been quiet."
+   "en": "【Woman in a White Kimono】{r}there were fewer people around,{r}and it'd gotten quiet, you know.{w}{c}",
+   "tl": "there were fewer people around, / and it'd gotten quiet, you know."
   },
   {
    "id": "SC_S/21/164/15",
@@ -6172,8 +6172,8 @@
   {
    "id": "SC_S/21/165/9",
    "jp": "【美里】{r}どんな複雑な{l}仕掛け{(}からくり{)}の道具でも、触った{r}だけで仕組みを当ててしまう事から、{w}{c}",
-   "en": "【Misato】{r}He can tell how any device works,{r}however intricate, just by touching{w}{c}【Misato】{r}it,{w}{c}",
-   "tl": "He can tell how any device works, however intricate, just by touching it,"
+   "en": "【Misato】{r}He can tell how any intricate device{r}works just by touching it,{w}{c}",
+   "tl": "He can tell how any intricate device / works just by touching it,"
   },
   {
    "id": "SC_S/21/165/10",
@@ -6214,8 +6214,8 @@
   {
    "id": "SC_S/21/165/16",
    "jp": "{mi0}{mu27}【京梧】{r}{l}神隠{(}かみかく{)}しに、{l}狐火{(}きつねび{)}に、{r}呪いだと―――、{w}{c}",
-   "en": "{mi0}{mu27}【Kyogo】{r}Spirited-away folks, foxfire,{r}curses—{w}{c}",
-   "tl": "Spirited-away folks, foxfire, / curses—"
+   "en": "{mi0}{mu27}【Kyogo】{r}Spiritings away, foxfire,{r}curses—{w}{c}",
+   "tl": "Spiritings away, foxfire, / curses—"
   },
   {
    "id": "SC_S/21/165/17",
@@ -6309,8 +6309,8 @@
   {
    "id": "SC_S/21/166/9",
    "jp": "【美里】{r}どんな複雑な{l}仕掛け{(}からくり{)}の道具でも、触った{r}だけで仕組みを当ててしまう事から、{w}{c}",
-   "en": "【Misato】{r}He can tell how any device works,{r}however intricate, just by touching{w}{c}【Misato】{r}it,{w}{c}",
-   "tl": "He can tell how any device works, however intricate, just by touching it,"
+   "en": "【Misato】{r}He can tell how any intricate device{r}works just by touching it,{w}{c}",
+   "tl": "He can tell how any intricate device / works just by touching it,"
   },
   {
    "id": "SC_S/21/166/10",
@@ -6351,8 +6351,8 @@
   {
    "id": "SC_S/21/166/16",
    "jp": "{mi0}{mu27}【京梧】{r}{l}神隠{(}かみかく{)}しに、{l}狐火{(}きつねび{)}に、{r}呪いだと―――、{w}{c}",
-   "en": "{mi0}{mu27}【Kyogo】{r}Spirited-away folks, foxfire,{r}curses—{w}{c}",
-   "tl": "Spirited-away folks, foxfire, / curses—"
+   "en": "{mi0}{mu27}【Kyogo】{r}Spiritings away, foxfire,{r}curses—{w}{c}",
+   "tl": "Spiritings away, foxfire, / curses—"
   },
   {
    "id": "SC_S/21/166/17",

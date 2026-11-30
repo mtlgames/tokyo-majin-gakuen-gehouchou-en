@@ -42,8 +42,8 @@
   {
    "id": "SC_S/61/2/4",
    "jp": "【町人風の男】{r}いや、用件を伝えたら、{r}{l}江戸城{(}し　　ろ{)}に戻らねばならぬ。{w}{c}",
-   "en": "【Man Dressed as a Townsman】{r}No. Once I have passed on the{r}business,{w}{c}【Man Dressed as a Townsman】{r}I must return to Edo Castle.{w}{c}",
-   "tl": "No. Once I have passed on the business, / I must return to Edo Castle."
+   "en": "【Man Dressed as a Townsman】{r}No. Once my message is delivered,{r}I must return to Edo Castle.{w}{c}",
+   "tl": "No. Once my message is delivered, / I must return to Edo Castle."
   },
   {
    "id": "SC_S/61/2/5",
@@ -54,14 +54,14 @@
   {
    "id": "SC_S/61/2/6",
    "jp": "【町人風の男】{r}拙者は、ただの伝令係だからな。{r}用件だけを御主に伝えられれば良い。{w}{c}",
-   "en": "【Man Dressed as a Townsman】{r}I am merely a messenger.{r}It is enough that I tell you the{w}{c}【Man Dressed as a Townsman】{r}business.{w}{c}",
-   "tl": "I am merely a messenger. / It is enough that I tell you the business."
+   "en": "【Man Dressed as a Townsman】{r}I am merely a messenger. It is{r}enough that I deliver my message.{w}{c}",
+   "tl": "I am merely a messenger. It is / enough that I deliver my message."
   },
   {
    "id": "SC_S/61/2/7",
    "jp": "【時諏佐】{r}確かにね。{r}話を聞こうか？{w}{c}",
-   "en": "【Tokisuza】{r}True enough.{r}Shall I hear it, then?{w}{c}",
-   "tl": "True enough. / Shall I hear it, then?"
+   "en": "【Tokisuza】{r}True enough.{r}So, let's hear it.{w}{c}",
+   "tl": "True enough. / So, let's hear it."
   },
   {
    "id": "SC_S/61/2/8",
@@ -84,8 +84,8 @@
   {
    "id": "SC_S/61/2/11",
    "jp": "【町人風の男】{r}その積み荷を{l}万事滞{(}ばんじとどこお{)}りなく、{r}{l}先方{(}せんぽう{)}へ受け渡す事が、今回の任務だ。{w}{c}",
-   "en": "【Man Dressed as a Townsman】{r}Your mission is to see its cargo{r}delivered to the other party{w}{c}【Man Dressed as a Townsman】{r}without fail.{w}{c}",
-   "tl": "Your mission is to see its cargo / delivered to the other party without fail."
+   "en": "【Man Dressed as a Townsman】{r}Your mission: get its cargo to the{r}other party without fail.{w}{c}",
+   "tl": "Your mission: get its cargo to the / other party without fail."
   },
   {
    "id": "SC_S/61/2/12",
@@ -410,8 +410,8 @@
   {
    "id": "SC_S/61/13/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}私はちょっとそう思っただけ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}It's just something I thought,{r}that's all.{w}{c}",
-   "tl": "It's just something I thought, that's all."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}I was only thinking it,{r}that's all.{w}{c}",
+   "tl": "I was only thinking it, / that's all."
   },
   {
    "id": "SC_S/61/13/2",
@@ -485,14 +485,14 @@
   {
    "id": "SC_S/61/16/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}それより、幕府の派遣した{r}護衛ってのは、まだ来てねェのかよ？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}More important, the escort the{r}shogunate sent—ain't he here yet?{w}{c}",
-   "tl": "More important, the escort the / shogunate sent—ain't he here yet?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}More importantly, the escort the{r}shogunate sent—ain't he here yet?{w}{c}",
+   "tl": "More importantly, the escort the / shogunate sent—ain't he here yet?"
   },
   {
    "id": "SC_S/61/16/3",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}俺たちには、こんな{l}刻限{(}こくげん{)}通りに{r}来させといて、いい身分だぜ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Makin' us show up right on time{r}while he takes it easy. Must be{w}{c}【Kyogo】{r}nice.{w}{c}",
-   "tl": "Makin' us show up right on time / while he takes it easy. Must be nice."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Makin' us show up on time while{r}he takes it easy. Must be nice.{w}{c}",
+   "tl": "Makin' us show up on time while / he takes it easy. Must be nice."
   },
   {
    "id": "SC_S/61/16/4",
@@ -1044,8 +1044,8 @@
   {
    "id": "SC_S/61/33/1",
    "jp": "【風々斎】{r}風の向くまま～{r}船の走るまま～ってな。{w}{c}",
-   "en": "【Fufusai】{r}wherever the wind may blow~,{r}wherever the ship may go~, as they{w}{c}【Fufusai】{r}say.{w}{c}",
-   "tl": "wherever the wind may blow~, / wherever the ship may go~, as they say."
+   "en": "【Fufusai】{r}wherever the wind may blow~,{r}wherever the ship may go~.{w}{c}",
+   "tl": "wherever the wind may blow~, / wherever the ship may go~."
   },
   {
    "id": "SC_S/61/33/2",
@@ -1208,8 +1208,8 @@
   {
    "id": "SC_S/61/38/1",
    "jp": "【小鈴】{r}しょーがないじゃないか。{r}退屈なものは、退屈なんだから。{w}{c}",
-   "en": "【Kosuzu】{r}It can't be helped!{r}Boring is boring.{w}{c}",
-   "tl": "It can't be helped! / Boring is boring."
+   "en": "【Kosuzu】{r}Well, what do you expect?!{r}Boring is boring.{w}{c}",
+   "tl": "Well, what do you expect?! / Boring is boring."
   },
   {
    "id": "SC_S/61/38/2",
@@ -1225,8 +1225,8 @@
   {
    "id": "SC_S/61/39/1",
    "jp": "【小鈴】{r}しょーがないじゃないか。{r}退屈なものは、退屈なんだから。{w}{c}",
-   "en": "【Kosuzu】{r}It can't be helped!{r}Boring is boring.{w}{c}",
-   "tl": "It can't be helped! / Boring is boring."
+   "en": "【Kosuzu】{r}Well, what do you expect?!{r}Boring is boring.{w}{c}",
+   "tl": "Well, what do you expect?! / Boring is boring."
   },
   {
    "id": "SC_S/61/39/2",
@@ -1323,8 +1323,8 @@
   {
    "id": "SC_S/61/43/6",
    "jp": "【小鈴】{r}時諏佐先生も教えてくれなかったし、{r}あの風々斎さんも知らないし。{w}{c}",
-   "en": "【Kosuzu】{r}Tokisuza-sensei wouldn't tell us,{r}and that Fufusai-san doesn't know{w}{c}【Kosuzu】{r}either.{w}{c}",
-   "tl": "Tokisuza-sensei wouldn't tell us, / and that Fufusai-san doesn't know either."
+   "en": "【Kosuzu】{r}Tokisuza-sensei wouldn't say, and{r}Fufusai-san doesn't know either.{w}{c}",
+   "tl": "Tokisuza-sensei wouldn't say, and / Fufusai-san doesn't know either."
   },
   {
    "id": "SC_S/61/43/7",
@@ -1659,8 +1659,8 @@
   {
    "id": "SC_S/61/55/9",
    "jp": "【京梧】{r}その高みに上ってみてェ。{r}そこから、天下を見てみてェ。{w}{c}",
-   "en": "【Kyogo】{r}I wanna climb to that height.{r}I wanna look out over the world{w}{c}【Kyogo】{r}from there.{w}{c}",
-   "tl": "I wanna climb to that height. / I wanna look out over the world from there."
+   "en": "【Kyogo】{r}I wanna climb to that height and{r}look out over the world from there.{w}{c}",
+   "tl": "I wanna climb to that height and / look out over the world from there."
   },
   {
    "id": "SC_S/61/55/10",
@@ -1695,8 +1695,8 @@
   {
    "id": "SC_S/61/55/15",
    "jp": "【京梧】{r}その時こそ、俺が向かう剣の道の{r}果てに辿り着けそうな気がするんだ。{w}{c}",
-   "en": "【Kyogo】{r}I feel like that's when I'll finally{r}reach{w}{c}【Kyogo】{r}the end of the sword's path I'm{r}walkin'.{w}{c}",
-   "tl": "I feel like that's when I'll finally reach / the end of the sword's path I'm walkin'."
+   "en": "【Kyogo】{r}Feels like that's when I'll reach{r}the end of my path of the sword.{w}{c}",
+   "tl": "Feels like that's when I'll reach / the end of my path of the sword."
   },
   {
    "id": "SC_S/61/55/16",
@@ -1897,8 +1897,8 @@
   {
    "id": "SC_S/61/69/1",
    "jp": "【風々斎】{r}お前さんも{r}海が好き―――かい。{w}{c}",
-   "en": "【Fufusai】{r}So you like{r}the sea too—do you.{w}{c}",
-   "tl": "So you like / the sea too—do you."
+   "en": "【Fufusai】{r}So you like{r}the sea too—huh?{w}{c}",
+   "tl": "So you like / the sea too—huh?"
   },
   {
    "id": "SC_S/61/69/2",
@@ -2029,8 +2029,8 @@
   {
    "id": "SC_S/61/75/5",
    "jp": "【風々斎】{r}―――こんな時代だ。{w}{c}",
-   "en": "【Fufusai】{r}—It's times like these.{w}{c}",
-   "tl": "—It's times like these."
+   "en": "【Fufusai】{r}—These are the times we live in.{w}{c}",
+   "tl": "—These are the times we live in."
   },
   {
    "id": "SC_S/61/75/6",
@@ -2047,8 +2047,8 @@
   {
    "id": "SC_S/61/75/8",
    "jp": "【風々斎】{r}夢も希望も・・・全ては、{r}海の藻屑と消えていくだけ。{w}{c}",
-   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks away to the bottom of the{w}{c}【Fufusai】{r}sea.{w}{c}",
-   "tl": "Dreams and hopes... all of it just / sinks away to the bottom of the sea."
+   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks to the bottom of the sea.{w}{c}",
+   "tl": "Dreams and hopes... all of it just / sinks to the bottom of the sea."
   },
   {
    "id": "SC_S/61/75/9",
@@ -2211,14 +2211,14 @@
   {
    "id": "SC_S/61/85/0",
    "jp": "【風々斎】{r}まあ、お前さんが、どれだけ{r}俗物だろうと、俺は責めやしねえよ。{w}{c}",
-   "en": "【Fufusai】{r}Well, however worldly{r}you might be, I won't blame you.{w}{c}",
-   "tl": "Well, however worldly / you might be, I won't blame you."
+   "en": "【Fufusai】{r}Well, however common a sort{r}you might be, I won't blame you.{w}{c}",
+   "tl": "Well, however common a sort / you might be, I won't blame you."
   },
   {
    "id": "SC_S/61/85/1",
    "jp": "【風々斎】{r}そういう人間を創り上げちまった{r}この時代にも責任があんだからな。{w}{c}",
-   "en": "【Fufusai】{r}These times that made people{r}like that are to blame too.{w}{c}",
-   "tl": "These times that made people / like that are to blame too."
+   "en": "【Fufusai】{r}These times share the blame{r}for making people like that.{w}{c}",
+   "tl": "These times share the blame / for making people like that."
   },
   {
    "id": "SC_S/61/85/2",
@@ -2229,8 +2229,8 @@
   {
    "id": "SC_S/61/85/3",
    "jp": "【京梧】{r}あんたこそ、一介の幕臣が、そんな事{r}ばかりいってると、首が飛ぶぜ？{w}{c}",
-   "en": "【Kyogo】{r}A plain shogunate retainer talkin'{r}like{w}{c}【Kyogo】{r}that all the time'll lose his head,{r}y'know?{w}{c}",
-   "tl": "A plain shogunate retainer talkin' like / that all the time'll lose his head, y'know?"
+   "en": "【Kyogo】{r}Look who's talkin'! A mere retainer{r}sayin' that stuff'll lose his head.{w}{c}",
+   "tl": "Look who's talkin'! A mere retainer / sayin' that stuff'll lose his head."
   },
   {
    "id": "SC_S/61/85/4",
@@ -2253,8 +2253,8 @@
   {
    "id": "SC_S/61/85/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it a crackpot old man talkin'{r}to himself and forget all about it.{w}{c}",
+   "tl": "Call it a crackpot old man talkin' / to himself and forget all about it."
   },
   {
    "id": "SC_S/61/85/8",
@@ -2264,14 +2264,14 @@
   {
    "id": "SC_S/61/86/0",
    "jp": "【風々斎】{r}今、世の中を覆ってんのは、{r}下らねえ事件ばかりさ。{w}{c}",
-   "en": "【Fufusai】{r}What covers the world these days{r}is nothing but worthless trouble.{w}{c}",
-   "tl": "What covers the world these days / is nothing but worthless trouble."
+   "en": "【Fufusai】{r}These days the world's buried{r}in nothin' but petty troubles.{w}{c}",
+   "tl": "These days the world's buried / in nothin' but petty troubles."
   },
   {
    "id": "SC_S/61/86/1",
    "jp": "【風々斎】{r}そいつを取り仕切ろうって{l}幕府{(}おかみ{)}が{r}腐ってんだから、どうしようもねえ。{w}{c}",
-   "en": "【Fufusai】{r}And the shogunate that's meant to{r}manage{w}{c}【Fufusai】{r}it is rotten, so there's no helping{r}it.{w}{c}",
-   "tl": "And the shogunate that's meant to manage / it is rotten, so there's no helping it."
+   "en": "【Fufusai】{r}And the shogunate meant to run it{r}is rotten—there's no helpin' it.{w}{c}",
+   "tl": "And the shogunate meant to run it / is rotten—there's no helpin' it."
   },
   {
    "id": "SC_S/61/86/2",
@@ -2288,8 +2288,8 @@
   {
    "id": "SC_S/61/86/4",
    "jp": "【風々斎】{r}その地位相応に利口ときてる。{r}この{l}日本{(}く　に{)}とは正反対っていう訳さ。{w}{c}",
-   "en": "【Fufusai】{r}is as wise as his station demands.{r}The very opposite of this Japan.{w}{c}",
-   "tl": "is as wise as his station demands. / The very opposite of this Japan."
+   "en": "【Fufusai】{r}is as wise as his station demands.{r}The exact opposite of our country.{w}{c}",
+   "tl": "is as wise as his station demands. / The exact opposite of our country."
   },
   {
    "id": "SC_S/61/86/5",
@@ -2336,8 +2336,8 @@
   {
    "id": "SC_S/61/86/12",
    "jp": "【風々斎】{r}まあ、幕府だけじゃねえ。{r}薩摩だの長州だのも似た様なもんさ。{w}{c}",
-   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are much the{w}{c}【Fufusai】{r}same.{w}{c}",
-   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are much the same."
+   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are no better.{w}{c}",
+   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are no better."
   },
   {
    "id": "SC_S/61/86/13",
@@ -2354,8 +2354,8 @@
   {
    "id": "SC_S/61/86/15",
    "jp": "【風々斎】{r}大義名分や体面ばかりを重んじて、{r}全然、先の事を考えようとしねえ。{w}{c}",
-   "en": "【Fufusai】{r}They prize nothing but causes and{r}face,{w}{c}【Fufusai】{r}and won't think ahead one bit.{w}{c}",
-   "tl": "They prize nothing but causes and face, / and won't think ahead one bit."
+   "en": "【Fufusai】{r}They prize nothin' but causes and{r}face, and won't look ahead one bit.{w}{c}",
+   "tl": "They prize nothin' but causes and / face, and won't look ahead one bit."
   },
   {
    "id": "SC_S/61/86/16",
@@ -2390,8 +2390,8 @@
   {
    "id": "SC_S/61/86/21",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it a crackpot old man talkin'{r}to himself and forget all about it.{w}{c}",
+   "tl": "Call it a crackpot old man talkin' / to himself and forget all about it."
   },
   {
    "id": "SC_S/61/86/22",
@@ -2479,8 +2479,8 @@
   {
    "id": "SC_S/61/87/13",
    "jp": "【風々斎】{r}何でも、そいつはな―――、{w}{c}",
-   "en": "【Fufusai】{r}Word is, the thing is—{w}{c}",
-   "tl": "Word is, the thing is—"
+   "en": "【Fufusai】{r}From what I hear, it's—{w}{c}",
+   "tl": "From what I hear, it's—"
   },
   {
    "id": "SC_S/61/87/14",
@@ -2509,8 +2509,8 @@
   {
    "id": "SC_S/61/87/18",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【風々斎】{r}夜な夜な、江戸城の地下にいろんな薬や{r}からくりが運び込まれているって話さ。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, night after night, all{r}sorts of drugs{w}{c}【Fufusai】{r}and contraptions go under Edo{r}Castle.{w}{c}",
-   "tl": "Word is, night after night, all sorts of drugs / and contraptions go under Edo Castle."
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, drugs and contraptions get{r}hauled beneath Edo Castle nightly.{w}{c}",
+   "tl": "Word is, drugs and contraptions get / hauled beneath Edo Castle nightly."
   },
   {
    "id": "SC_S/61/87/19",
@@ -2778,8 +2778,8 @@
   {
    "id": "SC_S/61/89/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【美里】{r}―――そ、そう？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}—I-Is that so?{w}{c}",
-   "tl": "—I-Is that so?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}—O-Oh, really?{w}{c}",
+   "tl": "—O-Oh, really?"
   },
   {
    "id": "SC_S/61/89/1",
@@ -3009,8 +3009,8 @@
   {
    "id": "SC_S/61/98/5",
    "jp": "【美里】{r}海は、広くて大きくて、{r}狂おしい程に強い光を放っている。{w}{c}",
-   "en": "【Misato】{r}The sea is so wide and vast,{r}it gives off a maddeningly strong{w}{c}【Misato】{r}light.{w}{c}",
-   "tl": "The sea is so wide and vast, / it gives off a maddeningly strong light."
+   "en": "【Misato】{r}The sea is so wide and vast,{r}it shines with a maddening light.{w}{c}",
+   "tl": "The sea is so wide and vast, / it shines with a maddening light."
   },
   {
    "id": "SC_S/61/98/6",
@@ -3033,20 +3033,20 @@
   {
    "id": "SC_S/61/98/9",
    "jp": "【美里】{r}今までは、{r}自分の《力》の事も{w}{c}",
-   "en": "【Misato】{r}Until now,{r}about my own power,{w}{c}",
-   "tl": "Until now, / about my own power,"
+   "en": "【Misato】{r}Until now,{r}my own power,{w}{c}",
+   "tl": "Until now, / my own power,"
   },
   {
    "id": "SC_S/61/98/10",
    "jp": "【美里】{r}自分が何のために、{r}この世に生を受けたのかも{w}{c}",
-   "en": "【Misato】{r}or about why{r}I was born into this world,{w}{c}",
-   "tl": "or about why / I was born into this world,"
+   "en": "【Misato】{r}or why I was{r}born into this world—{w}{c}",
+   "tl": "or why I was / born into this world—"
   },
   {
    "id": "SC_S/61/98/11",
    "jp": "【美里】{r}そんなに考えた事は{r}なかった・・・。{w}{c}",
-   "en": "【Misato】{r}I had never{r}thought very much...{w}{c}",
-   "tl": "I had never / thought very much..."
+   "en": "【Misato】{r}I'd never given{r}them much thought...{w}{c}",
+   "tl": "I'd never given / them much thought..."
   },
   {
    "id": "SC_S/61/98/12",
@@ -3086,14 +3086,14 @@
   {
    "id": "SC_S/61/99/2",
    "jp": "【美里】{r}あの、良かったらこれ・・・。{w}{c}",
-   "en": "【Misato】{r}Um, if you'd like, this is...{w}{c}",
-   "tl": "Um, if you'd like, this is..."
+   "en": "【Misato】{r}Um, this is for you,{r}if you'd like...{w}{c}",
+   "tl": "Um, this is for you, / if you'd like..."
   },
   {
    "id": "SC_S/61/99/3",
    "jp": "{ig27n16}【美里】{r}後で・・・食べてね。{w}{c}",
-   "en": "{ig27n16}【Misato】{r}Please... eat it later.{w}{c}",
-   "tl": "Please... eat it later."
+   "en": "{ig27n16}【Misato】{r}Have it... later, okay?{w}{c}",
+   "tl": "Have it... later, okay?"
   },
   {
    "id": "SC_S/61/99/4",
@@ -3103,8 +3103,8 @@
   {
    "id": "SC_S/61/100/0",
    "jp": "【美里】{r}これからも、よろしくね。{w}{c}",
-   "en": "【Misato】{r}I'm counting on you from here on,{r}too.{w}{c}",
-   "tl": "I'm counting on you from here on, too."
+   "en": "【Misato】{r}Let's keep looking out{r}for each other, okay?{w}{c}",
+   "tl": "Let's keep looking out / for each other, okay?"
   },
   {
    "id": "SC_S/61/100/1",
@@ -3114,8 +3114,8 @@
   {
    "id": "SC_S/61/101/0",
    "jp": "【美里】{r}これからも、よろしくね。{w}{c}",
-   "en": "【Misato】{r}I'm counting on you from here on,{r}too.{w}{c}",
-   "tl": "I'm counting on you from here on, too."
+   "en": "【Misato】{r}Let's keep looking out{r}for each other, okay?{w}{c}",
+   "tl": "Let's keep looking out / for each other, okay?"
   },
   {
    "id": "SC_S/61/101/1",
@@ -3125,20 +3125,20 @@
   {
    "id": "SC_S/61/102/0",
    "jp": "【美里】{r}うふふ。{r}これからも、よろしくね。{w}{c}",
-   "en": "【Misato】{r}Hee hee. I'm counting on you from{r}here on, too.{w}{c}",
-   "tl": "Hee hee. / I'm counting on you from here on, too."
+   "en": "【Misato】{r}Hee hee. Let's keep looking{r}out for each other, okay?{w}{c}",
+   "tl": "Hee hee. Let's keep looking / out for each other, okay?"
   },
   {
    "id": "SC_S/61/102/1",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【美里】{r}そうだ、良かったらこれ・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}Oh, right, if you'd like, this{r}is...{w}{c}",
-   "tl": "Oh, right, if you'd like, this is..."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00204}【Misato】{r}Oh, right, this is for you,{r}if you'd like...{w}{c}",
+   "tl": "Oh, right, this is for you, / if you'd like..."
   },
   {
    "id": "SC_S/61/102/2",
    "jp": "{ig27n16}【美里】{r}後で・・・食べてね。{w}{c}",
-   "en": "{ig27n16}【Misato】{r}Please... eat it later.{w}{c}",
-   "tl": "Please... eat it later."
+   "en": "{ig27n16}【Misato】{r}Have it... later, okay?{w}{c}",
+   "tl": "Have it... later, okay?"
   },
   {
    "id": "SC_S/61/102/3",
@@ -3263,8 +3263,8 @@
   {
    "id": "SC_S/61/108/10",
    "jp": "【風々斎】{r}―――こんな時代だ。{w}{c}",
-   "en": "【Fufusai】{r}—It's times like these.{w}{c}",
-   "tl": "—It's times like these."
+   "en": "【Fufusai】{r}—These are the times we live in.{w}{c}",
+   "tl": "—These are the times we live in."
   },
   {
    "id": "SC_S/61/108/11",
@@ -3281,8 +3281,8 @@
   {
    "id": "SC_S/61/108/13",
    "jp": "【風々斎】{r}夢も希望も・・・全ては、{r}海の藻屑と消えていくだけ。{w}{c}",
-   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks away to the bottom of the{w}{c}【Fufusai】{r}sea.{w}{c}",
-   "tl": "Dreams and hopes... all of it just / sinks away to the bottom of the sea."
+   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks to the bottom of the sea.{w}{c}",
+   "tl": "Dreams and hopes... all of it just / sinks to the bottom of the sea."
   },
   {
    "id": "SC_S/61/108/14",
@@ -3445,14 +3445,14 @@
   {
    "id": "SC_S/61/118/0",
    "jp": "【風々斎】{r}まあ、お前さんが、どれだけ{r}俗物だろうと、俺は責めやしねえよ。{w}{c}",
-   "en": "【Fufusai】{r}Well, however worldly{r}you might be, I won't blame you.{w}{c}",
-   "tl": "Well, however worldly / you might be, I won't blame you."
+   "en": "【Fufusai】{r}Well, however common a sort{r}you might be, I won't blame you.{w}{c}",
+   "tl": "Well, however common a sort / you might be, I won't blame you."
   },
   {
    "id": "SC_S/61/118/1",
    "jp": "【風々斎】{r}そういう人間を創り上げちまった{r}この時代にも責任があんだからな。{w}{c}",
-   "en": "【Fufusai】{r}These times that made people{r}like that are to blame too.{w}{c}",
-   "tl": "These times that made people / like that are to blame too."
+   "en": "【Fufusai】{r}These times share the blame{r}for making people like that.{w}{c}",
+   "tl": "These times share the blame / for making people like that."
   },
   {
    "id": "SC_S/61/118/2",
@@ -3487,8 +3487,8 @@
   {
    "id": "SC_S/61/118/7",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it a crackpot old man talkin'{r}to himself and forget all about it.{w}{c}",
+   "tl": "Call it a crackpot old man talkin' / to himself and forget all about it."
   },
   {
    "id": "SC_S/61/118/8",
@@ -3498,14 +3498,14 @@
   {
    "id": "SC_S/61/119/0",
    "jp": "【風々斎】{r}今、世の中を覆ってんのは、{r}下らねえ事件ばかりさ。{w}{c}",
-   "en": "【Fufusai】{r}What covers the world these days{r}is nothing but worthless trouble.{w}{c}",
-   "tl": "What covers the world these days / is nothing but worthless trouble."
+   "en": "【Fufusai】{r}These days the world's buried{r}in nothin' but petty troubles.{w}{c}",
+   "tl": "These days the world's buried / in nothin' but petty troubles."
   },
   {
    "id": "SC_S/61/119/1",
    "jp": "【風々斎】{r}そいつを取り仕切ろうって{l}幕府{(}おかみ{)}が{r}腐ってんだから、どうしようもねえ。{w}{c}",
-   "en": "【Fufusai】{r}And the shogunate that's meant to{r}manage{w}{c}【Fufusai】{r}it is rotten, so there's no helping{r}it.{w}{c}",
-   "tl": "And the shogunate that's meant to manage / it is rotten, so there's no helping it."
+   "en": "【Fufusai】{r}And the shogunate meant to run it{r}is rotten—there's no helpin' it.{w}{c}",
+   "tl": "And the shogunate meant to run it / is rotten—there's no helpin' it."
   },
   {
    "id": "SC_S/61/119/2",
@@ -3522,14 +3522,14 @@
   {
    "id": "SC_S/61/119/4",
    "jp": "【風々斎】{r}その地位相応に利口ときてる。{r}この{l}日本{(}く　に{)}とは正反対っていう訳さ。{w}{c}",
-   "en": "【Fufusai】{r}is as wise as his station demands.{r}The very opposite of this Japan.{w}{c}",
-   "tl": "is as wise as his station demands. / The very opposite of this Japan."
+   "en": "【Fufusai】{r}is as wise as his station demands.{r}The exact opposite of our country.{w}{c}",
+   "tl": "is as wise as his station demands. / The exact opposite of our country."
   },
   {
    "id": "SC_S/61/119/5",
    "jp": "【美里】{r}米国といえば、海の向こうにある{r}自由の国ですね。{w}{c}",
-   "en": "【Misato】{r}Speaking of America, that's the land{r}of freedom across the sea, isn't{w}{c}【Misato】{r}it?{w}{c}",
-   "tl": "Speaking of America, that's the land / of freedom across the sea, isn't it?"
+   "en": "【Misato】{r}America—that's the land of freedom{r}across the sea, isn't it?{w}{c}",
+   "tl": "America—that's the land of freedom / across the sea, isn't it?"
   },
   {
    "id": "SC_S/61/119/6",
@@ -3570,8 +3570,8 @@
   {
    "id": "SC_S/61/119/12",
    "jp": "【風々斎】{r}まあ、幕府だけじゃねえ。{r}薩摩だの長州だのも似た様なもんさ。{w}{c}",
-   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are much the{w}{c}【Fufusai】{r}same.{w}{c}",
-   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are much the same."
+   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are no better.{w}{c}",
+   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are no better."
   },
   {
    "id": "SC_S/61/119/13",
@@ -3588,8 +3588,8 @@
   {
    "id": "SC_S/61/119/15",
    "jp": "【風々斎】{r}大義名分や体面ばかりを重んじて、{r}全然、先の事を考えようとしねえ。{w}{c}",
-   "en": "【Fufusai】{r}They prize nothing but causes and{r}face,{w}{c}【Fufusai】{r}and won't think ahead one bit.{w}{c}",
-   "tl": "They prize nothing but causes and face, / and won't think ahead one bit."
+   "en": "【Fufusai】{r}They prize nothin' but causes and{r}face, and won't look ahead one bit.{w}{c}",
+   "tl": "They prize nothin' but causes and / face, and won't look ahead one bit."
   },
   {
    "id": "SC_S/61/119/16",
@@ -3624,8 +3624,8 @@
   {
    "id": "SC_S/61/119/21",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it a crackpot old man talkin'{r}to himself and forget all about it.{w}{c}",
+   "tl": "Call it a crackpot old man talkin' / to himself and forget all about it."
   },
   {
    "id": "SC_S/61/119/22",
@@ -3713,8 +3713,8 @@
   {
    "id": "SC_S/61/120/13",
    "jp": "【風々斎】{r}何でも、そいつはな―――、{w}{c}",
-   "en": "【Fufusai】{r}Word is, the thing is—{w}{c}",
-   "tl": "Word is, the thing is—"
+   "en": "【Fufusai】{r}From what I hear, it's—{w}{c}",
+   "tl": "From what I hear, it's—"
   },
   {
    "id": "SC_S/61/120/14",
@@ -3743,8 +3743,8 @@
   {
    "id": "SC_S/61/120/18",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【風々斎】{r}夜な夜な、江戸城の地下にいろんな薬や{r}からくりが運び込まれているって話さ。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, night after night, all{r}sorts of drugs{w}{c}【Fufusai】{r}and contraptions go under Edo{r}Castle.{w}{c}",
-   "tl": "Word is, night after night, all sorts of drugs / and contraptions go under Edo Castle."
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, drugs and contraptions get{r}hauled beneath Edo Castle nightly.{w}{c}",
+   "tl": "Word is, drugs and contraptions get / hauled beneath Edo Castle nightly."
   },
   {
    "id": "SC_S/61/120/19",
@@ -3912,8 +3912,8 @@
   {
    "id": "SC_S/61/120/46",
    "jp": "【美里】{r}えッ、えェ。{w}{c}",
-   "en": "【Misato】{r}Oh, w-well, yes.{w}{c}",
-   "tl": "Oh, w-well, yes."
+   "en": "【Misato】{r}Y-Yes.{w}{c}",
+   "tl": "Y-Yes."
   },
   {
    "id": "SC_S/61/120/47",
@@ -3965,8 +3965,8 @@
   {
    "id": "SC_S/61/121/4",
    "jp": "【雄慶】{r}小鈴殿、ひとりでは危ないぞ。{w}{c}",
-   "en": "【Yukei】{r}Kosuzu-dono, it is dangerous alone.{w}{c}",
-   "tl": "Kosuzu-dono, it is dangerous alone."
+   "en": "【Yukei】{r}Kosuzu-dono, it is dangerous{r}to go alone.{w}{c}",
+   "tl": "Kosuzu-dono, it is dangerous / to go alone."
   },
   {
    "id": "SC_S/61/121/5",
@@ -4007,8 +4007,8 @@
   {
    "id": "SC_S/61/121/11",
    "jp": "{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}まァ、こんな洋上で、そうそう{r}鬼道衆の襲撃はないと思うがな。{w}{c}",
-   "en": "{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Well, out on the open sea, I doubt{r}the Kido Clan would attack so{w}{c}【Yukei】{r}easily.{w}{c}",
-   "tl": "Well, out on the open sea, I doubt / the Kido Clan would attack so easily."
+   "en": "{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Well, out on the open sea, I doubt{r}the Kido Clan will attack us here.{w}{c}",
+   "tl": "Well, out on the open sea, I doubt / the Kido Clan will attack us here."
   },
   {
    "id": "SC_S/61/121/12",
@@ -4036,8 +4036,8 @@
   {
    "id": "SC_S/61/122/2",
    "jp": "【雄慶】{r}海―――か。{w}{c}",
-   "en": "【Yukei】{r}The sea—huh.{w}{c}",
-   "tl": "The sea—huh."
+   "en": "【Yukei】{r}The sea—is it.{w}{c}",
+   "tl": "The sea—is it."
   },
   {
    "id": "SC_S/61/122/3",
@@ -4059,8 +4059,8 @@
   {
    "id": "SC_S/61/123/2",
    "jp": "【雄慶】{r}海―――か。{w}{c}",
-   "en": "【Yukei】{r}The sea—huh.{w}{c}",
-   "tl": "The sea—huh."
+   "en": "【Yukei】{r}The sea—is it.{w}{c}",
+   "tl": "The sea—is it."
   },
   {
    "id": "SC_S/61/123/3",
@@ -4082,8 +4082,8 @@
   {
    "id": "SC_S/61/124/2",
    "jp": "【雄慶】{r}海―――か。{w}{c}",
-   "en": "【Yukei】{r}The sea—huh.{w}{c}",
-   "tl": "The sea—huh."
+   "en": "【Yukei】{r}The sea—is it.{w}{c}",
+   "tl": "The sea—is it."
   },
   {
    "id": "SC_S/61/124/3",
@@ -4201,14 +4201,14 @@
   {
    "id": "SC_S/61/131/1",
    "jp": "【雄慶】{r}修行の為に、いろいろな場所を歩いて{r}いるが、海というのも良いものだな。{w}{c}",
-   "en": "【Yukei】{r}I have walked many places for my{r}training, but the sea is a fine{w}{c}【Yukei】{r}thing too.{w}{c}",
-   "tl": "I have walked many places for my / training, but the sea is a fine thing too."
+   "en": "【Yukei】{r}I have trained in many places,{r}but the sea is a fine thing too.{w}{c}",
+   "tl": "I have trained in many places, / but the sea is a fine thing too."
   },
   {
    "id": "SC_S/61/131/2",
    "jp": "【雄慶】{r}僧侶のいる処といえば、山の上と{r}相場が決まっている。{w}{c}",
-   "en": "【Yukei】{r}Where there are monks, there are{r}mountaintops. That is the rule.{w}{c}",
-   "tl": "Where there are monks, there are / mountaintops. That is the rule."
+   "en": "【Yukei】{r}A monk's place, as everyone{r}knows, is atop a mountain.{w}{c}",
+   "tl": "A monk's place, as everyone / knows, is atop a mountain."
   },
   {
    "id": "SC_S/61/131/3",
@@ -4243,14 +4243,14 @@
   {
    "id": "SC_S/61/131/8",
    "jp": "【雄慶】{r}{pr03}と会わなければ、{r}こういう事もなかったのだろうな。{w}{c}",
-   "en": "【Yukei】{r}Had I not met you, {pr03},{r}this would never have happened.{w}{c}",
-   "tl": "Had I not met you, {pr03}, / this would never have happened."
+   "en": "【Yukei】{r}Had I not met you, {pr03},{r}I would never have known it.{w}{c}",
+   "tl": "Had I not met you, {pr03}, / I would never have known it."
   },
   {
    "id": "SC_S/61/131/9",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}礼をいわせて貰うよ。{r}ありがとう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Allow me to thank you.{r}Thank you.{w}{c}",
-   "tl": "Allow me to thank you. / Thank you."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Let me say it properly.{r}Thank you.{w}{c}",
+   "tl": "Let me say it properly. / Thank you."
   },
   {
    "id": "SC_S/61/131/10",
@@ -4271,8 +4271,8 @@
   {
    "id": "SC_S/61/133/0",
    "jp": "【雄慶】{r}うむ―――。{r}これからもよろしくな。{w}{c}",
-   "en": "【Yukei】{r}Mm—{r}I am counting on you from here on.{w}{c}",
-   "tl": "Mm— / I am counting on you from here on."
+   "en": "【Yukei】{r}Mm—{r}Let us keep at it together.{w}{c}",
+   "tl": "Mm— / Let us keep at it together."
   },
   {
    "id": "SC_S/61/133/1",
@@ -4282,8 +4282,8 @@
   {
    "id": "SC_S/61/134/0",
    "jp": "【雄慶】{r}うむ―――。{r}これからもよろしくな。{w}{c}",
-   "en": "【Yukei】{r}Mm—{r}I am counting on you from here on.{w}{c}",
-   "tl": "Mm— / I am counting on you from here on."
+   "en": "【Yukei】{r}Mm—{r}Let us keep at it together.{w}{c}",
+   "tl": "Mm— / Let us keep at it together."
   },
   {
    "id": "SC_S/61/134/1",
@@ -4293,8 +4293,8 @@
   {
    "id": "SC_S/61/135/0",
    "jp": "【雄慶】{r}うむ―――。{r}これからもよろしくな。{w}{c}",
-   "en": "【Yukei】{r}Mm—{r}I am counting on you from here on.{w}{c}",
-   "tl": "Mm— / I am counting on you from here on."
+   "en": "【Yukei】{r}Mm—{r}Let us keep at it together.{w}{c}",
+   "tl": "Mm— / Let us keep at it together."
   },
   {
    "id": "SC_S/61/135/1",
@@ -4455,8 +4455,8 @@
   {
    "id": "SC_S/61/141/10",
    "jp": "【風々斎】{r}―――こんな時代だ。{w}{c}",
-   "en": "【Fufusai】{r}—It's times like these.{w}{c}",
-   "tl": "—It's times like these."
+   "en": "【Fufusai】{r}—These are the times we live in.{w}{c}",
+   "tl": "—These are the times we live in."
   },
   {
    "id": "SC_S/61/141/11",
@@ -4473,8 +4473,8 @@
   {
    "id": "SC_S/61/141/13",
    "jp": "【風々斎】{r}夢も希望も・・・全ては、{r}海の藻屑と消えていくだけ。{w}{c}",
-   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks away to the bottom of the{w}{c}【Fufusai】{r}sea.{w}{c}",
-   "tl": "Dreams and hopes... all of it just / sinks away to the bottom of the sea."
+   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks to the bottom of the sea.{w}{c}",
+   "tl": "Dreams and hopes... all of it just / sinks to the bottom of the sea."
   },
   {
    "id": "SC_S/61/141/14",
@@ -4637,14 +4637,14 @@
   {
    "id": "SC_S/61/151/0",
    "jp": "【風々斎】{r}まあ、お前さんが、どれだけ{r}俗物だろうと、俺は責めやしねえよ。{w}{c}",
-   "en": "【Fufusai】{r}Well, however worldly{r}you might be, I won't blame you.{w}{c}",
-   "tl": "Well, however worldly / you might be, I won't blame you."
+   "en": "【Fufusai】{r}Well, however common a sort{r}you might be, I won't blame you.{w}{c}",
+   "tl": "Well, however common a sort / you might be, I won't blame you."
   },
   {
    "id": "SC_S/61/151/1",
    "jp": "【風々斎】{r}そういう人間を創り上げちまった{r}この時代にも責任があんだからな。{w}{c}",
-   "en": "【Fufusai】{r}These times that made people{r}like that are to blame too.{w}{c}",
-   "tl": "These times that made people / like that are to blame too."
+   "en": "【Fufusai】{r}These times share the blame{r}for making people like that.{w}{c}",
+   "tl": "These times share the blame / for making people like that."
   },
   {
    "id": "SC_S/61/151/2",
@@ -4673,8 +4673,8 @@
   {
    "id": "SC_S/61/151/6",
    "jp": "【風々斎】{r}おかしな話をしちまったみてえだが、{r}ちょいと、口が滑っちまっただけだ。{w}{c}",
-   "en": "【Fufusai】{r}Seems I told an odd story, but my{r}tongue just slipped a little,{w}{c}【Fufusai】{r}that's all.{w}{c}",
-   "tl": "Seems I told an odd story, but my / tongue just slipped a little, that's all."
+   "en": "【Fufusai】{r}I told an odd tale, but my tongue{r}just slipped a little, that's all.{w}{c}",
+   "tl": "I told an odd tale, but my tongue / just slipped a little, that's all."
   },
   {
    "id": "SC_S/61/151/7",
@@ -4685,8 +4685,8 @@
   {
    "id": "SC_S/61/151/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it an old crackpot talking to{r}himself. Forget you heard it.{w}{c}",
+   "tl": "Call it an old crackpot talking to himself. Forget you heard it."
   },
   {
    "id": "SC_S/61/151/9",
@@ -4696,14 +4696,14 @@
   {
    "id": "SC_S/61/152/0",
    "jp": "【風々斎】{r}今、世の中を覆ってんのは、{r}下らねえ事件ばかりさ。{w}{c}",
-   "en": "【Fufusai】{r}What covers the world these days{r}is nothing but worthless trouble.{w}{c}",
-   "tl": "What covers the world these days / is nothing but worthless trouble."
+   "en": "【Fufusai】{r}These days the world's buried{r}in nothin' but petty troubles.{w}{c}",
+   "tl": "These days the world's buried / in nothin' but petty troubles."
   },
   {
    "id": "SC_S/61/152/1",
    "jp": "【風々斎】{r}そいつを取り仕切ろうって{l}幕府{(}おかみ{)}が{r}腐ってんだから、どうしようもねえ。{w}{c}",
-   "en": "【Fufusai】{r}And the shogunate that's meant to{r}manage{w}{c}【Fufusai】{r}it is rotten, so there's no helping{r}it.{w}{c}",
-   "tl": "And the shogunate that's meant to manage / it is rotten, so there's no helping it."
+   "en": "【Fufusai】{r}And the shogunate meant to run it{r}is rotten—there's no helpin' it.{w}{c}",
+   "tl": "And the shogunate meant to run it / is rotten—there's no helpin' it."
   },
   {
    "id": "SC_S/61/152/2",
@@ -4720,8 +4720,8 @@
   {
    "id": "SC_S/61/152/4",
    "jp": "【風々斎】{r}その地位相応に利口ときてる。{r}この{l}日本{(}く　に{)}とは正反対っていう訳さ。{w}{c}",
-   "en": "【Fufusai】{r}is as wise as his station demands.{r}The very opposite of this Japan.{w}{c}",
-   "tl": "is as wise as his station demands. / The very opposite of this Japan."
+   "en": "【Fufusai】{r}is as wise as his station demands.{r}The exact opposite of our country.{w}{c}",
+   "tl": "is as wise as his station demands. / The exact opposite of our country."
   },
   {
    "id": "SC_S/61/152/5",
@@ -4768,8 +4768,8 @@
   {
    "id": "SC_S/61/152/12",
    "jp": "【風々斎】{r}まあ、幕府だけじゃねえ。{r}薩摩だの長州だのも似た様なもんさ。{w}{c}",
-   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are much the{w}{c}【Fufusai】{r}same.{w}{c}",
-   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are much the same."
+   "en": "【Fufusai】{r}Not just the shogunate. Satsuma and{r}Choshu are much the same.{w}{c}",
+   "tl": "Not just the shogunate. Satsuma and Choshu are much the same."
   },
   {
    "id": "SC_S/61/152/13",
@@ -4786,8 +4786,8 @@
   {
    "id": "SC_S/61/152/15",
    "jp": "【風々斎】{r}大義名分や体面ばかりを重んじて、{r}全然、先の事を考えようとしねえ。{w}{c}",
-   "en": "【Fufusai】{r}They prize nothing but causes and{r}face,{w}{c}【Fufusai】{r}and won't think ahead one bit.{w}{c}",
-   "tl": "They prize nothing but causes and face, / and won't think ahead one bit."
+   "en": "【Fufusai】{r}They prize nothin' but causes and{r}face, and won't look ahead one bit.{w}{c}",
+   "tl": "They prize nothin' but causes and / face, and won't look ahead one bit."
   },
   {
    "id": "SC_S/61/152/16",
@@ -4822,8 +4822,8 @@
   {
    "id": "SC_S/61/152/21",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it an old crackpot talking to{r}himself. Forget you heard it.{w}{c}",
+   "tl": "Call it an old crackpot talking to himself. Forget you heard it."
   },
   {
    "id": "SC_S/61/152/22",
@@ -4911,8 +4911,8 @@
   {
    "id": "SC_S/61/153/13",
    "jp": "【風々斎】{r}何でも、そいつはな―――、{w}{c}",
-   "en": "【Fufusai】{r}Word is, the thing is—{w}{c}",
-   "tl": "Word is, the thing is—"
+   "en": "【Fufusai】{r}From what I hear, it's—{w}{c}",
+   "tl": "From what I hear, it's—"
   },
   {
    "id": "SC_S/61/153/14",
@@ -4941,8 +4941,8 @@
   {
    "id": "SC_S/61/153/18",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【風々斎】{r}夜な夜な、江戸城の地下にいろんな薬や{r}からくりが運び込まれているって話さ。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, night after night, all{r}sorts of drugs{w}{c}【Fufusai】{r}and contraptions go under Edo{r}Castle.{w}{c}",
-   "tl": "Word is, night after night, all sorts of drugs / and contraptions go under Edo Castle."
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, drugs and contraptions get{r}hauled beneath Edo Castle nightly.{w}{c}",
+   "tl": "Word is, drugs and contraptions get / hauled beneath Edo Castle nightly."
   },
   {
    "id": "SC_S/61/153/19",
@@ -5701,8 +5701,8 @@
   {
    "id": "SC_S/61/174/15",
    "jp": "【風々斎】{r}―――こんな時代だ。{w}{c}",
-   "en": "【Fufusai】{r}—It's times like these.{w}{c}",
-   "tl": "—It's times like these."
+   "en": "【Fufusai】{r}—These are the times we live in.{w}{c}",
+   "tl": "—These are the times we live in."
   },
   {
    "id": "SC_S/61/174/16",
@@ -5719,8 +5719,8 @@
   {
    "id": "SC_S/61/174/18",
    "jp": "【風々斎】{r}夢も希望も・・・全ては、{r}海の藻屑と消えていくだけ。{w}{c}",
-   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks away to the bottom of the{w}{c}【Fufusai】{r}sea.{w}{c}",
-   "tl": "Dreams and hopes... all of it just / sinks away to the bottom of the sea."
+   "en": "【Fufusai】{r}Dreams and hopes... all of it just{r}sinks to the bottom of the sea.{w}{c}",
+   "tl": "Dreams and hopes... all of it just sinks to the bottom of the sea."
   },
   {
    "id": "SC_S/61/174/19",
@@ -5883,14 +5883,14 @@
   {
    "id": "SC_S/61/184/0",
    "jp": "【風々斎】{r}まあ、お前さんが、どれだけ{r}俗物だろうと、俺は責めやしねえよ。{w}{c}",
-   "en": "【Fufusai】{r}Well, however worldly{r}you might be, I won't blame you.{w}{c}",
-   "tl": "Well, however worldly / you might be, I won't blame you."
+   "en": "【Fufusai】{r}Well, however common a sort{r}you might be, I won't blame you.{w}{c}",
+   "tl": "Well, however common a sort / you might be, I won't blame you."
   },
   {
    "id": "SC_S/61/184/1",
    "jp": "【風々斎】{r}そういう人間を創り上げちまった{r}この時代にも責任があんだからな。{w}{c}",
-   "en": "【Fufusai】{r}These times that made people{r}like that are to blame too.{w}{c}",
-   "tl": "These times that made people / like that are to blame too."
+   "en": "【Fufusai】{r}These times share the blame{r}for making people like that.{w}{c}",
+   "tl": "These times share the blame / for making people like that."
   },
   {
    "id": "SC_S/61/184/2",
@@ -5931,8 +5931,8 @@
   {
    "id": "SC_S/61/184/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it an old crackpot talking to{r}himself. Forget you heard it.{w}{c}",
+   "tl": "Call it an old crackpot talking to himself. Forget you heard it."
   },
   {
    "id": "SC_S/61/184/9",
@@ -5942,14 +5942,14 @@
   {
    "id": "SC_S/61/185/0",
    "jp": "【風々斎】{r}今、世の中を覆ってんのは、{r}下らねえ事件ばかりさ。{w}{c}",
-   "en": "【Fufusai】{r}What covers the world these days{r}is nothing but worthless trouble.{w}{c}",
-   "tl": "What covers the world these days / is nothing but worthless trouble."
+   "en": "【Fufusai】{r}These days the world's buried{r}in nothin' but petty troubles.{w}{c}",
+   "tl": "These days the world's buried / in nothin' but petty troubles."
   },
   {
    "id": "SC_S/61/185/1",
    "jp": "【風々斎】{r}そいつを取り仕切ろうって{l}幕府{(}おかみ{)}が{r}腐ってんだから、どうしようもねえ。{w}{c}",
-   "en": "【Fufusai】{r}And the shogunate that's meant to{r}manage{w}{c}【Fufusai】{r}it is rotten, so there's no helping{r}it.{w}{c}",
-   "tl": "And the shogunate that's meant to manage / it is rotten, so there's no helping it."
+   "en": "【Fufusai】{r}And the shogunate meant to run it{r}is rotten—there's no helpin' it.{w}{c}",
+   "tl": "And the shogunate meant to run it / is rotten—there's no helpin' it."
   },
   {
    "id": "SC_S/61/185/2",
@@ -5966,8 +5966,8 @@
   {
    "id": "SC_S/61/185/4",
    "jp": "【風々斎】{r}その地位相応に利口ときてる。{r}この{l}日本{(}く　に{)}とは正反対っていう訳さ。{w}{c}",
-   "en": "【Fufusai】{r}is as wise as his station demands.{r}The very opposite of this Japan.{w}{c}",
-   "tl": "is as wise as his station demands. / The very opposite of this Japan."
+   "en": "【Fufusai】{r}is as wise as his station demands.{r}The exact opposite of our country.{w}{c}",
+   "tl": "is as wise as his station demands. / The exact opposite of our country."
   },
   {
    "id": "SC_S/61/185/5",
@@ -6026,8 +6026,8 @@
   {
    "id": "SC_S/61/185/14",
    "jp": "【風々斎】{r}まあ、幕府だけじゃねえ。{r}薩摩だの長州だのも似た様なもんさ。{w}{c}",
-   "en": "【Fufusai】{r}Well, it's not just the shogunate.{r}Satsuma and Choshu are much the{w}{c}【Fufusai】{r}same.{w}{c}",
-   "tl": "Well, it's not just the shogunate. / Satsuma and Choshu are much the same."
+   "en": "【Fufusai】{r}Not just the shogunate. Satsuma and{r}Choshu are much the same.{w}{c}",
+   "tl": "Not just the shogunate. Satsuma and Choshu are much the same."
   },
   {
    "id": "SC_S/61/185/15",
@@ -6044,8 +6044,8 @@
   {
    "id": "SC_S/61/185/17",
    "jp": "【風々斎】{r}大義名分や体面ばかりを重んじて、{r}全然、先の事を考えようとしねえ。{w}{c}",
-   "en": "【Fufusai】{r}They prize nothing but causes and{r}face,{w}{c}【Fufusai】{r}and won't think ahead one bit.{w}{c}",
-   "tl": "They prize nothing but causes and face, / and won't think ahead one bit."
+   "en": "【Fufusai】{r}They prize nothin' but causes and{r}face, and won't look ahead one bit.{w}{c}",
+   "tl": "They prize nothin' but causes and / face, and won't look ahead one bit."
   },
   {
    "id": "SC_S/61/185/18",
@@ -6080,8 +6080,8 @@
   {
    "id": "SC_S/61/185/23",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【風々斎】{r}まあ、イカれたおっさんの独り言だと{r}思って、聞かなかった事にしてくれ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Think of it as a crackpot old man{r}talking to himself, and forget you{w}{c}【Fufusai】{r}heard it.{w}{c}",
-   "tl": "Think of it as a crackpot old man / talking to himself, and forget you heard it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch05600}【Fufusai】{r}Call it an old crackpot talking to{r}himself. Forget you heard it.{w}{c}",
+   "tl": "Call it an old crackpot talking to himself. Forget you heard it."
   },
   {
    "id": "SC_S/61/185/24",
@@ -6169,8 +6169,8 @@
   {
    "id": "SC_S/61/186/13",
    "jp": "【風々斎】{r}何でも、そいつはな―――、{w}{c}",
-   "en": "【Fufusai】{r}Word is, the thing is—{w}{c}",
-   "tl": "Word is, the thing is—"
+   "en": "【Fufusai】{r}From what I hear, it's—{w}{c}",
+   "tl": "From what I hear, it's—"
   },
   {
    "id": "SC_S/61/186/14",
@@ -6199,8 +6199,8 @@
   {
    "id": "SC_S/61/186/18",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【風々斎】{r}夜な夜な、江戸城の地下にいろんな薬や{r}からくりが運び込まれているって話さ。{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, night after night, all{r}sorts of drugs{w}{c}【Fufusai】{r}and contraptions go under Edo{r}Castle.{w}{c}",
-   "tl": "Word is, night after night, all sorts of drugs / and contraptions go under Edo Castle."
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5003}【Fufusai】{r}Word is, drugs and contraptions get{r}hauled beneath Edo Castle nightly.{w}{c}",
+   "tl": "Word is, drugs and contraptions get / hauled beneath Edo Castle nightly."
   },
   {
    "id": "SC_S/61/186/19",
@@ -6510,8 +6510,8 @@
   {
    "id": "SC_S/61/194/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}邪魔だってんだよッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}I said you're in the way!!{w}{c}",
-   "tl": "I said you're in the way!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}I said outta my way, dammit!!{w}{c}",
+   "tl": "I said outta my way, dammit!!"
   },
   {
    "id": "SC_S/61/194/4",

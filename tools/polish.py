@@ -226,6 +226,8 @@ def apply(g, item):
 def tick(ticks):
     ls = POLISH.read_text("utf-8").splitlines()
     for n, why in ticks.items():
+        if ls[n - 1].startswith("- [x] "):  # a re-apply after a failed merge
+            continue
         assert ls[n - 1].startswith("- [ ] "), ls[n - 1]
         ls[n - 1] = "- [x] " + ls[n - 1][6:] + f" ({why})"
     POLISH.write_text("".join(x + "\n" for x in ls), "utf-8", newline="\n")

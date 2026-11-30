@@ -1,0 +1,21 @@
+# jp_left runs the release accepts (tools/release.py): file<TAB>hex offset or *<TAB>note. '*' = whole file.
+# Made from jp_left --orig on work/patch; every run listed was checked to be non-text unless noted.
+DAT/FONT/DYNAMIC.FPK	B	font glyph-code list: ヒビヘホイ
+DAT/MAP/BATTLE.MFP	C591D	binary data (image/table bytes), not text: 浮奄モ求
+DAT/SYSTEM/SIKI_SCR.MFP	84F	glyph-code list: しきがみらしゃ
+DATS/ADV/BGPIC.MFP	*	image/sprite data: SJIS-looking byte runs (graphics text redrawn, tour-checked)
+DATS/ADV/BGSCR.MFP	*	image/sprite data: SJIS-looking byte runs (graphics text redrawn, tour-checked)
+DATS/ADV/CHR.MFP	*	image/sprite data: SJIS-looking byte runs (graphics text redrawn, tour-checked)
+DATS/ADV/NAME.MFP	E3	name-entry kana set (font glyph codes, docs/re/extract.md): はひふへほ
+DATS/ADV/NAME.MFP	EF	name-entry kana set (font glyph codes, docs/re/extract.md): 難しい漢字
+DATS/ADV/NAME.MFP	189	name-entry kana set (font glyph codes, docs/re/extract.md): ばびぶべぼ
+DATS/ADV/NAME.MFP	1A0	name-entry kana set (font glyph codes, docs/re/extract.md): んっゃゅょ
+DATS/ADV/NAME.MFP	1AC	name-entry kana set (font glyph codes, docs/re/extract.md): ぱぴぷぺぽ
+DATS/ADV/NAME.MFP	1B7	name-entry kana set (font glyph codes, docs/re/extract.md): はひふへほ
+DATS/ADV/NAME.MFP	25D	name-entry kana set (font glyph codes, docs/re/extract.md): バビブベボ
+DATS/ADV/NAME.MFP	274	name-entry kana set (font glyph codes, docs/re/extract.md): ンッャュョ
+DATS/ADV/NAME.MFP	280	name-entry kana set (font glyph codes, docs/re/extract.md): パピプペポ
+DATS/ADV/NAME.MFP	28B	name-entry kana set (font glyph codes, docs/re/extract.md): ハヒフヘホ
+DATS/ADV/NAME.MFP	2A3	name-entry kana set (font glyph codes, docs/re/extract.md): ヴヵヶヮ
+DATS/EFFECT/EFCEAT.MFP	*	image/sprite data: SJIS-looking byte runs (graphics text redrawn, tour-checked)
+DATY/SHOP/Y_BG.MFP	*	image/sprite data: SJIS-looking byte runs (graphics text redrawn, tour-checked)

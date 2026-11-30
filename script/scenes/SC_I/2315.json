@@ -7,9 +7,9 @@
   {
    "id": "SC_I/2315/0/0",
    "jp": "{sbr0}{se024}{sbr1}{se007}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}双羅山{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【九角】{r}よう、お前か。{w}{c}",
-   "en": "{sbr0}{se024}{sbr1}{se007}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}Mount Futara{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Hey, it is you.{w}{c}",
+   "en": "{sbr0}{se024}{sbr1}{se007}{sbr2}{se003}{sbr3}{se059}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4369}{fi}Mount Futara{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01700}{xa30255}【Kozunu】{r}Ah, so it is you.{w}{c}",
    "tl_cap": "Mount Futara",
-   "tl": "Hey, it is you."
+   "tl": "Ah, so it is you."
   },
   {
    "id": "SC_I/2315/0/1",
@@ -49,8 +49,8 @@
   {
    "id": "SC_I/2315/1/1",
    "jp": "【九角】{r}敵もさるもの、{r}これがなかなか掛からんのだ。{w}{c}",
-   "en": "【Kozunu】{r}but the foe is a crafty one, and{r}they will not take the bait.{w}{c}",
-   "tl": "but the foe is a crafty one, and they will not take the bait."
+   "en": "【Kozunu】{r}but the foe is crafty, and the rats{r}will not take the bait.{w}{c}",
+   "tl": "but the foe is crafty, and the rats will not take the bait."
   },
   {
    "id": "SC_I/2315/1/2",
@@ -73,8 +73,8 @@
   {
    "id": "SC_I/2315/1/5",
    "jp": "【九角】{r}さて、そうとなれば早速行ってこよう。{r}すまんが、また後でな。{w}{c}",
-   "en": "【Kozunu】{r}Well then, I shall go at once.{r}Forgive me—later.{w}{c}",
-   "tl": "Well then, I shall go at once. Forgive me—later."
+   "en": "【Kozunu】{r}Well then, I shall go at once.{r}Forgive me. Until later.{w}{c}",
+   "tl": "Well then, I shall go at once. / Forgive me. Until later."
   },
   {
    "id": "SC_I/2315/1/6",
@@ -108,8 +108,8 @@
   {
    "id": "SC_I/2315/2/4",
    "jp": "【九角】{r}さて、そうとなれば早速行ってこよう。{r}すまんが、また後でな。{w}{c}",
-   "en": "【Kozunu】{r}Well then, I shall go at once.{r}Forgive me—later.{w}{c}",
-   "tl": "Well then, I shall go at once. Forgive me—later."
+   "en": "【Kozunu】{r}Well then, I shall go at once.{r}Forgive me. Until later.{w}{c}",
+   "tl": "Well then, I shall go at once. / Forgive me. Until later."
   },
   {
    "id": "SC_I/2315/2/5",
@@ -149,8 +149,8 @@
   {
    "id": "SC_I/2315/3/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}そうとなれば早速行ってくるか。{r}すまんが、また後でな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}In that case, I shall go at once.{r}Forgive me—later.{w}{c}",
-   "tl": "In that case, I shall go at once. Forgive me—later."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}In that case, I shall go at once.{r}Forgive me. Until later.{w}{c}",
+   "tl": "In that case, I shall go at once. / Forgive me. Until later."
   },
   {
    "id": "SC_I/2315/3/5",
@@ -165,8 +165,8 @@
   {
    "id": "SC_I/2315/5/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【壬生】{r}お前か・・・。{r}俺は山を見ていたところだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【Mibu】{r}You... I was looking at the{r}mountain.{w}{c}",
-   "tl": "You... I was looking at the mountain."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30372}【Mibu】{r}It is you... I was just looking at{r}the mountain.{w}{c}",
+   "tl": "It is you... I was just looking at the mountain."
   },
   {
    "id": "SC_I/2315/5/1",
@@ -195,8 +195,8 @@
   {
    "id": "SC_I/2315/5/5",
    "jp": "【壬生】{r}山とは・・・、{r}いいものだとは思わないか？{w}{c}",
-   "en": "【Mibu】{r}Mountains... do you not think they{r}are good?{w}{c}",
-   "tl": "Mountains... do you not think they are good?"
+   "en": "【Mibu】{r}Mountains... are they not a fine{r}thing?{w}{c}",
+   "tl": "Mountains... are they not a fine thing?"
   },
   {
    "id": "SC_I/2315/5/6",
@@ -235,8 +235,8 @@
   {
    "id": "SC_I/2315/7/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}お前にはわからないか・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}You do not understand...{w}{c}",
-   "tl": "You do not understand..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}So you do not understand...{w}{c}",
+   "tl": "So you do not understand..."
   },
   {
    "id": "SC_I/2315/7/1",
@@ -247,8 +247,8 @@
   {
    "id": "SC_I/2315/7/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}心に余裕が無くなれば、{r}本当に良いものや大切なものを見失う。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}When the heart has no room left, you{r}lose sight of what is truly good{w}{c}【Mibu】{r}and precious.{w}{c}",
-   "tl": "When the heart has no room left, you lose sight of what is truly good and precious."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}A heart with no room left loses{r}sight of what is good and precious.{w}{c}",
+   "tl": "A heart with no room left loses sight of what is good and precious."
   },
   {
    "id": "SC_I/2315/7/3",
@@ -332,8 +332,8 @@
   {
    "id": "SC_I/2315/12/1",
    "jp": "【泰山】{r}山の友達、いねえのがあ。{w}{c}",
-   "en": "【Taizan】{r}Ya ain't got no mountain friends.{w}{c}",
-   "tl": "Ya ain't got no mountain friends."
+   "en": "【Taizan】{r}Ya ain't got no mountain friends,{r}huh.{w}{c}",
+   "tl": "Ya ain't got no mountain friends, huh."
   },
   {
    "id": "SC_I/2315/12/2",
@@ -350,8 +350,8 @@
   {
    "id": "SC_I/2315/12/4",
    "jp": "【泰山】{r}一緒に寝るど、あっだがぐで、{r}気持ちいいど？{w}{c}",
-   "en": "【Taizan】{r}If ya sleep with him, he's real warm{r}and cozy, see?{w}{c}",
-   "tl": "If ya sleep with him, he's real warm and cozy, see?"
+   "en": "【Taizan】{r}Snuggle up with him at night, he's{r}real warm and cozy, see?{w}{c}",
+   "tl": "Snuggle up with him at night, he's real warm and cozy, see?"
   },
   {
    "id": "SC_I/2315/12/5",

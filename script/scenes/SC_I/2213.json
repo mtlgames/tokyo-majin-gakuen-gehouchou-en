@@ -7,9 +7,9 @@
   {
    "id": "SC_I/2213/0/0",
    "jp": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}見張り櫓{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【九桐】{r}よう。俺は今から{l}櫓{(}やぐら{)}に登って{r}見張りを手伝おうと思うんだが、{w}{c}",
-   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}Watchtower{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Hey. I'm about to climb the{r}watchtower and help keep lookout,{w}{c}【Kudo】{r}but...{w}{c}",
+   "en": "{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4428}{fi}Watchtower{focw30}{mi0}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch01900}{xa30287}【Kudo】{r}Watchtower{r}Hey. I'm about to go up the tower{w}{c}【Kudo】{r}and help keep lookout, but...{w}{c}",
    "tl_cap": "Watchtower",
-   "tl": "Hey. I'm about to climb the watchtower and help keep lookout, but..."
+   "tl": "Watchtower / Hey. I'm about to go up the tower and help keep lookout, but..."
   },
   {
    "id": "SC_I/2213/0/1",
@@ -78,8 +78,8 @@
   {
    "id": "SC_I/2213/2/6",
    "jp": "【九桐】{r}役に立ったのは細目よりも{r}精神集中じゃないのかな。{w}{c}",
-   "en": "【Kudo】{r}I'd say what helped wasn't the{r}squint so much as your{w}{c}【Kudo】{r}concentration.{w}{c}",
-   "tl": "I'd say what helped wasn't the squint so much as your concentration."
+   "en": "【Kudo】{r}I'd say your concentration helped{r}more than the squint.{w}{c}",
+   "tl": "I'd say your concentration helped more than the squint."
   },
   {
    "id": "SC_I/2213/2/7",
@@ -95,8 +95,8 @@
   {
    "id": "SC_I/2213/3/1",
    "jp": "【九桐】{r}試してみるか―――？{w}{c}",
-   "en": "【Kudo】{r}Should I give it a try—?{w}{c}",
-   "tl": "Should I give it a try—?"
+   "en": "【Kudo】{r}Guess I'll give it a try—{w}{c}",
+   "tl": "Guess I'll give it a try—"
   },
   {
    "id": "SC_I/2213/3/2",
@@ -142,8 +142,8 @@
   {
    "id": "SC_I/2213/4/2",
    "jp": "【九桐】{r}お前が今までそいつで{r}危機を察知してたとは、{w}{c}",
-   "en": "【Kudo】{r}If the young lord heard you'd been{r}sensing danger with that all this{w}{c}【Kudo】{r}time,{w}{c}",
-   "tl": "If the young lord heard you'd been sensing danger with that all this time,"
+   "en": "【Kudo】{r}If the young lord knew you'd sensed{r}danger that way all along,{w}{c}",
+   "tl": "If the young lord knew you'd sensed danger that way all along,"
   },
   {
    "id": "SC_I/2213/4/3",

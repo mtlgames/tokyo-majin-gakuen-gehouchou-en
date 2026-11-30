@@ -15,8 +15,8 @@
   {
    "id": "SC_S/12/0/1",
    "jp": "【京梧】{r}これからは、相手を見て{r}{l}喧嘩{(}けんか{)}を売んだな。{w}{c}",
-   "en": "【Kyogo】{r}From now on, take a good look{r}before you pick a fight.{w}{c}",
-   "tl": "From now on, take a good look / before you pick a fight."
+   "en": "【Kyogo】{r}From now on, size up who you're{r}pickin' a fight with.{w}{c}",
+   "tl": "From now on, size up who you're / pickin' a fight with."
   },
   {
    "id": "SC_S/12/0/2",
@@ -51,8 +51,8 @@
   {
    "id": "SC_S/12/0/7",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そういや、お前ら、茶屋でも{r}そんなような事いってたな？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Come to think of it, you lot said{r}somethin' like that at the teahouse{w}{c}【Kyogo】{r}too.{w}{c}",
-   "tl": "Come to think of it, you lot said / somethin' like that at the teahouse too."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Come to think of it, you lot said{r}much the same at the teahouse.{w}{c}",
+   "tl": "Come to think of it, you lot said / much the same at the teahouse."
   },
   {
    "id": "SC_S/12/0/8",
@@ -171,14 +171,14 @@
   {
    "id": "SC_S/12/0/27",
    "jp": "【若い僧侶】{r}西の方では、{l}長州征伐{(}ちょうしゅうせいばつ{)}だの{r}{l}新撰組{(}しんせんぐみ{)}だのと、{w}{c}",
-   "en": "【Young Monk】{r}Out west, I'd been hearing{r}interesting talk{w}{c}【Young Monk】{r}of the Choshu Expedition and the{r}Shinsengumi,{w}{c}",
-   "tl": "Out west, I'd been hearing interesting talk / of the Choshu Expedition and the Shinsengumi,"
+   "en": "【Young Monk】{r}Out west, there's talk of the Choshu{r}campaign and the Shinsengumi,{w}{c}",
+   "tl": "Out west, there's talk of the Choshu / campaign and the Shinsengumi,"
   },
   {
    "id": "SC_S/12/0/28",
    "jp": "【若い僧侶】{r}面白そうな話が聞こえてくると、{r}思っていたところだが、{w}{c}",
-   "en": "【Young Monk】{r}and here I thought that was where{r}all the excitement was,{w}{c}",
-   "tl": "and here I thought that was where / all the excitement was,"
+   "en": "【Young Monk】{r}and I'd figured that was where{r}all the excitement was,{w}{c}",
+   "tl": "and I'd figured that was where / all the excitement was,"
   },
   {
    "id": "SC_S/12/0/29",
@@ -509,8 +509,8 @@
   {
    "id": "SC_S/12/10/28",
    "jp": "【京梧】{r}別に、お前が気に{l}病{(}や{)}むこたねェよ。{r}売られた喧嘩を買っただけなんだしよ。{w}{c}",
-   "en": "【Kyogo】{r}Ain't nothin' for you to fret over.{r}I just took up a fight I was{w}{c}【Kyogo】{r}offered.{w}{c}",
-   "tl": "Ain't nothin' for you to fret over. / I just took up a fight I was offered."
+   "en": "【Kyogo】{r}Ain't nothin' for you to fret over.{r}They picked a fight. I just took{w}{c}【Kyogo】{r}it.{w}{c}",
+   "tl": "Ain't nothin' for you to fret over. / They picked a fight. I just took it."
   },
   {
    "id": "SC_S/12/10/29",
@@ -569,8 +569,8 @@
   {
    "id": "SC_S/12/10/38",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【若い僧侶】{r}それで、君たちの気分が晴れてくれれば{r}俺も救われるというもの。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}If it clears your mood,{r}then I'll be saved as well.{w}{c}",
-   "tl": "If it clears your mood, / then I'll be saved as well."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01900}【Young Monk】{r}If it puts you in better spirits,{r}it'll ease my conscience too.{w}{c}",
+   "tl": "If it puts you in better spirits, / it'll ease my conscience too."
   },
   {
    "id": "SC_S/12/10/39",
@@ -769,8 +769,8 @@
   {
    "id": "SC_S/12/20/7",
    "jp": "【若い僧侶】{r}いっておくが、君たちじゃ{r}俺には{l}勝{(}・{)}{l}て{(}・{)}{l}ん{(}・{)}よ。{w}{c}",
-   "en": "【Young Monk】{r}I'll tell you now: you two{r}can't beat me.{w}{c}",
-   "tl": "I'll tell you now: you two / can't beat me."
+   "en": "【Young Monk】{r}I'll tell you now: you two{r}can't. Beat. Me.{w}{c}",
+   "tl": "I'll tell you now: you two / can't. Beat. Me."
   },
   {
    "id": "SC_S/12/20/8",
@@ -787,8 +787,8 @@
   {
    "id": "SC_S/12/20/10",
    "jp": "【若い僧侶】{r}受けて流す俺の{l}槍術{(}そうじゅつ{)}には、{l}分{(}ぶ{)}が悪い。{w}{c}",
-   "en": "【Young Monk】{r}Against my spear, which receives and{r}turns aside, you're at a{w}{c}【Young Monk】{r}disadvantage.{w}{c}",
-   "tl": "Against my spear, which receives and turns aside, you're at a disadvantage."
+   "en": "【Young Monk】{r}My spear receives and turns aside.{r}Against it, your odds are poor.{w}{c}",
+   "tl": "My spear receives and turns aside. / Against it, your odds are poor."
   },
   {
    "id": "SC_S/12/20/11",
@@ -817,8 +817,8 @@
   {
    "id": "SC_S/12/20/15",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01901}【若い僧侶】{r}俺の{l}懐{(}ふところ{)}に入り込むには、{r}この棒の{l}間合{(}ま　あ{)}いに入らなきゃならん。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01901}【Young Monk】{r}To get inside my guard, you'll have{r}to come within this staff's reach.{w}{c}",
-   "tl": "To get inside my guard, you'll / have to come within this staff's reach."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01901}【Young Monk】{r}To get inside my guard, you'll have{r}to come within this pole's reach.{w}{c}",
+   "tl": "To get inside my guard, you'll have / to come within this pole's reach."
   },
   {
    "id": "SC_S/12/20/16",
@@ -853,14 +853,14 @@
   {
    "id": "SC_S/12/20/21",
    "jp": "【九桐】{r}{l}斃{(}たお{)}す前に、君たちの名前だけでも{r}聞いておこうか？{w}{c}",
-   "en": "【Kudo】{r}Before I defeat you, may I{r}at least ask your names?{w}{c}",
-   "tl": "Before I defeat you, may I / at least ask your names?"
+   "en": "【Kudo】{r}Before I strike you down, may I{r}at least ask your names?{w}{c}",
+   "tl": "Before I strike you down, may I / at least ask your names?"
   },
   {
    "id": "SC_S/12/20/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}蓬莱寺　京梧―――。{r}それが、てめェを斃すヤツの名だ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Kyogo Horaiji— The name of the guy{r}who's gonna beat you.{w}{c}",
-   "tl": "Kyogo Horaiji— / The name of the guy who's gonna beat you."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4003}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Kyogo Horaiji— The name of the guy{r}who's gonna cut you down.{w}{c}",
+   "tl": "Kyogo Horaiji— The name of the guy / who's gonna cut you down."
   },
   {
    "id": "SC_S/12/20/23",
@@ -899,8 +899,8 @@
   {
    "id": "SC_S/12/22/0",
    "jp": "【九桐】{r}それもよかろう。{w}{c}",
-   "en": "【Kudo】{r}That's fine too.{w}{c}",
-   "tl": "That's fine too."
+   "en": "【Kudo】{r}Suit yourself.{w}{c}",
+   "tl": "Suit yourself."
   },
   {
    "id": "SC_S/12/22/1",
