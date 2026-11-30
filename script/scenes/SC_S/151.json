@@ -1061,9 +1061,9 @@
   {
    "id": "SC_S/151/51/0",
    "jp": "{sbr0}{se29}{sbr1}{se30}{sbr2}{se107}{sbr3}{se105}{mi3}{mu07}{fy}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}九角屋敷内広間{focw30}{sbi0}{bk1}{w30}【桔梗】{r}ん・・・。{r}坊やも天戒様も、まだみたいだね。{w}{c}",
-   "en": "{sbr0}{se29}{sbr1}{se30}{sbr2}{se107}{sbr3}{se105}{mi3}{mu07}{fy}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}Kozunu Manor—Great Hall{focw30}{sbi0}{bk1}{w30}【Kikyo】{r}Kozunu Manor—Great Hall{r}Hm... Looks like neither the little{w}{c}【Kikyo】{r}boy nor Tenkai-sama's here yet.{w}{c}",
+   "en": "{sbr0}{se29}{sbr1}{se30}{sbr2}{se107}{sbr3}{se105}{mi3}{mu07}{fy}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4363}{fi}Kozunu Manor—Great Hall{focw30}{sbi0}{bk1}{w30}【Kikyo】{r}Hm... Looks like neither the little{r}boy nor Tenkai-sama's here yet.{w}{c}",
    "tl_cap": "Kozunu Manor—Great Hall",
-   "tl": "Kozunu Manor—Great Hall / Hm... Looks like neither the little / boy nor Tenkai-sama's here yet."
+   "tl": "Hm... Looks like neither the little / boy nor Tenkai-sama's here yet."
   },
   {
    "id": "SC_S/151/51/1",
@@ -7174,9 +7174,9 @@
   {
    "id": "SC_S/151/351/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{mo3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se03}{sbr1}{se04}{sbr2}{se203}{sbi0}{bk2}{w20}{fx}{ef10x+000y+000w+000h+000s3bi3}{bg0001}{fi}内藤新宿―――昼四ツ刻{focw30}{sbo3}{bk2}{w10}{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}何時来ても、賑やかな通りだなァ。{r}ここァよ―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se03}{sbr1}{se04}{sbr2}{se203}{sbi0}{bk2}{w20}{fx}{ef10x+000y+000w+000h+000s3bi3}{bg0001}{fi}Naito-Shinjuku—10 a.m.{focw30}{sbo3}{bk2}{w10}{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Naito-Shinjuku—10 a.m.{r}Lively as ever, this street.{w}{c}【Kazamatsuri】{r}This place, I tell ya—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se03}{sbr1}{se04}{sbr2}{se203}{sbi0}{bk2}{w20}{fx}{ef10x+000y+000w+000h+000s3bi3}{bg0001}{fi}Naito-Shinjuku—10 a.m.{focw30}{sbo3}{bk2}{w10}{mi3}{mu07}{ef01x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Lively as ever, this street.{r}This place, I tell ya—{w}{c}",
    "tl_cap": "Naito-Shinjuku—10 a.m.",
-   "tl": "Naito-Shinjuku—10 a.m. / Lively as ever, this street. / This place, I tell ya—"
+   "tl": "Lively as ever, this street. / This place, I tell ya—"
   },
   {
    "id": "SC_S/151/351/1",
@@ -9204,8 +9204,8 @@
   {
    "id": "SC_S/151/411/2",
    "jp": "【杏花】{r}広く庶民に、伝える事を{r}{l}生業{(}なりわい{)}にしてる瓦版屋よ。{w}{c}",
-   "en": "【Kyoka】{r}all about what's happening in Edo{r}now. Broadsheets are my trade.{w}{c}",
-   "tl": "all about what's happening in Edo now. Broadsheets are my trade."
+   "en": "【Kyoka】{r}what's going on in Edo right now.{r}Broadsheets are my trade.{w}{c}",
+   "tl": "what's going on in Edo right now. / Broadsheets are my trade."
   },
   {
    "id": "SC_S/151/411/3",

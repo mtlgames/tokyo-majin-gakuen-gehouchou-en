@@ -450,7 +450,14 @@ def check_batch(batch, by_id, gl):
                 bad.append(f"{eid}: speaker plate must be 1-{SPEAKER_MAX} plain letters, no 【】: {en!r}")
         elif eid in by_id:
             bad += [f"{eid}: {p}: {en!r}" for p in problems(by_id[eid], en, gl)]
+            if by_id[eid]["field"] == "tl" and caption_copied(en, entry(by_id[eid]).get("tl_cap", "")):
+                bad.append(f"{eid}: starts with the place caption (tl_cap renders it already): {en!r}")
     return bad, dict(rows)
+
+
+def caption_copied(tl, cap):
+    """Reviewers see caption + dialogue as one page and paste both into tl; the caption would then show twice."""
+    return bool(cap) and tl.startswith(cap + " / ")
 
 
 def add_speakers(new):
@@ -588,6 +595,7 @@ def _selftest():
     assert problems(u, "Kyogo-san, it's {pm}.", gl) == []
     assert "honorific 京梧さん needs -san" in problems(u, "Kyogo, it's {pm}.", gl)
     assert any("control codes" in x for x in problems(u, "Kyogo-san.", gl))
+    assert caption_copied("Yoshiwara / Goodness.", "Yoshiwara") and not caption_copied("Yoshiwara... Goodness.", "Yoshiwara")
     assert not has_term("勇ましいだけ", "勇") and not has_term("勇み足は", "勇") and has_term("勇は", "勇")
     print("selftest ok")
 
