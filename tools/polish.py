@@ -130,7 +130,9 @@ short reason (the note is praise or a summary with nothing to change; it is wron
 glossary or rulings settle otherwise; a speaker-plate or tooling note: plates come from glossary.md ## Speakers, say
 so). Notes about data rows (item / skill / menu fields with byte budgets) and lines you cannot find: waive with the
 reason. Keep glossary spellings exactly, honorifics (-san, -sama, -dono), the {pn} {pm} {pa} {prNN} name codes and
-any {..} code the row has, the voice in docs/style-reference.md, and the ` / ` break style.
+any {..} code the row has, the voice in docs/style-reference.md, and the ` / ` break style. A checker rejects a fix
+whose English drops the glossary rendering of a glossary term in its JP (e.g. 瓦版 -> broadsheet must stay) or runs
+a line past 36 letters (35 on a window's last line), so keep those.
 
 Orphan pages: each listed row's English needs more game windows than the Japanese (the last window holds only a few
 letters). Rewrite each one so the whole row fits in the window count given (a window = 2 lines of 36 letters, the

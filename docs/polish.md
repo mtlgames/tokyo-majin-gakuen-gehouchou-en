@@ -1236,7 +1236,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b143: SC_S/131/31/0 - そうしてる間にも = "meanwhile". "While you're at it" means "in addition" - "Meanwhile, your soba's gettin' soggier by the second." (fixed)
 - [x] b143: SC_S/131/33/0 - お主という男は - "what a man you are" is odd - "Honestly, you are impossible..." (fixed)
 - [x] b143: SC_S/131/33/1 - "—there" dangles - "Thanks for the grub—done." (fixed)
-- [ ] b143: SC_S/131/33/6, 33/9 - "this Edo" is stiff (江戸《まち》) - "this city's gonna be swallowed by darkness" / "to protect Edo."
+- [x] b143: SC_S/131/33/6, 33/9 - "this Edo" is stiff (江戸《まち》) - "this city's gonna be swallowed by darkness" / "to protect Edo." (waived: 33/6 and 33/9 already say "Edo" without "this" ("Edo's gonna be wrapped in darkness", "protect Edo"), so nothing left to change)
 - [x] b143: SC_S/131/34/3 - 御主人／勘定 - "Master… leaving the bill" can read as "leaving the check unpaid" - "Proprietor. I shall leave the payment here." (fixed)
 - [x] b143: SC_S/131/35/4 - かしらねェ comes out flat - "Why can't something big like that happen, hm?" (fixed)
 - [x] b143: SC_S/131/48/0, 57/0 - Enku's old-man register is thin in places - "Ho ho ho, splendid—nothing could be better, eh?" / "Have you business with someone, hm?" (fixed)
@@ -1851,7 +1851,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b197: `SC_S/191/2/0`: 玉草 (tamazusa) means "love letter", and it was dropped. Song lyric, so leeway applies. Possible EN: "A love letter~ / {sbi0}{bk3}parting love's meadow path~," (fixed)
 - [x] b197: `SC_S/191/2/18`: 擁する means "has under him". "keeps that Shinsengumi" is a bit odd. Suggest "who has that Shinsengumi under him." (fixed)
 - [x] b197: `SC_S/191/48/2`: ～目指せッ is a barked order, but the line ends with a full stop. Suggest "...make for Kyoto by way of Osaka!" (fixed)
-- [ ] b197: `SC_S/191/48/5`: "the Kyoto inn—the Ikedaya Inn" says "inn" twice. Suggest "we meet in Kyoto, at the Ikedaya Inn."
+- [x] b197: `SC_S/191/48/5`: "the Kyoto inn—the Ikedaya Inn" says "inn" twice. Suggest "we meet in Kyoto, at the Ikedaya Inn." (fixed)
 - [x] b197: `SC_S/191/73/4`: そうだな・・・ is musing, so "Quite so..." doesn't fit. Suggest "Let me see... Shall we, {pr17}?" (fixed)
 - [x] b197: `SC_S/191/84/1`: しっかりした here means proper or well-run, not "sturdy". Suggest "Quite a respectable teahouse." (fixed)
 - [x] b197: `SC_S/191/53/4`: "that something guarded" is vague. Suggest "that some unseen power had guarded for so long." (fixed)

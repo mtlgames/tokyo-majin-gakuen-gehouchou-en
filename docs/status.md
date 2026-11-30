@@ -2,10 +2,12 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (polish rounds in progress, session bq).
+- **Phase:** 9. Release (polish rounds in progress, session br).
 - **Next (Phase 9):** `docs/polish.md` unticked lines -> 0 via `tools/polish.py` (review agent per chapter group:
-  `run --round N --jobs 8` detached, then `apply --round N`; a new round re-plans what is left). Round 1 done
-  (r1), round 2 running (`work/qa/polish/run3.log`). Lines still left after round 2/3 (merge dropped the row,
+  `run --round N --jobs 8` detached, then `apply --round N`; a new round re-plans what is left). Rounds 1-3 applied
+  (r3 died after 24 of 174 groups; most of its fixes were dropped by the glossary check, brief now names that rule).
+  Round 4 = every group left (S20-S33, Y03-Y29, data d_b390-b476 + leftovers), log `work/qa/polish/run6.log`
+  (ends `POLISHDONE`; if it died, rerun the same command: it skips groups with a report). Lines still left after (merge dropped the row,
   no disposition): another round, then waive the rest by hand with reasons; the orphan line: waive what the agent
   could not cut. Then `tools/chapters.py` + `qa_gate.py init work/qa/story/manifest.tsv` + `tools/story_review.py
   run` (changed chapters need a new verdict), build, tour gate: `qa_gate.py waive work/qa/tour/manifest.tsv` with
