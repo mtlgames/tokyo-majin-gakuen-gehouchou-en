@@ -36,14 +36,14 @@
   {
    "id": "SC_Y/1114/2/3",
    "jp": "【ほのか】{r}今日はこの長屋にいる隠れ切支丹の{r}ご夫婦とお会いしたんですよ。{w}{c}",
-   "en": "【Honoka】{r}Today I met a married couple of{r}hidden Christians who live in this{w}{c}【Honoka】{r}row house.{w}{c}",
-   "tl": "Today I met a married couple of hidden Christians who live in this row house."
+   "en": "【Honoka】{r}Today I met a hidden Christian{r}couple who live in this row house.{w}{c}",
+   "tl": "Today I met a hidden Christian / couple who live in this row house."
   },
   {
    "id": "SC_Y/1114/2/4",
    "jp": "【ほのか】{r}今から龍泉寺に帰るところなんですが、{r}裏道を通っていかなきゃいけません。{w}{c}",
-   "en": "【Honoka】{r}I'm heading back to Ryusenji Temple{r}now, but I have to take the back{w}{c}【Honoka】{r}streets.{w}{c}",
-   "tl": "I'm heading back to Ryusenji Temple now, but I have to take the back streets."
+   "en": "【Honoka】{r}I'm heading back to Ryusenji Temple,{r}but I have to use the back streets.{w}{c}",
+   "tl": "I'm heading back to Ryusenji Temple, / but I have to use the back streets."
   },
   {
    "id": "SC_Y/1114/2/5",
@@ -134,8 +134,8 @@
   {
    "id": "SC_Y/1114/6/2",
    "jp": "【ほのか】{r}この江戸に{l}攘夷{(}じょうい{)}という名の恐ろしい風が{r}吹いている以上は・・・。{w}{c}",
-   "en": "【Honoka】{r}Not while that frightening wind{r}called \"expel the barbarians\" blows{w}{c}【Honoka】{r}through Edo...{w}{c}",
-   "tl": "Not while that frightening wind called \"expel the barbarians\" blows through Edo..."
+   "en": "【Honoka】{r}Not while the frightening wind of{r}\"expel the barbarians\" fills Edo...{w}{c}",
+   "tl": "Not while the frightening wind of / \"expel the barbarians\" fills Edo..."
   },
   {
    "id": "SC_Y/1114/6/3",
@@ -151,8 +151,8 @@
   {
    "id": "SC_Y/1114/7/1",
    "jp": "{xa30170}【ほのか】{r}失礼します。{w}{c}",
-   "en": "{xa30170}【Honoka】{r}Excuse me.{w}{c}",
-   "tl": "Excuse me."
+   "en": "{xa30170}【Honoka】{r}Goodbye.{w}{c}",
+   "tl": "Goodbye."
   },
   {
    "id": "SC_Y/1114/7/2",
@@ -214,8 +214,8 @@
   {
    "id": "SC_Y/1114/10/2",
    "jp": "【御厨】{r}近寄るだけでその辺の浪人も{r}口をつぐむだろうな。{w}{c}",
-   "en": "【Mikuriya】{r}the ronin around here would probably{r}shut their mouths if you just came{w}{c}【Mikuriya】{r}near.{w}{c}",
-   "tl": "the ronin around here would probably shut their mouths if you just came near."
+   "en": "【Mikuriya】{r}the ronin around here would clam up{r}the moment you came near.{w}{c}",
+   "tl": "the ronin around here would clam up / the moment you came near."
   },
   {
    "id": "SC_Y/1114/10/3",
@@ -266,8 +266,8 @@
   {
    "id": "SC_Y/1114/12/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch04905}【御厨】{r}なに、頭髪で！？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04905}【Mikuriya】{r}What, your hair!?{w}{c}",
-   "tl": "What, your hair!?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch04905}【Mikuriya】{r}What, with your hair!?{w}{c}",
+   "tl": "What, with your hair!?"
   },
   {
    "id": "SC_Y/1114/12/1",
@@ -278,8 +278,8 @@
   {
    "id": "SC_Y/1114/12/2",
    "jp": "【御厨】{r}それはそういう意味が{r}あったのか・・・？{w}{c}",
-   "en": "【Mikuriya】{r}but did that have that kind of{r}meaning...?{w}{c}",
-   "tl": "but did that have that kind of meaning...?"
+   "en": "【Mikuriya】{r}but is that what it's about...?{w}{c}",
+   "tl": "but is that what it's about...?"
   },
   {
    "id": "SC_Y/1114/12/3",
@@ -290,8 +290,8 @@
   {
    "id": "SC_Y/1114/12/4",
    "jp": "【御厨】{r}こう、どーんと{r}でッかい奴とかな。{w}{c}",
-   "en": "【Mikuriya】{r}Like, some huge, towering do, you{r}know.{w}{c}",
-   "tl": "Like, some huge, towering do, you know."
+   "en": "【Mikuriya】{r}Like, some huge, towering hairdo,{r}you know.{w}{c}",
+   "tl": "Like, some huge, towering hairdo, / you know."
   },
   {
    "id": "SC_Y/1114/12/5",
@@ -330,8 +330,8 @@
   {
    "id": "SC_Y/1114/14/0",
    "jp": "{mi3}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00200}{xa30014}【美里】{r}こんにちは。{r}今日は嬉しい事があったの。{w}{c}",
-   "en": "{mi3}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00200}{xa30014}【Misato】{r}Hello. Something happy happened{r}today.{w}{c}",
-   "tl": "Hello. Something happy happened today."
+   "en": "{mi3}{mu11}{ef13x+000y+000w+000h+000s3ci3}{ch00200}{xa30014}【Misato】{r}Hello. Something wonderful happened{r}today.{w}{c}",
+   "tl": "Hello. Something wonderful happened / today."
   },
   {
    "id": "SC_Y/1114/14/1",
@@ -387,8 +387,8 @@
   {
    "id": "SC_Y/1114/17/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【美里】{r}でもね、患者さんの治癒への願いと、{r}治ろうとする努力。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}But you know, the patient's wish to{r}heal and their effort to get{w}{c}【Misato】{r}better...{w}{c}",
-   "tl": "But you know, the patient's wish to heal and their effort to get better..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00200}【Misato】{r}But you know, the patient's wish to{r}heal and their effort to recover...{w}{c}",
+   "tl": "But you know, the patient's wish to / heal and their effort to recover..."
   },
   {
    "id": "SC_Y/1114/17/2",

@@ -48,8 +48,8 @@
   {
    "id": "SC_Y/2726/2/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01406}【美冬】{r}真剣の扱いを甘く見ていると、{r}痛い目を見るぞ？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}take the handling of a real blade{r}lightly and you will get hurt, you{w}{c}【Mifuyu】{r}know?{w}{c}",
-   "tl": "take the handling of a real blade lightly and you will get hurt, you know?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01406}【Mifuyu】{r}make light of a real blade and you{r}will get hurt, you know?{w}{c}",
+   "tl": "make light of a real blade and you will get hurt, you know?"
   },
   {
    "id": "SC_Y/2726/2/3",
@@ -78,8 +78,8 @@
   {
    "id": "SC_Y/2726/2/7",
    "jp": "【美冬】{r}つまらん誘いをしてすまなかった。{r}許してくれ。{w}{c}",
-   "en": "【Mifuyu】{r}Forgive me for such a foolish{r}invitation. Please excuse me.{w}{c}",
-   "tl": "Forgive me for such a foolish invitation. Please excuse me."
+   "en": "【Mifuyu】{r}I am sorry for such a foolish{r}invitation. Forgive me.{w}{c}",
+   "tl": "I am sorry for such a foolish invitation. Forgive me."
   },
   {
    "id": "SC_Y/2726/2/8",
@@ -119,14 +119,14 @@
   {
    "id": "SC_Y/2726/3/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【美冬】{r}武道家たるもの、己が身につけた技こそ{r}最強と信じるのが筋というもの。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}A martial artist ought to believe{r}the art he has mastered is the{w}{c}【Mifuyu】{r}strongest.{w}{c}",
-   "tl": "A martial artist ought to believe the art he has mastered is the strongest."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01400}【Mifuyu】{r}A martial artist should believe the{r}art he has mastered is supreme.{w}{c}",
+   "tl": "A martial artist should believe the art he has mastered is supreme."
   },
   {
    "id": "SC_Y/2726/3/2",
    "jp": "【美冬】{r}伊達や酔狂で意にそぐわぬものを{r}手にするなど、あってはならぬ事だな。{w}{c}",
-   "en": "【Mifuyu】{r}Taking up something against one's{r}grain on a whim is not to be done.{w}{c}",
-   "tl": "Taking up something against one's grain on a whim is not to be done."
+   "en": "【Mifuyu】{r}One must never take up a weapon one{r}dislikes for show or on a whim.{w}{c}",
+   "tl": "One must never take up a weapon one dislikes for show or on a whim."
   },
   {
    "id": "SC_Y/2726/3/3",
@@ -195,8 +195,8 @@
   {
    "id": "SC_Y/2726/5/1",
    "jp": "【九桐】{r}確かに日本刀は小回りが利くし、{r}音もなく相手を瞬殺できる。{w}{c}",
-   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}can kill in an instant without a{w}{c}【Kudo】{r}sound.{w}{c}",
-   "tl": "True, a Japanese sword is nimble and can kill in an instant without a sound."
+   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}kills silently in an instant.{w}{c}",
+   "tl": "True, a Japanese sword is nimble and kills silently in an instant."
   },
   {
    "id": "SC_Y/2726/5/2",
@@ -236,8 +236,8 @@
   {
    "id": "SC_Y/2726/6/1",
    "jp": "【九桐】{r}確かに日本刀は小回りが利くし、{r}音もなく相手を瞬殺できる。{w}{c}",
-   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}can kill in an instant without a{w}{c}【Kudo】{r}sound.{w}{c}",
-   "tl": "True, a Japanese sword is nimble and can kill in an instant without a sound."
+   "en": "【Kudo】{r}True, a Japanese sword is nimble and{r}kills silently in an instant.{w}{c}",
+   "tl": "True, a Japanese sword is nimble and kills silently in an instant."
   },
   {
    "id": "SC_Y/2726/6/2",
@@ -336,8 +336,8 @@
   {
    "id": "SC_Y/2726/8/6",
    "jp": "【京梧】{r}剣術の極意を得るのに、こん中で{r}一番必要なのはなんだかわかるか？{w}{c}",
-   "en": "【Kyogo】{r}Of all these, d'ya know what ya need{r}most to master the secret of{w}{c}【Kyogo】{r}swordsmanship?{w}{c}",
-   "tl": "Of all these, d'ya know what ya need most to master the secret of swordsmanship?"
+   "en": "【Kyogo】{r}D'ya know which one ya need most for{r}the secret of swordsmanship?{w}{c}",
+   "tl": "D'ya know which one ya need most for the secret of swordsmanship?"
   },
   {
    "id": "SC_Y/2726/8/7",
@@ -498,14 +498,14 @@
   {
    "id": "SC_Y/2726/14/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}{xa30370}【壬生】{r}ふッ・・・、{r}本当に物好きな奴らだ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}{xa30370}【Mibu】{r}Hmph... What eccentrics.{w}{c}",
-   "tl": "Hmph... What eccentrics."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}{xa30370}【Mibu】{r}Heh... What eccentrics.{w}{c}",
+   "tl": "Heh... What eccentrics."
   },
   {
    "id": "SC_Y/2726/14/1",
    "jp": "【壬生】{r}道場というのは、まれにああいう者が{r}いるから面白い。{w}{c}",
-   "en": "【Mibu】{r}Now and then a dojo has people like{r}that. That is what makes it{w}{c}【Mibu】{r}interesting.{w}{c}",
-   "tl": "Now and then a dojo has people like that. That is what makes it interesting."
+   "en": "【Mibu】{r}Now and then, such people turn up.{r}It makes a dojo interesting.{w}{c}",
+   "tl": "Now and then, such people turn up. It makes a dojo interesting."
   },
   {
    "id": "SC_Y/2726/14/2",
@@ -590,8 +590,8 @@
   {
    "id": "SC_Y/2726/18/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}お前とならば久々に、この{l}村正{(}かたな{)}に頼らぬ{r}いい勝負ができそうだからな―――。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}With you, I may have a good match{r}for once, without relying on this{w}{c}【Mibu】{r}Muramasa—{w}{c}",
-   "tl": "With you, I may have a good match for once, without relying on this Muramasa—"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}With you, I may have a good match{r}without this Muramasa, for once—{w}{c}",
+   "tl": "With you, I may have a good match without this Muramasa, for once—"
   },
   {
    "id": "SC_Y/2726/18/3",

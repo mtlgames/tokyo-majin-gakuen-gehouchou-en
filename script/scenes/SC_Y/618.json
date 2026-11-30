@@ -7,9 +7,9 @@
   {
    "id": "SC_Y/618/0/0",
    "jp": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}茶屋{focw30}{mi0}{mu27}【浪人の声】{r}んだと、こらァァッ！！{w}{c}",
-   "en": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu27}【Ronin's Voice】{r}Whaddya say, ya bastard?!{w}{c}",
+   "en": "{sbr0}{se004}{fx}{ef01x+000y+000w+000h+000s3bi3}{bg4042}{fi}Teahouse{focw30}{mi0}{mu27}【Ronin's Voice】{r}Wha'd you say, ya bastard?!{w}{c}",
    "tl_cap": "Teahouse",
-   "tl": "Whaddya say, ya bastard?!"
+   "tl": "Wha'd you say, ya bastard?!"
   },
   {
    "id": "SC_Y/618/0/1",
@@ -44,8 +44,8 @@
   {
    "id": "SC_Y/618/0/6",
    "jp": "【浪人】{r}そ、そう！{l}猪豚{(}いのぶた{)}でさあ、{r}{l}八丁堀{(}はっちょうぼり{)}の{l}旦那{(}だんな{)}ッ。{w}{c}",
-   "en": "【Ronin】{r}P-Piggies! Little boar piggies,{r}that's all, Hatchobori sir!{w}{c}",
-   "tl": "P-Piggies! Little boar piggies, that's all, Hatchobori sir!"
+   "en": "【Ronin】{r}P-Piggies! Little boar piggies,{r}that's all, Mister Hatchobori, sir!{w}{c}",
+   "tl": "P-Piggies! Little boar piggies, / that's all, Mister Hatchobori, sir!"
   },
   {
    "id": "SC_Y/618/0/7",
@@ -68,8 +68,8 @@
   {
    "id": "SC_Y/618/0/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch06800}【与助】{r}へッ、{r}おととい来やがれッてんだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch06800}【Yosuke】{r}Heh, and don't come back!{w}{c}",
-   "tl": "Heh, and don't come back!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch06800}【Yosuke】{r}Heh, and don't ya ever come back!{w}{c}",
+   "tl": "Heh, and don't ya ever come back!"
   },
   {
    "id": "SC_Y/618/0/11",
@@ -156,8 +156,8 @@
   {
    "id": "SC_Y/618/2/5",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【御厨】{r}お前が苦い役を演じる事があれば{r}代わりに俺がたっぷり絞ってやろう。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}If you ever have to play the bad{r}guy, I'll give them a good wringing{w}{c}【Mikuriya】{r}in your stead.{w}{c}",
-   "tl": "If you ever have to play the bad guy, I'll give them a good wringing in your stead."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04902}【Mikuriya】{r}If you must play the bad guy, I'll{r}grill them good in your stead.{w}{c}",
+   "tl": "If you must play the bad guy, I'll / grill them good in your stead."
   },
   {
    "id": "SC_Y/618/2/6",
@@ -179,8 +179,8 @@
   {
    "id": "SC_Y/618/3/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【御厨】{r}その{l}物騒{(}ぶっそう{)}な拳に、{r}ちゃんといい聞かせておけ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Keep a firm hand on those dangerous{r}fists of yours.{w}{c}",
-   "tl": "Keep a firm hand on those dangerous fists of yours."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04900}【Mikuriya】{r}Have a good talk with those{r}dangerous fists of yours.{w}{c}",
+   "tl": "Have a good talk with those / dangerous fists of yours."
   },
   {
    "id": "SC_Y/618/3/3",
@@ -208,8 +208,8 @@
   {
    "id": "SC_Y/618/4/2",
    "jp": "【御厨】{r}などといって、{r}{l}袖{(}そで{)}の下でも渡すのか？{w}{c}",
-   "en": "【Mikuriya】{r}and slip them a bribe under the{r}sleeve?{w}{c}",
-   "tl": "and slip them a bribe under the sleeve?"
+   "en": "【Mikuriya】{r}and slip them something under{r}the table?{w}{c}",
+   "tl": "and slip them something under / the table?"
   },
   {
    "id": "SC_Y/618/4/3",

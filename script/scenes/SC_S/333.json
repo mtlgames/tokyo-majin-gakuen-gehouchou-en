@@ -44,14 +44,14 @@
   {
    "id": "SC_S/333/0/6",
    "jp": "【円空】{r}そのまま、{r}氣を集中させるのじゃ。{w}{c}",
-   "en": "【Enku】{r}Just like that, focus your ki.{w}{c}",
-   "tl": "Just like that, focus your ki."
+   "en": "【Enku】{r}Hold still, now, and focus your ki.{w}{c}",
+   "tl": "Hold still, now, and focus your ki."
   },
   {
    "id": "SC_S/333/0/7",
    "jp": "【円空】{r}そのまま―――。{w}{c}",
-   "en": "【Enku】{r}Just like that—{w}{c}",
-   "tl": "Just like that—"
+   "en": "【Enku】{r}Hold it there—{w}{c}",
+   "tl": "Hold it there—"
   },
   {
    "id": "SC_S/333/0/8",
@@ -68,8 +68,8 @@
   {
    "id": "SC_S/333/0/10",
    "jp": "【円空】{r}真にその目覚めを望む、{r}資格ある者が訪れぬ限り―――、{w}{c}",
-   "en": "【Enku】{r}Unless one who truly wishes its{r}awakening, one with the right,{w}{c}【Enku】{r}comes here—{w}{c}",
-   "tl": "Unless one who truly wishes its awakening, one with the right, comes here—"
+   "en": "【Enku】{r}Unless one worthy, who truly wishes{r}its awakening, comes here—{w}{c}",
+   "tl": "Unless one worthy, who truly wishes its awakening, comes here—"
   },
   {
    "id": "SC_S/333/0/11",
@@ -141,8 +141,8 @@
   {
    "id": "SC_S/333/5/1",
    "jp": "{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30000}【京梧】{r}ようッ、一人寂しく{r}蕎麦でも食おうってのか？{w}{c}",
-   "en": "{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30000}【Kyogo】{r}Yo, gonna eat soba all lonesome by{r}yourself?{w}{c}",
-   "tl": "Yo, gonna eat soba all lonesome by yourself?"
+   "en": "{mi0}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch00110}{xa30000}【Kyogo】{r}Yo, gonna eat soba all by your{r}lonesome?{w}{c}",
+   "tl": "Yo, gonna eat soba all by your lonesome?"
   },
   {
    "id": "SC_S/333/5/2",
@@ -183,8 +183,8 @@
   {
    "id": "SC_S/333/5/8",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w60}{mo3}{ef01x+000y+000w+000h+000s3bo3}{xa30737}【蕎麦屋の親父】{r}へい、毎度―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w60}{mo3}{ef01x+000y+000w+000h+000s3bo3}{xa30737}【Soba Shop Owner】{r}Hey, thanks as always—{w}{c}",
-   "tl": "Hey, thanks as always—"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w60}{mo3}{ef01x+000y+000w+000h+000s3bo3}{xa30737}【Soba Shop Owner】{r}Comin' right up, thanks as always—{w}{c}",
+   "tl": "Comin' right up, thanks as always—"
   },
   {
    "id": "SC_S/333/5/9",
@@ -270,8 +270,8 @@
   {
    "id": "SC_S/333/8/2",
    "jp": "【京梧】{r}素振りはこの辺にして、{r}蕎麦でも食いに行くとすっか。{w}{c}",
-   "en": "【Kyogo】{r}I'll call it quits on the practice{r}swings and go grab some soba.{w}{c}",
-   "tl": "I'll call it quits on the practice swings and go grab some soba."
+   "en": "【Kyogo】{r}I'll call it quits on the practice{r}swings. Let's go grab some soba.{w}{c}",
+   "tl": "I'll call it quits on the practice swings. Let's go grab some soba."
   },
   {
    "id": "SC_S/333/8/3",
@@ -317,8 +317,8 @@
   {
    "id": "SC_S/333/9/3",
    "jp": "【京梧】{r}素振りはこの辺にして、{r}そうだな・・・少し話でもするか。{w}{c}",
-   "en": "【Kyogo】{r}I'll call it quits on the practice{r}swings and... yeah, let's talk a{w}{c}【Kyogo】{r}bit.{w}{c}",
-   "tl": "I'll call it quits on the practice swings and... yeah, let's talk a bit."
+   "en": "【Kyogo】{r}I'll knock off the swings here{r}and... yeah, let's talk a bit.{w}{c}",
+   "tl": "I'll knock off the swings here and... yeah, let's talk a bit."
   },
   {
    "id": "SC_S/333/9/4",
@@ -364,8 +364,8 @@
   {
    "id": "SC_S/333/10/0",
    "jp": "【京梧】{r}この・・・江戸が好きか？{w}{c}",
-   "en": "【Kyogo】{r}...like this Edo?{w}{c}",
-   "tl": "...like this Edo?"
+   "en": "【Kyogo】{r}...like Edo?{w}{c}",
+   "tl": "...like Edo?"
   },
   {
    "id": "SC_S/333/10/1",
@@ -510,8 +510,8 @@
   {
    "id": "SC_S/333/20/0",
    "jp": "【京梧】{r}俺はな、{pr01}。{r}この江戸が好きだよ。{w}{c}",
-   "en": "【Kyogo】{r}Y'know, {pr01}, I love this Edo.{w}{c}",
-   "tl": "Y'know, {pr01}, I love this Edo."
+   "en": "【Kyogo】{r}Y'know, {pr01}, I love Edo.{w}{c}",
+   "tl": "Y'know, {pr01}, I love Edo."
   },
   {
    "id": "SC_S/333/20/1",
@@ -644,8 +644,8 @@
   {
    "id": "SC_S/333/24/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00110}{xa30005}【京梧】{r}へへへッ、{r}そういってくれるか。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00110}{xa30005}【Kyogo】{r}Heh heh! You'd say that for me?{w}{c}",
-   "tl": "Heh heh! You'd say that for me?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00110}{xa30005}【Kyogo】{r}Heh heh! You mean that?{w}{c}",
+   "tl": "Heh heh! You mean that?"
   },
   {
    "id": "SC_S/333/24/1",
@@ -1041,8 +1041,8 @@
   {
    "id": "SC_S/333/36/13",
    "jp": "【雄慶】{r}今更、高野聖でもないが、{w}{c}",
-   "en": "【Yukei】{r}Not that I'd turn Koya holy man at{r}this late date, but{w}{c}",
-   "tl": "Not that I'd turn Koya holy man at this late date, but"
+   "en": "【Yukei】{r}Not that I'd turn Koya wandering{r}priest at this point, but{w}{c}",
+   "tl": "Not that I'd turn Koya wandering priest at this point, but"
   },
   {
    "id": "SC_S/333/36/14",
@@ -1176,14 +1176,14 @@
   {
    "id": "SC_S/333/39/2",
    "jp": "【雄慶】{r}お前はこうは思わないか？{w}{c}",
-   "en": "【Yukei】{r}Don't you think so?{w}{c}",
-   "tl": "Don't you think so?"
+   "en": "【Yukei】{r}Don't you ever think...{w}{c}",
+   "tl": "Don't you ever think..."
   },
   {
    "id": "SC_S/333/39/3",
    "jp": "【雄慶】{r}俺たちはそれを成すために―――、{w}{c}",
-   "en": "【Yukei】{r}That we were raised in this mortal{r}world—{w}{c}",
-   "tl": "That we were raised in this mortal world—"
+   "en": "【Yukei】{r}that we were raised in this mortal{r}world—{w}{c}",
+   "tl": "that we were raised in this mortal world—"
   },
   {
    "id": "SC_S/333/39/4",
@@ -1206,8 +1206,8 @@
   {
    "id": "SC_S/333/39/7",
    "jp": "【雄慶】{r}それを成すために{r}俺はここに居座ってはいかん。{w}{c}",
-   "en": "【Yukei】{r}To accomplish it, I must not sit{r}idle here.{w}{c}",
-   "tl": "To accomplish it, I must not sit idle here."
+   "en": "【Yukei】{r}to accomplish it, I must not sit{r}idle here.{w}{c}",
+   "tl": "to accomplish it, I must not sit / idle here."
   },
   {
    "id": "SC_S/333/39/8",
@@ -1247,8 +1247,8 @@
   {
    "id": "SC_S/333/40/4",
    "jp": "【雄慶】{r}俺たちはそれを成すために、{w}{c}",
-   "en": "【Yukei】{r}that we were raised to accomplish{r}it,{w}{c}",
-   "tl": "that we were raised to accomplish it,"
+   "en": "【Yukei】{r}we were raised to accomplish it,{w}{c}",
+   "tl": "we were raised to accomplish it,"
   },
   {
    "id": "SC_S/333/40/5",
@@ -1259,8 +1259,8 @@
   {
    "id": "SC_S/333/40/6",
    "jp": "【雄慶】{r}そう感じるのだ。{w}{c}",
-   "en": "【Yukei】{r}that is how I feel.{w}{c}",
-   "tl": "that is how I feel."
+   "en": "【Yukei】{r}or so I feel.{w}{c}",
+   "tl": "or so I feel."
   },
   {
    "id": "SC_S/333/40/7",
@@ -1546,8 +1546,8 @@
   {
    "id": "SC_S/333/47/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}もとより風来僧などと{r}大層な{l}仇名{(}あだな{)}を頂戴してしまった俺だ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}I'm the one who got saddled with the{r}grand nickname \"Drifting Monk,\"{w}{c}【Yukei】{r}after all.{w}{c}",
-   "tl": "I'm the one who got saddled with the grand nickname \"Drifting Monk,\" after all."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}I got saddled with the lofty title{r}\"Drifting Monk,\" after all.{w}{c}",
+   "tl": "I got saddled with the lofty title \"Drifting Monk,\" after all."
   },
   {
    "id": "SC_S/333/47/1",
@@ -1558,8 +1558,8 @@
   {
    "id": "SC_S/333/47/2",
    "jp": "【雄慶】{r}俺の経は草のざわめきに混じって{r}聞こえるのが{l}相応{(}ふさわ{)}しかろう。{w}{c}",
-   "en": "【Yukei】{r}and it's fitting that my sutras be{r}heard mingled with the rustle of{w}{c}【Yukei】{r}grass.{w}{c}",
-   "tl": "and it's fitting that my sutras be heard mingled with the rustle of grass."
+   "en": "【Yukei】{r}and it is fitting my sutras be heard{r}amid the rustling grass.{w}{c}",
+   "tl": "and it is fitting my sutras be heard amid the rustling grass."
   },
   {
    "id": "SC_S/333/47/3",
@@ -1594,8 +1594,8 @@
   {
    "id": "SC_S/333/47/8",
    "jp": "【雄慶】{r}風来僧と風来武術家の{r}二人組というのも面白かろう。{w}{c}",
-   "en": "【Yukei】{r}A drifting monk and a drifting{r}martial artist—what a fine pair{w}{c}【Yukei】{r}that would make.{w}{c}",
-   "tl": "A drifting monk and a drifting martial artist—what a fine pair that would make."
+   "en": "【Yukei】{r}A drifting monk and a drifting{r}martial artist—an interesting duo.{w}{c}",
+   "tl": "A drifting monk and a drifting martial artist—an interesting duo."
   },
   {
    "id": "SC_S/333/47/9",
@@ -1622,8 +1622,8 @@
   {
    "id": "SC_S/333/49/0",
    "jp": "【雄慶】{r}おうッ―――。{w}{c}",
-   "en": "【Yukei】{r}Ho—{w}{c}",
-   "tl": "Ho—"
+   "en": "【Yukei】{r}Aye—{w}{c}",
+   "tl": "Aye—"
   },
   {
    "id": "SC_S/333/49/1",
@@ -1674,8 +1674,8 @@
   {
    "id": "SC_S/333/51/0",
    "jp": "【雄慶】{r}おう、行こうではないかッ。{w}{c}",
-   "en": "【Yukei】{r}Ho, then let us go!{w}{c}",
-   "tl": "Ho, then let us go!"
+   "en": "【Yukei】{r}Aye, then let us go!{w}{c}",
+   "tl": "Aye, then let us go!"
   },
   {
    "id": "SC_S/333/51/1",
@@ -1901,8 +1901,8 @@
   {
    "id": "SC_S/333/58/11",
    "jp": "【雄慶】{r}そんな旅も悪くはないもんさ。{w}{c}",
-   "en": "【Yukei】{r}A journey like that is not so bad.{w}{c}",
-   "tl": "A journey like that is not so bad."
+   "en": "【Yukei】{r}A journey like that isn't half bad.{w}{c}",
+   "tl": "A journey like that isn't half bad."
   },
   {
    "id": "SC_S/333/58/12",
@@ -1913,8 +1913,8 @@
   {
    "id": "SC_S/333/58/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef13x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}い、いかんッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}N-Not good!!{w}{c}",
-   "tl": "N-Not good!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef13x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Uh-oh!!{w}{c}",
+   "tl": "Uh-oh!!"
   },
   {
    "id": "SC_S/333/58/14",
@@ -1983,8 +1983,8 @@
   {
    "id": "SC_S/333/60/0",
    "jp": "{sbr0}{se029}{sbr1}{se016}{sbr2}{se088}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg5261}{fy}{w20}{fi}両国―――弁天堂前{focw60}{mi0}{mu17}【武流の声】{r}それじゃ美弥さん、{r}行ってきますよ。{w}{c}",
-   "en": "{sbr0}{se029}{sbr1}{se016}{sbr2}{se088}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg5261}{fy}{w20}{fi}Ryogoku—Before Bentendo{focw60}{mi0}{mu17}【Takeru's Voice】{r}Well then, Miya-san, I'm off.{w}{c}",
-   "tl_cap": "Ryogoku—Before Bentendo",
+   "en": "{sbr0}{se029}{sbr1}{se016}{sbr2}{se088}{sbr3}{se004}{ef01x+000y+000w+000h+000s3bi3}{bg5261}{fy}{w20}{fi}Ryogoku—Outside Bentendo{focw60}{mi0}{mu17}【Takeru's Voice】{r}Well then, Miya-san, I'm off.{w}{c}",
+   "tl_cap": "Ryogoku—Outside Bentendo",
    "tl": "Well then, Miya-san, I'm off."
   },
   {
@@ -2008,8 +2008,8 @@
   {
    "id": "SC_S/333/60/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{mo3}{sbi0}{bk2}{w10}{sbi0}{bk2}{w10}{sbi0}{bk2}{w20}{mi2}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch00605}【武流】{r}うわァ、{r}い、いきなりッ！？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{sbi0}{bk2}{w10}{sbi0}{bk2}{w10}{sbi0}{bk2}{w20}{mi2}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch00605}【Takeru】{r}Whoa, s-so sudden?!{w}{c}",
-   "tl": "Whoa, s-so sudden?!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{mo3}{sbi0}{bk2}{w10}{sbi0}{bk2}{w10}{sbi0}{bk2}{w20}{mi2}{mu26}{ef13x+000y+000w+000h+000s3ci3}{ch00605}【Takeru】{r}Whoa, o-outta nowhere?!{w}{c}",
+   "tl": "Whoa, o-outta nowhere?!"
   },
   {
    "id": "SC_S/333/60/5",
@@ -2106,8 +2106,8 @@
   {
    "id": "SC_S/333/64/4",
    "jp": "【武流】{r}おいら、{r}このお使いが片付いたら{w}{c}",
-   "en": "【Takeru】{r}Once I was done with this errand,{w}{c}",
-   "tl": "Once I was done with this errand,"
+   "en": "【Takeru】{r}Once I'm done with this errand,{w}{c}",
+   "tl": "Once I'm done with this errand,"
   },
   {
    "id": "SC_S/333/64/5",
@@ -2202,8 +2202,8 @@
   {
    "id": "SC_S/333/64/20",
    "jp": "【武流】{r}今までにない色を出して燃える、{r}火薬の調合に成功しましたッ！！{w}{c}",
-   "en": "【Takeru】{r}has succeeded in mixin' a gunpowder{r}that burns in a color never seen{w}{c}【Takeru】{r}before!!{w}{c}",
-   "tl": "has succeeded in mixin' a gunpowder that burns in a color never seen before!!"
+   "en": "【Takeru】{r}has mixed a gunpowder that burns in{r}a color never seen before!!{w}{c}",
+   "tl": "has mixed a gunpowder that burns in a color never seen before!!"
   },
   {
    "id": "SC_S/333/64/21",
@@ -2397,8 +2397,8 @@
   {
    "id": "SC_S/333/73/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【武流】{r}今年の弁天堂の花火は、{r}去年より各段に進歩していますよッ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【Takeru】{r}This year's Bentendo fireworks are{r}leaps and bounds ahead of last{w}{c}【Takeru】{r}year's!{w}{c}",
-   "tl": "This year's Bentendo fireworks are leaps and bounds ahead of last year's!"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00600}【Takeru】{r}This year's Bentendo fireworks are{r}leaps ahead of last year's!{w}{c}",
+   "tl": "This year's Bentendo fireworks are leaps ahead of last year's!"
   },
   {
    "id": "SC_S/333/73/2",
@@ -2449,8 +2449,8 @@
   {
    "id": "SC_S/333/75/4",
    "jp": "【武流】{r}なんて羽目に{r}なっちゃいますからね。{w}{c}",
-   "en": "【Takeru】{r}and that'd be a fine fix to land{r}in.{w}{c}",
-   "tl": "and that'd be a fine fix to land in."
+   "en": "【Takeru】{r}and I'd be in a real fix.{w}{c}",
+   "tl": "and I'd be in a real fix."
   },
   {
    "id": "SC_S/333/75/5",
@@ -2537,8 +2537,8 @@
   {
    "id": "SC_S/333/77/2",
    "jp": "【紅影】{r}冷やかな切れ者の《白影》は{r}お前さんにこそふさわしいッ！！{w}{c}",
-   "en": "【Akakage】{r}cool, sharp \"Shirokage\" suits you{r}better than anyone!!{w}{c}",
-   "tl": "cool, sharp \"Shirokage\" suits you better than anyone!!"
+   "en": "【Akakage】{r}the cool, razor-sharp \"Shirokage\"{r}suits you better than anyone!!{w}{c}",
+   "tl": "the cool, razor-sharp \"Shirokage\" suits you better than anyone!!"
   },
   {
    "id": "SC_S/333/77/3",
@@ -2560,8 +2560,8 @@
   {
    "id": "SC_S/333/78/2",
    "jp": "【紅影】{r}なにごともそつなくこなす{r}万能役者の《緑影》は、{w}{c}",
-   "en": "【Akakage】{r}\"Midorikage,\" the all-round player{r}who handles anything without a{w}{c}【Akakage】{r}hitch—{w}{c}",
-   "tl": "\"Midorikage,\" the all-round player who handles anything without a hitch—"
+   "en": "【Akakage】{r}\"Midorikage,\" the all-round player{r}who handles anything with ease—{w}{c}",
+   "tl": "\"Midorikage,\" the all-round player who handles anything with ease—"
   },
   {
    "id": "SC_S/333/78/3",
@@ -2589,8 +2589,8 @@
   {
    "id": "SC_S/333/79/2",
    "jp": "【紅影】{r}大宇宙党の苦みばしった{r}力持ち・《黄影》を、{w}{c}",
-   "en": "【Akakage】{r}\"Kikage,\" the Great Cosmos Squad's{r}stern-faced strongman—{w}{c}",
-   "tl": "\"Kikage,\" the Great Cosmos Squad's stern-faced strongman—"
+   "en": "【Akakage】{r}\"Kikage,\" the Great Cosmos Squad's{r}ruggedly handsome strongman—{w}{c}",
+   "tl": "\"Kikage,\" the Great Cosmos Squad's ruggedly handsome strongman—"
   },
   {
    "id": "SC_S/333/79/3",
@@ -2629,8 +2629,8 @@
   {
    "id": "SC_S/333/81/0",
    "jp": "【紅影】{r}くゥ―――！！{w}{c}",
-   "en": "【Akakage】{r}Kuuu—!!{w}{c}",
-   "tl": "Kuuu—!!"
+   "en": "【Akakage】{r}Ohhh—!!{w}{c}",
+   "tl": "Ohhh—!!"
   },
   {
    "id": "SC_S/333/81/1",
@@ -2895,8 +2895,8 @@
   {
    "id": "SC_S/333/91/0",
    "jp": "{mo3}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}【紅影】{r}なァに、{r}天下の義賊大宇宙党―――、{w}{c}",
-   "en": "{mo3}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}【Akakage】{r}Aw, it's nothin'. We're the noble{r}thieves of the land, the Great{w}{c}【Akakage】{r}Cosmos Squad—{w}{c}",
-   "tl": "Aw, it's nothin'. We're the noble thieves of the land, the Great Cosmos Squad—"
+   "en": "{mo3}{w30}{ef13x+000y+000w+000h+000s3ci3}{ch00620}【Akakage】{r}Nah. We're the land's noble thieves,{r}the Great Cosmos Squad—{w}{c}",
+   "tl": "Nah. We're the land's noble thieves, the Great Cosmos Squad—"
   },
   {
    "id": "SC_S/333/91/1",
@@ -2971,8 +2971,8 @@
   {
    "id": "SC_S/333/94/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00700}【十郎太】{r}そいつは嬉しいが―――、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00700}【Jurota】{r}That makes me happy, but—{w}{c}",
-   "tl": "That makes me happy, but—"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00700}【Jurota】{r}Glad to hear it, but—{w}{c}",
+   "tl": "Glad to hear it, but—"
   },
   {
    "id": "SC_S/333/94/3",
@@ -3019,8 +3019,8 @@
   {
    "id": "SC_S/333/94/10",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00705}【十郎太】{r}おっと、{r}そういってる間に一里は走れたか。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00705}【Jurota】{r}Whoops, I could've run a whole ri{r}while I was talking.{w}{c}",
-   "tl": "Whoops, I could've run a whole ri while I was talking."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00705}【Jurota】{r}Whoops, I could've run a couple{r}miles while I was talking.{w}{c}",
+   "tl": "Whoops, I could've run a couple miles while I was talking."
   },
   {
    "id": "SC_S/333/94/11",
@@ -3096,8 +3096,8 @@
   {
    "id": "SC_S/333/95/8",
    "jp": "【十郎太】{r}一日に江戸中を何度も駆け巡る俺を{r}無謀にも待って、{w}{c}",
-   "en": "【Jurota】{r}Recklessly waiting for a guy who{r}dashes all over Edo several times a{w}{c}【Jurota】{r}day—{w}{c}",
-   "tl": "Recklessly waiting for a guy who dashes all over Edo several times a day—"
+   "en": "【Jurota】{r}Recklessly waiting on a guy who{r}races across Edo many times a day—{w}{c}",
+   "tl": "Recklessly waiting on a guy who races across Edo many times a day—"
   },
   {
    "id": "SC_S/333/95/9",
@@ -3120,8 +3120,8 @@
   {
    "id": "SC_S/333/95/12",
    "jp": "{w30}{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30106}【十郎太】{r}せんきゅうッ！！{w}{c}",
-   "en": "{w30}{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30106}【Jurota】{r}\"Thank you\"!!{w}{c}",
-   "tl": "\"Thank you\"!!"
+   "en": "{w30}{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{ef01x+000y+000w+000h+000s3bi3}{bg4004}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00702}{xa30106}【Jurota】{r}\"Sankyu\"!!{w}{c}",
+   "tl": "\"Sankyu\"!!"
   },
   {
    "id": "SC_S/333/95/13",
@@ -3150,8 +3150,8 @@
   {
    "id": "SC_S/333/95/17",
    "jp": "【十郎太】{r}少しくらいはあんたと話してっても{r}罰はあたらないだろ。{w}{c}",
-   "en": "【Jurota】{r}Talking with you a little won't{r}bring down any curse on me.{w}{c}",
-   "tl": "Talking with you a little won't bring down any curse on me."
+   "en": "【Jurota】{r}Surely there's no harm in chatting{r}with you a bit.{w}{c}",
+   "tl": "Surely there's no harm in chatting with you a bit."
   },
   {
    "id": "SC_S/333/95/18",
@@ -3168,8 +3168,8 @@
   {
    "id": "SC_S/333/95/20",
    "jp": "【十郎太】{r}他でもない、{w}{c}",
-   "en": "【Jurota】{r}It's nothing else but this:{w}{c}",
-   "tl": "It's nothing else but this:"
+   "en": "【Jurota】{r}It's this:{w}{c}",
+   "tl": "It's this:"
   },
   {
    "id": "SC_S/333/95/21",
@@ -3234,8 +3234,8 @@
   {
    "id": "SC_S/333/95/31",
    "jp": "【十郎太】{r}西洋には《蒸気機関》や{r}《てれほん》なんてモノもあるんだ。{w}{c}",
-   "en": "【Jurota】{r}In the West, they've got things like{r}the \"steam engine\" and the{w}{c}【Jurota】{r}\"telephone.\"{w}{c}",
-   "tl": "In the West, they've got things like the \"steam engine\" and the \"telephone.\""
+   "en": "【Jurota】{r}In the West they've got the{r}\"steam engine\" and the \"telephone.\"{w}{c}",
+   "tl": "In the West they've got the / \"steam engine\" and the \"telephone.\""
   },
   {
    "id": "SC_S/333/95/32",
@@ -3246,8 +3246,8 @@
   {
    "id": "SC_S/333/95/33",
    "jp": "【十郎太】{r}《蒸気機関》に、《てれほん》だぞ！？{w}{c}",
-   "en": "【Jurota】{r}The \"steam engine,\" the{r}\"telephone\"!?{w}{c}",
-   "tl": "The \"steam engine,\" the \"telephone\"!?"
+   "en": "【Jurota】{r}The \"steam engine,\" the{r}\"tele-phon\"!?{w}{c}",
+   "tl": "The \"steam engine,\" the \"tele-phon\"!?"
   },
   {
    "id": "SC_S/333/95/34",
@@ -3462,8 +3462,8 @@
   {
    "id": "SC_S/333/101/2",
    "jp": "【十郎太】{r}足下にいる俺やあんたが変わらなきゃ、{r}なにも変わらないんだッ。{w}{c}",
-   "en": "【Jurota】{r}If folks on the ground like you and{r}me don't change, nothing will, I{w}{c}【Jurota】{r}tell ya!{w}{c}",
-   "tl": "If folks on the ground like you and me don't change, nothing will, I tell ya!"
+   "en": "【Jurota】{r}If folks down here like you and me{r}don't change, nothing will!{w}{c}",
+   "tl": "If folks down here like you and me don't change, nothing will!"
   },
   {
    "id": "SC_S/333/101/3",
@@ -3502,8 +3502,8 @@
   {
    "id": "SC_S/333/103/0",
    "jp": "【十郎太】{r}あんたは西洋文化に触れた事がないから{r}そんな顔ができるんだッ。{w}{c}",
-   "en": "【Jurota】{r}You can make that face 'cause you've{r}never touched Western culture!{w}{c}",
-   "tl": "You can make that face 'cause you've never touched Western culture!"
+   "en": "【Jurota】{r}You can pull that face 'cause you've{r}never tasted Western culture!{w}{c}",
+   "tl": "You can pull that face 'cause you've never tasted Western culture!"
   },
   {
    "id": "SC_S/333/103/1",
@@ -3537,8 +3537,8 @@
   {
    "id": "SC_S/333/104/1",
    "jp": "【十郎太】{r}その優柔不断なところが{r}日本人の悪いところだッ。{w}{c}",
-   "en": "【Jurota】{r}That wishy-washiness is the Japanese{r}people's bad side!{w}{c}",
-   "tl": "That wishy-washiness is the Japanese people's bad side!"
+   "en": "【Jurota】{r}That wishy-washiness is what's wrong{r}with us Japanese!{w}{c}",
+   "tl": "That wishy-washiness is what's wrong with us Japanese!"
   },
   {
    "id": "SC_S/333/104/2",
@@ -3655,8 +3655,8 @@
   {
    "id": "SC_S/333/106/13",
    "jp": "{w30}{ef47s1bn}{ef01x+000y+000w+000h+000s3co0}{sbi0}{bk1}{w30}{ef10s5bn}{w50}{mi0}{mu48}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00720}{xa30116}【黒影】{r}大宇宙党、黒影見参ッ！！{w}{c}",
-   "en": "{w30}{ef47s1bn}{ef01x+000y+000w+000h+000s3co0}{sbi0}{bk1}{w30}{ef10s5bn}{w50}{mi0}{mu48}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00720}{xa30116}【Kurokage】{r}Kurokage of the Great Cosmos{r}Squad—at your service!!{w}{c}",
-   "tl": "Kurokage of the Great Cosmos Squad—at your service!!"
+   "en": "{w30}{ef47s1bn}{ef01x+000y+000w+000h+000s3co0}{sbi0}{bk1}{w30}{ef10s5bn}{w50}{mi0}{mu48}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00720}{xa30116}【Kurokage】{r}Kurokage of the Great Cosmos{r}Squad—has arrived!!{w}{c}",
+   "tl": "Kurokage of the Great Cosmos / Squad—has arrived!!"
   },
   {
    "id": "SC_S/333/106/14",
@@ -3667,8 +3667,8 @@
   {
    "id": "SC_S/333/106/15",
    "jp": "【黒影】{r}俺たちが支奴さんの発明を世に広め、{r}江戸の平和を護るために闘いつつ、{w}{c}",
-   "en": "【Kurokage】{r}We'll spread Shido-san's inventions{r}through the world, fight to protect{w}{c}【Kurokage】{r}Edo's peace,{w}{c}",
-   "tl": "We'll spread Shido-san's inventions through the world, fight to protect Edo's peace,"
+   "en": "【Kurokage】{r}We'll spread Shido-san's inventions{r}everywhere, fight for Edo's peace,{w}{c}",
+   "tl": "We'll spread Shido-san's inventions everywhere, fight for Edo's peace,"
   },
   {
    "id": "SC_S/333/106/16",
@@ -3685,14 +3685,14 @@
   {
    "id": "SC_S/333/106/18",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【黒影】{r}ってなあ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}And how!!{w}{c}",
-   "tl": "And how!!"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}As they say!!{w}{c}",
+   "tl": "As they say!!"
   },
   {
    "id": "SC_S/333/106/19",
    "jp": "【黒影】{r}西洋でいうところの―――、{r}《れぼりうしょん》って事さッ！！{w}{c}",
-   "en": "【Kurokage】{r}What they call in the West—a{r}\"revolution\"!!{w}{c}",
-   "tl": "What they call in the West—a \"revolution\"!!"
+   "en": "【Kurokage】{r}What they call in the West—a{r}\"revolushon\"!!{w}{c}",
+   "tl": "What they call in the West—a \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/106/20",
@@ -3807,8 +3807,8 @@
   {
    "id": "SC_S/333/110/3",
    "jp": "【黒影】{r}力を併せて必ず成し遂げようぜ、{r}《れぼりうしょん》をよう！！{w}{c}",
-   "en": "【Kurokage】{r}Let's join forces and pull it off{r}for sure—the \"revolution\"!!{w}{c}",
-   "tl": "Let's join forces and pull it off for sure—the \"revolution\"!!"
+   "en": "【Kurokage】{r}Let's join forces and pull it off{r}for sure—the \"revolushon\"!!{w}{c}",
+   "tl": "Let's join forces and pull it off for sure—the \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/110/4",
@@ -3824,14 +3824,14 @@
   {
    "id": "SC_S/333/111/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【黒影】{r}よしきた、{r}今日からお前も大宇宙党の一員だッ！！{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}All right! From today, you're a{r}member of the Great Cosmos Squad{w}{c}【Kurokage】{r}too!!{w}{c}",
-   "tl": "All right! From today, you're a member of the Great Cosmos Squad too!!"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch00720}【Kurokage】{r}All right! From today, you're one of{r}the Great Cosmos Squad too!!{w}{c}",
+   "tl": "All right! From today, you're one of the Great Cosmos Squad too!!"
   },
   {
    "id": "SC_S/333/111/2",
    "jp": "【黒影】{r}力を併せて必ず成し遂げようぜ、{r}《れぼりうしょん》をよう！！{w}{c}",
-   "en": "【Kurokage】{r}Let's join forces and pull it off{r}for sure—the \"revolution\"!!{w}{c}",
-   "tl": "Let's join forces and pull it off for sure—the \"revolution\"!!"
+   "en": "【Kurokage】{r}Let's join forces and pull it off{r}for sure—the \"revolushon\"!!{w}{c}",
+   "tl": "Let's join forces and pull it off for sure—the \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/111/3",
@@ -3882,8 +3882,8 @@
   {
    "id": "SC_S/333/113/3",
    "jp": "【黒影】{r}一緒に成し遂げようぜ、{r}《れぼりうしょん》をようッ！！{w}{c}",
-   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolution\"!!{w}{c}",
-   "tl": "Let's pull it off together—the \"revolution\"!!"
+   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolushon\"!!{w}{c}",
+   "tl": "Let's pull it off together—the \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/113/4",
@@ -3911,8 +3911,8 @@
   {
    "id": "SC_S/333/114/3",
    "jp": "【黒影】{r}ともに成し遂げようぜ、{r}《れぼりうしょん》をよう！！{w}{c}",
-   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolution\"!!{w}{c}",
-   "tl": "Let's pull it off together—the \"revolution\"!!"
+   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolushon\"!!{w}{c}",
+   "tl": "Let's pull it off together—the \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/114/4",
@@ -3940,8 +3940,8 @@
   {
    "id": "SC_S/333/115/3",
    "jp": "【黒影】{r}一緒に成し遂げようぜ、{r}《れぼりうしょん》をようッ！！{w}{c}",
-   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolution\"!!{w}{c}",
-   "tl": "Let's pull it off together—the \"revolution\"!!"
+   "en": "【Kurokage】{r}Let's pull it off together—the{r}\"revolushon\"!!{w}{c}",
+   "tl": "Let's pull it off together—the \"revolushon\"!!"
   },
   {
    "id": "SC_S/333/115/4",
@@ -3980,14 +3980,14 @@
   {
    "id": "SC_S/333/117/2",
    "jp": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00721}【黒影】{r}ええいッ、{r}たぎる魂の象徴《輝ける夕陽》が{w}{c}",
-   "en": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00721}【Kurokage】{r}Argh, it's frustratin' that the{r}symbol of our blazin' souls, the{w}{c}【Kurokage】{r}\"Shining Sunset,\"{w}{c}",
-   "tl": "Argh, it's frustratin' that the symbol of our blazin' souls, the \"Shining Sunset,\""
+   "en": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00721}【Kurokage】{r}Argh, the symbol of our blazin'{r}souls, the \"Shining Sunset,\"{w}{c}",
+   "tl": "Argh, the symbol of our blazin' souls, the \"Shining Sunset,\""
   },
   {
    "id": "SC_S/333/117/3",
    "jp": "【黒影】{r}まだお出ましの時間でないのが{r}もどかしいが、{w}{c}",
-   "en": "【Kurokage】{r}ain't due to show up yet,{w}{c}",
-   "tl": "ain't due to show up yet,"
+   "en": "【Kurokage】{r}still ain't due to show—it's{r}maddenin',{w}{c}",
+   "tl": "still ain't due to show—it's maddenin',"
   },
   {
    "id": "SC_S/333/117/4",
@@ -4143,14 +4143,14 @@
   {
    "id": "SC_S/333/123/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01010}【梅月】{r}あ、いや・・・、{r}気にする事はないんだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01010}【Baigetsu】{r}Ah, no... don't mind it.{w}{c}",
-   "tl": "Ah, no... don't mind it."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01010}【Baigetsu】{r}Ah, no... think nothing of it.{w}{c}",
+   "tl": "Ah, no... think nothing of it."
   },
   {
    "id": "SC_S/333/123/1",
    "jp": "【梅月】{r}ましてや、{r}気を遣う必要もない。{w}{c}",
-   "en": "【Baigetsu】{r}Much less is there any need to be{r}tactful.{w}{c}",
-   "tl": "Much less is there any need to be tactful."
+   "en": "【Baigetsu】{r}And there's certainly no need to{r}spare my feelings.{w}{c}",
+   "tl": "And there's certainly no need to spare my feelings."
   },
   {
    "id": "SC_S/333/123/2",
@@ -4535,8 +4535,8 @@
   {
    "id": "SC_S/333/134/3",
    "jp": "【梅月】{r}そう、今更こんな事をきくなんて、{r}愚かとしかいいようがない。{w}{c}",
-   "en": "【Baigetsu】{r}Yes, asking such a thing at this{r}late date can only be called{w}{c}【Baigetsu】{r}foolish.{w}{c}",
-   "tl": "Yes, asking such a thing at this late date can only be called foolish."
+   "en": "【Baigetsu】{r}Yes, to ask such a thing this late{r}can only be called foolish.{w}{c}",
+   "tl": "Yes, to ask such a thing this late can only be called foolish."
   },
   {
    "id": "SC_S/333/134/4",
@@ -4813,8 +4813,8 @@
   {
    "id": "SC_S/333/144/5",
    "jp": "【梅月】{r}やはり僕は一度―――、{r}{l}秋月家{(}い　え{)}に戻ろうと思う。{w}{c}",
-   "en": "【Baigetsu】{r}I think I'll return home once—to the{r}Akizuki family after all.{w}{c}",
-   "tl": "I think I'll return home once—to the Akizuki family after all."
+   "en": "【Baigetsu】{r}I think I'll go back after all—just{r}once—to the Akizuki house.{w}{c}",
+   "tl": "I think I'll go back after all—just once—to the Akizuki house."
   },
   {
    "id": "SC_S/333/144/6",
@@ -4913,8 +4913,8 @@
   {
    "id": "SC_S/333/147/2",
    "jp": "【支奴】{r}ちょいと今、手が離せなくてねェ。{w}{c}",
-   "en": "【Shido】{r}I can't quite get my hands free just{r}now, you see.{w}{c}",
-   "tl": "I can't quite get my hands free just now, you see."
+   "en": "【Shido】{r}I'm a bit tied up just now, you{r}see.{w}{c}",
+   "tl": "I'm a bit tied up just now, you see."
   },
   {
    "id": "SC_S/333/147/3",
@@ -5266,8 +5266,8 @@
   {
    "id": "SC_S/333/155/1",
    "jp": "【支奴】{r}あちきにこれを渡す理由は、{r}持ってれば自ずと分かってくると？{w}{c}",
-   "en": "【Shido】{r}You mean the reason you're giving it{r}to me will come to me in time, if I{w}{c}【Shido】{r}keep it?{w}{c}",
-   "tl": "You mean the reason you're giving it to me will come to me in time, if I keep it?"
+   "en": "【Shido】{r}You mean I'll see why you're giving{r}it to me in time, if I keep it?{w}{c}",
+   "tl": "You mean I'll see why you're giving it to me in time, if I keep it?"
   },
   {
    "id": "SC_S/333/155/2",
@@ -5301,8 +5301,8 @@
   {
    "id": "SC_S/333/156/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01306}【支奴】{r}引っ込められるってェと、{r}欲しくなっちまいますねェ～。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01306}【Shido】{r}Pull it back like that, and it only{r}makes a fellow want it more, I'd{w}{c}【Shido】{r}wager~.{w}{c}",
-   "tl": "Pull it back like that, and it only makes a fellow want it more, I'd wager~."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01306}【Shido】{r}Pull it back, and a fellow only{r}wants it more, I'd wager~.{w}{c}",
+   "tl": "Pull it back, and a fellow only wants it more, I'd wager~."
   },
   {
    "id": "SC_S/333/156/3",
@@ -5435,8 +5435,8 @@
   {
    "id": "SC_S/333/160/2",
    "jp": "【支奴】{r}念願叶ったりって{r}感じですねェ。{w}{c}",
-   "en": "【Shido】{r}Feels like a long-held wish come{r}true, I'd wager.{w}{c}",
-   "tl": "Feels like a long-held wish come true, I'd wager."
+   "en": "【Shido】{r}Feels like a long-held wish come{r}true, I must say.{w}{c}",
+   "tl": "Feels like a long-held wish come true, I must say."
   },
   {
    "id": "SC_S/333/160/3",
@@ -5557,8 +5557,8 @@
   {
    "id": "SC_S/333/164/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【支奴】{r}よろしい、{r}あんたも科学を始めなさいッ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}Very well, you take up science as{r}well.{w}{c}",
-   "tl": "Very well, you take up science as well."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}Very well, then you shall take up{r}science too!{w}{c}",
+   "tl": "Very well, then you shall take up science too!"
   },
   {
    "id": "SC_S/333/164/4",
@@ -5586,14 +5586,14 @@
   {
    "id": "SC_S/333/165/1",
    "jp": "【支奴】{r}そうあっさり流されたあたりが{r}いかにも興味がない証拠ですね。{w}{c}",
-   "en": "【Shido】{r}The way you brushed it off so{r}lightly is proof enough you aren't{w}{c}【Shido】{r}interested.{w}{c}",
-   "tl": "The way you brushed it off so lightly is proof enough you aren't interested."
+   "en": "【Shido】{r}Brushing it off so lightly is proof{r}enough you aren't interested.{w}{c}",
+   "tl": "Brushing it off so lightly is proof enough you aren't interested."
   },
   {
    "id": "SC_S/333/165/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【支奴】{r}仕方がない―――{r}{l}次{(}・{)}{l}の{(}・{)}{l}候{(}・{)}{l}補{(}・{)}{l}を{(}・{)}当たるとしますか。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}Can't be helped— I suppose I'll try{r}the next candidate.{w}{c}",
-   "tl": "Can't be helped— I suppose I'll try the next candidate."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01301}【Shido】{r}Can't be helped— I suppose I'll try{r}the \"next candidate.\"{w}{c}",
+   "tl": "Can't be helped— I suppose I'll try / the \"next candidate.\""
   },
   {
    "id": "SC_S/333/165/3",
@@ -5769,8 +5769,8 @@
   {
    "id": "SC_S/333/168/18",
    "jp": "【支奴】{r}{l}た{(}・{)}{l}だ{(}・{)}{l}の{(}・{)}全自動散髪機・試作型第拾弐號{r}ですよ―――。{w}{c}",
-   "en": "【Shido】{r}It's merely the Fully Automatic{r}Haircutting Machine, Prototype No.{w}{c}【Shido】{r}12—{w}{c}",
-   "tl": "It's merely the Fully Automatic Haircutting Machine, Prototype No. 12—"
+   "en": "【Shido】{r}Just the Fully Automatic Haircutting{r}Machine, Prototype No. 12—{w}{c}",
+   "tl": "Just the Fully Automatic Haircutting Machine, Prototype No. 12—"
   },
   {
    "id": "SC_S/333/168/19",
@@ -5804,14 +5804,14 @@
   {
    "id": "SC_S/333/169/2",
    "jp": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01302}【支奴】{r}超高速自動{l}安{(}・{)}{l}全{(}・{)}散髪機械・{r}試作型壱號！！{w}{c}",
-   "en": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01302}【Shido】{r}The Ultra-High-Speed Automatic Safe{r}Haircutting Machine, Prototype No.{w}{c}【Shido】{r}1!!{w}{c}",
-   "tl": "The Ultra-High-Speed Automatic Safe Haircutting Machine, Prototype No. 1!!"
+   "en": "{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01302}【Shido】{r}Ultra-High-Speed Automatic Safe{r}Haircutter, Prototype No. 1!!{w}{c}",
+   "tl": "Ultra-High-Speed Automatic Safe Haircutter, Prototype No. 1!!"
   },
   {
    "id": "SC_S/333/169/3",
    "jp": "【支奴】{r}庶民的発明ながら鉄をも切り裂く{r}銘刀・正宗を刃付けし―――{w}{c}",
-   "en": "【Shido】{r}A common man's invention, yet fitted{r}with a blade of the famed Masamune{w}{c}【Shido】{r}that cuts even iron—{w}{c}",
-   "tl": "A common man's invention, yet fitted with a blade of the famed Masamune that cuts even iron—"
+   "en": "【Shido】{r}A humble invention for the common{r}folk, yet fitted with an edge from{w}{c}【Shido】{r}the famed blade Masamune that cuts{r}even iron—{w}{c}",
+   "tl": "A humble invention for the common folk, yet fitted with an edge from the famed blade Masamune that cuts even iron—"
   },
   {
    "id": "SC_S/333/169/4",
@@ -5934,8 +5934,8 @@
   {
    "id": "SC_S/333/172/3",
    "jp": "{xa30243}【劉】{r}{l}じゃあな{(}ズォイ　ギン{)}ッ！！{w}{c}",
-   "en": "{xa30243}【Ryu】{r}Joigin!!{w}{c}",
-   "tl": "Joigin!!"
+   "en": "{xa30243}【Ryu】{r}Joigin—see ya!!{w}{c}",
+   "tl": "Joigin—see ya!!"
   },
   {
    "id": "SC_S/333/172/4",
@@ -5957,8 +5957,8 @@
   {
    "id": "SC_S/333/173/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4036}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30245}{w20}【劉】{r}{l}ありがとう{(}ムン　ゴーィ{)}、{pr16}。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4036}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30245}{w20}【Ryu】{r}M goi, {pr16}.{w}{c}",
-   "tl": "M goi, {pr16}."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{ef01x+0y+0w+0is}{w20}{ef01x+000y+000w+000h+000s3bi3}{bg4036}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01602}{xa30245}{w20}【Ryu】{r}M goi—thanks, {pr16}.{w}{c}",
+   "tl": "M goi—thanks, {pr16}."
   },
   {
    "id": "SC_S/333/173/3",
@@ -6065,8 +6065,8 @@
   {
    "id": "SC_S/333/173/20",
    "jp": "【劉】{r}俺たち{l}客家{(}はっか{)}は、{w}{c}",
-   "en": "【Ryu】{r}We Hakka,{w}{c}",
-   "tl": "We Hakka,"
+   "en": "【Ryu】{r}We Hakka—{w}{c}",
+   "tl": "We Hakka—"
   },
   {
    "id": "SC_S/333/173/21",
@@ -6083,8 +6083,8 @@
   {
    "id": "SC_S/333/173/23",
    "jp": "【劉】{r}すなわち《{l}他所者{(}よそもの{)}》という名前が{r}なにより象徴的じゃないか。{w}{c}",
-   "en": "【Ryu】{r}The name itself, meaning{r}\"outsiders,\" says it all, doesn't{w}{c}【Ryu】{r}it?{w}{c}",
-   "tl": "The name itself, meaning \"outsiders,\" says it all, doesn't it?"
+   "en": "【Ryu】{r}The name itself means \"outsiders.\"{r}Says it all, doesn't it?{w}{c}",
+   "tl": "The name itself means \"outsiders.\" Says it all, doesn't it?"
   },
   {
    "id": "SC_S/333/173/24",
@@ -6113,8 +6113,8 @@
   {
    "id": "SC_S/333/173/28",
    "jp": "【劉】{r}客家が少数派にも関わらず大昔から{r}生きのびてこれたのは、{w}{c}",
-   "en": "【Ryu】{r}The reason the Hakka, few as they{r}are, have survived since ancient{w}{c}【Ryu】{r}times{w}{c}",
-   "tl": "The reason the Hakka, few as they are, have survived since ancient times"
+   "en": "【Ryu】{r}That the Hakka, so few, have{r}survived since ancient times{w}{c}",
+   "tl": "That the Hakka, so few, have survived since ancient times"
   },
   {
    "id": "SC_S/333/173/29",
@@ -6148,8 +6148,8 @@
   {
    "id": "SC_S/333/174/2",
    "jp": "【劉】{r}古くは漢の時代から国を逃げ出して{r}外国に住むようになった連中の事だ。{w}{c}",
-   "en": "【Ryu】{r}folks who fled the country as far{r}back as the Han dynasty and settled{w}{c}【Ryu】{r}abroad.{w}{c}",
-   "tl": "folks who fled the country as far back as the Han dynasty and settled abroad."
+   "en": "【Ryu】{r}folks who've fled the country since{r}the Han dynasty to settle abroad.{w}{c}",
+   "tl": "folks who've fled the country since the Han dynasty to settle abroad."
   },
   {
    "id": "SC_S/333/174/3",
@@ -6183,8 +6183,8 @@
   {
    "id": "SC_S/333/175/3",
    "jp": "【劉】{r}古くは漢の時代から国を逃げ出して{r}外国に住むようになった連中の事だ。{w}{c}",
-   "en": "【Ryu】{r}folks who fled the country as far{r}back as the Han dynasty and settled{w}{c}【Ryu】{r}abroad.{w}{c}",
-   "tl": "folks who fled the country as far back as the Han dynasty and settled abroad."
+   "en": "【Ryu】{r}folks who've fled the country since{r}the Han dynasty to settle abroad.{w}{c}",
+   "tl": "folks who've fled the country since the Han dynasty to settle abroad."
   },
   {
    "id": "SC_S/333/175/4",
@@ -6218,8 +6218,8 @@
   {
    "id": "SC_S/333/176/3",
    "jp": "【劉】{r}古くは漢の時代から国を逃げ出して{r}外国に住むようになった連中の事だ。{w}{c}",
-   "en": "【Ryu】{r}folks who fled the country as far{r}back as the Han dynasty and settled{w}{c}【Ryu】{r}abroad.{w}{c}",
-   "tl": "folks who fled the country as far back as the Han dynasty and settled abroad."
+   "en": "【Ryu】{r}folks who've fled the country since{r}the Han dynasty to settle abroad.{w}{c}",
+   "tl": "folks who've fled the country since the Han dynasty to settle abroad."
   },
   {
    "id": "SC_S/333/176/4",
@@ -6276,8 +6276,8 @@
   {
    "id": "SC_S/333/178/2",
    "jp": "【劉】{r}ついこの間まで{l}外国{(}そと{)}との{r}付き合いを絶ってた国にいるんだしさ。{w}{c}",
-   "en": "【Ryu】{r}You're in a country that cut itself{r}off from outside until just{w}{c}【Ryu】{r}recently.{w}{c}",
-   "tl": "You're in a country that cut itself off from outside until just recently."
+   "en": "【Ryu】{r}You're in a country that shut out{r}the world until just recently.{w}{c}",
+   "tl": "You're in a country that shut out the world until just recently."
   },
   {
    "id": "SC_S/333/178/3",
@@ -6457,26 +6457,26 @@
   {
    "id": "SC_S/333/183/0",
    "jp": "【劉】{r}《華僑》の多くは、{r}実は国から逃げのびた客家の人間さ。{w}{c}",
-   "en": "【Ryu】{r}Truth is, most huaqiao are Hakka{r}folk who got away from the{w}{c}【Ryu】{r}homeland.{w}{c}",
-   "tl": "Truth is, most huaqiao are Hakka folk who got away from the homeland."
+   "en": "【Ryu】{r}Truth is, most huaqiao are Hakka who{r}escaped the homeland.{w}{c}",
+   "tl": "Truth is, most huaqiao are Hakka who escaped the homeland."
   },
   {
    "id": "SC_S/333/183/1",
    "jp": "【劉】{r}彼らは世界中で貿易を成功させ{r}巨万の富を築いてる。{w}{c}",
-   "en": "【Ryu】{r}They've made it big in trade all{r}over the world and built huge{w}{c}【Ryu】{r}fortunes.{w}{c}",
-   "tl": "They've made it big in trade all over the world and built huge fortunes."
+   "en": "【Ryu】{r}They've made it big in trade{r}worldwide and built huge fortunes.{w}{c}",
+   "tl": "They've made it big in trade worldwide and built huge fortunes."
   },
   {
    "id": "SC_S/333/183/2",
    "jp": "【劉】{r}客家の人間は二千年近くも{r}逃亡生活を続けてきたせいで、{w}{c}",
-   "en": "【Ryu】{r}Since the Hakka have been living on{r}the run for close to two thousand{w}{c}【Ryu】{r}years,{w}{c}",
-   "tl": "Since the Hakka have been living on the run for close to two thousand years,"
+   "en": "【Ryu】{r}Since the Hakka have lived on the{r}run for nearly two thousand years,{w}{c}",
+   "tl": "Since the Hakka have lived on the run for nearly two thousand years,"
   },
   {
    "id": "SC_S/333/183/3",
    "jp": "【劉】{r}そういう能力に{r}長けてるんだそうだ。{w}{c}",
-   "en": "【Ryu】{r}they say we're good at that sort of{r}thing.{w}{c}",
-   "tl": "they say we're good at that sort of thing."
+   "en": "【Ryu】{r}they say Hakka are good at that sort{r}of thing.{w}{c}",
+   "tl": "they say Hakka are good at that sort of thing."
   },
   {
    "id": "SC_S/333/183/4",
@@ -6487,8 +6487,8 @@
   {
    "id": "SC_S/333/183/5",
    "jp": "【劉】{r}{l}客家人{(}おれたち{)}と{l}日本人{(}このくにのひと{)}が似てる、{r}そう思った。{w}{c}",
-   "en": "【Ryu】{r}I thought the Hakka and the people{r}of this country are alike.{w}{c}",
-   "tl": "I thought the Hakka and the people of this country are alike."
+   "en": "【Ryu】{r}I thought the Hakka and the people{r}of this country were alike.{w}{c}",
+   "tl": "I thought the Hakka and the people of this country were alike."
   },
   {
    "id": "SC_S/333/183/6",
@@ -6511,8 +6511,8 @@
   {
    "id": "SC_S/333/183/9",
    "jp": "【劉】{r}イチ、ニ、サ、シ、ウー、{r}ロッ―――。{w}{c}",
-   "en": "【Ryu】{r}\"It, ngi, sam, si, ng, liuk—\"{w}{c}",
-   "tl": "\"It, ngi, sam, si, ng, liuk—\""
+   "en": "【Ryu】{r}\"Ichi, ni, sa, shi, uu, ro—\"{w}{c}",
+   "tl": "\"Ichi, ni, sa, shi, uu, ro—\""
   },
   {
    "id": "SC_S/333/183/10",
@@ -6535,8 +6535,8 @@
   {
    "id": "SC_S/333/183/13",
    "jp": "【劉】{r}日本人はひょっとしたら大昔の客家人の{r}子孫なんじゃないかな―――なんてさ。{w}{c}",
-   "en": "【Ryu】{r}Maybe the Japanese are descendants{r}of Hakka from way back—that's what{w}{c}【Ryu】{r}I wonder.{w}{c}",
-   "tl": "Maybe the Japanese are descendants of Hakka from way back—that's what I wonder."
+   "en": "【Ryu】{r}Maybe the Japanese descend from{r}Hakka of long ago—I wonder.{w}{c}",
+   "tl": "Maybe the Japanese descend from Hakka of long ago—I wonder."
   },
   {
    "id": "SC_S/333/183/14",
@@ -6683,8 +6683,8 @@
   {
    "id": "SC_S/333/185/1",
    "jp": "{w20}{xa30245}【劉】{r}{l}ありがとう{(}ムン　ゴーィ{)}、{pr16}。{w}{c}",
-   "en": "{w20}{xa30245}【Ryu】{r}M goi, {pr16}.{w}{c}",
-   "tl": "M goi, {pr16}."
+   "en": "{w20}{xa30245}【Ryu】{r}M goi—thanks, {pr16}.{w}{c}",
+   "tl": "M goi—thanks, {pr16}."
   },
   {
    "id": "SC_S/333/185/2",
@@ -6812,8 +6812,8 @@
   {
    "id": "SC_S/333/188/4",
    "jp": "【劉】{r}また{l}日本{(}このくに{)}に寄ったら、{r}その時はよろしくなッ。{w}{c}",
-   "en": "【Ryu】{r}If I ever stop by Japan again, take{r}care of me then!{w}{c}",
-   "tl": "If I ever stop by Japan again, take care of me then!"
+   "en": "【Ryu】{r}If I ever stop by Japan again, let's{r}meet up then!{w}{c}",
+   "tl": "If I ever stop by Japan again, let's meet up then!"
   },
   {
    "id": "SC_S/333/188/5",
@@ -6847,8 +6847,8 @@
   {
    "id": "SC_S/333/189/4",
    "jp": "【劉】{r}・・・そうだよな。{w}{c}",
-   "en": "【Ryu】{r}...Yeah, that's right.{w}{c}",
-   "tl": "...Yeah, that's right."
+   "en": "【Ryu】{r}...Yeah, of course.{w}{c}",
+   "tl": "...Yeah, of course."
   },
   {
    "id": "SC_S/333/189/5",
@@ -6859,8 +6859,8 @@
   {
    "id": "SC_S/333/189/6",
    "jp": "【劉】{r}自由になった俺とは違って、{w}{c}",
-   "en": "【Ryu】{r}Unlike me, now that I'm free,{w}{c}",
-   "tl": "Unlike me, now that I'm free,"
+   "en": "【Ryu】{r}Unlike me, footloose as I am now,{w}{c}",
+   "tl": "Unlike me, footloose as I am now,"
   },
   {
    "id": "SC_S/333/189/7",
@@ -6982,8 +6982,8 @@
   {
    "id": "SC_S/333/192/2",
    "jp": "【劉】{r}無理にとは―――。{w}{c}",
-   "en": "【Ryu】{r}Not force you—{w}{c}",
-   "tl": "Not force you—"
+   "en": "【Ryu】{r}I won't push—{w}{c}",
+   "tl": "I won't push—"
   },
   {
    "id": "SC_S/333/192/3",
@@ -7088,8 +7088,8 @@
   {
    "id": "SC_S/333/195/1",
    "jp": "【九角】{r}よく、俺がここにいると{r}分かったな。{w}{c}",
-   "en": "【Kozunu】{r}You did well to figure out I'd be{r}here.{w}{c}",
-   "tl": "You did well to figure out I'd be here."
+   "en": "【Kozunu】{r}So you figured out I'd be here.{w}{c}",
+   "tl": "So you figured out I'd be here."
   },
   {
    "id": "SC_S/333/195/2",
@@ -7531,8 +7531,8 @@
   {
    "id": "SC_S/333/208/5",
    "jp": "【九角】{r}ようやく手にできたのだから・・・。{w}{c}",
-   "en": "【Kozunu】{r}we have at long last taken in{r}hand...{w}{c}",
-   "tl": "we have at long last taken in hand..."
+   "en": "【Kozunu】{r}of the reform Kishu himself must{r}have envisioned...{w}{c}",
+   "tl": "of the reform Kishu himself must have envisioned..."
   },
   {
    "id": "SC_S/333/208/6",
@@ -7572,8 +7572,8 @@
   {
    "id": "SC_S/333/209/5",
    "jp": "【九角】{r}父の思い描いていたであろう{r}改革の糸口を手にしたのだから・・・。{w}{c}",
-   "en": "【Kozunu】{r}I have in hand the first thread of{r}the reform Father must have{w}{c}【Kozunu】{r}envisioned...{w}{c}",
-   "tl": "I have in hand the first thread of the reform Father must have envisioned..."
+   "en": "【Kozunu】{r}I hold the first thread of the{r}reform Father surely envisioned...{w}{c}",
+   "tl": "I hold the first thread of the reform Father surely envisioned..."
   },
   {
    "id": "SC_S/333/209/6",
@@ -7630,8 +7630,8 @@
   {
    "id": "SC_S/333/211/1",
    "jp": "【九角】{r}父もお前のように満面の笑みで{r}喜んでくれているのならば、{w}{c}",
-   "en": "【Kozunu】{r}If Father is as pleased as your{r}beaming smile,{w}{c}",
-   "tl": "If Father is as pleased as your beaming smile,"
+   "en": "【Kozunu】{r}If Father is rejoicing with a{r}beaming smile like yours,{w}{c}",
+   "tl": "If Father is rejoicing with a beaming smile like yours,"
   },
   {
    "id": "SC_S/333/211/2",
@@ -7648,8 +7648,8 @@
   {
    "id": "SC_S/333/211/4",
    "jp": "【九角】{r}柳生という元凶を斃したとはいえ、{r}奴は江戸に深い傷を残した。{w}{c}",
-   "en": "【Kozunu】{r}We may have struck down Yagyu, the{r}root of it all, but he left deep{w}{c}【Kozunu】{r}wounds on Edo.{w}{c}",
-   "tl": "We may have struck down Yagyu, the root of it all, but he left deep wounds on Edo."
+   "en": "【Kozunu】{r}Yagyu, the root of it all, is slain,{r}but he left deep wounds on Edo.{w}{c}",
+   "tl": "Yagyu, the root of it all, is slain, but he left deep wounds on Edo."
   },
   {
    "id": "SC_S/333/211/5",
@@ -7707,8 +7707,8 @@
   {
    "id": "SC_S/333/212/5",
    "jp": "【九角】{r}いや、父はいうだろうと{r}いうのだな・・・。{w}{c}",
-   "en": "【Kozunu】{r}no, you say Father would say so...{w}{c}",
-   "tl": "no, you say Father would say so..."
+   "en": "【Kozunu】{r}no, you mean Father would say so...{w}{c}",
+   "tl": "no, you mean Father would say so..."
   },
   {
    "id": "SC_S/333/212/6",
@@ -7766,8 +7766,8 @@
   {
    "id": "SC_S/333/213/5",
    "jp": "【九角】{r}柳生という元凶を斃したとはいえ、{r}奴は江戸に深い傷を残した。{w}{c}",
-   "en": "【Kozunu】{r}We may have struck down Yagyu, the{r}root of it all, but he left deep{w}{c}【Kozunu】{r}wounds on Edo.{w}{c}",
-   "tl": "We may have struck down Yagyu, the root of it all, but he left deep wounds on Edo."
+   "en": "【Kozunu】{r}Yagyu, the root of it all, is slain,{r}but he left deep wounds on Edo.{w}{c}",
+   "tl": "Yagyu, the root of it all, is slain, but he left deep wounds on Edo."
   },
   {
    "id": "SC_S/333/213/6",
@@ -7913,8 +7913,8 @@
   {
    "id": "SC_S/333/216/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}{pr17}、俺は思うのだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}{pr17}, I think this.{w}{c}",
-   "tl": "{pr17}, I think this."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}{pr17}, I find myself thinking.{w}{c}",
+   "tl": "{pr17}, I find myself thinking."
   },
   {
    "id": "SC_S/333/216/2",
@@ -7925,8 +7925,8 @@
   {
    "id": "SC_S/333/216/3",
    "jp": "【九角】{r}或いは今の俺に{r}喝を入れたのではないかとな。{w}{c}",
-   "en": "【Kozunu】{r}he might well have given me a stern{r}talking-to by now.{w}{c}",
-   "tl": "he might well have given me a stern talking-to by now."
+   "en": "【Kozunu】{r}he might well have given me a stern{r}talking-to.{w}{c}",
+   "tl": "he might well have given me a stern talking-to."
   },
   {
    "id": "SC_S/333/216/4",
@@ -8038,8 +8038,8 @@
   {
    "id": "SC_S/333/217/13",
    "jp": "【九角】{r}恐らくは薩長の勇敢な{r}志士たちの手によって、{w}{c}",
-   "en": "【Kozunu】{r}Most likely at the hands of the{r}brave patriots of Satsuma and{w}{c}【Kozunu】{r}Choshu,{w}{c}",
-   "tl": "Most likely at the hands of the brave patriots of Satsuma and Choshu,"
+   "en": "【Kozunu】{r}Most likely at the hands of Satsuma{r}and Choshu's brave patriots,{w}{c}",
+   "tl": "Most likely at the hands of Satsuma and Choshu's brave patriots,"
   },
   {
    "id": "SC_S/333/217/14",
@@ -8263,8 +8263,8 @@
   {
    "id": "SC_S/333/221/2",
    "jp": "【九桐】{r}お前と手合わせできるとも{r}考えられる―――。{w}{c}",
-   "en": "【Kudo】{r}I could think of it as a chance to{r}spar with you—{w}{c}",
-   "tl": "I could think of it as a chance to spar with you—"
+   "en": "【Kudo】{r}I could spar with you, you might{r}say—{w}{c}",
+   "tl": "I could spar with you, you might say—"
   },
   {
    "id": "SC_S/333/221/3",
@@ -8497,8 +8497,8 @@
   {
    "id": "SC_S/333/227/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}どうしてそんな顔をする？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Why the long face?{w}{c}",
-   "tl": "Why the long face?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Why that look?{w}{c}",
+   "tl": "Why that look?"
   },
   {
    "id": "SC_S/333/227/1",
@@ -8549,8 +8549,8 @@
   {
    "id": "SC_S/333/229/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}どうしてそんな顔をする？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Why the long face?{w}{c}",
-   "tl": "Why the long face?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Why that look?{w}{c}",
+   "tl": "Why that look?"
   },
   {
    "id": "SC_S/333/229/1",
@@ -8733,8 +8733,8 @@
   {
    "id": "SC_S/333/231/24",
    "jp": "【九桐】{r}俺と―――勝負しよう。{r}{l}一対一{(}サ　シ{)}で・・・手加減抜きだ！！{w}{c}",
-   "en": "【Kudo】{r}Fight me— One on one... no holding{r}back!!{w}{c}",
-   "tl": "Fight me— One on one... no holding back!!"
+   "en": "【Kudo】{r}Let's settle this— one on one...{r}no holding back!!{w}{c}",
+   "tl": "Let's settle this— one on one... / no holding back!!"
   },
   {
    "id": "SC_S/333/231/25",
@@ -9109,8 +9109,8 @@
   {
    "id": "SC_S/333/246/8",
    "jp": "【風祭】{r}顔合わせりゃ{l}喧嘩{(}ケンカ{)}売ってくる{r}相手に、こんな・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}Givin' somethin' like this to a guy{r}who picks a fight every time he{w}{c}【Kazamatsuri】{r}sees ya...{w}{c}",
-   "tl": "Givin' somethin' like this to a guy who picks a fight every time he sees ya..."
+   "en": "【Kazamatsuri】{r}Givin' somethin' like this to a guy{r}who always picks fights with ya...{w}{c}",
+   "tl": "Givin' somethin' like this to a guy who always picks fights with ya..."
   },
   {
    "id": "SC_S/333/246/9",
@@ -9127,8 +9127,8 @@
   {
    "id": "SC_S/333/246/11",
    "jp": "【風祭】{r}なんだか―――色々あって、{r}みんなも結構変わっちまったよな。{w}{c}",
-   "en": "【Kazamatsuri】{r}But, I dunno— with everything that's{r}happened, everybody's changed a{w}{c}【Kazamatsuri】{r}lot, huh.{w}{c}",
-   "tl": "But, I dunno— with everything that's happened, everybody's changed a lot, huh."
+   "en": "【Kazamatsuri】{r}But I dunno— after all that,{r}everybody's changed a lot, huh.{w}{c}",
+   "tl": "But I dunno— after all that, everybody's changed a lot, huh."
   },
   {
    "id": "SC_S/333/246/12",
@@ -9798,8 +9798,8 @@
   {
    "id": "SC_S/333/265/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}はじめて会った時から、{r}俺はお前が気に入らなかった。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}Ever since we first met, I didn't{r}like you.{w}{c}",
-   "tl": "Ever since we first met, I didn't like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}I never liked you, right from the{r}day we met.{w}{c}",
+   "tl": "I never liked you, right from the / day we met."
   },
   {
    "id": "SC_S/333/265/1",
@@ -9857,8 +9857,8 @@
   {
    "id": "SC_S/333/266/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【風祭】{r}はじめて会った時から、{r}俺はお前が気に入らなかった。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}Ever since we first met, I didn't{r}like you.{w}{c}",
-   "tl": "Ever since we first met, I didn't like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02014}【Kazamatsuri】{r}I never liked you, right from the{r}day we met.{w}{c}",
+   "tl": "I never liked you, right from the / day we met."
   },
   {
    "id": "SC_S/333/266/1",
@@ -9989,20 +9989,20 @@
   {
    "id": "SC_S/333/267/2",
    "jp": "【御神槌】{r}・・・それにしても、{w}{c}",
-   "en": "【Mikazuchi】{r}...Even so,{w}{c}",
-   "tl": "...Even so,"
+   "en": "【Mikazuchi】{r}...But my,{w}{c}",
+   "tl": "...But my,"
   },
   {
    "id": "SC_S/333/267/3",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w10}【御神槌】{r}ふふふッ―――、{r}どうしたのです、その格好は？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w10}【Mikazuchi】{r}heh heh— what has happened to you,{r}dressed like that?{w}{c}",
-   "tl": "heh heh— what has happened to you, dressed like that?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02102}{xa30324}{w10}【Mikazuchi】{r}heh heh— whatever has happened to{r}your clothes?{w}{c}",
+   "tl": "heh heh— whatever has happened to / your clothes?"
   },
   {
    "id": "SC_S/333/267/4",
    "jp": "【御神槌】{r}まるで、山野を走り通して{r}来たかのように、{w}{c}",
-   "en": "【Mikazuchi】{r}Why, you look as though you ran all{r}the way across the hills and{w}{c}【Mikazuchi】{r}fields,{w}{c}",
-   "tl": "Why, you look as though you ran all the way across the hills and fields,"
+   "en": "【Mikazuchi】{r}Why, you look as if you ran across{r}the hills and fields,{w}{c}",
+   "tl": "Why, you look as if you ran across the hills and fields,"
   },
   {
    "id": "SC_S/333/267/5",
@@ -10024,8 +10024,8 @@
   {
    "id": "SC_S/333/268/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【御神槌】{r}ふふふッ―――、{r}貴方らしいお答えだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— an answer just like you.{w}{c}",
-   "tl": "Heh heh— an answer just like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— how very like you.{w}{c}",
+   "tl": "Heh heh— how very like you."
   },
   {
    "id": "SC_S/333/268/2",
@@ -10041,8 +10041,8 @@
   {
    "id": "SC_S/333/269/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【御神槌】{r}ふふふッ―――、{r}貴方らしいお答えだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— an answer just like you.{w}{c}",
-   "tl": "Heh heh— an answer just like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— how very like you.{w}{c}",
+   "tl": "Heh heh— how very like you."
   },
   {
    "id": "SC_S/333/269/2",
@@ -10058,8 +10058,8 @@
   {
    "id": "SC_S/333/270/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【御神槌】{r}ふふふッ―――、{r}貴方らしいお答えだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— an answer just like you.{w}{c}",
-   "tl": "Heh heh— an answer just like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— how very like you.{w}{c}",
+   "tl": "Heh heh— how very like you."
   },
   {
    "id": "SC_S/333/270/2",
@@ -10075,8 +10075,8 @@
   {
    "id": "SC_S/333/271/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【御神槌】{r}ふふふッ―――、{r}貴方らしいお答えだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— an answer just like you.{w}{c}",
-   "tl": "Heh heh— an answer just like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02100}{xa30324}{w1}【Mikazuchi】{r}Heh heh— how very like you.{w}{c}",
+   "tl": "Heh heh— how very like you."
   },
   {
    "id": "SC_S/333/271/2",
@@ -10098,8 +10098,8 @@
   {
    "id": "SC_S/333/272/2",
    "jp": "【御神槌】{r}よろしければ水と{l}聖餅{(}パ　ン{)}でも・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}If you like, some water and bread,{r}perhaps...{w}{c}",
-   "tl": "If you like, some water and bread, perhaps..."
+   "en": "【Mikazuchi】{r}If you like, some water and blessed{r}bread, perhaps...{w}{c}",
+   "tl": "If you like, some water and blessed / bread, perhaps..."
   },
   {
    "id": "SC_S/333/272/3",
@@ -10121,8 +10121,8 @@
   {
    "id": "SC_S/333/273/2",
    "jp": "【御神槌】{r}よろしければ水と{l}聖餅{(}パ　ン{)}でも・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}If you like, some water and bread,{r}perhaps...{w}{c}",
-   "tl": "If you like, some water and bread, perhaps..."
+   "en": "【Mikazuchi】{r}If you like, some water and blessed{r}bread, perhaps...{w}{c}",
+   "tl": "If you like, some water and blessed / bread, perhaps..."
   },
   {
    "id": "SC_S/333/273/3",
@@ -10144,8 +10144,8 @@
   {
    "id": "SC_S/333/274/2",
    "jp": "【御神槌】{r}よろしければ水と{l}聖餅{(}パ　ン{)}でも・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}If you like, some water and bread,{r}perhaps...{w}{c}",
-   "tl": "If you like, some water and bread, perhaps..."
+   "en": "【Mikazuchi】{r}If you like, some water and blessed{r}bread, perhaps...{w}{c}",
+   "tl": "If you like, some water and blessed / bread, perhaps..."
   },
   {
    "id": "SC_S/333/274/3",
@@ -10167,8 +10167,8 @@
   {
    "id": "SC_S/333/275/2",
    "jp": "【御神槌】{r}よろしければ水と{l}聖餅{(}パ　ン{)}でも・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}If you like, some water and bread,{r}perhaps...{w}{c}",
-   "tl": "If you like, some water and bread, perhaps..."
+   "en": "【Mikazuchi】{r}If you like, some water and blessed{r}bread, perhaps...{w}{c}",
+   "tl": "If you like, some water and blessed / bread, perhaps..."
   },
   {
    "id": "SC_S/333/275/3",
@@ -10190,8 +10190,8 @@
   {
    "id": "SC_S/333/276/2",
    "jp": "【御神槌】{r}よろしければ水と{l}聖餅{(}パ　ン{)}でも・・・。{w}{c}",
-   "en": "【Mikazuchi】{r}If you like, some water and bread,{r}perhaps...{w}{c}",
-   "tl": "If you like, some water and bread, perhaps..."
+   "en": "【Mikazuchi】{r}If you like, some water and blessed{r}bread, perhaps...{w}{c}",
+   "tl": "If you like, some water and blessed / bread, perhaps..."
   },
   {
    "id": "SC_S/333/276/3",
@@ -10331,8 +10331,8 @@
   {
    "id": "SC_S/333/280/4",
    "jp": "【御神槌】{r}その中で―――そんな世の中でも、{r}稀に変わらぬものがある。{w}{c}",
-   "en": "【Mikazuchi】{r}Amid it all— even in such a world,{r}there are rare things that do not{w}{c}【Mikazuchi】{r}change.{w}{c}",
-   "tl": "Amid it all— even in such a world, there are rare things that do not change."
+   "en": "【Mikazuchi】{r}Yet even in such a world, there are{r}rare things that never change.{w}{c}",
+   "tl": "Yet even in such a world, there are rare things that never change."
   },
   {
    "id": "SC_S/333/280/5",
@@ -10567,8 +10567,8 @@
   {
    "id": "SC_S/333/290/8",
    "jp": "【御神槌】{r}そして、その中で良きものとして{r}その姿を皆の心へと残した。{w}{c}",
-   "en": "【Mikazuchi】{r}and amid it all, left your image in{r}everyone's hearts as something{w}{c}【Mikazuchi】{r}good.{w}{c}",
-   "tl": "and amid it all, left your image in everyone's hearts as something good."
+   "en": "【Mikazuchi】{r}and amid it all, left your image in{r}every heart as something good.{w}{c}",
+   "tl": "and amid it all, left your image in every heart as something good."
   },
   {
    "id": "SC_S/333/290/9",
@@ -10585,8 +10585,8 @@
   {
    "id": "SC_S/333/290/11",
    "jp": "【御神槌】{r}人として―――あらゆる善きこと、{r}悪しき事を見、経験し―――、{w}{c}",
-   "en": "【Mikazuchi】{r}and as a human being— see and{r}experience all things good and{w}{c}【Mikazuchi】{r}evil—{w}{c}",
-   "tl": "and as a human being— see and experience all things good and evil—"
+   "en": "【Mikazuchi】{r}and as a human being— see and{r}experience all good and evil—{w}{c}",
+   "tl": "and as a human being— see and experience all good and evil—"
   },
   {
    "id": "SC_S/333/290/12",
@@ -10609,8 +10609,8 @@
   {
    "id": "SC_S/333/290/15",
    "jp": "【御神槌】{r}常に《{l}心{(}ここ{)}》にあって、{r}皆を支えてゆくのです。{w}{c}",
-   "en": "【Mikazuchi】{r}but will always be \"here,\" and go on{r}supporting them all.{w}{c}",
-   "tl": "but will always be \"here,\" and go on supporting them all."
+   "en": "【Mikazuchi】{r}but will always be here, in their{r}hearts, ever supporting them all.{w}{c}",
+   "tl": "but will always be here, in their / hearts, ever supporting them all."
   },
   {
    "id": "SC_S/333/290/16",
@@ -10699,8 +10699,8 @@
   {
    "id": "SC_S/333/291/1",
    "jp": "【弥勒】{r}蓬莱寺じゃあるまいし、{r}どうしてこんな所に・・・？{w}{c}",
-   "en": "【Miroku】{r}You are not Horaiji, so why would{r}you come to a place like this...?{w}{c}",
-   "tl": "You are not Horaiji, so why would you come to a place like this...?"
+   "en": "【Miroku】{r}Horaiji I might expect, but what{r}brings you to a place like this...?{w}{c}",
+   "tl": "Horaiji I might expect, but what / brings you to a place like this...?"
   },
   {
    "id": "SC_S/333/291/2",
@@ -10804,8 +10804,8 @@
   {
    "id": "SC_S/333/294/8",
    "jp": "【弥勒】{r}顔形が似ても似つかない他人に{r}なりきるための道具だ。{w}{c}",
-   "en": "【Miroku】{r}is a tool for becoming someone else{r}whose face looks nothing like{w}{c}【Miroku】{r}yours.{w}{c}",
-   "tl": "is a tool for becoming someone else whose face looks nothing like yours."
+   "en": "【Miroku】{r}is a tool for becoming someone with{r}a face nothing like yours.{w}{c}",
+   "tl": "is a tool for becoming someone with a face nothing like yours."
   },
   {
    "id": "SC_S/333/294/9",
@@ -10834,8 +10834,8 @@
   {
    "id": "SC_S/333/294/13",
    "jp": "【弥勒】{r}それは、面をつけるだけで、{r}それをつけた人間自体が{l}豹変{(}ひょうへん{)}する事を、{w}{c}",
-   "en": "【Miroku】{r}lies in this: that merely by putting{r}on a mask, the wearer is utterly{w}{c}【Miroku】{r}transformed,{w}{c}",
-   "tl": "lies in this: that merely by putting on a mask, the wearer is utterly transformed,"
+   "en": "【Miroku】{r}lies here: merely by donning a mask,{r}the wearer is utterly transformed,{w}{c}",
+   "tl": "lies here: merely by donning a mask, the wearer is utterly transformed,"
   },
   {
    "id": "SC_S/333/294/14",
@@ -10852,8 +10852,8 @@
   {
    "id": "SC_S/333/294/16",
    "jp": "【弥勒】{r}ひとたび面をつければ、{r}その豹変こそが{l}真{(}まこと{)}となるのだ。{w}{c}",
-   "en": "【Miroku】{r}once the mask is on, that{r}transformation itself becomes the{w}{c}【Miroku】{r}truth.{w}{c}",
-   "tl": "once the mask is on, that transformation itself becomes the truth."
+   "en": "【Miroku】{r}once it is on, that transformation{r}itself becomes the truth.{w}{c}",
+   "tl": "once it is on, that transformation itself becomes the truth."
   },
   {
    "id": "SC_S/333/294/17",
@@ -10911,8 +10911,8 @@
   {
    "id": "SC_S/333/295/3",
    "jp": "【弥勒】{r}面を用いた能や狂言は、{r}面という道具を介するにも関わらず、{w}{c}",
-   "en": "【Miroku】{r}Noh and Kyogen performed with masks,{r}even though they work through a{w}{c}【Miroku】{r}tool,{w}{c}",
-   "tl": "Noh and Kyogen performed with masks, even though they work through a tool,"
+   "en": "【Miroku】{r}masked Noh and Kyogen, even though{r}they work through a tool,{w}{c}",
+   "tl": "masked Noh and Kyogen, even though they work through a tool,"
   },
   {
    "id": "SC_S/333/295/4",
@@ -10934,8 +10934,8 @@
   {
    "id": "SC_S/333/296/1",
    "jp": "【弥勒】{r}だからこそ面を用いた能狂言は{r}強力に{l}観{(}み{)}る者を{l}惹{(}ひ{)}きつけ、{w}{c}",
-   "en": "【Miroku】{r}That is exactly why masked Noh and{r}Kyogen draw in their audience so{w}{c}【Miroku】{r}strongly,{w}{c}",
-   "tl": "That is exactly why masked Noh and Kyogen draw in their audience so strongly,"
+   "en": "【Miroku】{r}That is precisely why masked Noh and{r}Kyogen enthrall their audience,{w}{c}",
+   "tl": "That is precisely why masked Noh and Kyogen enthrall their audience,"
   },
   {
    "id": "SC_S/333/296/2",
@@ -10946,8 +10946,8 @@
   {
    "id": "SC_S/333/296/3",
    "jp": "【弥勒】{r}彼は紛れもなく{r}{l}神代{(}かみよ{)}の神々と化し、{w}{c}",
-   "en": "【Miroku】{r}he unmistakably becomes the gods of{r}the age of gods,{w}{c}",
-   "tl": "he unmistakably becomes the gods of the age of gods,"
+   "en": "【Miroku】{r}he unmistakably becomes the gods of{r}the divine age,{w}{c}",
+   "tl": "he unmistakably becomes the gods of / the divine age,"
   },
   {
    "id": "SC_S/333/296/4",
@@ -10998,8 +10998,8 @@
   {
    "id": "SC_S/333/298/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【弥勒】{r}俺など、時々それがそら恐ろしくなる{r}時すらあるというのに・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}Even I sometimes find it rather{r}frightening...{w}{c}",
-   "tl": "Even I sometimes find it rather frightening..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02200}【Miroku】{r}I, for one, sometimes find it rather{r}frightening...{w}{c}",
+   "tl": "I, for one, sometimes find it rather / frightening..."
   },
   {
    "id": "SC_S/333/298/3",
@@ -11050,14 +11050,14 @@
   {
    "id": "SC_S/333/300/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02206}【弥勒】{r}ただ、面のもつ《力》を{r}そら恐ろしく感じる時は{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}Only that there are times when the{r}\"power\" of a mask feels rather{w}{c}【Miroku】{r}frightening,{w}{c}",
-   "tl": "Only that there are times when the \"power\" of a mask feels rather frightening,"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02206}【Miroku】{r}Only that there are times a mask's{r}\"power\" feels rather frightening,{w}{c}",
+   "tl": "Only that there are times a mask's \"power\" feels rather frightening,"
   },
   {
    "id": "SC_S/333/300/3",
    "jp": "【弥勒】{r}職人である俺にも、{r}度々ある・・・。{w}{c}",
-   "en": "【Miroku】{r}often, even to me, a craftsman...{w}{c}",
-   "tl": "often, even to me, a craftsman..."
+   "en": "【Miroku】{r}there are often times a mask's{r}\"power\" feels rather frightening...{w}{c}",
+   "tl": "there are often times a mask's / \"power\" feels rather frightening..."
   },
   {
    "id": "SC_S/333/300/4",
@@ -11108,8 +11108,8 @@
   {
    "id": "SC_S/333/302/2",
    "jp": "【弥勒】{r}面を用いた能狂言が人を{l}惹{(}ひ{)}きつける{r}作用を思い浮かべてもそれは同じだ。{w}{c}",
-   "en": "【Miroku】{r}and the same goes if you picture how{r}masked Noh and Kyogen draw people{w}{c}【Miroku】{r}in.{w}{c}",
-   "tl": "and the same goes if you picture how masked Noh and Kyogen draw people in."
+   "en": "【Miroku】{r}or by picturing how masked Noh and{r}Kyogen draw people in.{w}{c}",
+   "tl": "or by picturing how masked Noh and Kyogen draw people in."
   },
   {
    "id": "SC_S/333/302/3",
@@ -11142,8 +11142,8 @@
   {
    "id": "SC_S/333/304/1",
    "jp": "【弥勒】{r}とっかえひっかえ―――、{r}嫌な面はつけなくてよし。{w}{c}",
-   "en": "【Miroku】{r}Swap one for another— and never wear{r}a mask you dislike.{w}{c}",
-   "tl": "Swap one for another— and never wear a mask you dislike."
+   "en": "【Miroku】{r}Swap one for another— no need to{r}wear a mask you dislike.{w}{c}",
+   "tl": "Swap one for another— no need to / wear a mask you dislike."
   },
   {
    "id": "SC_S/333/304/2",
@@ -11249,8 +11249,8 @@
   {
    "id": "SC_S/333/305/2",
    "jp": "【弥勒】{r}今まで君が{l}感情{(}おもい{)}を{r}ぶつけてきた仲間を・・・。{w}{c}",
-   "en": "【Miroku】{r}The comrades you have poured your{r}feelings into until now...{w}{c}",
-   "tl": "The comrades you have poured your feelings into until now..."
+   "en": "【Miroku】{r}The comrades you have bared your{r}heart to all this time...{w}{c}",
+   "tl": "The comrades you have bared your / heart to all this time..."
   },
   {
    "id": "SC_S/333/305/3",
@@ -11358,8 +11358,8 @@
   {
    "id": "SC_S/333/310/2",
    "jp": "【弥勒】{r}これでも表情を見分け、{r}{l}彫り込む{(}うつ{)}事で食っている者だ。{w}{c}",
-   "en": "【Miroku】{r}I do make my living reading{r}expressions and carving them, after{w}{c}【Miroku】{r}all.{w}{c}",
-   "tl": "I do make my living reading expressions and carving them, after all."
+   "en": "【Miroku】{r}I make my living reading expressions{r}and carving them, after all.{w}{c}",
+   "tl": "I make my living reading expressions and carving them, after all."
   },
   {
    "id": "SC_S/333/310/3",
@@ -11546,8 +11546,8 @@
   {
    "id": "SC_S/333/314/13",
    "jp": "【弥勒】{r}また、その後で素顔を忘れずに{r}面を脱ぐ事ができるのか―――。{w}{c}",
-   "en": "【Miroku】{r}And afterward, will you be able to{r}take it off without forgetting your{w}{c}【Miroku】{r}true face—?{w}{c}",
-   "tl": "And afterward, will you be able to take it off without forgetting your true face—?"
+   "en": "【Miroku】{r}And afterward, can you take it off{r}without forgetting your true face—?{w}{c}",
+   "tl": "And afterward, can you take it off without forgetting your true face—?"
   },
   {
    "id": "SC_S/333/314/14",
@@ -11639,8 +11639,8 @@
   {
    "id": "SC_S/333/318/2",
    "jp": "【奈涸】{r}{l}無{(}タ{)}{l}償{(}ダ{)}でもらうことになるが・・・、{r}それでもかまわないのかな？{w}{c}",
-   "en": "【Nagare】{r}I'd be taking it for nothing...{r}Would that still be all right with{w}{c}【Nagare】{r}you?{w}{c}",
-   "tl": "I'd be taking it for nothing... Would that still be all right with you?"
+   "en": "【Nagare】{r}I'd be taking it for nothing...{r}Is that still all right with you?{w}{c}",
+   "tl": "I'd be taking it for nothing... / Is that still all right with you?"
   },
   {
    "id": "SC_S/333/318/3",
@@ -11821,8 +11821,8 @@
   {
    "id": "SC_S/333/328/2",
    "jp": "【奈涸】{r}富士の影響で、うちの中庭の桜も{r}まだ見頃なんだ。{w}{c}",
-   "en": "【Nagare】{r}Thanks to Fuji, the cherry tree in{r}our inner garden is still in bloom.{w}{c}",
-   "tl": "Thanks to Fuji, the cherry tree in our inner garden is still in bloom."
+   "en": "【Nagare】{r}Thanks to Mt. Fuji, the cherry tree{r}in our courtyard is still in bloom.{w}{c}",
+   "tl": "Thanks to Mt. Fuji, the cherry tree / in our courtyard is still in bloom."
   },
   {
    "id": "SC_S/333/328/3",
@@ -11863,8 +11863,8 @@
   {
    "id": "SC_S/333/328/9",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w30}{ef13x+000y+000w+000h+000s3bi3}{bg4259}{ef13x+000y+000w+000h+000s3ci3}{ch02303}【奈涸】{r}{l}涼浬{(}いもうと{)}の事を思えば、すぐにでも迎えに{r}行ってやるべきだったのかもしれない。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w30}{ef13x+000y+000w+000h+000s3bi3}{bg4259}{ef13x+000y+000w+000h+000s3ci3}{ch02303}【Nagare】{r}Thinking of Suzuri, my sister,{r}perhaps I should have gone to fetch{w}{c}【Nagare】{r}her at once.{w}{c}",
-   "tl": "Thinking of Suzuri, my sister, perhaps I should have gone to fetch her at once."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w30}{ef13x+000y+000w+000h+000s3bi3}{bg4259}{ef13x+000y+000w+000h+000s3ci3}{ch02303}【Nagare】{r}For my sister Suzuri's sake, perhaps{r}I should have fetched her at once.{w}{c}",
+   "tl": "For my sister Suzuri's sake, perhaps I should have fetched her at once."
   },
   {
    "id": "SC_S/333/328/10",
@@ -11911,8 +11911,8 @@
   {
    "id": "SC_S/333/328/17",
    "jp": "【奈涸】{r}飛水を在るべき正しい姿に{r}戻して欲しかった・・・。{w}{c}",
-   "en": "【Nagare】{r}I wanted her to restore the Hisui to{r}what they rightly should be...{w}{c}",
-   "tl": "I wanted her to restore the Hisui to what they rightly should be..."
+   "en": "【Nagare】{r}I wanted her to restore the Hisui{r}School to its rightful form...{w}{c}",
+   "tl": "I wanted her to restore the Hisui / School to its rightful form..."
   },
   {
    "id": "SC_S/333/328/18",
@@ -11923,14 +11923,14 @@
   {
    "id": "SC_S/333/328/19",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02303}【奈涸】{r}飛水流が奉じる聖獣・玄武は{r}北の護り―――。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02303}【Nagare】{r}The Black Tortoise the Hisui School{r}reveres is the guardian of the{w}{c}【Nagare】{r}north—{w}{c}",
-   "tl": "The Black Tortoise the Hisui School reveres is the guardian of the north—"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02303}【Nagare】{r}The Black Tortoise, revered by the{r}Hisui School, guards the north—{w}{c}",
+   "tl": "The Black Tortoise, revered by the Hisui School, guards the north—"
   },
   {
    "id": "SC_S/333/328/20",
    "jp": "【奈涸】{r}俺は江戸の護りとなるべく、{r}この地で妹を待ちつづけた。{w}{c}",
-   "en": "【Nagare】{r}So I became Edo's guard, and went on{r}waiting for my sister here.{w}{c}",
-   "tl": "So I became Edo's guard, and went on waiting for my sister here."
+   "en": "【Nagare】{r}Meaning to be Edo's guard, I went{r}on waiting for my sister here.{w}{c}",
+   "tl": "Meaning to be Edo's guard, I went / on waiting for my sister here."
   },
   {
    "id": "SC_S/333/328/21",
@@ -11959,14 +11959,14 @@
   {
    "id": "SC_S/333/328/25",
    "jp": "【奈涸】{r}その後、宗主として里を{r}徳川の捨て駒としてではなく、{w}{c}",
-   "en": "【Nagare】{r}and then, as its head, lead the{r}village not as the Tokugawa's{w}{c}【Nagare】{r}pawns,{w}{c}",
-   "tl": "and then, as its head, lead the village not as the Tokugawa's pawns,"
+   "en": "【Nagare】{r}then, as its head, lead the village{r}not as the Tokugawa's pawns,{w}{c}",
+   "tl": "then, as its head, lead the village not as the Tokugawa's pawns,"
   },
   {
    "id": "SC_S/333/328/26",
    "jp": "【奈涸】{r}尊べる主の元に命を賭ける、{r}本来の姿へと戻してくれる事が、{w}{c}",
-   "en": "【Nagare】{r}but back to its true form, staking{r}their lives for a master worth{w}{c}【Nagare】{r}revering...{w}{c}",
-   "tl": "but back to its true form, staking their lives for a master worth revering..."
+   "en": "【Nagare】{r}but back to its true self, serving a{r}master worth dying for...{w}{c}",
+   "tl": "but back to its true self, serving a master worth dying for..."
   },
   {
    "id": "SC_S/333/328/27",
@@ -11977,8 +11977,8 @@
   {
    "id": "SC_S/333/328/28",
    "jp": "【奈涸】{r}裏切りという名の汚名を、あいつが{r}その手で絶ってくれる事が・・・。{w}{c}",
-   "en": "【Nagare】{r}That she would sever, by her own{r}hand, the stain called betrayal...{w}{c}",
-   "tl": "That she would sever, by her own hand, the stain called betrayal..."
+   "en": "【Nagare】{r}That she would wipe away, by her own{r}hand, the disgrace of betrayal...{w}{c}",
+   "tl": "That she would wipe away, by her own / hand, the disgrace of betrayal..."
   },
   {
    "id": "SC_S/333/328/29",
@@ -12082,8 +12082,8 @@
   {
    "id": "SC_S/333/331/2",
    "jp": "【奈涸】{r}全てが終わった今、俺がいかに{r}この生を持て余しているか・・・。{w}{c}",
-   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with this life of{w}{c}【Nagare】{r}mine...{w}{c}",
-   "tl": "Now that it's all over, how little I know what to do with this life of mine..."
+   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with my life...{w}{c}",
+   "tl": "Now that it's all over, how little I know what to do with my life..."
   },
   {
    "id": "SC_S/333/331/3",
@@ -12111,8 +12111,8 @@
   {
    "id": "SC_S/333/332/2",
    "jp": "【奈涸】{r}全てが終わった今、俺がいかに{r}この生を持て余しているか・・・。{w}{c}",
-   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with this life of{w}{c}【Nagare】{r}mine...{w}{c}",
-   "tl": "Now that it's all over, how little I know what to do with this life of mine..."
+   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with my life...{w}{c}",
+   "tl": "Now that it's all over, how little I know what to do with my life..."
   },
   {
    "id": "SC_S/333/332/3",
@@ -12140,8 +12140,8 @@
   {
    "id": "SC_S/333/333/2",
    "jp": "【奈涸】{r}全てが終わった今、俺がいかに{r}この生を持て余しているか・・・。{w}{c}",
-   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with this life of{w}{c}【Nagare】{r}mine...{w}{c}",
-   "tl": "Now that it's all over, how little I know what to do with this life of mine..."
+   "en": "【Nagare】{r}Now that it's all over, how little I{r}know what to do with my life...{w}{c}",
+   "tl": "Now that it's all over, how little I know what to do with my life..."
   },
   {
    "id": "SC_S/333/333/3",
@@ -12222,8 +12222,8 @@
   {
    "id": "SC_S/333/335/5",
    "jp": "【奈涸】{r}あれほど感じていた虚しさが、{r}今は微塵もない。{w}{c}",
-   "en": "【Nagare】{r}That emptiness I felt so{r}strongly—there isn't a trace of it{w}{c}【Nagare】{r}now.{w}{c}",
-   "tl": "That emptiness I felt so strongly—there isn't a trace of it now."
+   "en": "【Nagare】{r}That emptiness I felt so strongly—{r}there's not a trace of it now.{w}{c}",
+   "tl": "That emptiness I felt so strongly— there's not a trace of it now."
   },
   {
    "id": "SC_S/333/335/6",
@@ -12404,8 +12404,8 @@
   {
    "id": "SC_S/333/339/9",
    "jp": "【奈涸】{r}実をいうと、ちょうどいいところに{r}来てくれたと思っていたんだ。{w}{c}",
-   "en": "【Nagare】{r}Truth be told, I was thinking you{r}came at just the right time.{w}{c}",
-   "tl": "Truth be told, I was thinking you came at just the right time."
+   "en": "【Nagare】{r}Truth be told, you've come at just{r}the right time.{w}{c}",
+   "tl": "Truth be told, you've come at just / the right time."
   },
   {
    "id": "SC_S/333/339/10",
@@ -12491,8 +12491,8 @@
   {
    "id": "SC_S/333/343/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【壬生】{r}本当に俺がもらってもいいのか？{r}こんな大切な物を・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}Is it really all right for me to{r}have this? Something this{w}{c}【Mibu】{r}precious...{w}{c}",
-   "tl": "Is it really all right for me to have this? Something this precious..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02406}【Mibu】{r}Can I really accept this? Something{r}this precious...{w}{c}",
+   "tl": "Can I really accept this? Something this precious..."
   },
   {
    "id": "SC_S/333/343/1",
@@ -12528,14 +12528,14 @@
   {
    "id": "SC_S/333/343/6",
    "jp": "【壬生】{r}かの《{l}忠臣蔵{(}ちゅうしんぐら{)}》で{r}有名な忠義の臣、{w}{c}",
-   "en": "【Mibu】{r}Here rest the loyal retainers made{r}famous by the Chushingura,{w}{c}",
-   "tl": "Here rest the loyal retainers made famous by the Chushingura,"
+   "en": "【Mibu】{r}Here rest the loyal retainer famed{r}from Chushingura, Kuranosuke Oishi,{w}{c}",
+   "tl": "Here rest the loyal retainer famed / from Chushingura, Kuranosuke Oishi,"
   },
   {
    "id": "SC_S/333/343/7",
    "jp": "【壬生】{r}{l}大石内蔵助{(}おおいしくらのすけ{)}をはじめとする{r}義士たちと、{w}{c}",
-   "en": "【Mibu】{r}Kuranosuke Oishi and the other loyal{r}ronin,{w}{c}",
-   "tl": "Kuranosuke Oishi and the other loyal ronin,"
+   "en": "【Mibu】{r}the ronin who followed him,{w}{c}",
+   "tl": "the ronin who followed him,"
   },
   {
    "id": "SC_S/333/343/8",
@@ -12616,8 +12616,8 @@
   {
    "id": "SC_S/333/345/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}{xa30376}【壬生】{r}フッ、{r}お前らしい答えだな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}{xa30376}【Mibu】{r}Heh. An answer just like you.{w}{c}",
-   "tl": "Heh. An answer just like you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}{xa30376}【Mibu】{r}Heh. Just the sort of answer I'd{r}expect from you.{w}{c}",
+   "tl": "Heh. Just the sort of answer I'd / expect from you."
   },
   {
    "id": "SC_S/333/345/1",
@@ -12662,8 +12662,8 @@
   {
    "id": "SC_S/333/347/1",
    "jp": "【壬生】{r}お前には向上心がある。{r}闘う事こそが強くなる事ならば、{w}{c}",
-   "en": "【Mibu】{r}You have the will to better{r}yourself. If fighting is what makes{w}{c}【Mibu】{r}you strong,{w}{c}",
-   "tl": "You have the will to better yourself. If fighting is what makes you strong,"
+   "en": "【Mibu】{r}You have the will to improve. If{r}fighting is what makes you strong,{w}{c}",
+   "tl": "You have the will to improve. If fighting is what makes you strong,"
   },
   {
    "id": "SC_S/333/347/2",
@@ -12685,8 +12685,8 @@
   {
    "id": "SC_S/333/348/1",
    "jp": "【壬生】{r}お前には向上心がある。{r}闘う事こそが強くなる事ならば、{w}{c}",
-   "en": "【Mibu】{r}You have the will to better{r}yourself. If fighting is what makes{w}{c}【Mibu】{r}you strong,{w}{c}",
-   "tl": "You have the will to better yourself. If fighting is what makes you strong,"
+   "en": "【Mibu】{r}You strive to better yourself. If{r}fighting is what makes you strong,{w}{c}",
+   "tl": "You strive to better yourself. If / fighting is what makes you strong,"
   },
   {
    "id": "SC_S/333/348/2",
@@ -12708,8 +12708,8 @@
   {
    "id": "SC_S/333/349/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}そういいながらも、いざ闘いになれば{r}誰より勇敢に先陣を切る。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}Yet you say that, and when the fight{r}comes, you charge in first, braver{w}{c}【Mibu】{r}than anyone.{w}{c}",
-   "tl": "Yet you say that, and when the fight comes, you charge in first, braver than anyone."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}Yet you say so, and in a fight you{r}lead the charge, bravest of all.{w}{c}",
+   "tl": "Yet you say so, and in a fight you / lead the charge, bravest of all."
   },
   {
    "id": "SC_S/333/349/2",
@@ -12754,8 +12754,8 @@
   {
    "id": "SC_S/333/351/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}そういいながらも、いざ闘いになれば{r}誰より勇敢に先陣を切る。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}Yet you say that, and when the fight{r}comes, you charge in first, braver{w}{c}【Mibu】{r}than anyone.{w}{c}",
-   "tl": "Yet you say that, and when the fight comes, you charge in first, braver than anyone."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}Yet you say so, and in a fight you{r}lead the charge, bravest of all.{w}{c}",
+   "tl": "Yet you say so, and in a fight you / lead the charge, bravest of all."
   },
   {
    "id": "SC_S/333/351/2",
@@ -12800,14 +12800,14 @@
   {
    "id": "SC_S/333/353/3",
    "jp": "【壬生】{r}俺は―――、{w}{c}",
-   "en": "【Mibu】{r}What—{w}{c}",
-   "tl": "What—"
+   "en": "【Mibu】{r}I—{w}{c}",
+   "tl": "I—"
   },
   {
    "id": "SC_S/333/353/4",
    "jp": "【壬生】{r}何のために、{r}生きていけばいいのか・・・。{w}{c}",
-   "en": "【Mibu】{r}should I be living for...?{w}{c}",
-   "tl": "should I be living for...?"
+   "en": "【Mibu】{r}what should I be living for...?{w}{c}",
+   "tl": "what should I be living for...?"
   },
   {
    "id": "SC_S/333/353/5",
@@ -12836,26 +12836,26 @@
   {
    "id": "SC_S/333/353/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}この刀と出会って、{r}俺は初めて気付いたんだ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Meeting this sword, I realized for{r}the first time.{w}{c}",
-   "tl": "Meeting this sword, I realized for the first time."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Meeting this sword, I asked myself{r}for the first time:{w}{c}",
+   "tl": "Meeting this sword, I asked myself / for the first time:"
   },
   {
    "id": "SC_S/333/353/10",
    "jp": "【壬生】{r}俺は―――、{w}{c}",
-   "en": "【Mibu】{r}What—{w}{c}",
-   "tl": "What—"
+   "en": "【Mibu】{r}I—{w}{c}",
+   "tl": "I—"
   },
   {
    "id": "SC_S/333/353/11",
    "jp": "【壬生】{r}一体何のために、{r}人を斬るのか、と・・・。{w}{c}",
-   "en": "【Mibu】{r}Just what am I cutting people down{r}for, I asked...{w}{c}",
-   "tl": "Just what am I cutting people down for, I asked..."
+   "en": "【Mibu】{r}just what is it I cut people down{r}for...?{w}{c}",
+   "tl": "just what is it I cut people down / for...?"
   },
   {
    "id": "SC_S/333/353/12",
    "jp": "【壬生】{r}新撰組を抜けてから、{r}今もまだ、考えている。{w}{c}",
-   "en": "【Mibu】{r}Since leaving the Shinsengumi, I am{r}still thinking about it.{w}{c}",
-   "tl": "Since leaving the Shinsengumi, I am still thinking about it."
+   "en": "【Mibu】{r}I have been thinking it over since I{r}left the Shinsengumi, and still am.{w}{c}",
+   "tl": "I have been thinking it over since I / left the Shinsengumi, and still am."
   },
   {
    "id": "SC_S/333/353/13",
@@ -13043,8 +13043,8 @@
   {
    "id": "SC_S/333/362/0",
    "jp": "【壬生】{r}・・・そうか。{r}お前には関係のない話だったな。{w}{c}",
-   "en": "【Mibu】{r}...I see. It had nothing to do with{r}you.{w}{c}",
-   "tl": "...I see. It had nothing to do with you."
+   "en": "【Mibu】{r}...I see. That was none of your{r}concern, was it.{w}{c}",
+   "tl": "...I see. That was none of your / concern, was it."
   },
   {
    "id": "SC_S/333/362/1",
@@ -13101,14 +13101,14 @@
   {
    "id": "SC_S/333/364/4",
    "jp": "【壬生】{r}護るために、この刀を{r}振るう術がある事を、{w}{c}",
-   "en": "【Mibu】{r}That there is a way to wield this{r}blade in order to protect,{w}{c}",
-   "tl": "That there is a way to wield this blade in order to protect,"
+   "en": "【Mibu】{r}That this blade can be wielded to{r}protect—{w}{c}",
+   "tl": "That this blade can be wielded to / protect—"
   },
   {
    "id": "SC_S/333/364/5",
    "jp": "【壬生】{r}俺とこの刀に{r}教えてくれた。{w}{c}",
-   "en": "【Mibu】{r}you taught me and this sword alike.{w}{c}",
-   "tl": "you taught me and this sword alike."
+   "en": "【Mibu】{r}that is what you taught me, and this{r}sword.{w}{c}",
+   "tl": "that is what you taught me, and this / sword."
   },
   {
    "id": "SC_S/333/364/6",
@@ -13225,8 +13225,8 @@
   {
    "id": "SC_S/333/367/1",
    "jp": "【們天丸】{r}わいは受け取れへん。{w}{c}",
-   "en": "【Montenmaru】{r}I can't take it off ya.{w}{c}",
-   "tl": "I can't take it off ya."
+   "en": "【Montenmaru】{r}I can't go acceptin' it.{w}{c}",
+   "tl": "I can't go acceptin' it."
   },
   {
    "id": "SC_S/333/367/2",
@@ -13657,8 +13657,8 @@
   {
    "id": "SC_S/333/379/23",
    "jp": "【們天丸】{r}今は、あの時{r}{pr25}らについてきて、{w}{c}",
-   "en": "【Montenmaru】{r}but now I'm real glad I tagged along{r}with you and the others back then,{w}{c}【Montenmaru】{r}{pr25}.{w}{c}",
-   "tl": "but now I'm real glad I tagged along with you and the others back then, {pr25}."
+   "en": "【Montenmaru】{r}but now I'm real glad I followed{r}{pr25} and the gang back{w}{c}【Montenmaru】{r}then.{w}{c}",
+   "tl": "but now I'm real glad I followed / {pr25} and the gang back then."
   },
   {
    "id": "SC_S/333/379/24",
@@ -14219,8 +14219,8 @@
   {
    "id": "SC_S/333/400/0",
    "jp": "【泰山】{r}な、なんでそんな顔すんだ。{r}お、おでは・・・、{w}{c}",
-   "en": "【Taizan】{r}Wh-Why ya makin' that face? I-I{r}just...{w}{c}",
-   "tl": "Wh-Why ya makin' that face? I-I just..."
+   "en": "【Taizan】{r}Wh-why ya makin' that face? I-I{r}just...{w}{c}",
+   "tl": "Wh-why ya makin' that face? I-I / just..."
   },
   {
    "id": "SC_S/333/400/1",
@@ -14231,8 +14231,8 @@
   {
    "id": "SC_S/333/400/2",
    "jp": "【泰山】{r}ほ、ほんどに、{r}いいのがっで・・・、{w}{c}",
-   "en": "【Taizan】{r}r-really, is it okay, I...{w}{c}",
-   "tl": "r-really, is it okay, I..."
+   "en": "【Taizan】{r}I was jus' wonderin' if it's{r}r-really okay...{w}{c}",
+   "tl": "I was jus' wonderin' if it's / r-really okay..."
   },
   {
    "id": "SC_S/333/400/3",
@@ -14266,8 +14266,8 @@
   {
    "id": "SC_S/333/401/3",
    "jp": "【泰山】{r}ほ、ほんどに、{r}いいのがっで・・・、{w}{c}",
-   "en": "【Taizan】{r}r-really, is it okay, I...{w}{c}",
-   "tl": "r-really, is it okay, I..."
+   "en": "【Taizan】{r}I was jus' wonderin' if it's{r}r-really okay...{w}{c}",
+   "tl": "I was jus' wonderin' if it's / r-really okay..."
   },
   {
    "id": "SC_S/333/401/4",
@@ -14283,8 +14283,8 @@
   {
    "id": "SC_S/333/402/0",
    "jp": "【泰山】{r}な、なんでそんな顔すんだ。{r}お、おでは・・・、{w}{c}",
-   "en": "【Taizan】{r}Wh-Why ya makin' that face? I-I{r}just...{w}{c}",
-   "tl": "Wh-Why ya makin' that face? I-I just..."
+   "en": "【Taizan】{r}Wh-why ya makin' that face? I-I{r}just...{w}{c}",
+   "tl": "Wh-why ya makin' that face? I-I / just..."
   },
   {
    "id": "SC_S/333/402/1",
@@ -14295,8 +14295,8 @@
   {
    "id": "SC_S/333/402/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02706}【泰山】{r}ほ、ほんどに、{r}いいのがっで・・・、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02706}【Taizan】{r}r-really, is it okay, I...{w}{c}",
-   "tl": "r-really, is it okay, I..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02706}【Taizan】{r}I was jus' wonderin' if it's{r}r-really okay...{w}{c}",
+   "tl": "I was jus' wonderin' if it's / r-really okay..."
   },
   {
    "id": "SC_S/333/402/3",
@@ -14406,8 +14406,8 @@
   {
    "id": "SC_S/333/405/10",
    "jp": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch02700}【泰山】{r}こうしで森の声を聞きながら、{r}遠ぐの町を眺めでるど、{w}{c}",
-   "en": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}When I sit like this, listenin' ta{r}the forest, lookin' at the town far{w}{c}【Taizan】{r}off,{w}{c}",
-   "tl": "When I sit like this, listenin' ta the forest, lookin' at the town far off,"
+   "en": "{w30}{ef13x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}Sittin' like this, listenin' ta the{r}forest, watchin' the town far off,{w}{c}",
+   "tl": "Sittin' like this, listenin' ta the / forest, watchin' the town far off,"
   },
   {
    "id": "SC_S/333/405/11",
@@ -14471,8 +14471,8 @@
   {
    "id": "SC_S/333/406/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}あーっはっはっはっは。{r}ぞんな風にいってぐれるなんで、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}A-ha ha ha ha! Ya sayin' somethin'{r}like that,{w}{c}",
-   "tl": "A-ha ha ha ha! Ya sayin' somethin' like that,"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}A-ha ha ha ha! Hearin' ya say{r}somethin' like that,{w}{c}",
+   "tl": "A-ha ha ha ha! Hearin' ya say / somethin' like that,"
   },
   {
    "id": "SC_S/333/406/1",
@@ -14562,8 +14562,8 @@
   {
    "id": "SC_S/333/411/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ど、どうじで{r}そんな顔するだあ～？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-Why ya makin' that face?{w}{c}",
-   "tl": "Wh-Why ya makin' that face?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}Wh-why ya makin' that face?{w}{c}",
+   "tl": "Wh-why ya makin' that face?"
   },
   {
    "id": "SC_S/333/411/1",
@@ -14624,14 +14624,14 @@
   {
    "id": "SC_S/333/415/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02700}【泰山】{r}おでには明日がある。{r}これは、{pr27}―――、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}I got a tomorrow. That's somethin',{r}{pr27}—{w}{c}",
-   "tl": "I got a tomorrow. That's somethin', {pr27}—"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02700}【Taizan】{r}I got a tomorrow. And that,{r}{pr27}—{w}{c}",
+   "tl": "I got a tomorrow. And that, / {pr27}—"
   },
   {
    "id": "SC_S/333/415/1",
    "jp": "【泰山】{r}おめが教えでぐれだ事だ。{w}{c}",
-   "en": "【Taizan】{r}you taught me.{w}{c}",
-   "tl": "you taught me."
+   "en": "【Taizan】{r}is somethin' you taught me.{w}{c}",
+   "tl": "is somethin' you taught me."
   },
   {
    "id": "SC_S/333/415/2",
@@ -14678,8 +14678,8 @@
   {
    "id": "SC_S/333/416/1",
    "jp": "【火邑】{r}待たせたな。{w}{c}",
-   "en": "【Homura】{r}Sorry ta keep ya waitin'.{w}{c}",
-   "tl": "Sorry ta keep ya waitin'."
+   "en": "【Homura】{r}Sorry to keep ya waitin'.{w}{c}",
+   "tl": "Sorry to keep ya waitin'."
   },
   {
    "id": "SC_S/333/416/2",
@@ -14831,14 +14831,14 @@
   {
    "id": "SC_S/333/419/8",
    "jp": "【火邑】{r}我が長州の革命の士―――、{r}{l}高杉晋作{(}たかすぎしんさく{)}殿からだッ！！{w}{c}",
-   "en": "【Homura】{r}From our very own Choshu{r}revolutionary—Lord Shinsaku{w}{c}【Homura】{r}Takasugi!!{w}{c}",
-   "tl": "From our very own Choshu revolutionary—Lord Shinsaku Takasugi!!"
+   "en": "【Homura】{r}From Choshu's own revolutionary—{r}Lord Shinsaku Takasugi!!{w}{c}",
+   "tl": "From Choshu's own revolutionary— / Lord Shinsaku Takasugi!!"
   },
   {
    "id": "SC_S/333/419/9",
    "jp": "【火邑】{r}前々から頼りにするなら{r}高杉殿と決めていたんだが、{w}{c}",
-   "en": "【Homura】{r}I made up my mind long ago that if I{r}was gonna rely on anyone, it'd be{w}{c}【Homura】{r}him,{w}{c}",
-   "tl": "I made up my mind long ago that if I was gonna rely on anyone, it'd be him,"
+   "en": "【Homura】{r}I'd made up my mind long ago: if I{r}leaned on anyone, it'd be him,{w}{c}",
+   "tl": "I'd made up my mind long ago: if I / leaned on anyone, it'd be him,"
   },
   {
    "id": "SC_S/333/419/10",
@@ -14855,8 +14855,8 @@
   {
    "id": "SC_S/333/419/12",
    "jp": "【火邑】{r}{l}尤{(}もっと{)}も、この手じゃァ筆は握れねェし、{r}俺様、そんなに利口じゃねェから、{w}{c}",
-   "en": "【Homura】{r}Mind you, I can't hold a brush with{r}these hands, and I ain't all that{w}{c}【Homura】{r}bright,{w}{c}",
-   "tl": "Mind you, I can't hold a brush with these hands, and I ain't all that bright,"
+   "en": "【Homura】{r}Mind you, these hands can't hold a{r}brush, and I ain't all that bright,{w}{c}",
+   "tl": "Mind you, these hands can't hold a / brush, and I ain't all that bright,"
   },
   {
    "id": "SC_S/333/419/13",
@@ -15043,14 +15043,14 @@
   {
    "id": "SC_S/333/423/2",
    "jp": "【火邑】{r}一方、今はこれからへの期待と{r}自分の役割の重さってもんに{w}{c}",
-   "en": "【Homura】{r}But now, what's ahead and how heavy{r}my part in it is—{w}{c}",
-   "tl": "But now, what's ahead and how heavy my part in it is—"
+   "en": "【Homura】{r}But now, thinkin' 'bout what's ahead{r}and how heavy my part is—{w}{c}",
+   "tl": "But now, thinkin' 'bout what's ahead / and how heavy my part is—"
   },
   {
    "id": "SC_S/333/423/3",
    "jp": "【火邑】{r}身震いが登ってきやがるッ。{w}{c}",
-   "en": "【Homura】{r}it's sendin' shivers right up me!{w}{c}",
-   "tl": "it's sendin' shivers right up me!"
+   "en": "【Homura】{r}I got shivers crawlin' right up my{r}spine!{w}{c}",
+   "tl": "I got shivers crawlin' right up my / spine!"
   },
   {
    "id": "SC_S/333/423/4",
@@ -15159,8 +15159,8 @@
   {
    "id": "SC_S/333/427/1",
    "jp": "【火邑】{r}当の俺様がこんな喜んでるんだ、{r}なにも気にする事ァねェさ。{w}{c}",
-   "en": "【Homura】{r}I'm the one goin', and I'm this{r}happy about it, so don't worry{w}{c}【Homura】{r}about a thing.{w}{c}",
-   "tl": "I'm the one goin', and I'm this happy about it, so don't worry about a thing."
+   "en": "【Homura】{r}I'm the one goin' and I'm thrilled,{r}so don't ya worry about a thing.{w}{c}",
+   "tl": "I'm the one goin' and I'm thrilled, / so don't ya worry about a thing."
   },
   {
    "id": "SC_S/333/427/2",
@@ -15193,8 +15193,8 @@
   {
    "id": "SC_S/333/429/1",
    "jp": "【火邑】{r}柳生も鬼道衆も龍閃組も{r}消えちまった今、{w}{c}",
-   "en": "【Homura】{r}Now that the Yagyu, the Kido Clan{r}and the Ryusengumi are all gone,{w}{c}",
-   "tl": "Now that the Yagyu, the Kido Clan and the Ryusengumi are all gone,"
+   "en": "【Homura】{r}Now that Yagyu, the Kido Clan and{r}the Ryusengumi are all gone,{w}{c}",
+   "tl": "Now that Yagyu, the Kido Clan and / the Ryusengumi are all gone,"
   },
   {
    "id": "SC_S/333/429/2",
@@ -15235,14 +15235,14 @@
   {
    "id": "SC_S/333/429/8",
    "jp": "【火邑】{r}幕府を斃す《力》を手に帰って来たぞ{r}―――ってな！！{w}{c}",
-   "en": "【Homura】{r}back with the power to bring down{r}the shogunate—that's what I'll{w}{c}【Homura】{r}say!!{w}{c}",
-   "tl": "back with the power to bring down the shogunate—that's what I'll say!!"
+   "en": "【Homura】{r}back with the power to topple the{r}shogunate—that's what I'll say!!{w}{c}",
+   "tl": "back with the power to topple the / shogunate—that's what I'll say!!"
   },
   {
    "id": "SC_S/333/429/9",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【火邑】{r}その声に押されるように、{r}長州軍は一気に駆け上る。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Spurred on by that voice, the Choshu{r}army surges up in one go.{w}{c}",
-   "tl": "Spurred on by that voice, the Choshu army surges up in one go."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02800}【Homura】{r}Spurred on by that voice, the Choshu{r}army charges on in one great rush.{w}{c}",
+   "tl": "Spurred on by that voice, the Choshu / army charges on in one great rush."
   },
   {
    "id": "SC_S/333/429/10",
@@ -15253,14 +15253,14 @@
   {
    "id": "SC_S/333/429/11",
    "jp": "【火邑】{r}この日本に居座り続けた{r}幕府を斃すためにッ。{w}{c}",
-   "en": "【Homura】{r}to bring down the shogunate that's{r}squatted on this Japan all that{w}{c}【Homura】{r}time!{w}{c}",
-   "tl": "to bring down the shogunate that's squatted on this Japan all that time!"
+   "en": "【Homura】{r}to bring down the shogunate that's{r}squatted on Japan all that time!{w}{c}",
+   "tl": "to bring down the shogunate that's / squatted on Japan all that time!"
   },
   {
    "id": "SC_S/333/429/12",
    "jp": "【火邑】{r}もともと{l}痩{(}や{)}せこけてる幕軍は{r}最期の力を振り絞って、{w}{c}",
-   "en": "【Homura】{r}The shogunate's army, skin and bones{r}to begin with, gives it all it's{w}{c}【Homura】{r}got,{w}{c}",
-   "tl": "The shogunate's army, skin and bones to begin with, gives it all it's got,"
+   "en": "【Homura】{r}The shogunate's army, already skin{r}and bones, gives it all it's got,{w}{c}",
+   "tl": "The shogunate's army, already skin / and bones, gives it all it's got,"
   },
   {
    "id": "SC_S/333/429/13",
@@ -15319,8 +15319,8 @@
   {
    "id": "SC_S/333/429/22",
    "jp": "【火邑】{r}民の国に育まれた新たな政府に{r}それを委ねる・・・。{w}{c}",
-   "en": "【Homura】{r}and hands it over to a new{r}government raised up by the{w}{c}【Homura】{r}people's nation...{w}{c}",
-   "tl": "and hands it over to a new government raised up by the people's nation..."
+   "en": "【Homura】{r}and entrusts it to a new government{r}born of a nation of the people...{w}{c}",
+   "tl": "and entrusts it to a new government / born of a nation of the people..."
   },
   {
    "id": "SC_S/333/429/23",
@@ -15394,8 +15394,8 @@
   {
    "id": "SC_S/333/432/1",
    "jp": "【火邑】{r}人のための世だ。{w}{c}",
-   "en": "【Homura】{r}It's a world for people.{w}{c}",
-   "tl": "It's a world for people."
+   "en": "【Homura】{r}It's s'posed to be a world for the{r}people.{w}{c}",
+   "tl": "It's s'posed to be a world for the / people."
   },
   {
    "id": "SC_S/333/432/2",
@@ -15458,8 +15458,8 @@
   {
    "id": "SC_S/333/434/4",
    "jp": "【火邑】{r}{l}長州{(}そこく{)}が人殺しを繰り返すのを{r}黙って見てる訳にゃいかねェんだッ。{w}{c}",
-   "en": "【Homura】{r}I can't just sit quiet and watch my{r}homeland Choshu go on killin'{w}{c}【Homura】{r}people!{w}{c}",
-   "tl": "I can't just sit quiet and watch my homeland Choshu go on killin' people!"
+   "en": "【Homura】{r}I can't just sit by while my{r}homeland{w}{c}【Homura】{r}Choshu keeps on killin' people!{w}{c}",
+   "tl": "I can't just sit by while my homeland / Choshu keeps on killin' people!"
   },
   {
    "id": "SC_S/333/434/5",
@@ -15481,14 +15481,14 @@
   {
    "id": "SC_S/333/435/2",
    "jp": "【火邑】{r}鬼道衆と龍閃組が{r}やりあってた頃に、{w}{c}",
-   "en": "【Homura】{r}Back when the Kido Clan and the{r}Ryusengumi were at each other's{w}{c}【Homura】{r}throats,{w}{c}",
-   "tl": "Back when the Kido Clan and the Ryusengumi were at each other's throats,"
+   "en": "【Homura】{r}Back when the Kido Clan and the{r}Ryusengumi were goin' at it,{w}{c}",
+   "tl": "Back when the Kido Clan and the / Ryusengumi were goin' at it,"
   },
   {
    "id": "SC_S/333/435/3",
    "jp": "【火邑】{r}夢だと笑ってた和合が現に{r}実現してやがるじゃねェか。{w}{c}",
-   "en": "【Homura】{r}the peace we laughed off as a{r}dream's gone and come true, ain't{w}{c}【Homura】{r}it?{w}{c}",
-   "tl": "the peace we laughed off as a dream's gone and come true, ain't it?"
+   "en": "【Homura】{r}the peace we laughed off as a dream{r}has gone and come true, ain't it?{w}{c}",
+   "tl": "the peace we laughed off as a dream / has gone and come true, ain't it?"
   },
   {
    "id": "SC_S/333/435/4",
@@ -15516,8 +15516,8 @@
   {
    "id": "SC_S/333/436/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【火邑】{r}そう簡単に行くか―――{r}とでもいいてェのか？{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You wanna say it won't go that{r}easy—that it?{w}{c}",
-   "tl": "You wanna say it won't go that easy—that it?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02806}【Homura】{r}You sayin' it won't go that easy—{r}that it?{w}{c}",
+   "tl": "You sayin' it won't go that easy— / that it?"
   },
   {
    "id": "SC_S/333/436/1",
@@ -15711,8 +15711,8 @@
   {
    "id": "SC_S/333/439/17",
    "jp": "【火邑】{r}万一、その間に長州が{r}幕府に闘争を仕掛けちまったらッ、{w}{c}",
-   "en": "【Homura】{r}just in case Choshu goes and picks a{r}fight with the shogunate in the{w}{c}【Homura】{r}meantime—{w}{c}",
-   "tl": "just in case Choshu goes and picks a fight with the shogunate in the meantime—"
+   "en": "【Homura】{r}just in case Choshu picks a fight{r}with the shogunate in the meantime—{w}{c}",
+   "tl": "just in case Choshu picks a fight / with the shogunate in the meantime—"
   },
   {
    "id": "SC_S/333/439/18",
@@ -15947,8 +15947,8 @@
   {
    "id": "SC_S/333/444/1",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02904}【クリス】{r}それはきっと・・・、{r}大切な人のいる場所なんだろうな。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02904}【Chris】{r}I bet it's... a place where someone{r}precious to you is.{w}{c}",
-   "tl": "I bet it's... a place where someone precious to you is."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02904}【Chris】{r}I bet it's... a place where someone{r}precious to you lives.{w}{c}",
+   "tl": "I bet it's... a place where someone / precious to you lives."
   },
   {
    "id": "SC_S/333/444/2",
@@ -16061,8 +16061,8 @@
   {
    "id": "SC_S/333/450/1",
    "jp": "【クリス】{r}変える場所を{r}なくしてしまったって事？{w}{c}",
-   "en": "【Chris】{r}You mean you've lost the place you'd{r}go home to?{w}{c}",
-   "tl": "You mean you've lost the place you'd go home to?"
+   "en": "【Chris】{r}you've lost the place you'd go home{r}to?{w}{c}",
+   "tl": "you've lost the place you'd go home / to?"
   },
   {
    "id": "SC_S/333/450/2",
@@ -16437,8 +16437,8 @@
   {
    "id": "SC_S/333/464/2",
    "jp": "【クリス】{r}そして、オレの生まれた国へ帰る。{r}ある人を連れて・・・ね。{w}{c}",
-   "en": "【Chris】{r}And go back to the country I was{r}born in. Taking someone with me...{w}{c}【Chris】{r}you know.{w}{c}",
-   "tl": "And go back to the country I was born in. Taking someone with me... you know."
+   "en": "【Chris】{r}And go back to the land of my birth.{r}Taking someone with me... you know.{w}{c}",
+   "tl": "And go back to the land of my birth. / Taking someone with me... you know."
   },
   {
    "id": "SC_S/333/464/3",
@@ -16479,8 +16479,8 @@
   {
    "id": "SC_S/333/464/9",
    "jp": "【クリス】{r}どんなに遠くはなれても、{r}もう、何も不安になる事はないから。{w}{c}",
-   "en": "【Chris】{r}No matter how far apart we are,{r}there's nothing to worry about{w}{c}【Chris】{r}anymore.{w}{c}",
-   "tl": "No matter how far apart we are, there's nothing to worry about anymore."
+   "en": "【Chris】{r}No matter how far apart we are,{r}there's nothing to worry about now.{w}{c}",
+   "tl": "No matter how far apart we are, / there's nothing to worry about now."
   },
   {
    "id": "SC_S/333/464/10",
@@ -16573,8 +16573,8 @@
   {
    "id": "SC_S/333/467/1",
    "jp": "【嵐王】{r}すまんが、今日のところは、{r}帰ってはくれぬか。{w}{c}",
-   "en": "【Ran'o】{r}Forgive me, but would you be so kind{r}as to leave for today?{w}{c}",
-   "tl": "Forgive me, but would you be so kind as to leave for today?"
+   "en": "【Ran'o】{r}Forgive me, but leave for today,{r}would you?{w}{c}",
+   "tl": "Forgive me, but leave for today, / would you?"
   },
   {
    "id": "SC_S/333/467/2",
@@ -16644,8 +16644,8 @@
   {
    "id": "SC_S/333/468/6",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03106}【嵐王】{r}{l}喃{(}のう{)}、{pr31}・・・。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}Eh, {pr31}...{w}{c}",
-   "tl": "Eh, {pr31}..."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03106}【Ran'o】{r}I say, {pr31}...{w}{c}",
+   "tl": "I say, {pr31}..."
   },
   {
    "id": "SC_S/333/468/7",
@@ -16656,8 +16656,8 @@
   {
    "id": "SC_S/333/468/8",
    "jp": "【嵐王】{r}あとはそれを明言する若の一声を{r}待っているだけのようなもの・・・。{w}{c}",
-   "en": "【Ran'o】{r}All that remains is, so to speak,{r}for the young lord to declare it{w}{c}【Ran'o】{r}aloud...{w}{c}",
-   "tl": "All that remains is, so to speak, for the young lord to declare it aloud..."
+   "en": "【Ran'o】{r}We await only the young lord's word{r}declaring it, as it were...{w}{c}",
+   "tl": "We await only the young lord's word / declaring it, as it were..."
   },
   {
    "id": "SC_S/333/468/9",
@@ -16680,14 +16680,14 @@
   {
    "id": "SC_S/333/468/12",
    "jp": "【嵐王】{r}倒幕の機会を{l}虎視眈々{(}こしたんたん{)}と伺っておる{r}志士の群れに{w}{c}",
-   "en": "【Ran'o】{r}will go to the bands of patriots{r}watching like hawks for a chance to{w}{c}【Ran'o】{r}topple the shogunate,{w}{c}",
-   "tl": "will go to the bands of patriots watching like hawks for a chance to topple the shogunate,"
+   "en": "【Ran'o】{r}will seek out the patriots who wait{r}like hawks to topple the shogunate,{w}{c}",
+   "tl": "will seek out the patriots who wait / like hawks to topple the shogunate,"
   },
   {
    "id": "SC_S/333/468/13",
    "jp": "【嵐王】{r}加わる者もおるじゃろう・・・。{w}{c}",
-   "en": "【Ran'o】{r}and join their ranks, no doubt...{w}{c}",
-   "tl": "and join their ranks, no doubt..."
+   "en": "【Ran'o】{r}and throw in with them, no doubt...{w}{c}",
+   "tl": "and throw in with them, no doubt..."
   },
   {
    "id": "SC_S/333/468/14",
@@ -16698,14 +16698,14 @@
   {
    "id": "SC_S/333/468/15",
    "jp": "【嵐王】{r}江戸を本拠に{r}再び動きを起こしなさるそうじゃ。{w}{c}",
-   "en": "【Ran'o】{r}intends, I hear, to make Edo his{r}base and set things in motion once{w}{c}【Ran'o】{r}more.{w}{c}",
-   "tl": "intends, I hear, to make Edo his base and set things in motion once more."
+   "en": "【Ran'o】{r}means, I hear, to make Edo his base{r}and set things in motion again.{w}{c}",
+   "tl": "means, I hear, to make Edo his base / and set things in motion again."
   },
   {
    "id": "SC_S/333/468/16",
    "jp": "【嵐王】{r}{l}然{(}しか{)}らば儂は、{w}{c}",
-   "en": "【Ran'o】{r}That being so, I,{w}{c}",
-   "tl": "That being so, I,"
+   "en": "【Ran'o】{r}That being so, I{w}{c}",
+   "tl": "That being so, I"
   },
   {
    "id": "SC_S/333/468/17",
@@ -16716,8 +16716,8 @@
   {
    "id": "SC_S/333/468/18",
    "jp": "【嵐王】{r}おそらくそれは{r}九桐の奴も同じじゃろう。{w}{c}",
-   "en": "【Ran'o】{r}No doubt the same goes for that{r}Kudo.{w}{c}",
-   "tl": "No doubt the same goes for that Kudo."
+   "en": "【Ran'o】{r}No doubt the same goes for that{r}fellow Kudo.{w}{c}",
+   "tl": "No doubt the same goes for that / fellow Kudo."
   },
   {
    "id": "SC_S/333/468/19",
@@ -16839,8 +16839,8 @@
   {
    "id": "SC_S/333/471/0",
    "jp": "【嵐王】{r}作用、儂らは不器用じゃ。{w}{c}",
-   "en": "【Ran'o】{r}Just so, we are clumsy.{w}{c}",
-   "tl": "Just so, we are clumsy."
+   "en": "【Ran'o】{r}Indeed, we are clumsy.{w}{c}",
+   "tl": "Indeed, we are clumsy."
   },
   {
    "id": "SC_S/333/471/1",
@@ -16874,8 +16874,8 @@
   {
    "id": "SC_S/333/472/3",
    "jp": "【嵐王】{r}おぬしには儂らのような臣を惹きつける{r}天分のようなものを感じてならぬ。{w}{c}",
-   "en": "【Ran'o】{r}I cannot help but sense in you a{r}gift for drawing retainers such as{w}{c}【Ran'o】{r}us.{w}{c}",
-   "tl": "I cannot help but sense in you a gift for drawing retainers such as us."
+   "en": "【Ran'o】{r}I cannot help but sense in you a{r}gift for drawing retainers like us.{w}{c}",
+   "tl": "I cannot help but sense in you a / gift for drawing retainers like us."
   },
   {
    "id": "SC_S/333/472/4",
@@ -16903,8 +16903,8 @@
   {
    "id": "SC_S/333/473/3",
    "jp": "【嵐王】{r}だが、不器用がゆえに迷わぬ。{w}{c}",
-   "en": "【Ran'o】{r}But because we are clumsy, we do not{r}waver.{w}{c}",
-   "tl": "But because we are clumsy, we do not waver."
+   "en": "【Ran'o】{r}But because I am clumsy, I do not{r}waver.{w}{c}",
+   "tl": "But because I am clumsy, I do not / waver."
   },
   {
    "id": "SC_S/333/473/4",
@@ -16943,8 +16943,8 @@
   {
    "id": "SC_S/333/475/1",
    "jp": "【嵐王】{r}確かに儂などは影をひッ被っての{r}任ばかりこなしてきたからな。{w}{c}",
-   "en": "【Ran'o】{r}True, one such as I has done naught{r}but carry out tasks cloaked in{w}{c}【Ran'o】{r}shadow.{w}{c}",
-   "tl": "True, one such as I has done naught but carry out tasks cloaked in shadow."
+   "en": "【Ran'o】{r}True, one such as I has done naught{r}but tasks cloaked in shadow.{w}{c}",
+   "tl": "True, one such as I has done naught / but tasks cloaked in shadow."
   },
   {
    "id": "SC_S/333/475/2",
@@ -16966,8 +16966,8 @@
   {
    "id": "SC_S/333/476/1",
    "jp": "【嵐王】{r}このような事をおぬしに訊いても{r}答につまるがオチじゃな。{w}{c}",
-   "en": "【Ran'o】{r}Ask you a thing like this, and you{r}are bound to be stuck for an{w}{c}【Ran'o】{r}answer.{w}{c}",
-   "tl": "Ask you a thing like this, and you are bound to be stuck for an answer."
+   "en": "【Ran'o】{r}Ask you such a thing, and you are{r}bound to be stuck for an answer.{w}{c}",
+   "tl": "Ask you such a thing, and you are / bound to be stuck for an answer."
   },
   {
    "id": "SC_S/333/476/2",
@@ -16994,8 +16994,8 @@
   {
    "id": "SC_S/333/478/0",
    "jp": "{mo3}{w40}{ef16x+000y+000w+000h+000s3ci3}{ch03102}【嵐王】{r}鬼道衆を抜けてなお幕府への恨みを{r}忘れる事ができず、{w}{c}",
-   "en": "{mo3}{w40}{ef16x+000y+000w+000h+000s3ci3}{ch03102}【Ran'o】{r}Those who have left the Kido Clan{r}yet cannot forget their hatred of{w}{c}【Ran'o】{r}the shogunate,{w}{c}",
-   "tl": "Those who have left the Kido Clan yet cannot forget their hatred of the shogunate,"
+   "en": "{mo3}{w40}{ef16x+000y+000w+000h+000s3ci3}{ch03102}【Ran'o】{r}Those who left the Kido Clan but{r}still cannot forgive the shogunate,{w}{c}",
+   "tl": "Those who left the Kido Clan but / still cannot forgive the shogunate,"
   },
   {
    "id": "SC_S/333/478/1",
@@ -17036,8 +17036,8 @@
   {
    "id": "SC_S/333/478/7",
    "jp": "【嵐王】{r}儂自身も彼らとともに{l}殉{(}じゅん{)}じねば{r}気が休まらぬ。{w}{c}",
-   "en": "【Ran'o】{r}and lay down my own life together{r}with them, or I shall know no{w}{c}【Ran'o】{r}peace.{w}{c}",
-   "tl": "and lay down my own life together with them, or I shall know no peace."
+   "en": "【Ran'o】{r}and lay down my own life with them,{r}or I shall know no peace.{w}{c}",
+   "tl": "and lay down my own life with them, / or I shall know no peace."
   },
   {
    "id": "SC_S/333/478/8",
@@ -17054,8 +17054,8 @@
   {
    "id": "SC_S/333/478/10",
    "jp": "【嵐王】{r}ほぼ幕府と同じだけを生きた{r}嵐王という臣の役目じゃ。{w}{c}",
-   "en": "【Ran'o】{r}the role of a retainer called Ran'o,{r}who has lived nearly as long as the{w}{c}【Ran'o】{r}shogunate.{w}{c}",
-   "tl": "the role of a retainer called Ran'o, who has lived nearly as long as the shogunate."
+   "en": "【Ran'o】{r}the role of Ran'o, a retainer nearly{r}as old as the shogunate itself.{w}{c}",
+   "tl": "the role of Ran'o, a retainer nearly / as old as the shogunate itself."
   },
   {
    "id": "SC_S/333/478/11",
@@ -17066,8 +17066,8 @@
   {
    "id": "SC_S/333/478/12",
    "jp": "【嵐王】{r}それまではこの{l}現世{(}うつしよ{)}に残って、{r}志士たちを{l}諌{(}いさ{)}め、{w}{c}",
-   "en": "【Ran'o】{r}Until then, I shall remain in this{r}mortal world to restrain the{w}{c}【Ran'o】{r}patriots,{w}{c}",
-   "tl": "Until then, I shall remain in this mortal world to restrain the patriots,"
+   "en": "【Ran'o】{r}Until then I shall stay in the{r}mortal{w}{c}【Ran'o】{r}world to restrain the patriots,{w}{c}",
+   "tl": "Until then I shall stay in the mortal / world to restrain the patriots,"
   },
   {
    "id": "SC_S/333/478/13",
@@ -17108,8 +17108,8 @@
   {
    "id": "SC_S/333/478/19",
    "jp": "【嵐王】{r}儂も変わったものよのゥ・・・。{w}{c}",
-   "en": "【Ran'o】{r}How I have changed...{w}{c}",
-   "tl": "How I have changed..."
+   "en": "【Ran'o】{r}My, how I have changed...{w}{c}",
+   "tl": "My, how I have changed..."
   },
   {
    "id": "SC_S/333/478/20",
@@ -17178,8 +17178,8 @@
   {
    "id": "SC_S/333/480/3",
    "jp": "【嵐王】{r}仲間といって、{r}まさか儂とともに来るとはいわせぬ。{w}{c}",
-   "en": "【Ran'o】{r}I will not have you say \"comrades\"{r}and mean coming with me.{w}{c}",
-   "tl": "I will not have you say \"comrades\" and mean coming with me."
+   "en": "【Ran'o】{r}Do not tell me that by \"comrades\"{r}you mean coming with me.{w}{c}",
+   "tl": "Do not tell me that by \"comrades\" / you mean coming with me."
   },
   {
    "id": "SC_S/333/480/4",
@@ -17310,8 +17310,8 @@
   {
    "id": "SC_S/333/486/2",
    "jp": "【嵐王】{r}良く考え、そして見出せ。{w}{c}",
-   "en": "【Ran'o】{r}Think it through well, and find it.{w}{c}",
-   "tl": "Think it through well, and find it."
+   "en": "【Ran'o】{r}Think it through well, and find your{r}answer.{w}{c}",
+   "tl": "Think it through well, and find your / answer."
   },
   {
    "id": "SC_S/333/486/3",
@@ -17333,8 +17333,8 @@
   {
    "id": "SC_S/333/487/2",
    "jp": "【嵐王】{r}良く考え、そして見出せ。{w}{c}",
-   "en": "【Ran'o】{r}Think it through well, and find it.{w}{c}",
-   "tl": "Think it through well, and find it."
+   "en": "【Ran'o】{r}Think it through well, and find your{r}answer.{w}{c}",
+   "tl": "Think it through well, and find your / answer."
   },
   {
    "id": "SC_S/333/487/3",
@@ -17374,8 +17374,8 @@
   {
    "id": "SC_S/333/488/5",
    "jp": "【嵐王】{r}必ず儂は生きて志士たちの粛正を{r}終結させよう。{w}{c}",
-   "en": "【Ran'o】{r}I shall live to see the purge of the{r}patriots through to its end.{w}{c}",
-   "tl": "I shall live to see the purge of the patriots through to its end."
+   "en": "【Ran'o】{r}I shall surely live to see the purge{r}of the patriots through to its end.{w}{c}",
+   "tl": "I shall surely live to see the purge / of the patriots through to its end."
   },
   {
    "id": "SC_S/333/488/6",
@@ -17508,32 +17508,32 @@
   {
    "id": "SC_S/333/492/1",
    "jp": "{mi0}{mu56}{ef01x+000y+000w+000h+000s3bi3}{bg5259}{sbi0}{bk1}{w60}{sbi0}{bk1}{w30}{sbi0}{bk1}【時諏佐】{r}私が、{l}本校{(}ほんこう{)}―――{l}真神學舎{(}まがみがくしゃ{)}の学長の{r}時諏佐　百合です。{w}{c}",
-   "en": "{mi0}{mu56}{ef01x+000y+000w+000h+000s3bi3}{bg5259}{sbi0}{bk1}{w60}{sbi0}{bk1}{w30}{sbi0}{bk1}【Tokisuza】{r}I am the principal of this{r}school—Magami Academy—Yuri{w}{c}【Tokisuza】{r}Tokisuza.{w}{c}",
-   "tl": "I am the principal of this school—Magami Academy—Yuri Tokisuza."
+   "en": "{mi0}{mu56}{ef01x+000y+000w+000h+000s3bi3}{bg5259}{sbi0}{bk1}{w60}{sbi0}{bk1}{w30}{sbi0}{bk1}【Tokisuza】{r}I am Yuri Tokisuza, principal of{r}this school, Magami Academy.{w}{c}",
+   "tl": "I am Yuri Tokisuza, principal of / this school, Magami Academy."
   },
   {
    "id": "SC_S/333/492/2",
    "jp": "【時諏佐】{r}満開の桜の中、新しい政府の下、{r}新しい時代が始まりました。{w}{c}",
-   "en": "【Tokisuza】{r}Amid cherry trees in full bloom,{r}under a new government, a new era{w}{c}【Tokisuza】{r}has begun.{w}{c}",
-   "tl": "Amid cherry trees in full bloom, under a new government, a new era has begun."
+   "en": "【Tokisuza】{r}Amid cherries in full bloom, a new{r}era dawns under a new government.{w}{c}",
+   "tl": "Amid cherries in full bloom, a new / era dawns under a new government."
   },
   {
    "id": "SC_S/333/492/3",
    "jp": "【時諏佐】{r}春の穏やかな陽射しを浴びて、{r}いつも眺めていた景色を見渡せば、{w}{c}",
-   "en": "【Tokisuza】{r}Basking in the gentle spring sun, if{r}you look out over the scenery you{w}{c}【Tokisuza】{r}always knew,{w}{c}",
-   "tl": "Basking in the gentle spring sun, if you look out over the scenery you always knew,"
+   "en": "【Tokisuza】{r}Basking in the gentle spring sun, if{r}you look upon familiar scenery,{w}{c}",
+   "tl": "Basking in the gentle spring sun, if / you look upon familiar scenery,"
   },
   {
    "id": "SC_S/333/492/4",
    "jp": "【時諏佐】{r}昨日まであった古い壁が{r}崩れ落ち―――、{w}{c}",
-   "en": "【Tokisuza】{r}you will notice that old walls{r}standing until yesterday have{w}{c}【Tokisuza】{r}crumbled—{w}{c}",
-   "tl": "you will notice that old walls standing until yesterday have crumbled—"
+   "en": "【Tokisuza】{r}you will see that old walls standing{r}until yesterday have crumbled—{w}{c}",
+   "tl": "you will see that old walls standing / until yesterday have crumbled—"
   },
   {
    "id": "SC_S/333/492/5",
    "jp": "【時諏佐】{r}昨日までなかった新しい樹が{r}芽を出している事に気付くでしょう。{w}{c}",
-   "en": "【Tokisuza】{r}and that new trees, which were not{r}there yesterday, have begun to{w}{c}【Tokisuza】{r}sprout.{w}{c}",
-   "tl": "and that new trees, which were not there yesterday, have begun to sprout."
+   "en": "【Tokisuza】{r}and that new trees, not there{r}yesterday, have begun to sprout.{w}{c}",
+   "tl": "and that new trees, not there / yesterday, have begun to sprout."
   },
   {
    "id": "SC_S/333/492/6",
@@ -17562,8 +17562,8 @@
   {
    "id": "SC_S/333/492/10",
    "jp": "【時諏佐】{r}外国の文化が取り入れられ、{r}目まぐるしい進歩を遂げるでしょう。{w}{c}",
-   "en": "【Tokisuza】{r}Foreign culture will be taken in,{r}and it will make dizzying progress.{w}{c}",
-   "tl": "Foreign culture will be taken in, and it will make dizzying progress."
+   "en": "【Tokisuza】{r}The nation will take in foreign{r}culture and make dizzying progress.{w}{c}",
+   "tl": "The nation will take in foreign / culture and make dizzying progress."
   },
   {
    "id": "SC_S/333/492/11",
@@ -17580,8 +17580,8 @@
   {
    "id": "SC_S/333/492/13",
    "jp": "【時諏佐】{r}あなたたちは―――未知の{l}大海原{(}おおうなばら{)}に{r}{l}漕{(}こ{)}ぎ出したばかりです。{w}{c}",
-   "en": "【Tokisuza】{r}You have only just rowed out onto a{r}vast, unknown ocean—{w}{c}",
-   "tl": "You have only just rowed out onto a vast, unknown ocean—"
+   "en": "【Tokisuza】{r}You have only just rowed out onto a{r}vast, unknown ocean.{w}{c}",
+   "tl": "You have only just rowed out onto a vast, unknown ocean."
   },
   {
    "id": "SC_S/333/492/14",
@@ -17592,14 +17592,14 @@
   {
    "id": "SC_S/333/492/15",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4306}【時諏佐】{r}{l}真神學舎{(}こ　　こ{)}は、身分や貧富に関係なく、{r}誰もが、自由に学べる場所です。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4306}【Tokisuza】{r}Here at Magami Academy, anyone may{r}learn freely, whatever their rank{w}{c}【Tokisuza】{r}or wealth.{w}{c}",
-   "tl": "Here at Magami Academy, anyone may learn freely, whatever their rank or wealth."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4306}【Tokisuza】{r}At Magami Academy, anyone may learn{r}freely, rich or poor, high or low.{w}{c}",
+   "tl": "At Magami Academy, anyone may learn / freely, rich or poor, high or low."
   },
   {
    "id": "SC_S/333/492/16",
    "jp": "【時諏佐】{r}あなたたち皆が、希望を胸に、{r}夢を語り合い、{w}{c}",
-   "en": "【Tokisuza】{r}It is a place where all of you can{r}hold hope in your hearts, share{w}{c}【Tokisuza】{r}your dreams,{w}{c}",
-   "tl": "It is a place where all of you can hold hope in your hearts, share your dreams,"
+   "en": "【Tokisuza】{r}It is where you may all hold hope in{r}your hearts, share your dreams,{w}{c}",
+   "tl": "It is where you may all hold hope in / your hearts, share your dreams,"
   },
   {
    "id": "SC_S/333/492/17",
@@ -17628,8 +17628,8 @@
   {
    "id": "SC_S/333/492/21",
    "jp": "【時諏佐】{r}そして、豊かな心を養って下さい。{w}{c}",
-   "en": "【Tokisuza】{r}And nurture a rich heart.{w}{c}",
-   "tl": "And nurture a rich heart."
+   "en": "【Tokisuza】{r}And cultivate rich hearts.{w}{c}",
+   "tl": "And cultivate rich hearts."
   },
   {
    "id": "SC_S/333/492/22",
@@ -17652,8 +17652,8 @@
   {
    "id": "SC_S/333/492/25",
    "jp": "【時諏佐】{r}そして、そのまた子供たちが、幸せに{r}暮らせる世の中を創りたい―――。{w}{c}",
-   "en": "【Tokisuza】{r}and their children after them, may{r}live happily. I wish to build such{w}{c}【Tokisuza】{r}a world—{w}{c}",
-   "tl": "and their children after them, may live happily. I wish to build such a world—"
+   "en": "【Tokisuza】{r}and theirs after them, may live{r}happy{w}{c}【Tokisuza】{r}lives. I wish to build such a{r}world—{w}{c}",
+   "tl": "and theirs after them, may live happy / lives. I wish to build such a world—"
   },
   {
    "id": "SC_S/333/492/26",
@@ -17682,8 +17682,8 @@
   {
    "id": "SC_S/333/492/30",
    "jp": "【時諏佐】{r}この学び舎が、皆さんの{r}夢を叶える{l}道標{(}みちしるべ{)}になりますように。{w}{c}",
-   "en": "【Tokisuza】{r}May this house of learning be a{r}signpost that leads you to your{w}{c}【Tokisuza】{r}dreams.{w}{c}",
-   "tl": "May this house of learning be a signpost that leads you to your dreams."
+   "en": "【Tokisuza】{r}May this house of learning be a{r}signpost leading you to your{w}{c}【Tokisuza】{r}dreams.{w}{c}",
+   "tl": "May this house of learning be a / signpost leading you to your dreams."
   },
   {
    "id": "SC_S/333/492/31",

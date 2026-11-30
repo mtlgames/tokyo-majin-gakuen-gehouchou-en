@@ -523,8 +523,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受ければ　　　　　　　",
-   "en": "attacked: wide-area",
-   "tl": "attacked: wide-area"
+   "en": "attacked, wide-area",
+   "tl": "attacked, wide-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@A51",
@@ -612,8 +612,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受ければ　　　　　　　",
-   "en": "attacked: wide-area",
-   "tl": "attacked: wide-area"
+   "en": "attacked, wide-area",
+   "tl": "attacked, wide-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@B45",
@@ -780,8 +780,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@D2D",
@@ -1847,8 +1847,8 @@
    "max": 28,
    "kind": "field",
    "jp": "広範囲に石化攻撃　　　　　　",
-   "en": "Wide-area Stone attack",
-   "tl": "Wide-area Stone attack"
+   "en": "wide-area Stone attack",
+   "tl": "wide-area Stone attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@1A6E",
@@ -2825,8 +2825,8 @@
    "max": 28,
    "kind": "field",
    "jp": "広範囲に呪詛攻撃　　　　　　",
-   "en": "Wide-area Curse attack",
-   "tl": "Wide-area Curse attack"
+   "en": "wide-area Curse attack",
+   "tl": "wide-area Curse attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@263E",
@@ -3071,8 +3071,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "when attacked,",
-   "tl": "when attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@295D",
@@ -3081,8 +3081,8 @@
    "max": 28,
    "kind": "field",
    "jp": "超広範囲に睡眠攻撃　　　　　",
-   "en": "Huge-area Sleep attack",
-   "tl": "Huge-area Sleep attack"
+   "en": "huge-area Sleep attack",
+   "tl": "huge-area Sleep attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@297A",
@@ -3150,8 +3150,8 @@
    "max": 28,
    "kind": "field",
    "jp": "小範囲火属性攻撃　　　　　　",
-   "en": "Small-area Fire attack",
-   "tl": "Small-area Fire attack"
+   "en": "small-area Fire attack",
+   "tl": "small-area Fire attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@2A6E",
@@ -3219,8 +3219,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@2B45",
@@ -3308,8 +3308,8 @@
    "max": 28,
    "kind": "field",
    "jp": "小範囲に状態不能治療　　　　",
-   "en": "Small-area status cure",
-   "tl": "Small-area status cure"
+   "en": "small-area status cure",
+   "tl": "small-area status cure"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@2C56",
@@ -3456,8 +3456,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked, Wide-area",
-   "tl": "attacked, Wide-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@2E21",
@@ -3486,8 +3486,8 @@
    "max": 28,
    "kind": "field",
    "jp": "仙人。　　　　　　　　　　　",
-   "en": "a hermit sage.",
-   "tl": "a hermit sage."
+   "en": "dwell in Konron.",
+   "tl": "dwell in Konron."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@2EA0",
@@ -3772,8 +3772,8 @@
    "max": 28,
    "kind": "field",
    "jp": "超広範囲に火攻撃で　　　　　",
-   "en": "Huge-area Fire attack",
-   "tl": "Huge-area Fire attack"
+   "en": "huge-area Fire",
+   "tl": "huge-area Fire"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@3251",
@@ -4009,8 +4009,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked: wide-area",
-   "tl": "attacked: wide-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@352D",
@@ -4098,8 +4098,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, huge-area",
-   "tl": "if attacked, huge-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@3621",
@@ -4414,8 +4414,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@3A51",
@@ -4572,8 +4572,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@3C39",
@@ -4800,8 +4800,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked: huge-area",
-   "tl": "attacked: huge-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@3F15",
@@ -5126,8 +5126,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked: wide-area",
-   "tl": "attacked: wide-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@4345",
@@ -5373,8 +5373,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@4621",
@@ -5531,8 +5531,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, huge-area",
-   "tl": "if attacked, huge-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@4869",
@@ -5610,8 +5610,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@495D",
@@ -5818,8 +5818,8 @@
    "max": 28,
    "kind": "field",
    "jp": "勧請師と巫女の霊。　　　　　",
-   "en": "priest, maiden spirits",
-   "tl": "priest, maiden spirits"
+   "en": "beside the local god.",
+   "tl": "beside the local god."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@4BD3",
@@ -6055,8 +6055,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生首が飛ぶ、妖怪。　　　　　",
-   "en": "flying heads, a yokai.",
-   "tl": "flying heads, a yokai."
+   "en": "Matashige and Akugoro.",
+   "tl": "Matashige and Akugoro."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@4EAF",
@@ -6973,8 +6973,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "when attacked,",
-   "tl": "when attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@5A51",
@@ -7290,8 +7290,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@5E21",
@@ -7369,8 +7369,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@5F15",
@@ -7488,8 +7488,8 @@
    "max": 28,
    "kind": "field",
    "jp": "妖怪を狩った武者。　　　　　",
-   "en": "hunted Shuten-doji.",
-   "tl": "hunted Shuten-doji."
+   "en": "he hunted Shuten-doji.",
+   "tl": "he hunted Shuten-doji."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@60F7",
@@ -7616,8 +7616,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@6251",
@@ -7942,8 +7942,8 @@
    "max": 28,
    "kind": "field",
    "jp": "受けたら、広範囲の　　　　　",
-   "en": "by 5, then wide-area",
-   "tl": "by 5, then wide-area"
+   "en": "then",
+   "tl": "then"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@6621",
@@ -8258,8 +8258,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@6A51",
@@ -8595,8 +8595,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@6E5B",
@@ -8821,8 +8821,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, wide-area",
-   "tl": "if attacked, wide-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@715D",
@@ -9295,8 +9295,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "less then Small-area",
-   "tl": "less then Small-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@7715",
@@ -10590,8 +10590,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked, mid-area",
-   "tl": "attacked, mid-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@8715",
@@ -10640,8 +10640,8 @@
    "max": 14,
    "kind": "field",
    "jp": "物忌鬼　　　　",
-   "en": "Monoiki",
-   "tl": "Monoiki"
+   "en": "Monoimiki",
+   "tl": "Monoimiki"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@8812",
@@ -10837,8 +10837,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, huge-area",
-   "tl": "if attacked, huge-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@8A51",
@@ -11005,8 +11005,8 @@
    "max": 28,
    "kind": "field",
    "jp": "小範囲火属性攻撃　　　　　　",
-   "en": "Fire attack",
-   "tl": "Fire attack"
+   "en": "small-area Fire attack",
+   "tl": "small-area Fire attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@8C56",
@@ -11420,8 +11420,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@915D",
@@ -11499,8 +11499,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9251",
@@ -11578,8 +11578,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9345",
@@ -11667,8 +11667,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then wide-area",
-   "tl": "then wide-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9439",
@@ -11755,8 +11755,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then wide-area",
-   "tl": "then wide-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@952D",
@@ -11834,8 +11834,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9621",
@@ -11913,8 +11913,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9715",
@@ -12022,8 +12022,8 @@
    "max": 28,
    "kind": "field",
    "jp": "天皇を助けた童子。　　　　　",
-   "en": "Daigo from Takauji.",
-   "tl": "Daigo from Takauji."
+   "en": "Go-Daigo from Takauji.",
+   "tl": "Go-Daigo from Takauji."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@98C0",
@@ -12080,8 +12080,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then wide-area",
-   "tl": "then wide-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@995D",
@@ -12505,8 +12505,8 @@
    "max": 28,
    "kind": "field",
    "jp": "剣鎧童子。命蓮という　　　　",
-   "en": "Kengai Doji: guardian",
-   "tl": "Kengai Doji: guardian"
+   "en": "Kengai-doji: guardian",
+   "tl": "Kengai-doji: guardian"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@9E5B",
@@ -12732,8 +12732,8 @@
    "max": 28,
    "kind": "field",
    "jp": "小範囲火属性攻撃　　　　　　",
-   "en": "Small-area Fire attack",
-   "tl": "Small-area Fire attack"
+   "en": "small-area Fire attack",
+   "tl": "small-area Fire attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@A17A",
@@ -13384,8 +13384,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, mid-area",
-   "tl": "if attacked, mid-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@A95D",
@@ -14519,8 +14519,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked,",
-   "tl": "if attacked,"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@B715",
@@ -14608,8 +14608,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if hit, small-area",
-   "tl": "if hit, small-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@B869",
@@ -14668,8 +14668,8 @@
    "max": 14,
    "kind": "field",
    "jp": "六兵衛狸　　　",
-   "en": "Rokube Tanuki",
-   "tl": "Rokube Tanuki"
+   "en": "Rokubei Tanuki",
+   "tl": "Rokubei Tanuki"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@B906",
@@ -14855,8 +14855,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, wide-area",
-   "tl": "if attacked, wide-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@BB45",
@@ -15023,8 +15023,8 @@
    "max": 28,
    "kind": "field",
    "jp": "小範囲火属性攻撃　　　　　　",
-   "en": "Small-area Fire attack",
-   "tl": "Small-area Fire attack"
+   "en": "small-area Fire attack",
+   "tl": "small-area Fire attack"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@BD4A",
@@ -15270,8 +15270,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C0A3",
@@ -15349,8 +15349,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C197",
@@ -15428,8 +15428,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C28B",
@@ -15507,8 +15507,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C37F",
@@ -15586,8 +15586,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C473",
@@ -15606,8 +15606,8 @@
    "max": 28,
    "kind": "field",
    "jp": "蚊の化身である。　　　　　　",
-   "en": "Truly a mosquito.",
-   "tl": "Truly a mosquito."
+   "en": "A mosquito incarnate.",
+   "tl": "A mosquito incarnate."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C4C7",
@@ -15665,8 +15665,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安倍晴明が使役した　　　　　",
-   "en": "Used by Abe no Seimei:",
-   "tl": "Used by Abe no Seimei:"
+   "en": "Abe no Seimei's mouse",
+   "tl": "Abe no Seimei's mouse"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@C567",
@@ -16198,8 +16198,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, huge-area",
-   "tl": "if attacked, huge-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@CC39",
@@ -16752,8 +16752,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then small-area",
-   "tl": "then small-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@D345",
@@ -16989,8 +16989,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if attacked, mid-area",
-   "tl": "if attacked, mid-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@D621",
@@ -17147,8 +17147,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@D869",
@@ -17345,8 +17345,8 @@
    "max": 28,
    "kind": "field",
    "jp": "助けた姫の霊。　　　　　　　",
-   "en": "Eight Dog Warriors.",
-   "tl": "Eight Dog Warriors."
+   "en": "aided the Eight Dogs.",
+   "tl": "aided the Eight Dogs."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DACE",
@@ -17394,8 +17394,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "if hit, small-area",
-   "tl": "if hit, small-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DB45",
@@ -17483,8 +17483,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DC39",
@@ -17523,8 +17523,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝輪。色は紅。　　　　",
-   "en": "Holy wheel. Red.",
-   "tl": "Holy wheel. Red."
+   "en": "Weapon: wheel. Red.",
+   "tl": "Weapon: wheel. Red."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DCC7",
@@ -17562,8 +17562,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DD2D",
@@ -17602,8 +17602,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝剣。色は煙。　　　　",
-   "en": "Holy sword. Smoke.",
-   "tl": "Holy sword. Smoke."
+   "en": "Weapon: sword. Smoke.",
+   "tl": "Weapon: sword. Smoke."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DDA8",
@@ -17691,8 +17691,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝鎚。色は青。　　　　",
-   "en": "Holy mallet. Blue.",
-   "tl": "Holy mallet. Blue."
+   "en": "Weapon: mallet. Blue.",
+   "tl": "Weapon: mallet. Blue."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DE9B",
@@ -17740,8 +17740,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@DF15",
@@ -17780,8 +17780,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝叉。色は紅。　　　　",
-   "en": "Holy trident. Red.",
-   "tl": "Holy trident. Red."
+   "en": "Weapon: trident. Red.",
+   "tl": "Weapon: trident. Red."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E003",
@@ -17819,8 +17819,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E069",
@@ -17859,8 +17859,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝索。色は白。　　　　",
-   "en": "Holy rope. White.",
-   "tl": "Holy rope. White."
+   "en": "Weapon: rope. White.",
+   "tl": "Weapon: rope. White."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E0F7",
@@ -17898,8 +17898,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then huge-area",
-   "tl": "then huge-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E15D",
@@ -17938,8 +17938,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝鎚。色は緑。　　　　",
-   "en": "Holy mallet. Green.",
-   "tl": "Holy mallet. Green."
+   "en": "Weapon: mallet. Green.",
+   "tl": "Weapon: mallet. Green."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E1EB",
@@ -17977,8 +17977,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then wide-area",
-   "tl": "then wide-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E251",
@@ -18017,8 +18017,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝斧。色は白。　　　　",
-   "en": "Holy axe. White.",
-   "tl": "Holy axe. White."
+   "en": "Weapon: axe. White.",
+   "tl": "Weapon: axe. White."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E2DF",
@@ -18056,8 +18056,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E345",
@@ -18096,8 +18096,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝棒。色は黄。　　　　",
-   "en": "Holy staff. Yellow.",
-   "tl": "Holy staff. Yellow."
+   "en": "Weapon: staff. Yellow.",
+   "tl": "Weapon: staff. Yellow."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E3C2",
@@ -18145,8 +18145,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then mid-area",
-   "tl": "then mid-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E439",
@@ -18185,8 +18185,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝鎚。色は紅。　　　　",
-   "en": "Holy mallet. Red.",
-   "tl": "Holy mallet. Red."
+   "en": "Weapon: mallet. Red.",
+   "tl": "Weapon: mallet. Red."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E4B0",
@@ -18234,8 +18234,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E52D",
@@ -18274,8 +18274,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝剣。色は白。　　　　",
-   "en": "Holy sword. White.",
-   "tl": "Holy sword. White."
+   "en": "Weapon: sword. White.",
+   "tl": "Weapon: sword. White."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E5BB",
@@ -18313,8 +18313,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E621",
@@ -18353,8 +18353,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝棍。色は紅。　　　　",
-   "en": "Holy club. Red.",
-   "tl": "Holy club. Red."
+   "en": "Weapon: club. Red.",
+   "tl": "Weapon: club. Red."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E6AF",
@@ -18392,8 +18392,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then",
-   "tl": "then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E715",
@@ -18432,8 +18432,8 @@
    "max": 28,
    "kind": "field",
    "jp": "武器は宝杵。色は黄。　　　　",
-   "en": "Holy vajra. Yellow.",
-   "tl": "Holy vajra. Yellow."
+   "en": "Weapon: vajra. Yellow.",
+   "tl": "Weapon: vajra. Yellow."
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@E803",
@@ -18629,8 +18629,8 @@
    "max": 28,
    "kind": "field",
    "jp": "中範囲に魅了攻撃で　　　　　",
-   "en": "Mid-area Charm attack",
-   "tl": "Mid-area Charm attack"
+   "en": "mid-area Charm",
+   "tl": "mid-area Charm"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@EA51",
@@ -18965,8 +18965,8 @@
    "max": 28,
    "kind": "field",
    "jp": "鬼門を守護する　　　　　　　",
-   "en": "Twin gods guarding the",
-   "tl": "Twin gods guarding the"
+   "en": "Two gods guarding the",
+   "tl": "Two gods guarding the"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@EE5B",
@@ -19439,8 +19439,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then small-area",
-   "tl": "then small-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@F439",
@@ -20002,8 +20002,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then small-area",
-   "tl": "then small-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@FB45",
@@ -20170,8 +20170,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "then wide-area",
-   "tl": "then wide-area"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@FD2D",
@@ -20575,8 +20575,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なったら、　　　　　　　　　",
-   "en": "or less, then",
-   "tl": "or less, then"
+   "en": "less then huge-area HP",
+   "tl": "less then huge-area HP"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@10251",
@@ -20654,8 +20654,8 @@
    "max": 28,
    "kind": "field",
    "jp": "攻撃を受けたら、　　　　　　",
-   "en": "attacked: Small-area",
-   "tl": "attacked: Small-area"
+   "en": "attacked, small-area",
+   "tl": "attacked, small-area"
   },
   {
    "id": "DATY/SHOP/SIKI.MTP@10345",

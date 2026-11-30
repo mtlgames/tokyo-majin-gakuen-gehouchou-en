@@ -25,8 +25,8 @@
   {
    "id": "SC_S/222/1/2",
    "jp": "【風祭】{r}どうせなら、{r}一思いに息の根を―――。{w}{c}",
-   "en": "【Kazamatsuri】{r}If that's how it is, I'll finish you{r}off in one go—{w}{c}",
-   "tl": "If that's how it is, I'll finish you off in one go—"
+   "en": "【Kazamatsuri】{r}Might as well finish you off in one{r}go—{w}{c}",
+   "tl": "Might as well finish you off in one go—"
   },
   {
    "id": "SC_S/222/1/3",
@@ -55,8 +55,8 @@
   {
    "id": "SC_S/222/1/7",
    "jp": "【泰山】{r}どうじでごんなひどいごど・・・。{r}この子らがかわいそうだあ～。{w}{c}",
-   "en": "【Taizan】{r}Why'd ya do somethin' so awful...{r}These little ones, the poor{w}{c}【Taizan】{r}things...{w}{c}",
-   "tl": "Why'd ya do somethin' so awful... These little ones, the poor things..."
+   "en": "【Taizan】{r}Why'd ya do somethin' so awful...{r}These little ones, poor things...{w}{c}",
+   "tl": "Why'd ya do somethin' so awful... / These little ones, poor things..."
   },
   {
    "id": "SC_S/222/1/8",
@@ -670,14 +670,14 @@
   {
    "id": "SC_S/222/22/4",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}幕府の米蔵である{l}郷蔵{(}ごうくら{)}を襲い、{r}その米を奪い去る。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}We will raid the storehouse, the{r}shogunate's rice granary, and carry{w}{c}【Kozunu】{r}off the rice.{w}{c}",
-   "tl": "We will raid the storehouse, the shogunate's rice granary, and carry off the rice."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}We will raid the shogunate's{r}storehouse and carry off its rice.{w}{c}",
+   "tl": "We will raid the shogunate's storehouse and carry off its rice."
   },
   {
    "id": "SC_S/222/22/5",
    "jp": "【九角】{r}お前の力を持ってすれば、{r}米俵を運び出すのは造作もない事だ。{w}{c}",
-   "en": "【Kozunu】{r}With your strength, carrying out the{r}rice bales will be no trouble at{w}{c}【Kozunu】{r}all.{w}{c}",
-   "tl": "With your strength, carrying out the rice bales will be no trouble at all."
+   "en": "【Kozunu】{r}With your strength, hauling out the{r}rice bales will be easy work.{w}{c}",
+   "tl": "With your strength, hauling out the rice bales will be easy work."
   },
   {
    "id": "SC_S/222/22/6",
@@ -688,8 +688,8 @@
   {
    "id": "SC_S/222/22/7",
    "jp": "【九角】{r}この作戦によって、{r}幕府の威信は地に落ち、{w}{c}",
-   "en": "【Kozunu】{r}This operation will send the{r}shogunate's prestige crashing to{w}{c}【Kozunu】{r}the ground,{w}{c}",
-   "tl": "This operation will send the shogunate's prestige crashing to the ground,"
+   "en": "【Kozunu】{r}This operation will send the{r}shogunate's prestige crashing down,{w}{c}",
+   "tl": "This operation will send the shogunate's prestige crashing down,"
   },
   {
    "id": "SC_S/222/22/8",
@@ -712,8 +712,8 @@
   {
    "id": "SC_S/222/22/11",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【九角】{r}泰山、幕府がお前から{r}山や仲間を奪ったように、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}Taizan, just as the shogunate robbed{r}you of your mountain and your{w}{c}【Kozunu】{r}friends,{w}{c}",
-   "tl": "Taizan, just as the shogunate robbed you of your mountain and your friends,"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}Taizan, as the shogunate robbed you{r}of your mountain and friends,{w}{c}",
+   "tl": "Taizan, as the shogunate robbed you of your mountain and friends,"
   },
   {
    "id": "SC_S/222/22/12",
@@ -748,8 +748,8 @@
   {
    "id": "SC_S/222/22/17",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}な・・・何いってんだよ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh... What are you sayin'!!{w}{c}",
-   "tl": "Wh... What are you sayin'!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Wh... What're you talkin' about!?{w}{c}",
+   "tl": "Wh... What're you talkin' about!?"
   },
   {
    "id": "SC_S/222/22/18",
@@ -772,8 +772,8 @@
   {
    "id": "SC_S/222/22/21",
    "jp": "【泰山】{r}でも、何がを傷つげるのは、{r}どっでも嫌な事じゃねえが・・・？{w}{c}",
-   "en": "【Taizan】{r}But hurtin' somethin' is an awful{r}thing, no matter who's doin' it...{w}{c}【Taizan】{r}ain't it?{w}{c}",
-   "tl": "But hurtin' somethin' is an awful thing, no matter who's doin' it... ain't it?"
+   "en": "【Taizan】{r}But hurtin' anythin' is awful,{r}whoever's doin' it... ain't it?{w}{c}",
+   "tl": "But hurtin' anythin' is awful, whoever's doin' it... ain't it?"
   },
   {
    "id": "SC_S/222/22/22",
@@ -972,8 +972,8 @@
   {
    "id": "SC_S/222/32/2",
    "jp": "【九角】{r}復讐とは、誰かに強要されて{r}するものなどではない。{w}{c}",
-   "en": "【Kozunu】{r}Revenge is not something one does{r}because someone else forces it on{w}{c}【Kozunu】{r}him.{w}{c}",
-   "tl": "Revenge is not something one does because someone else forces it on him."
+   "en": "【Kozunu】{r}Revenge is not something done{r}because someone else demands it.{w}{c}",
+   "tl": "Revenge is not something done because someone else demands it."
   },
   {
    "id": "SC_S/222/32/3",
@@ -990,8 +990,8 @@
   {
    "id": "SC_S/222/32/5",
    "jp": "【泰山】{r}おでは、この山で皆ど{r}楽じぐ暮らぜれば、ぞれでいい。{w}{c}",
-   "en": "【Taizan】{r}I'm happy if I can just live here on{r}this mountain with everybody, nice{w}{c}【Taizan】{r}and easy.{w}{c}",
-   "tl": "I'm happy if I can just live here on this mountain with everybody, nice and easy."
+   "en": "【Taizan】{r}I'm happy just livin' easy on this{r}mountain with everybody.{w}{c}",
+   "tl": "I'm happy just livin' easy on this mountain with everybody."
   },
   {
    "id": "SC_S/222/32/6",
@@ -1037,8 +1037,8 @@
   {
    "id": "SC_S/222/33/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}{pr27}・・・。{r}おめ～はぞういっでぐれるが。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}{pr27}... Ya'd really say{r}that for me...{w}{c}",
-   "tl": "{pr27}... Ya'd really say / that for me..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}{pr27}... Ya'd say that for{r}me, huh?{w}{c}",
+   "tl": "{pr27}... Ya'd say that for me, huh?"
   },
   {
    "id": "SC_S/222/33/1",
@@ -1060,8 +1060,8 @@
   {
    "id": "SC_S/222/34/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ぞ、ぞうが。{r}おめ～はぞういっでぐれるが。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}I-is that so. So that's what you'll{r}say to me.{w}{c}",
-   "tl": "I-is that so. So that's what you'll say to me."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}I-is that so. Ya'd say that for me,{r}huh?{w}{c}",
+   "tl": "I-is that so. Ya'd say that for me, huh?"
   },
   {
    "id": "SC_S/222/34/1",
@@ -1077,8 +1077,8 @@
   {
    "id": "SC_S/222/35/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}ぞ、ぞうが。{r}おめ～はぞういっでぐれるが。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}I-is that so. So that's what you'll{r}say to me.{w}{c}",
-   "tl": "I-is that so. So that's what you'll say to me."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}I-is that so. Ya'd say that for me,{r}huh?{w}{c}",
+   "tl": "I-is that so. Ya'd say that for me, huh?"
   },
   {
    "id": "SC_S/222/35/1",
@@ -1094,8 +1094,8 @@
   {
    "id": "SC_S/222/36/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【泰山】{r}{pr27}・・・。{r}おめ～はぞういっでぐれるが。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}{pr27}... Ya'd really say{r}that for me...{w}{c}",
-   "tl": "{pr27}... Ya'd really say / that for me..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02705}【Taizan】{r}{pr27}... Ya'd say that for{r}me, huh?{w}{c}",
+   "tl": "{pr27}... Ya'd say that for me, huh?"
   },
   {
    "id": "SC_S/222/36/1",
@@ -1256,8 +1256,8 @@
   {
    "id": "SC_S/222/42/11",
    "jp": "【九桐】{r}せっかちなお前と、のんびり屋の泰山。{r}足せば丁度いい具合になるさ。{w}{c}",
-   "en": "【Kudo】{r}Impatient you and easygoing Taizan.{r}Put together, you make just the{w}{c}【Kudo】{r}right mix.{w}{c}",
-   "tl": "Impatient you and easygoing Taizan. Put together, you make just the right mix."
+   "en": "【Kudo】{r}Impatient you and easygoing Taizan.{r}Together, you're the right mix.{w}{c}",
+   "tl": "Impatient you and easygoing Taizan. / Together, you're the right mix."
   },
   {
    "id": "SC_S/222/42/12",
@@ -1286,8 +1286,8 @@
   {
    "id": "SC_S/222/42/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}澳継、これでも俺はお前を{r}信頼して任せているのだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Okitsugu, in spite of everything, I{r}am entrusting this to you because I{w}{c}【Kozunu】{r}trust you.{w}{c}",
-   "tl": "Okitsugu, in spite of everything, I am entrusting this to you because I trust you."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Okitsugu, I entrust this to you{r}because I do trust you.{w}{c}",
+   "tl": "Okitsugu, I entrust this to you because I do trust you."
   },
   {
    "id": "SC_S/222/42/17",
@@ -1304,8 +1304,8 @@
   {
    "id": "SC_S/222/42/19",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}よし、では今日はもう遅い。{r}村には明日の朝戻るとして、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Good. It is late today. We will{r}return to the village tomorrow{w}{c}【Kozunu】{r}morning;{w}{c}",
-   "tl": "Good. It is late today. We will return to the village tomorrow morning;"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Good. It is late. We will return to{r}the village tomorrow morning;{w}{c}",
+   "tl": "Good. It is late. We will return to the village tomorrow morning;"
   },
   {
    "id": "SC_S/222/42/20",
@@ -1347,8 +1347,8 @@
   {
    "id": "SC_S/222/42/26",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}ふふふ、こうしてると{r}まるで子供なんだから。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Hee hee, like this, they're just{r}like children.{w}{c}",
-   "tl": "Hee hee, like this, they're just like children."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}Hee hee, look at them. Just a couple{r}of kids.{w}{c}",
+   "tl": "Hee hee, look at them. Just a couple of kids."
   },
   {
    "id": "SC_S/222/42/27",
@@ -1559,8 +1559,8 @@
   {
    "id": "SC_S/222/52/5",
    "jp": "{mi0}{mu27}{ef01x+000y+000w+000h+000s3co3}【九角】{r}これまで我々は陰気の怨念の蓄積した{r}場所を選び、事を起こしてきた。{w}{c}",
-   "en": "{mi0}{mu27}{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Until now, we have chosen places{r}where dark-ki grudges had built up,{w}{c}【Kozunu】{r}and struck there.{w}{c}",
-   "tl": "Until now, we have chosen places where dark-ki grudges had built up, and struck there."
+   "en": "{mi0}{mu27}{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Until now, we have struck where{r}grudges of dark ki had built up.{w}{c}",
+   "tl": "Until now, we have struck where / grudges of dark ki had built up."
   },
   {
    "id": "SC_S/222/52/6",
@@ -1595,20 +1595,20 @@
   {
    "id": "SC_S/222/52/11",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi5}{bg4495}{w60}{ef16x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}しかしいまだ江戸には、陰気が強くなる{r}以上の変調が見られぬ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi5}{bg4495}{w60}{ef16x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}And yet Edo still shows no change{r}beyond the dark ki growing{w}{c}【Kozunu】{r}stronger.{w}{c}",
-   "tl": "And yet Edo still shows no change beyond the dark ki growing stronger."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi5}{bg4495}{w60}{ef16x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}And yet Edo shows no change beyond{r}the dark ki growing stronger.{w}{c}",
+   "tl": "And yet Edo shows no change beyond the dark ki growing stronger."
   },
   {
    "id": "SC_S/222/52/12",
    "jp": "【九角】{r}四神、鬼門、五色不動―――。{r}それだけではない、{w}{c}",
-   "en": "【Kozunu】{r}The Four Gods, the demon gate, the{r}Five-Colored Fudo— and not only{w}{c}【Kozunu】{r}those.{w}{c}",
-   "tl": "The Four Gods, the demon gate, the Five-Colored Fudo— and not only those."
+   "en": "【Kozunu】{r}The Four Gods, the demon gate, the{r}Five-Colored Fudo— not those alone.{w}{c}",
+   "tl": "The Four Gods, the demon gate, the / Five-Colored Fudo— not those alone."
   },
   {
    "id": "SC_S/222/52/13",
    "jp": "【九角】{r}この江戸にはまだ、我らの想像も及ばぬ{r}強固な結界があるように思えてならぬ。{w}{c}",
-   "en": "【Kozunu】{r}I cannot shake the feeling that Edo{r}still holds a barrier mightier than{w}{c}【Kozunu】{r}we imagine.{w}{c}",
-   "tl": "I cannot shake the feeling that Edo still holds a barrier mightier than we imagine."
+   "en": "【Kozunu】{r}I sense Edo still holds a barrier{r}mightier than we imagine.{w}{c}",
+   "tl": "I sense Edo still holds a barrier mightier than we imagine."
   },
   {
    "id": "SC_S/222/52/14",
@@ -1689,8 +1689,8 @@
   {
    "id": "SC_S/222/54/2",
    "jp": "【九桐】{r}とにかく家康公の天海僧正の重用ぶりは{r}相当のものだったらしい。{w}{c}",
-   "en": "【Kudo】{r}At any rate, Lord Ieyasu seems to{r}have relied on High Priest Tenkai a{w}{c}【Kudo】{r}great deal.{w}{c}",
-   "tl": "At any rate, Lord Ieyasu seems to have relied on High Priest Tenkai a great deal."
+   "en": "【Kudo】{r}Lord Ieyasu, it seems, relied{r}heavily on High Priest Tenkai.{w}{c}",
+   "tl": "Lord Ieyasu, it seems, relied heavily on High Priest Tenkai."
   },
   {
    "id": "SC_S/222/54/3",
@@ -1725,14 +1725,14 @@
   {
    "id": "SC_S/222/54/8",
    "jp": "【九桐】{r}またある時は、その呪法をもって{r}家康公の御敵を呪殺したともいう。{w}{c}",
-   "en": "【Kudo】{r}and at another, they say he used his{r}curses to kill Lord Ieyasu's{w}{c}【Kudo】{r}enemies.{w}{c}",
-   "tl": "and at another, they say he used his curses to kill Lord Ieyasu's enemies."
+   "en": "【Kudo】{r}and at another, they say he cursed{r}Lord Ieyasu's enemies to death.{w}{c}",
+   "tl": "and at another, they say he cursed Lord Ieyasu's enemies to death."
   },
   {
    "id": "SC_S/222/54/9",
    "jp": "{ef12x+000y+000w+000h+000s3bi3}{bg5070}【九桐】{r}事実、天海僧正は政治的手腕のみならず{r}真言密教や神道、あらゆる呪法に通じ、{w}{c}",
-   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Kudo】{r}In fact, beyond his political skill,{r}Tenkai was versed in Shingon{w}{c}【Kudo】{r}esotericism, Shinto and every kind{r}of curse,{w}{c}",
-   "tl": "In fact, beyond his political skill, Tenkai was versed in Shingon esotericism, Shinto and every kind of curse,"
+   "en": "{ef12x+000y+000w+000h+000s3bi3}{bg5070}【Kudo】{r}Indeed, beyond politics, Tenkai knew{r}Shingon, Shinto and all sorcery,{w}{c}",
+   "tl": "Indeed, beyond politics, Tenkai knew / Shingon, Shinto and all sorcery,"
   },
   {
    "id": "SC_S/222/54/10",
@@ -1808,8 +1808,8 @@
   {
    "id": "SC_S/222/55/8",
    "jp": "【桔梗】{r}用心深い爺の事、秘術はすべて{r}自分一人で抱えて逝ったでしょうし。{w}{c}",
-   "en": "【Kikyo】{r}That cautious old man surely took{r}all his secret arts to the grave{w}{c}【Kikyo】{r}with him.{w}{c}",
-   "tl": "That cautious old man surely took all his secret arts to the grave with him."
+   "en": "【Kikyo】{r}That cautious old man surely took{r}all his secret arts to the grave.{w}{c}",
+   "tl": "That cautious old man surely took all his secret arts to the grave."
   },
   {
    "id": "SC_S/222/55/9",
@@ -1878,8 +1878,8 @@
   {
    "id": "SC_S/222/57/2",
    "jp": "【九角】{r}霊魂や神を自分の身体に{l}憑依{(}ひょうい{)}させ、{r}その言葉を{l}生者{(}せいじゃ{)}に伝える秘法だ。{w}{c}",
-   "en": "【Kozunu】{r}lets a soul or god possess her body{r}and passes its words on to the{w}{c}【Kozunu】{r}living.{w}{c}",
-   "tl": "lets a soul or god possess her body and passes its words on to the living."
+   "en": "【Kozunu】{r}lets a soul or god possess her and{r}passes its words to the living.{w}{c}",
+   "tl": "lets a soul or god possess her and passes its words to the living."
   },
   {
    "id": "SC_S/222/57/3",
@@ -1931,8 +1931,8 @@
   {
    "id": "SC_S/222/58/5",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}{w30}【九角】{r}必ずやこの俺の{l}鬼道{(}ちから{)}で{r}{l}現世{(}このよ{)}へと引きずり戻してくれようぞ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo5}{w30}【Kozunu】{r}With my Kido, I shall surely drag{r}him back into this world.{w}{c}",
-   "tl": "With my Kido, I shall surely drag him back into this world."
+   "en": "{ef01x+000y+000w+000h+000s3bo5}{w30}【Kozunu】{r}With my Kido power, I shall surely{r}drag him back into this world.{w}{c}",
+   "tl": "With my Kido power, I shall surely drag him back into this world."
   },
   {
    "id": "SC_S/222/58/6",
@@ -2284,8 +2284,8 @@
   {
    "id": "SC_S/222/72/2",
    "jp": "【泰山】{r}ごの村にはおでの居場所はねえ。{r}皆、怖い顔ばがりだ。{w}{c}",
-   "en": "【Taizan】{r}There ain't no place for me in this{r}village. Everybody makes scary{w}{c}【Taizan】{r}faces.{w}{c}",
-   "tl": "There ain't no place for me in this village. Everybody makes scary faces."
+   "en": "【Taizan】{r}Ain't no place for me in this{r}village. Everybody looks scary.{w}{c}",
+   "tl": "Ain't no place for me in this village. Everybody looks scary."
   },
   {
    "id": "SC_S/222/72/3",
@@ -2319,8 +2319,8 @@
   {
    "id": "SC_S/222/73/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}泰山と澳継は夜を待って{r}郷蔵へ潜入しろ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Taizan and Okitsugu, wait for{r}nightfall and slip into the{w}{c}【Kozunu】{r}storehouse.{w}{c}",
-   "tl": "Taizan and Okitsugu, wait for nightfall and slip into the storehouse."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Taizan, Okitsugu, wait for nightfall{r}and slip into the storehouse.{w}{c}",
+   "tl": "Taizan, Okitsugu, wait for nightfall and slip into the storehouse."
   },
   {
    "id": "SC_S/222/73/1",
@@ -2361,8 +2361,8 @@
   {
    "id": "SC_S/222/73/7",
    "jp": "【風祭】{r}忘れ物って・・・、{r}持ってく物なんて何にもねェだろッ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Left somethin'...? You don't have{r}anything to bring!{w}{c}",
-   "tl": "Left somethin'...? You don't have anything to bring!"
+   "en": "【Kazamatsuri】{r}Left somethin'...? You ain't got{r}nothin' to bring anyway!{w}{c}",
+   "tl": "Left somethin'...? You ain't got nothin' to bring anyway!"
   },
   {
    "id": "SC_S/222/73/8",
@@ -2475,8 +2475,8 @@
   {
    "id": "SC_S/222/73/26",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02702}【泰山】{r}ぞうだ、この珠がきーんと鳴る方へ{r}歩いでいっだら～、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}That's it, I walked toward where{r}this orb went ting-ting...{w}{c}",
-   "tl": "That's it, I walked toward where this orb went ting-ting..."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02702}【Taizan】{r}That's it, I walked toward where{r}this orb went kiiing...{w}{c}",
+   "tl": "That's it, I walked toward where this orb went kiiing..."
   },
   {
    "id": "SC_S/222/73/27",
@@ -2529,8 +2529,8 @@
   {
    "id": "SC_S/222/73/35",
    "jp": "【風祭】{r}雹は御屋形様がくれたんだって{r}確かにそういってましたよ。{w}{c}",
-   "en": "【Kazamatsuri】{r}Hyo said for sure the Master gave it{r}to her. That's what she said, sir.{w}{c}",
-   "tl": "Hyo said for sure the Master gave it to her. That's what she said, sir."
+   "en": "【Kazamatsuri】{r}Hyo told me straight out the Master{r}gave it to her, sir.{w}{c}",
+   "tl": "Hyo told me straight out the Master gave it to her, sir."
   },
   {
    "id": "SC_S/222/73/36",
@@ -2571,8 +2571,8 @@
   {
    "id": "SC_S/222/73/42",
    "jp": "【九桐】{r}ああ、確かに妙な話だな。{w}{c}",
-   "en": "【Kudo】{r}Yeah, it's a strange story, all{r}right.{w}{c}",
-   "tl": "Yeah, it's a strange story, all right."
+   "en": "【Kudo】{r}Yeah, it's strange business, all{r}right.{w}{c}",
+   "tl": "Yeah, it's strange business, all right."
   },
   {
    "id": "SC_S/222/73/43",
@@ -2671,14 +2671,14 @@
   {
    "id": "SC_S/222/75/4",
    "jp": "【九角】{r}この江戸中から、{r}口寄せを生業とする巫女だけではなく、{w}{c}",
-   "en": "【Kozunu】{r}From all over Edo, not just shrine{r}maidens who make a living calling{w}{c}【Kozunu】{r}up spirits,{w}{c}",
-   "tl": "From all over Edo, not just shrine maidens who make a living calling up spirits,"
+   "en": "【Kozunu】{r}Not just shrine maidens who call up{r}spirits for a living,{w}{c}",
+   "tl": "Not just shrine maidens who call up spirits for a living,"
   },
   {
    "id": "SC_S/222/75/5",
    "jp": "【九角】{r}霊媒として最も適したものを{r}捜し出し、連れてこい。{w}{c}",
-   "en": "【Kozunu】{r}but whoever is best suited as a{r}medium— find them and bring them{w}{c}【Kozunu】{r}here.{w}{c}",
-   "tl": "but whoever is best suited as a medium— find them and bring them here."
+   "en": "【Kozunu】{r}but whoever in all Edo is the best{r}medium— find them and bring them.{w}{c}",
+   "tl": "but whoever in all Edo is the best medium— find them and bring them."
   },
   {
    "id": "SC_S/222/75/6",
@@ -2731,14 +2731,14 @@
   {
    "id": "SC_S/222/76/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【桔梗】{r}なんだい、{r}口寄せにそんなに興味があるのかい？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's this, are you that interested{r}in spirit calling?{w}{c}",
-   "tl": "What's this, are you that interested in spirit calling?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01805}【Kikyo】{r}What's this, are you that interested{r}in calling up the dead?{w}{c}",
+   "tl": "What's this, are you that interested / in calling up the dead?"
   },
   {
    "id": "SC_S/222/76/1",
    "jp": "【桔梗】{r}口寄せってのは必ずしも{r}安全とは限らないんだよ？{w}{c}",
-   "en": "【Kikyo】{r}Spirit calling isn't always safe,{r}you know?{w}{c}",
-   "tl": "Spirit calling isn't always safe, you know?"
+   "en": "【Kikyo】{r}Calling up the dead isn't always{r}safe, you know?{w}{c}",
+   "tl": "Calling up the dead isn't always / safe, you know?"
   },
   {
    "id": "SC_S/222/76/2",
@@ -2784,8 +2784,8 @@
   {
    "id": "SC_S/222/77/2",
    "jp": "【桔梗】{r}口寄せってのは必ずしも{r}安全とは限らないんだよ？{w}{c}",
-   "en": "【Kikyo】{r}Spirit calling isn't always safe,{r}you know?{w}{c}",
-   "tl": "Spirit calling isn't always safe, you know?"
+   "en": "【Kikyo】{r}Calling up the dead isn't always{r}safe, you know?{w}{c}",
+   "tl": "Calling up the dead isn't always / safe, you know?"
   },
   {
    "id": "SC_S/222/77/3",
@@ -2860,8 +2860,8 @@
   {
    "id": "SC_S/222/79/2",
    "jp": "【桔梗】{r}口寄せってのは必ずしも{r}安全とは限らないんだよ？{w}{c}",
-   "en": "【Kikyo】{r}Spirit calling isn't always safe,{r}you know?{w}{c}",
-   "tl": "Spirit calling isn't always safe, you know?"
+   "en": "【Kikyo】{r}Calling up the dead isn't always{r}safe, you know?{w}{c}",
+   "tl": "Calling up the dead isn't always / safe, you know?"
   },
   {
    "id": "SC_S/222/79/3",
@@ -2992,8 +2992,8 @@
   {
    "id": "SC_S/222/85/6",
    "jp": "【杏花】{r}何しろ、川開きの日の事件が{r}派手だったでしょう？{w}{c}",
-   "en": "【Kyoka】{r}After all, that incident on the day{r}of the River Opening was pretty{w}{c}【Kyoka】{r}flashy, right?{w}{c}",
-   "tl": "After all, that incident on the day of the River Opening was pretty flashy, right?"
+   "en": "【Kyoka】{r}After all, that River Opening{r}incident was pretty flashy, right?{w}{c}",
+   "tl": "After all, that River Opening incident was pretty flashy, right?"
   },
   {
    "id": "SC_S/222/85/7",
@@ -3004,8 +3004,8 @@
   {
    "id": "SC_S/222/85/8",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03205}【杏花】{r}ねえ、あんたたち。{r}何か面白い{l}情報{(}ネ　タ{)}、持ってない？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03205}【Kyoka】{r}Hey, you guys. Got any interesting{r}news for me?{w}{c}",
-   "tl": "Hey, you guys. Got any interesting / news for me?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03205}【Kyoka】{r}Hey, you guys. Got any juicy scoops{r}for me?{w}{c}",
+   "tl": "Hey, you guys. Got any juicy scoops for me?"
   },
   {
    "id": "SC_S/222/85/9",
@@ -3101,8 +3101,8 @@
   {
    "id": "SC_S/222/90/1",
    "jp": "【杏花】{r}あ～あ、いっそどっかで{r}辻斬りでも起こらないかしら。{w}{c}",
-   "en": "【Kyoka】{r}Ugh, I wish someone would just go{r}and do a street-corner killing{w}{c}【Kyoka】{r}somewhere.{w}{c}",
-   "tl": "Ugh, I wish someone would just go and do a street-corner killing somewhere."
+   "en": "【Kyoka】{r}Ugh, if only someone would do a{r}street-corner killing somewhere.{w}{c}",
+   "tl": "Ugh, if only someone would do a street-corner killing somewhere."
   },
   {
    "id": "SC_S/222/90/2",
@@ -3141,8 +3141,8 @@
   {
    "id": "SC_S/222/92/1",
    "jp": "【杏花】{r}あ～あ、いっそどっかで{r}辻斬りでも起こらないかしら。{w}{c}",
-   "en": "【Kyoka】{r}Ugh, I wish someone would just go{r}and do a street-corner killing{w}{c}【Kyoka】{r}somewhere.{w}{c}",
-   "tl": "Ugh, I wish someone would just go and do a street-corner killing somewhere."
+   "en": "【Kyoka】{r}Ugh, if only someone would do a{r}street-corner killing somewhere.{w}{c}",
+   "tl": "Ugh, if only someone would do a street-corner killing somewhere."
   },
   {
    "id": "SC_S/222/92/2",
@@ -3158,8 +3158,8 @@
   {
    "id": "SC_S/222/93/1",
    "jp": "【杏花】{r}あ～あ、いっそどっかで{r}辻斬りでも起こらないかしら。{w}{c}",
-   "en": "【Kyoka】{r}Ugh, I wish someone would just go{r}and do a street-corner killing{w}{c}【Kyoka】{r}somewhere.{w}{c}",
-   "tl": "Ugh, I wish someone would just go and do a street-corner killing somewhere."
+   "en": "【Kyoka】{r}Ugh, if only someone would do a{r}street-corner killing somewhere.{w}{c}",
+   "tl": "Ugh, if only someone would do a street-corner killing somewhere."
   },
   {
    "id": "SC_S/222/93/2",
@@ -3175,8 +3175,8 @@
   {
    "id": "SC_S/222/94/1",
    "jp": "【杏花】{r}あ～あ、いっそどっかで{r}辻斬りでも起こらないかしら。{w}{c}",
-   "en": "【Kyoka】{r}Ugh, I wish someone would just go{r}and do a street-corner killing{w}{c}【Kyoka】{r}somewhere.{w}{c}",
-   "tl": "Ugh, I wish someone would just go and do a street-corner killing somewhere."
+   "en": "【Kyoka】{r}Ugh, if only someone would do a{r}street-corner killing somewhere.{w}{c}",
+   "tl": "Ugh, if only someone would do a street-corner killing somewhere."
   },
   {
    "id": "SC_S/222/94/2",
@@ -3192,14 +3192,14 @@
   {
    "id": "SC_S/222/95/1",
    "jp": "【桔梗】{r}そんなに面白い話が聞きたいなら、{r}市子でも呼んでみるのはどうだい？{w}{c}",
-   "en": "【Kikyo】{r}If you want to hear an interesting{r}story that badly, why not call in a{w}{c}【Kikyo】{r}medium?{w}{c}",
-   "tl": "If you want to hear an interesting story that badly, why not call in a medium?"
+   "en": "【Kikyo】{r}Want an interesting story that{r}badly? Why not call in a medium?{w}{c}",
+   "tl": "Want an interesting story that badly? Why not call in a medium?"
   },
   {
    "id": "SC_S/222/95/2",
    "jp": "【桔梗】{r}{l}現世{(}このよ{)}に生きてる誰も語れないような{r}物見高い話が聞けるかもしれないよ。{w}{c}",
-   "en": "【Kikyo】{r}You might hear a juicy tale no one{r}living in this world could ever{w}{c}【Kikyo】{r}tell.{w}{c}",
-   "tl": "You might hear a juicy tale no one living in this world could ever tell."
+   "en": "【Kikyo】{r}You might hear a juicy tale no one{r}living could ever tell.{w}{c}",
+   "tl": "You might hear a juicy tale no one living could ever tell."
   },
   {
    "id": "SC_S/222/95/3",
@@ -3216,8 +3216,8 @@
   {
    "id": "SC_S/222/95/5",
    "jp": "【桔梗】{r}死者は時に生者より{r}雄弁に物を語るもんさ。{w}{c}",
-   "en": "【Kikyo】{r}The dead sometimes tell things more{r}eloquently than the living, you{w}{c}【Kikyo】{r}know.{w}{c}",
-   "tl": "The dead sometimes tell things more eloquently than the living, you know."
+   "en": "【Kikyo】{r}The dead can speak more eloquently{r}than the living, you know.{w}{c}",
+   "tl": "The dead can speak more eloquently than the living, you know."
   },
   {
    "id": "SC_S/222/95/6",
@@ -3262,8 +3262,8 @@
   {
    "id": "SC_S/222/97/1",
    "jp": "【杏花】{r}死人の言葉が聞きたいなんて、{r}あんたも結構、物好きなのね。{w}{c}",
-   "en": "【Kyoka】{r}Wanting to hear the words of the{r}dead... You're quite the odd one{w}{c}【Kyoka】{r}too, huh.{w}{c}",
-   "tl": "Wanting to hear the words of the dead... You're quite the odd one too, huh."
+   "en": "【Kyoka】{r}Wanting to hear the dead talk...{r}You're a real oddball too, huh.{w}{c}",
+   "tl": "Wanting to hear the dead talk... You're a real oddball too, huh."
   },
   {
    "id": "SC_S/222/97/2",
@@ -3279,8 +3279,8 @@
   {
    "id": "SC_S/222/98/1",
    "jp": "【杏花】{r}死人の言葉が聞きたいなんて、{r}あんたも結構、物好きなのね。{w}{c}",
-   "en": "【Kyoka】{r}Wanting to hear the words of the{r}dead... You're quite the odd one{w}{c}【Kyoka】{r}too, huh.{w}{c}",
-   "tl": "Wanting to hear the words of the dead... You're quite the odd one too, huh."
+   "en": "【Kyoka】{r}Wanting to hear the dead talk...{r}You're a real oddball too, huh.{w}{c}",
+   "tl": "Wanting to hear the dead talk... You're a real oddball too, huh."
   },
   {
    "id": "SC_S/222/98/2",
@@ -3313,8 +3313,8 @@
   {
    "id": "SC_S/222/100/1",
    "jp": "【杏花】{r}まァ、死人に口なしともいうしね、{r}あたしもあまり信用はしてないわ。{w}{c}",
-   "en": "【Kyoka】{r}Well, they do say dead men tell no{r}tales. I don't put much stock in it{w}{c}【Kyoka】{r}either.{w}{c}",
-   "tl": "Well, they do say dead men tell no tales. I don't put much stock in it either."
+   "en": "【Kyoka】{r}Dead men tell no tales, they say. I{r}don't put much stock in it either.{w}{c}",
+   "tl": "Dead men tell no tales, they say. I don't put much stock in it either."
   },
   {
    "id": "SC_S/222/100/2",
@@ -3330,8 +3330,8 @@
   {
    "id": "SC_S/222/101/1",
    "jp": "【杏花】{r}まァ、死人に口なしともいうしね、{r}あたしもあまり信用はしてないわ。{w}{c}",
-   "en": "【Kyoka】{r}Well, they do say dead men tell no{r}tales. I don't put much stock in it{w}{c}【Kyoka】{r}either.{w}{c}",
-   "tl": "Well, they do say dead men tell no tales. I don't put much stock in it either."
+   "en": "【Kyoka】{r}Dead men tell no tales, they say. I{r}don't put much stock in it either.{w}{c}",
+   "tl": "Dead men tell no tales, they say. I don't put much stock in it either."
   },
   {
    "id": "SC_S/222/101/2",
@@ -3347,8 +3347,8 @@
   {
    "id": "SC_S/222/102/1",
    "jp": "【杏花】{r}まァ、死人に口なしともいうしね、{r}あたしもあまり信用はしてないわ。{w}{c}",
-   "en": "【Kyoka】{r}Well, they do say dead men tell no{r}tales. I don't put much stock in it{w}{c}【Kyoka】{r}either.{w}{c}",
-   "tl": "Well, they do say dead men tell no tales. I don't put much stock in it either."
+   "en": "【Kyoka】{r}Dead men tell no tales, they say. I{r}don't put much stock in it either.{w}{c}",
+   "tl": "Dead men tell no tales, they say. I don't put much stock in it either."
   },
   {
    "id": "SC_S/222/102/2",
@@ -3392,8 +3392,8 @@
   {
    "id": "SC_S/222/105/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【杏花】{r}結構、行列もできてたみたいだし、{r}よかったら行ってみれば？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}There were quite some lines, too, so{r}why not go have a look?{w}{c}",
-   "tl": "There were quite some lines, too, so why not go have a look?"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03200}【Kyoka】{r}She drew quite a line, too, so why{r}not go have a look?{w}{c}",
+   "tl": "She drew quite a line, too, so why not go have a look?"
   },
   {
    "id": "SC_S/222/105/3",
@@ -3480,8 +3480,8 @@
   {
    "id": "SC_S/222/107/2",
    "jp": "【杏花】{r}釣りの帰りなんかに、重そうな{l}魚籠{(}び　く{)}を{r}さげてその堀を通ると、{w}{c}",
-   "en": "【Kyoka】{r}When you pass that moat on your way{r}home from fishing, carrying a heavy{w}{c}【Kyoka】{r}creel,{w}{c}",
-   "tl": "When you pass that moat on your way home from fishing, carrying a heavy creel,"
+   "en": "【Kyoka】{r}When you pass that moat coming home{r}from fishing with a heavy creel,{w}{c}",
+   "tl": "When you pass that moat coming home from fishing with a heavy creel,"
   },
   {
    "id": "SC_S/222/107/3",
@@ -3603,8 +3603,8 @@
   {
    "id": "SC_S/222/110/6",
    "jp": "【桔梗】{r}あの手の{l}輩{(}やから{)}はね、何かに興味を持ってる{r}人間を放っておく事ができないのさ。{w}{c}",
-   "en": "【Kikyo】{r}Her sort just can't leave alone{r}anyone who's interested in{w}{c}【Kikyo】{r}something.{w}{c}",
-   "tl": "Her sort just can't leave alone anyone who's interested in something."
+   "en": "【Kikyo】{r}Her sort just can't let a curious{r}person be.{w}{c}",
+   "tl": "Her sort just can't let a curious person be."
   },
   {
    "id": "SC_S/222/110/7",
@@ -3803,20 +3803,20 @@
   {
    "id": "SC_S/222/120/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}とにかく、今俺たちが頼れるのは{r}その情報だけってのは確かだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Anyway, it's true that all we've got{r}to rely on right now is that{w}{c}【Kudo】{r}information.{w}{c}",
-   "tl": "Anyway, it's true that all we've got to rely on right now is that information."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Anyway, that information is all{r}we've got to rely on right now.{w}{c}",
+   "tl": "Anyway, that information is all we've got to rely on right now."
   },
   {
    "id": "SC_S/222/120/1",
    "jp": "【九桐】{r}浅草芝居町の見世物小屋・・・。{r}まずは、そこへ行ってみるとするか。{w}{c}",
-   "en": "【Kudo】{r}The freak shows of the Asakusa{r}theater district... Let's start by{w}{c}【Kudo】{r}going there.{w}{c}",
-   "tl": "The freak shows of the Asakusa theater district... Let's start by going there."
+   "en": "【Kudo】{r}The Asakusa theater district freak{r}shows... Let's start there.{w}{c}",
+   "tl": "The Asakusa theater district freak shows... Let's start there."
   },
   {
    "id": "SC_S/222/120/2",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se209}{sbr1}{se006}{sbr2}{se089}{sbr3}{se211}{fy}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi5}{bg4435}{w30}{fi}浅草芝居町―――暮六ツ刻{focw30}{ef13x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}さて、見世物小屋が出てるといったら{r}この辺りだろうけど・・・、{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se209}{sbr1}{se006}{sbr2}{se089}{sbr3}{se211}{fy}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi5}{bg4435}{w30}{fi}Theater District—6 p.m.{focw30}{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Well, if there's a freak show set{r}up, it'd be around here, but...{w}{c}",
-   "tl_cap": "Theater District—6 p.m.",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se209}{sbr1}{se006}{sbr2}{se089}{sbr3}{se211}{fy}{sbi3}{bk3}{ef13x+000y+000w+000h+000s3bi5}{bg4435}{w30}{fi}Asakusa Theaters—6 p.m.{focw30}{ef13x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}Well, if there's a freak show set{r}up, it'd be around here, but...{w}{c}",
+   "tl_cap": "Asakusa Theaters—6 p.m.",
    "tl": "Well, if there's a freak show set up, it'd be around here, but..."
   },
   {
@@ -3852,8 +3852,8 @@
   {
    "id": "SC_S/222/120/8",
    "jp": "【桔梗】{r}――――――！？{w}{c}",
-   "en": "【Kikyo】{r}—?!{w}{c}",
-   "tl": "—?!"
+   "en": "【Kikyo】{r}——————!?{w}{c}",
+   "tl": "——————!?"
   },
   {
    "id": "SC_S/222/120/9",
@@ -3888,8 +3888,8 @@
   {
    "id": "SC_S/222/120/14",
    "jp": "{sbi0}{bk2}{ef11s3bn}{w30}{ef13s3bn}{w20}【九桐】{r}ひどい{l}瘴気{(}しょうき{)}だな・・・、{r}息をするたびに、{l}臓腑{(}ぞうふ{)}まで腐りそうだ。{w}{c}",
-   "en": "{sbi0}{bk2}{ef11s3bn}{w30}{ef13s3bn}{w20}【Kudo】{r}What foul miasma... With every{r}breath, it feels like my guts will{w}{c}【Kudo】{r}rot.{w}{c}",
-   "tl": "What foul miasma... With every breath, it feels like my guts will rot."
+   "en": "{sbi0}{bk2}{ef11s3bn}{w30}{ef13s3bn}{w20}【Kudo】{r}What foul miasma... Every breath{r}feels like it'll rot my guts.{w}{c}",
+   "tl": "What foul miasma... Every breath feels like it'll rot my guts."
   },
   {
    "id": "SC_S/222/120/15",
@@ -3912,8 +3912,8 @@
   {
    "id": "SC_S/222/120/18",
    "jp": "【桔梗】{r}とにかく、{r}あたしたちも行ってみよう。{w}{c}",
-   "en": "【Kikyo】{r}Anyway, let's go take a look too.{w}{c}",
-   "tl": "Anyway, let's go take a look too."
+   "en": "【Kikyo】{r}Come on, let's go take a look.{w}{c}",
+   "tl": "Come on, let's go take a look."
   },
   {
    "id": "SC_S/222/120/19",
@@ -4002,8 +4002,8 @@
   {
    "id": "SC_S/222/120/33",
    "jp": "【九桐】{r}そうか、ここで見世物に{r}されていたという訳か。{w}{c}",
-   "en": "【Kudo】{r}I see. So this is where they kept{r}you as a show.{w}{c}",
-   "tl": "I see. So this is where they kept you as a show."
+   "en": "【Kudo】{r}I see. So this is where they put you{r}on display.{w}{c}",
+   "tl": "I see. So this is where they put you on display."
   },
   {
    "id": "SC_S/222/120/34",
@@ -4014,8 +4014,8 @@
   {
    "id": "SC_S/222/120/35",
    "jp": "【金髪の少女】{r}そこにいるのは・・・、{r}{pr30}・・・？{w}{c}",
-   "en": "【Golden-Haired Girl】{r}The one there... {pr30}...?{w}{c}",
-   "tl": "The one there... {pr30}...?"
+   "en": "【Golden-Haired Girl】{r}Is that... {pr30}...?{w}{c}",
+   "tl": "Is that... {pr30}...?"
   },
   {
    "id": "SC_S/222/120/36",
@@ -4292,8 +4292,8 @@
   {
    "id": "SC_S/222/130/24",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【桔梗】{r}死者にくれてやるほど、{r}あたしたちの命―――安くはないよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Our lives aren't so cheap—that we'd{r}hand them over to the dead.{w}{c}",
-   "tl": "Our lives aren't so cheap—that we'd hand them over to the dead."
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kikyo】{r}Our lives aren't so cheap—we won't{r}hand them over to the dead.{w}{c}",
+   "tl": "Our lives aren't so cheap—we won't hand them over to the dead."
   },
   {
    "id": "SC_S/222/130/25",
@@ -4357,8 +4357,8 @@
   {
    "id": "SC_S/222/131/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}そうだ。呪法によって肉体を離れた魂は{r}自在に空を駆け、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Yes. A soul freed from its body by a{r}curse can race freely through the{w}{c}【Kozunu】{r}sky,{w}{c}",
-   "tl": "Yes. A soul freed from its body by a curse can race freely through the sky,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Yes. A soul freed from its body by a{r}curse roams the sky at will,{w}{c}",
+   "tl": "Yes. A soul freed from its body by a curse roams the sky at will,"
   },
   {
    "id": "SC_S/222/131/10",
@@ -4387,8 +4387,8 @@
   {
    "id": "SC_S/222/131/14",
    "jp": "【九桐】{r}力への妄執は、己の内の正義をも{r}打ち砕いたか・・・。{w}{c}",
-   "en": "【Kudo】{r}Has his obsession with power{r}shattered even the justice within{w}{c}【Kudo】{r}him...?{w}{c}",
-   "tl": "Has his obsession with power shattered even the justice within him...?"
+   "en": "【Kudo】{r}Has his obsession with power{r}shattered even his own justice...?{w}{c}",
+   "tl": "Has his obsession with power shattered even his own justice...?"
   },
   {
    "id": "SC_S/222/131/15",
@@ -4399,8 +4399,8 @@
   {
    "id": "SC_S/222/131/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01803}【桔梗】{r}馬鹿だねェ、自分のものではない{r}《力》なんて得たって、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}What a fool... Even if you gain a{r}power that isn't your own,{w}{c}",
-   "tl": "What a fool... Even if you gain a power that isn't your own,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01803}【Kikyo】{r}Silly thing... Even if you gain a{r}power that isn't your own,{w}{c}",
+   "tl": "Silly thing... Even if you gain a / power that isn't your own,"
   },
   {
    "id": "SC_S/222/131/17",
@@ -4488,8 +4488,8 @@
   {
    "id": "SC_S/222/132/11",
    "jp": "【壬生】{r}さあな・・・。{r}それはまだ、俺にもわからん。{w}{c}",
-   "en": "【Mibu】{r}Who can say... Even I do not know{r}that yet.{w}{c}",
-   "tl": "Who can say... Even I do not know that yet."
+   "en": "【Mibu】{r}Who can say... I do not know that{r}myself yet.{w}{c}",
+   "tl": "Who can say... I do not know that / myself yet."
   },
   {
    "id": "SC_S/222/132/12",
@@ -4500,8 +4500,8 @@
   {
    "id": "SC_S/222/132/13",
    "jp": "{sbr3}{se70}{esc120}【沖田　総司】{r}壬生さん・・・、{r}いつかまた、私と・・・、{w40}{c}",
-   "en": "{sbr3}{se70}{esc120}【Soji Okita】{r}Mibu-san... Someday, once again,{r}with me...{w40}{c}",
-   "tl": "Mibu-san... Someday, once again, with me..."
+   "en": "{sbr3}{se70}{esc120}【Soji Okita】{r}Mibu-san... Someday, you and I,{r}once more...{w40}{c}",
+   "tl": "Mibu-san... Someday, you and I, / once more..."
   },
   {
    "id": "SC_S/222/132/14",
@@ -4548,8 +4548,8 @@
   {
    "id": "SC_S/222/132/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}そうだ。呪法によって肉体を離れた魂は{r}自在に空を駆け、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Yes. A soul freed from its body by a{r}curse can race freely through the{w}{c}【Kozunu】{r}sky,{w}{c}",
-   "tl": "Yes. A soul freed from its body by a curse can race freely through the sky,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Yes. A soul freed from its body by a{r}curse roams the sky at will,{w}{c}",
+   "tl": "Yes. A soul freed from its body by a curse roams the sky at will,"
   },
   {
    "id": "SC_S/222/132/22",
@@ -4572,8 +4572,8 @@
   {
    "id": "SC_S/222/132/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【壬生】{r}すまない。俺のせいでお前たちの大切な{r}ものを危険にさらすところだった。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Forgive me. Because of me, what is{r}dear to you was nearly put in{w}{c}【Mibu】{r}danger.{w}{c}",
-   "tl": "Forgive me. Because of me, what is dear to you was nearly put in danger."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch02400}【Mibu】{r}Forgive me. I nearly put what is{r}dear to you in danger.{w}{c}",
+   "tl": "Forgive me. I nearly put what is dear to you in danger."
   },
   {
    "id": "SC_S/222/132/26",
@@ -4612,8 +4612,8 @@
   {
    "id": "SC_S/222/134/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【壬生】{r}そういってくれるか・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}You would say that for me...{w}{c}",
-   "tl": "You would say that for me..."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02402}【Mibu】{r}You would say that to me...{w}{c}",
+   "tl": "You would say that to me..."
   },
   {
    "id": "SC_S/222/134/1",
@@ -4718,8 +4718,8 @@
   {
    "id": "SC_S/222/142/1",
    "jp": "【桔梗】{r}事情はどうあれ、あいつの狙いは{r}{l}鬼道衆{(}あたしたち{)}でもあったんだしさ。{w}{c}",
-   "en": "【Kikyo】{r}Whatever his reasons, he was after{r}the Kido Clan too, after all.{w}{c}",
-   "tl": "Whatever his reasons, he was after the Kido Clan too, after all."
+   "en": "【Kikyo】{r}Whatever the circumstances, he was{r}after us in the Kido Clan too.{w}{c}",
+   "tl": "Whatever the circumstances, he was / after us in the Kido Clan too."
   },
   {
    "id": "SC_S/222/142/2",

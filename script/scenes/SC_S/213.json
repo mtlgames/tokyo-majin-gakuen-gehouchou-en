@@ -37,14 +37,14 @@
   {
    "id": "SC_S/213/0/5",
    "jp": "【幕臣・参】{r}その上、死の苦痛を恐れて{r}腹を切る事もできん！！{w}{c}",
-   "en": "【Shogunate Retainer 3】{r}And on top of that, she cannot even{r}cut her belly for fear of the pain{w}{c}【Shogunate Retainer 3】{r}of death!!{w}{c}",
-   "tl": "And on top of that, she cannot even cut her belly for fear of the pain of death!!"
+   "en": "【Shogunate Retainer 3】{r}What's more, she fears death's pain{r}too much to commit seppuku!!{w}{c}",
+   "tl": "What's more, she fears death's pain / too much to commit seppuku!!"
   },
   {
    "id": "SC_S/213/0/6",
    "jp": "【幕臣・四】{r}左様、これだから儂は{r}再三あてにできぬといったのだッ。{w}{c}",
-   "en": "【Shogunate Retainer 4】{r}Just so. This is why I said again{r}and again she could not be relied{w}{c}【Shogunate Retainer 4】{r}upon.{w}{c}",
-   "tl": "Just so. This is why I said again and again she could not be relied upon."
+   "en": "【Shogunate Retainer 4】{r}Just so. I said time and again she{r}could not be relied upon.{w}{c}",
+   "tl": "Just so. I said time and again she / could not be relied upon."
   },
   {
    "id": "SC_S/213/0/7",
@@ -55,8 +55,8 @@
   {
    "id": "SC_S/213/0/8",
    "jp": "{mo3}{w20}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w60}{xa30763}【幕臣・四】{r}うおおおォォォォッ！！{w}{c}",
-   "en": "{mo3}{w20}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w60}{xa30763}【Shogunate Retainer 4】{r}Uoooooohhh!!{w}{c}",
-   "tl": "Uoooooohhh!!"
+   "en": "{mo3}{w20}{esc102}{w30}{ef01x+000y+000w+000h+000s3bo3}{w60}{xa30763}【Shogunate Retainer 4】{r}Gwaaaaaahhh!!{w}{c}",
+   "tl": "Gwaaaaaahhh!!"
   },
   {
    "id": "SC_S/213/0/9",
@@ -73,8 +73,8 @@
   {
    "id": "SC_S/213/0/11",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}お前が{l}愚弄{(}ぐろう{)}されるという事は、{r}同じ勝負に命を賭けた者同士―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Making a mockery of you means that{r}we, who staked our lives on the{w}{c}【Kudo】{r}same match—,{w}{c}",
-   "tl": "Making a mockery of you means that we, who staked our lives on the same match—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Mocking you means that we who staked{r}our lives on the same match—,{w}{c}",
+   "tl": "Mocking you means that we who staked / our lives on the same match—,"
   },
   {
    "id": "SC_S/213/0/12",
@@ -97,8 +97,8 @@
   {
    "id": "SC_S/213/0/15",
    "jp": "【桔梗】{r}自刃しようってのかい？{r}下らない・・・やめときな。{w}{c}",
-   "en": "【Kikyo】{r}Gonna kill yourself, are you? How{r}stupid... Leave it be.{w}{c}",
-   "tl": "Gonna kill yourself, are you? How / stupid... Leave it be."
+   "en": "【Kikyo】{r}Gonna kill yourself, are you? How{r}stupid... Knock it off.{w}{c}",
+   "tl": "Gonna kill yourself, are you? How / stupid... Knock it off."
   },
   {
    "id": "SC_S/213/0/16",
@@ -109,8 +109,8 @@
   {
    "id": "SC_S/213/0/17",
    "jp": "【美冬】{r}武士道も解さぬような外道に{r}指図される覚えは無いッ！！{w}{c}",
-   "en": "【Mifuyu】{r}I will not be told what to do by a{r}wretch who knows nothing of{w}{c}【Mifuyu】{r}bushido!!{w}{c}",
-   "tl": "I will not be told what to do by a wretch who knows nothing of bushido!!"
+   "en": "【Mifuyu】{r}I take no orders from a wretch who{r}knows nothing of bushido!!{w}{c}",
+   "tl": "I take no orders from a wretch who / knows nothing of bushido!!"
   },
   {
    "id": "SC_S/213/0/18",
@@ -291,8 +291,8 @@
   {
    "id": "SC_S/213/10/9",
    "jp": "【九角】{r}疵を受け、それを抱えて生きる{r}辛さから逃げるのが武士道か？{w}{c}",
-   "en": "【Kozunu】{r}Is bushido running from the pain of{r}living with the wounds you have{w}{c}【Kozunu】{r}taken?{w}{c}",
-   "tl": "Is bushido running from the pain of living with the wounds you have taken?"
+   "en": "【Kozunu】{r}Is bushido running from the pain of{r}living with the wounds you bear?{w}{c}",
+   "tl": "Is bushido running from the pain of / living with the wounds you bear?"
   },
   {
    "id": "SC_S/213/10/10",
@@ -527,20 +527,20 @@
   {
    "id": "SC_S/213/20/2",
    "jp": "【九桐】{r}流行りの心法の剣だか何だか{r}知らないが下らんよ。{w}{c}",
-   "en": "【Kudo】{r}Fashionable mind-method{r}swordsmanship or whatever it is,{w}{c}【Kudo】{r}it's worthless.{w}{c}",
-   "tl": "Fashionable mind-method swordsmanship or whatever it is, it's worthless."
+   "en": "【Kudo】{r}Fashionable spiritual swordsmanship{r}or whatever it is—it's worthless.{w}{c}",
+   "tl": "Fashionable spiritual swordsmanship / or whatever it is—it's worthless."
   },
   {
    "id": "SC_S/213/20/3",
    "jp": "【九桐】{r}よく、心氣あれば、{r}斬れぬものはないとかいうが、{w}{c}",
-   "en": "【Kudo】{r}They often say that with a strong{r}spirit, there's nothing you can't{w}{c}【Kudo】{r}cut,{w}{c}",
-   "tl": "They often say that with a strong spirit, there's nothing you can't cut,"
+   "en": "【Kudo】{r}They say that with a strong spirit,{r}there's nothing you can't cut,{w}{c}",
+   "tl": "They say that with a strong spirit, / there's nothing you can't cut,"
   },
   {
    "id": "SC_S/213/20/4",
    "jp": "【九桐】{r}斬れぬものは斬れん。{r}木の枝で岩を斬る事などできぬよ。{w}{c}",
-   "en": "【Kudo】{r}but what can't be cut can't be cut.{r}You can't cut a rock with a tree{w}{c}【Kudo】{r}branch.{w}{c}",
-   "tl": "but what can't be cut can't be cut. You can't cut a rock with a tree branch."
+   "en": "【Kudo】{r}but what can't be cut can't be cut.{r}You can't cut a rock with a branch.{w}{c}",
+   "tl": "but what can't be cut can't be cut. / You can't cut a rock with a branch."
   },
   {
    "id": "SC_S/213/20/5",
@@ -563,8 +563,8 @@
   {
    "id": "SC_S/213/20/8",
    "jp": "【九桐】{r}剣術は禅とは違う。心と{l}体{(}たい{)}が一如と{r}なってこそ、{l}真髄{(}しんずい{)}を発揮するものだ。{w}{c}",
-   "en": "【Kudo】{r}Swordsmanship isn't Zen. It shows{r}its true essence only when mind and{w}{c}【Kudo】{r}body are one.{w}{c}",
-   "tl": "Swordsmanship isn't Zen. It shows its true essence only when mind and body are one."
+   "en": "【Kudo】{r}Swordsmanship isn't Zen. Its heart{r}shows only when mind and body{w}{c}【Kudo】{r}unite.{w}{c}",
+   "tl": "Swordsmanship isn't Zen. Its heart / shows only when mind and body unite."
   },
   {
    "id": "SC_S/213/20/9",
@@ -605,8 +605,8 @@
   {
    "id": "SC_S/213/20/15",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}お前の剣には、まだ掘り出されるべき{r}素質が沢山埋もれている。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}There's still a great deal of talent{r}buried in your sword, waiting to be{w}{c}【Kudo】{r}dug out.{w}{c}",
-   "tl": "There's still a great deal of talent buried in your sword, waiting to be dug out."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}There's still much talent buried in{r}your sword, waiting to be dug out.{w}{c}",
+   "tl": "There's still much talent buried in / your sword, waiting to be dug out."
   },
   {
    "id": "SC_S/213/20/16",
@@ -708,8 +708,8 @@
   {
    "id": "SC_S/213/25/1",
    "jp": "【美冬】{r}得体の知れぬ奴めッ。{w}{c}",
-   "en": "【Mifuyu】{r}What an inscrutable creature you{r}are.{w}{c}",
-   "tl": "What an inscrutable creature you are."
+   "en": "【Mifuyu】{r}What a strange creature you are!{w}{c}",
+   "tl": "What a strange creature you are!"
   },
   {
    "id": "SC_S/213/25/2",
@@ -725,8 +725,8 @@
   {
    "id": "SC_S/213/26/1",
    "jp": "【美冬】{r}どこの世に、敵に生きて腕を磨け{r}などという{l}戯{(}たわ{)}けがいるものかッ。{w}{c}",
-   "en": "【Mifuyu】{r}Where in the world is there a fool{r}who tells an enemy to live and hone{w}{c}【Mifuyu】{r}their skills?{w}{c}",
-   "tl": "Where in the world is there a fool who tells an enemy to live and hone their skills?"
+   "en": "【Mifuyu】{r}What fool in this world tells an{r}enemy to live and grow stronger!?{w}{c}",
+   "tl": "What fool in this world tells an / enemy to live and grow stronger!?"
   },
   {
    "id": "SC_S/213/26/2",
@@ -742,8 +742,8 @@
   {
    "id": "SC_S/213/27/1",
    "jp": "【美冬】{r}どこの世に、敵に生きて腕を磨け{r}などという{l}戯{(}たわ{)}けがいるものかッ。{w}{c}",
-   "en": "【Mifuyu】{r}Where in the world is there a fool{r}who tells an enemy to live and hone{w}{c}【Mifuyu】{r}their skills?{w}{c}",
-   "tl": "Where in the world is there a fool who tells an enemy to live and hone their skills?"
+   "en": "【Mifuyu】{r}What fool in this world tells an{r}enemy to live and grow stronger!?{w}{c}",
+   "tl": "What fool in this world tells an / enemy to live and grow stronger!?"
   },
   {
    "id": "SC_S/213/27/2",
@@ -753,14 +753,14 @@
   {
    "id": "SC_S/213/28/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【美冬】{r}ふん、貴様らは{r}どうかしているのではないか？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Hmph, is something not wrong with{r}you people?{w}{c}",
-   "tl": "Hmph, is something not wrong with you people?"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Hmph, are you people out of your{r}minds?{w}{c}",
+   "tl": "Hmph, are you people out of your / minds?"
   },
   {
    "id": "SC_S/213/28/1",
    "jp": "【美冬】{r}どこの世に、敵に生きて腕を磨け{r}などという{l}戯{(}たわ{)}けがいるものかッ。{w}{c}",
-   "en": "【Mifuyu】{r}Where in the world is there a fool{r}who tells an enemy to live and hone{w}{c}【Mifuyu】{r}their skills?{w}{c}",
-   "tl": "Where in the world is there a fool who tells an enemy to live and hone their skills?"
+   "en": "【Mifuyu】{r}What fool in this world tells an{r}enemy to live and grow stronger!?{w}{c}",
+   "tl": "What fool in this world tells an / enemy to live and grow stronger!?"
   },
   {
    "id": "SC_S/213/28/2",
@@ -770,14 +770,14 @@
   {
    "id": "SC_S/213/29/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【美冬】{r}ふん、貴様らは{r}どうかしているのではないか？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Hmph, is something not wrong with{r}you people?{w}{c}",
-   "tl": "Hmph, is something not wrong with you people?"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01401}【Mifuyu】{r}Hmph, are you people out of your{r}minds?{w}{c}",
+   "tl": "Hmph, are you people out of your / minds?"
   },
   {
    "id": "SC_S/213/29/1",
    "jp": "【美冬】{r}どこの世に、敵に生きて腕を磨け{r}などという{l}戯{(}たわ{)}けがいるものかッ。{w}{c}",
-   "en": "【Mifuyu】{r}Where in the world is there a fool{r}who tells an enemy to live and hone{w}{c}【Mifuyu】{r}their skills?{w}{c}",
-   "tl": "Where in the world is there a fool who tells an enemy to live and hone their skills?"
+   "en": "【Mifuyu】{r}What fool in this world tells an{r}enemy to live and grow stronger!?{w}{c}",
+   "tl": "What fool in this world tells an / enemy to live and grow stronger!?"
   },
   {
    "id": "SC_S/213/29/2",
@@ -883,8 +883,8 @@
   {
    "id": "SC_S/213/30/16",
    "jp": "【九角】{r}船に潜り込んだ鬼は、駆け付けた矢先に{r}こういって去って行ったとな。{w}{c}",
-   "en": "【Kozunu】{r}Tell them the oni who slipped aboard{r}said this and left just as you{w}{c}【Kozunu】{r}arrived.{w}{c}",
-   "tl": "Tell them the oni who slipped aboard said this and left just as you arrived."
+   "en": "【Kozunu】{r}Tell them the oni who slipped aboard{r}said this and left as you arrived.{w}{c}",
+   "tl": "Tell them the oni who slipped aboard / said this and left as you arrived."
   },
   {
    "id": "SC_S/213/30/17",
@@ -1042,8 +1042,8 @@
   {
    "id": "SC_S/213/39/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01705}【九角】{r}・・・溺れ死んでも知らんぞ！？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}...Don't blame me if you drown!?{w}{c}",
-   "tl": "...Don't blame me if you drown!?"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}...Don't blame me if you drown!{w}{c}",
+   "tl": "...Don't blame me if you drown!"
   },
   {
    "id": "SC_S/213/39/1",
@@ -1436,8 +1436,8 @@
   {
    "id": "SC_S/213/61/0",
    "jp": "【九角】{r}どうした？{r}どこか打ったのか！？{w}{c}",
-   "en": "【Kozunu】{r}What is it? Did you hit something!?{w}{c}",
-   "tl": "What is it? Did you hit something!?"
+   "en": "【Kozunu】{r}What is it?{r}Are you hurt somewhere!?{w}{c}",
+   "tl": "What is it? / Are you hurt somewhere!?"
   },
   {
    "id": "SC_S/213/61/1",
@@ -1453,8 +1453,8 @@
   {
    "id": "SC_S/213/62/0",
    "jp": "【九角】{r}どうした？{r}どこか打ったのか！？{w}{c}",
-   "en": "【Kozunu】{r}What is it? Did you hit something!?{w}{c}",
-   "tl": "What is it? Did you hit something!?"
+   "en": "【Kozunu】{r}What is it?{r}Are you hurt somewhere!?{w}{c}",
+   "tl": "What is it? / Are you hurt somewhere!?"
   },
   {
    "id": "SC_S/213/62/1",
@@ -1470,8 +1470,8 @@
   {
    "id": "SC_S/213/63/0",
    "jp": "【九角】{r}どうした？{r}どこか打ったのか！？{w}{c}",
-   "en": "【Kozunu】{r}What is it? Did you hit something!?{w}{c}",
-   "tl": "What is it? Did you hit something!?"
+   "en": "【Kozunu】{r}What is it?{r}Are you hurt somewhere!?{w}{c}",
+   "tl": "What is it? / Are you hurt somewhere!?"
   },
   {
    "id": "SC_S/213/63/1",
@@ -1487,8 +1487,8 @@
   {
    "id": "SC_S/213/64/0",
    "jp": "【九角】{r}どうした？{r}どこか打ったのか！？{w}{c}",
-   "en": "【Kozunu】{r}What is it? Did you hit something!?{w}{c}",
-   "tl": "What is it? Did you hit something!?"
+   "en": "【Kozunu】{r}What is it?{r}Are you hurt somewhere!?{w}{c}",
+   "tl": "What is it? / Are you hurt somewhere!?"
   },
   {
    "id": "SC_S/213/64/1",
@@ -1504,8 +1504,8 @@
   {
    "id": "SC_S/213/65/0",
    "jp": "【九角】{r}どうした？{r}どこか打ったのか！？{w}{c}",
-   "en": "【Kozunu】{r}What is it? Did you hit something!?{w}{c}",
-   "tl": "What is it? Did you hit something!?"
+   "en": "【Kozunu】{r}What is it?{r}Are you hurt somewhere!?{w}{c}",
+   "tl": "What is it? / Are you hurt somewhere!?"
   },
   {
    "id": "SC_S/213/65/1",
@@ -1864,14 +1864,14 @@
   {
    "id": "SC_S/213/78/5",
    "jp": "{mi3}{mu46}【雹】{r}鬼道衆がひとり、雹―――、{r}今ここに帰還してござります。{w}{c}",
-   "en": "{mi3}{mu46}【Hyo】{r}Hyo, one of the Kido Clan—has now{r}returned.{w}{c}",
-   "tl": "Hyo, one of the Kido Clan—has now returned."
+   "en": "{mi3}{mu46}【Hyo】{r}I, Hyo of the Kido Clan, have now{r}returned—.{w}{c}",
+   "tl": "I, Hyo of the Kido Clan, have now / returned—."
   },
   {
    "id": "SC_S/213/78/6",
    "jp": "【雹】{r}将軍はいずとも、{r}船の幕臣は全て―――、{w}{c}",
-   "en": "【Hyo】{r}Though the shogun was not there,{r}every retainer on the boat—,{w}{c}",
-   "tl": "Though the shogun was not there, every retainer on the boat—,"
+   "en": "【Hyo】{r}Though the shogun was not there,{r}every shogunate retainer aboard—,{w}{c}",
+   "tl": "Though the shogun was not there, / every shogunate retainer aboard—,"
   },
   {
    "id": "SC_S/213/78/7",
@@ -1922,14 +1922,14 @@
   {
    "id": "SC_S/213/80/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}憎き敵を討ち果たしたとて、{r}わらわの帰る村は戻って来はせぬ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Even with my hated enemies struck{r}down, the village I would return to{w}{c}【Hyo】{r}will not come back.{w}{c}",
-   "tl": "Even with my hated enemies struck down, the village I would return to will not come back."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Though I have struck down my hated{r}foes, my village will not come{w}{c}【Hyo】{r}back.{w}{c}",
+   "tl": "Though I have struck down my hated / foes, my village will not come back."
   },
   {
    "id": "SC_S/213/80/7",
    "jp": "【雹】{r}わらわを産み育ててくれた肉親も、{r}笑いあった村人も―――、{w}{c}",
-   "en": "【Hyo】{r}Not the family who bore and raised{r}me, nor the villagers I laughed{w}{c}【Hyo】{r}with—,{w}{c}",
-   "tl": "Not the family who bore and raised me, nor the villagers I laughed with—,"
+   "en": "【Hyo】{r}Not the kin who bore and raised me,{r}nor the villagers I laughed with—,{w}{c}",
+   "tl": "Not the kin who bore and raised me, / nor the villagers I laughed with—,"
   },
   {
    "id": "SC_S/213/80/8",
@@ -2027,8 +2027,8 @@
   {
    "id": "SC_S/213/83/2",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": "【Kozunu】{r}Hyo—.{w}{c}",
-   "tl": "Hyo—."
+   "en": "【Kozunu】{r}Hyo—{w}{c}",
+   "tl": "Hyo—"
   },
   {
    "id": "SC_S/213/83/3",
@@ -2038,8 +2038,8 @@
   {
    "id": "SC_S/213/84/0",
    "jp": "【雹】{r}わからぬ・・・。{r}わからぬのじゃ、わらわには・・・。{w}{c}",
-   "en": "【Hyo】{r}I do not know... I do not know...{w}{c}",
-   "tl": "I do not know... I do not know..."
+   "en": "【Hyo】{r}I do not understand... I simply{r}cannot understand...{w}{c}",
+   "tl": "I do not understand... I simply / cannot understand..."
   },
   {
    "id": "SC_S/213/84/1",
@@ -2050,8 +2050,8 @@
   {
    "id": "SC_S/213/84/2",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": "【Kozunu】{r}Hyo—.{w}{c}",
-   "tl": "Hyo—."
+   "en": "【Kozunu】{r}Hyo—{w}{c}",
+   "tl": "Hyo—"
   },
   {
    "id": "SC_S/213/84/3",
@@ -2113,8 +2113,8 @@
   {
    "id": "SC_S/213/87/1",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": "【Kozunu】{r}Hyo—.{w}{c}",
-   "tl": "Hyo—."
+   "en": "【Kozunu】{r}Hyo—{w}{c}",
+   "tl": "Hyo—"
   },
   {
    "id": "SC_S/213/87/2",
@@ -2130,8 +2130,8 @@
   {
    "id": "SC_S/213/88/1",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": "【Kozunu】{r}Hyo—.{w}{c}",
-   "tl": "Hyo—."
+   "en": "【Kozunu】{r}Hyo—{w}{c}",
+   "tl": "Hyo—"
   },
   {
    "id": "SC_S/213/88/2",
@@ -2147,8 +2147,8 @@
   {
    "id": "SC_S/213/89/1",
    "jp": "【九角】{r}雹―――。{w}{c}",
-   "en": "【Kozunu】{r}Hyo—.{w}{c}",
-   "tl": "Hyo—."
+   "en": "【Kozunu】{r}Hyo—{w}{c}",
+   "tl": "Hyo—"
   },
   {
    "id": "SC_S/213/89/2",
@@ -2288,8 +2288,8 @@
   {
    "id": "SC_S/213/92/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【雹】{r}は・・・。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Ah...{w}{c}",
-   "tl": "Ah..."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02603}【Hyo】{r}Yes...{w}{c}",
+   "tl": "Yes..."
   },
   {
    "id": "SC_S/213/92/3",
@@ -2323,8 +2323,8 @@
   {
    "id": "SC_S/213/93/2",
    "jp": "【雹】{r}あの屋敷で、ひとつの人形として{r}静かに過ごしたいと思いまする。{w}{c}",
-   "en": "【Hyo】{r}I wish to live quietly in that{r}manor, as nothing more than a doll.{w}{c}",
-   "tl": "I wish to live quietly in that / manor, as nothing more than a doll."
+   "en": "【Hyo】{r}I would live quietly in that manor,{r}as nothing more than a puppet.{w}{c}",
+   "tl": "I would live quietly in that manor, / as nothing more than a puppet."
   },
   {
    "id": "SC_S/213/93/3",
@@ -2407,8 +2407,8 @@
   {
    "id": "SC_S/213/93/16",
    "jp": "【九角】{r}そんな世を・・・、{r}必ず作ってやる。{w80}{c}",
-   "en": "【Kozunu】{r}Such a world... I will surely make{r}it.{w80}{c}",
-   "tl": "Such a world... I will surely make it."
+   "en": "【Kozunu】{r}Such a world...{r}I swear I will make it.{w80}{c}",
+   "tl": "Such a world... / I swear I will make it."
   },
   {
    "id": "SC_S/213/93/17",
@@ -2431,8 +2431,8 @@
   {
    "id": "SC_S/213/93/20",
    "jp": "【九角】{r}お前の心を打ち砕いた、{r}深い{l}痕{(}きずあと{)}を―――。{w90}{c}",
-   "en": "【Kozunu】{r}The deep scars that shattered your{r}heart—.{w90}{c}",
-   "tl": "The deep scars that shattered your heart—."
+   "en": "【Kozunu】{r}The deep scars left when your heart{r}was shattered—.{w90}{c}",
+   "tl": "The deep scars left when your heart / was shattered—."
   },
   {
    "id": "SC_S/213/93/21",

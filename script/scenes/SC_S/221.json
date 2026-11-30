@@ -32,14 +32,14 @@
   {
    "id": "SC_S/221/0/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}大暴れかどうかはわからんが、{r}次の仕事は、澳継―――、{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Whether you'll cut loose, I can't{r}say, but the next job, Okitsugu—,{w}{c}",
-   "tl": "Whether you'll cut loose, I can't say, but the next job, Okitsugu—,"
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Whether you'll cut loose, I can't{r}say, but the next job, Okitsugu—{w}{c}",
+   "tl": "Whether you'll cut loose, I can't / say, but the next job, Okitsugu—"
   },
   {
    "id": "SC_S/221/0/5",
    "jp": "【九角】{r}お前に任せる事にする。{w}{c}",
-   "en": "【Kozunu】{r}I'm leaving to you.{w}{c}",
-   "tl": "I'm leaving to you."
+   "en": "【Kozunu】{r}is yours to handle.{w}{c}",
+   "tl": "is yours to handle."
   },
   {
    "id": "SC_S/221/0/6",
@@ -62,8 +62,8 @@
   {
    "id": "SC_S/221/0/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}大川沿いにある{l}郷蔵{(}ごうくら{)}を襲い、{r}そこから残らず米を奪い取る。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}We raid the village storehouse on{r}the Okawa and take every grain of{w}{c}【Kozunu】{r}rice from it.{w}{c}",
-   "tl": "We raid the village storehouse on the Okawa and take every grain of rice from it."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}We raid the village storehouse on{r}the Okawa and take all its rice.{w}{c}",
+   "tl": "We raid the village storehouse on / the Okawa and take all its rice."
   },
   {
    "id": "SC_S/221/0/10",
@@ -128,8 +128,8 @@
   {
    "id": "SC_S/221/0/20",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【桔梗】{r}米がなくなれば、幕府は信用を失い、{r}町は活気を失う―――。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}If the rice is gone, the shogunate{r}loses trust, and the town loses its{w}{c}【Kikyo】{r}spirit—.{w}{c}",
-   "tl": "If the rice is gone, the shogunate loses trust, and the town loses its spirit—."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01806}【Kikyo】{r}No rice, and the shogunate loses{r}trust, and the town its spirit—.{w}{c}",
+   "tl": "No rice, and the shogunate loses / trust, and the town its spirit—."
   },
   {
    "id": "SC_S/221/0/21",
@@ -770,14 +770,14 @@
   {
    "id": "SC_S/221/25/5",
    "jp": "{sbo3}{bk3}{sbi0}{bk0}{w40}{sbo0}{bk0}{mi0}{mu10}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}ふふふ、何だかんだいって{r}みんな疲れてない訳じゃないのさ。{w}{c}",
-   "en": "{sbo3}{bk3}{sbi0}{bk0}{w40}{sbo0}{bk0}{mi0}{mu10}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Heh heh heh, for all their talk,{r}it's not like nobody's tired.{w}{c}",
-   "tl": "Heh heh heh, for all their talk, it's not like nobody's tired."
+   "en": "{sbo3}{bk3}{sbi0}{bk0}{w40}{sbo0}{bk0}{mi0}{mu10}{ef01x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Heh heh heh, for all their talk,{r}they're all tired too.{w}{c}",
+   "tl": "Heh heh heh, for all their talk, they're all tired too."
   },
   {
    "id": "SC_S/221/25/6",
    "jp": "【桔梗】{r}山歩きってのは、普通に歩くのより{r}ずっと神経を使うからね。{w}{c}",
-   "en": "【Kikyo】{r}Walking in the mountains wears on{r}your nerves a lot more than walking{w}{c}【Kikyo】{r}normally.{w}{c}",
-   "tl": "Walking in the mountains wears on your nerves a lot more than walking normally."
+   "en": "【Kikyo】{r}Walking in the mountains wears on{r}your nerves way more than a stroll.{w}{c}",
+   "tl": "Walking in the mountains wears on / your nerves way more than a stroll."
   },
   {
    "id": "SC_S/221/25/7",
@@ -1005,8 +1005,8 @@
   {
    "id": "SC_S/221/36/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九桐】{r}やっぱりここは素直に{r}この登り道を選ぶのが良くないですか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kudo】{r}Wouldn't it be best to just take{r}this uphill path, like it or not?{w}{c}",
-   "tl": "Wouldn't it be best to just take this uphill path, like it or not?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kudo】{r}Wouldn't it be best to just take{r}the obvious way, this uphill path?{w}{c}",
+   "tl": "Wouldn't it be best to just take / the obvious way, this uphill path?"
   },
   {
    "id": "SC_S/221/36/1",
@@ -1023,8 +1023,8 @@
   {
    "id": "SC_S/221/36/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}いやいや、せっかく山へ来たんだ。{r}やはり登るのが醍醐味ってもんだろう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Now, now, we came all the way to the{r}mountains. Climbing is the real joy{w}{c}【Kudo】{r}of it.{w}{c}",
-   "tl": "Now, now, we came all the way to the mountains. Climbing is the real joy of it."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Now, now, we came to the mountains.{r}Climbing is the real joy of it.{w}{c}",
+   "tl": "Now, now, we came to the mountains. / Climbing is the real joy of it."
   },
   {
    "id": "SC_S/221/36/4",
@@ -1069,8 +1069,8 @@
   {
    "id": "SC_S/221/38/1",
    "jp": "【九桐】{r}それにな、実は登り道よりも{r}下り道の方が身体には負担がかかる。{w}{c}",
-   "en": "【Kudo】{r}Besides, the truth is, going{r}downhill is harder on the body than{w}{c}【Kudo】{r}going up.{w}{c}",
-   "tl": "Besides, the truth is, going downhill is harder on the body than going up."
+   "en": "【Kudo】{r}Besides, going downhill is actually{r}harder on the body than going up.{w}{c}",
+   "tl": "Besides, going downhill is actually / harder on the body than going up."
   },
   {
    "id": "SC_S/221/38/2",
@@ -1098,8 +1098,8 @@
   {
    "id": "SC_S/221/39/1",
    "jp": "【九桐】{r}それにな、実は登り道よりも{r}下り道の方が身体には負担がかかる。{w}{c}",
-   "en": "【Kudo】{r}Besides, the truth is, going{r}downhill is harder on the body than{w}{c}【Kudo】{r}going up.{w}{c}",
-   "tl": "Besides, the truth is, going downhill is harder on the body than going up."
+   "en": "【Kudo】{r}Besides, going downhill is actually{r}harder on the body than going up.{w}{c}",
+   "tl": "Besides, going downhill is actually / harder on the body than going up."
   },
   {
    "id": "SC_S/221/39/2",
@@ -1202,8 +1202,8 @@
   {
    "id": "SC_S/221/43/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}なるほど、俺のように単純には{r}できてないというところか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}I see, so you're not made as simple{r}as me.{w}{c}",
-   "tl": "I see, so you're not made as simple as me."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}I see, so you're not as simple as{r}me, then.{w}{c}",
+   "tl": "I see, so you're not as simple as me, then."
   },
   {
    "id": "SC_S/221/43/1",
@@ -1225,8 +1225,8 @@
   {
    "id": "SC_S/221/44/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}・・・なるほど、俺のように単純には{r}できてないというところか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}...I see, so you're not made as{r}simple as me.{w}{c}",
-   "tl": "...I see, so you're not made as simple as me."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}...I see, so you're not as simple as{r}me, then.{w}{c}",
+   "tl": "...I see, so you're not as simple as me, then."
   },
   {
    "id": "SC_S/221/44/1",
@@ -1277,14 +1277,14 @@
   {
    "id": "SC_S/221/46/2",
    "jp": "{mo3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr1}{se048}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4425}{w60}{mi0}{mu33}{ef01x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}知っているか？{pr19}。{r}山は本来とても神聖な場所なんだ。{w}{c}",
-   "en": "{mo3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr1}{se048}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4425}{w60}{mi0}{mu33}{ef01x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Did you know, {pr19}?{r}Mountains are by nature very sacred{w}{c}【Kudo】{r}places.{w}{c}",
-   "tl": "Did you know, {pr19}? Mountains are by nature very sacred places."
+   "en": "{mo3}{sbi0}{bk0}{w30}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbo0}{bk0}{sbr1}{se048}{sbi0}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4425}{w60}{mi0}{mu33}{ef01x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Did you know, {pr19}?{r}Mountains are sacred by nature.{w}{c}",
+   "tl": "Did you know, {pr19}? / Mountains are sacred by nature."
   },
   {
    "id": "SC_S/221/46/3",
    "jp": "【九桐】{r}山は神々の住む場所であり、{r}生命を育む豊かな聖地だ。{w}{c}",
-   "en": "【Kudo】{r}Mountains are where the gods dwell,{r}rich holy ground that nurtures{w}{c}【Kudo】{r}life.{w}{c}",
-   "tl": "Mountains are where the gods dwell, rich holy ground that nurtures life."
+   "en": "【Kudo】{r}Mountains are where the gods dwell,{r}rich holy ground nurturing life.{w}{c}",
+   "tl": "Mountains are where the gods dwell, / rich holy ground nurturing life."
   },
   {
    "id": "SC_S/221/46/4",
@@ -1295,8 +1295,8 @@
   {
    "id": "SC_S/221/46/5",
    "jp": "【九桐】{r}修行に励むには{r}絶好の場所だと思わないか？{w}{c}",
-   "en": "【Kudo】{r}don't you think it's the perfect{r}place to devote yourself to{w}{c}【Kudo】{r}training?{w}{c}",
-   "tl": "don't you think it's the perfect place to devote yourself to training?"
+   "en": "【Kudo】{r}don't you think they're perfect{r}for devoting yourself to training?{w}{c}",
+   "tl": "don't you think they're perfect / for devoting yourself to training?"
   },
   {
    "id": "SC_S/221/46/6",
@@ -1318,8 +1318,8 @@
   {
    "id": "SC_S/221/47/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}だけど、そうしているだけでも{r}自然と足腰は鍛えられている。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}But just doing that, your legs and{r}hips get trained naturally.{w}{c}",
-   "tl": "But just doing that, your legs and hips get trained naturally."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Even just doing that, your legs and{r}hips get trained naturally.{w}{c}",
+   "tl": "Even just doing that, your legs and hips get trained naturally."
   },
   {
    "id": "SC_S/221/47/3",
@@ -1335,8 +1335,8 @@
   {
    "id": "SC_S/221/48/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}あァ。技術を身に付け、{r}高めるだけなら道場でもいい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Yeah. If you only want to learn a{r}technique and refine it, a dojo{w}{c}【Kudo】{r}will do.{w}{c}",
-   "tl": "Yeah. If you only want to learn a technique and refine it, a dojo will do."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Yeah. If you only want to learn and{r}refine a technique, a dojo will do.{w}{c}",
+   "tl": "Yeah. If you only want to learn and / refine a technique, a dojo will do."
   },
   {
    "id": "SC_S/221/48/1",
@@ -1358,8 +1358,8 @@
   {
    "id": "SC_S/221/49/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}あァ。技術を身に付け、{r}高めるだけなら道場でもいい。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Yeah. If you only want to learn a{r}technique and refine it, a dojo{w}{c}【Kudo】{r}will do.{w}{c}",
-   "tl": "Yeah. If you only want to learn a technique and refine it, a dojo will do."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Yeah. If you only want to learn and{r}refine a technique, a dojo will do.{w}{c}",
+   "tl": "Yeah. If you only want to learn and / refine a technique, a dojo will do."
   },
   {
    "id": "SC_S/221/49/1",
@@ -1393,8 +1393,8 @@
   {
    "id": "SC_S/221/50/2",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【九桐】{r}だけど、そうしているだけでも{r}自然と足腰は鍛えられている。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}But just doing that, your legs and{r}hips get trained naturally.{w}{c}",
-   "tl": "But just doing that, your legs and hips get trained naturally."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch01900}【Kudo】{r}Even just doing that, your legs and{r}hips get trained naturally.{w}{c}",
+   "tl": "Even just doing that, your legs and hips get trained naturally."
   },
   {
    "id": "SC_S/221/50/3",
@@ -1633,8 +1633,8 @@
   {
    "id": "SC_S/221/62/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ああそうかよッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Oh, is that so!!{w}{c}",
-   "tl": "Oh, is that so!!"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Oh yeah? Fine, then!!{w}{c}",
+   "tl": "Oh yeah? Fine, then!!"
   },
   {
    "id": "SC_S/221/62/1",
@@ -1679,8 +1679,8 @@
   {
    "id": "SC_S/221/64/0",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【風祭】{r}ああそうかよッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Oh, is that so!!{w}{c}",
-   "tl": "Oh, is that so!!"
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch02004}【Kazamatsuri】{r}Oh yeah? Fine, then!!{w}{c}",
+   "tl": "Oh yeah? Fine, then!!"
   },
   {
    "id": "SC_S/221/64/1",
@@ -1742,8 +1742,8 @@
   {
    "id": "SC_S/221/67/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01704}【九角】{r}まァ、他に案があるという訳ではない。{r}ここは澳継のいう通りにしよう。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Well, it's not as if we have a{r}better idea. Let's do as Okitsugu{w}{c}【Kozunu】{r}says.{w}{c}",
-   "tl": "Well, it's not as if we have a better idea. Let's do as Okitsugu says."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef01x+000y+000w+000h+000s3ci3}{ch01704}【Kozunu】{r}Well, we have no better idea.{r}Let's do as Okitsugu says.{w}{c}",
+   "tl": "Well, we have no better idea. / Let's do as Okitsugu says."
   },
   {
    "id": "SC_S/221/67/1",
@@ -1964,8 +1964,8 @@
   {
    "id": "SC_S/221/79/1",
    "jp": "【九角】{r}お前のその勘を信じるならば、この道{r}には確かに何かがあるかもしれん。{w}{c}",
-   "en": "【Kozunu】{r}If we trust that hunch of yours,{r}there may well be something along{w}{c}【Kozunu】{r}this path.{w}{c}",
-   "tl": "If we trust that hunch of yours, there may well be something along this path."
+   "en": "【Kozunu】{r}If we trust that hunch of yours,{r}this path may well hold something.{w}{c}",
+   "tl": "If we trust that hunch of yours, / this path may well hold something."
   },
   {
    "id": "SC_S/221/79/2",
@@ -2003,8 +2003,8 @@
   {
    "id": "SC_S/221/82/1",
    "jp": "【九角】{r}お前のその勘を信じるならば、この道{r}には確かに何かがあるかもしれん。{w}{c}",
-   "en": "【Kozunu】{r}If we trust that hunch of yours,{r}there may well be something along{w}{c}【Kozunu】{r}this path.{w}{c}",
-   "tl": "If we trust that hunch of yours, there may well be something along this path."
+   "en": "【Kozunu】{r}If we trust that hunch of yours,{r}this path may well hold something.{w}{c}",
+   "tl": "If we trust that hunch of yours, / this path may well hold something."
   },
   {
    "id": "SC_S/221/82/2",
@@ -2026,8 +2026,8 @@
   {
    "id": "SC_S/221/83/2",
    "jp": "【九角】{r}踏み固められた道がある以上、{r}それをたどるのが最善の策だろう。{w}{c}",
-   "en": "【Kozunu】{r}As long as there's a well-trodden{r}path, following it is the best{w}{c}【Kozunu】{r}plan.{w}{c}",
-   "tl": "As long as there's a well-trodden path, following it is the best plan."
+   "en": "【Kozunu】{r}Since there's a well-trodden path,{r}following it is the best plan.{w}{c}",
+   "tl": "Since there's a well-trodden path, / following it is the best plan."
   },
   {
    "id": "SC_S/221/83/3",
@@ -2049,8 +2049,8 @@
   {
    "id": "SC_S/221/84/2",
    "jp": "【九角】{r}踏み固められた道がある以上、{r}それをたどるのが最善の策だろう。{w}{c}",
-   "en": "【Kozunu】{r}As long as there's a well-trodden{r}path, following it is the best{w}{c}【Kozunu】{r}plan.{w}{c}",
-   "tl": "As long as there's a well-trodden path, following it is the best plan."
+   "en": "【Kozunu】{r}Since there's a well-trodden path,{r}following it is the best plan.{w}{c}",
+   "tl": "Since there's a well-trodden path, / following it is the best plan."
   },
   {
    "id": "SC_S/221/84/3",
@@ -2066,8 +2066,8 @@
   {
    "id": "SC_S/221/85/1",
    "jp": "【九角】{r}踏み固められた道がある以上、{r}それをたどるのが最善の策だろう。{w}{c}",
-   "en": "【Kozunu】{r}As long as there's a well-trodden{r}path, following it is the best{w}{c}【Kozunu】{r}plan.{w}{c}",
-   "tl": "As long as there's a well-trodden path, following it is the best plan."
+   "en": "【Kozunu】{r}Since there's a well-trodden path,{r}following it is the best plan.{w}{c}",
+   "tl": "Since there's a well-trodden path, / following it is the best plan."
   },
   {
    "id": "SC_S/221/85/2",
@@ -2083,8 +2083,8 @@
   {
    "id": "SC_S/221/86/1",
    "jp": "【九角】{r}踏み固められた道がある以上、{r}それをたどるのが最善の策だろう。{w}{c}",
-   "en": "【Kozunu】{r}As long as there's a well-trodden{r}path, following it is the best{w}{c}【Kozunu】{r}plan.{w}{c}",
-   "tl": "As long as there's a well-trodden path, following it is the best plan."
+   "en": "【Kozunu】{r}Since there's a well-trodden path,{r}following it is the best plan.{w}{c}",
+   "tl": "Since there's a well-trodden path, / following it is the best plan."
   },
   {
    "id": "SC_S/221/86/2",
@@ -2129,8 +2129,8 @@
   {
    "id": "SC_S/221/89/2",
    "jp": "【風祭】{r}大人しく村に住んでりゃいいものを、{r}何だってこんな山奥にいるんだか。{w}{c}",
-   "en": "【Kazamatsuri】{r}He could just live quietly in the{r}village. Why's he gotta be way out{w}{c}【Kazamatsuri】{r}in the mountains?{w}{c}",
-   "tl": "He could just live quietly in the village. Why's he gotta be way out in the mountains?"
+   "en": "【Kazamatsuri】{r}He oughta live quiet in the village.{r}Why's he gotta be way out here?{w}{c}",
+   "tl": "He oughta live quiet in the village. / Why's he gotta be way out here?"
   },
   {
    "id": "SC_S/221/89/3",
@@ -2141,8 +2141,8 @@
   {
    "id": "SC_S/221/89/4",
    "jp": "【九桐】{r}頭に負った{l}疵{(}きず{)}のせいで、{r}人と話すのも得意ではないし・・・、{w}{c}",
-   "en": "【Kudo】{r}Because of the wound to his head,{r}he's not good at talking to people,{w}{c}【Kudo】{r}and...{w}{c}",
-   "tl": "Because of the wound to his head, he's not good at talking to people, and..."
+   "en": "【Kudo】{r}His head wound makes it hard for him{r}to talk to people, and...{w}{c}",
+   "tl": "His head wound makes it hard for him / to talk to people, and..."
   },
   {
    "id": "SC_S/221/89/5",
@@ -2201,8 +2201,8 @@
   {
    "id": "SC_S/221/89/14",
    "jp": "【桔梗】{r}あれはいつの世も、人を狂わせる{r}輝きを持ってる物だね・・・。{w}{c}",
-   "en": "【Kikyo】{r}In every age, it's had a gleam that{r}drives people mad...{w}{c}",
-   "tl": "In every age, it's had a gleam that drives people mad..."
+   "en": "【Kikyo】{r}In every age, its gleam has driven{r}people mad...{w}{c}",
+   "tl": "In every age, its gleam has driven people mad..."
   },
   {
    "id": "SC_S/221/89/15",
@@ -2400,8 +2400,8 @@
   {
    "id": "SC_S/221/94/2",
    "jp": "【九角】{r}だが、痛みも、憎しみも、それまでの{r}自分を形作ってきたすべてのはずだ。{w}{c}",
-   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of everything that has made you who{w}{c}【Kozunu】{r}you are.{w}{c}",
-   "tl": "But pain and hatred too must be part of everything that has made you who you are."
+   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of all that made you who you are.{w}{c}",
+   "tl": "But pain and hatred too must be part / of all that made you who you are."
   },
   {
    "id": "SC_S/221/94/3",
@@ -2435,8 +2435,8 @@
   {
    "id": "SC_S/221/95/2",
    "jp": "【九角】{r}だが、痛みも、憎しみも、それまでの{r}自分を形作ってきたすべてのはずだ。{w}{c}",
-   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of everything that has made you who{w}{c}【Kozunu】{r}you are.{w}{c}",
-   "tl": "But pain and hatred too must be part of everything that has made you who you are."
+   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of all that made you who you are.{w}{c}",
+   "tl": "But pain and hatred too must be part / of all that made you who you are."
   },
   {
    "id": "SC_S/221/95/3",
@@ -2470,8 +2470,8 @@
   {
    "id": "SC_S/221/96/2",
    "jp": "【九角】{r}だが、痛みも、憎しみも、それまでの{r}自分を形作ってきたすべてのはずだ。{w}{c}",
-   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of everything that has made you who{w}{c}【Kozunu】{r}you are.{w}{c}",
-   "tl": "But pain and hatred too must be part of everything that has made you who you are."
+   "en": "【Kozunu】{r}But pain and hatred too must be part{r}of all that made you who you are.{w}{c}",
+   "tl": "But pain and hatred too must be part / of all that made you who you are."
   },
   {
    "id": "SC_S/221/96/3",
@@ -2528,8 +2528,8 @@
   {
    "id": "SC_S/221/98/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}お前にはわからんか・・・。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}You don't understand...?{w}{c}",
-   "tl": "You don't understand...?"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Perhaps you can't understand...{w}{c}",
+   "tl": "Perhaps you can't understand..."
   },
   {
    "id": "SC_S/221/98/1",
@@ -2575,8 +2575,8 @@
   {
    "id": "SC_S/221/99/5",
    "jp": "【桔梗】{r}もしかしたら知らない匂いが{r}混じってるから、警戒してるのかもね。{w}{c}",
-   "en": "【Kikyo】{r}Maybe he's on his guard because{r}there's an unfamiliar scent mixed{w}{c}【Kikyo】{r}in.{w}{c}",
-   "tl": "Maybe he's on his guard because there's an unfamiliar scent mixed in."
+   "en": "【Kikyo】{r}Maybe an unfamiliar scent mixed in{r}has him on his guard.{w}{c}",
+   "tl": "Maybe an unfamiliar scent mixed in / has him on his guard."
   },
   {
    "id": "SC_S/221/99/6",
@@ -2679,8 +2679,8 @@
   {
    "id": "SC_S/221/103/1",
    "jp": "【桔梗】{r}まったく、これじゃあ坊やも{r}突っかかり甲斐がないったら。{w}{c}",
-   "en": "【Kikyo】{r}Honestly, the little boy gets{r}nothing out of picking fights with{w}{c}【Kikyo】{r}you.{w}{c}",
-   "tl": "Honestly, the little boy gets nothing out of picking fights with you."
+   "en": "【Kikyo】{r}Honestly, the little boy gets no fun{r}out of picking fights with you.{w}{c}",
+   "tl": "Honestly, the little boy gets no fun / out of picking fights with you."
   },
   {
    "id": "SC_S/221/103/2",
@@ -2708,8 +2708,8 @@
   {
    "id": "SC_S/221/104/1",
    "jp": "【桔梗】{r}坊やはただ、あんたに突っかからないと{r}気が済まないだけなのさ。{w}{c}",
-   "en": "【Kikyo】{r}The little boy just can't rest{r}unless he's picking a fight with{w}{c}【Kikyo】{r}you.{w}{c}",
-   "tl": "The little boy just can't rest unless he's picking a fight with you."
+   "en": "【Kikyo】{r}The little boy just can't rest till{r}he's picked a fight with you.{w}{c}",
+   "tl": "The little boy just can't rest till / he's picked a fight with you."
   },
   {
    "id": "SC_S/221/104/2",
@@ -2743,8 +2743,8 @@
   {
    "id": "SC_S/221/105/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【桔梗】{r}坊やはただ、あんたに{r}突っかからないと気が済まないだけさ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}The little boy just can't rest{r}unless he's picking a fight with{w}{c}【Kikyo】{r}you.{w}{c}",
-   "tl": "The little boy just can't rest unless he's picking a fight with you."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01802}【Kikyo】{r}The little boy just can't rest till{r}he's picked a fight with you.{w}{c}",
+   "tl": "The little boy just can't rest till / he's picked a fight with you."
   },
   {
    "id": "SC_S/221/105/3",
@@ -2772,8 +2772,8 @@
   {
    "id": "SC_S/221/106/1",
    "jp": "【桔梗】{r}坊やはただ、あんたに突っかからないと{r}気が済まないだけなのさ。{w}{c}",
-   "en": "【Kikyo】{r}The little boy just can't rest{r}unless he's picking a fight with{w}{c}【Kikyo】{r}you.{w}{c}",
-   "tl": "The little boy just can't rest unless he's picking a fight with you."
+   "en": "【Kikyo】{r}The little boy just can't rest till{r}he's picked a fight with you.{w}{c}",
+   "tl": "The little boy just can't rest till / he's picked a fight with you."
   },
   {
    "id": "SC_S/221/106/2",
@@ -2823,8 +2823,8 @@
   {
    "id": "SC_S/221/109/0",
    "jp": "【九桐】{r}だが、風祭のいう通り、{r}確かに腹は減ったな・・・。{w}{c}",
-   "en": "【Kudo】{r}But just as Kazamatsuri says, I'm{r}certainly hungry...{w}{c}",
-   "tl": "But just as Kazamatsuri says, I'm certainly hungry..."
+   "en": "【Kudo】{r}Still, Kazamatsuri's right. I am{r}hungry...{w}{c}",
+   "tl": "Still, Kazamatsuri's right. I am hungry..."
   },
   {
    "id": "SC_S/221/109/1",
@@ -2865,14 +2865,14 @@
   {
    "id": "SC_S/221/109/7",
    "jp": "【風祭】{r}あそこになってる木の実、{r}食えそうだなあー、と。{w}{c}",
-   "en": "【Kazamatsuri】{r}Those nuts growing up there look{r}like you could eat 'em, I was{w}{c}【Kazamatsuri】{r}thinking.{w}{c}",
-   "tl": "Those nuts growing up there look like you could eat 'em, I was thinking."
+   "en": "【Kazamatsuri】{r}Those berries up there look like you{r}could eat 'em, I was thinking.{w}{c}",
+   "tl": "Those berries up there look like you / could eat 'em, I was thinking."
   },
   {
    "id": "SC_S/221/109/8",
    "jp": "【桔梗】{r}やれやれ、あんただけは{l}遭難{(}そうなん{)}しても{r}しぶとく生き残りそうだねェ。{w}{c}",
-   "en": "【Kikyo】{r}Good grief. If we got stranded,{r}you'd be the one to stubbornly{w}{c}【Kikyo】{r}survive.{w}{c}",
-   "tl": "Good grief. If we got stranded, you'd be the one to stubbornly survive."
+   "en": "【Kikyo】{r}Good grief. If we got stranded,{r}you'd be too stubborn to die.{w}{c}",
+   "tl": "Good grief. If we got stranded, / you'd be too stubborn to die."
   },
   {
    "id": "SC_S/221/109/9",
@@ -2929,8 +2929,8 @@
   {
    "id": "SC_S/221/111/0",
    "jp": "【風祭】{r}なんだよ、{r}妙に素直で気持ち悪いな・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}What? You're being weirdly honest.{r}It's creepy...{w}{c}",
-   "tl": "What? You're being weirdly honest. It's creepy..."
+   "en": "【Kazamatsuri】{r}What? You're being weirdly{r}agreeable. It's creepy...{w}{c}",
+   "tl": "What? You're being weirdly / agreeable. It's creepy..."
   },
   {
    "id": "SC_S/221/111/1",
@@ -2963,8 +2963,8 @@
   {
    "id": "SC_S/221/113/0",
    "jp": "【風祭】{r}な、なんだよ、{r}妙に素直で気持ち悪いな・・・。{w}{c}",
-   "en": "【Kazamatsuri】{r}Wh-What? You're being weirdly{r}honest. It's creepy...{w}{c}",
-   "tl": "Wh-What? You're being weirdly honest. It's creepy..."
+   "en": "【Kazamatsuri】{r}Wh-What? You're being weirdly{r}agreeable. It's creepy...{w}{c}",
+   "tl": "Wh-What? You're being weirdly / agreeable. It's creepy..."
   },
   {
    "id": "SC_S/221/113/1",
@@ -3143,8 +3143,8 @@
   {
    "id": "SC_S/221/119/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}山に住む狼か・・・？{r}それにしては少し気配がおかしいな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Mountain wolves...? Though something{r}about their presence is a little{w}{c}【Kudo】{r}off.{w}{c}",
-   "tl": "Mountain wolves...? Though something about their presence is a little off."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}Mountain wolves...? Yet their{r}presence feels a little off.{w}{c}",
+   "tl": "Mountain wolves...? Yet their / presence feels a little off."
   },
   {
    "id": "SC_S/221/119/15",
@@ -3331,8 +3331,8 @@
   {
    "id": "SC_S/221/129/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【九角】{r}この山に住むものは、{r}泰山の家族も同然だ。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【Kozunu】{r}The creatures living on this{r}mountain are as good as Taizan's{w}{c}【Kozunu】{r}family.{w}{c}",
-   "tl": "The creatures living on this mountain are as good as Taizan's family."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01703}【Kozunu】{r}The creatures of this mountain are{r}as good as Taizan's family.{w}{c}",
+   "tl": "The creatures of this mountain are / as good as Taizan's family."
   },
   {
    "id": "SC_S/221/129/1",
@@ -3348,14 +3348,14 @@
   {
    "id": "SC_S/221/130/0",
    "jp": "{mo3}{sbi0}{bk3}{w20}{xa30588}【涼やかな男の声】{r}意外に甘いんですね、{r}鬼道衆というのは―――。{w}{c}",
-   "en": "{mo3}{sbi0}{bk3}{w20}{xa30588}【Cool-Looking Man's Voice】{r}You're softer than I expected, you{r}Kido Clan—.{w}{c}",
-   "tl": "You're softer than I expected, you Kido Clan—."
+   "en": "{mo3}{sbi0}{bk3}{w20}{xa30588}【Cool-Looking Man's Voice】{r}So the Kido Clan is softer than I{r}expected—{w}{c}",
+   "tl": "So the Kido Clan is softer than I expected—"
   },
   {
    "id": "SC_S/221/130/1",
    "jp": "【涼やかな男の声】{r}そんな事では、徳川の足元さえ{r}脅かすことはできませんよ。{w}{c}",
-   "en": "【Cool-Looking Man's Voice】{r}At that rate, you'll never even{r}threaten the ground the Tokugawa{w}{c}【Cool-Looking Man's Voice】{r}stand on.{w}{c}",
-   "tl": "At that rate, you'll never even threaten the ground the Tokugawa stand on."
+   "en": "【Cool-Looking Man's Voice】{r}At that rate, you won't even shake{r}the ground under the Tokugawa.{w}{c}",
+   "tl": "At that rate, you won't even shake / the ground under the Tokugawa."
   },
   {
    "id": "SC_S/221/130/2",
@@ -3444,8 +3444,8 @@
   {
    "id": "SC_S/221/130/16",
    "jp": "【沖田　総司】{r}《力》をね、貰ったんですよ。{r}病にも、掟にも縛られる事なく、{w}{c}",
-   "en": "【Soji Okita】{r}I was given power, you see. Power{r}free of the bonds of sickness and{w}{c}【Soji Okita】{r}of law,{w}{c}",
-   "tl": "I was given power, you see. Power free of the bonds of sickness and of law,"
+   "en": "【Soji Okita】{r}I was given power, you see. Power{r}bound by neither sickness nor law,{w}{c}",
+   "tl": "I was given power, you see. Power / bound by neither sickness nor law,"
   },
   {
    "id": "SC_S/221/130/17",
@@ -3456,14 +3456,14 @@
   {
    "id": "SC_S/221/130/18",
    "jp": "【沖田　総司】{r}そのお陰で、忌まわしい結界に{r}{l}隠蔽{(}いんぺい{)}された鬼の{l}棲家{(}すみか{)}にも、{w}{c}",
-   "en": "【Soji Okita】{r}Thanks to it, even the oni's lair,{r}hidden behind that loathsome{w}{c}【Soji Okita】{r}barrier,{w}{c}",
-   "tl": "Thanks to it, even the oni's lair, hidden behind that loathsome barrier,"
+   "en": "【Soji Okita】{r}Thanks to it, even the oni's lair,{r}hidden by that loathsome barrier,{w}{c}",
+   "tl": "Thanks to it, even the oni's lair, / hidden by that loathsome barrier,"
   },
   {
    "id": "SC_S/221/130/19",
    "jp": "【沖田　総司】{r}こうして容易く{r}入り込む事ができたという訳です。{w}{c}",
-   "en": "【Soji Okita】{r}was this easy for me to enter. That{r}is all there is to it.{w}{c}",
-   "tl": "was this easy for me to enter. That is all there is to it."
+   "en": "【Soji Okita】{r}I was able to slip into with such{r}ease.{w}{c}",
+   "tl": "I was able to slip into with such ease."
   },
   {
    "id": "SC_S/221/130/20",
@@ -3596,8 +3596,8 @@
   {
    "id": "SC_S/221/140/1",
    "jp": "【沖田　総司】{r}私が、{r}より高みへと近づくために―――。{w}{c}",
-   "en": "【Soji Okita】{r}So that I may come closer to greater{r}heights—{w}{c}",
-   "tl": "So that I may come closer to greater heights—"
+   "en": "【Soji Okita】{r}So that I may climb ever higher—{w}{c}",
+   "tl": "So that I may climb ever higher—"
   },
   {
    "id": "SC_S/221/140/2",
@@ -3643,8 +3643,8 @@
   {
    "id": "SC_S/221/141/2",
    "jp": "{w20}{sbo0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30370}【壬生】{r}狼は狼でも、この殺気―――、{r}山に住まう獣の氣だけではあるまい。{w}{c}",
-   "en": "{w20}{sbo0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30370}【Mibu】{r}A wolf, yes, but this bloodlust— it{r}is not only the ki of a mountain{w}{c}【Mibu】{r}beast.{w}{c}",
-   "tl": "A wolf, yes, but this bloodlust— it is not only the ki of a mountain beast."
+   "en": "{w20}{sbo0}{bk3}{ef13x+000y+000w+000h+000s3ci3}{ch02400}{xa30370}【Mibu】{r}A wolf, yes, but this bloodlust is{r}more than a mountain beast's ki.{w}{c}",
+   "tl": "A wolf, yes, but this bloodlust is / more than a mountain beast's ki."
   },
   {
    "id": "SC_S/221/141/3",
@@ -3655,8 +3655,8 @@
   {
    "id": "SC_S/221/141/4",
    "jp": "【桔梗】{r}あんた・・・、{r}こんなとこで、どうしたんだい？{w}{c}",
-   "en": "【Kikyo】{r}You... What are you doing in a place{r}like this?{w}{c}",
-   "tl": "You... What are you doing in a place like this?"
+   "en": "【Kikyo】{r}You... What brings you out to a spot{r}like this, hm?{w}{c}",
+   "tl": "You... What brings you out to a spot like this, hm?"
   },
   {
    "id": "SC_S/221/141/5",
@@ -3679,8 +3679,8 @@
   {
    "id": "SC_S/221/141/8",
    "jp": "{mo3}{xa30588}【涼やかな男の声】{r}{l}流石{(}さすが{)}は{l}新撰組{(}しんせんぐみ{)}最強といわれた男。{r}気づいていましたか・・・。{w}{c}",
-   "en": "{mo3}{xa30588}【Cool-Looking Man's Voice】{r}As expected of the man called the{r}Shinsengumi's strongest. So you{w}{c}【Cool-Looking Man's Voice】{r}noticed...{w}{c}",
-   "tl": "As expected of the man called the Shinsengumi's strongest. So you noticed..."
+   "en": "{mo3}{xa30588}【Cool-Looking Man's Voice】{r}As expected of the Shinsengumi's{r}strongest man. So you noticed...{w}{c}",
+   "tl": "As expected of the Shinsengumi's / strongest man. So you noticed..."
   },
   {
    "id": "SC_S/221/141/9",
@@ -3697,8 +3697,8 @@
   {
    "id": "SC_S/221/141/11",
    "jp": "{mi0}{mu30}{xa30589}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【涼やかな男】{r}久しぶりですね、壬生さん。{r}ずいぶんと、捜しましたよ。{w}{c}",
-   "en": "{mi0}{mu30}{xa30589}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【Cool-Looking Man】{r}It has been a long time, Mibu-san. I{r}searched for you a great while.{w}{c}",
-   "tl": "It has been a long time, Mibu-san. I searched for you a great while."
+   "en": "{mi0}{mu30}{xa30589}{ef13x+000y+000w+000h+000s3ci3}{ch04700}【Cool-Looking Man】{r}It has been a long time, Mibu-san. I{r}have searched for you everywhere.{w}{c}",
+   "tl": "It has been a long time, Mibu-san. I have searched for you everywhere."
   },
   {
    "id": "SC_S/221/141/12",
@@ -3823,8 +3823,8 @@
   {
    "id": "SC_S/221/141/32",
    "jp": "【沖田　総司】{r}そう―――鬼道衆という、{r}幕敵を斃す代わりに、{w}{c}",
-   "en": "【Soji Okita】{r}Yes— in exchange for striking down{r}the Kido Clan, enemies of the{w}{c}【Soji Okita】{r}shogunate,{w}{c}",
-   "tl": "Yes— in exchange for striking down the Kido Clan, enemies of the shogunate,"
+   "en": "【Soji Okita】{r}Yes— in return for felling the{r}Kido Clan, foes of the shogunate,{w}{c}",
+   "tl": "Yes— in return for felling the / Kido Clan, foes of the shogunate,"
   },
   {
    "id": "SC_S/221/141/33",
@@ -3835,8 +3835,8 @@
   {
    "id": "SC_S/221/141/34",
    "jp": "【九角】{r}名実ともに、徳川の{l}狗{(}いぬ{)}と{r}成り下がったか、沖田・・・。{w}{c}",
-   "en": "【Kozunu】{r}So you have sunk to a Tokugawa dog{r}in name and in deed, Okita...{w}{c}",
-   "tl": "So you have sunk to a Tokugawa dog in name and in deed, Okita..."
+   "en": "【Kozunu】{r}So you have sunk to being a Tokugawa{r}dog in name and in deed, Okita...{w}{c}",
+   "tl": "So you have sunk to being a Tokugawa dog in name and in deed, Okita..."
   },
   {
    "id": "SC_S/221/141/35",
@@ -3889,8 +3889,8 @@
   {
    "id": "SC_S/221/141/43",
    "jp": "【沖田　総司】{r}私がどれほどの{l}焦燥{(}しょうそう{)}に耐えてきたか。{r}貴方には・・・わからない。{w}{c}",
-   "en": "【Soji Okita】{r}You cannot know how I endured that{r}torment of frustration... You could{w}{c}【Soji Okita】{r}not.{w}{c}",
-   "tl": "You cannot know how I endured that torment of frustration... You could not."
+   "en": "【Soji Okita】{r}How I endured that torment of{r}frustration... You could not know.{w}{c}",
+   "tl": "How I endured that torment of / frustration... You could not know."
   },
   {
    "id": "SC_S/221/141/44",
@@ -3965,8 +3965,8 @@
   {
    "id": "SC_S/221/143/0",
    "jp": "【壬生】{r}あァ、それでいい。{w}{c}",
-   "en": "【Mibu】{r}Aye, that is well.{w}{c}",
-   "tl": "Aye, that is well."
+   "en": "【Mibu】{r}Yes. That will do.{w}{c}",
+   "tl": "Yes. That will do."
   },
   {
    "id": "SC_S/221/143/1",
@@ -3976,8 +3976,8 @@
   {
    "id": "SC_S/221/144/0",
    "jp": "【壬生】{r}あァ、それでいい。{w}{c}",
-   "en": "【Mibu】{r}Aye, that is well.{w}{c}",
-   "tl": "Aye, that is well."
+   "en": "【Mibu】{r}Yes. That will do.{w}{c}",
+   "tl": "Yes. That will do."
   },
   {
    "id": "SC_S/221/144/1",
@@ -4027,8 +4027,8 @@
   {
    "id": "SC_S/221/147/1",
    "jp": "【壬生】{r}元はといえば、俺の蒔いた種も同然。{r}お前に・・・迷惑をかける気はない。{w}{c}",
-   "en": "【Mibu】{r}I sowed the seed of this myself, in{r}a sense. I have no wish to trouble{w}{c}【Mibu】{r}you.{w}{c}",
-   "tl": "I sowed the seed of this myself, in a sense. I have no wish to trouble you."
+   "en": "【Mibu】{r}In a way, I sowed this seed myself.{r}I have no wish to trouble you.{w}{c}",
+   "tl": "In a way, I sowed this seed myself. / I have no wish to trouble you."
   },
   {
    "id": "SC_S/221/147/2",
@@ -4077,8 +4077,8 @@
   {
    "id": "SC_S/221/151/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}壬生、お前の事情はわかったが、{r}俺たちにも退けぬ理由がある。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Mibu, I understand your situation,{r}but we too have reasons we cannot{w}{c}【Kozunu】{r}back down.{w}{c}",
-   "tl": "Mibu, I understand your situation, but we too have reasons we cannot back down."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Mibu, I understand your situation,{r}but we cannot back down either.{w}{c}",
+   "tl": "Mibu, I understand your situation, / but we cannot back down either."
   },
   {
    "id": "SC_S/221/151/1",
@@ -4089,8 +4089,8 @@
   {
    "id": "SC_S/221/151/2",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【九角】{r}奴の凄まじい陰氣のせいで、{r}双羅山の結界がひどく弱まっている。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}His terrible dark ki has badly{r}weakened the barrier on Mount{w}{c}【Kozunu】{r}Futara.{w}{c}",
-   "tl": "His terrible dark ki has badly weakened the barrier on Mount Futara."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01701}【Kozunu】{r}His terrible dark ki has badly{r}weakened Mount Futara's barrier.{w}{c}",
+   "tl": "His terrible dark ki has badly / weakened Mount Futara's barrier."
   },
   {
    "id": "SC_S/221/151/3",
@@ -4101,20 +4101,20 @@
   {
    "id": "SC_S/221/151/4",
    "jp": "【九角】{r}お前を信頼していない訳ではないが、{r}ここで確実に奴を止めねばならぬ。{w}{c}",
-   "en": "【Kozunu】{r}It's not that I don't trust you, but{r}we must stop him here, without{w}{c}【Kozunu】{r}fail.{w}{c}",
-   "tl": "It's not that I don't trust you, but we must stop him here, without fail."
+   "en": "【Kozunu】{r}It's not that I don't trust you, but{r}we must stop him here, for certain.{w}{c}",
+   "tl": "It's not that I don't trust you, but / we must stop him here, for certain."
   },
   {
    "id": "SC_S/221/151/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}せっかくの{l}死合{(}し　あ{)}いに水を差す{r}など無粋極まりないとは思うがね。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}I know it's the height of bad taste{r}to interfere in a duel to the{w}{c}【Kudo】{r}death...{w}{c}",
-   "tl": "I know it's the height of bad taste to interfere in a duel to the death..."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}I know it's the height of bad taste{r}to butt into a duel to the death...{w}{c}",
+   "tl": "I know it's the height of bad taste / to butt into a duel to the death..."
   },
   {
    "id": "SC_S/221/151/6",
    "jp": "【九桐】{r}あの男の力は最早・・・、{r}人の力から外れている。{w}{c}",
-   "en": "【Kudo】{r}But that man's strength is no{r}longer... the strength of a human{w}{c}【Kudo】{r}being.{w}{c}",
-   "tl": "But that man's strength is no longer... the strength of a human being."
+   "en": "【Kudo】{r}But that man's strength... is no{r}longer human.{w}{c}",
+   "tl": "But that man's strength... is no longer human."
   },
   {
    "id": "SC_S/221/151/7",
@@ -4155,8 +4155,8 @@
   {
    "id": "SC_S/221/151/13",
    "jp": "【壬生】{r}力のみを追い求めるその先には、決して{r}お前の望むようなものは待っていない。{w}{c}",
-   "en": "【Mibu】{r}At the end of a road that seeks only{r}power, what you hope for never{w}{c}【Mibu】{r}waits.{w}{c}",
-   "tl": "At the end of a road that seeks only power, what you hope for never waits."
+   "en": "【Mibu】{r}What you hope for never waits at the{r}end of a road of power alone.{w}{c}",
+   "tl": "What you hope for never waits at the end of a road of power alone."
   },
   {
    "id": "SC_S/221/151/14",

@@ -25,8 +25,8 @@
   {
    "id": "SC_S/302/0/3",
    "jp": "【蜉蝣】{r}そんな事がある{r}―――もんかッ。{w}{c}",
-   "en": "【Kagero】{r}No way— could that happen.{w}{c}",
-   "tl": "No way— could that happen."
+   "en": "【Kagero】{r}As if that— could ever happen!{w}{c}",
+   "tl": "As if that— could ever happen!"
   },
   {
    "id": "SC_S/302/0/4",
@@ -199,8 +199,8 @@
   {
    "id": "SC_S/302/0/32",
    "jp": "【蜉蝣】{r}この{l}世{(}・{)}{l}界{(}・{)}{l}の{(}・{)}{l}ど{(}・{)}{l}こ{(}・{)}{l}か{(}・{)}には・・・。{w}{c}",
-   "en": "【Kagero】{r}somewhere out there in the world...{w}{c}",
-   "tl": "somewhere out there in the world..."
+   "en": "【Kagero】{r}SOMEWHERE out there in the world...{w}{c}",
+   "tl": "SOMEWHERE out there in the world..."
   },
   {
    "id": "SC_S/302/0/33",
@@ -217,8 +217,8 @@
   {
    "id": "SC_S/302/0/35",
    "jp": "【蜉蝣】{r}く、口惜しい―――、{w}{c}",
-   "en": "【Kagero】{r}H-how galling—{w}{c}",
-   "tl": "H-how galling—"
+   "en": "【Kagero】{r}D-damn it all—{w}{c}",
+   "tl": "D-damn it all—"
   },
   {
    "id": "SC_S/302/0/36",
@@ -241,8 +241,8 @@
   {
    "id": "SC_S/302/0/39",
    "jp": "{fq}{esc120}{w40}{xa04147}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3co3}{w120}{escstop}{fy}{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch02006}【風祭】{r}か、身体中が腐れて崩れやがった。{w}{c}",
-   "en": "{fq}{esc120}{w40}{xa04147}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3co3}{w120}{escstop}{fy}{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}H-her whole body rotted and crumbled{r}away.{w}{c}",
-   "tl": "H-her whole body rotted and crumbled away."
+   "en": "{fq}{esc120}{w40}{xa04147}{sbo3}{bk2}{ef01x+000y+000w+000h+000s3co3}{w120}{escstop}{fy}{mo3}{ef14x+000y+000w+000h+000s3ci3}{ch02006}【Kazamatsuri】{r}H-her whole damn body rotted{r}and fell apart.{w}{c}",
+   "tl": "H-her whole damn body rotted / and fell apart."
   },
   {
    "id": "SC_S/302/0/40",
@@ -265,8 +265,8 @@
   {
    "id": "SC_S/302/0/43",
    "jp": "【桔梗】{r}そんな事、いわれたって―――、{w}{c}",
-   "en": "【Kikyo】{r}Telling us that—{w}{c}",
-   "tl": "Telling us that—"
+   "en": "【Kikyo】{r}Easy for her to say, but—{w}{c}",
+   "tl": "Easy for her to say, but—"
   },
   {
    "id": "SC_S/302/0/44",
@@ -295,8 +295,8 @@
   {
    "id": "SC_S/302/0/48",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02000}【風祭】{r}そ、そうだよッ―――この国にない{r}って事は他の国にはあるんだろ？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Y-yeah— If it's not in this country,{r}then some other country's got it,{w}{c}【Kazamatsuri】{r}right?{w}{c}",
-   "tl": "Y-yeah— If it's not in this country, then some other country's got it, right?"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02000}【Kazamatsuri】{r}Y-yeah— If it's not in this country,{r}another country's got it, right?{w}{c}",
+   "tl": "Y-yeah— If it's not in this country, / another country's got it, right?"
   },
   {
    "id": "SC_S/302/0/49",
@@ -307,8 +307,8 @@
   {
    "id": "SC_S/302/0/50",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01813}【桔梗】{r}隣国の清にはあるかも知れない。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01813}【Kikyo】{r}Qing, across the sea, might have{r}it.{w}{c}",
-   "tl": "Qing, across the sea, might have it."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01813}【Kikyo】{r}Our neighbor Qing might have it.{w}{c}",
+   "tl": "Our neighbor Qing might have it."
   },
   {
    "id": "SC_S/302/0/51",
@@ -603,26 +603,26 @@
   {
    "id": "SC_S/302/10/5",
    "jp": "【小鈴】{r}毒消しが{r}{l}ド{(}・{)}{l}コ{(}・{)}{l}か{(}・{)}{l}にあるなら―――{w}{c}",
-   "en": "【Kosuzu】{r}If there's a cure for the poison{r}somewhere—{w}{c}",
-   "tl": "If there's a cure for the poison somewhere—"
+   "en": "【Kosuzu】{r}If there's a cure for the poison{r}SOMEWHERE—{w}{c}",
+   "tl": "If there's a cure for the poison / SOMEWHERE—"
   },
   {
    "id": "SC_S/302/10/6",
    "jp": "【小鈴】{r}{l}こ{(}・{)}{l}こ{(}・{)}に{r}あったっていいじゃないッ！？{w}{c}",
-   "en": "【Kosuzu】{r}then why can't it be here?!{w}{c}",
-   "tl": "then why can't it be here?!"
+   "en": "【Kosuzu】{r}then why can't it be HERE?!{w}{c}",
+   "tl": "then why can't it be HERE?!"
   },
   {
    "id": "SC_S/302/10/7",
    "jp": "【小鈴】{r}世界の{r}{l}誰{(}・{)}{l}か{(}・{)}{l}が持ってるならッ、{w}{c}",
-   "en": "【Kosuzu】{r}If someone in the world has it,{w}{c}",
-   "tl": "If someone in the world has it,"
+   "en": "【Kosuzu】{r}If SOMEONE in the world has it,{w}{c}",
+   "tl": "If SOMEONE in the world has it,"
   },
   {
    "id": "SC_S/302/10/8",
    "jp": "【小鈴】{r}その誰かが{l}こ{(}・{)}{l}こ{(}・{)}に{r}いたっていいじゃないッ！！{w}{c}",
-   "en": "【Kosuzu】{r}then why can't that someone be{r}here?!{w}{c}",
-   "tl": "then why can't that someone be here?!"
+   "en": "【Kosuzu】{r}then why can't that someone be{r}HERE?!{w}{c}",
+   "tl": "then why can't that someone be / HERE?!"
   },
   {
    "id": "SC_S/302/10/9",
@@ -657,8 +657,8 @@
   {
    "id": "SC_S/302/10/14",
    "jp": "【京梧】{r}ほ、ホントだぜ！！{w}{c}",
-   "en": "【Kyogo】{r}Y-you're right!!{w}{c}",
-   "tl": "Y-you're right!!"
+   "en": "【Kyogo】{r}Y-yeah, I heard it too!!{w}{c}",
+   "tl": "Y-yeah, I heard it too!!"
   },
   {
    "id": "SC_S/302/10/15",
@@ -916,8 +916,8 @@
   {
    "id": "SC_S/302/10/57",
    "jp": "【小鈴】{r}で、でもッ、螢も飛んでて、{r}キレイな所ですよね。{w}{c}",
-   "en": "【Kosuzu】{r}B-but there are fireflies{r}everywhere, it's a really pretty{w}{c}【Kosuzu】{r}place!{w}{c}",
-   "tl": "B-but there are fireflies everywhere, it's a really pretty place!"
+   "en": "【Kosuzu】{r}B-but with fireflies flying around,{r}it's a really pretty place!{w}{c}",
+   "tl": "B-but with fireflies flying around, / it's a really pretty place!"
   },
   {
    "id": "SC_S/302/10/58",
@@ -1006,8 +1006,8 @@
   {
    "id": "SC_S/302/10/72",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w10}{mi3}{mu16}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch00412}【小鈴】{r}わああああッ{r}ありがとッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w10}{mi3}{mu16}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch00412}【Kosuzu】{r}Waaaah! Thank you!!{w}{c}",
-   "tl": "Waaaah! Thank you!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w10}{mi3}{mu16}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch00412}【Kosuzu】{r}Yaaay! Thanks!!{w}{c}",
+   "tl": "Yaaay! Thanks!!"
   },
   {
    "id": "SC_S/302/10/73",
@@ -1182,8 +1182,8 @@
   {
    "id": "SC_S/302/14/3",
    "jp": "【美里】{r}よくわからないけど、小鈴ちゃんも{r}{pr02}も喜んでるなら、{w}{c}",
-   "en": "【Misato】{r}I don't quite understand, but if{r}Kosuzu-chan and {pr02} are{w}{c}【Misato】{r}happy,{w}{c}",
-   "tl": "I don't quite understand, but if Kosuzu-chan and {pr02} are happy,"
+   "en": "【Misato】{r}I'm not sure why, but if Kosuzu-chan{r}and {pr02} are happy,{w}{c}",
+   "tl": "I'm not sure why, but if Kosuzu-chan / and {pr02} are happy,"
   },
   {
    "id": "SC_S/302/14/4",
@@ -1475,8 +1475,8 @@
   {
    "id": "SC_S/302/21/15",
    "jp": "【劉】{r}故郷の山も川も、{r}どんどん死に絶えていっている。{w}{c}",
-   "en": "【Ryu】{r}The mountains and rivers of my{r}homeland are dying, one after{w}{c}【Ryu】{r}another.{w}{c}",
-   "tl": "The mountains and rivers of my homeland are dying, one after another."
+   "en": "【Ryu】{r}My homeland's mountains and rivers{r}are dying, one after another.{w}{c}",
+   "tl": "My homeland's mountains and rivers / are dying, one after another."
   },
   {
    "id": "SC_S/302/21/16",
@@ -1723,8 +1723,8 @@
   {
    "id": "SC_S/302/31/3",
    "jp": "【劉】{r}命が惜しくば、我らが秘宝―――、{r}大人しく返してもらおうッ！！{w}{c}",
-   "en": "【Ryu】{r}If you value your life, you'll{r}quietly return our sacred{w}{c}【Ryu】{r}treasure—!!{w}{c}",
-   "tl": "If you value your life, you'll quietly return our sacred treasure—!!"
+   "en": "【Ryu】{r}If you value your life, quietly{r}return our sacred treasure—!!{w}{c}",
+   "tl": "If you value your life, quietly / return our sacred treasure—!!"
   },
   {
    "id": "SC_S/302/31/4",
@@ -1819,8 +1819,8 @@
   {
    "id": "SC_S/302/31/19",
    "jp": "{mi3}{mu12}{ef52x+000y+000w+000h+000s3ci3}{ch05100}【崑崙】{r}その男の名は、{r}柳生―――宗崇。{w}{c}",
-   "en": "{mi3}{mu12}{ef52x+000y+000w+000h+000s3ci3}{ch05100}【Konron】{r}That man's name... is{r}Munetaka—Yagyu.{w}{c}",
-   "tl": "That man's name... is Munetaka—Yagyu."
+   "en": "{mi3}{mu12}{ef52x+000y+000w+000h+000s3ci3}{ch05100}【Konron】{r}That man's name... is{r}Yagyu—Munetaka Yagyu.{w}{c}",
+   "tl": "That man's name... is / Yagyu—Munetaka Yagyu."
   },
   {
    "id": "SC_S/302/31/20",
@@ -1837,8 +1837,8 @@
   {
    "id": "SC_S/302/31/22",
    "jp": "【崑崙】{r}―――俺よ。{w}{c}",
-   "en": "【Konron】{r}—was I.{w}{c}",
-   "tl": "—was I."
+   "en": "【Konron】{r}—was none other than I.{w}{c}",
+   "tl": "—was none other than I."
   },
   {
    "id": "SC_S/302/31/23",
@@ -2031,8 +2031,8 @@
   {
    "id": "SC_S/302/35/15",
    "jp": "{mi3}{mu12}【崑崙】{r}柳生―――宗崇。{w}{c}",
-   "en": "{mi3}{mu12}【Konron】{r}Munetaka—Yagyu.{w}{c}",
-   "tl": "Munetaka—Yagyu."
+   "en": "{mi3}{mu12}【Konron】{r}Yagyu—Munetaka Yagyu.{w}{c}",
+   "tl": "Yagyu—Munetaka Yagyu."
   },
   {
    "id": "SC_S/302/35/16",
@@ -2049,8 +2049,8 @@
   {
    "id": "SC_S/302/35/18",
    "jp": "【崑崙】{r}―――俺よ。{w}{c}",
-   "en": "【Konron】{r}—was I.{w}{c}",
-   "tl": "—was I."
+   "en": "【Konron】{r}—was none other than I.{w}{c}",
+   "tl": "—was none other than I."
   },
   {
    "id": "SC_S/302/35/19",

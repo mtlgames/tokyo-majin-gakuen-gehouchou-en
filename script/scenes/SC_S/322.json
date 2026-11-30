@@ -13,8 +13,8 @@
   {
    "id": "SC_S/322/0/1",
    "jp": "【黒蠅翁】{r}御主ガ、我ラノ前ニ立チ塞ガッタカ{r}・・・{pm}　{pn}ヨ。{w}{c}",
-   "en": "【Kokujo-o】{r}It Is You Who Has Stood In Our{r}Way... {pn} {pm}.{w}{c}",
-   "tl": "It Is You Who Has Stood In Our Way... {pn} {pm}."
+   "en": "【Kokujo-o】{r}It Is You Who Have Stood In Our{r}Way... {pn} {pm}.{w}{c}",
+   "tl": "It Is You Who Have Stood In Our / Way... {pn} {pm}."
   },
   {
    "id": "SC_S/322/0/2",
@@ -85,8 +85,8 @@
   {
    "id": "SC_S/322/0/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【九角】{r}・・・山頂へ急ぐぞッ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【Kozunu】{r}...Hurry to the summit!{w}{c}",
-   "tl": "...Hurry to the summit!"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01710}{w20}{ef07x+160y+71w+0is}【Kozunu】{r}...We must hurry to the summit!{w}{c}",
+   "tl": "...We must hurry to the summit!"
   },
   {
    "id": "SC_S/322/0/14",
@@ -98,8 +98,8 @@
   {
    "id": "SC_S/322/0/15",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【美里】{r}大地のあらゆる氣が、{r}渦を巻いている・・・。{w}{c}",
-   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【Misato】{r}Every ki of the earth is swirling{r}together...{w}{c}",
-   "tl": "Every ki of the earth is swirling together..."
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}【Misato】{r}All the ki of the earth is swirling{r}together...{w}{c}",
+   "tl": "All the ki of the earth is swirling / together..."
   },
   {
    "id": "SC_S/322/0/16",
@@ -122,8 +122,8 @@
   {
    "id": "SC_S/322/0/19",
    "jp": "【柳生　宗崇】{r}よくぞ、{l}此処{(}こ　こ{)}まで{r}辿り着いたというべきか。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Should I say you did well to make it{r}this far?{w}{c}",
-   "tl": "Should I say you did well to make it this far?"
+   "en": "【Munetaka Yagyu】{r}I suppose I should commend you for{r}making it this far.{w}{c}",
+   "tl": "I suppose I should commend you for / making it this far."
   },
   {
    "id": "SC_S/322/0/20",
@@ -179,8 +179,8 @@
   {
    "id": "SC_S/322/3/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
-   "tl": "Heh... I shall praise you for that."
+   "en": "【Munetaka Yagyu】{r}Heh... You have earned my praise.{w}{c}",
+   "tl": "Heh... You have earned my praise."
   },
   {
    "id": "SC_S/322/3/2",
@@ -213,8 +213,8 @@
   {
    "id": "SC_S/322/5/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
-   "tl": "Heh... I shall praise you for that."
+   "en": "【Munetaka Yagyu】{r}Heh... You have earned my praise.{w}{c}",
+   "tl": "Heh... You have earned my praise."
   },
   {
    "id": "SC_S/322/5/2",
@@ -247,8 +247,8 @@
   {
    "id": "SC_S/322/7/1",
    "jp": "【柳生　宗崇】{r}ククッ・・・褒めてやろう。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... I shall praise you for that.{w}{c}",
-   "tl": "Heh... I shall praise you for that."
+   "en": "【Munetaka Yagyu】{r}Heh... You have earned my praise.{w}{c}",
+   "tl": "Heh... You have earned my praise."
   },
   {
    "id": "SC_S/322/7/2",
@@ -304,14 +304,14 @@
   {
    "id": "SC_S/322/10/3",
    "jp": "【柳生　宗崇】{r}所詮、ニンゲンの世界に{r}産まれた{l}脆{(}もろ{)}き存在よ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}In the end, a fragile thing, born{r}into the world of humans.{w}{c}",
-   "tl": "In the end, a fragile thing, born into the world of humans."
+   "en": "【Munetaka Yagyu】{r}In the end, she is but a fragile{r}thing born into the human world.{w}{c}",
+   "tl": "In the end, she is but a fragile / thing born into the human world."
   },
   {
    "id": "SC_S/322/10/4",
    "jp": "【柳生　宗崇】{r}俺は、そのような《力》がなくとも、{r}《龍脈》の《力》を統べてみせる。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}I need no such power. I shall rule{r}the power of the dragon veins{w}{c}【Munetaka Yagyu】{r}myself.{w}{c}",
-   "tl": "I need no such power. I shall rule the power of the dragon veins myself."
+   "en": "【Munetaka Yagyu】{r}I need no such power. I shall rule{r}the dragon veins' power myself.{w}{c}",
+   "tl": "I need no such power. I shall rule / the dragon veins' power myself."
   },
   {
    "id": "SC_S/322/10/5",
@@ -540,8 +540,8 @@
   {
    "id": "SC_S/322/20/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗崇】{r}そうか。《{l}菩薩眼{(}き　さ　ま{)}》の心に{r}《龍脈》の氣が{l}呼応{(}こおう{)}したという訳か。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}I see. So the ki of the dragon veins{r}answered the heart of you, the{w}{c}【Munetaka Yagyu】{r}Bodhisattva Eye.{w}{c}",
-   "tl": "I see. So the ki of the dragon veins answered the heart of you, the Bodhisattva Eye."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}I see. Bodhisattva Eye, the dragon{r}veins' ki answered your heart.{w}{c}",
+   "tl": "I see. Bodhisattva Eye, the dragon veins' ki answered your heart."
   },
   {
    "id": "SC_S/322/20/1",
@@ -576,8 +576,8 @@
   {
    "id": "SC_S/322/20/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{xa00244}【美里】{r}行きます―――ッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{xa00244}【Misato】{r}Here I come—!!{w}{c}",
-   "tl": "Here I come—!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{xa00244}【Misato】{r}Here we go—!!{w}{c}",
+   "tl": "Here we go—!!"
   },
   {
    "id": "SC_S/322/20/7",

@@ -86,14 +86,14 @@
   {
    "id": "SC_S/281/0/13",
    "jp": "【美里】{r}その実、幕府は柳生に通ずる者を{r}探しているわ。{w}{c}",
-   "en": "【Misato】{r}but in truth, the shogunate is{r}searching for anyone connected to{w}{c}【Misato】{r}Yagyu.{w}{c}",
-   "tl": "but in truth, the shogunate is searching for anyone connected to Yagyu."
+   "en": "【Misato】{r}but in truth, the shogunate is after{r}anyone connected to Yagyu.{w}{c}",
+   "tl": "but in truth, the shogunate is after / anyone connected to Yagyu."
   },
   {
    "id": "SC_S/281/0/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w30}【浪人の声】{r}ッだァろォッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Ronin's Voice】{r}Dammiiit!!{w}{c}",
-   "tl": "Dammiiit!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w30}【Ronin's Voice】{r}I told ya, didn't I!!{w}{c}",
+   "tl": "I told ya, didn't I!!"
   },
   {
    "id": "SC_S/281/0/15",
@@ -146,8 +146,8 @@
   {
    "id": "SC_S/281/0/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00303}【雄慶】{r}案ずるな。{r}幕府も鬼ではない。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}Don't worry. The shogunate is not{r}made of oni.{w}{c}",
-   "tl": "Don't worry. The shogunate is not made of oni."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00303}【Yukei】{r}Don't worry. The shogunate is not{r}some heartless oni.{w}{c}",
+   "tl": "Don't worry. The shogunate is not / some heartless oni."
   },
   {
    "id": "SC_S/281/0/24",
@@ -176,8 +176,8 @@
   {
    "id": "SC_S/281/0/28",
    "jp": "【雄慶】{r}少なくともさっきの奴は{r}無事では済みそうにないからな。{w}{c}",
-   "en": "【Yukei】{r}At least that fellow just now{r}doesn't look likely to get off{w}{c}【Yukei】{r}lightly.{w}{c}",
-   "tl": "At least that fellow just now doesn't look likely to get off lightly."
+   "en": "【Yukei】{r}At least that fellow just now seems{r}unlikely to get off lightly.{w}{c}",
+   "tl": "At least that fellow just now seems / unlikely to get off lightly."
   },
   {
    "id": "SC_S/281/0/29",
@@ -236,8 +236,8 @@
   {
    "id": "SC_S/281/0/38",
    "jp": "【京梧】{r}日本にない《崑崙》って名を{r}わざわざ出したのも、{w}{c}",
-   "en": "【Kyogo】{r}bringin' up the name \"Konron,\" which{r}ain't in Japan,{w}{c}",
-   "tl": "bringin' up the name \"Konron,\" which ain't in Japan,"
+   "en": "【Kyogo】{r}goin' outta his way to bring up{r}\"Konron,\" which ain't in Japan,{w}{c}",
+   "tl": "goin' outta his way to bring up \"Konron,\" which ain't in Japan,"
   },
   {
    "id": "SC_S/281/0/39",
@@ -260,8 +260,8 @@
   {
    "id": "SC_S/281/0/42",
    "jp": "【京梧】{r}俺たちが崑崙が清にあると{r}早合点して海の向うに渡っちまえば、{w}{c}",
-   "en": "【Kyogo】{r}if we jump to the conclusion that{r}Konron's in Qing and go across the{w}{c}【Kyogo】{r}sea,{w}{c}",
-   "tl": "if we jump to the conclusion that Konron's in Qing and go across the sea,"
+   "en": "【Kyogo】{r}if we jump to the conclusion that{r}Konron's in Qing and cross the sea,{w}{c}",
+   "tl": "if we jump to the conclusion that / Konron's in Qing and cross the sea,"
   },
   {
    "id": "SC_S/281/0/43",
@@ -308,8 +308,8 @@
   {
    "id": "SC_S/281/0/50",
    "jp": "【九桐】{r}俺たちに武蔵をかませておいて、{w}{c}",
-   "en": "【Kudo】{r}Sending Musashi at us,{w}{c}",
-   "tl": "Sending Musashi at us,"
+   "en": "【Kudo】{r}Yagyu set Musashi on us,{w}{c}",
+   "tl": "Yagyu set Musashi on us,"
   },
   {
    "id": "SC_S/281/0/51",
@@ -356,8 +356,8 @@
   {
    "id": "SC_S/281/0/58",
    "jp": "【九角】{r}それが分からなければな。{w}{c}",
-   "en": "【Kozunu】{r}Unless we know that...{w}{c}",
-   "tl": "Unless we know that..."
+   "en": "【Kozunu】{r}That's what we can't tell.{w}{c}",
+   "tl": "That's what we can't tell."
   },
   {
    "id": "SC_S/281/0/59",
@@ -410,8 +410,8 @@
   {
    "id": "SC_S/281/0/67",
    "jp": "{w20}{sbi2}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu16}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【蕎麦屋の親父】{r}あのゥ。八方塞がりは{r}ウチも一緒なんですがねェ。{w}{c}",
-   "en": "{w20}{sbi2}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu16}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Um. My shop's boxed in too, y'know.{w}{c}",
-   "tl": "Um. My shop's boxed in too, y'know."
+   "en": "{w20}{sbi2}{bk3}{ef01x+000y+000w+000h+000s3co3}{mi3}{mu16}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch07300}【Soba Shop Owner】{r}Um. I'm boxed in here myself,{r}y'know.{w}{c}",
+   "tl": "Um. I'm boxed in here myself, y'know."
   },
   {
    "id": "SC_S/281/0/68",
@@ -470,8 +470,8 @@
   {
    "id": "SC_S/281/0/77",
    "jp": "{sbo0}{bk3}{mo3}{w40}{sbr0}{se071}{sbr1}{se070}{sbr2}{se004}{ef01x+000y+000w+000h+000s3co3}{w20}{xa13646}【番衆の声】{r}ぐおォッ―――！？{r}な、何だ、このジジィ―――！？{w}{c}",
-   "en": "{sbo0}{bk3}{mo3}{w40}{sbr0}{se071}{sbr1}{se070}{sbr2}{se004}{ef01x+000y+000w+000h+000s3co3}{w20}{xa13646}【Guardsman's Voice】{r}Gwaah—!? Wh-What is this old{r}geezer—!?{w}{c}",
-   "tl": "Gwaah—!? Wh-What is this old geezer—!?"
+   "en": "{sbo0}{bk3}{mo3}{w40}{sbr0}{se071}{sbr1}{se070}{sbr2}{se004}{ef01x+000y+000w+000h+000s3co3}{w20}{xa13646}【Guardsman's Voice】{r}Gwaah—!? Wh-What's with this old{r}geezer—!?{w}{c}",
+   "tl": "Gwaah—!? Wh-What's with this old geezer—!?"
   },
   {
    "id": "SC_S/281/0/78",
@@ -553,14 +553,14 @@
   {
    "id": "SC_S/281/1/10",
    "jp": "【大柄な番衆】{r}ろ、浪人取締りの、{r}番所に居座った、変な爺が―――{w}{c}",
-   "en": "【Burly Guardsman】{r}Th-There was this strange old man{r}squattin' in the ronin-crackdown{w}{c}【Burly Guardsman】{r}guardhouse—{w}{c}",
-   "tl": "Th-There was this strange old man squattin' in the ronin-crackdown guardhouse—"
+   "en": "【Burly Guardsman】{r}Th-This strange old man squattin' in{r}the ronin-crackdown guardhouse—{w}{c}",
+   "tl": "Th-This strange old man squattin' in / the ronin-crackdown guardhouse—"
   },
   {
    "id": "SC_S/281/1/11",
    "jp": "{mo0}{sbo0}{bk3}{w30}【老人の声】{r}そのでかい図体をぶん投げて、{r}ぶち当たった壁が破れたんじゃ。{w}{c}",
-   "en": "{mo0}{sbo0}{bk3}{w30}【Old Man's Voice】{r}I tossed that big lug, and the wall{r}he slammed into broke.{w}{c}",
-   "tl": "I tossed that big lug, and the wall he slammed into broke."
+   "en": "{mo0}{sbo0}{bk3}{w30}【Old Man's Voice】{r}Tossed that big lug, I did, and the{r}wall he slammed into gave way.{w}{c}",
+   "tl": "Tossed that big lug, I did, and the wall he slammed into gave way."
   },
   {
    "id": "SC_S/281/1/12",
@@ -637,8 +637,8 @@
   {
    "id": "SC_S/281/1/24",
    "jp": "【老人】{r}ひっひっひ。{w}{c}",
-   "en": "【Old Man】{r}Hee hee hee.{w}{c}",
-   "tl": "Hee hee hee."
+   "en": "【Old Man】{r}Heh heh heh.{w}{c}",
+   "tl": "Heh heh heh."
   },
   {
    "id": "SC_S/281/1/25",
@@ -721,8 +721,8 @@
   {
    "id": "SC_S/281/1/38",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【老人】{r}馬鹿め、{r}なァにが、いつの間により、じゃ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【Old Man】{r}Idiot. What's this \"before we knew{r}it\"?{w}{c}",
-   "tl": "Idiot. What's this \"before we knew it\"?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【Old Man】{r}Fool. \"Before we knew it,\" my foot.{w}{c}",
+   "tl": "Fool. \"Before we knew it,\" my foot."
   },
   {
    "id": "SC_S/281/1/39",
@@ -946,8 +946,8 @@
   {
    "id": "SC_S/281/4/2",
    "jp": "【九角】{r}それがいかな怪しさか{r}見極めねばならぬな。{w}{c}",
-   "en": "【Kozunu】{r}We must see just what kind of{r}suspicious he is.{w}{c}",
-   "tl": "We must see just what kind of suspicious he is."
+   "en": "【Kozunu】{r}We must find out just what makes him{r}suspicious.{w}{c}",
+   "tl": "We must find out just what makes him suspicious."
   },
   {
    "id": "SC_S/281/4/3",
@@ -969,8 +969,8 @@
   {
    "id": "SC_S/281/5/2",
    "jp": "【九角】{r}あの老爺の放つ怪しさが柳生と{r}いかな繋がりを持つかも知れぬ。{w}{c}",
-   "en": "【Kozunu】{r}whatever suspicious air that old man{r}gives off might have some link to{w}{c}【Kozunu】{r}Yagyu.{w}{c}",
-   "tl": "whatever suspicious air that old man gives off might have some link to Yagyu."
+   "en": "【Kozunu】{r}whatever suspicious air that old man{r}gives off might be tied to Yagyu.{w}{c}",
+   "tl": "whatever suspicious air that old man / gives off might be tied to Yagyu."
   },
   {
    "id": "SC_S/281/5/3",
@@ -1039,8 +1039,8 @@
   {
    "id": "SC_S/281/7/5",
    "jp": "【九角】{r}お前がその怒りを振るうのは{r}その後でだろうッ？{w}{c}",
-   "en": "【Kozunu】{r}You can unleash that anger after{r}that, can't you?{w}{c}",
-   "tl": "You can unleash that anger after that, can't you?"
+   "en": "【Kozunu】{r}Save that anger for afterward, won't{r}you?{w}{c}",
+   "tl": "Save that anger for afterward, won't you?"
   },
   {
    "id": "SC_S/281/7/6",
@@ -1062,14 +1062,14 @@
   {
    "id": "SC_S/281/8/2",
    "jp": "【九角】{r}だが、虎穴に入らずんば虎子を得ず{r}ともいう。{w}{c}",
-   "en": "【Kozunu】{r}But as they say, nothing ventured,{r}nothing gained.{w}{c}",
-   "tl": "But as they say, nothing ventured, nothing gained."
+   "en": "【Kozunu】{r}But as they say, to take the tiger's{r}cub, you must enter its den.{w}{c}",
+   "tl": "But as they say, to take the tiger's cub, you must enter its den."
   },
   {
    "id": "SC_S/281/8/3",
    "jp": "【九角】{r}ここはあえて老爺のいうに従うのも{r}或いは柳生へ近づく道かも知れんぞ。{w}{c}",
-   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road that leads to{w}{c}【Kozunu】{r}Yagyu.{w}{c}",
-   "tl": "Daring to follow the old man here may well be a road that leads to Yagyu."
+   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road to Yagyu.{w}{c}",
+   "tl": "Daring to follow the old man here / may well be a road to Yagyu."
   },
   {
    "id": "SC_S/281/8/4",
@@ -1097,14 +1097,14 @@
   {
    "id": "SC_S/281/9/3",
    "jp": "【九角】{r}だが、虎穴に入らずんば虎子を得ず{r}ともいう。{w}{c}",
-   "en": "【Kozunu】{r}But as they say, nothing ventured,{r}nothing gained.{w}{c}",
-   "tl": "But as they say, nothing ventured, nothing gained."
+   "en": "【Kozunu】{r}But as they say, to take the tiger's{r}cub, you must enter its den.{w}{c}",
+   "tl": "But as they say, to take the tiger's cub, you must enter its den."
   },
   {
    "id": "SC_S/281/9/4",
    "jp": "【九角】{r}ここはあえて老爺のいうに従うのも{r}或いは柳生へ近づく道かも知れんぞ。{w}{c}",
-   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road that leads to{w}{c}【Kozunu】{r}Yagyu.{w}{c}",
-   "tl": "Daring to follow the old man here may well be a road that leads to Yagyu."
+   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road to Yagyu.{w}{c}",
+   "tl": "Daring to follow the old man here / may well be a road to Yagyu."
   },
   {
    "id": "SC_S/281/9/5",
@@ -1138,14 +1138,14 @@
   {
    "id": "SC_S/281/10/4",
    "jp": "【九角】{r}だが、虎穴に入らずんば虎子を得ず{r}ともいう。{w}{c}",
-   "en": "【Kozunu】{r}But as they say, nothing ventured,{r}nothing gained.{w}{c}",
-   "tl": "But as they say, nothing ventured, nothing gained."
+   "en": "【Kozunu】{r}But as they say, to take the tiger's{r}cub, you must enter its den.{w}{c}",
+   "tl": "But as they say, to take the tiger's cub, you must enter its den."
   },
   {
    "id": "SC_S/281/10/5",
    "jp": "【九角】{r}ここはあえて老爺のいうに従うのも{r}或いは柳生へ近づく道かも知れんな。{w}{c}",
-   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road that leads to{w}{c}【Kozunu】{r}Yagyu.{w}{c}",
-   "tl": "Daring to follow the old man here may well be a road that leads to Yagyu."
+   "en": "【Kozunu】{r}Daring to follow the old man here{r}may well be a road to Yagyu.{w}{c}",
+   "tl": "Daring to follow the old man here / may well be a road to Yagyu."
   },
   {
    "id": "SC_S/281/10/6",
@@ -1220,9 +1220,9 @@
   {
    "id": "SC_S/281/12/8",
    "jp": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}新宿郊外―――昼八ツ刻{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【老人】{r}ここが儂の住処だ。{r}小汚ェとこだが、住めば都ってモンよ。{w}{c}",
-   "en": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}Outer Shinjuku—2 p.m.{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}This is where I live. It's a grubby{r}place, but home is where ya make{w}{c}【Old Man】{r}it.{w}{c}",
+   "en": "{w20}{sbi0}{bk1}{w50}{sbo0}{bk1}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se017}{sbr2}{se082}{sbr3}{se01}{sbi0}{bk3}{w30}{fz}{ef01x+000y+000w+000h+000s3bi3}{bg4233}{fi}Outer Shinjuku—2 p.m.{foc}{sbo0}{bk3}{w60}{mi3}{mu09}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}Outer Shinjuku—2 p.m.{r}This is where I live. Grubby, but{w}{c}【Old Man】{r}home is where ya make it.{w}{c}",
    "tl_cap": "Outer Shinjuku—2 p.m.",
-   "tl": "This is where I live. It's a grubby place, but home is where ya make it."
+   "tl": "Outer Shinjuku—2 p.m. / This is where I live. Grubby, but / home is where ya make it."
   },
   {
    "id": "SC_S/281/12/9",
@@ -1233,8 +1233,8 @@
   {
    "id": "SC_S/281/12/10",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}お気遣いのところ申し訳ないが、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Forgive me, when you are being so{r}considerate,{w}{c}",
-   "tl": "Forgive me, when you are being so considerate,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Forgive me, when you've been so{r}kind,{w}{c}",
+   "tl": "Forgive me, when you've been so kind,"
   },
   {
    "id": "SC_S/281/12/11",
@@ -1275,8 +1275,8 @@
   {
    "id": "SC_S/281/12/17",
    "jp": "{mo1}【老人】{r}何せ多くの人間がおっ{l}死{(}ち{)}ぬかもしれん{r}という物騒な話じゃけな。{w}{c}",
-   "en": "{mo1}【Old Man】{r}It's a dangerous business, see,{r}where a whole lotta people might{w}{c}【Old Man】{r}end up dead.{w}{c}",
-   "tl": "It's a dangerous business, see, where a whole lotta people might end up dead."
+   "en": "{mo1}【Old Man】{r}Dangerous business, see. A whole{r}lotta folks might end up dead.{w}{c}",
+   "tl": "Dangerous business, see. A whole / lotta folks might end up dead."
   },
   {
    "id": "SC_S/281/12/18",
@@ -1323,8 +1323,8 @@
   {
    "id": "SC_S/281/12/25",
    "jp": "【小鈴】{r}あんたが柳生と繋がってると知って、{r}罠にはまるボクらじゃないぞッ。{w}{c}",
-   "en": "【Kosuzu】{r}Now that we know you're tied to{r}Yagyu, we're not falling for your{w}{c}【Kosuzu】{r}trap!{w}{c}",
-   "tl": "Now that we know you're tied to Yagyu, we're not falling for your trap!"
+   "en": "【Kosuzu】{r}Now we know you're tied to Yagyu,{r}we're not falling for your trap!{w}{c}",
+   "tl": "Now we know you're tied to Yagyu, / we're not falling for your trap!"
   },
   {
    "id": "SC_S/281/12/26",
@@ -1383,8 +1383,8 @@
   {
    "id": "SC_S/281/12/35",
    "jp": "【老人】{r}それではお前らが敵とみる宗祟の剣と{r}何も変わらんぞ。{w}{c}",
-   "en": "【Old Man】{r}Then there ain't no difference{r}between you and Munetaka, the one{w}{c}【Old Man】{r}you see as your enemy.{w}{c}",
-   "tl": "Then there ain't no difference between you and Munetaka, the one you see as your enemy."
+   "en": "【Old Man】{r}Then they ain't no different from{r}the sword of Munetaka, your enemy.{w}{c}",
+   "tl": "Then they ain't no different from the sword of Munetaka, your enemy."
   },
   {
    "id": "SC_S/281/12/36",
@@ -1407,8 +1407,8 @@
   {
    "id": "SC_S/281/12/39",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【老人】{r}では、お前らは、やるのか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【Old Man】{r}Then are you gonna do it?{w}{c}",
-   "tl": "Then are you gonna do it?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03800}【Old Man】{r}Then you're gonna fight, are ya?{w}{c}",
+   "tl": "Then you're gonna fight, are ya?"
   },
   {
    "id": "SC_S/281/12/40",
@@ -1457,8 +1457,8 @@
   {
    "id": "SC_S/281/16/0",
    "jp": "【老人】{r}ふんッ、全く物騒なこった。{w}{c}",
-   "en": "【Old Man】{r}Hmph, how dangerous.{w}{c}",
-   "tl": "Hmph, how dangerous."
+   "en": "【Old Man】{r}Hmph, what a violent bunch.{w}{c}",
+   "tl": "Hmph, what a violent bunch."
   },
   {
    "id": "SC_S/281/16/1",
@@ -1485,8 +1485,8 @@
   {
    "id": "SC_S/281/18/1",
    "jp": "【老人】{r}大層な気概じゃのゥッ。{w}{c}",
-   "en": "【Old Man】{r}What spirit!{w}{c}",
-   "tl": "What spirit!"
+   "en": "【Old Man】{r}Mighty fine spirit ya got there!{w}{c}",
+   "tl": "Mighty fine spirit ya got there!"
   },
   {
    "id": "SC_S/281/18/2",
@@ -1496,8 +1496,8 @@
   {
    "id": "SC_S/281/19/0",
    "jp": "{si0}{se04}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【老人】{r}ふん、可笑しな奴よ。{r}《殺人剣》が殺しを嘆き、泣くか。{w}{c}",
-   "en": "{si0}{se04}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}Hmph, what an odd one. A \"killing{r}sword\" grievin' and weepin' over{w}{c}【Old Man】{r}killin'?{w}{c}",
-   "tl": "Hmph, what an odd one. A \"killing sword\" grievin' and weepin' over killin'?"
+   "en": "{si0}{se04}{ef14x+000y+000w+000h+000s3ci3}{ch03802}【Old Man】{r}Hmph, what an odd one. A \"killing{r}sword\" weepin' over killin'?{w}{c}",
+   "tl": "Hmph, what an odd one. A \"killing / sword\" weepin' over killin'?"
   },
   {
    "id": "SC_S/281/19/1",
@@ -1547,14 +1547,14 @@
   {
    "id": "SC_S/281/22/0",
    "jp": "【老人】{r}老いぼれのいう事には聞く耳持たぬ、{w}{c}",
-   "en": "【Old Man】{r}Won't lend an ear to what an old{r}codger says,{w}{c}",
-   "tl": "Won't lend an ear to what an old codger says,"
+   "en": "【Old Man】{r}You won't hear out an old codger,{w}{c}",
+   "tl": "You won't hear out an old codger,"
   },
   {
    "id": "SC_S/281/22/1",
    "jp": "【老人】{r}ただ己の《殺人剣》に{r}ものをいわすのみ―――かッ。{w}{c}",
-   "en": "【Old Man】{r}and just lets your \"killing sword\"{r}do the talkin'— is that it?!{w}{c}",
-   "tl": "and just lets your \"killing sword\" do the talkin'— is that it?!"
+   "en": "【Old Man】{r}and just let your \"killing sword\" do{r}the talkin'— is that it?!{w}{c}",
+   "tl": "and just let your \"killing sword\" do the talkin'— is that it?!"
   },
   {
    "id": "SC_S/281/22/2",
@@ -1564,8 +1564,8 @@
   {
    "id": "SC_S/281/23/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w40}{ef14x+000y+000w+000h+000s3ci3}{ch01711}【九角】{r}殺しはせんッ！！{r}ただ、その達者な手足の自由を貰うッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w40}{ef14x+000y+000w+000h+000s3ci3}{ch01711}【Kozunu】{r}We won't kill you!! We'll just take{r}away the freedom of those nimble{w}{c}【Kozunu】{r}limbs!{w}{c}",
-   "tl": "We won't kill you!! We'll just take away the freedom of those nimble limbs!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w40}{ef14x+000y+000w+000h+000s3ci3}{ch01711}【Kozunu】{r}We won't kill you!! We'll just take{r}the use of those nimble limbs!{w}{c}",
+   "tl": "We won't kill you!! We'll just take / the use of those nimble limbs!"
   },
   {
    "id": "SC_S/281/23/1",
@@ -1666,8 +1666,8 @@
   {
    "id": "SC_S/281/23/17",
    "jp": "【老人】{r}仕切り直しは聞いてやらんぞ。{w}{c}",
-   "en": "【Old Man】{r}I ain't gonna let ya start over.{w}{c}",
-   "tl": "I ain't gonna let ya start over."
+   "en": "【Old Man】{r}No do-overs, ya hear?{w}{c}",
+   "tl": "No do-overs, ya hear?"
   },
   {
    "id": "SC_S/281/23/18",
@@ -1871,8 +1871,8 @@
   {
    "id": "SC_S/281/28/5",
    "jp": "【柳生　十兵衛】{r}そのとおり。{r}柳生宗祟は儂ら兄弟の三男。{w}{c}",
-   "en": "【Jubei Yagyu】{r}That's right. Munetaka Yagyu is the{r}third son of us brothers.{w}{c}",
-   "tl": "That's right. Munetaka Yagyu is the third son of us brothers."
+   "en": "【Jubei Yagyu】{r}That's right. Munetaka Yagyu is the{r}third of us brothers.{w}{c}",
+   "tl": "That's right. Munetaka Yagyu is the / third of us brothers."
   },
   {
    "id": "SC_S/281/28/6",
@@ -2063,8 +2063,8 @@
   {
    "id": "SC_S/281/28/37",
    "jp": "【柳生　十兵衛】{r}剣だけではない。{r}お前は弓に、拳法の者は拳に聞けッ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Not just swords. You ask your bow,{r}and the fist fighter, your fists!{w}{c}",
-   "tl": "Not just swords. You ask your bow, and the fist fighter, your fists!"
+   "en": "【Jubei Yagyu】{r}Not just swords. Archer, ask your{r}bow. Fist fighter, ask your fists!{w}{c}",
+   "tl": "Not just swords. Archer, ask your bow. Fist fighter, ask your fists!"
   },
   {
    "id": "SC_S/281/28/38",
@@ -2196,8 +2196,8 @@
   {
    "id": "SC_S/281/33/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【柳生　十兵衛】{r}斬らば斬れッ！！{r}もののついでに宗祟もな！！{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}Cut me if you can!! And Munetaka too{r}while you're at it!!{w}{c}",
-   "tl": "Cut me if you can!! And Munetaka too while you're at it!!"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}Then cut me down!! And Munetaka too{r}while you're at it!!{w}{c}",
+   "tl": "Then cut me down!! And Munetaka too while you're at it!!"
   },
   {
    "id": "SC_S/281/33/2",
@@ -2213,8 +2213,8 @@
   {
    "id": "SC_S/281/34/1",
    "jp": "【柳生　十兵衛】{r}まさか儂を殺さず{r}宗祟のみを殺すなどという{w}{c}",
-   "en": "【Jubei Yagyu】{r}Surely ya don't think ya can spare{r}me and kill only Munetaka Yagyu—{w}{c}",
-   "tl": "Surely ya don't think ya can spare me and kill only Munetaka Yagyu—"
+   "en": "【Jubei Yagyu】{r}Surely ya don't think ya can spare{r}me and kill only Munetaka—{w}{c}",
+   "tl": "Surely ya don't think ya can spare me and kill only Munetaka—"
   },
   {
    "id": "SC_S/281/34/2",
@@ -2294,8 +2294,8 @@
   {
    "id": "SC_S/281/37/2",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【柳生　十兵衛】{r}そのままではお前―――、{r}ここで儂に斬られるぞ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}Like that, you'll— be cut down by me{r}right here.{w}{c}",
-   "tl": "Like that, you'll— be cut down by me right here."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03800}【Jubei Yagyu】{r}As you are now, you— you'll be cut{r}down by me right here.{w}{c}",
+   "tl": "As you are now, you— you'll be cut down by me right here."
   },
   {
    "id": "SC_S/281/37/3",
@@ -2311,8 +2311,8 @@
   {
    "id": "SC_S/281/38/1",
    "jp": "【柳生　十兵衛】{r}そのままではお前―――{r}ここで儂に斬られるぞ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Like that, you'll— be cut down by me{r}right here.{w}{c}",
-   "tl": "Like that, you'll— be cut down by me right here."
+   "en": "【Jubei Yagyu】{r}As you are now, you— you'll be cut{r}down by me right here.{w}{c}",
+   "tl": "As you are now, you— you'll be cut down by me right here."
   },
   {
    "id": "SC_S/281/38/2",
@@ -2346,8 +2346,8 @@
   {
    "id": "SC_S/281/39/4",
    "jp": "【柳生　十兵衛】{r}面白いのでいっちまおうかァ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}it's more fun if I spill it.{w}{c}",
-   "tl": "it's more fun if I spill it."
+   "en": "【Jubei Yagyu】{r}it'd be fun, so maybe I'll just{r}spill it.{w}{c}",
+   "tl": "it'd be fun, so maybe I'll just spill it."
   },
   {
    "id": "SC_S/281/39/5",
@@ -2388,8 +2388,8 @@
   {
    "id": "SC_S/281/39/11",
    "jp": "【柳生　十兵衛】{r}ま、儂の口が軽いと分かって{r}それだけ教えたのかも知れんがな。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Well, maybe he only told me that{r}much 'cause he knows I got a loose{w}{c}【Jubei Yagyu】{r}tongue.{w}{c}",
-   "tl": "Well, maybe he only told me that much 'cause he knows I got a loose tongue."
+   "en": "【Jubei Yagyu】{r}Well, maybe he only said that much{r}knowin' I got a loose tongue.{w}{c}",
+   "tl": "Well, maybe he only said that much / knowin' I got a loose tongue."
   },
   {
    "id": "SC_S/281/39/12",
@@ -2454,8 +2454,8 @@
   {
    "id": "SC_S/281/39/22",
    "jp": "【柳生　十兵衛】{r}例えば儂が闘わぬから{r}斬るのをやめるというのは{w}{c}",
-   "en": "【Jubei Yagyu】{r}sayin' you'll stop cuttin' because I{r}won't fight, say,{w}{c}",
-   "tl": "sayin' you'll stop cuttin' because I won't fight, say,"
+   "en": "【Jubei Yagyu】{r}say, stoppin' your cuttin' just{r}'cause I won't fight{w}{c}",
+   "tl": "say, stoppin' your cuttin' just / 'cause I won't fight"
   },
   {
    "id": "SC_S/281/39/23",
@@ -2484,8 +2484,8 @@
   {
    "id": "SC_S/281/39/27",
    "jp": "【柳生　十兵衛】{r}剣を以って人を活かさねば{r}《活人剣》ではないのだ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Unless you give life to people with{r}the sword, it ain't a \"life-giving{w}{c}【Jubei Yagyu】{r}sword.\"{w}{c}",
-   "tl": "Unless you give life to people with the sword, it ain't a \"life-giving sword.\""
+   "en": "【Jubei Yagyu】{r}Unless the sword gives people life,{r}it ain't a \"life-giving sword.\"{w}{c}",
+   "tl": "Unless the sword gives people life, / it ain't a \"life-giving sword.\""
   },
   {
    "id": "SC_S/281/39/28",
@@ -2574,14 +2574,14 @@
   {
    "id": "SC_S/281/39/42",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch03802}【柳生　十兵衛】{r}ふふん、首を傾げるかい。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03802}【Jubei Yagyu】{r}Heh heh, tiltin' your head, are ya?{w}{c}",
-   "tl": "Heh heh, tiltin' your head, are ya?"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch03802}【Jubei Yagyu】{r}Heh heh, puzzled, are ya?{w}{c}",
+   "tl": "Heh heh, puzzled, are ya?"
   },
   {
    "id": "SC_S/281/39/43",
    "jp": "【柳生　十兵衛】{r}ま、確かに、《神氣》ってもんは{r}目に見えるもんではないからな。{w}{c}",
-   "en": "【Jubei Yagyu】{r}Well, true, divine ki ain't{r}somethin' ya can see with your{w}{c}【Jubei Yagyu】{r}eyes.{w}{c}",
-   "tl": "Well, true, divine ki ain't somethin' ya can see with your eyes."
+   "en": "【Jubei Yagyu】{r}Well, true, ya can't see divine ki{r}with your eyes.{w}{c}",
+   "tl": "Well, true, ya can't see divine ki / with your eyes."
   },
   {
    "id": "SC_S/281/39/44",
@@ -2652,8 +2652,8 @@
   {
    "id": "SC_S/281/39/55",
    "jp": "【京梧】{r}その《神氣》ってのの{r}ひとつって訳だな？{w}{c}",
-   "en": "【Kyogo】{r}it's one kinda that divine ki,{r}right?{w}{c}",
-   "tl": "it's one kinda that divine ki, right?"
+   "en": "【Kyogo】{r}it's one form of that divine ki,{r}right?{w}{c}",
+   "tl": "it's one form of that divine ki, right?"
   },
   {
    "id": "SC_S/281/39/56",
@@ -2712,8 +2712,8 @@
   {
    "id": "SC_S/281/39/65",
    "jp": "【柳生　十兵衛】{r}十兵衛が十兵衛である以上は、{r}《神氣》たる《活人剣》は朽ちぬ。{w}{c}",
-   "en": "【Jubei Yagyu】{r}as long as Jubei is Jubei, the{r}\"life-giving sword,\" which is{w}{c}【Jubei Yagyu】{r}divine ki, will never rot.{w}{c}",
-   "tl": "as long as Jubei is Jubei, the \"life-giving sword,\" which is divine ki, will never rot."
+   "en": "【Jubei Yagyu】{r}as long as Jubei is Jubei, the{r}\"life-giving sword,\" true divine{w}{c}【Jubei Yagyu】{r}ki, will never rot.{w}{c}",
+   "tl": "as long as Jubei is Jubei, the \"life-giving sword,\" true divine ki, will never rot."
   },
   {
    "id": "SC_S/281/39/66",
