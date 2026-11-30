@@ -24,8 +24,11 @@ GATE = Path(SKILL) / "scripts" / "qa_gate.py"
 def parse(reply, ids):
     """Verdict lines for the chunk's ids only; last line per id wins."""
     got = {}
+    bare = {i.split("/")[0]: i for i in ids if i.endswith("/sheet")}  # replies sometimes drop "/sheet"
     for line in reply.splitlines():
         c = line.strip().strip("`").split("\t")
+        if c and c[0] not in ids and c[0] in bare:
+            c[0] = bare[c[0]]
         if len(c) >= 2 and c[0] in ids and c[1] in ("ok", "issue"):
             got[c[0]] = (c[1], c[2] if len(c) > 2 else "")
     return got
