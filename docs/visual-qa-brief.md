@@ -36,6 +36,10 @@ Standing non-bugs, `ok`:
 - a space before `】` in a speaker plate with an odd-length name (`【Kikyo 】`: fixed 16 px cells, D29);
 - the location caption at the top right drawn as turned letters reading top to bottom (D28);
 - a short last page (one or two words) after a split sentence: tracked in `docs/polish.md` (orphan pages).
+- the white 大-like stick figure beside the Lo/Hi gauge in unit panels and the equip screen (a pictogram, in the
+  original too); calligraphy on in-world props in event art, e.g. the s163 paper talisman (D30);
+- battles opening on the same tutorial hint box ("New? Press Triangle ... [Turn Flow] [Tactics]"), so sheets of
+  different battles look alike.
 
 ## Verdicts
 Your final message is only the verdict file, one line per id in the chunk, nothing else:

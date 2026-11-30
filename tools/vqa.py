@@ -36,10 +36,14 @@ def review(chunk, spec):
     ids = {r[0] for r in rows}
     brief = (ROOT / "docs" / "visual-qa-brief.md").read_text(encoding="utf-8")
     prompt = (f"{brief}\n\nRepo root: {ROOT.as_posix()}\n\n## Your chunk ({len(rows)} sheets)\n"
-              + "\n".join(f"{i}\t{p}" for i, p in rows) + "\n")
+              + "\n".join("\t".join(r) for r in rows) + "\n")
+    if any(len(r) > 2 for r in rows):
+        prompt += ("\nThese sheets had an `issue` verdict. The third column is the lead's note on it (a fix, a ruling, "
+                   "or why the lead thinks it is not a bug). Check the sheet yourself: the note is a claim, not a "
+                   "verdict; say `issue` if the sheet still shows the problem.\n")
     out = CHUNKS / f"{chunk.stem}.reply.txt"
     cmd = [sys.executable, "-X", "utf8", str(Path(SKILL) / "scripts" / "review_agent.py"), spec, "--out", str(out)]
-    for _, p in rows:
+    for _, p, *_note in rows:
         cmd += ["--image", str(ROOT / p)]
     subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding="utf-8", errors="replace", cwd=ROOT)
     got = parse(out.read_text(encoding="utf-8", errors="replace") if out.is_file() else "", ids)
@@ -56,11 +60,21 @@ def main():
     ap.add_argument("-j", type=int, default=4)
     ap.add_argument("--size", type=int, default=20)
     ap.add_argument("--limit", type=int, default=0, help="review only the first N chunks (a trial run)")
+    ap.add_argument("--recheck", type=Path, help="TSV id<TAB>verdict<TAB>lead note: re-review these sheets "
+                    "(latest verdict `issue`) with the note, after a fix or a ruling; skips the todo chunks")
     a = ap.parse_args()
     for old in CHUNKS.glob("chunk_*.txt"):
         old.unlink()
-    subprocess.run([sys.executable, "-X", "utf8", str(GATE), "todo", str(MANIFEST), str(VERDICTS), "--size",
-                    str(a.size), "--out-dir", str(CHUNKS)], check=True, capture_output=True)
+    if a.recheck:
+        paths = dict(l.split("\t")[:2] for l in MANIFEST.read_text(encoding="utf-8").splitlines() if "\t" in l)
+        notes = [l.split("\t") for l in a.recheck.read_text(encoding="utf-8").splitlines() if "\t" in l]
+        rows = [f"{c[0]}\t{paths[c[0]]}\t{c[-1]}" for c in notes]
+        for k in range(0, len(rows), a.size):
+            (CHUNKS / f"chunk_recheck_{k // a.size:03d}.txt").write_text("\n".join(rows[k:k + a.size]) + "\n",
+                                                                         encoding="utf-8")
+    else:
+        subprocess.run([sys.executable, "-X", "utf8", str(GATE), "todo", str(MANIFEST), str(VERDICTS), "--size",
+                        str(a.size), "--out-dir", str(CHUNKS)], check=True, capture_output=True)
     chunks = sorted(CHUNKS.glob("chunk_*.txt"))[:a.limit or None]
     print(f"{len(chunks)} chunks", flush=True)
     with ThreadPoolExecutor(a.j) as ex:
