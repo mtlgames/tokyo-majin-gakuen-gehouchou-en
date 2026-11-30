@@ -2,13 +2,16 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release (Phase 8 done-when met in session bo; next: polish.md, story-pass currency, release script).
-- **Next (Phase 9):** `docs/polish.md` has **5069 unticked lines** (orphan pages line + reviewer Minors): fix or
-  `waived: reason` each (translator batches for the Minors), keeping every chapter's story-pass verdict current
-  (`qa_gate.py check work/qa/story/manifest.tsv ...`). Then `tools/release.py` (does not exist yet: write it per the
-  skill §Release: qa_gate on both manifests, `tools/cover.py --report-only` (textcover), boxes, inkbox_gate, jp_left,
-  debug tool off, xdelta per .bin + re-apply verify, zip = patch + README with base hashes). Known gaps for jp_left
-  to settle: one-char EXE strings never seen (四大 birthday plate in OV_ADV, 遅/速, 階/合, 禁, 陰/陽: session bg).
+- **Phase:** 9. Release (polish rounds in progress, session bq).
+- **Next (Phase 9):** `docs/polish.md` unticked lines -> 0 via `tools/polish.py` (review agent per chapter group:
+  `run --round N --jobs 8` detached, then `apply --round N`; a new round re-plans what is left). Round 1 done
+  (r1), round 2 running (`work/qa/polish/run3.log`). Lines still left after round 2/3 (merge dropped the row,
+  no disposition): another round, then waive the rest by hand with reasons; the orphan line: waive what the agent
+  could not cut. Then `tools/chapters.py` + `qa_gate.py init work/qa/story/manifest.tsv` + `tools/story_review.py
+  run` (changed chapters need a new verdict), build, tour gate: `qa_gate.py waive work/qa/tour/manifest.tsv` with
+  reason (text-only change) after spot regen, then `python -X utf8 tools/release.py` (exists: build, check, smoke,
+  jp_left vs `docs/jp_known.tsv`, every manifest, textcover, inkbox, polish ticked, README, xdelta + verify, zip).
+  Known gaps for jp_left to settle (jp_known.tsv): one-char EXE strings never seen (四大 birthday plate in OV_ADV, 遅/速, 階/合, 禁, 陰/陽: session bg).
 - **Session bo (Phase 8, done):** build disc 1 `42f74574` (disc 2 `db1be787`, disc 3 `6d40ca48`), smoke ok,
   `qa_gate check work/qa/tour/manifest.tsv work/qa/tour/verdicts` exit 0 (1423 sheets, stamped this build),
   inkbox gate 7 rows all centred (`python -X utf8 tools/inkbox_gate.py`), **text coverage 14827/14827, textcover
