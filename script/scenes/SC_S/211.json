@@ -234,8 +234,8 @@
   {
    "id": "SC_S/211/3/11",
    "jp": "【九角】{r}鬼道衆の一員として、お前にも{r}存分に働いてもらうぞ、{pr17}。{w}{c}",
-   "en": "【Kozunu】{r}As a member of the Kido Clan, you'll{r}be pulling your full weight too,{w}{c}【Kozunu】{r}{pr17}.{w}{c}",
-   "tl": "As a member of the Kido Clan, you'll be pulling your full weight too, {pr17}."
+   "en": "【Kozunu】{r}As one of the Kido Clan, {pr17},{r}you'll pull your full weight too.{w}{c}",
+   "tl": "As one of the Kido Clan, {pr17}, / you'll pull your full weight too."
   },
   {
    "id": "SC_S/211/3/12",
@@ -434,8 +434,8 @@
   {
    "id": "SC_S/211/13/4",
    "jp": "【桔梗】{r}病弱な将軍一人殺したところで、何かが{r}すぐに変わるって訳でもないのにねェ。{w}{c}",
-   "en": "【Kikyo】{r}Killing one sickly shogun wouldn't{r}change a thing overnight, now would{w}{c}【Kikyo】{r}it?{w}{c}",
-   "tl": "Killing one sickly shogun wouldn't change a thing overnight, now would it?"
+   "en": "【Kikyo】{r}Killing one sickly shogun won't{r}change much overnight, will it?{w}{c}",
+   "tl": "Killing one sickly shogun won't / change much overnight, will it?"
   },
   {
    "id": "SC_S/211/13/5",
@@ -560,8 +560,8 @@
   {
    "id": "SC_S/211/13/25",
    "jp": "【桔梗】{r}下忍衆にも、ようやくその仇が討てると{r}今から勇んでる者が多いからね。{w}{c}",
-   "en": "【Kikyo】{r}Lots of the lesser ninjas are{r}already raring to finally get their{w}{c}【Kikyo】{r}revenge.{w}{c}",
-   "tl": "Lots of the lesser ninjas are already raring to finally get their revenge."
+   "en": "【Kikyo】{r}Plenty of lesser ninjas are itching{r}to finally get their revenge.{w}{c}",
+   "tl": "Plenty of lesser ninjas are itching / to finally get their revenge."
   },
   {
    "id": "SC_S/211/13/26",
@@ -657,8 +657,8 @@
   {
    "id": "SC_S/211/18/1",
    "jp": "【桔梗】{r}これほどに敵の懐深くもぐりこめる{r}作戦は、他にないと思うけどね。{w}{c}",
-   "en": "【Kikyo】{r}I don't think there's any other plan{r}that gets us this deep inside the{w}{c}【Kikyo】{r}enemy's guard.{w}{c}",
-   "tl": "I don't think there's any other plan that gets us this deep inside the enemy's guard."
+   "en": "【Kikyo】{r}No other plan gets us this deep{r}inside the enemy's guard, I'd say.{w}{c}",
+   "tl": "No other plan gets us this deep / inside the enemy's guard, I'd say."
   },
   {
    "id": "SC_S/211/18/2",
@@ -674,8 +674,8 @@
   {
    "id": "SC_S/211/19/1",
    "jp": "【桔梗】{r}これほどに敵の懐深くもぐりこめる{r}作戦は、他にないと思うけどね。{w}{c}",
-   "en": "【Kikyo】{r}I don't think there's any other plan{r}that gets us this deep inside the{w}{c}【Kikyo】{r}enemy's guard.{w}{c}",
-   "tl": "I don't think there's any other plan that gets us this deep inside the enemy's guard."
+   "en": "【Kikyo】{r}No other plan gets us this deep{r}inside the enemy's guard, I'd say.{w}{c}",
+   "tl": "No other plan gets us this deep / inside the enemy's guard, I'd say."
   },
   {
    "id": "SC_S/211/19/2",
@@ -1567,8 +1567,8 @@
   {
    "id": "SC_S/211/45/22",
    "jp": "【九角】{r}ああ、そうだ。{r}それに端々に、糸が見えるだろう？{w}{c}",
-   "en": "【Kozunu】{r}Yes, that's right. And you can see{r}strings here and there on it, can't{w}{c}【Kozunu】{r}you?{w}{c}",
-   "tl": "Yes, that's right. And you can see strings here and there on it, can't you?"
+   "en": "【Kozunu】{r}Yes. And you can see strings{r}here and there on it, can't you?{w}{c}",
+   "tl": "Yes. And you can see strings / here and there on it, can't you?"
   },
   {
    "id": "SC_S/211/45/23",
@@ -4008,8 +4008,8 @@
   {
    "id": "SC_S/211/139/8",
    "jp": "{mi0}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【嵐王】{r}この村に生きる者、これ全て、{r}幕府への復讐こそ悲願である―――。{w}{c}",
-   "en": "{mi0}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}For all who live in this village,{r}revenge on the shogunate is the{w}{c}【Ran'o】{r}dearest wish—{w}{c}",
-   "tl": "For all who live in this village, revenge on the shogunate is the dearest wish—"
+   "en": "{mi0}{mu30}{ef01x+000y+000w+000h+000s3ci3}{ch03100}【Ran'o】{r}Every soul in this village lives{r}for revenge on the shogunate—{w}{c}",
+   "tl": "Every soul in this village lives / for revenge on the shogunate—"
   },
   {
    "id": "SC_S/211/139/9",
@@ -4376,8 +4376,8 @@
   {
    "id": "SC_S/211/150/19",
    "jp": "【九角】{r}ところ構わず火をかけ、人を殺し{r}江戸中を混乱に{l}陥{(}おとしい{)}れれば―――、{w}{c}",
-   "en": "【Kozunu】{r}If we set fires wherever we please,{r}killed people, threw all Edo into{w}{c}【Kozunu】{r}chaos—{w}{c}",
-   "tl": "If we set fires wherever we please, killed people, threw all Edo into chaos—"
+   "en": "【Kozunu】{r}If we set fires at will, killed{r}people, threw all Edo into chaos—{w}{c}",
+   "tl": "If we set fires at will, killed / people, threw all Edo into chaos—"
   },
   {
    "id": "SC_S/211/150/20",

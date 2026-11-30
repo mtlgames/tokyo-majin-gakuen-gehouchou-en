@@ -3,14 +3,9 @@
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
 - **Phase:** 9. Release (polish rounds in progress, session br).
-- **Next (Phase 9):** `docs/polish.md` unticked lines -> 0 via `tools/polish.py` (review agent per chapter group:
-  `run --round N --jobs 8` detached, then `apply --round N`; a new round re-plans what is left). Rounds 1-4 applied
-  (r4 needed one rerun: log `run7.log`; apply takes >10 min, run it in background). 164 lines left (50 groups,
-  54 orphans) -> round 5, log `work/qa/polish/run8.log` (ends `POLISHDONE`; if it died, rerun: it skips groups with a
-  report). After apply, `tools/check.py`: round 4 left 5 lines over 36 cells with {pr49} (name = 11 cells), rebroken
-  by hand. Lines still left after (merge dropped the row,
-  no disposition): waive the rest by hand with reasons; the orphan line: waive what the agent
-  could not cut. Then `tools/chapters.py` + `qa_gate.py init work/qa/story/manifest.tsv` + `tools/story_review.py
+- **Next (Phase 9):** `docs/polish.md` is done: 0 unticked (rounds 1-5 of `tools/polish.py`; the last 87 waived
+  with reasons: every agent fix ran over the 22-letter item box or broke the glossary; orphans 3317 -> 4).
+  Round 4 left 5 lines over 36 cells with {pr49} (name = 11 cells), rebroken by hand. Now `tools/chapters.py` + `qa_gate.py init work/qa/story/manifest.tsv` + `tools/story_review.py
   run` (changed chapters need a new verdict), build, tour gate: `qa_gate.py waive work/qa/tour/manifest.tsv` with
   reason (text-only change) after spot regen, then `python -X utf8 tools/release.py` (exists: build, check, smoke,
   jp_left vs `docs/jp_known.tsv`, every manifest, textcover, inkbox, polish ticked, README, xdelta + verify, zip).

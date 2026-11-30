@@ -62,8 +62,8 @@
   {
    "id": "SC_S/261/0/9",
    "jp": "【比良坂】{r}そのために・・・、{r}私はこの{l}江戸{(}ま　ち{)}に来たんです・・・。{w}{c}",
-   "en": "【Hirasaka】{r}That's why... I came to this Edo...{w}{c}",
-   "tl": "That's why... I came to this Edo..."
+   "en": "【Hirasaka】{r}That's why...{r}I came to this city of Edo...{w}{c}",
+   "tl": "That's why... / I came to this city of Edo..."
   },
   {
    "id": "SC_S/261/0/10",
@@ -89,9 +89,9 @@
   {
    "id": "SC_S/261/3/0",
    "jp": "{sbr0}{se211}{sbr1}{se29}{sbr2}{se62}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}九角屋敷内―――同刻{focw30}{mi3}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【九角】{r}・・・あれから{l}三月{(}みつき{)}、{r}あの女の正体も、{l}杳{(}よう{)}として知れぬ。{w}{c}",
-   "en": "{sbr0}{se211}{sbr1}{se29}{sbr2}{se62}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}Kozunu Manor—Same Hour{focw30}{mi3}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}...Three months since then, and{r}still not a trace of who that woman{w}{c}【Kozunu】{r}is.{w}{c}",
+   "en": "{sbr0}{se211}{sbr1}{se29}{sbr2}{se62}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4364}{fi}Kozunu Manor—Same Hour{focw30}{mi3}{mu44}{ef15x+000y+000w+000h+000s3ci3}{ch01700}【Kozunu】{r}Kozunu Manor—Same Hour{r}...Three months on, and still no{w}{c}【Kozunu】{r}trace of who that woman is.{w}{c}",
    "tl_cap": "Kozunu Manor—Same Hour",
-   "tl": "...Three months since then, and still not a trace of who that woman is."
+   "tl": "Kozunu Manor—Same Hour / ...Three months on, and still no trace of who that woman is."
   },
   {
    "id": "SC_S/261/3/1",
@@ -138,8 +138,8 @@
   {
    "id": "SC_S/261/3/8",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch02002}【風祭】{r}ただの、イカれた女じゃないんすか？{r}あんなの気にしてたらキリないっすよ？{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}Wasn't she just some crazy woman? If{r}you worry about every one of those,{w}{c}【Kazamatsuri】{r}there's no end to it.{w}{c}",
-   "tl": "Wasn't she just some crazy woman? If you worry about every one of those, there's no end to it."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch02002}【Kazamatsuri】{r}Ain't she just some nutjob? Fret{r}over all of 'em, it never ends.{w}{c}",
+   "tl": "Ain't she just some nutjob? / Fret over all of 'em, it never ends."
   },
   {
    "id": "SC_S/261/3/9",
@@ -162,14 +162,14 @@
   {
    "id": "SC_S/261/3/12",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}やれやれ。これで、{l}古武術{(}こぶじゅつ{)}の{r}{l}遣{(}つか{)}い手だというのだから、呆れるよ。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Good grief. And he calls himself a{r}master of the old martial arts. I'm{w}{c}【Kudo】{r}appalled.{w}{c}",
-   "tl": "Good grief. And he calls himself a master of the old martial arts. I'm appalled."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01906}【Kudo】{r}Good grief. And this from a master{r}of the old martial arts. Appalling.{w}{c}",
+   "tl": "Good grief. And this from a master of the old martial arts. Appalling."
   },
   {
    "id": "SC_S/261/3/13",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}あの蜉蝣とかいう女の氣―――何と{r}いうか、{l}禍々{(}まがまが{)}しいものを感じた。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}That woman Kagero's ki— how to put{r}it— I sensed something ominous in{w}{c}【Kudo】{r}it.{w}{c}",
-   "tl": "That woman Kagero's ki— how to put it— I sensed something ominous in it."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}That Kagero woman's ki—how to put{r}it—I sensed something ominous.{w}{c}",
+   "tl": "That Kagero woman's ki—how to put it—I sensed something ominous."
   },
   {
    "id": "SC_S/261/3/14",
@@ -192,8 +192,8 @@
   {
    "id": "SC_S/261/3/17",
    "jp": "【九桐】{r}若。町に{l}下忍{(}げにん{)}を放って、{r}調べさせた方がいいかと。{w}{c}",
-   "en": "【Kudo】{r}Young lord. I think we ought to send{r}Lesser Ninja into town to look into{w}{c}【Kudo】{r}it.{w}{c}",
-   "tl": "Young lord. I think we ought to send Lesser Ninja into town to look into it."
+   "en": "【Kudo】{r}Young lord. We ought to send Lesser{r}Ninja into town to look into it.{w}{c}",
+   "tl": "Young lord. We ought to send Lesser Ninja into town to look into it."
   },
   {
    "id": "SC_S/261/3/18",
@@ -210,14 +210,14 @@
   {
    "id": "SC_S/261/3/20",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【桔梗】{r}そうだね。そうした方がいいね。{r}坊や、あんたも来るんだよ？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Right. That's the best thing to do.{r}Boy, you're coming too, you hear?{w}{c}",
-   "tl": "Right. That's the best thing to do. Boy, you're coming too, you hear?"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef15x+000y+000w+000h+000s3ci3}{ch01800}【Kikyo】{r}Yes, let's do just that.{r}You're coming too, boy, you hear?{w}{c}",
+   "tl": "Yes, let's do just that. / You're coming too, boy, you hear?"
   },
   {
    "id": "SC_S/261/3/21",
    "jp": "【風祭】{r}おッ、俺もかよッ！？{w}{c}",
-   "en": "【Kazamatsuri】{r}Wh-Me too?!{w}{c}",
-   "tl": "Wh-Me too?!"
+   "en": "【Kazamatsuri】{r}M-Me too?!{w}{c}",
+   "tl": "M-Me too?!"
   },
   {
    "id": "SC_S/261/3/22",
@@ -239,8 +239,8 @@
   {
    "id": "SC_S/261/4/1",
    "jp": "【風祭】{r}・・・チッ、{r}調子のいい野郎だぜ。{w}{c}",
-   "en": "【Kazamatsuri】{r}...Tch, what a smooth operator.{w}{c}",
-   "tl": "...Tch, what a smooth operator."
+   "en": "【Kazamatsuri】{r}...Tch, smooth-talkin' bastard.{w}{c}",
+   "tl": "...Tch, smooth-talkin' bastard."
   },
   {
    "id": "SC_S/261/4/2",
@@ -308,8 +308,8 @@
   {
    "id": "SC_S/261/7/2",
    "jp": "【風祭】{r}・・・チッ、{r}調子のいい野郎だぜ。{w}{c}",
-   "en": "【Kazamatsuri】{r}...Tch, what a smooth operator.{w}{c}",
-   "tl": "...Tch, what a smooth operator."
+   "en": "【Kazamatsuri】{r}...Tch, smooth-talkin' bastard.{w}{c}",
+   "tl": "...Tch, smooth-talkin' bastard."
   },
   {
    "id": "SC_S/261/7/3",
@@ -427,8 +427,8 @@
   {
    "id": "SC_S/261/14/1",
    "jp": "【桔梗】{r}あんたが、そこまで{r}{l}瓦版屋{(}あのむすめ{)}がお気に入りとはねえ。{w}{c}",
-   "en": "【Kikyo】{r}My, I never knew you were so taken{r}with that broadsheet girl.{w}{c}",
-   "tl": "My, I never knew you were so taken with that broadsheet girl."
+   "en": "【Kikyo】{r}I never knew you were so taken with{r}that broadsheet girl.{w}{c}",
+   "tl": "I never knew you were so taken with / that broadsheet girl."
   },
   {
    "id": "SC_S/261/14/2",
@@ -466,8 +466,8 @@
   {
    "id": "SC_S/261/17/1",
    "jp": "【桔梗】{r}あんたが、そこまで{r}{l}瓦版屋{(}あのむすめ{)}がお気に入りとはねえ。{w}{c}",
-   "en": "【Kikyo】{r}My, I never knew you were so taken{r}with that broadsheet girl.{w}{c}",
-   "tl": "My, I never knew you were so taken with that broadsheet girl."
+   "en": "【Kikyo】{r}I never knew you were so taken with{r}that broadsheet girl.{w}{c}",
+   "tl": "I never knew you were so taken with / that broadsheet girl."
   },
   {
    "id": "SC_S/261/17/2",
@@ -483,8 +483,8 @@
   {
    "id": "SC_S/261/18/1",
    "jp": "【桔梗】{r}あたしゃ、あの娘の情報収集力は{r}たいしたもんだと思うんだけどねえ。{w}{c}",
-   "en": "【Kikyo】{r}I think that girl's knack for{r}gathering information is something{w}{c}【Kikyo】{r}else, though.{w}{c}",
-   "tl": "I think that girl's knack for gathering information is something else, though."
+   "en": "【Kikyo】{r}I'd say that girl's knack for{r}digging up news is something else.{w}{c}",
+   "tl": "I'd say that girl's knack for digging up news is something else."
   },
   {
    "id": "SC_S/261/18/2",
@@ -500,8 +500,8 @@
   {
    "id": "SC_S/261/19/1",
    "jp": "【桔梗】{r}あたしゃ、あの娘の情報収集力は{r}たいしたもんだと思うんだけどねえ。{w}{c}",
-   "en": "【Kikyo】{r}I think that girl's knack for{r}gathering information is something{w}{c}【Kikyo】{r}else, though.{w}{c}",
-   "tl": "I think that girl's knack for gathering information is something else, though."
+   "en": "【Kikyo】{r}I'd say that girl's knack for{r}digging up news is something else.{w}{c}",
+   "tl": "I'd say that girl's knack for digging up news is something else."
   },
   {
    "id": "SC_S/261/19/2",
@@ -517,8 +517,8 @@
   {
    "id": "SC_S/261/20/1",
    "jp": "【桔梗】{r}あたしゃ、あの娘の情報収集力は{r}たいしたもんだと思うんだけどねえ。{w}{c}",
-   "en": "【Kikyo】{r}I think that girl's knack for{r}gathering information is something{w}{c}【Kikyo】{r}else, though.{w}{c}",
-   "tl": "I think that girl's knack for gathering information is something else, though."
+   "en": "【Kikyo】{r}I'd say that girl's knack for{r}digging up news is something else.{w}{c}",
+   "tl": "I'd say that girl's knack for digging up news is something else."
   },
   {
    "id": "SC_S/261/20/2",
@@ -534,8 +534,8 @@
   {
    "id": "SC_S/261/21/1",
    "jp": "【桔梗】{r}あたしゃ、あの娘の情報収集力は{r}たいしたもんだと思うんだけどねえ。{w}{c}",
-   "en": "【Kikyo】{r}I think that girl's knack for{r}gathering information is something{w}{c}【Kikyo】{r}else, though.{w}{c}",
-   "tl": "I think that girl's knack for gathering information is something else, though."
+   "en": "【Kikyo】{r}I'd say that girl's knack for{r}digging up news is something else.{w}{c}",
+   "tl": "I'd say that girl's knack for digging up news is something else."
   },
   {
    "id": "SC_S/261/21/2",
@@ -551,8 +551,8 @@
   {
    "id": "SC_S/261/22/1",
    "jp": "【桔梗】{r}あたしゃ、あの娘の情報収集力は{r}たいしたもんだと思うんだけどねえ。{w}{c}",
-   "en": "【Kikyo】{r}I think that girl's knack for{r}gathering information is something{w}{c}【Kikyo】{r}else, though.{w}{c}",
-   "tl": "I think that girl's knack for gathering information is something else, though."
+   "en": "【Kikyo】{r}I'd say that girl's knack for{r}digging up news is something else.{w}{c}",
+   "tl": "I'd say that girl's knack for digging up news is something else."
   },
   {
    "id": "SC_S/261/22/2",
@@ -568,8 +568,8 @@
   {
    "id": "SC_S/261/23/1",
    "jp": "【桔梗】{r}あんたが、そこまで{r}{l}瓦版屋{(}あのむすめ{)}がお気に入りとはねえ。{w}{c}",
-   "en": "【Kikyo】{r}My, I never knew you were so taken{r}with that broadsheet girl.{w}{c}",
-   "tl": "My, I never knew you were so taken with that broadsheet girl."
+   "en": "【Kikyo】{r}I never knew you were so taken with{r}that broadsheet girl.{w}{c}",
+   "tl": "I never knew you were so taken with / that broadsheet girl."
   },
   {
    "id": "SC_S/261/23/2",
@@ -663,8 +663,8 @@
   {
    "id": "SC_S/261/24/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}間もなく、{r}闇がこの世を覆う・・・って。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}That soon, darkness will cover this{r}world...{w}{c}",
-   "tl": "That soon, darkness will cover this world..."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}That darkness would soon cover this{r}world...{w}{c}",
+   "tl": "That darkness would soon cover this world..."
   },
   {
    "id": "SC_S/261/24/14",
@@ -693,8 +693,8 @@
   {
    "id": "SC_S/261/24/18",
    "jp": "【蜉蝣】{r}何か大きな氣を感じてねえ。そいつを{r}捜してたら、ここに着いたって寸法さ。{w}{c}",
-   "en": "【Kagero】{r}I sensed some great ki. I went{r}looking for it and ended up here,{w}{c}【Kagero】{r}you see.{w}{c}",
-   "tl": "I sensed some great ki. I went looking for it and ended up here, you see."
+   "en": "【Kagero】{r}I sensed some great ki. Went looking{r}for it and ended up here, you see.{w}{c}",
+   "tl": "I sensed some great ki. Went looking for it and ended up here, you see."
   },
   {
    "id": "SC_S/261/24/19",
@@ -716,8 +716,8 @@
   {
    "id": "SC_S/261/25/1",
    "jp": "【蜉蝣】{r}大丈夫かい？　アンタ。{r}頭の中、湧いちまってるようだけど。{w}{c}",
-   "en": "【Kagero】{r}You all right, you? Looks like your{r}brain's gone to mush.{w}{c}",
-   "tl": "You all right, you? Looks like your brain's gone to mush."
+   "en": "【Kagero】{r}You feeling all right, dear? Looks{r}like your brain's gone to mush.{w}{c}",
+   "tl": "You feeling all right, dear? Looks like your brain's gone to mush."
   },
   {
    "id": "SC_S/261/25/2",
@@ -767,8 +767,8 @@
   {
    "id": "SC_S/261/28/1",
    "jp": "【蜉蝣】{r}大丈夫かい？　アンタ。{r}頭の中、湧いちまってるようだけど。{w}{c}",
-   "en": "【Kagero】{r}You all right, you? Looks like your{r}brain's gone to mush.{w}{c}",
-   "tl": "You all right, you? Looks like your brain's gone to mush."
+   "en": "【Kagero】{r}You feeling all right, dear? Looks{r}like your brain's gone to mush.{w}{c}",
+   "tl": "You feeling all right, dear? Looks like your brain's gone to mush."
   },
   {
    "id": "SC_S/261/28/2",
@@ -954,8 +954,8 @@
   {
    "id": "SC_S/261/39/1",
    "jp": "【蜉蝣】{r}そいつを、{l}昏{(}くら{)}い絶望の色に{r}変えてやりたいねえ。{w}{c}",
-   "en": "【Kagero】{r}I'd love to change them to the color{r}of dark despair.{w}{c}",
-   "tl": "I'd love to change them to the color of dark despair."
+   "en": "【Kagero】{r}I'd love to turn them the color of{r}dark despair.{w}{c}",
+   "tl": "I'd love to turn them the color of dark despair."
   },
   {
    "id": "SC_S/261/39/2",
@@ -988,8 +988,8 @@
   {
    "id": "SC_S/261/41/1",
    "jp": "【蜉蝣】{r}そいつを、{l}昏{(}くら{)}い絶望の色に{r}変えてやりたいねえ。{w}{c}",
-   "en": "【Kagero】{r}I'd love to change them to the color{r}of dark despair.{w}{c}",
-   "tl": "I'd love to change them to the color of dark despair."
+   "en": "【Kagero】{r}I'd love to turn them the color of{r}dark despair.{w}{c}",
+   "tl": "I'd love to turn them the color of dark despair."
   },
   {
    "id": "SC_S/261/41/2",
@@ -1022,8 +1022,8 @@
   {
    "id": "SC_S/261/43/1",
    "jp": "【蜉蝣】{r}そいつを、{l}昏{(}くら{)}い絶望の色に{r}変えてやりたいねえ。{w}{c}",
-   "en": "【Kagero】{r}I'd love to change them to the color{r}of dark despair.{w}{c}",
-   "tl": "I'd love to change them to the color of dark despair."
+   "en": "【Kagero】{r}I'd love to turn them the color of{r}dark despair.{w}{c}",
+   "tl": "I'd love to turn them the color of dark despair."
   },
   {
    "id": "SC_S/261/43/2",
@@ -1100,8 +1100,8 @@
   {
    "id": "SC_S/261/44/10",
    "jp": "【蜉蝣】{r}さあ、亡者たちよ。{r}こいつらを喰うがいい。{w}{c}",
-   "en": "【Kagero】{r}Now, you dead. Devour them.{w}{c}",
-   "tl": "Now, you dead. Devour them."
+   "en": "【Kagero】{r}Now, you restless dead. Devour{r}them.{w}{c}",
+   "tl": "Now, you restless dead. Devour them."
   },
   {
    "id": "SC_S/261/44/11",

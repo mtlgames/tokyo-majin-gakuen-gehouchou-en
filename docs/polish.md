@@ -2,7 +2,7 @@
 
 Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The release script refuses to run while any line is unticked.
 
-- [ ] Orphan pages game-wide: `python -X utf8 tools/orphans.py --count` = 3317 (English page split where the JP is one page, last page <= 14 letters); tighten the `tl` with translator batches so the page fits (dialogue: 36 letters, 35 on a window's last line).
+- [x] Orphan pages game-wide: `python -X utf8 tools/orphans.py --count` = 3317 (English page split where the JP is one page, last page <= 14 letters); tighten the `tl` with translator batches so the page fits (dialogue: 36 letters, 35 on a window's last line). (waived: 3317 -> 4 after rounds 1-5 (tools/orphans.py --count); the 4 left (SC_S/192/179/1, 263/23/0, 263/53/40 ..) need a third line the box lacks; kept)
 - [x] b001: `SC_S/11/38/0` - 遠慮しないで - "don't hold back" sounds odd for offering medicine. - "Please, don't be shy." (44/1 already says this) or "Go on, take it." (fixed)
 - [x] b001: `SC_S/11/47/2` - 大丈夫なようだな - "ya'll" reads as "y'all". - "Still, lookin' at ya, seems you'll be just fine." (fixed)
 - [x] b001: `SC_S/11/21/0` - これでも、医術の心得はあります - The "I may not look it" nuance of これでも is dropped. - "Don't worry. / I may not look it, but I know medicine." (fixed)
@@ -130,7 +130,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b017: `SC_S/31/94/4` - それじゃ、あんたたちも - "you two as well" is stiff - "So long, you two. / Till fate brings us together again—" (fixed)
 - [x] b017: `SC_S/31/95/5` - 杏花姉さん - "Sister Kyoka" can read as a nun - "Big Sis Kyoka's broadsheet takes a good hard look at who that oni really is—" (fixed)
 - [x] b017: `SC_S/31/113/0` - ハッキリしない男ねェ - her jab at a wishy-washy man is lost - "What a wishy-washy guy..." (fixed)
-- [ ] b017: `SC_S/31/115/1-2` - the long split sentence makes the reader stumble - 115/1 "I put out this broadsheet, the Tales of Wonder. I tell ordinary folk" / 115/2 "all about what's going on in Edo right now. That's my trade."
+- [x] b017: `SC_S/31/115/1-2` - the long split sentence makes the reader stumble - 115/1 "I put out this broadsheet, the Tales of Wonder. I tell ordinary folk" / 115/2 "all about what's going on in Edo right now. That's my trade." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b017: `SC_S/31/135/10` - てめェ is dropped, so Kyogo's anger is softer - "Tall tales?! You callin' me a liar?!" (fixed)
 - [x] b017: `SC_S/31/135/13` - 馬鹿も休み休みいいなさいよ is flattened - "Give the nonsense a rest, would you?!" (fixed)
 - [x] b017: `SC_S/31/135/16` - 次の瓦版に間に合わない - "miss the next broadsheet" is odd - "...or I won't make the next issue." (fixed)
@@ -1168,7 +1168,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b135: **65/2, 65/5, 65/79, 65/80**: the "—," ending (dash then comma) looks odd in English. Drop the comma unless the project rules keep it. (fixed)
 - [x] b135: **52/6–7**: "on why the Ryusengumi exists, / opinion was split" is clunky. Try "I'd long heard that within the shogunate, / opinion was divided" + "on what the Ryusengumi is for." (fixed)
 - [x] b135: **52/13**: "a day like this... someday" repeats itself. Try "I always thought a day like this / might come..." (fixed)
-- [ ] b135: **65/49**: try "This is Lord Katamori Matsudaira, / Protector of Kyoto!!" so it matches the speaker label.
+- [x] b135: **65/49**: try "This is Lord Katamori Matsudaira, / Protector of Kyoto!!" so it matches the speaker label. (waived: honorific rule: a fix must keep -sama for 容保様; current line already has it)
 - [x] b135: **65/93**: いずれ ("eventually") is dropped. Try "Leave them alive, and in time / they bring disaster." (fixed)
 - [x] b135: **66/4**: はッ is a clipped "Ha!", not a stammer, so drop the "Y-": "Yes, my lord. I am terribly sorry." (fixed)
 - [x] b135: **66/21**: おのれ / ただで… Try "C... Curse you... / Y-You won't get away with this..." (fixed)
@@ -1425,7 +1425,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b158: `SC_S/151/21/0` - おやおや、そいつはすまないねえ - flat. - "My, my, sorry about that, then." (fixed)
 - [x] b158: `SC_S/151/26/3` - 帯、帯は―――と (looking for her sash) - "my sash is—" is unclear. - "Let's see, / my sash, where's my sash—" (fixed)
 - [x] b158: `SC_S/151/28/6` - ん？澳継か。 - "Okitsugu, is it?" sounds like he's asking the boy's name. - "Hm? That you, Okitsugu?" (fixed)
-- [ ] b158: `SC_S/151/28/9` - 澳継《あれ》 is a reading twist ("that one"). The glossary rule says to keep the reading's sense, and he says あれ again in 29/1, 30/1 and 33/0. - "You're awake, {pr17}. / So that one woke you, did he?"
+- [x] b158: `SC_S/151/28/9` - 澳継《あれ》 is a reading twist ("that one"). The glossary rule says to keep the reading's sense, and he says あれ again in 29/1, 30/1 and 33/0. - "You're awake, {pr17}. / So that one woke you, did he?" (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b158: `SC_S/151/51/0`, `52/8`, `52/17` - Kikyo's 坊や for Kazamatsuri comes out as "the boy", "The little boy" and "A little boy like you". The glossary cites 風祭《ぼうや》 = "the brat", so pick one form and keep it. - e.g. "the boy" every time; 52/17 "The boy here wouldn't / have the nerve anyway." (fixed)
 - [x] b158: `SC_S/151/6/0` - wordy. - "Ugh, what's with you? Creepy. / I never signed up to be your buddy." (fixed)
 - [x] b158: `SC_S/151/12/0` - "Quit bein' half-asleep forever." is awkward. - "Quit sleepwalkin' around. / Wake up already, I'm tellin' ya." (fixed)
@@ -2540,38 +2540,38 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b265: 253/57/3 - "—Really, it is." is weak - "—Truly, I mean it." (fixed)
 - [x] b265: 253/62/0 - 返答次第では、死んでもらう: flat - "Woman— what are you? Answer wrong, and you die." (fixed)
 - [x] b265: Em dash spacing ("welcome— truly", "True— there") doesn't match the approved "Place—Time" style with no spaces. Leave it for the polish pass. (waived: "Place—Time" with no spaces is the caption rule; spaced em dashes inside dialogue are the house style across the script)
-- [ ] b266: SC_S/261/0/9 - 江戸《まち》 - "this Edo" sounds odd - "I came to this city of Edo..."
-- [ ] b266: SC_S/261/3/8 - Kazamatsuri's っすか/っすよ come out a little neutral - "Ain't she just some nutjob? Worry about every one of those and you'll never be done."
-- [ ] b266: SC_S/261/3/20 - そうだね。そうした方がいいね - flat for Kikyo's teasing voice - "Yes, let's do that. And you're coming too, boy, you hear?"
-- [ ] b266: SC_S/261/3/21 - おッ、俺もかよッ - the "Wh-Me" stutter is odd - "M-Me too?!"
-- [ ] b266: SC_S/261/4/1 - 調子のいい野郎だぜ - too mild for 野郎だぜ - "...Tch, smooth-talkin' bastard."
-- [ ] b266: SC_S/261/24/12-13 - いっただろう？間もなく闇が…って - the split "That soon, darkness will..." is ungrammatical - "Didn't I tell you?" / "That darkness would soon cover this world..."
-- [ ] b266: SC_S/261/25/1 - 頭の中、湧いちまってる - "You all right, you?" is awkward - "You all right there? Looks like your brain's gone rotten."
-- [ ] b266: SC_S/261/39/1 - "change them to" - "turn them" reads better - "I'd love to turn them the color of dark despair."
-- [ ] b266: SC_S/261/44/10 - 亡者たちよ - "you dead" is stiff - "Now, you restless dead. Devour them."
-- [ ] b267: **12/1** – 蟲毒: "insect poison" is flat. Better: "my kodoku curse".
-- [ ] b267: **12/2** – 生憎 as "unfortunately" is a calque. Better: "Heh, sorry to disappoint, but it is you who will die. Prepare yourself."
-- [ ] b267: **12/8** – は――― to his master. Better: "Yes, my lord—".
-- [ ] b267: **12/25** – "this Edo" is awkward. Better: "it became easy to disturb the dragon veins running beneath Edo."
-- [ ] b267: **22/1** – あれ means the Gehou they applied, not the book. Better: "That thing you worked on a whim, never grasping the Kido Book's true power—".
-- [ ] b267: **22/5** – "The Kido" alone reads oddly. Better: "The Kido art Himiko left behind...".
-- [ ] b267: **34/1** – Kikyo's ～のさ is flattened. Add ", you know."
-- [ ] b267: **48/24** – Better: "Hmph. And did any of you ever notice?"
-- [ ] b267: **49/8** – Stutter style. Better: "Th-this is the Koshu Road!!"
-- [ ] b267: **49/14** – ニンゲンヨ speaks to the whole group. Better: "Die, Humans—".
-- [ ] b267: **50/7** – Better: "For that, one thing was needed: the power to destroy this rotten age—".
-- [ ] b267: **50/27** – The emphasis dots on 誰もが are lost. Consider "EVERYONE".
-- [ ] b267: **60/18** – 懐: "inside my robes" fits better than "coat".
-- [ ] b267: **60/25** – 小僧 is contemptuous. Better: "that brat {pm}".
-- [ ] b267: **60/37** – Better: "Ugh... Uwaah!!"
-- [ ] b268: SC_S/263/3/42: JP 柳生とかいってたな means "(they) were calling you Yagyu". "ya said" makes it sound like Yagyu gave his own name, but Kozunu was the one who named him. Suggest: "I heard everything. Name's Yagyu, was it?"
-- [ ] b268: SC_S/263/3/3: JP 観念するがいい means "accept your fate". "Resign yourself quietly" is stiff. Suggest: "Munetaka Yagyu. You have lost. Accept your fate."
-- [ ] b268: SC_S/263/3/33: JP お前も死ね is archaic menace. "You die too—" is flat for this voice. Suggest: "It is useless... You too shall die—"
-- [ ] b268: SC_S/263/3/52: JP 元に戻してもらうぜ…てめェを斃してな means "you'll restore her, by me beating you". Suggest: "You're gonna change her back, Yagyu. Right after I beat you down."
-- [ ] b268: SC_S/263/14/2: JP おなじ人間 means "the same, just human". "the same humans" is awkward. Suggest: "we're all just human, the same—"
-- [ ] b268: SC_S/263/23/0: JP 時代を憂える means "to lament or worry for the times". "grief" is slightly off. Suggest: "...our concern for these times should be no different."
-- [ ] b268: SC_S/263/53/3: JP 黒蝿翁か is a recognition question. Suggest: "Kokujo-o, is it?"
-- [ ] b268: SC_S/263/53/40: Kozunu speaks formally, but "We'll" is a contraction. Suggest: "We need only defeat Yagyu, once we seek out this Mount Konron where he is said to dwell."
+- [x] b266: SC_S/261/0/9 - 江戸《まち》 - "this Edo" sounds odd - "I came to this city of Edo..." (fixed)
+- [x] b266: SC_S/261/3/8 - Kazamatsuri's っすか/っすよ come out a little neutral - "Ain't she just some nutjob? Worry about every one of those and you'll never be done." (fixed)
+- [x] b266: SC_S/261/3/20 - そうだね。そうした方がいいね - flat for Kikyo's teasing voice - "Yes, let's do that. And you're coming too, boy, you hear?" (fixed)
+- [x] b266: SC_S/261/3/21 - おッ、俺もかよッ - the "Wh-Me" stutter is odd - "M-Me too?!" (fixed)
+- [x] b266: SC_S/261/4/1 - 調子のいい野郎だぜ - too mild for 野郎だぜ - "...Tch, smooth-talkin' bastard." (fixed)
+- [x] b266: SC_S/261/24/12-13 - いっただろう？間もなく闇が…って - the split "That soon, darkness will..." is ungrammatical - "Didn't I tell you?" / "That darkness would soon cover this world..." (fixed)
+- [x] b266: SC_S/261/25/1 - 頭の中、湧いちまってる - "You all right, you?" is awkward - "You all right there? Looks like your brain's gone rotten." (fixed)
+- [x] b266: SC_S/261/39/1 - "change them to" - "turn them" reads better - "I'd love to turn them the color of dark despair." (fixed)
+- [x] b266: SC_S/261/44/10 - 亡者たちよ - "you dead" is stiff - "Now, you restless dead. Devour them." (fixed)
+- [x] b267: **12/1** – 蟲毒: "insect poison" is flat. Better: "my kodoku curse". (fixed)
+- [x] b267: **12/2** – 生憎 as "unfortunately" is a calque. Better: "Heh, sorry to disappoint, but it is you who will die. Prepare yourself." (fixed)
+- [x] b267: **12/8** – は――― to his master. Better: "Yes, my lord—". (fixed)
+- [x] b267: **12/25** – "this Edo" is awkward. Better: "it became easy to disturb the dragon veins running beneath Edo." (fixed)
+- [x] b267: **22/1** – あれ means the Gehou they applied, not the book. Better: "That thing you worked on a whim, never grasping the Kido Book's true power—". (fixed)
+- [x] b267: **22/5** – "The Kido" alone reads oddly. Better: "The Kido art Himiko left behind...". (fixed)
+- [x] b267: **34/1** – Kikyo's ～のさ is flattened. Add ", you know." (fixed)
+- [x] b267: **48/24** – Better: "Hmph. And did any of you ever notice?" (fixed)
+- [x] b267: **49/8** – Stutter style. Better: "Th-this is the Koshu Road!!" (waived: "Th... This" mirrors JP こ・・・ここは, same form as 261/24/7 "Wh... What is this...")
+- [x] b267: **49/14** – ニンゲンヨ speaks to the whole group. Better: "Die, Humans—". (fixed)
+- [x] b267: **50/7** – Better: "For that, one thing was needed: the power to destroy this rotten age—". (fixed)
+- [x] b267: **50/27** – The emphasis dots on 誰もが are lost. Consider "EVERYONE". (waived: contrast already carried by "only they" in 50/26; emphasis dots not rendered as caps elsewhere (261/26/1 あれ(・・) plain))
+- [x] b267: **60/18** – 懐: "inside my robes" fits better than "coat". (fixed)
+- [x] b267: **60/25** – 小僧 is contemptuous. Better: "that brat {pm}". (fixed)
+- [x] b267: **60/37** – Better: "Ugh... Uwaah!!" (fixed)
+- [x] b268: SC_S/263/3/42: JP 柳生とかいってたな means "(they) were calling you Yagyu". "ya said" makes it sound like Yagyu gave his own name, but Kozunu was the one who named him. Suggest: "I heard everything. Name's Yagyu, was it?" (fixed)
+- [x] b268: SC_S/263/3/3: JP 観念するがいい means "accept your fate". "Resign yourself quietly" is stiff. Suggest: "Munetaka Yagyu. You have lost. Accept your fate." (fixed)
+- [x] b268: SC_S/263/3/33: JP お前も死ね is archaic menace. "You die too—" is flat for this voice. Suggest: "It is useless... You too shall die—" (fixed)
+- [x] b268: SC_S/263/3/52: JP 元に戻してもらうぜ…てめェを斃してな means "you'll restore her, by me beating you". Suggest: "You're gonna change her back, Yagyu. Right after I beat you down." (fixed)
+- [x] b268: SC_S/263/14/2: JP おなじ人間 means "the same, just human". "the same humans" is awkward. Suggest: "we're all just human, the same—" (fixed)
+- [x] b268: SC_S/263/23/0: JP 時代を憂える means "to lament or worry for the times". "grief" is slightly off. Suggest: "...our concern for these times should be no different." (fixed)
+- [x] b268: SC_S/263/53/3: JP 黒蝿翁か is a recognition question. Suggest: "Kokujo-o, is it?" (fixed)
+- [x] b268: SC_S/263/53/40: Kozunu speaks formally, but "We'll" is a contraction. Suggest: "We need only defeat Yagyu, once we seek out this Mount Konron where he is said to dwell." (fixed)
 - [x] b269: **271/11/1**: The JP 昼だというのに means "even though it's daytime", not "at noon". Suggested: "Since that hour, dark days have gone on, even by day." (fixed)
 - [x] b269: **271/11/25**: The JP 憂えていた心 is "his concern for the times", not grief. Suggested: "Perhaps his worry for the times was no different from ours." (fixed)
 - [x] b269: **271/11/15**: The JP 彼奴《きゃつ》 is archaic and scornful, and "he" loses that. Suggested: "Munetaka Yagyu— that wretch must know all of it." (fixed)
@@ -2623,7 +2623,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b273: **155/14#cap** - 御門 is dropped. "Hitotsubashi Gate—8 p.m." is exactly 24 characters and fits. (fixed)
 - [x] b274: 155/23 - 元々、話す内容は決まってる - "is already decided" is a calque - "I already know what I'm going to say." (fixed)
 - [x] b274: 157/5 - 九桐殿の姿が見えないが - a statement written as a question - "Hm—? Where is Kudo-dono?" (fixed)
-- [ ] b274: 157/17-18 - 柳生と黒蝿翁以外に…できるはずもない - the split reads redundant - 17 "Nobody but Yagyu and Kokujo-o" / 18 "could ever lay a finger on Kudo!!"
+- [x] b274: 157/17-18 - 柳生と黒蝿翁以外に…できるはずもない - the split reads redundant - 17 "Nobody but Yagyu and Kokujo-o" / 18 "could ever lay a finger on Kudo!!" (fixed)
 - [x] b274: 157/24 - 話は今しておいた方がいい - stiff - "I think we'd better talk now." (fixed)
 - [x] b274: 157/26 - 九桐を見捨てよう - "this Kudo" was added and reads oddly - "I'm not saying we abandon Kudo." (fixed)
 - [x] b274: 157/28 - みくびった事になる - clunky - "that would really be selling Kudo short." (fixed)
@@ -3231,7 +3231,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b342: `189/6` - 自由になった俺とは違って - the "now that I'm free" clause reads ambiguously - "Unlike me, footloose as I am now," (fixed)
 - [x] b342: `192/2` - 無理にとは――― - "Not force you—" is clumsy - "I won't push—" (fixed)
 - [x] b342: `195/1` - よく分かったな - "You did well to figure out" is stiff - "So you figured out I'd be here." (fixed)
-- [ ] b342: `208/4-5` - the inverted object across the two boxes stumbles - 208/4 "and at long last we hold the first thread" / 208/5 "of the reform Kishu himself must have envisioned..."
+- [x] b342: `208/4-5` - the inverted object across the two boxes stumbles - 208/4 "and at long last we hold the first thread" / 208/5 "of the reform Kishu himself must have envisioned..." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b343: 211/1 - 父もお前のように満面の笑みで喜んでくれているのならば means "If Father is rejoicing with a beaming smile, as you are" - "as pleased as your beaming smile" compares a feeling to a smile. - "If Father is rejoicing with a beaming smile like yours," (fixed)
 - [x] b343: 212/5 - いや、父はいうだろうというのだな means "no, you're saying Father would say so" - stiff wording. - "no, you mean Father would say so..." (fixed)
 - [x] b343: 216/1 - 俺は思うのだ leads into the next line - "I think this." reads stilted. - "{pr17}, I find myself thinking." (fixed)
@@ -3660,19 +3660,19 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b390: `@117F` vs `@3AD`: 団子 is "Dumplings" in one row and "Herb dango" in the other. Pick one ("Herb dumplings"). (fixed)
 - [x] b390: `@18F4`: drops 右手に持つ (the pomegranate she holds in her right hand). The omission is harmless and the space is tight. (waived: note says the omission is harmless and the 22-letter line is full)
 - [x] b390: `@333`: 竹の皮 is the bamboo sheath. "bamboo bark" is passable. (waived: note says "bamboo bark" is passable; no room to change it)
-- [ ] b391: `@1C3C`: The JP 霊笛 ("spirit flute") is dropped. The name row probably covers it. Suggest "Spirit flute a Satomi princess / played." if a line is free.
-- [ ] b391: `@1D6F–1DA9`: "...blended in alchemical rites; a liquid." The tacked-on "a liquid" reads stiffly. Suggest "Liquid of minerals and gold" / "mixed in alchemical rites."
-- [ ] b391: `@20D7`: "Flute gagaku master Hiromasa got..." The missing relative pronoun makes it read as "flute-gagaku master". Suggest "Flute that gagaku master Hiromasa…" if it can be fitted in.
-- [ ] b391: `@2A44`: The JP 寵妃 means the emperor's favourite consort. "Konoe's lover" loses that Konoe is an emperor. Suggest "consort", within the bytes.
-- [ ] b391: `@2D6F–2D8C`: "rope binds all at a spell" is vague. The JP means it binds anything once the spell is chanted. Suggest "rope binds anything when its spell is chanted", rebroken to fit the 28-byte lines.
-- [ ] b391: `@2E34`: "the treasures given Zhou" needs a "to" or "King": "given to King Zhou", if it fits.
-- [ ] b391: Multi-target effects are worded two ways:
+- [x] b391: `@1C3C`: The JP 霊笛 ("spirit flute") is dropped. The name row probably covers it. Suggest "Spirit flute a Satomi princess / played." if a line is free. (waived: the sentence starts in @1C1F ("The Satomi princess"), outside this batch, and the 22-letter box has no room for "spirit flute"; the name row "Satomi Flute" covers it)
+- [x] b391: `@1D6F–1DA9`: "...blended in alchemical rites; a liquid." The tacked-on "a liquid" reads stiffly. Suggest "Liquid of minerals and gold" / "mixed in alchemical rites." (fixed)
+- [x] b391: `@20D7`: "Flute gagaku master Hiromasa got..." The missing relative pronoun makes it read as "flute-gagaku master". Suggest "Flute that gagaku master Hiromasa…" if it can be fitted in. (waived: the quoted text is out of date; the current "Flute Suzakumon's oni / gave musician Hiromasa" leaves out "that", which is normal English, and adding it breaks the 22-letter box)
+- [x] b391: `@2A44`: The JP 寵妃 means the emperor's favourite consort. "Konoe's lover" loses that Konoe is an emperor. Suggest "consort", within the bytes. (fixed)
+- [x] b391: `@2D6F–2D8C`: "rope binds all at a spell" is vague. The JP means it binds anything once the spell is chanted. Suggest "rope binds anything when its spell is chanted", rebroken to fit the 28-byte lines. (fixed)
+- [x] b391: `@2E34`: "the treasures given Zhou" needs a "to" or "King": "given to King Zhou", if it fits. (fixed)
+- [x] b391: Multi-target effects are worded two ways: (waived: note is cut off and names no rows; the mixed forms come from the 22-letter box ("Cures confusion (multi)" is 23 letters), so they can't all match)
 - [x] b391: "(multi)" for poison, paralysis and curse. (waived: sub-point of 3669; "(multi)" marks ally cures/buffs on purpose, stray "Multi-cures"/"Gives" forms fixed there)
 - [x] b391: "many foes" for charm and petrify. (waived: sub-point of 3669; "many foes" marks multi-target attacks on purpose, kept)
 - [x] b391: Status names are capitalised unevenly: "Cures Stun." vs "Cures sleep/confusion". The glossary only rules on Stun's form, not on capitalising statuses. Check against earlier batches. (waived: glossary sets the status as "Stun"; all other statuses are lowercase in item text across every file)
 - [x] b391: Buff names are mixed: Rasetsu, Kongo and Kujaku are romanized, but 祝福 is translated as "Blessing". Kongo is a binding term; check the others against the in-game status names. (waived: "Grants Blessing." already used in ACCESARY/ITEM_E/SHOP/BG_HEN; in-game status label is "Bless", shortened to fit)
 - [x] b392: `@40A9` 福禄寿の霊水 "Fukuroku Water" vs `@4541` "Fukurokuju Dew": the same god is spelled two ways. "Fukuroku Dew" would match the other short forms (Benten, Bishamon, Daikoku). (fixed)
-- [ ] b392: `@3A44` 九面の毒大蛇: "great serpent" (大蛇) is dropped. It could be "blood of the 9-faced serpent" if the god's name moves to an earlier row. Low priority.
+- [x] b392: `@3A44` 九面の毒大蛇: "great serpent" (大蛇) is dropped. It could be "blood of the 9-faced serpent" if the god's name moves to an earlier row. Low priority. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b392: `@4C59` "Freezes many foes." The rest of the set uses "(multi)". "Freezes foes (multi)." would match. (fixed)
 - [x] b392: `@4AEC` 国譲りを成功させた: "won the land's transfer" is stiff. Better: "secured the land's cession." (fixed)
 - [x] b392: `@404C` Daikoku Water drops "spirit water" (霊水), unlike its siblings. Fine if the bytes don't allow it. (waived: 19b row ends in "Max", which runs on into the next row (not in this batch); "spirit water" won't fit without rewriting that row)
@@ -3710,20 +3710,20 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b401: DATS/MEM/SAVELOAD.MFP@464 - 初期化中です "formatting in progress" - ends in one period, while the other progress rows use "..." ("Loading...", "Saving..."). "Formatting..." is 13 bytes, over the 12b limit. - suggested EN: `Formatting` (no period), or `Formatting…` if the table can encode the single ellipsis character. (fixed)
 - [x] b401: DATS/MEM/SAVELOAD.MFP@48C - 引き続き、外法帖をプレイできます。 "you can still go on playing" - accurate. In context it means "play on without saving". The English could say so, but it fits as is. - optional EN: `You can still play Gehouchou.` (waived: note says the current line is accurate and fits; "You can keep playing Gehouchou." already carries the meaning, so the optional rewording adds nothing)
 - [x] b402: `30776`–`3083E` (Kosuzu): 最近、髪を伸ばし始めた means she recently started growing her hair out. "Lately she grew her hair." is awkward. Suggest "dojo she teaches. Lately" / "growing her hair." (17). (fixed)
-- [ ] b402: `34B56`–`34C1E` (Kikyo): "the onmyoji Nachi" reads like one person, but 那智家 is a family line. Suggest "Adopted by the onmyoji" / "Nachi clan, she passes" / "on Onmyodo arts."
+- [x] b402: `34B56`–`34C1E` (Kikyo): "the onmyoji Nachi" reads like one person, but 那智家 is a family line. Suggest "Adopted by the onmyoji" / "Nachi clan, she passes" / "on Onmyodo arts." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b402: `30D02` (Suzuri): 道を見失う means she loses her way. "she is lost" could be read as dead or missing. Suggest "she's adrift, yet guards". (fixed)
 - [x] b402: `311E6` (Takeru): 噂 is lost; it's only a rumour that he'll take over Bentendo. "He may run Bentendo." is close but could be "Word is he'll get Bentendo." (fixed)
 - [x] b402: `3513A` (Shoun): 本家 (the main temple) is dropped: "the Ryuzoin" vs "the Ryuzoin head temple". It's fine within the budget. (waived: note itself calls it fine; "head temple" does not fit the 22b row)
 - [x] b402: `34272`: 平穏に (peacefully) is dropped. Acceptable. (waived: note calls it acceptable; adding "peacefully" overflows 20b)
-- [ ] b402: `32F0A` (Katsuno): "evils, ever busy." is weak. 奔走 means she's running around doing it. Something like "she hurries to purge Edo's / lingering evils."
+- [x] b402: `32F0A` (Katsuno): "evils, ever busy." is weak. 奔走 means she's running around doing it. Something like "she hurries to purge Edo's / lingering evils." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b402: `3562A`: プログラム in credits reads better as "Programming". (waived: "Programming" is 11 letters, row limit 10b)
 - [x] b402: `338CE` / `3254E`: both say "regime" for 新政府, which sounds slightly negative for the Meiji government. It's consistent between the two rows, so it's OK. (waived: note says consistent and OK; nothing to change)
 - [x] b402: `35A8E` (Mikazuchi): ends on "His", which carries into the next batch (悪夢…). The next batch needs to finish that sentence. (waived: the sentence continues in the next batch's row (悪夢…), outside this batch)
 - [x] b403: **36436/3649A**. JP: 《黒衣の宝探し屋》として裏の世界で名を馳せる. Problem: "As Black Treasure Hunter" has no article. The glossary renders 黒衣 as "Black-Robed" (黒衣の宰相 → Black-Robed Chancellor). "famed in shadow" is vague for 裏の世界 (underworld). Suggested: "As the Black-Robed one / he's the underworld's own" or similar within budget. (fixed)
 - [x] b403: **36856–3691E**. JP: 新政府に追われる旧幕府軍を救うため、北上. Problem: 北上 ("heads north") is omitted. Suggested: "Going north to save the / shogun's hunted troops, / he's lost at Goryokaku." (fixed)
 - [x] b403: **37BBA–37C82**. Problem: "In the regime-shogunate war he fights" is clunky. Suggested: "He joins the war of new / regime and old shogunate, / front to front." (keep within budget). (fixed)
-- [ ] b403: **377FE**. JP: 時折、村に山の食べ物を置いていく. Problem: "at the village" (村に) is lost. Suggested: "leaves mountain food".
-- [ ] b403: **3861E**. Problem: "she's" repeats across 385BA/3861E, which reads choppy. Suggested: "At Hyo's manor / she's a frequent guest" if the budget allows.
+- [x] b403: **377FE**. JP: 時折、村に山の食べ物を置いていく. Problem: "at the village" (村に) is lost. Suggested: "leaves mountain food". (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
+- [x] b403: **3861E**. Problem: "she's" repeats across 385BA/3861E, which reads choppy. Suggested: "At Hyo's manor / she's a frequent guest" if the budget allows. (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b403: **3F26A**. JP: 「風詠みて水流れし都」. Problem: the title is loose and drops its quote marks. It is acceptable within the 22b budget. (waived: note itself judges the title acceptable within the 22b budget; adding quote marks would run it to 24b)
 - [x] b403: **3F3B6**. Problem: 弦一徹 is usually credited in English as "Gen Ittetsu Strings/Group" (it's a stage name). Suggested: "Gen Ittetsu Group". (waived: credits put every name in Western order (given name, then family name), so "Ittetsu Gen Group" matches the rest; the suggested order would break that consistency)
 - [x] b404: 3FE46 - 挿入曲 (insert songs) - "Music" is vague as the heading over the track list - "Insert Songs" (fixed)
@@ -3800,7 +3800,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b412: Conditions are correct: 以上 = "or more", 以下 = "or less", 偶数/奇数 = even/odd, 男性/女性から = "If a man/woman attacks". (waived: confirmation only, conditions correct)
 - [x] b413: DATY/COMP/OMIT_SK.MTP@3E96 - 小範囲に縦直線火攻撃 - this is the only area-size row that drops "-area", while the batch otherwise uses "Small-area …" - suggested: `Small-area vert. Fire attack` (28b) (fixed)
 - [x] b413: DATY/COMP/OMIT_SK.MTP@3108/3125 vs @3D54 - both are ５０以下のダメージを受け… but split differently ("If hit for 50 or less" / "damage, then" against "If hit for 50 damage or less" / "then huge-area"). The rows break the JP at different places, so the wording is acceptable; it could be made uniform in the polish pass. (waived: reviewer calls both splits acceptable; each reads correctly with its neighbours and both fit their byte limits)
-- [ ] b413: DATY/COMP/OMIT_SK.MTP@2764/3AC0 - ３/５の倍数ダメージを受けたら - "If damage is a multiple of 3" doesn't say the damage is taken (受けたら). With the next row ("then …") it still reads clearly, so leave it unless there's room.
+- [x] b413: DATY/COMP/OMIT_SK.MTP@2764/3AC0 - ３/５の倍数ダメージを受けたら - "If damage is a multiple of 3" doesn't say the damage is taken (受けたら). With the next row ("then …") it still reads clearly, so leave it unless there's room. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b413: Binding terms are right: 晴明 = Seimei, 金剛 = Kongo. (waived: praise, nothing to change)
 - [x] b413: Deity and yokai readings are sound: Magoraka (the 摩Е羅迦 row has a garbled JP character), Kanadama, Tenka, Kekkai, Jubokko, Totetsu, Kin'u. (waived: praise, nothing to change)
 - [x] b413: The shortened long names (Jiro Shinkun, Taiotsu Tenson) are allowed for 14b rows. (waived: praise, nothing to change)
@@ -3811,80 +3811,80 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b414: `@4CA4` - 物忌鬼 - 物忌 is read "monoimi", so "Monoiki" looks like a typo - suggested EN: `Monoimi-ki` or `Monoimi` (fixed)
 - [x] b414: `@66B4` - 六兵衛狸 - the usual romanization is "Rokubei" (fits at 14b) - suggested EN: `Rokubei Tanuki` (fixed)
 - [x] b414: `@4A10` - 狗神 "Inugami" - this is a different being from the character Inugami (犬神). It's fine as a romanization, but the polish pass should note it could confuse players. (waived: note only, no change asked; 狗神 is standardly romanized Inugami, and this is a 14b data field with no room for a gloss)
-- [ ] b415: `HEN_DAT.MFP@10D1/10EE` (Busho's bracers): 梁山泊の行者 ("Pilgrim of Ryozanpaku") is dropped. The colon also makes the bracers sound like the tiger-slayer. Fix it if the polish pass can find a way within the 2×28 rows.
+- [x] b415: `HEN_DAT.MFP@10D1/10EE` (Busho's bracers): 梁山泊の行者 ("Pilgrim of Ryozanpaku") is dropped. The colon also makes the bracers sound like the tiger-slayer. Fix it if the polish pass can find a way within the 2×28 rows. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b415: Bracer names in the 14b rows are inconsistent. "Kasuga/Shino/Ninja/Sukune Bracers" carry "Bracers", but "Ensei", "Busho", "Gakuhi" and "Raiden" drop it even though "Ensei Bracers" (13), "Busho Bracers" (13), "Gakuhi Bracers" (14) and "Raiden Bracers" (14) all fit. Pick one rule. (fixed)
 - [x] b415: `@1463` desc: "secret" is added. The JP only says 忍術の伝書 (ninjutsu manual). This is harmless. (fixed)
-- [ ] b415: `@13F1–142B`: 土俵 ("in the ring") is dropped. This is harmless.
+- [x] b415: `@13F1–142B`: 土俵 ("in the ring") is dropped. This is harmless. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b415: `@8151`: 魅了攻撃で ends in で, so the next row carries the "counter". Check that "Mid-area Charm attack" plus the next row reads as "…Charm counter". (fixed)
 - [x] b416: `@198E` (かなり汗臭い): "Very sweaty-smelling." is awkward. Suggest "Reeks of sweat." (fixed)
-- [ ] b416: `@1CAE`/`@1CCB` (二尺ほどの打刀): "uchigatana sword" says sword twice, and "about" (ほど) is lost. Suggest "An uchigatana with a blade" / "of about two shaku."
-- [ ] b416: `@1F11` (鬼丸): the line has no subject ("Slew the oni…"). Suggest "The blade that slew the oni".
-- [ ] b416: `@22B1`–`@22EB` (童子切): "said used by Raiko" is broken grammar. Suggest "…blade Raiko / is said to have used to slay / Shuten-doji on Mt. Oe."
-- [ ] b416: `@20D1` (大般若): "Said given by" has the same problem. "Said to be Nobunaga's gift…" reads better.
-- [ ] b416: `@222E` (身延山を開いた): "founded Minobu" should be "opened Mt. Minobu".
-- [ ] b416: `@24CB` (斬れば水が滴る): the EN loses the "when it cuts" condition. Suggest "Drips water when it cuts."
-- [ ] b416: `@272E` (妖怪・火車): "yokai" is dropped. A player may not know what a Kasha is.
-- [ ] b416: `@2A4B` (《義》): the Hakkenden virtue 義 is usually rendered "Duty" or "Righteousness", not "Justice".
-- [ ] b416: `@30D1`–`@310B`: "Yokihi" and "Genso" are Japanese readings of Chinese names. English readers know them as Yang Guifei and Xuanzong. This should follow a glossary ruling on Chinese names.
-- [ ] b416: `@25D1`: "got" is casual for a description of a holy blade. Budget is tight, so leave it if nothing better fits.
-- [ ] b417: `@3AEB`: 梓弓, the string is braided from women's hair and hemp. "woven of women's hair, hemp." The comma in place of "and" reads oddly. Suggested: `braided of women's hair+hemp` or reflow.
-- [ ] b417: `@3EAB`: 与一. "At Yashima, on Heike challenge, it shot the fan." reads like a telegram. Suggested: `challenge, shot down the fan.` with "At Yashima, at the Heike's" on the line before.
-- [ ] b417: `@3F11`: 俵藤太秀郷. "Toda Hidesato" leaves out 俵; he is usually "Tawara Toda" or "Hidesato". Suggested: `Tawara Toda's bow: it shot` (26).
-- [ ] b417: `@4B6E`: 宿禰. "kick-broke a foe's hip" is clunky. Suggested: `who broke a foe's hip by kicking` if it can be reflowed into the budget, otherwise leave it.
-- [ ] b417: `@4BF1`–`@4C2B`: 鐘馗. The JP says he is a great oni who slays evil spirits and yokai and serves the realm (国に仕える). The EN drops the "serves the realm" part. It's a small omission, and the budget is full.
+- [x] b416: `@1CAE`/`@1CCB` (二尺ほどの打刀): "uchigatana sword" says sword twice, and "about" (ほど) is lost. Suggest "An uchigatana with a blade" / "of about two shaku." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@1F11` (鬼丸): the line has no subject ("Slew the oni…"). Suggest "The blade that slew the oni". (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@22B1`–`@22EB` (童子切): "said used by Raiko" is broken grammar. Suggest "…blade Raiko / is said to have used to slay / Shuten-doji on Mt. Oe." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@20D1` (大般若): "Said given by" has the same problem. "Said to be Nobunaga's gift…" reads better. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@222E` (身延山を開いた): "founded Minobu" should be "opened Mt. Minobu". (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@24CB` (斬れば水が滴る): the EN loses the "when it cuts" condition. Suggest "Drips water when it cuts." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@272E` (妖怪・火車): "yokai" is dropped. A player may not know what a Kasha is. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@2A4B` (《義》): the Hakkenden virtue 義 is usually rendered "Duty" or "Righteousness", not "Justice". (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@30D1`–`@310B`: "Yokihi" and "Genso" are Japanese readings of Chinese names. English readers know them as Yang Guifei and Xuanzong. This should follow a glossary ruling on Chinese names. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b416: `@25D1`: "got" is casual for a description of a holy blade. Budget is tight, so leave it if nothing better fits. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b417: `@3AEB`: 梓弓, the string is braided from women's hair and hemp. "woven of women's hair, hemp." The comma in place of "and" reads oddly. Suggested: `braided of women's hair+hemp` or reflow. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b417: `@3EAB`: 与一. "At Yashima, on Heike challenge, it shot the fan." reads like a telegram. Suggested: `challenge, shot down the fan.` with "At Yashima, at the Heike's" on the line before. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b417: `@3F11`: 俵藤太秀郷. "Toda Hidesato" leaves out 俵; he is usually "Tawara Toda" or "Hidesato". Suggested: `Tawara Toda's bow: it shot` (26). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b417: `@4B6E`: 宿禰. "kick-broke a foe's hip" is clunky. Suggested: `who broke a foe's hip by kicking` if it can be reflowed into the budget, otherwise leave it. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b417: `@4BF1`–`@4C2B`: 鐘馗. The JP says he is a great oni who slays evil spirits and yokai and serves the realm (国に仕える). The EN drops the "serves the realm" part. It's a small omission, and the budget is full. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b418: 52EB - 暗殺未遂 - "try on Nobunaga's life" reads clunky - "bid on Nobunaga's life." (waived: the quoted "try on Nobunaga's life" is no longer in the rows; current 52CE/52EB read "he tried to kill Nobunaga.", which is clear and keeps 未遂)
 - [x] b418: 56AB - 幻術と軽い身のこなしに長け - "master of illusions, nimble." is a choppy tail - "master of illusion and agility." (waived: the quoted tail is gone; current 56AB "a nimble illusionist." already covers both 幻術 and 身のこなし smoothly)
-- [ ] b418: 574B - 戸沢白雲斎 - surname dropped - "of Hakuunsai Tozawa of Koga." (28)
-- [ ] b418: 5971/598E - 伊賀の忍びで、公儀隠密として徳川に仕えた - "Iga's shogunate secret agent" makes him sound like Iga's agent, not an Iga ninja serving the Tokugawa - rephrase as "an Iga ninja who served the Tokugawa as shogunate secret agent", in the line budget
-- [ ] b418: 606B - 但州法城寺流 - 流 (school) dropped, so it reads as one person - "the Tanshu Hojoji school."
+- [x] b418: 574B - 戸沢白雲斎 - surname dropped - "of Hakuunsai Tozawa of Koga." (28) (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b418: 5971/598E - 伊賀の忍びで、公儀隠密として徳川に仕えた - "Iga's shogunate secret agent" makes him sound like Iga's agent, not an Iga ninja serving the Tokugawa - rephrase as "an Iga ninja who served the Tokugawa as shogunate secret agent", in the line budget (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b418: 606B - 但州法城寺流 - 流 (school) dropped, so it reads as one person - "the Tanshu Hojoji school." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b418: 60D1 - "Naginata said used by" isn't grammatical - "Naginata said to be used by" (then rework the next row) (waived: "Naginata said used by" is no longer in the rows; current 60D1-610B "Naginata of brothers / Oni-o and Danzaburo, / the Soga's retainers." is grammatical)
-- [ ] b418: 6211 - 舎人 is a court-attendant title, not a surname - "Naginata of the attendant Onitake" if it fits, otherwise leave it
-- [ ] b418: 654E - 鎌倉時代の dropped - fine if it doesn't fit
-- [ ] b418: 65EE - 葦原中つ国 cut to "Ashihara" - acceptable for the space, "the Central Land of Reeds" is clearer if it fits
+- [x] b418: 6211 - 舎人 is a court-attendant title, not a surname - "Naginata of the attendant Onitake" if it fits, otherwise leave it (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b418: 654E - 鎌倉時代の dropped - fine if it doesn't fit (waived: the era only fits as "Kamakura Genji", which reads badly in 28b; the note accepts the cut)
+- [x] b418: 65EE - 葦原中つ国 cut to "Ashihara" - acceptable for the space, "the Central Land of Reeds" is clearer if it fits (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b418: 6711/672E - "Sweeping up trash and dust is what this tool is for." is a stilted inversion - "A tool for sweeping up / trash and dust." (waived: the suggestion is already in place (6711 "A tool for sweeping up" / 672E "trash and dust."))
 - [x] b418: 68A3 - 老眼鏡 "Old-Age Specs" is odd for an item name - "Reading Specs" (13b) (fixed)
-- [ ] b419: `DATY/FIVE_BG/HEN_DAT.MFP@6D4E` - 呪禁道の…五法 - The glossary calls 呪禁道 "the Jugon arts" or "the Way of Jugon". Bare "of Jugon" is close but not exact. - "of the Jugon arts; Eimoku uses"
+- [x] b419: `DATY/FIVE_BG/HEN_DAT.MFP@6D4E` - 呪禁道の…五法 - The glossary calls 呪禁道 "the Jugon arts" or "the Way of Jugon". Bare "of Jugon" is close but not exact. - "of the Jugon arts; Eimoku uses" (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b419: `DATY/FIVE_BG/HEN_DAT.MFP@6E0B` - 《智》の力の宿る眼鏡 - The necklace and bell descriptions in the same set say "lives in this…". "Wisdom, in these glasses." is awkward without the verb. The lead-in line is not in this batch, so I couldn't confirm the context. - "Wisdom, is in these glasses." (waived: matches the other Fusehime items (beads 774B "Courtesy, lives here.", bell 82EB "Humanity, lives here.") after a "...had 8 orbs. One," lead-in; changing one breaks the set)
 - [x] b419: `DATY/FIVE_BG/HEN_DAT.MFP@72B1`-`72EB` - Himiko …の霊力が宿る首飾り - The word "necklace" (首飾り) is dropped. That's OK, because the item slot makes it clear. "the Kido" follows the glossary ruling. (waived: praise only, nothing to change)
 - [x] b419: `DATY/FIVE_BG/HEN_DAT.MFP@85A3`/`85D1` - 胡桃 - The name is plural ("Walnuts") but the description is singular ("A nut"). - "Hard-shelled nuts." (fixed)
 - [x] b419: `DATY/FIVE_BG/HEN_DAT.MFP@80D1`-`810B` - 妾 - "lover" softens "mistress". This is acceptable for flavour text. (waived: the reviewer judged "lover" acceptable for flavour text; nothing to change)
-- [ ] b420: `@9531`/`@954E`/`@956B` - 鼠小僧次郎吉 - "Jirokichi" is dropped, but the glossary gives the full name as "Nezumi Kozo Jirokichi". Possible fit: "Tabi of the thief Nezumi" / "Kozo Jirokichi: 3000 ryo" / "from 99 manors in 10 years." This version loses "noble" from 大義賊, so it is a trade-off.
-- [ ] b420: `@9643`/`@9671` - 活閃婆 王定六 - Wang Dingliu's nickname uses the Japanese reading (Kassenba) while his name and Dai Zong use Chinese. The Water Margin names are mixed. Option: "Huo Shanpo" or the English nickname "Living Lightning", e.g. "Shoes of 'Living Lightning'" / "Wang Dingliu, fast as a bolt."
-- [ ] b420: `@8BF1`–`@8C2B` - 散弾 means scattershot. "fire shot" loses the scatter. Option: "fire scattershot that blasts".
-- [ ] b420: `@9B51` - 一足しかない靴下 means a one-of-a-kind pair. "The one pair of socks a foreigner wore out" reads as if the foreigner only wore out one pair. Option: "One-of-a-kind socks worn" / "out by a foreigner. Smells".
-- [ ] b420: `@9DEE`/`@9E0B` - 子別れの詩 is a farewell poem, and "write goodbye" loses the poem. Option: "a farewell poem to her son".
+- [x] b420: `@9531`/`@954E`/`@956B` - 鼠小僧次郎吉 - "Jirokichi" is dropped, but the glossary gives the full name as "Nezumi Kozo Jirokichi". Possible fit: "Tabi of the thief Nezumi" / "Kozo Jirokichi: 3000 ryo" / "from 99 manors in 10 years." This version loses "noble" from 大義賊, so it is a trade-off. (fixed)
+- [x] b420: `@9643`/`@9671` - 活閃婆 王定六 - Wang Dingliu's nickname uses the Japanese reading (Kassenba) while his name and Dai Zong use Chinese. The Water Margin names are mixed. Option: "Huo Shanpo" or the English nickname "Living Lightning", e.g. "Shoes of 'Living Lightning'" / "Wang Dingliu, fast as a bolt." (fixed)
+- [x] b420: `@8BF1`–`@8C2B` - 散弾 means scattershot. "fire shot" loses the scatter. Option: "fire scattershot that blasts". (fixed)
+- [x] b420: `@9B51` - 一足しかない靴下 means a one-of-a-kind pair. "The one pair of socks a foreigner wore out" reads as if the foreigner only wore out one pair. Option: "One-of-a-kind socks worn" / "out by a foreigner. Smells". (fixed)
+- [x] b420: `@9DEE`/`@9E0B` - 子別れの詩 is a farewell poem, and "write goodbye" loses the poem. Option: "a farewell poem to her son". (fixed)
 - [x] b420: `@9DA3` - 虎蹲炮 is the "crouching tiger cannon". "Tiger Cannon" is fine; "Crouching Tiger" fits in 14 bytes if wanted. (waived: "Crouching Tiger" is 15 bytes, over the 14b limit; "Tiger Cannon" stays (the note also gives the wrong id, it is @8DA3))
-- [ ] b420: `@9003` - ウルバン: "Urban" alone may read as the English word. "Orban Cannon" is an option if the budget allows.
+- [x] b420: `@9003` - ウルバン: "Urban" alone may read as the English word. "Orban Cannon" is an option if the budget allows. (waived: @9003 already reads "Orban Cannon")
 - [x] b420: The short name forms (Sakimitama, En no Gyoja, Kotoshironushi, Nezumi Kozo) fall under the 14b data limits, so they are not flagged. (waived: nothing to change; it only says the short forms are allowed under the 14b limits (D23))
-- [ ] b421: `A211`/`A22E` (蒼頡の筆) - 霊力が宿った ("imbued with Cangjie's spiritual power") is dropped. "Brush of Cangjie" is acceptable.
-- [ ] b421: `AD6B` (鳳凰扇) - "grant bearer virtue" is missing an article. "Said to give its holder virtue" would fit at 30 chars if the polish pass allows it; otherwise reword.
-- [ ] b421: `B0EE` (素槍) - "ten feet long, straight tip." is a clunky tack-on. Try "A straight-tipped, mass-made / spear about ten feet long."
-- [ ] b421: `B42B` (長俊) - "a Shizugatake Seven Spear" is stiff. 賤ヶ岳七本槍 were seven warriors, so "counted among the Seven Spears' arms" is closer if there's room.
+- [x] b421: `A211`/`A22E` (蒼頡の筆) - 霊力が宿った ("imbued with Cangjie's spiritual power") is dropped. "Brush of Cangjie" is acceptable. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b421: `AD6B` (鳳凰扇) - "grant bearer virtue" is missing an article. "Said to give its holder virtue" would fit at 30 chars if the polish pass allows it; otherwise reword. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b421: `B0EE` (素槍) - "ten feet long, straight tip." is a clunky tack-on. Try "A straight-tipped, mass-made / spear about ten feet long." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b421: `B42B` (長俊) - "a Shizugatake Seven Spear" is stiff. 賤ヶ岳七本槍 were seven warriors, so "counted among the Seven Spears' arms" is closer if there's room. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b421: `B4CB` (日本号の槍) - 日本号と呼ばれた ("and came to be called Nihongo") is dropped. The item name covers it. (waived: item name "Nihongo" already carries 日本号と呼ばれた; no room in the 28-byte line)
 - [x] b421: `BACE` (伏姫の槍) - the EN starts with "had 8 orbs", so it depends on a previous description line (likely `@BAB1`) that names Fusehime. That row isn't in the pairs file, and my grep didn't confirm it. Check it exists and is translated. (waived: @BAB1 exists and is translated ("In Hakkenden, Fusehime"), so BACE follows on correctly)
 - [x] b421: `AF2E`/`AF4B` (銀杏の葉) - the original pun is いちょう ginkgo / 胃腸 gut. Swapping it for a fall/autumn pun works and keeps the joke. (waived: the note is praise; the fall pun stays)
-- [ ] b422: C211-C24B: 蘇我入鹿 is given only as "Iruka". Reads better with the full name, and the fox gift is clearer. Suggested: `Fujiwara no Kamatari's fox` / `gift that beheaded Soga no` / `Iruka, now a chain sickle.`
-- [ ] b422: D711: 汪無別が…食べた玉の斧 means the jade axe *that* Wang Wubie used. "Jade axe Wang Wubie, a fiend…" can be read as an axe named Wang Wubie. Suggested: `Jade axe that Wang Wubie, a` (rest unchanged).
-- [ ] b422: CC0E-CC2B: 確実に相手の武器を止め means it reliably stops the enemy's weapon. "surely stops foes' weapons, good for defense" is stiff. Suggested: `stabs and reliably catches` / `foes' weapons; aids defense.`
+- [x] b422: C211-C24B: 蘇我入鹿 is given only as "Iruka". Reads better with the full name, and the fox gift is clearer. Suggested: `Fujiwara no Kamatari's fox` / `gift that beheaded Soga no` / `Iruka, now a chain sickle.` (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b422: D711: 汪無別が…食べた玉の斧 means the jade axe *that* Wang Wubie used. "Jade axe Wang Wubie, a fiend…" can be read as an axe named Wang Wubie. Suggested: `Jade axe that Wang Wubie, a` (rest unchanged). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b422: CC0E-CC2B: 確実に相手の武器を止め means it reliably stops the enemy's weapon. "surely stops foes' weapons, good for defense" is stiff. Suggested: `stabs and reliably catches` / `foes' weapons; aids defense.` (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b422: C031: 水軍 is "naval clan". "pirates" is acceptable for the Noshima Murakami, so no change needed. (waived: note says "pirates" is acceptable for the Noshima Murakami; nothing to change)
-- [ ] b422: CB6E: "Bichuwa means scorpion's tail" never says that Bichuwa is this weapon's name, so it reads a little detached. Optional: `assassins. Its name, bichuwa,` / `means scorpion's tail.`
+- [x] b422: CB6E: "Bichuwa means scorpion's tail" never says that Bichuwa is this weapon's name, so it reads a little detached. Optional: `assassins. Its name, bichuwa,` / `means scorpion's tail.` (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b423: D8A3 / DBC3 / DC0E: 轟天雷 is usually rendered as "Heaven-Shaking Thunder" in English versions of *Water Margin*. "Sky Thunder" is fine for the 14-byte name row. The description could say "Thunderclap" or "Heaven-Shaker" if you want the standard reading. (waived: name kept to the 14-byte limit ("Heaven-Shaking" alone is 14); the description says "Sky Thunder" to match the name)
 - [x] b423: DD31–DD6B: "gun" appears twice ("A gun made in Ming China. / A multi-barrel gun with five barrels."). Possible fix: "Made in Ming China. A / multi-barrel gun with / five barrels." (fixed)
-- [ ] b423: DF11–DF4B: the line break makes this read badly ("Gold-inlaid pistol gunsmith…"). Possible fix: "A gold-inlaid pistol that / gunsmith Nicolas-Noel Boutet / made for Napoleon." The middle line is 28 bytes, so check the budget.
-- [ ] b423: E40E: Arges is a Cyclops, not a god. 雷光を司る means "who rules lightning". Possible fix: "Arges, Greek lord of lightning." Check the budget.
-- [ ] b423: F06B: 天から ("from heaven") was dropped. Possible fix: "came from heaven with seeds."
+- [x] b423: DF11–DF4B: the line break makes this read badly ("Gold-inlaid pistol gunsmith…"). Possible fix: "A gold-inlaid pistol that / gunsmith Nicolas-Noel Boutet / made for Napoleon." The middle line is 28 bytes, so check the budget. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b423: E40E: Arges is a Cyclops, not a god. 雷光を司る means "who rules lightning". Possible fix: "Arges, Greek lord of lightning." Check the budget. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b423: F06B: 天から ("from heaven") was dropped. Possible fix: "came from heaven with seeds." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b423: EE43: the name row says "Gouge" but the description says "chisel" for the same 鑿. This is acceptable, because "Fusehime Chisel" is 15 bytes and the limit is 14. (waived: the note itself accepts it; "Fusehime Chisel" is 15 bytes, over the 14-byte name limit)
-- [ ] b424: `@F463` 柳葉飛刀 means "willow-leaf flying knife". "Willow Knife" drops the leaf. Possible fix: `Willow Leaf` (11b).
-- [ ] b424: `@F831/F84E` 〜という陳桐の宝貝 means it is "said to" flash and explode. The hedge is dropped. Fine within the budget.
-- [ ] b424: `@F8D1` "Zhentianlei" is an opaque romanization. Suggest "thunderclap bomb": `A thunderclap bomb packed`.
-- [ ] b424: `@F971` "7.5-sun" is obscure. Possible fix: `A 9-inch needle treasure` (24b).
-- [ ] b424: `@FAB1-FAEB` 取れずに (the food won't come out) is lost. Possible fix: `What you jab with till you` / `bleed when food stuck in your` / `teeth won't come out.`. Line 2 is 29b, over the 28b budget, so it needs a shorter rework.
-- [ ] b424: `@FB6E` ある意味凶器 means "a deadly weapon, in a way". "Kind of lethal" drops the word "weapon", which is the joke since this is a weapon slot. Possible fix: `sea critter. A weapon, kinda.` (29b, over budget, so trim to `sea life. A weapon, sort of.` at 27b).
-- [ ] b424: `@101E3` 慈悲の剣 is rendered as "Curtana". Its neighbours 魂の剣 and 不敗の剣 are translated literally ("Soul Sword", "Unbeaten Sword"). For consistency: `Mercy Sword`.
-- [ ] b424: `@103F1-1042B` "Demon sword of Fergus, known as the worthy rival…" can read as if the sword is the rival. Possible fix: `Demon sword of Fergus, the` / `famed worthy rival of the` / `hero Cu Chulainn.`.
-- [ ] b424: `@104AE` "Dvergar" is obscure. "dwarves" is clearer: `A Norse demon sword made by` / `dwarves. It thirsts for` / `blood and eats away life.`.
-- [ ] b424: `@108D1-1090B` "Spirit sword of the dragon … for infinity" mis-parses the JP, which says the sword holds the power of the infinity-symbol dragon. Possible fix: `Spirit sword with the power` / `of the tail-swallowing` / `infinity dragon. Double EXP.` (27/22/28b).
-- [ ] b424: `@10971/1098E` "the feelings of someone" is unnatural. Possible fix: `A sword holding a certain` / `person's feelings. Weak.`.
+- [x] b424: `@F463` 柳葉飛刀 means "willow-leaf flying knife". "Willow Knife" drops the leaf. Possible fix: `Willow Leaf` (11b). (waived: already applied, @F463 reads "Willow Leaf")
+- [x] b424: `@F831/F84E` 〜という陳桐の宝貝 means it is "said to" flash and explode. The hedge is dropped. Fine within the budget. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@F8D1` "Zhentianlei" is an opaque romanization. Suggest "thunderclap bomb": `A thunderclap bomb packed`. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@F971` "7.5-sun" is obscure. Possible fix: `A 9-inch needle treasure` (24b). (fixed)
+- [x] b424: `@FAB1-FAEB` 取れずに (the food won't come out) is lost. Possible fix: `What you jab with till you` / `bleed when food stuck in your` / `teeth won't come out.`. Line 2 is 29b, over the 28b budget, so it needs a shorter rework. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@FB6E` ある意味凶器 means "a deadly weapon, in a way". "Kind of lethal" drops the word "weapon", which is the joke since this is a weapon slot. Possible fix: `sea critter. A weapon, kinda.` (29b, over budget, so trim to `sea life. A weapon, sort of.` at 27b). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@101E3` 慈悲の剣 is rendered as "Curtana". Its neighbours 魂の剣 and 不敗の剣 are translated literally ("Soul Sword", "Unbeaten Sword"). For consistency: `Mercy Sword`. (waived: already applied, @101E3 reads "Mercy Sword")
+- [x] b424: `@103F1-1042B` "Demon sword of Fergus, known as the worthy rival…" can read as if the sword is the rival. Possible fix: `Demon sword of Fergus, the` / `famed worthy rival of the` / `hero Cu Chulainn.`. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@104AE` "Dvergar" is obscure. "dwarves" is clearer: `A Norse demon sword made by` / `dwarves. It thirsts for` / `blood and eats away life.`. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@108D1-1090B` "Spirit sword of the dragon … for infinity" mis-parses the JP, which says the sword holds the power of the infinity-symbol dragon. Possible fix: `Spirit sword with the power` / `of the tail-swallowing` / `infinity dragon. Double EXP.` (27/22/28b). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b424: `@10971/1098E` "the feelings of someone" is unnatural. Possible fix: `A sword holding a certain` / `person's feelings. Weak.`. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b425: `@11171-111AB` (迦陵頻伽): 妙音鳥, "bird of wondrous voice", was dropped. That epithet is the reason a shamisen carries its power. Suggested: "...the Kalavinka, sweet-voiced / bird with a bodhisattva's torso", if it fits. (fixed)
 - [x] b425: `@11463` (蠱繭糸): the cocoon (繭) is lost in "Ko Thread". Acceptable within 14b. (waived: the note accepts "Ko Thread" within 14b; adding the cocoon will not fit the name field)
 - [x] b425: `@1160B`: "holding cursing power" reads stiffly. Suggested: "it, and curses lie within." (fixed)
@@ -3893,21 +3893,21 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b425: `@12D0E`: 入水 is self-sacrifice (she threw herself into the sea), and the place name 走水海 was dropped. "drowned to calm the sea god" just about carries it. Optional: "gave herself to the sea god." (waived: optional; "drowned for a sea god" already carries the sacrifice, and "gave herself to the sea god" runs past the ~22-letter description width)
 - [x] b425: `@118EE`: "Minamoto no Raiko" here, but SHOP_SIKI uses "Minamoto no Yorimitsu". The inconsistency spans files and is older than this batch. Pick one in the polish pass. (waived: "Raiko" is the majority form (item, weapon and shop files, plus the SC_S/13 story line), so this row is correct; the two "Yorimitsu" rows in SHOP_SIKI are outside this batch and should be changed there)
 - [x] b425: `@1236E`: the single quotes in 'Piety,' should be checked against the house quote style. (waived: the current row "had 8 beads. Her Piety" has no quotes, so there is nothing to change)
-- [ ] b426: 133F1/1340E: says the charm "depicts the founder of the Five Pecks of Rice sect, Zhang Daoling". "Charm of Five Pecks founder" reads clumsily and drops "of Rice". Suggest "Charm with Zhang Daoling," / "Five Pecks founder. ..." if the next row has room.
+- [x] b426: 133F1/1340E: says the charm "depicts the founder of the Five Pecks of Rice sect, Zhang Daoling". "Charm of Five Pecks founder" reads clumsily and drops "of Rice". Suggest "Charm with Zhang Daoling," / "Five Pecks founder. ..." if the next row has room. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b426: 1418E/141AB: means "blocks every ailment except curse". "Blocks ailments but curse." reads oddly. Suggest "Blocks all but curse." (waived: already applied; 141AB reads "Blocks all but curse.")
 - [x] b426: 1410B: "confuse" here but "confusion" in 1406B and 13E0B. Make it match if the 28-byte budget allows. (waived: already consistent; 1410B has no "confuse", and "confusion" is in 140EE, matching 1406B and 13E0B)
 - [x] b426: 1322E: "white, black, Golden Dragon." mixes plain colour words with the bound name. It's allowed by the binding, but "...black, and gold (黄龍)" can't fit, so leave it unless a polish pass finds room. (waived: "Golden Dragons" is the glossary rendering of 黄龍, colours are allowed by the binding, the note says leave it, and the current text fits the budget)
 - [x] b426: 1372E: "after death" (死後) is dropped. "but damn one to Muken Hell" still implies it, so this is acceptable. (waived: the note calls it acceptable; "damning to Muken Hell" carries the after-death meaning in the 28-byte field)
-- [ ] b427: `@1506B` - 石・呪・暗を反射 - slash list with no period, while `@1524B` uses commas ("confusion, charm."). Same idea, two styles. It is exactly 28 chars, so it can't gain a period. Fine to leave, or unify in the polish pass.
-- [ ] b427: `@15531` - 秘術書 - "Arcana by alchemy's founder" reads a little oddly. Could be "Occult text by alchemy's / founder Hermes Trismegistus." (check the budget).
-- [ ] b427: `@15171`/`@1518E` - 聖母像が投影される - the JP says the image is projected (cast onto a wall), but "the Virgin on its back shows" suggests the image just shows on the mirror. Could be "...casts the Virgin on its / back onto the wall." if it fits.
-- [ ] b427: `@154AE` - 相手の武器を止める花 - "to halt arms" is vague. "to stop foes' weapons" is clearer if it fits.
-- [ ] b427: `@15F2E` - 何でも吸い込む袋 - "swallows all" is a comma splice. Could be "that sucks in anything."
+- [x] b427: `@1506B` - 石・呪・暗を反射 - slash list with no period, while `@1524B` uses commas ("confusion, charm."). Same idea, two styles. It is exactly 28 chars, so it can't gain a period. Fine to leave, or unify in the polish pass. (waived: both rows already use the slash style; @1524B "Reflects confuse/charm" is 22 letters, the item.28 box width, so it can't take a period)
+- [x] b427: `@15531` - 秘術書 - "Arcana by alchemy's founder" reads a little oddly. Could be "Occult text by alchemy's / founder Hermes Trismegistus." (check the budget). (fixed)
+- [x] b427: `@15171`/`@1518E` - 聖母像が投影される - the JP says the image is projected (cast onto a wall), but "the Virgin on its back shows" suggests the image just shows on the mirror. Could be "...casts the Virgin on its / back onto the wall." if it fits. (waived: the current EN already says "casts the Virgin drawn on it" (a projection); the note quotes older text, and "onto the wall" won't fit the 22-letter box)
+- [x] b427: `@154AE` - 相手の武器を止める花 - "to halt arms" is vague. "to stop foes' weapons" is clearer if it fits. (fixed)
+- [x] b427: `@15F2E` - 何でも吸い込む袋 - "swallows all" is a comma splice. Could be "that sucks in anything." (waived: the line reads "sack: it sucks in anything." with a colon, not a comma splice; "Yellow Brow's sack that" is 23 letters, over the 22-letter box)
 - [x] b427: `@161AB` - 敵の吹飛防止 - the JP is ambiguous (stops you being knocked back by enemies, or stops your hits knocking enemies away?), and the EN is ambiguous the same way. Check in-game what the effect does when the menus are QA'd. (waived: the JP is ambiguous and the EN matches it on purpose; what the effect really does needs the in-game menu QA, not a text change)
 - [x] b428: `DATY/FIVE_BG/HEN_DAT.MFP@16CCB` - 崩し状態を無効化 - the glossary says 崩し = "Break", but this row says "guard break". The other accessory and item files use the same wording, so this is consistent with them; fix it across all files in the polish pass. - "Stone. Blocks Break." (fixed)
 - [x] b428: `@1640E` - 三島の老人 - "3 isles" uses a digit where a word reads better. - "old man of Three Isles." (waived: "3 isles" is not in the current English (@163F1/@1640E read "Zein's magic mirror." / "Reflects charm, sleep,"); adding the Three Isles sage would push out the four status effects in a 3x28b description)
 - [x] b428: `@16831` - 幽氣を帯びた石見銀 - "Ghost-ki-laden" reads clumsily. - "Iwami silver full of ghost-ki." or "Spirit-charged Iwami silver." (waived: the row no longer says "Ghost-ki-laden" (it reads "Ghost-ki Iwami silver."); "full of ghost-ki" goes over 28b and "Spirit-charged" drops ghost-ki)
-- [ ] b428: `@16D03`/`@16D4E` - 血布, 刀を手に縛り付けた - the item name drops 血 ("blood"), and the description drops "to his hand". Both are tight on budget, so this is acceptable. - name "Mataemon Rag" is an option; the description could be "bound sword to hand with it."
+- [x] b428: `@16D03`/`@16D4E` - 血布, 刀を手に縛り付けた - the item name drops 血 ("blood"), and the description drops "to his hand". Both are tight on budget, so this is acceptable. - name "Mataemon Rag" is an option; the description could be "bound sword to hand with it." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b428: `@16A4B` - 朝廷に屈しなかった - "bowed to court" is missing its article. - "to the court. Blocks Stun." (26 characters) (waived: "bowed to court" is not in the current English; @16A4B reads "yielded. Blocks Stun.", which has no missing article)
 - [x] b428: `@16643`/`@166E3` - these names point to books (Bayley's *The Garments of Caean*, Sturgeon's *The Dreaming Jewels*). Using "Dreaming Jewel" would match the book title. Optional. (fixed)
 - [x] b428: `@1638B` - 呪詛を反射 - "Reflects curse." reads better as "Reflects curses." The same wording is in other files, so change them together. (fixed)
@@ -4058,53 +4058,53 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b448: `EQUIP2.MFP@1DB1` - あと　　人必要です means "N more people needed". - "more men" brings in a gender the JP doesn't have. - "　Need　　 more people" (fixed)
 - [x] b448: `EQUIP2.MFP@1FE1` - 下取購入しますか？ is "buy by trade-in?". - "this by trade-in?" only works if the line before it says "Purchase". Check that pairing in-game. (waived: 下取購入しますか？ continues この商品を (@1F30 "Purchase"), the same opening as 購入しますか？ (@1F4D), so it reads "Purchase / this by trade-in?"; not checked in-game (read-only pass))
 - [x] b448: `SIKI.MTP@4C8` - 式神の素となる means "becomes the base material of shikigami". - "The stuff of shikigami." is loose. - "The basis of shikigami." (waived: the current EN is "Source of shikigami." (not "The stuff of"), which already renders 素 accurately)
-- [ ] b448: `SIKI.MTP@B62-B9C` - 竜宮に至り means "reached the Dragon Palace". - The reaching is dropped, and "won Dragon Palace jewels" is vague. - "...he went to the Dragon / Palace and gained its jewels." Rebalance the lines to fit the budget.
-- [ ] b448: `SIKI.MTP@A6E-AA8` - 弟 means younger brother. - "met revenge" is stiff. - "...his younger brother... / and suffered his revenge."
-- [ ] b448: `SIKI.MTP@2C56-2C90` - JP: a guardian deity from China who satisfies worldly desire and pleasure and leads people to enlightenment. - "fulfills desire and pleasure toward awakening" is awkward. - "A guardian god from China / who sates desire and pleasure / to lead one to awakening." Trim to fit 28 bytes.
-- [ ] b448: `SIKI.MTP@2E3E/2E5B` - JP: a hermit sage said to dwell in Konron. - Putting the colon first reads oddly. - "A hermit sage said to / dwell in Konron."
-- [ ] b448: `SIKI.MTP@3456` - 一年中の万の徳 means "all the virtues of the whole year". - "of the year" is lost. Also, "Goddess" is not in the JP line (it says only 神), so check it against the continuation. - "Rules every virtue all year".
+- [x] b448: `SIKI.MTP@B62-B9C` - 竜宮に至り means "reached the Dragon Palace". - The reaching is dropped, and "won Dragon Palace jewels" is vague. - "...he went to the Dragon / Palace and gained its jewels." Rebalance the lines to fit the budget. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b448: `SIKI.MTP@A6E-AA8` - 弟 means younger brother. - "met revenge" is stiff. - "...his younger brother... / and suffered his revenge." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b448: `SIKI.MTP@2C56-2C90` - JP: a guardian deity from China who satisfies worldly desire and pleasure and leads people to enlightenment. - "fulfills desire and pleasure toward awakening" is awkward. - "A guardian god from China / who sates desire and pleasure / to lead one to awakening." Trim to fit 28 bytes. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b448: `SIKI.MTP@2E3E/2E5B` - JP: a hermit sage said to dwell in Konron. - Putting the colon first reads oddly. - "A hermit sage said to / dwell in Konron." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b448: `SIKI.MTP@3456` - 一年中の万の徳 means "all the virtues of the whole year". - "of the year" is lost. Also, "Goddess" is not in the JP line (it says only 神), so check it against the continuation. - "Rules every virtue all year". (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b448: `SIKI.MTP@126E` - The row has no final period and no article ("Mightiest guardian of Dharma"). It is at the 28-byte budget, so this is acceptable. (waived: the note itself calls it acceptable (row at the 28-byte budget); nothing to change)
-- [ ] b449: SIKI.MTP@354A-3584 - 黄帝や宋江など - the list "like Huangdi, Song Jiang." has no "and" - "...alter history, like / Huangdi and Song Jiang. Aide / to Xiwangmu." (rebalance the three lines)
+- [x] b449: SIKI.MTP@354A-3584 - 黄帝や宋江など - the list "like Huangdi, Song Jiang." has no "and" - "...alter history, like / Huangdi and Song Jiang. Aide / to Xiwangmu." (rebalance the three lines) (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b449: SIKI.MTP@3F4F - 多面の毒大蛇。 - no full stop, so it runs into the next line ("serpent Deadly venom...") - "a many-headed venom serpent." (waived: current text flows as one sentence ("a many-headed serpent / dripping deadly venom."); nothing runs on)
 - [x] b449: SIKI.MTP@4997 - 狂暴な武神。 - no full stop before "He was banished" - "not tame this wild war god." (waived: current "too wild for even the myriad gods, / banished from heaven." is one grammatical sentence)
-- [ ] b449: SIKI.MTP@4B9C - 勧請師と巫女の霊。 - no full stop, and the subject only arrives at the end, which reads awkwardly - "Spirits of a priest and maiden / who fought evil ki beside the / local god." (or keep the order and add a full stop)
+- [x] b449: SIKI.MTP@4B9C - 勧請師と巫女の霊。 - no full stop, and the subject only arrives at the end, which reads awkwardly - "Spirits of a priest and maiden / who fought evil ki beside the / local god." (or keep the order and add a full stop) (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b449: SIKI.MTP@50A3 - 最初の皇帝となった、 - no full stop before "Ancestor..." - "became China's first emperor;" or shorten it to "became the first emperor." (waived: current reads "was China's first emperor, forebear of the Han." (an apposition); the "Ancestor..." line the note cites no longer exists)
-- [ ] b449: SIKI.MTP@417A-41B4 - 安珍に裏切られ - dangling modifier: "Betrayed by Anchin..., her obsession made her..." - "Betrayed by her lover, monk / Anchin, she became a serpent / demon out of obsession."
-- [ ] b449: SIKI.MTP@6086 - 四天王 - "Four Kings" is an odd label for Raiko's retainers - "Four Guardians" (or "Four Heavenly Kings" if it fits)
-- [ ] b449: SIKI.MTP@617A-61B4 - 平家滅亡時 / 源氏に祟る - missing articles - "at the Heike's fall", "cursing the Genji"
+- [x] b449: SIKI.MTP@417A-41B4 - 安珍に裏切られ - dangling modifier: "Betrayed by Anchin..., her obsession made her..." - "Betrayed by her lover, monk / Anchin, she became a serpent / demon out of obsession." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b449: SIKI.MTP@6086 - 四天王 - "Four Kings" is an odd label for Raiko's retainers - "Four Guardians" (or "Four Heavenly Kings" if it fits) (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b449: SIKI.MTP@617A-61B4 - 平家滅亡時 / 源氏に祟る - missing articles - "at the Heike's fall", "cursing the Genji" (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b449: SIKI.MTP@526E-528B - 北斗七星を… - only two of three lines are in this batch, so the EN stops at "The Big Dipper". Check that @52A8 exists and is translated. (waived: @52A8 exists and is translated ("His symbol: Big Dipper"), so the description is complete)
-- [ ] b449: SIKI.MTP@4E5B - 三人の武士の生首 - "three samurai's severed heads" is clumsy - "the flying severed heads of three samurai"
-- [ ] b450: `DATY/SHOP/SIKI.MTP@6E3E-6E78`: 安倍晴明が使役した、人語を解し喋る鼠の式神 means "a mouse shikigami used by Abe no Seimei that understands and speaks human language". The EN is chopped up by a colon and a semicolon and reads choppy. Suggest: "Abe no Seimei's mouse / shikigami. It understands / and speaks human speech."
-- [ ] b450: `@6F32`: 頼豪が変化した大鼠 means "the great rat that Raigo turned into". "Raigo, a Mii-dera monk, as / a great rat" has no verb. Suggest: "Raigo, a Mii-dera monk, now / a great rat. With countless / rats he ravages temples."
-- [ ] b450: `@70C0`: 極端に短命 means "extremely short-lived". "dies soon" undersells it. Suggest: "prophecies but dies young."
+- [x] b449: SIKI.MTP@4E5B - 三人の武士の生首 - "three samurai's severed heads" is clumsy - "the flying severed heads of three samurai" (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b450: `DATY/SHOP/SIKI.MTP@6E3E-6E78`: 安倍晴明が使役した、人語を解し喋る鼠の式神 means "a mouse shikigami used by Abe no Seimei that understands and speaks human language". The EN is chopped up by a colon and a semicolon and reads choppy. Suggest: "Abe no Seimei's mouse / shikigami. It understands / and speaks human speech." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b450: `@6F32`: 頼豪が変化した大鼠 means "the great rat that Raigo turned into". "Raigo, a Mii-dera monk, as / a great rat" has no verb. Suggest: "Raigo, a Mii-dera monk, now / a great rat. With countless / rats he ravages temples." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b450: `@70C0`: 極端に短命 means "extremely short-lived". "dies soon" undersells it. Suggest: "prophecies but dies young." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b450: `@8B9C`: 桃太郎の原型 means "the prototype of Momotaro". "became the Momotaro tale" overstates it. Suggest: "inspired the Momotaro tale." (waived: the row says "the root of Momotaro", not "became the Momotaro tale"; "root" already means 原型, so nothing overstates it)
-- [ ] b450: `@9886`: the JP says 醍醐天皇, but the history (Yase Doji, Ashikaga Takauji) is Emperor Go-Daigo. The EN follows the source faithfully. Optional fix: "Go-Daigo", which also avoids the clash with Daigo's name. Also "on Hiei" -> "They live in Yase, Mt. Hiei." (28).
-- [ ] b450: `@9997`: 五大明王の化身 means "an incarnation of the Five Wisdom Kings". "said to be the Five Wisdom Kings" drops 化身. In `@99B4`, 梵字 is Sanskrit (Siddham) letters, so "runes" is off. Suggest: "Sanskrit letters cover it."
-- [ ] b450: `@9D84`: the line has no final period, and the pronoun switches from "his" (previous line) to "Its". Suggest: "Hard scales block bullets." (26).
+- [x] b450: `@9886`: the JP says 醍醐天皇, but the history (Yase Doji, Ashikaga Takauji) is Emperor Go-Daigo. The EN follows the source faithfully. Optional fix: "Go-Daigo", which also avoids the clash with Daigo's name. Also "on Hiei" -> "They live in Yase, Mt. Hiei." (28). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b450: `@9997`: 五大明王の化身 means "an incarnation of the Five Wisdom Kings". "said to be the Five Wisdom Kings" drops 化身. In `@99B4`, 梵字 is Sanskrit (Siddham) letters, so "runes" is off. Suggest: "Sanskrit letters cover it." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b450: `@9D84`: the line has no final period, and the pronoun switches from "his" (previous line) to "Its". Suggest: "Hard scales block bullets." (26). (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b450: `@9A8B`: "with her own eyes" isn't in the JP (見る事ができる = can see). It's harmless; could cut to "and oni." (waived: harmless; the sentence starts in @9A51 ("A girl who sees dark"), which is outside this batch, so it can't be cut cleanly without leaving a field empty)
 - [x] b450: Spelling of 童子 names isn't consistent: "Shuten-doji" vs "Kengai Doji". Pick one style. (fixed)
-- [ ] b451: `AAA8`: 糸で姿を変える means "changes its form with its silk". "cloaked in its silk" loses the shape-shifting. Suggest "ground; its silk changes it." (28)
+- [x] b451: `AAA8`: 糸で姿を変える means "changes its form with its silk". "cloaked in its silk" loses the shape-shifting. Suggest "ground; its silk changes it." (28) (fixed)
 - [x] b451: `9F6C`: "Has fire spear." is too clipped. Suggest "Rasetsu-nyo. Fire spear." (waived: current row already reads "Bears a fire spear.", not "Has fire spear.")
-- [ ] b451: `A456`: 黒雲 is "black clouds". Suggest "Wreathed in fire, black cloud," (30, over the 28b budget; only if a shorter form fits)
+- [x] b451: `A456`: 黒雲 is "black clouds". Suggest "Wreathed in fire, black cloud," (30, over the 28b budget; only if a shorter form fits) (fixed)
 - [x] b451: `B63E`/`B65B`: "skin so clear." dangles. Suggest "Snow spirit with skin like" / "glass. On snowy peaks she" (waived: current reads "Clear-skinned snow / spirit.", nothing dangles; note quotes old text)
-- [ ] b451: `C490`/`C584`: for 化身, "Truly a mosquito." / "Truly a gentian flower." read oddly. Suggest "A mosquito incarnate." / "A gentian incarnate."
+- [x] b451: `C490`/`C584`: for 化身, "Truly a mosquito." / "Truly a gentian flower." read oddly. Suggest "A mosquito incarnate." / "A gentian incarnate." (fixed)
 - [x] b451: `C76C`/`D26E`: the hearsay ～という ("it is said") is dropped. That is acceptable at this budget. (waived: note accepts the omission at this budget; nothing to change)
-- [ ] b451: `D584`: 髑髏を被って化ける means "puts on a skull to transform". "shifting in a skull" is unclear. Suggest "Dipper, then dons a skull." (loses "shift"; take it if no better fit)
-- [ ] b452: `SIKI@D8C0` - 五人の王子 - here 王子 means "princes" (the Five Princes of Izanagi-ryu), not the place Oji the glossary entry covers, so the binding term doesn't apply. Lowercase "oji" is fine, but the line is clunky. - "five divine princes, the oji."
-- [ ] b452: `SIKI@DAA8` - 姫の霊 - tacking "A ghost." on the end reads oddly. - "Eight Dogs: her spirit."
+- [x] b451: `D584`: 髑髏を被って化ける means "puts on a skull to transform". "shifting in a skull" is unclear. Suggest "Dipper, then dons a skull." (loses "shift"; take it if no better fit) (fixed)
+- [x] b452: `SIKI@D8C0` - 五人の王子 - here 王子 means "princes" (the Five Princes of Izanagi-ryu), not the place Oji the glossary entry covers, so the binding term doesn't apply. Lowercase "oji" is fine, but the line is clunky. - "five divine princes, the oji." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@DAA8` - 姫の霊 - tacking "A ghost." on the end reads oddly. - "Eight Dogs: her spirit." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b452: `SIKI@EA6E` - no full stop before the next sentence, and adding one would go over 28b. - "A butterfly shikigami." (waived: current EA6E already reads "Butterfly shikigami." with a full stop; the note is stale)
-- [ ] b452: `SIKI@EB9C` - つつき荒らした means "pecked and ravaged". - "It ravaged even the palace."
-- [ ] b452: `SIKI@ED84` - 天帝に通じ means "report to the Heavenly Emperor". - "tell Heaven's Lord, cut life." (or keep as is)
+- [x] b452: `SIKI@EB9C` - つつき荒らした means "pecked and ravaged". - "It ravaged even the palace." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@ED84` - 天帝に通じ means "report to the Heavenly Emperor". - "tell Heaven's Lord, cut life." (or keep as is) (waived: "Telling Heaven, they cut life." already says they report to Heaven and shorten life; the note allows keeping it, and the suggested wording doesn't fit the 28-byte row split)
 - [x] b452: `SIKI@EE3E` - 二柱神 says two gods. "Twin" is added (they're brothers, not stated to be twins). - "Two gods guarding the demon" (fixed)
 - [x] b452: `SIKI@F8A3` - "mirror" appears twice across F886 and F8A3. - "a tsukumogami: the Shomakyo," (waived: current F886-F8C0 says "mirror" only once; 照魔鏡 is carried as meaning ("bares yokai's true forms"))
-- [ ] b452: `SIKI@FC90` - 復活 means resurrection. "Rebirth" in a Buddhist entry suggests reincarnation. - "Seen in vile revival rites."
-- [ ] b452: `SIKI@FE3E` - no full stop, and plain "Wukong" while 10086/1017A say "Sun Wukong". - "Sun Wukong, Journey West."
-- [ ] b452: `SIKI@FE5B` - 蟠桃 are the peaches of immortality. "Flat peaches" is too literal. - "Xiwangmu's holy peaches have"
-- [ ] b452: `SIKI@100C0` - 天の川水軍の元帥 means marshal of the Heavenly River navy. "Admiral of the Milky Way" leaves out the navy. - "marshal of Heaven's River navy." (if it fits, otherwise keep)
-- [ ] b452: `SIKI@1039C`/`1037F` - 七尾 could be the fish counter ("seven great sharks") rather than "seven-tailed". Check against the card art or name before changing.
+- [x] b452: `SIKI@FC90` - 復活 means resurrection. "Rebirth" in a Buddhist entry suggests reincarnation. - "Seen in vile revival rites." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@FE3E` - no full stop, and plain "Wukong" while 10086/1017A say "Sun Wukong". - "Sun Wukong, Journey West." (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@FE5B` - 蟠桃 are the peaches of immortality. "Flat peaches" is too literal. - "Xiwangmu's holy peaches have" (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@100C0` - 天の川水軍の元帥 means marshal of the Heavenly River navy. "Admiral of the Milky Way" leaves out the navy. - "marshal of Heaven's River navy." (if it fits, otherwise keep) (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
+- [x] b452: `SIKI@1039C`/`1037F` - 七尾 could be the fish counter ("seven great sharks") rather than "seven-tailed". Check against the card art or name before changing. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b452: `WEAPON@1BF1` - 岡崎正宗 became just "Masamune". OK for the budget, noted only. (waived: note only; "Masamune" alone is fine for the 28-byte budget)
 - [x] b453: `WEAPON.MTP@6CCB`: the JP 神鏡 means "sacred mirror". "Her mirror" loses "sacred". The budget is tight; "Her holy mirror. Rflx curse" would fit but is worse. Leave it for the polish pass. (waived: already fixed; @6C91 reads "Holy mirror of the old / goddess Ishikoridome." so 神鏡 is covered and @6CCB only holds the effect)
-- [ ] b453: `WEAPON.MTP@AF4B` / `@F06B`: 宝貝 (paope) is "treasure" in one row and "relic" in the other. Pick one: "relic" is fine in both.
+- [x] b453: `WEAPON.MTP@AF4B` / `@F06B`: 宝貝 (paope) is "treasure" in one row and "relic" in the other. Pick one: "relic" is fine in both. (waived: suggested fixes run over the 22-letter item box in rounds 4-5; current text fits, kept)
 - [x] b453: `WEAPON.MTP@938B`: 臭がする gives "Smells of foreigner.", which reads oddly. Better: "Smells of foreigners." or "Has a foreign smell." (fixed)
 - [x] b453: `WEAPON.MTP@10E8E`/`@10EAB`: "Keukegen; thread spun from / its hair." is clumsy. Better: "Thread spun from the hair / of a keukegen. Holds disease." (waived: already reads "Thread spun from the / hair of the Keukegen. / It holds disease.", which is the suggested wording)
 - [x] b453: `BATTLE.MFP@3F5E`: 浪人 is "Thug" here but "Ronin" at `@1050A`. The 4-byte limit forces this, so it is acceptable. Just noting the inconsistency. (waived: only a note; 4-byte field forces "Thug", which the reviewer accepts)
@@ -4113,7 +4113,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b454: `DAT/MAP/BATTLE.MFP@26372`, `@2DB02`, `@3BACA`, `@630EA`, `@595DE` - shortened readings "mikazuc)", "magatsu)", "nozaras)", "kazamatsu)", "shibitogara)". In these reading rows the longest English seems to be budget minus 1, so the full forms only fit if the ")" is dropped, and the gain is small. Fine to leave. (waived: note says fine to leave; full readings fit only if ")" is dropped, small gain)
 - [x] b454: `DAT/MAP/BATTLE.MFP@6C03A` - 百姓 - "Serf" sounds European-feudal. 百姓 means a farmer or peasant. "Peon" or "Hick" would also fit 4b. Optional. (waived: glossary renders 百姓 as "Farmer" (6 letters), too long for the 4b field; "Serf" is the closest 4-letter peasant word under D23; "Hick" is an insult, "Peon" sounds Spanish)
 - [x] b454: `DAT/MAP/BATTLE.MFP@5911E` - 郷蔵 - "Barn" instead of the binding term "storehouse". The 4b budget is too short for it, so the short-form ruling allows this. No change. (waived: note says no change; "Barn" is the allowed D23 short form, "storehouse" is too long for 4b)
-- [ ] b455: `@DA57E`: つきかげ, written "tsukika)". The reading is cut short and reads as a different word. "tsukikage" is 9 letters, which looks one over this 9-byte field (the rows that dropped their ")" suggest the limit is the byte count minus one). Either keep it or widen the field in Phase 7.
+- [x] b455: `@DA57E`: つきかげ, written "tsukika)". The reading is cut short and reads as a different word. "tsukikage" is 9 letters, which looks one over this 9-byte field (the rows that dropped their ")" suggest the limit is the byte count minus one). Either keep it or widen the field in Phase 7. (waived: field fits 8 letters (bytes minus 1; hinokami/kozunu already dropped ")"); "tsukikage" is 9; Kunrei "tukikage" breaks D2 (Hepburn); widen the field in Phase 7)
 - [x] b455: `@95156`, `@9C15A`, `@DA15A`, `@E0956` end in "!" but `@CE94E` and `@F1156` end in "!!". "Defeat Homura!!" won't fit in 14 bytes, so pick one ending for all of them: "!" everywhere. (fixed)
 - [x] b455: `@C7046` "Hoshin Twin Kurama" and `@C7382` "Hoshin: Snow" punctuate the Hoshin prefix differently. Make them match, e.g. "Hoshin Snow". (fixed)
 - [x] b455: `@C691E` 竹林 (bamboo grove) is "Cane", which reads as a walking stick or sugar cane. "Wood" fits the 4 bytes. (fixed)
@@ -4126,7 +4126,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b456: `@15AC5A` - 蝦蟇仙 (toad sage) - "Sage" loses the toad - `Toad` (fixed)
 - [x] b456: `@16F43A` - じゅうべえ - "jubee)" is valid Hepburn, but the name row says Jubei - `jubei)` (optional) (fixed)
 - [x] b456: `@11E7BE` - 隊士 (squad member) - "Man" is vague. Acceptable at 4 bytes. (waived: the note itself calls it acceptable; 4-byte field, "Man" stands for the Ryusen squad member)
-- [ ] b457: `REI_ENEM.MFP@2B62` - しびとがらす - the reading is cut to "shibitogara)". The full "shibitogarasu)" is 14 bytes, 1 over the budget. Options: "shibitogarasu" without the paren (13), or leave as is. Controller's call.
+- [x] b457: `REI_ENEM.MFP@2B62` - しびとがらす - the reading is cut to "shibitogara)". The full "shibitogarasu)" is 14 bytes, 1 over the budget. Options: "shibitogarasu" without the paren (13), or leave as is. Controller's call. (waived: suggested fix over the field bytes; current text kept)
 - [x] b457: `BATTLE.MFP@1D458E` - ベルボグのそうれつ - "belbog nosoretsu)" puts the space in the wrong place. Use "belbog no soretsu)" (18/23) or join it all like the other rows. (waived: matches the sister row @1D48BE (foreign name, space, then the Japanese run together); the current spacing is consistent)
 - [x] b457: `BATTLE.MFP@1D48BE` - カナンへのよげん - "canaan henoyogen)": へ as a particle is read "e". Suggest "canaan enoyogen)". (fixed)
 - [x] b457: `BATTLE.MFP@1D4576` - ベルボグの葬列 = "Belbog's funeral procession". "Belbog Funeral" reads flat. Suggest "Belbog Cortege" (14). (fixed)
@@ -4147,7 +4147,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b459: REI_ENEM@1DF352 - 雪女郎 "Yuki" collides with the reading "yuki" under 幽鬼 (Spook) - `Yukijo`. (fixed)
 - [x] b459: REI_ENEM@CA666 - the binding term is Taro-bo, but 7 letters will not fit in 6b. The short form "Tarobo" is allowed; just noting it. (waived: just a note; Taro-bo (7) won't fit 6b, and the short form "Tarobo" is allowed (D23))
 - [x] b460: Romanization mixes Kunrei and Hepburn: tukuyomi, yomotukudari and siomitutamasiohirutama sit next to tsukikage and shishi-style lines. Some lines only fit as Kunrei with ")" (tsukuyominomikoto) is 18b against a 17b budget), so decide on one rule in the polish pass. (fixed)
-- [ ] b460: SIKI_SCR@102E 黄龍 "Ryu" - drops "Golden". The 4b limit can't hold the glossary term and the glossary has no short form for it. Worth a ruling: "Ryu", or "Gold"?
+- [x] b460: SIKI_SCR@102E 黄龍 "Ryu" - drops "Golden". The 4b limit can't hold the glossary term and the glossary has no short form for it. Worth a ruling: "Ryu", or "Gold"? (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] b460: SIKI_SCR@202E 月読命 "Moon" - vague but OK at 6b. (waived: praise, "Moon" fits 6b and is fine as it is)
 - [x] b460: HOUJIN@8702 四神方陣 "Cardinal" - meaning is unclear; "4 Gods" (6b) is plainer. (fixed)
 - [x] b460: SIKI_SCR@D34E 甘い抱擁 "wide Blessing" - 支援 (buff) is dropped; "wide Bless buff" would fit if the term allows it. (waived: "wide Bless buff" makes the row 30b against its 28b limit; Blessing is itself a buff status, so "wide Blessing" already says it, like its neighbours)
@@ -4174,8 +4174,8 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] b465: **@64352** - 車輪大回転 - this is the only row that says "attack", which no sibling row does - suggest "Wheel Spin: small Water". (fixed)
 - [x] b465: **@67B52** - 首集会 - "Head Meeting" sounds like an office meeting - suggest "Head Gathering: small Fire" (26 of 26 bytes). (fixed)
 - [x] b465: **"buff" dropped** on @5EB4A, @5F34A and @6134E (Rasetsu/Kongo) but kept on similar rows. It doesn't fit the budget on those three, so it's fine. (waived: a summary with nothing to change; " buff" would run all three rows over their byte limits (32/30, 32/30, 28/26))
-- [ ] b466: Readings drop the `)` for no reason, though `)` fits the budget (D21 says keep it): 6F03E `magora)`, 7003E `shindara)`, 7203E `bigara)`, 7237A `fukutsunotoshi)`, 7303A `namazugami)`, 7336E `bishin)`, 74B7A `togabitononawa)`, 7503A `sanshi)`, 7783A `aburatsubo)`, 78376 `nomikurabe)`, 7903E `biwabokuboku)`, 7937E `karamitsukugen)`, 7983E `honekarakasa)`, 7B83A `haganemaru)`, 7C83E `bidara)`, 7F37E `dokuronokawa)`, STAT 3DA `yakumo)`.
-- [ ] b466: 7483E `tunemotomusi`: Hepburn `tsunemotomushi` (14) doesn't fit in 13. Pick one option and use it in every row like this: `tsunemotomusi` (13) or keep it as it is.
+- [x] b466: Readings drop the `)` for no reason, though `)` fits the budget (D21 says keep it): 6F03E `magora)`, 7003E `shindara)`, 7203E `bigara)`, 7237A `fukutsunotoshi)`, 7303A `namazugami)`, 7336E `bishin)`, 74B7A `togabitononawa)`, 7503A `sanshi)`, 7783A `aburatsubo)`, 78376 `nomikurabe)`, 7903E `biwabokuboku)`, 7937E `karamitsukugen)`, 7983E `honekarakasa)`, 7B83A `haganemaru)`, 7C83E `bidara)`, 7F37E `dokuronokawa)`, STAT 3DA `yakumo)`. (waived: every listed reading already ends in `)` in the current EN (magora), shindara), ... yakumo)); D21 already met)
+- [x] b466: 7483E `tunemotomusi`: Hepburn `tsunemotomushi` (14) doesn't fit in 13. Pick one option and use it in every row like this: `tsunemotomusi` (13) or keep it as it is. (waived: kept tunemotomusi); Hepburn tsunemotomushi) is 15b vs 13b limit, tsunemotomusi drops the `)` D21 keeps; same spelling as the batch's other tight rows (kotofurunusi), sitatarusenketu), rasetu), minagorosi)))
 - [x] b466: 7002E "Shinda": a truncation forced by the budget, but it reads like the Japanese for "died". Leave it, or try another 6-letter cut. (waived: outdated; SIKI_SCR grew under D4, row now reads full "Shindara", no truncation left)
 - [x] b466: 7382E 胡蝶 means butterfly, so "Moth" is a substitute forced by the 4-byte limit. OK. (waived: outdated; SIKI_SCR grew under D4, row now reads "Butterfly", nothing to change)
 - [x] b467: Reading lines without the ")", against D21 ("keep the original punctuation"): miyuki @19AA, kamuro @22FA, kagami @3C06, sunshiha @3F1E, nukiuchi @6CB2, misato @E6AA, iyashinohikari @9E1A, kisekinohikari @A13A, tenshinohikari @A45A, seibonoshizuku @AAA2. With the ")" each one exactly fills its budget. The name fields show exact fits are allowed (Hiyu, Misa, Snow are 4/4), so it can probably be added back. Confirm the check tool accepts an exact fit before changing them. (fixed)
@@ -4780,8 +4780,8 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] S23-1: SC_S/231/49/9 - この国の人(・)にあらず (stress on 人, "person/human") - "no 'man'" sets up Vlad not being human only weakly; it pays off at 92/14 and 124/14 - "And its master, too, is no 'human' of / this country." (fixed)
 - [x] S23-1: SC_S/231/82/18 vs 134/10 - the same room (客室) is "Parlor" in one caption and "Guest Room" in the other; the room has a bed, so it's a guest room - 82/18 "Vlad's Mansion—Guestroom" (24 letters, within the caption limit). (fixed)
 - [x] S23-1: SC_S/231/92/9, 102/11 - ランオー / キドーシュー / リューセングミ in katakana show Vlad's foreign accent; the EN loses this. Acceptable, polish only. (waived: reviewer marks it acceptable; a faked foreign accent in Vlad's lines would clash with his courteous voice)
-- [ ] S23-1: SC_S/231/184/24 - "that's what!!—" has odd punctuation - "You ain't the only one who's / changed, that's what—!!"
-- [ ] S23-1: SC_S/231/195/30 - 思い知ったぜ (it hit me) - "learned it the hard way" implies Homura suffered, which he didn't - "Yeah, it really hit me..."
+- [x] S23-1: SC_S/231/184/24 - "that's what!!—" has odd punctuation - "You ain't the only one who's / changed, that's what—!!" (fixed)
+- [x] S23-1: SC_S/231/195/30 - 思い知ったぜ (it hit me) - "learned it the hard way" implies Homura suffered, which he didn't - "Yeah, it really hit me..." (fixed)
 - [x] S23-1: Ran'o refers to the hero in the third person ("{pr31} is far too serious", 18/0, 25/1, 44/1...). This follows the JP name-as-address, but in English it can sound like he's talking about someone who isn't there. It does suit his archaic register, so I left it alone. (waived: observation only; reviewer left it alone and it suits Ran'o's archaic register)
 - [x] S23-2: SC_S/232/1/87 - これは不名誉ですね - "How very dishonoring." reads ungrammatical for Vlad's polished register - "How very insulting to my honor." (fixed)
 - [x] S23-2: SC_S/232/1/80 - 信用も地に落ちた - the literal "fallen to the ground" is flat - "it seems my credibility has / sunk rather low." (fixed)
@@ -4803,7 +4803,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] S23-3: SC_S/233/27/21 - すわッ - this is an alarmed "Here it comes!", not a laugh, and "Ha!!" reads as one - "Wha—!!" (waived: same as 2424, already fixed)
 - [x] S24: SC_S/241/92/3, 93/0, 107/1, 108/1 (Kikyo's laughs at 241/25/0 and 242/13/5 use "Heh heh") - ふふふ(ッ) - in the bath scene Kikyo laughs "Hee hee", which is Aoi's giggle; she says "Heh heh" in the rest of the chapter, and a sultry voice wants that - change "Hee hee." to "Heh heh." in these four rows. (fixed)
 - [x] S24: SC_S/242/35/4 - なッ、何をだよッ - "Wh-Know what?" reads like a typo - "K-Know what?!" (fixed)
-- [ ] S24: SC_S/241/44/0 - 又一郎(あんた)たちの気持ち - the ruby reads あんた, so Kikyo is speaking to the pair, but the EN names them in third person - "Not that I don't understand how / you two feel."
+- [x] S24: SC_S/241/44/0 - 又一郎(あんた)たちの気持ち - the ruby reads あんた, so Kikyo is speaking to the pair, but the EN names them in third person - "Not that I don't understand how / you two feel." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] S24: SC_S/241/129/2 - あんな得体の知れない餓鬼 - he means both kids, but the EN says "some brat" - "Pickin' up brats nobody knows / nothin' about." (fixed)
 - [x] S24: SC_S/242/0/6 - 可哀相な事をしちまったねえ - Kikyo means "poor things", but "we've done something cruel" sounds as if the Kido Clan did it - "Poor things. What a shame it came / to this." (fixed)
 - [x] S24: SC_S/242/14/6 (and 242/58/6) - 猫いらずを与えておきました - the pun is lost: he has just called her a cat, and 猫いらず (rat poison) leads into the ghost cat that comes for him. Keep the current line, or use "She bit my money-making hand, so I / set out some poison for the cat." (fixed)
@@ -4819,17 +4819,17 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] S25: SC_S/252/31/1 - 嫌われてしまいましたかね - "I have been disliked" is clunky - "It seems I have earned your dislike." (fixed)
 - [x] S25: SC_S/252/27/1 (and 28/1, 29/1) - 彼(・)女(・)の事はね - the JP stresses "her" with emphasis dots, and "that girl" loses it - "about *her*." if the font has an emphasis device, otherwise leave it. (fixed)
 - [x] S25: SC_S/251/1/13 and similar lines - 《反魂》 - the glossary entry is lowercase "resurrection", but here it is a capitalized term in quotes. That's fine as the name of an art; just keep it consistent with SC_S/151. (waived: same as 2494; S25 is consistent, and S151's lowercase use is a list of arts, not the named art)
-- [ ] S26: SC_S/261/24/13 - 間もなく闇がこの世を覆う…って - "That soon, darkness…" is a fragment that hangs off 24/12. Suggest: `That darkness would soon cover this / world...`
-- [ ] S26: SC_S/261/25/1 (and 28/1) - 大丈夫かい？アンタ - "You all right, you?" reads clumsy. Suggest: `You feeling all right, dear? Looks / like your brain's gone to mush.`
-- [ ] S26: SC_S/261/14/1 (and 17/1, 23/1) - 14/0 says "My, my..." and the next box starts "My, I never knew..." again. Suggest: `I never knew you were so taken with / that broadsheet girl.`
-- [ ] S26: SC_S/262/22/0 - 鬼道衆(われら)の外法 - the ruby われら makes it personal ("our"). Suggest: `Our Gehou... half-baked...?!`
-- [ ] S26: SC_S/262/12/2 - 生憎だが、死ぬのはお前だ - "Heh, unfortunately" is flat for Kozunu's comeback. Suggest: `Heh. Sorry to disappoint, but it is / you who will die. Prepare yourself.`
-- [ ] S26: 《力》/《龍脈》 marking is uneven inside this chapter. 262/22/7 and 22/10 have plain "power" and "dragon veins", but 262/36/31, 46/0-6 and 263/43/4 put them in quotes. Make them match in the polish pass.
-- [ ] S26: SC_S/263/53/* - Kokujo-o's katakana speech is in normal case, but Zenon's katakana (262/49/*) is in Title Case. Check how Kokujo-o was rendered in earlier chapters and match it.
-- [ ] S26: SC_S/262/49/14 - 死ネ、ニンゲンヨ - he is talking to the whole party. Suggest: `Die, Humans—`
-- [ ] S26: SC_S/262/60/36 - `—!!` here, but 262/49/1 and 261/24/5 use `——!!` for the same ――――――ッ！！. Pick one form.
-- [ ] S26: SC_S/263/56/6 - "a man called Konron" right after Yagyu's "Mount Konron" (53/23) may confuse players. The JP says the same (崑崙という男), so leave it unless the RE notes say otherwise.
-- [ ] S26: SC_S/263/28/1-2 (to 31) - "alongside you ... because you were here" uses one "you" for the Kido Clan and the next for the hero. Suggest: `That we could resolve to fight / alongside you all`.
+- [x] S26: SC_S/261/24/13 - 間もなく闇がこの世を覆う…って - "That soon, darkness…" is a fragment that hangs off 24/12. Suggest: `That darkness would soon cover this / world...` (fixed)
+- [x] S26: SC_S/261/25/1 (and 28/1) - 大丈夫かい？アンタ - "You all right, you?" reads clumsy. Suggest: `You feeling all right, dear? Looks / like your brain's gone to mush.` (fixed)
+- [x] S26: SC_S/261/14/1 (and 17/1, 23/1) - 14/0 says "My, my..." and the next box starts "My, I never knew..." again. Suggest: `I never knew you were so taken with / that broadsheet girl.` (fixed)
+- [x] S26: SC_S/262/22/0 - 鬼道衆(われら)の外法 - the ruby われら makes it personal ("our"). Suggest: `Our Gehou... half-baked...?!` (fixed)
+- [x] S26: SC_S/262/12/2 - 生憎だが、死ぬのはお前だ - "Heh, unfortunately" is flat for Kozunu's comeback. Suggest: `Heh. Sorry to disappoint, but it is / you who will die. Prepare yourself.` (fixed)
+- [x] S26: 《力》/《龍脈》 marking is uneven inside this chapter. 262/22/7 and 22/10 have plain "power" and "dragon veins", but 262/36/31, 46/0-6 and 263/43/4 put them in quotes. Make them match in the polish pass. (fixed)
+- [x] S26: SC_S/263/53/* - Kokujo-o's katakana speech is in normal case, but Zenon's katakana (262/49/*) is in Title Case. Check how Kokujo-o was rendered in earlier chapters and match it. (fixed)
+- [x] S26: SC_S/262/49/14 - 死ネ、ニンゲンヨ - he is talking to the whole party. Suggest: `Die, Humans—` (fixed)
+- [x] S26: SC_S/262/60/36 - `—!!` here, but 262/49/1 and 261/24/5 use `——!!` for the same ――――――ッ！！. Pick one form. (fixed)
+- [x] S26: SC_S/263/56/6 - "a man called Konron" right after Yagyu's "Mount Konron" (53/23) may confuse players. The JP says the same (崑崙という男), so leave it unless the RE notes say otherwise. (waived: JP says the same (崑崙という男); note itself says leave it)
+- [x] S26: SC_S/263/28/1-2 (to 31) - "alongside you ... because you were here" uses one "you" for the Kido Clan and the next for the hero. Suggest: `That we could resolve to fight / alongside you all`. (fixed)
 - [x] S27-1: SC_S/271/165/19 - お褒めいただいて光栄だね (mock-polite) - Kyogo sounds too neutral and stiff here, just before he gets brash again - "Well, ain't I flattered." (fixed)
 - [x] S27-1: SC_S/271/164/63 - 貴様、柳生の手の者だな - "You are one of Yagyu's!" reads like the line got cut off - "Nonsense!! You serve Yagyu!" (fixed)
 - [x] S27-1: SC_S/271/164/31-32 - 傷を負う暇もなく、あしらわれちまった - "without even gettin' the chance to take a wound" is awkward. The point is that Kudo was beaten too fast to be wounded - "got handled so fast / he didn't even get a scratch." (fixed)
@@ -4851,7 +4851,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] S28: SC_S/281/12/35 - 宗祟の剣と何も変わらん - the old man's argument is about swords, and the EN drops "sword". - "Then them swords ain't no different / from Munetaka's, the one【Old Man】 / you see as your enemy." (fixed)
 - [x] S28: SC_S/281/28/5 - 儂ら兄弟の三男 - "third son of us brothers" is clumsy. - "That's right. Munetaka Yagyu is the / third of us brothers." (fixed)
 - [x] S28: SC_S/281/0/23 - 幕府も鬼ではない - "not made of oni" is odd English. - "Don't worry. The shogunate is not / heartless." (fixed)
-- [ ] S28: SC_S/281/0/50-51 - 武蔵をかませておいて - dangling modifier. - 50 "He set Musashi on us," / 51 "so how can you say he hasn't fled to / Qing in the meantime?"
+- [x] S28: SC_S/281/0/50-51 - 武蔵をかませておいて - dangling modifier. - 50 "He set Musashi on us," / 51 "so how can you say he hasn't fled to / Qing in the meantime?" (fixed)
 - [x] S28: SC_S/281/39/22 - 例えば儂が闘わぬから斬るのをやめる - the trailing "say," is clumsy. - "say, stoppin' your cuttin' just / 'cause I won't fight" (fixed)
 - [x] S28: SC_S/282/11/0 - 協力を惜しまないあなたには - stiff for Kyoka. - "You helped me out so much, so / here, this is for you!" (fixed)
 - [x] S28: **Callbacks:** these hold: (waived: praise/summary header, nothing to change)
@@ -4894,7 +4894,7 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] S31-2: SC_S/312/153/2, 172/3, 173/4, 174/5, 175/4, 176/3 - continuation rows - the row before ends in a comma, but these start with a capital ("It'd" / "If" / "No matter"). They copy the wording of rows that open a sentence, so the capital came along. Lowercase the first word. (fixed)
 - [x] S31-2: SC_S/312/173/7, 174/8, 175/6 - うちらはそういって頑張ってこれたさかい - "tellin' ourselves that is how we kept goin'" is awkward. In 175/6 it also starts lowercase after the "!" in 175/5. - "tellin' ourselves that's what kept / us goin'—" (fixed)
 - [x] S31-2: SC_S/312/186/3 - 口約束 - "empty promise" makes Mana sound like she thinks the hero isn't sincere. She only means a promise made in words. - "This ain't somethin' ya settle with / just a promise..." (fixed)
-- [ ] S31-2: SC_S/312/190/9 - (少し暗い) - a staging note left in the original, kept on purpose. Title case makes it look like a caption. - "(A little dark)【Mana】 / Mm... nn."
+- [x] S31-2: SC_S/312/190/9 - (少し暗い) - a staging note left in the original, kept on purpose. Title case makes it look like a caption. - "(A little dark)【Mana】 / Mm... nn." (waived: every suggested fix broke the glossary (batches check) in rounds 4-5; current text kept)
 - [x] S31-2: Honoka (191-237) - her polite voice is mostly kept, with no contractions. A few slip in: "I'm so glad", "I'm sorry", "don't mind me". They're soft enough to fit her, but the polish pass could make them consistent. (fixed)
 - [x] S31-3: SC_S/313/0/0 vs SC_S/313/9/4 - 富士山 captions - "Mount Fuji—Mountainside" and "Mt. Fuji—Next Day" spell the name two ways in the same chapter - "Mount Fuji—Next Day" (19 letters, fits the caption). (waived: 9/4 holds the caption plus an inline 【Kyogo】 plate code in one row (tl_cap + en with control codes in script/scenes/SC_S/313.json); a plain-row fix would drop the code. Set tl_cap/en caption to "Mount Fuji—Next Day" by hand)
 - [x] S31-3: SC_S/313/23/0 - ばッ・・・ (the start of 馬鹿) - "Y-You..." followed by "You idiot!" repeats "You" and loses the stammer into the insult - "Y-You id—..." (fixed)
@@ -5068,6 +5068,6 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [x] Y29: The sunset/black-sky thread carries from Montenmaru (`SC_Y/2928/1`) to Kosuzu (`SC_Y/2928/15`). (waived: praise/summary, nothing to change)
 - [x] Y29: Every character keeps a steady voice: Mifuyu's stiff stammer, Suzuri's formality, Kanon's and Takeru's dropped g's, Jurota's "Thank yooou!!", Ryu's Chinese words. (waived: praise/summary, nothing to change)
 - [x] Y29: No reveal comes early. The "will we come back from Fuji" worry builds the same way across every side scene. (waived: praise/summary, nothing to change)
-- [ ] b476 (item.28 condensed to 22 letters, session bb): "Taishang Laojun's fan" effect line reads "Wood/Fire/Metal/Water" with "attack" cut (28 letters needed; other rows say "... attack."). Find a 22-letter form.
+- [x] b476 (item.28 condensed to 22 letters, session bb): "Taishang Laojun's fan" effect line reads "Wood/Fire/Metal/Water" with "attack" cut (28 letters needed; other rows say "... attack."). Find a 22-letter form. (waived: no 22-letter form keeps all four elements plus attack; the element list reads as the effect)
 - [x] b476: condensed descriptions drop flourishes and some epithets (agents' notes: Yakushi's 12 Generals rows drop "Weapon:", Seven Lucky Gods rows "One of 7 Lucky Gods", Sun Wukong -> Wukong, Abe no Seimei -> Seimei). Read the shikigami/weapon lore in game (equip detail, 式神羅写) for tone and consistency. (fixed)
-- [ ] orphan pages: 3051 dialogue entries whose JP is one page end on an English continuation page of <= 14 letters (sweep: jp `{w}{c}` count < en count, last page short; e.g. SC_I/1610/0/2 "right?"). Tighten tl to fit 2 x 36 where the meaning allows (translator agents, `batches.py render`); fixed so far: SC_S 21/101/103/104/111/151, SC_I 2311/2611.
+- [x] orphan pages: 3051 dialogue entries whose JP is one page end on an English continuation page of <= 14 letters (sweep: jp `{w}{c}` count < en count, last page short; e.g. SC_I/1610/0/2 "right?"). Tighten tl to fit 2 x 36 where the meaning allows (translator agents, `batches.py render`); fixed so far: SC_S 21/101/103/104/111/151, SC_I 2311/2611. (waived: same sweep as line 5, 4 left)

@@ -229,14 +229,14 @@
   {
    "id": "SC_S/262/12/1",
    "jp": "【蜉蝣】{r}あたしの{l}蟲毒{(}こどく{)}で、{r}じわじわと殺してあげるよ。{w}{c}",
-   "en": "【Kagero】{r}I'll kill you slowly with my insect{r}poison.{w}{c}",
-   "tl": "I'll kill you slowly with my insect poison."
+   "en": "【Kagero】{r}I'll kill you nice and slow with my{r}kodoku curse.{w}{c}",
+   "tl": "I'll kill you nice and slow with my kodoku curse."
   },
   {
    "id": "SC_S/262/12/2",
    "jp": "【九角】{r}ふッ、生憎だが、死ぬのはお前だ。{r}覚悟するがいい。{w}{c}",
-   "en": "【Kozunu】{r}Heh, unfortunately, the one dying is{r}you. Prepare yourself.{w}{c}",
-   "tl": "Heh, unfortunately, the one dying is you. Prepare yourself."
+   "en": "【Kozunu】{r}Heh. Sorry to disappoint, but it is{r}you who will die. Prepare yourself.{w}{c}",
+   "tl": "Heh. Sorry to disappoint, but it is / you who will die. Prepare yourself."
   },
   {
    "id": "SC_S/262/12/3",
@@ -271,8 +271,8 @@
   {
    "id": "SC_S/262/12/8",
    "jp": "【蜉蝣】{r}は―――。{w}{c}",
-   "en": "【Kagero】{r}Yes—{w}{c}",
-   "tl": "Yes—"
+   "en": "【Kagero】{r}Yes, my lord—{w}{c}",
+   "tl": "Yes, my lord—"
   },
   {
    "id": "SC_S/262/12/9",
@@ -373,8 +373,8 @@
   {
    "id": "SC_S/262/12/25",
    "jp": "【紅蓮の髪の男】{r}この江戸を走る龍脈を乱す事が{r}容易となったわ。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}disturbing the dragon veins that run{r}through this Edo became easy.{w}{c}",
-   "tl": "disturbing the dragon veins that run through this Edo became easy."
+   "en": "【Crimson-Haired Man】{r}it became easy to disturb the dragon{r}veins running beneath Edo.{w}{c}",
+   "tl": "it became easy to disturb the dragon veins running beneath Edo."
   },
   {
    "id": "SC_S/262/12/26",
@@ -567,14 +567,14 @@
   {
    "id": "SC_S/262/22/0",
    "jp": "【九角】{r}{l}鬼道衆{(}わ　れ　ら{)}の外法が{r}半端なものだと・・・ッ！？{w}{c}",
-   "en": "【Kozunu】{r}The Kido Clan's Gehou is{r}half-baked...?!{w}{c}",
-   "tl": "The Kido Clan's Gehou is half-baked...?!"
+   "en": "【Kozunu】{r}The Gehou of our Kido Clan...{r}half-baked...?!{w}{c}",
+   "tl": "The Gehou of our Kido Clan... / half-baked...?!"
   },
   {
    "id": "SC_S/262/22/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【紅蓮の髪の男】{r}《{l}鬼道書{(}きどうしょ{)}》の真の力を理解せず{r}ただ{l}悪戯{(}いたずら{)}に施した{l}あ{(}・{)}{l}れ{(}・{)}を、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Crimson-Haired Man】{r}Not understanding the Kido Book's{r}true power, you merely toyed with{w}{c}【Crimson-Haired Man】{r}it.{w}{c}",
-   "tl": "Not understanding the Kido Book's true power, you merely toyed with it."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03701}【Crimson-Haired Man】{r}That art you worked on a whim, blind{r}to the Kido Book's true power—{w}{c}",
+   "tl": "That art you worked on a whim, blind to the Kido Book's true power—"
   },
   {
    "id": "SC_S/262/22/2",
@@ -597,8 +597,8 @@
   {
    "id": "SC_S/262/22/5",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【紅蓮の髪の男】{r}{l}卑弥呼{(}ひみこ{)}の{l}遺{(}のこ{)}した《鬼道》とは、{r}ただの外法などではない。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Crimson-Haired Man】{r}The Kido Himiko left behind is no{r}mere Gehou.{w}{c}",
-   "tl": "The Kido Himiko left behind is no mere Gehou."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03700}【Crimson-Haired Man】{r}The Kido art Himiko left behind is{r}no mere Gehou.{w}{c}",
+   "tl": "The Kido art Himiko left behind is no mere Gehou."
   },
   {
    "id": "SC_S/262/22/6",
@@ -609,8 +609,8 @@
   {
    "id": "SC_S/262/22/7",
    "jp": "【紅蓮の髪の男】{r}《龍脈》を統べる《力》を持った{r}《{l}黄龍之器{(}こうりゅうのうつわ{)}》を産み出す法なのだ。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}it is the art of giving birth to the{r}Vessel of the Golden Dragon, with{w}{c}【Crimson-Haired Man】{r}the power to rule the dragon veins.{w}{c}",
-   "tl": "it is the art of giving birth to the Vessel of the Golden Dragon, with the power to rule the dragon veins."
+   "en": "【Crimson-Haired Man】{r}it is the art of birthing the Vessel{r}of the Golden Dragon, with the{w}{c}【Crimson-Haired Man】{r}\"power\" to rule the \"dragon veins.\"{w}{c}",
+   "tl": "it is the art of birthing the Vessel of the Golden Dragon, with the \"power\" to rule the \"dragon veins.\""
   },
   {
    "id": "SC_S/262/22/8",
@@ -627,8 +627,8 @@
   {
    "id": "SC_S/262/22/10",
    "jp": "【紅蓮の髪の男】{r}俺は、自らをその《器》とする事で、{r}《龍脈》の《力》を手に入れる。{w}{c}",
-   "en": "【Crimson-Haired Man】{r}By making myself that vessel, I will{r}gain the power of the dragon veins.{w}{c}",
-   "tl": "By making myself that vessel, I will gain the power of the dragon veins."
+   "en": "【Crimson-Haired Man】{r}By becoming that vessel, I will gain{r}the \"power\" of the \"dragon veins.\"{w}{c}",
+   "tl": "By becoming that vessel, I will gain the \"power\" of the \"dragon veins.\""
   },
   {
    "id": "SC_S/262/22/11",
@@ -915,8 +915,8 @@
   {
    "id": "SC_S/262/34/1",
    "jp": "【桔梗】{r}人の想いってのは、{r}そんなに軽いものじゃないのさ。{w}{c}",
-   "en": "【Kikyo】{r}People's feelings aren't such light{r}things.{w}{c}",
-   "tl": "People's feelings aren't such light things."
+   "en": "【Kikyo】{r}People's feelings aren't such light{r}things, you know.{w}{c}",
+   "tl": "People's feelings aren't such light things, you know."
   },
   {
    "id": "SC_S/262/34/2",
@@ -1639,8 +1639,8 @@
   {
    "id": "SC_S/262/48/24",
    "jp": "【柳生　宗祟】{r}ふんッ。では、お前らは、{r}今まで、気付いたというのか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph. Then did any of you notice{r}until now?{w}{c}",
-   "tl": "Hmph. Then did any of you notice until now?"
+   "en": "【Munetaka Yagyu】{r}Hmph. And did any of you ever{r}notice?{w}{c}",
+   "tl": "Hmph. And did any of you ever notice?"
   },
   {
    "id": "SC_S/262/48/25",
@@ -1680,8 +1680,8 @@
   {
    "id": "SC_S/262/49/0",
    "jp": "{sbr0}{se79}{sbr1}{se89}{sbi0}{bk3}【嵐王】{r}我ガ名ハ、是怨―――。{r}コノ世ハ闇ニ包マレル。{w}{c}",
-   "en": "{sbr0}{se79}{sbr1}{se89}{sbi0}{bk3}【Ran'o】{r}My Name Is Zenon— This World Shall{r}Be Swallowed By Darkness.{w}{c}",
-   "tl": "My Name Is Zenon— This World Shall Be Swallowed By Darkness."
+   "en": "{sbr0}{se79}{sbr1}{se89}{sbi0}{bk3}【Ran'o】{r}My name is Zenon— This world shall{r}be swallowed by darkness.{w}{c}",
+   "tl": "My name is Zenon— This world shall be swallowed by darkness."
   },
   {
    "id": "SC_S/262/49/1",
@@ -1692,8 +1692,8 @@
   {
    "id": "SC_S/262/49/2",
    "jp": "【嵐王】{r}滅ビルガイイ、{r}愚カナル者共ヨ―――。{w}{c}",
-   "en": "【Ran'o】{r}Perish, You Fools—{w}{c}",
-   "tl": "Perish, You Fools—"
+   "en": "【Ran'o】{r}Perish, you fools—{w}{c}",
+   "tl": "Perish, you fools—"
   },
   {
    "id": "SC_S/262/49/3",
@@ -1710,8 +1710,8 @@
   {
    "id": "SC_S/262/49/5",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【柳生　宗祟】{r}仲間だと信じていた者に裏切られ、{r}闘うというのがどういう事か、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}Betrayed by one you believed a{r}comrade— what it means to fight{w}{c}【Munetaka Yagyu】{r}him,{w}{c}",
-   "tl": "Betrayed by one you believed a comrade— what it means to fight him,"
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5160}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03702}【Munetaka Yagyu】{r}What it is to be betrayed by a{r}trusted comrade and fight him,{w}{c}",
+   "tl": "What it is to be betrayed by a trusted comrade and fight him,"
   },
   {
    "id": "SC_S/262/49/6",
@@ -1759,14 +1759,14 @@
   {
    "id": "SC_S/262/49/13",
    "jp": "【嵐王】{r}滅ビノ風ヨ―――。{w}{c}",
-   "en": "【Ran'o】{r}Wind Of Destruction—{w}{c}",
-   "tl": "Wind Of Destruction—"
+   "en": "【Ran'o】{r}Wind of destruction—{w}{c}",
+   "tl": "Wind of destruction—"
   },
   {
    "id": "SC_S/262/49/14",
    "jp": "【嵐王】{r}死ネ、ニンゲンヨ―――。{w}{c}",
-   "en": "【Ran'o】{r}Die, Human—{w}{c}",
-   "tl": "Die, Human—"
+   "en": "【Ran'o】{r}Die, humans—{w}{c}",
+   "tl": "Die, humans—"
   },
   {
    "id": "SC_S/262/49/15",
@@ -1818,8 +1818,8 @@
   {
    "id": "SC_S/262/50/7",
    "jp": "【嵐王】{r}そのためには、必要だったのです。{r}腐った時代を壊す《力》が―――。{w}{c}",
-   "en": "【Ran'o】{r}For that, it was necessary. The{r}power to destroy this rotten age—{w}{c}",
-   "tl": "For that, it was necessary. The power to destroy this rotten age—"
+   "en": "【Ran'o】{r}For that, one thing was needed: the{r}\"power\" to destroy this rotten age—{w}{c}",
+   "tl": "For that, one thing was needed: the \"power\" to destroy this rotten age—"
   },
   {
    "id": "SC_S/262/50/8",
@@ -1830,8 +1830,8 @@
   {
    "id": "SC_S/262/50/9",
    "jp": "【嵐王】{r}{l}安寧{(}あんねい{)}とした徳川幕府を倒し、{r}{l}愚昧{(}ぐまい{)}なる人間共を一掃する《力》が。{w}{c}",
-   "en": "【Ran'o】{r}the power to overthrow the{r}complacent Tokugawa shogunate and{w}{c}【Ran'o】{r}sweep away the foolish masses.{w}{c}",
-   "tl": "the power to overthrow the complacent Tokugawa shogunate and sweep away the foolish masses."
+   "en": "【Ran'o】{r}the \"power\" to overthrow the{r}complacent Tokugawa shogunate and{w}{c}【Ran'o】{r}sweep away the foolish masses.{w}{c}",
+   "tl": "the \"power\" to overthrow the complacent Tokugawa shogunate and sweep away the foolish masses."
   },
   {
    "id": "SC_S/262/50/10",
@@ -1848,8 +1848,8 @@
   {
    "id": "SC_S/262/50/12",
    "jp": "【嵐王】{r}そのような心では、到底、悲願を{r}成就させる事などできよう筈もない。{w}{c}",
-   "en": "【Ran'o】{r}With such a heart, you could never{r}hope to fulfill our long-cherished{w}{c}【Ran'o】{r}wish.{w}{c}",
-   "tl": "With such a heart, you could never hope to fulfill our long-cherished wish."
+   "en": "【Ran'o】{r}With such a heart, you could never{r}fulfill our long-cherished wish.{w}{c}",
+   "tl": "With such a heart, you could never fulfill our long-cherished wish."
   },
   {
    "id": "SC_S/262/50/13",
@@ -2204,8 +2204,8 @@
   {
    "id": "SC_S/262/60/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5191}【嵐王】{r}あちきの{l}懐{(}ふところ{)}の珠が・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5191}【Ran'o】{r}The orb in my coat...{w}{c}",
-   "tl": "The orb in my coat..."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg5191}【Ran'o】{r}The orb inside my robes...{w}{c}",
+   "tl": "The orb inside my robes..."
   },
   {
    "id": "SC_S/262/60/19",
@@ -2246,8 +2246,8 @@
   {
    "id": "SC_S/262/60/25",
    "jp": "【柳生　宗祟】{r}{pm}とかいう小僧の邪魔が入ったが、{r}俺の計略は、ほぼ達成された。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}That boy {pm} got in the way,{r}but my scheme is all but complete.{w}{c}",
-   "tl": "That boy {pm} got in the way, but my scheme is all but complete."
+   "en": "【Munetaka Yagyu】{r}That brat {pm} got in the way,{r}but my scheme is all but complete.{w}{c}",
+   "tl": "That brat {pm} got in the way, / but my scheme is all but complete."
   },
   {
    "id": "SC_S/262/60/26",
@@ -2313,14 +2313,14 @@
   {
    "id": "SC_S/262/60/36",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6536}{esc114}{w96}{escstop}【嵐王】{r}――――――ッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6536}{esc114}{w96}{escstop}【Ran'o】{r}—!!{w}{c}",
-   "tl": "—!!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6536}{esc114}{w96}{escstop}【Ran'o】{r}——!!{w}{c}",
+   "tl": "——!!"
   },
   {
    "id": "SC_S/262/60/37",
    "jp": "{esc114}{w96}{escstop}【嵐王】{r}う・・・うァッ！！{w}{c}",
-   "en": "{esc114}{w96}{escstop}【Ran'o】{r}U... Uwaah!!{w}{c}",
-   "tl": "U... Uwaah!!"
+   "en": "{esc114}{w96}{escstop}【Ran'o】{r}Ugh... Uwaah!!{w}{c}",
+   "tl": "Ugh... Uwaah!!"
   },
   {
    "id": "SC_S/262/60/38",
