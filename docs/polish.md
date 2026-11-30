@@ -347,50 +347,50 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [ ] b042: SC_S/43/14/5 - それ程…眠っている - wording is a bit off - "That is how many courtesans lie at rest in this temple."
 - [ ] b042: SC_S/43/14/30 - 生者じゃないかしら - かしら is gentler than "Isn't it" - "Perhaps it's we, the living, who can save such souls."
 - [ ] b042: SC_S/43/14/20 - 拙僧 is used here, but it isn't stressed, so plain "I" is fine (no change needed).
-- [ ] b043: **SC_S/51/25/15**: 以後、お見知り置きを. "I hope we may be acquainted..." is stiff. Suggest "I trust you will remember me..." or "Please remember me hereafter..."
-- [ ] b043: **SC_S/51/25/24**: この江戸に潜んでいます. "Hiding in this Edo" is a calque. Suggest "That person is / without doubt hiding here in Edo."
-- [ ] b043: **SC_S/51/25/20**: 大袈裟だな. "Rather a fuss for a mere search for a person" is clunky. Suggest "Indeed, that is a great deal of fuss just to find one person."
-- [ ] b043: **SC_S/51/15/5**: この御寺の人ですか. "Are you people / of this temple?" reads oddly. Suggest "Are you / from this temple?"
-- [ ] b043: **SC_S/51/0/24**: 何をいうか. "What are you saying?" is flat for Yukei's indignation. Suggest "What nonsense. I am telling you this for your own good."
-- [ ] b043: **SC_S/51/25/6**: すいません、戻るのが遅くなって. Suggest "Forgive us. / We are late getting back." That fits Yukei's formal-ish voice better.
-- [ ] b043: **SC_S/51/4/0**: 愛い奴よのォ is Yosuke putting on a mock-lordly tone, and "sweet fella" drops that. Suggest "Yeah? Yeah!! / What a darlin' fellow you are, {pr42}."
-- [ ] b044: **SC_S/51/41/15**: The ruby たたかう ("fight") sits over 鬼を斃す ("slay oni"), a deliberate twist. The glossary rule says the English carries the reading's sense, and "defeat oni" only has the kanji meaning. Suggested EN: "I told you before: your job isn't fighting oni."
-- [ ] b044: **SC_S/51/25/52**: んな事いってもよ, Kyogo pushing back. "Even if ya say so..." is stiff. Suggested EN: "Yeah, but c'mon..."
-- [ ] b044: **SC_S/51/35/22**: The sentence runs on and "a bit" is clumsy. Suggested EN: "Oh, just the look on your face when you heard where the shop was. Got me curious."
-- [ ] b044: **SC_S/51/37/0**: 清国 is simply what China was called at the time. "Born in Qing China" suggests feng shui began in the Qing dynasty. Suggested EN: "Feng shui is the art of reading the land that was born in China, the land of Qing."
-- [ ] b044: **SC_S/51/41/14**: The comma before the verb is awkward. Suggested EN: "And at the root of it all / lies feng shui."
-- [ ] b044: **SC_S/51/42/0**: Suggested EN: "...Good grief. / And right after I said it, too."
-- [ ] b044: **SC_S/51/64/0**: さすがは公儀隠密 refers to one person. Suggested EN: "...As expected of a shogunate secret agent."
-- [ ] b044: **SC_S/51/65/0**: The double negative is clunky. Suggested EN: "Of course. / You could hardly not know."
-- [ ] b044: **SC_S/51/53/0#cap**: 中庭 means courtyard. Suggested EN: "Ryusenji Courtyard—"
-- [ ] b045: **SC_S/51/100/1**: Yukei repeats Tokisuza's dotted phrase 何が音をたてようと不思議ではない. Her EN is "things go bump" but his is "things make noises", so the echo is lost. Suggested: `Well, it is a very old temple. / It is no wonder if things go bump.`
-- [ ] b045: **SC_S/51/91/1, 97/0**: the dots on 何が stress "whatever it is". "things go bump" works, but `no matter what makes a sound` would keep the stress.
-- [ ] b045: **SC_S/51/110/6**: "and some hear a sound or a call, / and whoever comes near—" doesn't hold together as a sentence. Suggested: `and some that, hearing a sound or a call, / fall upon whoever comes near—`
-- [ ] b045: **SC_S/51/123/8**: the clauses are stacked awkwardly ("The ancient gods, beings of…, as human history changed,"). Suggested: `As human history changed, the ancient gods, beings of yin and yang in harmony,`
-- [ ] b045: **SC_S/51/123/24**: 勘違い, so "may have mistaken" needs an object. Suggested: `I do not know what you all / may have misunderstood,`
-- [ ] b045: **SC_S/51/126/1**: "force closeness" is stiff. Suggested: `There is no need to force yourselves / to draw close to me.`
-- [ ] b045: **SC_S/51/125/1**: 幸せな方だ is a cold jab. "How fortunate you are." works, but `...What a carefree soul.` is sharper.
-- [ ] b045: **SC_S/51/90/0**: "like a good boy" is singular, but in 91/2 she addresses "you two". Fine if this is the player's choice branch.
-- [ ] b046: **129/3, 131/1** (無理に歩み寄る必要など): "force closeness" is stiff. Better: "There is no need to force ourselves / to get along, is there?" / "There is no need / to force ourselves to get along."
-- [ ] b046: **135/0** (感心してねェで): it's not clear what "it" is in "quit admirin' it". Better: "Idiot, quit standin' there impressed / and fight alongside me!"
-- [ ] b046: **134/34** (俺たちゃ気にいらねェが): the JP subject is "we", but the EN says "I". Better: "Sure, we don't like it, / but we're movin' on the shogunate's orders."
-- [ ] b046: **144/25**: Suzuri is talking to the thugs, but "Fools who bare their fangs" is third person. Better: "You fools who bare your fangs at the shogunate— / learn it with your own flesh—"
-- [ ] b046: **144/17** (この女《アマ》): "witch" is milder than アマ. "ya bitch" would fit the thug better, if the project allows it.
-- [ ] b046: **157/1** (快く引き受けてもらえて): the JP says he agreed willingly. Better: "I'm glad you agreed so readily, / {pr49}."
-- [ ] b047: SC_S/51/189/1 - じゃあ遠慮なく扱き使わせてもらおうかね (I'll work you hard, no holding back) - "hold back / working you" doesn't parse - "Then I won't hold back— / I'll work you to the bone."
-- [ ] b047: SC_S/51/205/1 - こんな時代じゃ (in times like these) - "These are such times." reads oddly - "Times being what they are, / caution is surely needed, eh?"
-- [ ] b047: SC_S/51/206/0 - 難しく考える事はない (no need to overthink it) - "think it so hard" is awkward - "No need to overthink it. / Why, it's simple."
-- [ ] b047: SC_S/51/210/6 - 困った事ができた時でもよい (you may also come when you're in trouble) - the first sentence is a fragment and "Even" muddies the meaning - "Or come when you're in trouble. / I'll lend you my strength too."
-- [ ] b047: SC_S/51/197/14 - まさか (no way) - "Heavens, no." sounds prim for Tokisuza's wry voice - "Hardly. / We just share the road partway."
-- [ ] b047: SC_S/51/197/16 - あ《・》の《・》爺さん (emphasis dots on "that") - the stress is lost - "*That* old man" if the font has italics; otherwise leave it.
-- [ ] b047: SC_S/51/177/15 - 世間じゃ (people in general) - "around here" adds a place the JP doesn't have - "Folks call it a haunted temple, it seems,"
-- [ ] b047: SC_S/51/187/1 - "constables who are constables in name only" repeats itself - "You're not like those corrupt constables / who are lawmen in name only."
-- [ ] b048: SC_S/51/211/0: JP is お前も好きだねェ～, a teasing stock phrase ("you like this stuff too, eh?"). The EN drops も ("too") and the drawn-out ～. Suggest: "Heh, you're into this too, huh~?"
-- [ ] b048: SC_S/51/210/20: JP is んな事いったって ("easy for you to say"). "Even if ya say that" is too literal. Suggest: "Easy for you to say, / but curious is curious, dammit!"
-- [ ] b048: SC_S/51/224/4 and SC_S/51/225/12: JP is 立ち聞きさせてもらってた, which is breezy and cheeky. "havin' ourselves a little listen to somebody's talk" reads stiff. Suggest: "We were just doin' a little / eavesdroppin', is all."
-- [ ] b048: SC_S/51/224/9 and SC_S/51/225/7: JP is 〜が女だったとは… ("who'd have thought… was a woman"). The bare fragment ", a woman..." loses the surprise. Suggest: "Who'd've thought the famous Hinokami / of the Garyukan was a woman..."
-- [ ] b048: SC_S/51/229/1: JP is 黙って聞いてりゃ、いいたい放題いいやがって, and Kyogo is angry. The EN is too literal and the anger comes through soft. Suggest: "Here I am keepin' my mouth shut, / and you just run yours all ya like..."
-- [ ] b048: SC_S/51/223/3 and 223/4: The clause "What I can do for your sake—" is left hanging before "I've thought it over". It reads a little awkwardly. Suggest: 223/3 "won't you give me a chance, just once? / I've been thinkin' about what I can do" and 223/4 "for you, / in my own way."
+- [x] b043: **SC_S/51/25/15**: 以後、お見知り置きを. "I hope we may be acquainted..." is stiff. Suggest "I trust you will remember me..." or "Please remember me hereafter..." (fixed)
+- [x] b043: **SC_S/51/25/24**: この江戸に潜んでいます. "Hiding in this Edo" is a calque. Suggest "That person is / without doubt hiding here in Edo." (fixed)
+- [x] b043: **SC_S/51/25/20**: 大袈裟だな. "Rather a fuss for a mere search for a person" is clunky. Suggest "Indeed, that is a great deal of fuss just to find one person." (fixed)
+- [x] b043: **SC_S/51/15/5**: この御寺の人ですか. "Are you people / of this temple?" reads oddly. Suggest "Are you / from this temple?" (fixed)
+- [x] b043: **SC_S/51/0/24**: 何をいうか. "What are you saying?" is flat for Yukei's indignation. Suggest "What nonsense. I am telling you this for your own good." (fixed)
+- [x] b043: **SC_S/51/25/6**: すいません、戻るのが遅くなって. Suggest "Forgive us. / We are late getting back." That fits Yukei's formal-ish voice better. (fixed)
+- [x] b043: **SC_S/51/4/0**: 愛い奴よのォ is Yosuke putting on a mock-lordly tone, and "sweet fella" drops that. Suggest "Yeah? Yeah!! / What a darlin' fellow you are, {pr42}." (fixed)
+- [x] b044: **SC_S/51/41/15**: The ruby たたかう ("fight") sits over 鬼を斃す ("slay oni"), a deliberate twist. The glossary rule says the English carries the reading's sense, and "defeat oni" only has the kanji meaning. Suggested EN: "I told you before: your job isn't fighting oni." (fixed)
+- [x] b044: **SC_S/51/25/52**: んな事いってもよ, Kyogo pushing back. "Even if ya say so..." is stiff. Suggested EN: "Yeah, but c'mon..." (fixed)
+- [x] b044: **SC_S/51/35/22**: The sentence runs on and "a bit" is clumsy. Suggested EN: "Oh, just the look on your face when you heard where the shop was. Got me curious." (fixed)
+- [x] b044: **SC_S/51/37/0**: 清国 is simply what China was called at the time. "Born in Qing China" suggests feng shui began in the Qing dynasty. Suggested EN: "Feng shui is the art of reading the land that was born in China, the land of Qing." (fixed)
+- [x] b044: **SC_S/51/41/14**: The comma before the verb is awkward. Suggested EN: "And at the root of it all / lies feng shui." (fixed)
+- [x] b044: **SC_S/51/42/0**: Suggested EN: "...Good grief. / And right after I said it, too." (fixed)
+- [x] b044: **SC_S/51/64/0**: さすがは公儀隠密 refers to one person. Suggested EN: "...As expected of a shogunate secret agent." (fixed)
+- [x] b044: **SC_S/51/65/0**: The double negative is clunky. Suggested EN: "Of course. / You could hardly not know." (fixed)
+- [x] b044: **SC_S/51/53/0#cap**: 中庭 means courtyard. Suggested EN: "Ryusenji Courtyard—" (waived: "Ryusenji Temple Garden" is the shared caption for this background in SC_S/212 and SC_Y/2820 too; "garden" is a fair 中庭, and changing one would make them inconsistent)
+- [x] b045: **SC_S/51/100/1**: Yukei repeats Tokisuza's dotted phrase 何が音をたてようと不思議ではない. Her EN is "things go bump" but his is "things make noises", so the echo is lost. Suggested: `Well, it is a very old temple. / It is no wonder if things go bump.` (fixed)
+- [x] b045: **SC_S/51/91/1, 97/0**: the dots on 何が stress "whatever it is". "things go bump" works, but `no matter what makes a sound` would keep the stress. (waived: the note says "things go bump" works; keeping it preserves the echo in 100/1 (Minor 366))
+- [x] b045: **SC_S/51/110/6**: "and some hear a sound or a call, / and whoever comes near—" doesn't hold together as a sentence. Suggested: `and some that, hearing a sound or a call, / fall upon whoever comes near—` (fixed)
+- [x] b045: **SC_S/51/123/8**: the clauses are stacked awkwardly ("The ancient gods, beings of…, as human history changed,"). Suggested: `As human history changed, the ancient gods, beings of yin and yang in harmony,` (fixed)
+- [x] b045: **SC_S/51/123/24**: 勘違い, so "may have mistaken" needs an object. Suggested: `I do not know what you all / may have misunderstood,` (fixed)
+- [x] b045: **SC_S/51/126/1**: "force closeness" is stiff. Suggested: `There is no need to force yourselves / to draw close to me.` (fixed)
+- [x] b045: **SC_S/51/125/1**: 幸せな方だ is a cold jab. "How fortunate you are." works, but `...What a carefree soul.` is sharper. (fixed)
+- [x] b045: **SC_S/51/90/0**: "like a good boy" is singular, but in 91/2 she addresses "you two". Fine if this is the player's choice branch. (waived: 90/0 is a separate choice branch aimed at the hero alone; the note itself says that is fine)
+- [x] b046: **129/3, 131/1** (無理に歩み寄る必要など): "force closeness" is stiff. Better: "There is no need to force ourselves / to get along, is there?" / "There is no need / to force ourselves to get along." (fixed)
+- [x] b046: **135/0** (感心してねェで): it's not clear what "it" is in "quit admirin' it". Better: "Idiot, quit standin' there impressed / and fight alongside me!" (fixed)
+- [x] b046: **134/34** (俺たちゃ気にいらねェが): the JP subject is "we", but the EN says "I". Better: "Sure, we don't like it, / but we're movin' on the shogunate's orders." (fixed)
+- [x] b046: **144/25**: Suzuri is talking to the thugs, but "Fools who bare their fangs" is third person. Better: "You fools who bare your fangs at the shogunate— / learn it with your own flesh—" (fixed)
+- [x] b046: **144/17** (この女《アマ》): "witch" is milder than アマ. "ya bitch" would fit the thug better, if the project allows it. (waived: no profanity ruling in docs/decisions.md; a harsher slur is left for the user to decide)
+- [x] b046: **157/1** (快く引き受けてもらえて): the JP says he agreed willingly. Better: "I'm glad you agreed so readily, / {pr49}." (fixed)
+- [x] b047: SC_S/51/189/1 - じゃあ遠慮なく扱き使わせてもらおうかね (I'll work you hard, no holding back) - "hold back / working you" doesn't parse - "Then I won't hold back— / I'll work you to the bone." (fixed)
+- [x] b047: SC_S/51/205/1 - こんな時代じゃ (in times like these) - "These are such times." reads oddly - "Times being what they are, / caution is surely needed, eh?" (fixed)
+- [x] b047: SC_S/51/206/0 - 難しく考える事はない (no need to overthink it) - "think it so hard" is awkward - "No need to overthink it. / Why, it's simple." (fixed)
+- [x] b047: SC_S/51/210/6 - 困った事ができた時でもよい (you may also come when you're in trouble) - the first sentence is a fragment and "Even" muddies the meaning - "Or come when you're in trouble. / I'll lend you my strength too." (fixed)
+- [x] b047: SC_S/51/197/14 - まさか (no way) - "Heavens, no." sounds prim for Tokisuza's wry voice - "Hardly. / We just share the road partway." (fixed)
+- [x] b047: SC_S/51/197/16 - あ《・》の《・》爺さん (emphasis dots on "that") - the stress is lost - "*That* old man" if the font has italics; otherwise leave it. (waived: the font has no italics; "That" already opens the line)
+- [x] b047: SC_S/51/177/15 - 世間じゃ (people in general) - "around here" adds a place the JP doesn't have - "Folks call it a haunted temple, it seems," (fixed)
+- [x] b047: SC_S/51/187/1 - "constables who are constables in name only" repeats itself - "You're not like those corrupt constables / who are lawmen in name only." (fixed)
+- [x] b048: SC_S/51/211/0: JP is お前も好きだねェ～, a teasing stock phrase ("you like this stuff too, eh?"). The EN drops も ("too") and the drawn-out ～. Suggest: "Heh, you're into this too, huh~?" (fixed)
+- [x] b048: SC_S/51/210/20: JP is んな事いったって ("easy for you to say"). "Even if ya say that" is too literal. Suggest: "Easy for you to say, / but curious is curious, dammit!" (fixed)
+- [x] b048: SC_S/51/224/4 and SC_S/51/225/12: JP is 立ち聞きさせてもらってた, which is breezy and cheeky. "havin' ourselves a little listen to somebody's talk" reads stiff. Suggest: "We were just doin' a little / eavesdroppin', is all." (fixed)
+- [x] b048: SC_S/51/224/9 and SC_S/51/225/7: JP is 〜が女だったとは… ("who'd have thought… was a woman"). The bare fragment ", a woman..." loses the surprise. Suggest: "Who'd've thought the famous Hinokami / of the Garyukan was a woman..." (fixed)
+- [x] b048: SC_S/51/229/1: JP is 黙って聞いてりゃ、いいたい放題いいやがって, and Kyogo is angry. The EN is too literal and the anger comes through soft. Suggest: "Here I am keepin' my mouth shut, / and you just run yours all ya like..." (fixed)
+- [x] b048: SC_S/51/223/3 and 223/4: The clause "What I can do for your sake—" is left hanging before "I've thought it over". It reads a little awkwardly. Suggest: 223/3 "won't you give me a chance, just once? / I've been thinkin' about what I can do" and 223/4 "for you, / in my own way." (fixed)
 - [ ] b049: **SC_S/52/1/10**: The emphasis dots on そ・う・だ・ろ show Yukei pushing Kyogo to play along. "Is that not so" is flat. Suggest "Isn't that RIGHT, Horaiji?"
 - [ ] b049: **SC_S/52/1/12**: なァ？ is more prodding pressure on Kyogo. "Hm?" is weak. Suggest "Right?"
 - [ ] b049: **SC_S/52/1/18**: いつもの事 (with emphasis dots) means "this is his usual habit", part of the bluff. "It happens all the time" is vague. Suggest "This is his usual habit, but—"
@@ -4409,18 +4409,18 @@ Reviewer Minors, one per line: tick `[x]` when fixed or `waived: reason`. The re
 - [ ] S04-2: Kyogo's denial-to-grief arc stays intact on both route branches.
 - [ ] S04-2: "power of our love" keeps its gag, and the mononoke/tsukumogami speech is clear.
 - [ ] S04-2: Every glossary term checked matches.
-- [ ] S05-1: SC_S/51/166/8 - 人(・)の(・)気配 only from Suzuri - The 2nd line is too long and wraps after "can't", so the box shows a stray one-word line ("…one I / can't / sense a single…"). Players will see this. - "That Suzuri girl's the only one I / can't sense any human presence from."
-- [ ] S05-1: SC_S/51/64/0 - さすがは公儀隠密 (said to the hero) - Plural "the shogunate secret agents" reads as if she means a group. It's aimed at the hero. - "Still, to wake at so slight a / sound... As expected of a shogunate secret agent."
-- [ ] S05-1: SC_S/51/0/24 - 何をいうか (Yukei's retort) - "What are you saying?" is flat for a scolding monk. - "Nonsense. I am telling / you this for your own good."
-- [ ] S05-1: SC_S/51/123/24 - 何を勘違いされているかは存じかねますが - "what you all may have mistaken" is clumsy. - "I do not know what you all / may be imagining,"
-- [ ] S05-1: SC_S/51/197/20, 197/22 - Yukei uses contractions ("Don't tell me", "Don't you dare") where he's uncontracted elsewhere in the chapter. That's fine in anger. For 197/20, consider "Surely Enku-sensei has not / come to Edo—?"
-- [ ] S05-1: SC_S/51/25/8 - この女は？ - Kyogo asks about a 細身の少女 (slender girl), so "woman" is a bit off. - "Yuri-chan, who's this girl?"
-- [ ] S05-1: SC_S/51/145/7 - Kosuzu says "bein'", which is Kyogo's dropped-g device. Light drift. - "Okay, okay, quit being / such a greedy pig already."
-- [ ] S05-1: SC_S/51/144/17 - この女(アマ) - "witch" softens the thug's slur. Optional: "ya bitch!!"
-- [ ] S05-1: Callbacks: Oyo/Yoshiwara, fox wedding → harvest god → fox lore, "twin brothers" → Suzuri's "Brothers...", Kisaragi name list → antique shop, "human's sword" taunt.
-- [ ] S05-1: Tokisuza's emphasised cover-up lines ("me? I didn't hear a thing").
-- [ ] S05-1: Voices: Inugami, Enku and Mifuyu are consistent all chapter.
-- [ ] S05-1: No reveal is given away early.
+- [x] S05-1: SC_S/51/166/8 - 人(・)の(・)気配 only from Suzuri - The 2nd line is too long and wraps after "can't", so the box shows a stray one-word line ("…one I / can't / sense a single…"). Players will see this. - "That Suzuri girl's the only one I / can't sense any human presence from." (fixed)
+- [x] S05-1: SC_S/51/64/0 - さすがは公儀隠密 (said to the hero) - Plural "the shogunate secret agents" reads as if she means a group. It's aimed at the hero. - "Still, to wake at so slight a / sound... As expected of a shogunate secret agent." (fixed)
+- [x] S05-1: SC_S/51/0/24 - 何をいうか (Yukei's retort) - "What are you saying?" is flat for a scolding monk. - "Nonsense. I am telling / you this for your own good." (fixed)
+- [x] S05-1: SC_S/51/123/24 - 何を勘違いされているかは存じかねますが - "what you all may have mistaken" is clumsy. - "I do not know what you all / may be imagining," (fixed)
+- [x] S05-1: SC_S/51/197/20, 197/22 - Yukei uses contractions ("Don't tell me", "Don't you dare") where he's uncontracted elsewhere in the chapter. That's fine in anger. For 197/20, consider "Surely Enku-sensei has not / come to Edo—?" (fixed)
+- [x] S05-1: SC_S/51/25/8 - この女は？ - Kyogo asks about a 細身の少女 (slender girl), so "woman" is a bit off. - "Yuri-chan, who's this girl?" (fixed)
+- [x] S05-1: SC_S/51/145/7 - Kosuzu says "bein'", which is Kyogo's dropped-g device. Light drift. - "Okay, okay, quit being / such a greedy pig already." (fixed)
+- [x] S05-1: SC_S/51/144/17 - この女(アマ) - "witch" softens the thug's slur. Optional: "ya bitch!!" (waived: no profanity ruling in docs/decisions.md and the note marks it optional; left for the user)
+- [x] S05-1: Callbacks: Oyo/Yoshiwara, fox wedding → harvest god → fox lore, "twin brothers" → Suzuri's "Brothers...", Kisaragi name list → antique shop, "human's sword" taunt. (waived: praise/summary of callbacks, nothing to change)
+- [x] S05-1: Tokisuza's emphasised cover-up lines ("me? I didn't hear a thing"). (waived: praise, nothing to change)
+- [x] S05-1: Voices: Inugami, Enku and Mifuyu are consistent all chapter. (waived: praise, nothing to change)
+- [x] S05-1: No reveal is given away early. (waived: praise, nothing to change)
 - [ ] S05-2: SC_S/52/87/1 - 如月は… / 名乗り得る姓のひとつ - the sentence starts in 87/0 "Kisaragi is..." and 87/1 restarts it with "It is one of", so the line stutters - "One of the surnames the one / I seek might go by—"
 - [ ] S05-2: SC_S/52/140/2 - あの老人のいっていた裏口 - "back gate", but the old man said "back door" (108/2), so the callback is weaker - "Let us go and see. To the back door / the old man spoke of."
 - [ ] S05-2: SC_S/52/150/39, 154/8 - あの手の傷 - in 109/12 Suzuri noticed a "scar"; here it is a "wound", which loosens the link - "So that scar on his hand was..."

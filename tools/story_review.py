@@ -71,10 +71,10 @@ def todo() -> list:
     return [l.split("\t")[0].strip() for l in r.stdout.splitlines() if (CH / f"{l.split(chr(9))[0].strip()}.txt").exists()]
 
 
-def apply(ch: str) -> int:
+def apply(ch: str, rep: Path = REP, tag: str = "rv_") -> int:
     """Fixes of one story report -> batch work/tl/rv_<ch> with only those rows (source rows from the b*.tsv)."""
     # 【Name】 inside a row is the continuation-page speaker tag the renderer adds; reviewers copy it into fixes
-    fx = {k: re.sub(r"\s*【[^】]*】\s*", " ", v).strip() for k, v in fixes((REP / f"{ch}.md").read_text("utf-8")).items()}
+    fx = {k: re.sub(r"\s*【[^】]*】\s*", " ", v).strip() for k, v in fixes((rep / f"{ch}.md").read_text("utf-8")).items()}
     src = {}
     for p in sorted(TL.glob("b*.tsv")):
         if not p.name.endswith(".out.tsv"):
@@ -83,7 +83,7 @@ def apply(ch: str) -> int:
                     src.setdefault(l.split("\t")[0], l)
     # ids that are no batch row are copies of a shared line: rv_<ch>_ctx, merged with --single
     ctx = [k for k in fx if k not in src]
-    for name, rows in ((f"rv_{ch}", list(src)), (f"rv_{ch}_ctx", ctx)):
+    for name, rows in ((f"{tag}{ch}", list(src)), (f"{tag}{ch}_ctx", ctx)):
         for suf in ("" if rows else ".tsv", "" if rows else ".out.tsv"):  # no stale batch from an older report
             if suf:
                 (TL / f"{name}{suf}").unlink(missing_ok=True)
@@ -93,12 +93,12 @@ def apply(ch: str) -> int:
     return len(fx)
 
 
-def merge(ch: str) -> str:
+def merge(ch: str, rep: Path = REP, tag: str = "rv_") -> str:
     """apply, then merge rv_<ch> (--overwrite) and rv_<ch>_ctx (--single), dropping rows batches.py check rejects
     (over a field's bytes, off-glossary, control codes) so the rest still lands."""
-    apply(ch)
+    apply(ch, rep, tag)
     done = []
-    for name, extra in ((f"rv_{ch}", []), (f"rv_{ch}_ctx", ["--single"])):
+    for name, extra in ((f"{tag}{ch}", []), (f"{tag}{ch}_ctx", ["--single"])):
         if not (TL / f"{name}.tsv").exists():
             continue
         bt = [sys.executable, "-X", "utf8", str(ROOT / "tools/batches.py")]
