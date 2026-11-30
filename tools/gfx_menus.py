@@ -288,7 +288,8 @@ MENU_RECTS = ";".join(f"0,{a - 2},126,{b - a + 6}" for a, b in MENU_Y)
 
 # The hub / pre-battle menus draw single 25x25 cells of this sheet (insert.CELL_X), so a word must lie in the cells
 # its kanji held: row -> [(first cell, cells, word)]. 寄り道|設定, 編成|読込, 記録|辞書 are separate buttons.
-MENU_CELLS = {0: [(0, 3, "Side Trip"), (3, 2, "Settings")], 1: [(0, 2, "Formation"), (2, 2, "Load")],
+# Optional 4th field: x shift inside the cells (the hub draws 寄り道's 3 cells 5 px left of the column centre).
+MENU_CELLS = {0: [(0, 3, "Side Trip", 5), (3, 2, "Settings")], 1: [(0, 2, "Formation"), (2, 2, "Load")],
               5: [(0, 2, "Save"), (2, 2, "Book")], 6: [(0, 4, "Next Episode")], 7: [(0, 4, "Start Battle")],
               8: [(0, 4, "Set Schedule")]}
 
@@ -299,8 +300,9 @@ def menu_sheet(img):
         img = erase(img, (0, a - 2, 126, b - a + 6), "clear")
         if r not in MENU_CELLS:  # rows no menu draws cell by cell
             put(img, t, (2, a - 1, 122, 20), PB, 17, align="l", minx=0.8, **kw)
-        for c, n, word in MENU_CELLS.get(r, []):
-            put(img, word, (25 * c + 1, a - 1, 25 * n - 2, 20), PB, 17, minx=0.6, min_size=13, **kw)
+        for c, n, word, *dx in MENU_CELLS.get(r, []):
+            dx = dx[0] if dx else 0
+            put(img, word, (25 * c + 1 + dx, a - 1, 25 * n - 2, 20), PB, 17, minx=0.6, min_size=13, **kw)
     return img
 
 
