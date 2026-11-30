@@ -2,7 +2,36 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 8. QA in the emulator (session bm: visual-QA gate green; left: text coverage, inkbox, stress saves).
+- **Phase:** 8. QA in the emulator (session bn: left: text coverage (segment warp), inkbox rows, stress tour + vqa).
+- **Session bn (Phase 8, worker ended at context limit; NOT rebuilt since bm: build/ is still `3f449ba4`):**
+  - **Text coverage run done** (`work/qa/cover_all.log`, 253 scenes + 4 earlier): **2760 / 14827 segments shown**.
+    Fixed first: the old STOP never fired (hub is mode 2 like ADV); `textcover_adv.lua` now stops after IDLE=9000
+    frames with no new segment, `cover.py --resume` skips finished scenes. The previous run had died with
+    0xC0000142 when its worker's terminal closed: start long runs detached (PowerShell `Start-Process ...
+    -WindowStyle Hidden`). **Next:** play-out from segment 0 with the first choice reaches little (battles end the
+    run, branches). Add a segment warp: in the Lua, once the scene table (ctx+0x90) loads, copy u16[TARGET] over
+    u16[0] (so segment 0 starts at TARGET; log by matching the pointer against every segment start, not ctx+0xa6),
+    run per scene from its lowest unshown segment, repeat until no progress; waive the rest in
+    `docs/text_unshown.tsv` with reasons.
+  - **Even-length centred strings** (game centres by bytes in 16 px 2-letter cells; odd = 4 px off): battle help
+    `[Turn Flow][Tactics]` / `to learn more.`; OV_DISC `Wrong disc loaded.` / `No disc is inserted.`; OV_SLG
+    `Is that alright?`, `     Please confirm.` (x2). Strings prefixed by a runtime name can't be fixed this way.
+    Other odd candidates in centred groups: run the snippet idea "odd letter count in saveload.misc / ov_* /
+    slps_033.battle" and check each against a shot.
+  - **inkbox gate:** `tools/inkbox_gate.py` runs `docs/inkbox.tsv` (choice ok; battle_tutorial fails on the old build
+    and rows 1-2 read 0/0 margins: re-pick rects/--diff on the new b162 tour). Still to add rows: battle prompt
+    (b000 move), disc box (lid_at.lua run), kawaraban grid (new entry `kawaraban_grid`), hub menu, equip red bar,
+    title menu, staff roll.
+  - **Stress saves:** money = save u32 **0x1CF8** (save_layout.txt; 0x1CA0-0x1D00 has words that hang the hub).
+    Max player name = **3 full-width chars** + NUL (a 4th char: load says "corrupted"). New entries:
+    `stress_money_buy`, `stress_money_sell` (100 items, scrolled to the end), `stress_name_battle`,
+    `stress_name_s322/s272/s121` (warp `name=HEX` writes the name at release), `kawaraban_grid`. Regen ok on the old
+    build except stress_name_battle (route fixed after, not rerun). Not yet toured / vqa'd. 99999999 mon fits.
+  - **Open bug:** shop buy list prices `5800mon` run under the scroll bar (`mo` + half `n`). One of the three EXE
+    `文` strings (SLPS_033.30@D3E90 / @D4228 / @D4264, max 2) is the list column: build once with distinct test
+    values, look at `stress_money_buy`, then set that one to `''` (the sell list shows bare numbers too).
+  - Next in order: build, regen `b000* b162 disc_prompt kawaraban_grid stress_*`, tour + vqa them, inkbox rows,
+    the `文` fix, then the segment-warp coverage.
 - **Session bm (Phase 8):**
   - Full regen + tour 831/831 (the 10 late entries need `regen.py <names> --frames 40000`), vqa: 30 issues -> s61
     page split fixed (one page now); the rest re-reviewed by the review agent with lead notes (`tools/vqa.py

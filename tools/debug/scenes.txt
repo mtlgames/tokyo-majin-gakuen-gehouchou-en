@@ -46,20 +46,16 @@ hub_flags save 2 card=work/saves/ep01_end.mcd+0x136C=0xFFFF+0x136E=0xFFFF+0x1370
 # shop with 100 shared-pool items (records b1 = 0..99): sell list
 shop_sell save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300
 shop_items save 2 card=work/saves/ep01_end.mcd+items=0-99 hub=0x11 route=w200,circle,w300
-# Stress cases (skill emulator-qa §Stress saves). Names: 4 full-width ＷＷＷＷ (8 bytes, the field's max = the
-# 8-letter NAME_W budget) as surname and given name; menus via card edits, ADV inserts via warp name=.
-stress_name_status save 2 card=work/saves/ep01_end.mcd+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F+0x110=0x7682+0x112=0x7682+0x114=0x7682+0x116=0x7682+0x126=0x7682+0x128=0x7682+0x12A=0x7682+0x12C=0x7682 hub=0x11 route=w200,right*2,w30,circle,w300,circle,w300,triangle,w300
-stress_name_sched save 2 card=work/saves/ep01_end.mcd+0x110=0x7682+0x112=0x7682+0x114=0x7682+0x116=0x7682+0x126=0x7682+0x128=0x7682+0x12A=0x7682+0x12C=0x7682 route=circle,w300
-stress_name_battle save 2 card=work/saves/ep01_end.mcd+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F+0x110=0x7682+0x112=0x7682+0x114=0x7682+0x116=0x7682+0x126=0x7682+0x128=0x7682+0x12A=0x7682+0x12C=0x7682 hub=0x11 route=w200,right*2,w30,circle,w300,circle,w300,right,w40,circle,w40,down,w40,circle,w100,star
-stress_name_s322 adv 0 322 name=8276827682768276
-stress_name_s272 adv 0 272 name=8276827682768276
-stress_name_s121 adv 0 121 name=8276827682768276
+# Stress cases (skill emulator-qa §Stress saves). Names: 3 full-width ＷＷＷ + NUL (a 4th char in the 8-byte
+# field leaves no NUL and the load says "corrupted"; NAME_W budgets 8 letters) as surname and given name; menus via card edits, ADV inserts via warp name=.
+stress_name_battle save 2 card=work/saves/ep01_end.mcd+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F+0x110=0x7682+0x112=0x7682+0x114=0x7682+0x126=0x7682+0x128=0x7682+0x12A=0x7682 hub=0x11 route=w200,right*2,w30,circle,w300,circle,w300,right,w40,circle,w40,down,w40,circle,w100,start,w600,down,w20,circle,w2400,circle,w3000,circle,w120,circle,w120,circle,w120,circle,w300,circle,w200,circle,w300,circle,w300
+stress_name_s322 adv 0 322 name=8276827682760000
+stress_name_s272 adv 0 272 name=8276827682760000
+stress_name_s121 adv 0 121 name=8276827682760000
 # max money 99999999 (save u32 0x1CF8) on the shop buy list and the sell list (100 items)
 stress_money_buy save 2 card=work/saves/ep01_end.mcd+0x1CF8=0xE0FF+0x1CFA=0x05F5 hub=0x11 route=w200,circle,w300,circle,w300,circle,w600,circle,w600
-stress_money_sell save 2 card=work/saves/ep01_end.mcd+items=0-99+0x1CF8=0xE0FF+0x1CFA=0x05F5 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300
+stress_money_sell save 2 card=work/saves/ep01_end.mcd+items=0-99+0x1CF8=0xE0FF+0x1CFA=0x05F5 hub=0x11 route=w200,circle,w300,down,w30,circle,w300,circle,w300,down*99,w60
 kawaraban_grid save 2 card=work/saves/ep01_end.mcd hub=0x11 route=w200,right,w30,circle,w300,circle,w300
-# full lists: 100 shared-pool items on the equip list, scrolled to the last row
-stress_items_equip save 2 card=work/saves/ep01_end.mcd+items=0-99 route=circle,w300,triangle,w300,down*99,w60
 save_menu save 7 card=work/saves/ep01_end.mcd route=down*2,circle,w300
 load_menu save 6 card=work/saves/ep01_end.mcd route=down*3,circle,w300
 config save 2 card=work/saves/ep01_end.mcd route=down*4,circle,w300

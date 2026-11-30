@@ -1,0 +1,4 @@
+# Centred boxes checked by tools/inkbox_gate.py (skill inkbox.py per row): name, shot, rects (x,y,w,h inside the box), inkbox options, note
+# The game centres by bytes in 2-letter 16 px cells: an odd-length English string sits 4 px off, so centred strings are kept even.
+choice	work/qa/tour/y1223/f000300.png	16,80,288,80	--ink 255,255,255	choice box, longest option (SC_Y/1223@32, 32 letters)
+battle_tutorial	work/qa/tour/b162/f000300.png	48,73,224,17 48,91,224,15 48,108,224,16 48,127,224,17	--diff 60	first-battle help box (SLPS_033.30@FAC..@F64, all even since session bn)
