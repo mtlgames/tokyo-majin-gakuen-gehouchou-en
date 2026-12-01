@@ -2,7 +2,17 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs).
+- **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
+  v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session bt (done):** all 14 `docs/review-notes.tsv` notes. Options labels in full (Sound, Vibration, Ally/Foe
+  Animation; D31: `insert.MOVED`, 2 more libcd strings in `FREE_EXE`, group `slps_033.options` box 14; shot
+  `work/qa/tour/config/final.png`, centred). Detour help line was already fixed (stale tour frame; reshot).
+  Graphics redone: bgpic feng 40-52 in kenpuuchou's style (D32, `fonts/LiberationSansNarrow-*`, GPL-2.0 + font
+  exception to verify before release), menus BGPIC 30 Uraga plate, efceat_misc 396 (Miss!/Evade!) 403 521 377 202,
+  signs BGSCR 39 40 50 51 52 (no plates; Magami/Academy stacked), all 68 episode cards redesigned. Checked offline
+  (encode, outside, compare sheets) only; not yet seen in-game. Build `9251ce7e`/`393584ad`/`159ac532`, check 0.
+  Open: episode titles vary 11-17 px (Kaushan too wide for the 52 px column; a narrower brush font would allow one
+  size); BGSCR 39/40 labels small (11 px rotated); 396 "Evade!" ~2 px over its old slot (untested in battle).
 - **Next:** the user decides on publishing `release/1.0/TMGG_EN_v1.0.zip` (`tools/release.py` exit 0: build disc 1
   `77dfb842` / 2 `866d210e` / 3 `8b389dca`, check, smoke, jp_left, story gate 90/90, tour gate waived (text-only
   since toured build `42f74574`; spot regen s171 s181 s192), textcover 14827/14827, inkbox all centred, xdelta

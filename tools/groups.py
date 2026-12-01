@@ -31,7 +31,8 @@ FAMILY = {
 
 # string offset >= lo -> screen (highest lo first); the tty/debug strings between are kind noise in script/data
 EXE_SPLIT = {
-    "slps_033": ((0xD3A28, "label"), (0xC5528, "numeral"), (0x2B7C, "shop"), (0xA9C, "battle"), (0, "kanji")),
+    # options: 振動 音響, written out in full (D31)
+    "slps_033": ((0xD3B48, "label"), (0xD3B3C, "options"), (0xD3A28, "label"), (0xC5528, "numeral"), (0x2B7C, "shop"), (0xA9C, "battle"), (0, "kanji")),
 }
 # character-picker pages, not lines (decision D10: they stay Japanese): name entry kana/kanji/英数 grid rows
 PICKER = {"DATS/ADV/NAME.MFP": (0x34, 0x43BB)}

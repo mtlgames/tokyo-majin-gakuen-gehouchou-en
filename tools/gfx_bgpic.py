@@ -136,15 +136,17 @@ NARR = [
 RED = (248, 0, 0, 255)
 WHITE = (248, 248, 248, 255)
 
-FENG = {
-    "title": "Feng Shui",
-    "p1": "An art of divination handed down in China since ancient times. Using yin and yang and the Five Phases "
-          "(Wood, Fire, Earth, Metal, Water), it reads the land and its directions, and judges fortune and "
-          "misfortune from the generating and overcoming relations. Its source is the flow of ki, called the "
-          "dragon veins, and the place where the flow of the dragon veins gathers is called a dragon point.",
-    "p2": "And so—it was said that one who mastered those dragon veins would know the Supreme Ultimate, "
-          "born of yin and yang, and could govern all things in creation...",
-}
+# Feng Shui page, centred line by line like the sister game's; True = a long rule (Japanese ――) follows the line
+FENG = [
+    ("Feng shui", True), ("An ancient Chinese art of divination.", False),
+    ("Through yin and yang and the Five Phases", False), ("(Wood, Fire, Earth, Metal, Water),", False),
+    ("it reads the land and its directions,", False), ("and judges fortune and misfortune", False),
+    ("from how they generate and overcome each other.", False), ("Its source is the flow of ki", True),
+    ("called the dragon veins. The place where", False), ("the veins' flow gathers is called a dragon point.", False),
+    ("And so", True), ("it was said that one who mastered the dragon veins", False),
+    ("would know the Supreme Ultimate, born of yin and yang,", False), ("and could govern all things in creation...", False),
+]
+RULE = 34
 STATIONS = [  # (pill interior x,y,w,h holding the kanji, English)
     ((1, 75, 17, 80), "Kobotoke"), ((37, 70, 17, 78), "Komagino"), ((75, 95, 17, 75), "Yokoyama"),
     ((111, 118, 17, 77), "Hino"), ((148, 93, 17, 75), "Fuchu"), ((179, 78, 17, 74), "Fuda Gojuku"),
@@ -242,31 +244,35 @@ def feng_frames(frames):
     """frames: {tim: (orig, pal)} 40..52 -> {tim: image}. English revealed in proportion to the Japanese ink."""
     ink = {k: int((np.array(o.convert("RGB")).sum(axis=2) > 150).sum()) for k, (o, _) in frames.items()}
     lo, hi = ink[40], ink[52]
-    fb = font("PTSansNarrow-Bold.ttf", 17)
-    for size in range(17, 11, -1):  # largest size whose wrapped text fits under the title
-        f = font("PTSansNarrow-Bold.ttf", size)  # the regular weight's 1 px stems drop out at this size
-        L = [(l, "p") for l in wrap(FENG["p1"], f, 290)] + [("", "p")] + [(l, "p") for l in wrap(FENG["p2"], f, 290)]
-        if 46 + len(L) * (size + 3) <= 218:
+    meas = ImageDraw.Draw(Image.new("L", (4, 4)))
+    for size in range(18, 10, -1):  # largest size whose widest line fits
+        f = font("LiberationSansNarrow-Regular.ttf", size)
+        if max(meas.textlength(t, font=f) + (RULE + 2 if r else 0) for t, r in FENG) <= 304:
             break
-    LH = size + 3
-    total = sum(len(l) for l, _ in L)
+    LH = size + 2
+    top = (224 - LH * len(FENG)) // 2
+    total = sum(len(t) + (3 if r else 0) for t, r in FENG)
     out = {}
     for k, (orig, pal) in frames.items():
         base = orig.copy()
         clear(base, (0, 0, orig.width, orig.height), bgcol(orig))
-        items = [((15, 10), FENG["title"], fb, RED, "la", 0, None)]
         frac = 0 if k == 40 else max(0.0, (ink[k] - lo) / (hi - lo))
         left = round(frac * total)
-        y = 46
-        for l, _ in L:
-            t = l[:max(0, left)]
-            left -= len(l)
-            if t:
-                items.append(((15, y), t, f, RED, "la", 0, None))
-            y += LH
+        items, bars = [], []
+        for i, (t, r) in enumerate(FENG):
+            y = top + i * LH
+            tw = meas.textlength(t, font=f)
+            x = (320 - tw - (RULE + 2 if r else 0)) / 2
+            if left > 0:
+                items.append(((x, y), t[:left], f, RED, "la", 0, None))
+            left -= len(t)
+            if r and left > 0:
+                bars.append((x + tw + 2, y + size * 0.62, min(RULE, RULE * left / 3)))
+            left -= 3 if r else 0
         lay = text_layer(orig.size, items)
         d = ImageDraw.Draw(lay)
-        d.rectangle((15, 34, 304, 34), fill=RED)
+        for x, y, w in bars:
+            d.rectangle((round(x), round(y), round(x + w) - 1, round(y) + 1), fill=RED)
         out[k] = gfx.snap(Image.alpha_composite(base, lay), pal)
     return out
 

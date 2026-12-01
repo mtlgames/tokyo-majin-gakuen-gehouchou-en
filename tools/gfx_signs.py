@@ -11,7 +11,7 @@ from PIL import Image
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import gfx  # noqa: E402
-from gfx_menus import CZ, PB, bright, erase, finish, put  # noqa: E402
+from gfx_menus import CZ, PB, bright, erase, finish, label, put  # noqa: E402
 
 INK = (36, 22, 10, 255)
 
@@ -56,29 +56,75 @@ ST40 = [("Kuronoda", (14, 80, 13, 64), "黒野田"), ("Amida", (47, 68, 17, 64),
         ("Shirano", (76, 68, 15, 56), "白野"), ("Naka-Hatsukari", (107, 78, 17, 60), "中初狩"),
         ("Shimo-Hatsukari", (135, 80, 16, 66), "下初狩"), ("Kami-Hanasaki", (169, 100, 13, 60), "上花咲"),
         ("Shimo-Hanasaki", (200, 106, 16, 66), "下花咲"), ("Otsuki", (242, 128, 10, 40), "大月"),
-        ("Komabashi", (272, 130, 10, 40), "駒橋"), ("Saruhashi", (305, 126, 12, 42), "猿橋"),
-        ("Katsura River", (164, 18, 16, 36), "桂川"), ("Mount Fuji", (75, 166, 16, 44), "富士山")]
+        ("Komabashi", (272, 130, 10, 40), "駒橋"), ("Saruhashi", (305, 108, 12, 50), "猿橋"),
+        ("Katsura River", (164, 11, 16, 40), "桂川"), ("Mount Fuji", (75, 166, 16, 44), "富士山")]
+
+
+COLS = {"Yoshino": (227, 243), "Yose": (253, 271)}       # interior columns of pills the detection misreads
+# bare labels (no pill): wider/taller area to clean than the English occupies
+CLEAN = {"Kobotoke Pass": (256, 4, 26, 56), "Katsura River": (158, 8, 28, 36)}
+
+
+def lettering(img, box, name="", thr=120, pad=4, grow=2):
+    """Inpaint dark lettering between the pill's outline columns (found around the box); paper colour diffused in."""
+    x, y, w, h = box
+    a = np.array(img).astype(float)
+    lum = a[..., :3].sum(axis=2) / 3
+    # the pill outline = the nearest columns left and right of the box centre that are dark on most rows
+    frac = (lum[y:y + h] < thr).mean(axis=0)
+    cx = x + w // 2
+    left = [c for c in range(cx - 6, cx - 14, -1) if frac[c] > 0.4]   # pills are ~17 px wide: look 6..13 px out
+    right = [c for c in range(cx + 6, min(cx + 14, img.width)) if frac[c] > 0.4]
+    xa = (left[0] + 1) if left else x
+    xb = (right[0]) if right else x + w
+    if name in COLS:   # outline detection fooled by a glyph column
+        xa, xb = COLS[name]
+    if name in CLEAN:
+        xa, xb = x, x + w
+    # rows beyond the box: only dark blobs clear of the outline columns (pill caps run into them, glyph strokes don't)
+    from scipy import ndimage
+    ya, yb = y - 10, y + h + 10
+    if xb - xa < 6:
+        xa, xb = x, x + w
+    ya, yb = max(0, ya), min(img.height, yb)
+    box = (xa, ya, xb - xa, yb - ya)
+    dark = lum[ya:yb, xa:xb] < thr
+    lab, n = ndimage.label(dark, structure=np.ones((3, 3)))
+    side = set(lab[:, 0]) | set(lab[:, -1])
+    mask = np.isin(lab, [i for i in range(1, n + 1) if i not in side])
+    mask[y - ya:y - ya + h, 3:-3] |= dark[y - ya:y - ya + h, 3:-3]
+    return erase(img, box, "diffuse", lambda r: mask, grow=grow)
 
 
 def stations(lst):
     def fn(img):
         for t, box, _ in lst:
-            img = erase(img, box, "diffuse", lambda r: r[..., :3].sum(axis=2) / 3 < 120, grow=1)
+            img = lettering(img, CLEAN.get(t, box), t)
         for t, box, _ in lst:
             vtext(img, t, box, size=11)
         return img
     return fn
 
 
+def stack(img, text, box, size, font=CZ, ink=(30, 18, 8, 255), **kw):
+    """Upright letters stacked down the sign column, one slot per letter."""
+    x, y, w, h = box
+    slot = h / len(text)
+    for i, c in enumerate(text):
+        lay = label(c, font, size, fill=ink, **kw)
+        img.alpha_composite(lay, (round(x + (w - lay.width) / 2), round(y + slot * (i + .5) - lay.height / 2)))
+
+
 def gate(line):
-    def fn(img, box):
-        img = erase(img, box, "diffuse", lambda r: r[..., :3].sum(axis=2) / 3 < 95, grow=4)
-        put(img, line, (122, box[1] + 10, 84, 60), CZ, 26, wght=800, fill=(30, 18, 8, 255), minx=0.7)
+    def fn(img, box, lbox, size):
+        img = erase(img, box, "diffuse", lambda r: r[..., :3].sum(axis=2) / 3 < 100, grow=3)
+        stack(img, line.upper(), lbox, size, wght=800)
         return img
-    return lambda img: fn(img, GATE_BOX[line])
+    return lambda img: fn(img, *GATE_BOX[line])
 
 
-GATE_BOX = {"Magami": (121, 80, 86, 140), "Academy": (121, 4, 86, 130)}
+# sign face without the bevel: ((x, y, w, h), letter size)
+GATE_BOX = {"Magami": ((127, 80, 77, 144), (128, 86, 72, 122), 24), "Academy": ((127, 0, 77, 132), (128, 6, 72, 120), 20)}
 
 SPECS = {}
 for k, (en, jp) in KEEP.items():

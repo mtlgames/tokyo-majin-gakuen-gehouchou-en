@@ -74,6 +74,16 @@ def inpaint(a, mask, iters=80, skip=None):
         fill = mask & ~known & (wsum > 0)
         cur[fill] = acc[fill] / wsum[fill][:, None]
         known = known | fill
+    # relax to a smooth (harmonic) fill: the wavefront alone leaves streaks across big masks
+    src = np.zeros(mask.shape, bool) if skip is None else skip & ~mask
+    for _ in range(400):
+        acc = np.zeros(a.shape)
+        wsum = np.zeros(mask.shape)
+        for dy, dx in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            w = ~np.roll(src, (dy, dx), (0, 1))
+            acc += np.roll(cur, (dy, dx), (0, 1)) * w[..., None]
+            wsum += w
+        cur[mask] = (acc / np.maximum(wsum, 1)[..., None])[mask]
     return cur
 
 
@@ -131,6 +141,27 @@ def draw_text(layer, xy, text, f, fill, anchor, halo=None):
         d.text(xy, text, font=f, fill=fill, anchor=anchor)
 
 
+XS = 0.85  # horizontal condense of the brush title: Kaushan is wide for a 52 px column
+
+
+def put(layer, x, y, text, f, fill, xs=1.0, spacing=0, center=False):
+    """Draw text with its top at y, right edge (or centre) at x; xs condenses horizontally, spacing = extra px per letter."""
+    w = int(sum(f.getlength(c) + spacing for c in text)) + 6
+    m = Image.new("L", (w, int(f.size * 1.6)), 0)
+    d = ImageDraw.Draw(m)
+    if f.size <= 11:
+        d.fontmode = "1"  # no antialias at small sizes
+    cx = 2.0
+    for c in text:
+        d.text((int(round(cx)), 2), c, font=f, fill=255)
+        cx += f.getlength(c) + spacing
+    tw = (cx - spacing - 2) * xs
+    if xs != 1.0:
+        m = m.resize((max(1, int(round(w * xs))), m.height), Image.LANCZOS)
+    x0 = x - tw / 2 if center else x - tw
+    layer.paste(Image.new("RGBA", m.size, (*fill, 255)), (int(round(x0 - 2 * xs)), int(y) - 2), m)
+
+
 def card(k):
     orig = gfx.original(GRP, k)
     pal = gfx.palette(GRP, k)
@@ -149,38 +180,41 @@ def card(k):
     dark = (lum < bg - 9) & (mx - mn < 90)
     red = (ai[..., 0] > 230) & (ai[..., 1] < 60) & (ai[..., 2] < 60)
     zone = (xx >= 40) & (xx <= 95)
-    top = zone & (yy <= 42) & (yy >= 8)
+    top = zone & (yy <= 42) & (yy >= 6)
     cm = red & top
     cy, cx = np.where(cm)[0].mean(), np.where(cm)[1].mean()
     circ = (xx - cx) ** 2 + (yy - cy) ** 2 <= 6.0 ** 2
     n = JPLEN.get(jp, 2)
-    tzone = (xx >= 44) & (xx <= 95) & (yy >= 43)
+    tzone = (xx >= 58) & (xx <= 95) & (yy >= 43)  # left of x=58 is the figure, never text
     pzone = (xx >= 60) & (xx <= 92) & (yy >= 84) & (yy <= 112) & (ai[..., 0] > 200) & (ai[..., 1] < 100) & (ai[..., 2] < 100) \
         if j in PART else np.zeros_like(dark)
+    # dark anti-aliased edges of the old part label: reddish/dark pixels within 3 px of its bright red
+    pzone |= dilate(pzone, 3) & (yy >= 84) & (yy <= 112) & (xx >= 60) & ((ai[..., 0] - ai[..., 1] > 25) | (lum < 120))
     mask = ((dark & top & ~circ & (xx <= 94)) | (dark & tzone & (xx >= 44) & (xx <= 94) & (yy <= 44 + 23 * n + 12)) | pzone)
     # old digit inside the circle -> plain red
     inside = dark & circ
-    mask = dilate(mask, 3) & (xx <= 94)
+    mask = dilate(mask, 2) & (xx <= 94) & (yy >= 6)
     disc = (xx - cx) ** 2 + (yy - cy) ** 2 <= 8.5 ** 2  # old digit lives here: never a colour source
-    a2 = inpaint(a[..., :3], mask & ~circ, skip=((ai[..., 0] - ai[..., 1] > 25) & (ai[..., 1] < 110) & (ai[..., 2] < 110) & (ai[..., 3] > 0)) | (yy < 8) | (xx >= 95) | disc)
+    a2 = inpaint(a[..., :3], mask & ~circ, skip=((ai[..., 0] - ai[..., 1] > 25) & (ai[..., 1] < 110) & (ai[..., 2] < 110) & (ai[..., 3] > 0)) | (yy < 6) | (xx >= 95) | disc)
     new = np.dstack([a2, np.where(mask, 255, a[..., 3])])  # black ink pixels are alpha 0 in the TIM
     new[(xx - cx) ** 2 + (yy - cy) ** 2 <= 7.4 ** 2] = (*RED, 255)
     layer = Image.fromarray(new.clip(0, 255).astype("uint8"))
     # English
-    cxr = int(round(cx))
+    # red seal with white numeral, spaced label, red hairline, condensed brush title; all right-aligned at x=93
     if ep is None:
-        draw_text(layer, (93, 32), "FINAL EPISODE", sans(10), INK, "ra")  # nothing above y=13: the game prints play time there
+        put(layer, 93, 31, "FINAL EPISODE", sans(10), INK, 1, 0)  # nothing above y=13: the game prints play time there
     else:
-        draw_text(layer, (cxr, 32), "EPISODE", sans(10), INK, "ma")
-        draw_text(layer, (cxr, int(round(cy)) + 1), str(ep), sans(11), INK, "mm")
+        put(layer, 93, 31, "EPISODE", sans(10), INK, 1, 1)
+        put(layer, int(round(cx)), int(round(cy)) - 6, str(ep), sans(11), (255, 255, 255), 1, 0, center=True)
+    ImageDraw.Draw(layer).line([(51, 44), (93, 44)], fill=RED)
     title = EN[jp]
-    f, size, lines = fit(title, brush, 66, 52, 18)
-    lh = size * 1.25
-    y0 = 47
-    for i, t in enumerate(lines):
-        draw_text(layer, (92, y0 + i * lh), t, f, INK, "ra")
+    f, size, lines = fit(title, brush, 52 / XS, 62, 17, floor=11)
+    y = 48
+    for t in lines:
+        put(layer, 93, y, t, f, INK, XS)
+        y += int(size * 1.2)
     if j in PART:
-        draw_text(layer, (92,y0 + len(lines) * lh + 2), f"PART {PART[j]}", sans(9), (248, 16, 16), "ra")
+        put(layer, 93, y + 1, f"PART {PART[j]}", sans(9), RED, 1, 1)
     en = f"Episode {ep}: {title}" if ep else f"Final Episode: {title}"
     if j in PART:
         en += f", Part {PART[j]}"

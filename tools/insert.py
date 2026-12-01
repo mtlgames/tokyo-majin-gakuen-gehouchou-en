@@ -243,12 +243,16 @@ MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,
          "SLPS_033.30@D4064": 6, "SLPS_033.30@D40B0": 6, "SLPS_033.30@D3E68": 6,  # 雹 劉 (name lists)
          "DATS/OV/OV_ADV.BIN@B2C": 6, "DATS/OV/OV_ADV.BIN@B30": 6,  # 遅 速 text speed
          # 四大 on the birthday plate (王 地 天 道: King Earth Heaven Way), backlog emotion names (怒 .. 愛)
-         **{f"DATS/OV/OV_ADV.BIN@{o:X}": 8 for o in (0x8A4, 0x8A8, 0x8AC, 0x8B0, *range(0xAE4, 0xB04, 4))}}
+         **{f"DATS/OV/OV_ADV.BIN@{o:X}": 8 for o in (0x8A4, 0x8A8, 0x8AC, 0x8B0, *range(0xAE4, 0xB04, 4))},
+         # options screen labels written out in full (owner 2026-12-01): Sound, Vibration, Ally/Foe Animation
+         "SLPS_033.30@D3B44": 7, "SLPS_033.30@D3B3C": 11, "SLPS_033.30@14E0": 15, "SLPS_033.30@14D4": 15}
 # SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
 FREE_EXE = [(0x80013AA4, b"GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x\n"),
             (0x80013930, b"SetGraphDebug:level:%d,type:%d reverse:%d\n"),
             (0x800134F4, b"CD_newmedia: Read error (PT:%08x)\n"), (0x8001354C, b"CD_newmedia: %d dir entries found\n"),
-            (0x80013454, b"CdSearchFile: searching %s...\n"), (0x800135D0, b"CD_cachefile: %d files found\n")]
+            (0x80013454, b"CdSearchFile: searching %s...\n"), (0x800135D0, b"CD_cachefile: %d files found\n"),
+            (0x80013490, b"CD_newmedia: Read error in cd_read(PVD)\n"),
+            (0x800134C4, b"CD_newmedia: Disc format error in cd_read(PVD)\n")]
 
 
 def exe_off(addr):

@@ -556,11 +556,12 @@ for (_f, _k), _rows in BOARDS.items():
 def edo_map(img):
     """BGPIC 30, the period map behind the next-episode narration (Perry at Uraga): the two big labels only; the
     tiny place names are map art (illegible at 1x)."""
-    reds = [p for p in img.crop((74, 96, 92, 140)).getdata() if p[0] > p[1] + 60]
-    img = erase(img, (74, 96, 18, 44), "fill", fill=max(set(reds), key=reds.count))  # 浦賀 on its red plate
-    lay = Image.new("RGBA", (44, 18), (0, 0, 0, 0))
-    put(lay, "Uraga", (0, 0, 44, 18), PB, 16, fill=(16, 8, 8, 255))
-    img.alpha_composite(lay.rotate(-90, expand=True), (74, 96))
+    reds = [p for p in img.crop((74, 98, 94, 142)).getdata() if p[0] > p[1] + 60]
+    # plate interior is x74-93, y98-141 between black borders (top y95-97, bottom y142-143): erase and draw inside only
+    img = erase(img, (74, 98, 20, 44), "fill", fill=max(set(reds), key=reds.count))  # 浦賀 on its red plate
+    lay = Image.new("RGBA", (42, 20), (0, 0, 0, 0))
+    put(lay, "Uraga", (0, 0, 42, 20), PB, 16, fill=(16, 8, 8, 255))
+    img.alpha_composite(lay.rotate(-90, expand=True), (74, 99))
     img = erase(img, (132, 82, 30, 50), "diffuse", lambda r: r[..., :3].max(axis=2) < 100, grow=1)  # 江戸城
     put(img, "Edo|Castle", (122, 88, 50, 38), PB, 16, fill=(16, 8, 8, 255), stroke=1, sfill=(200, 170, 110, 255))
     return img

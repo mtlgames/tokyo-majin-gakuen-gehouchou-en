@@ -211,7 +211,7 @@ a term across rows)
   剣戟之間 Hall of Clashing Swords, 闘将!! 拉麺洞 Fight!! Ramen Den.
 - Help labels (EFCEAT): 式神弱点 Shikigami Weakness, 五行属性 Five Phases, 技型 Skill Form, 効果力 Effect Power,
   状態不能 Disabled, 支援回復 Support/Heal, 方向キー D-Pad; emotion orbs 愛 悩 喜 友 同 悲 冷 怒 LOVE WORRY JOY PAL PITY
-  SAD COLD ANGER.
+  SAD COLD ANGER. Battle hit sprites (EFCEAT 396): ミス! Miss!, 見切り! Evade! (as the script's Evade skills).
 
 ## Items / skills / terms
 Preferred renderings, not bound by `check` (short choice options shorten them, e.g. "the puppets"): 霊場 holy

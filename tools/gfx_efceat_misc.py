@@ -227,7 +227,7 @@ def text_lines(img, lines, name, size, cx, cy, lh, fill, stroke=0, sfill=None, a
 def draw_thanks(orig, pal):
     """521: big white brush message, 4 columns of vertical Japanese -> 4 horizontal lines, credit below."""
     base = black_fill(orig, [(0, 0, 256, 256)])
-    lines = ["Thank you", "for playing", "Gehouchou", "for so long!"]
+    lines = ["Thank you for", "spending so many", "hours with", "Gehouchou!"]
     f, size = gfx.fit_lines(ImageDraw.Draw(base), lines, KAUSHAN, 244, 200, 62, 0, gap=1.0)
     lay = text_lines(base, lines, KAUSHAN, size, 128, 102, size * 1.0, CREAM)
     credit = text_lines(base, ["- The Majin Staff -"], KAUSHAN, 20, 128, 235, 22, CREAM)
@@ -312,11 +312,20 @@ def draw_202(orig, pal):
     """202: plaque 大和神社 (dark brush on wood) and 封 (white) -> Yamato Shrine / Seal."""
     a = np.array(orig.convert("RGB")).astype(int)
     mask = np.zeros(a.shape[:2], bool)
-    mask[8:80, 8:56] = a[8:80, 8:56].sum(axis=2) < 150
-    mask = bp.grow(mask, 1)
-    base = bp.nearest(orig, mask, ~mask & (a.sum(axis=2) > 120))
+    # board interior only (x 11-53, y 10-77): the dark frame around it stays; kanji are the near-black pixels
+    inner = np.zeros(a.shape[:2], bool)
+    inner[10:78, 11:54] = True
+    mask = bp.grow(inner & (a.sum(axis=2) < 150), 1) & inner
+    # refill with random samples of the board's own dithered grain, so the texture carries on under the lettering
+    pool = a[inner & ~mask].astype(np.uint8)
+    rng = np.random.RandomState(202)
+    arr = np.array(orig.convert("RGBA"))
+    arr[mask, :3] = pool[rng.randint(0, len(pool), mask.sum())]
+    base = Image.fromarray(arr)
     base = black_fill(base, [(0, 86, 64, 66)])
-    lay = text_lines(base, ["Yamato", "Shrine"], "PTSansNarrow-Bold.ttf", 13, 31, 44, 15, (40, 14, 0, 255))
+    lines = ["Yamato", "Shrine"]
+    _, size = gfx.fit_lines(ImageDraw.Draw(base), lines, KAUSHAN, 40, 60, 20, 0, gap=1.0)
+    lay = text_lines(base, lines, KAUSHAN, size, 32, 44, size * 1.15, (32, 0, 0, 255))
     lay2 = text_lines(base, ["Seal"], KAUSHAN, 33, 31, 120, 34, WHITE)
     return gfx.snap(Image.alpha_composite(Image.alpha_composite(base, lay), lay2), pal)
 
@@ -325,12 +334,20 @@ def draw_377(orig, pal):
     """377: lantern 火盗 -> ARSON / THEFT stretched tall like the kanji."""
     a = np.array(orig.convert("RGB")).astype(int)
     mask = np.zeros(a.shape[:2], bool)
-    mask[48:206, 24:91] = a[48:206, 24:91].sum(axis=2) < 430  # stop short of the lantern's shaded right edge
+    mask[42:210, 24:104] = a[42:210, 24:104].sum(axis=2) < 430  # stop short of the lantern's shaded edges
     mask = bp.grow(mask, 2)
-    base = bp.nearest(orig, mask, ~mask & (a.sum(axis=2) > 430))
+    # refill each row by interpolating across the mask from the clean paper on either side (keeps the paper's gradient)
+    arr = np.array(orig.convert("RGBA"))
+    for y in range(42, 210):
+        bad = mask[y, 18:112]
+        if bad.any():
+            xs = np.arange(18, 112)
+            for c in range(3):
+                arr[y, 18:112, c][bad] = np.interp(xs[bad], xs[~bad], arr[y, 18:112, c][~bad].astype(float))
+    base = Image.fromarray(arr)
     lay = Image.new("RGBA", base.size, (0, 0, 0, 0))
     f = bp.font("Cinzel.ttf", 60, 900)
-    for word, (x, y, w, h) in (("ARSON", (28, 54, 62, 64)), ("THEFT", (28, 126, 62, 74))):
+    for word, (x, y, w, h) in (("ARSON", (25, 54, 78, 64)), ("THEFT", (25, 126, 78, 74))):
         t = Image.new("RGBA", (400, 120), (0, 0, 0, 0))
         ImageDraw.Draw(t).text((200, 60), word, font=f, fill=(24, 12, 0, 255), anchor="mm")
         t = t.crop(t.getbbox()).resize((w, h), Image.LANCZOS)
@@ -356,16 +373,20 @@ def draw_551(orig, pal):
 
 
 def draw_396(orig, pal):
-    return label_sheet(orig, pal, nav(43, 83, 129, 121, 26))
+    # ミス! / 見切り! (hit-text sprites right after the digits), 9 px tall slots
+    pop = [dict(rect=(83, 48, 18, 11), kind="sans", text="Miss!", x=84, cy=53, size=8, outline=DARK),
+           dict(rect=(103, 48, 25, 11), kind="sans", text="Evade!", x=104, cy=53, size=8, outline=DARK)]
+    return label_sheet(orig, pal, nav(43, 83, 129, 121, 26) + pop)
 
 
-def battle_title(n):
+def battle_title(n, dx=0):
     size = fit_size([(f"Battle {n}", 42)], 14)
-    return dict(rect=(6, 13, 44, 17), kind="sans", text=f"Battle {n}", x=8, cy=21, size=size, outline=DARK, min=140)
+    return dict(rect=(6 + dx, 13, 44 + (dx and 4), 17), kind="sans", text=f"Battle {n}", x=8 + dx, cy=21, size=size,
+                outline=DARK, min=140)
 
 
 def draw_403(orig, pal):
-    edits = [battle_title(2)]
+    edits = [battle_title(2), battle_title(2, 184)]  # second copy of the title at the top right
     for i in range(12):
         cy = 35 + 10 * i
         dim = i == 7
@@ -393,10 +414,12 @@ def main():
                         "Class, Target Area", "浪人 技番号 五行属性 技型 技レベル 効果力 消費行動力 射程 属性 種別 攻撃個所"),
         (400, draw_400, "Disabled / Support/Heal / Class", "状態不能 支援回復 種別"),
         (401, draw_401, "D-Pad; <symbol> Button; SELECT Button; START Button", "方向キー ○ボタン ×ボタン □ボタン △ボタン SELECTボタン STARTボタン"),
-        (396, draw_396, "Next / End (next to the button icons; the rest of the sheet is sprites)", "次へ 終了"),
-        (403, draw_403, "Battle 2; tags 1-12; Next / End", "第弐戦 壱弐参四伍六七八九拾 拾壱 拾弐 次へ 終了"),
+        (396, draw_396, "Next / End (next to the button icons); Miss! / Evade! (after the digits); the rest of the sheet is sprites",
+         "次へ 終了 ミス! 見切り!"),
+        (403, draw_403, "Battle 2 (twice, top left and top right); tags 1-12; Next / End",
+         "第弐戦 (x2) 壱弐参四伍六七八九拾 拾壱 拾弐 次へ 終了"),
         (464, draw_prompt, "End your party's turn? Yes No", "味方のターンを終了しますか？ はい いいえ"),
-        (521, draw_thanks, "Thank you for playing Gehouchou for so long! - The Majin Staff -",
+        (521, draw_thanks, "Thank you for spending so many hours with Gehouchou! - The Majin Staff -",
          "長い時間 外法帖を 遊んで頂き ありがとうございます ―魔人スタッフ一同―"),
         (183, draw_awaken_banner, "Awaken—", "目醒めよ―"), (184, draw_awaken_banner, "Awaken—", "目醒めよ―"),
         (185, draw_awaken_banner, "Awaken—", "目醒めよ―"), (186, draw_awaken_banner, "Awaken—", "目醒めよ―"),
