@@ -200,6 +200,8 @@ GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
 # cast credits / chapter cards (EFCADV), battle tutorial and 方陣技 cut-ins (EFCSLG). Lines are centred or start
 # left on the 320-px screen: 40 letters (docs/boxes.tsv efcadv/efcslg)
 EXTFONT = "DATS/SYSTEM/EXTFONT.MFP"
+EXTRUBY = "DATS/SYSTEM/EXTRUBY.MFP"
+NAME_MFP = "DATS/ADV/NAME.MFP"
 ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  # data drawn with the scene subset
 # SIKI_SCR (shikigami names, 40-letter top line) and STAT_SCR (battle skill names, 46) too (D4: full names, no cuts)
 GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/SYSTEM/SIKI_SCR.MFP": 40,
@@ -226,8 +228,40 @@ CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0
                 (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
                 (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034),
                 # skill-list tab 技 (one cell, y+0x14 to centre it) -> y+0x0B as 方陣: "Arts" is 2 turned cells (D28)
-                (0x80053904, 0x24E70014, 0x24E7000B), (0x800638AC, 0x24E70014, 0x24E7000B)]
+                (0x80053904, 0x24E70014, 0x24E7000B), (0x800638AC, 0x24E70014, 0x24E7000B),
+                # status header, player: given name + its reading at x 0x63 = surname x + 3 cells, so a 3-syllable
+                # romaji surname ran into it ("Ken taHaruto"); +8 px (D38)
+                (0x8005C364, 0x24060063, 0x2406006B), (0x8005C3E8, 0x24060063, 0x2406006B)]
 EXE = "SLPS_033.30"
+# Player names (D38): typed with the kana picker and saved as kana codes, which every glyph pack keeps; each kana
+# glyph is redrawn as its romaji (font.romaji), so the name reads as English wherever it is drawn.
+# Save/load card name column (vertical, one 16 px cell per row): OV_MEM copies the save's surname / given name
+# into the card struct with strcpy (jal 0x800D0990 at 0x800ED4C8 / 0x800ED510). Both calls go to NAME_ROT_CODE
+# instead, a strcpy that adds K to every code in 0x829F..0x8396 (the kana): a block of free pool codes holding the
+# turned romaji (font.romaji rot), so the name reads down the column like "Level" (D37). Lives over intr.c's $Id
+# string and three error-only TTY printf formats.
+ROMAJI = font.kana_romaji()
+NAME_ROT = (0x80013344, b"$Id: intr.c,v 1.75 1997/02/07 09:00:36 makoto Exp $\0unexpected interrupt(%04x)\n\0"
+            b"intr timeout(%04x:%04x)\n\0" + bytes(7) + b"DMA bus error: code=%08x\n\0")
+NAME_ROT_CODE = [  # armips: lbu/sltiu 0x81 (1 byte) or code = b0<<8|b1; in kana range: addiu t0,t0,K (word 12)
+    0x90A80000, 0x00000000, 0x2D090081, 0x1520000D, 0x24A50001, 0x90AA0000, 0x00084200, 0x010A4025, 0x250B7D61,
+    0x2D6B00F8, 0x11600002, 0x00000000, 0x25080000, 0x00084A02, 0xA0890000, 0x24840001, 0x24A50001, 0xA0880000,
+    0x1500FFED, 0x24840001, 0x03E00008, 0x00000000]
+
+
+def kana_rot_k(used, stays):
+    """Offset K (whole lead bytes) that moves every kana code onto a kanji code no text left in the build draws
+    (pool codes, or kanji only translated text used): the turned-romaji block. Fewest taken-from-JP codes wins."""
+    free = set(font.pool(used)) | {c for c in used if 0x889F <= c < 0xEAA5 and font.sjis_ok(c)} - stays
+    ks = [(lead - 0x82) << 8 for lead in range(0x88, 0xE9)]
+    ks = [k for k in ks if all(c + k in free for c in ROMAJI)]
+    assert ks, "no free code block for the turned kana"
+    return min(ks, key=lambda k: (sum(c + k in used for c in ROMAJI), k))
+
+
+
+OV_MEM = "DATS/OV/OV_MEM.BIN"
+NAME_JALS = (0x800ED4C8, 0x800ED510)
 # Hub / pre-battle menu labels: OV_DTL calls 0x800ED394(prim, col, row, x, y) draw single 25x25 cells of the label
 # sheet (DETAILS 6 / HENSEI 8) at a 30 px pitch, which split English words. Each call's `addiu a3, zero, x` moves
 # to a 25 px pitch, the word centred where it was (docs/re/graphics.md, hub menu). (address, original x, new x)
@@ -456,11 +490,24 @@ def main(argv=None):
     opts = choices.load()  # choice menus, scene sub-entry 0 (tools/choices.py)
     opts_en = {k: {e["off"]: en_of(e) for e in v if en_of(e)} for k, v in opts.items()}
     used = jp_used()
-    enc = Encoder(used)
+    changed = {id(e) for _, e, _ in strings}
+    from groups import DEAD_FILES, KEY_FILES, picker  # lazy: groups imports insert
+    # dead files and keys are never drawn; the name picker draws from its own font (D10, D14)
+    stays_jp = [e["jp"] for d in data_docs if not set(d["files"]) <= DEAD_FILES | KEY_FILES
+                for e in d["entries"] if id(e) not in changed and e["kind"] != "noise" and not picker(e["id"])]
+    stays_jp += [t for t, english in pages.values() if not english]
+    stays_jp += [t for o, t in forms.items() if o not in forms_en]
+    stays_jp += [e["jp"] for k, v in opts.items() for e in v if e["off"] not in opts_en.get(k, {})]
+    stays = set().union(*map(codes, stays_jp))  # codes the Japanese left in the build still draws
+    rot_k = kana_rot_k(used, stays)
+    enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
     enc.plan([t for t, english in pages.values() if english]
              + [("{fi}" if e.get("rot") else "") + t for _, e, t in strings if e.get("rot") != "tab"]
              + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
              [t for _, e, t in strings if e.get("rot") == "tab"])
+    kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
+    enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
+    enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})
     forms_drawn = set()
     open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
         f"{c:04X}\t{p}\n" for p, c in sorted(enc.map.items(), key=lambda x: x[1]))  # code -> pair, for font bugs
@@ -529,6 +576,7 @@ def main(argv=None):
                     drawn |= en
             for c in drawn:
                 glyphs[c] = enc.glyph.get(c) or old.get(c) or full[c]
+            glyphs.update({c: kana[c] for c in glyphs.keys() & kana.keys()})  # runtime player name (D38)
             seg_bytes = []
             for i in range(d["segments"]):
                 b = b"".join(segs[i])
@@ -585,6 +633,15 @@ def main(argv=None):
             o = exe_off(addr)
             assert f[o:o + 4] == old.to_bytes(4, "little"), f"EXE {addr:08X}: not the original code"
             f[o:o + 4] = new.to_bytes(4, "little")
+        at, orig = NAME_ROT
+        assert f[exe_off(at):exe_off(at) + len(orig)] == orig, "NAME_ROT: not the original bytes"
+        code = b"".join((w | rot_k if i == 12 else w).to_bytes(4, "little") for i, w in enumerate(NAME_ROT_CODE))
+        f[exe_off(at):exe_off(at) + len(code)] = code
+        f = blob(OV_MEM)
+        for addr in NAME_JALS:
+            o = ov_off(addr)
+            assert f[o:o + 4] == (0x0C000000 | 0x800D0990 >> 2 & 0x3FFFFFF).to_bytes(4, "little"), f"{OV_MEM} {addr:08X}"
+            f[o:o + 4] = (0x0C000000 | at >> 2 & 0x3FFFFFF).to_bytes(4, "little")
         f = blob(OV_DTL)
         for addr, old, new in CELL_X:
             o = ov_off(addr)
@@ -632,16 +689,32 @@ def main(argv=None):
             tim = f[o:o + s]
             font.ext_put(tim, c, g)
             f[o:o + s] = tim
+    if kana:  # EXTRUBY.MFP (8x8 ruby kana, entries = leads 81-83): the name's reading furigana drawn blank, as the
+        f = blob(EXTRUBY)  # reading bars (D9): romaji does not fit 8 px and the romaji name needs no reading (D38)
+        ents = mfp.parse(bytes(f))[1]
+        px = [o + 8 + int.from_bytes(f[o + 8:o + 12], "little") + 12 for _, o, _ in ents]
+
+        def cell(code):  # byte offsets of the 8 rows (4 bytes = 8 px at 4bpp) of a code's cell
+            return [px[(code >> 8) - 0x81] + ((code & 0xF0) // 2 + r) * 64 + (code & 15) * 4 for r in range(8)]
+        blank = [bytes(f[a:a + 4]) for a in cell(0x8140)]
+        for c in ROMAJI:
+            for a, row in zip(cell(c), blank):
+                f[a:a + 4] = row
+        # 8x8 ruby packs (FPK layout, 16-byte glyphs; status-screen readings) and NAME.MFP#5 (name-entry kana): same
+        def ruby_blank(b):
+            n = int.from_bytes(b[:4], "little")
+            for i in range(n):
+                if int.from_bytes(b[4 + 2 * i:6 + 2 * i], "little") in ROMAJI:
+                    b[4 + 2 * n + 16 * i:4 + 2 * n + 16 * (i + 1)] = b"\xff" * 16  # 2bpp 3 = transparent
+        for rel in glob.glob("**/*.RPK", root_dir=TREE, recursive=True):
+            ruby_blank(blob(rel.replace(os.sep, "/")))
+        f = blob(NAME_MFP)
+        _, o, s = mfp.parse(bytes(f))[1][5]
+        b = f[o:o + s]
+        ruby_blank(b)
+        f[o:o + s] = b
     if strings:
-        changed = {id(e) for _, e, _ in strings}
-        from groups import DEAD_FILES, KEY_FILES, picker  # lazy: groups imports insert
-        # dead files and keys are never drawn; the name picker draws from its own font (D10, D14)
-        stays_jp = [e["jp"] for d in data_docs if not set(d["files"]) <= DEAD_FILES | KEY_FILES
-                    for e in d["entries"] if id(e) not in changed and e["kind"] != "noise" and not picker(e["id"])]
-        stays_jp += [t for t, english in pages.values() if not english]
-        stays_jp += [t for o, t in forms.items() if o not in forms_en]
-        stays_jp += [e["jp"] for k, v in opts.items() for e in v if e["off"] not in opts_en.get(k, {})]
-        fpks(blob, enc, drawn_by, set().union(*map(codes, stays_jp)), used, full)
+        fpks(blob, enc, drawn_by, stays, used, full)
         open(os.path.join(REPO, "work", "marker_ids.tsv"), "w", encoding="utf-8").writelines(tags)
 
     if not args.no_en:
@@ -667,8 +740,10 @@ def fpks(blob, enc, drawn_by, keep, freq, full):
     def grow(name, data):
         old = font.fpk_parse(data)
         add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
-        if not add:
+        kana = {c for c in old if c in ROMAJI and c in enc.glyph}  # romaji kana for the player name (D38)
+        if not add and not kana:
             return None
+        add |= kana
         glyphs = dict(old)
         evict = sorted((c for c in old if c >= 0x889F and c not in keep and c not in add), key=lambda c: (freq[c], c))
         for c in evict[:len(add - old.keys())]:

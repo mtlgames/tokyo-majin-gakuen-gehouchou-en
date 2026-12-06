@@ -64,6 +64,9 @@ CAPTION = re.compile(r"\{fi\}(.*?)(\{fo[^}]*\})")
 RUBY_VIEW = re.compile(r"\{l\}(.*?)\{\(\}(.*?)\{\)\}")
 CHARSET = set(map(chr, range(0x20, 0x7F))) | set("…—éè")  # tools/font.py CHARSET: the digraph letters
 KEEP_CHARS = set("【】Ψσ　")  # drawn from the Japanese font, 2 bytes each
+# default player names: kana on purpose, the glyphs draw romaji (ヒゆ = Hiyu, D38)
+KANA_NAMES = {f"DATS/OV/OV_ADV.BIN@{o}" for o in ("4", "C", "14", "1C", "83C", "844", "870", "878")} | {
+    f"SLPS_033.30@{o}" for o in ("D3A28", "D3A30", "D3A38", "D3A40")}
 NO_TL_GROUPS = {"item.ruby", "item.30", "skill.44"}  # furigana bars: blank (D9), filled in phase 7
 VARIABLE = r"\{p[mna]\}|\{pr\d+\}"
 # D1 keeps honorifics: a glossary name followed by one of these needs the English suffix
@@ -281,6 +284,8 @@ def problems(u, en, gl):
     terms, speakers, names = gl
     if not en.strip():
         return ["empty English"]
+    if u.get("id") in KANA_NAMES:
+        return []
     out = []
     if bad := sorted({c for c in TOKEN.sub("", en) if not encodable(c) and c not in KEEP_CHARS}):
         out.append(f"unencodable characters {bad}")

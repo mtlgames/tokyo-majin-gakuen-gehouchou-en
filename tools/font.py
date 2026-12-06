@@ -155,6 +155,57 @@ def pool(used):
             and c not in used]
 
 
+# Kana drawn as romaji (D38): the name picker types kana, the save keeps kana codes (in every glyph pack), and
+# each kana glyph shows its Hepburn syllable. Hiragana lower case, katakana capitalised (the name's first syllable).
+# Small kana read as their full size (きゃ = "kiya"); っ = "tsu".
+ROMAJI = dict(zip(
+    "ぁあぃいぅうぇえぉおかがきぎくぐけげこごさざしじすずせぜそぞただちぢっつづてでとどなにぬねのはばぱひびぴふぶぷへべぺほぼぽ"
+    "まみむめもゃやゅゆょよらりるれろゎわゐゑをんゔ",
+    "a a i i u u e e o o ka ga ki gi ku gu ke ge ko go sa za shi ji su zu se ze so zo ta da chi ji tsu tsu zu te de "
+    "to do na ni nu ne no ha ba pa hi bi pi fu bu pu he be pe ho bo po ma mi mu me mo ya ya yu yu yo yo ra ri ru re "
+    "ro wa wa i e o n vu".split()))
+
+
+def kana_romaji():
+    """{Shift-JIS code: syllable} for every hiragana and katakana (ヵ ヶ = ka ke)."""
+    out = {}
+    for k, r in ROMAJI.items():
+        for ch, s in ((k, r), (chr(ord(k) + 0x60), r.capitalize())):
+            if ch != "ゔ":  # no Shift-JIS code (ヴ has one)
+                out[int.from_bytes(ch.encode("cp932"), "big")] = s
+    out.update({0x8395: "Ka", 0x8396: "Ke"})
+    return out
+
+
+def romaji(text, rot=False):
+    """A 1-3 letter syllable -> one 64-byte glyph, left-aligned so the next cell follows on. Three letters are
+    cropped to their ink and squeezed (a middle column of the widest dropped) to fit 16 px. rot: turned 90 degrees
+    clockwise, as digraph_rot."""
+    L = letters()
+    if len(text) < 3:
+        rows = [(L[text[0]][r] << 8) | L[(text + " ")[1]][r] for r in range(16)]
+    else:
+        cols = []  # per letter: column bitmasks (bit r = row r inked)
+        for ch in text:
+            c = [sum(1 << r for r in range(16) if L[ch][r] & (0x80 >> x)) for x in range(8)]
+            ink = [x for x in range(8) if c[x]]
+            cols.append(c[ink[0]:ink[-1] + 1])
+        while sum(map(len, cols)) + len(cols) > 16:  # 1 px gap after each letter
+            w = max(cols, key=len)
+            del w[len(w) // 2]
+        flat = [0] + [x for c in cols for x in c + [0]]
+        rows = [sum(0x8000 >> x for x, col in enumerate(flat[:16]) if col >> r & 1) for r in range(16)]
+    if rot:  # cell (x, y) = upright pixel (column y, row 15 - x)
+        rows = [sum(0x8000 >> x for x in range(16) if rows[15 - x] & (0x8000 >> y)) for y in range(16)]
+    out = bytearray()
+    for bits in rows:
+        v = 0
+        for x in range(16):
+            v = (v << 2) | (INK if bits & (0x8000 >> x) else BG)
+        out += v.to_bytes(4, "big")
+    return bytes(out)
+
+
 def to_png(glyphs, path, scale=3):
     """Glyph list (64-byte cells) -> one row PNG, white ink on dark grey."""
     from PIL import Image

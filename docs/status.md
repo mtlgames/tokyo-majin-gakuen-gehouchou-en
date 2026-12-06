@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session by (2026-12-06, owner): English player names = romaji kana (D38) + vertical save card (D37)**.
+  SAVELOAD@2BC `"rot"`; kana glyphs drawn as romaji everywhere; card turns them (`insert.NAME_ROT`, kana + K);
+  reading furigana blank; status-header gap. Seen: picker `work/qa/ne1|ne2/final.png` (hira/kata grids),
+  card `work/qa/kana_card/final.png` (Kenta Haruto), JP card unchanged `work/qa/jpname`, party `work/qa/kana_load`,
+  status `work/qa/regen/kana_square/warp.png` ("Ken ta Haruto"), ADV default name `work/qa/kana_s322/f000100.png`
+  ("Tatsu Hiyu"). Probes: `work/qa/kana_scenes*.txt`, load route `work/qa/load_route.txt`. Not seen: a name typed
+  through the picker end to end, the name in battle (kana_battle warp route fails, as stress_name_battle). Saves
+  from older builds with the old digraph default name still garble. v1.0 zip stale.
 - **Session bx (2026-12-06, owner): equip tabs 武器 装壱 装弐 式神 (both EXE copies) drawn like Arts/Form**
   (`"rot": "tab"`, D28 amended): Wpn Acc1 Acc2 Shiki whole-word (tab words lint as 4 bytes, `batches.py`), inside the tab. Seen: `work/qa/regen/sched_triangle/warp.png`.
   Owner kept "Wpn" (offered "Arms" / sword icon). R1 party-screen tabs 休息 修行 学問 探索 (Rest Spar Lore Roam) same

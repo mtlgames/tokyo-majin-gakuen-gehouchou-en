@@ -38,6 +38,10 @@ def slots():
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
     for addr, _, _ in insert.CODE_PATCHES:  # the turn-counter code words
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
+    at, orig = insert.NAME_ROT  # card-name strcpy + its table, and the two jals to it
+    out.setdefault(insert.EXE, []).append((insert.exe_off(at), insert.exe_off(at) + len(orig)))
+    for addr in insert.NAME_JALS:
+        out.setdefault(insert.OV_MEM, []).append((insert.ov_off(addr), insert.ov_off(addr) + 4))
     for addr, _, _ in insert.CELL_X:  # hub label cell x immediates
         out.setdefault(insert.OV_DTL, []).append((insert.ov_off(addr), insert.ov_off(addr) + 2))
     for e, _, new, patches in insert.moves(insert.load_docs("data/*.json")):  # MOVED labels: new slot + repointed refs
@@ -52,12 +56,12 @@ def slots():
 
 def check_file(rel, old, new, sl):
     """-> list of problems for one written file."""
-    if rel.endswith(".FPK"):
+    if rel.endswith((".FPK", ".RPK")):  # RPK: 8x8 ruby packs, same layout
         a, b = font.fpk_parse(old), font.fpk_parse(new)
         if rel.endswith(("FONT1.FPK", "FONT2.FPK")) and (len(old) != len(new) or sorted(a) != sorted(b)):
             return [f"{rel}: full font changed size or code list"]
         return []
-    if rel == insert.EXTFONT:  # glyph sheets: digraphs over kanji cells, layout untouched
+    if rel in (insert.EXTFONT, insert.EXTRUBY):  # glyph sheets: cells redrawn, layout untouched
         eo, en = mfp.parse(old)[1], mfp.parse(new)[1]
         return [] if len(old) == len(new) and eo == en and old[:eo[0][1]] == new[:eo[0][1]] else [
             f"{rel}: sheet layout changed"]
@@ -74,7 +78,8 @@ def check_file(rel, old, new, sl):
             ok = ((rel == "DATS/ADV/ADVSYS.MFP" and (k == 0 or a[:4 + 8 * 2] != b[:4 + 8 * 2]))  # speakers, scene headers
                   or (rel in insert.GROWN_LISTS and k == insert.GROWN_LISTS[rel][0])
                   or (rel in insert.GROWN_MSCD and a[:4] == b"MSCD" and any(o1 <= lo < o1 + s1 for lo, _ in sl))
-                  or k in insert.EMBEDDED_FPK.get(rel, []))
+                  or k in insert.EMBEDDED_FPK.get(rel, [])
+                  or (rel == insert.NAME_MFP and k == 5 and len(a) == len(b)))  # name-entry ruby kana blanked
             if not ok:
                 # an in-place string write inside the entry is fine too
                 diff = [o1 + i for i in range(min(len(a), len(b))) if a[i] != b[i]]
