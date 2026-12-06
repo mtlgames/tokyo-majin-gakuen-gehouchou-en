@@ -169,7 +169,7 @@ def units():
             continue
         mx = insert.grown_max(e) or e["max"]  # a record list insert rebuilds (names past the JP bytes)
         out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{mx - len(junk)}b",
-                        path=path, eid=i, field="tl", junk=junk))
+                        path=path, eid=i, field="tl", junk=junk, tab=e.get("rot") == "tab"))
     return out
 
 
@@ -319,7 +319,7 @@ def problems(u, en, gl):
     elif u["kind"] == "caption" and len(en) > CAPTION_MAX:
         out.append(f"caption over {CAPTION_MAX} letters")
     elif u["kind"] == "data":
-        if data_bytes(en) > int(u["limit"][:-1]):
+        if (4 if u.get("tab") else data_bytes(en)) > int(u["limit"][:-1]):  # a tab word is 2 turned cells (font.word_rot)
             out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")
         box = box_max().get(u["group"])
         if box and cells(en) > box:  # the drawn box can be narrower than the field (item.28: stat icons at letter 23)

@@ -4,6 +4,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session bx (2026-12-06, owner): equip tabs 武器 装壱 装弐 式神 (both EXE copies) drawn like Arts/Form**
+  (`"rot": "tab"`, D28 amended): Wpn Acc1 Acc2 Shiki whole-word (tab words lint as 4 bytes, `batches.py`), inside the tab. Seen: `work/qa/regen/sched_triangle/warp.png`.
+  Owner kept "Wpn" (offered "Arms" / sword icon). R1 party-screen tabs 休息 修行 学問 探索 (Rest Spar Lore Roam) same
+  style, seen `work/qa/regen/sched_r1/warp.png`.
 - **Session bw (2026-12-06, owner): emotion orbs as icons (D36)** `gfx_menus.ORB_ICONS` (kenpuuchou-psx art).
   Build + check.py ok; not yet seen in-game (no warp scene reaches the 感情入力 prompt). v1.0 zip stale.
   Guide: README icon key; "unconfirmed" branches filled from abc-f.net/XNEO and from the scene flow blocks
