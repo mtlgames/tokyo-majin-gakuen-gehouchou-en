@@ -126,6 +126,7 @@ def test_embedded_fpk_entries_are_glyph_packs():
 
 
 @need_disc
+@pytest.mark.slow
 def test_insert_identity_and_marker(tmp_path):
     import insert
     page = json.load(open(ROOT / "script/scenes/SC_S/21.json", encoding="utf-8"))["entries"][2]

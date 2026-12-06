@@ -11,7 +11,8 @@ def run(*args):
 
 
 if __name__ == "__main__":
-    rc = run("-m", "pytest", "-q", str(ROOT / "tests"))
+    # --full: also the slow whole-disc tests (~75 s); the pre-commit hook leaves them out (skill: hook under ~60 s)
+    rc = run("-m", "pytest", "-q", str(ROOT / "tests"), *([] if "--full" in sys.argv else ["-m", "not slow"]))
     rc |= run(str(ROOT / "tools/batches.py"), "--selftest")
     rc |= run(str(ROOT / "tools/rename.py"), "--selftest")
     rc |= run(str(ROOT / "tools/batches.py"), "check")  # every shipped English line passes the batch rules

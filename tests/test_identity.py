@@ -10,6 +10,7 @@ ROOT = Path(__file__).resolve().parents[1]
 
 @pytest.mark.skipif(not list((ROOT / "rom").glob("*.bin")) or not (ROOT / "tools/mkpsxiso").is_dir(),
                     reason="needs rom/ and tools/mkpsxiso/")
+@pytest.mark.slow
 def test_identity_build():
     r = subprocess.run([sys.executable, "-X", "utf8", str(ROOT / "build.py"), "--identity"],
                        cwd=ROOT, capture_output=True, text=True)

@@ -84,6 +84,8 @@ def kind_of(char):
 def has_term(jp, term):
     """term occurs as a whole kana or kanji run: ミン isn't in タイミング, くも isn't in ぼくも."""
     jp = jp.replace(" / ", "")
+    if term not in jp:  # fast path: check calls this ~43M times
+        return False
     for m in re.finditer(re.escape(term), jp):
         a, b = m.start(), m.end()
         if term == "両" and re.match(r"(\(・\))?の", jp[b:]):  # 両の脚 / 両の眼 = "both", not the ryo coin
@@ -366,8 +368,14 @@ def doc(path):
     return _docs[path]
 
 
+_by_eid = {}
+
+
 def entry(u):
-    return next(e for e in doc(u["path"])["entries"] if e["id"] == u["eid"])
+    # id -> entry index per doc: a linear scan per unit made `check` quadratic (~4 min); docs are mutated in place, never reloaded
+    if u["path"] not in _by_eid:
+        _by_eid[u["path"]] = {e["id"]: e for e in doc(u["path"])["entries"]}
+    return _by_eid[u["path"]][u["eid"]]
 
 
 def current(u):

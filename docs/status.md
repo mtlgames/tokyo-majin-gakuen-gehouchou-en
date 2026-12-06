@@ -8,6 +8,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   (`"rot": "tab"`, D28 amended): Wpn Acc1 Acc2 Shiki whole-word (tab words lint as 4 bytes, `batches.py`), inside the tab. Seen: `work/qa/regen/sched_triangle/warp.png`.
   Owner kept "Wpn" (offered "Arms" / sword icon). R1 party-screen tabs 休息 修行 学問 探索 (Rest Spar Lore Roam) same
   style, seen `work/qa/regen/sched_r1/warp.png`.
+- **Pre-commit sped up (~6 min -> ~1 min):** `batches.py check` was quadratic (`entry()` linear scan, `has_term` regex
+  per term per unit); 3 slow tests marked `slow`, skipped by the hook; `tools/check.py --full` runs them (do before release).
 - **Session bw (2026-12-06, owner): emotion orbs as icons (D36)** `gfx_menus.ORB_ICONS` (kenpuuchou-psx art).
   Build + check.py ok; not yet seen in-game (no warp scene reaches the 感情入力 prompt). v1.0 zip stale.
   Guide: README icon key; "unconfirmed" branches filled from abc-f.net/XNEO and from the scene flow blocks
@@ -206,8 +208,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
     glossary yet): 霊場 holy ground, 言霊 kotodama, 村正 Muramasa, 八門遁甲 the Eight Gates, 神隠し spiriting away,
     口寄せ calling up the dead, からくり人形 clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy,
     法術 Holy power, 短冊 tanzaku, 小柄 kozuka.
-  - **Save/load prompt off-centre: edited, NOT built/seen yet** (SAVELOAD@1B8 / @1D0 now indented 7 / 6 spaces to
-    centre both lines in the ~30-letter box). Build + check `load_menu`, `ep1_end_save`.
+  - Save/load prompt: SAVELOAD@1B8 / @1D0 indented 4 spaces, flush with the slot-1/2 menu column (owner asked
+    2026-12-06; centring each line looked ragged). Seen in `load_menu`; `ep1_end_save` not rechecked.
   - **Hub menu (hub, hub_flags, i2410, i2525.. ~20 sheets): OPEN.** The hub draws single 25x25 cells of the label
     sheet `DATY/FIVE_BG/DETAILS.MFP` 6 / `HENSEI.MFP` 8 (gfx/menus.tsv; grid x=25c, y=25r, 5 cols x 9 rows) at a
     30 px pitch, right-aligned at x~275: 予定入力 = row 8 c0-3, 寄り道 = row 0 c0-2, 記録 = row 5 c0-1, 読込 = row 1

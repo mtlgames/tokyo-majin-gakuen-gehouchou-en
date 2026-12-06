@@ -4,7 +4,7 @@ Skill: translate-retro-game (Claude Code: plugin, enabled in .claude/settings.js
 
 ## Commands (run from repo root)
 - Build:    `python -X utf8 build.py` -> `build/tmgg_en_disc{1,2,3}.cue/.bin` (checks the dump against `rom.sha1` first)
-- Check:    `python -X utf8 tools/check.py` (tests + lint; the pre-commit hook runs it; `git config core.hooksPath tools/hooks` once per clone)
+- Check:    `python -X utf8 tools/check.py` (tests + lint, ~1 min; the pre-commit hook runs it; `git config core.hooksPath tools/hooks` once per clone). `--full` adds the 3 slow whole-disc tests (`@pytest.mark.slow`, ~75 s): run before a release.
 - Smoke:    `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/smoke --route tools/routes/boot.txt --script tools/lua/redux_getlocl.lua --smoke`
 - Warp:     `python -X utf8 $SKILL/scripts/emu.py build/tmgg_en_disc1.cue --out work/qa/warp --script tools/lua/redux_getlocl.lua --script tools/debug/warp.lua --var "SCENE='<name>'" --var "SCENES=[[<abs repo>/tools/debug/scenes.txt]]" --frames 4500 --sheet` (scenes: `tools/debug/scenes.txt`; all or a glob, with RAM check + state + proof shot: `python -X utf8 tools/debug/regen.py [glob..]`; `save` entries need `--sav` (regen passes it); ADV text advances with R1 (`--mash-key r1`); saves: `tools/debug/save.py`; notes `docs/re/debug.md`; never ask the user to play to a scene)
 - Release:  `python -X utf8 tools/release.py` (xdelta per .bin + verify; never publish without the user)

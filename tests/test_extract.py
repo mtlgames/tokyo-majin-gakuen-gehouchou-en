@@ -82,6 +82,7 @@ def test_data_strings_roundtrip_and_cover():
                 assert k >= 0 and a + len(run.encode("cp932")) <= spans[k][1], f"{path}@{a:X} {run} not extracted"
 
 
+@pytest.mark.slow
 def test_noise_waivers_hold_no_text():
     """nontext.tsv files: no run of 4+ chars with 2+ hiragana that ends at a NUL (the census evidence)."""
     textscan.FONT = textscan.FONT or textscan.font_chars()
