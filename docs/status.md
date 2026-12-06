@@ -4,6 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session bw (2026-12-06, owner): emotion orbs as icons (D36)** `gfx_menus.ORB_ICONS` (kenpuuchou-psx art).
+  Build + check.py ok; not yet seen in-game (no warp scene reaches the 感情入力 prompt). v1.0 zip stale.
 - **Session bv: player guide (D35)** `guide/` (README index + systems/legend/credits, episodes/01-33a, notes,
   kawaraban, shikigami, weapons, gear; ~220 KB), zipped by `tools/release.py`. Source mirrored by `tools/guide.py`
   (mary's PS1 guide; kawaguchi walkthrough is 404/unarchived), 9 translator agents per `docs/guide-brief.md`,

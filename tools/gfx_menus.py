@@ -421,21 +421,169 @@ def siki_four(img):
 SPECS[("DATY/COMP/SIKI.MFP", 20)] = ("Curse Mind Charm Tag", "0,0,256,64", "呪 念 符 札", siki_four)
 
 
-def orb(word):
+# Emotion orbs (D36): 12x11 icons, the same art as the kenpuuchou-psx port's emotion row (its tools/emotions.py, D28)
+ORB_ICONS = {
+    "LOVE": (
+        "............",
+        ".###...###..",
+        "#####.#####.",
+        "###########.",
+        "###########.",
+        ".#########..",
+        "..#######...",
+        "...#####....",
+        "....###.....",
+        ".....#......",
+        "............",
+    ),
+    "WORRY": (
+        "..######....",
+        ".#......#...",
+        "#..####..#..",
+        "#.#....#..#.",
+        "#.#.##.#..#.",
+        "#.#..#.#..#.",
+        "#..##..#..#.",
+        "#.....#..#..",
+        ".#####..#...",
+        ".......#....",
+        "............",
+    ),
+    "JOY": (
+        "...#####....",
+        "..#.....#...",
+        ".#.......#..",
+        "#..#...#..#.",
+        "#.........#.",
+        "#.#.....#.#.",
+        "#..#...#..#.",
+        ".#..###..#..",
+        "..#.....#...",
+        "...#####....",
+        "............",
+    ),
+    "PAL": (
+        "..##....##..",
+        ".####..####.",
+        ".####..####.",
+        "..##....##..",
+        "............",
+        ".####..####.",
+        "######.#####",
+        "######.#####",
+        ".####..####.",
+        ".#..#..#..#.",
+        ".#..#..#..#.",
+    ),
+    "PITY": (
+        "............",
+        "..###..###..",
+        ".#...##...#.",
+        "#...#..#...#",
+        "#...#..#...#",
+        "#...#..#...#",
+        "#...#..#...#",
+        ".#...##...#.",
+        "..###..###..",
+        "............",
+        "............",
+    ),
+    "SAD": (
+        ".....#......",
+        ".....#......",
+        "....###.....",
+        "....###.....",
+        "...#####....",
+        "..#######...",
+        ".##.######..",
+        ".##.######..",
+        ".#########..",
+        "..#######...",
+        "...#####....",
+    ),
+    "COLD": (
+        ".....#......",
+        "...#.#.#....",
+        "....###.....",
+        "#.#..#..#.#.",
+        ".##..#..##..",
+        "###########.",
+        ".##..#..##..",
+        "#.#..#..#.#.",
+        "....###.....",
+        "...#.#.#....",
+        ".....#......",
+    ),
+    "ANGER": (
+        ".....#......",
+        ".....##.....",
+        "....###..#..",
+        ".#..####.#..",
+        ".##.#####...",
+        ".#######.##.",
+        "######.####.",
+        "#####...###.",
+        ".####...###.",
+        "..###..###..",
+        "...######...",
+    ),
+}
+assert all(len(v) == 11 and all(len(r) == 12 for r in v) for v in ORB_ICONS.values())
+
+
+ORB_GREEN, ORB_RED = (7, 9, 10, 11), (8, 12, 13, 14)
+
+
+def blank_orb(k):
+    """The orb with no kanji: a smooth 2D polynomial fitted to the shading of the same-colour orbs (ink and its
+    anti-aliased edge left out, outliers dropped); the outer outline ring kept from the orb itself."""
+    yy, xx = np.mgrid[0:24, 0:24]
+    r2 = (yy - 11.5) ** 2 + (xx - 11.5) ** 2
+    u, v = (xx - 11.5) / 11.5, (yy - 11.5) / 11.5
+    terms = np.stack([u ** i * v ** j for i in range(4) for j in range(4 - i)], axis=-1)
+    rows, vals = [], []
+    for j in ORB_GREEN if k in ORB_GREEN else ORB_RED:
+        a = np.array(gfx.original("DATS/ADV/ADVSYS.MFP", j).convert("RGBA")).astype(float)
+        ink = a[..., :3].max(axis=2) <= 16  # the two darkest palette entries
+        for _ in range(2):
+            g = ink.copy()
+            g[1:] |= ink[:-1]
+            g[:-1] |= ink[1:]
+            g[:, 1:] |= ink[:, :-1]
+            g[:, :-1] |= ink[:, 1:]
+            ink = g
+        ok = ~ink & (r2 < 10.5 ** 2)
+        rows.append(terms[ok])
+        vals.append(a[ok][:, :3])
+    A, B = np.concatenate(rows), np.concatenate(vals)
+    keep = np.ones(len(A), bool)
+    for _ in range(3):
+        coef = np.linalg.lstsq(A[keep], B[keep], rcond=None)[0]
+        res = np.abs(A @ coef - B).sum(axis=1)
+        keep = res < 2.5 * np.median(res[keep]) + 1
+    own = np.array(gfx.original("DATS/ADV/ADVSYS.MFP", k).convert("RGBA"))
+    out = own.copy()
+    body = r2 < 11 ** 2
+    out[body, :3] = (terms[body] @ coef).clip(0, 255).astype("uint8")
+    out[body, 3] = 255
+    return Image.fromarray(out)
+
+
+def orb(word, k):
     def fn(img):
-        # the kanji is too tangled with the orb shading to lift: a dark label plate inside the orb, light word on it
-        d = ImageDraw.Draw(img)
-        base = img.getpixel((12, 3))
-        d.rectangle([3, 4, 20, 19], fill=tuple(int(c * 0.35) for c in base[:3]) + (255,))
-        w = 4 * len(word) - 1
-        pix(img, word, (24 - w) // 2, 10, (216, 232, 224, 255))
+        # as the original kanji: dark ink straight on a kanji-free orb
+        img = blank_orb(k)
+        for y, row in enumerate(ORB_ICONS[word]):
+            for x, v in enumerate(row):
+                if v == "#":
+                    img.putpixel((6 + x, 6 + y), (16, 16, 16, 255))
         return img
     return fn
 
 
 for _i, (_w, _jp) in enumerate([("LOVE", "愛"), ("WORRY", "悩"), ("JOY", "喜"), ("PAL", "友"), ("PITY", "同"),
                                 ("SAD", "悲"), ("COLD", "冷"), ("ANGER", "怒")]):
-    SPECS[("DATS/ADV/ADVSYS.MFP", 7 + _i)] = (_w.capitalize(), "3,5,18,14", _jp, orb(_w))
+    SPECS[("DATS/ADV/ADVSYS.MFP", 7 + _i)] = (_w.capitalize(), "3,5,18,14", _jp, orb(_w, 7 + _i))
 
 
 def sim_pack(img):

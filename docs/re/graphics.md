@@ -27,7 +27,7 @@ Agent notes to verify in game: KEEP 5 read as "Shop" (illegible), KEEP 13/14/15 
 
 | Screen / use | File | TIM # | Content | Plan |
 |---|---|---|---|---|
-| ADV emotion input (感情入力) | `DATS/ADV/ADVSYS.MFP` | 6-13 (24×24 4bpp orbs) | 愛 悩 喜 友 同 悲 冷 怒 | redraw (short English word or letter per orb) |
+| ADV emotion input (感情入力) | `DATS/ADV/ADVSYS.MFP` | 6-13 (24×24 4bpp orbs) | 愛 悩 喜 友 同 悲 冷 怒 | redrawn as icons (D36) |
 | ADV button hints | `DATS/ADV/ADVSYS.MFP` | 17, 19 | L1 R1 L2 R2 (Latin) | keep |
 | Battle intro cards | `DATS/SLG/CARD.MFP` | 0-229 (110×180 8bpp, vertical) | pairs: `勝利条件 全ての敵を斃せ` + location (`龍泉寺地下`…), one pair per battle | redraw (largest job: ~115 location cards + victory-condition variants; typeset from `BATTLE.MFP` strings) |
 | Episode cards (save/load, episode start) | `DATS/MEM/GRP.MFP` | 0-65 (100×208 8bpp) | `第N話` + title with furigana (`妖變`, `白蛇抄`, `付喪`, `刺客`, `夜祭`, `蛍`…) over character art | redraw (episode number + English title over the art) |
