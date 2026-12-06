@@ -198,7 +198,7 @@ def disc(img, chap, n):
 
 
 # cover calligraphy: the big 陰 / 邪 top left is the first letter of the prompt line (in the English line already);
-# bottom right reads right to left 鬼道衆之系譜 / 志士達之系譜, "Lineage of the Kido Clan / Shishi"
+# bottom right reads right to left 鬼道衆之系譜 / 志士達之系譜, "Lineage of the Kidoushuu / Shishi"
 DISC_ART = (18, 14, 70, 74), (95, 132, 188, 78)
 
 
@@ -237,10 +237,10 @@ def disc_art(img, who, gold):
     return img
 
 
-@spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ] / Lineage of the Kido Clan", "",
+@spec("DATS/SYSTEM/DISC.MFP", 1, "Please insert the Yin Chapter / [ To DISC 2 ] / Lineage of the Kidoushuu", "",
       "陰之章を入れて下さい【DISC 2へ】 鬼道衆之系譜")
 def _d1(img):
-    return disc_art(disc(img, "Yin Chapter", 2), "Kido Clan", True)
+    return disc_art(disc(img, "Yin Chapter", 2), "Kidoushuu", True)
 
 
 @spec("DATS/SYSTEM/DISC.MFP", 2, "Please insert the Evil Chapter / [ To DISC 3 ] / Lineage of the Shishi", "",
@@ -257,10 +257,10 @@ def mode(img, box):
 
 
 # opening keyword cards: two glyph slots (y 20-74, 116-169), white on transparent
-CARDS = {0: "Supreme|Ultimate", 1: "Demonic|Change", 2: "Destiny|Star", 3: "Gehou|Arts", 4: "Kido|Way",
+CARDS = {0: "Supreme|Ultimate", 1: "Demonic|Change", 2: "Destiny|Star", 3: "Gehou|Arts", 4: "Kidou|Way",
          5: "Dragon|Veins", 6: "Shiki-|gami", 7: "Bodhi-|sattva", 8: "Eye"}
 CARD_JP = ["太極", "妖變", "宿星", "外法", "鬼道", "龍脈", "式神", "菩薩", "眼"]
-CARD_EN = ["Supreme Ultimate", "Demonic Change", "Destiny Star", "Gehou Arts", "Kido Way", "Dragon Veins",
+CARD_EN = ["Supreme Ultimate", "Demonic Change", "Destiny Star", "Gehou Arts", "Kidou Way", "Dragon Veins",
            "Shikigami", "Bodhisattva", "Eye"]
 
 
@@ -339,7 +339,7 @@ def name_plate(first, last):
     return fn
 
 
-SPECS[("DATY/FIVE_BG/NAME.MFP", 0)] = ("Kyogo|Horaiji", "0,0,49,186", "蓬莱寺 京梧", name_plate("Kyogo", "Horaiji"))
+SPECS[("DATY/FIVE_BG/NAME.MFP", 0)] = ("Kyougo|Houraiji", "0,0,49,186", "蓬莱寺 京梧", name_plate("Kyougo", "Houraiji"))
 SPECS[("DATY/FIVE_BG/NAME.MFP", 1)] = ("Aoi|Misato", "0,0,49,186", "美里 藍", name_plate("Aoi", "Misato"))
 SPECS[("DATY/FIVE_BG/CHNAME7.MFP", 1)] = ("Aoi|Misato", "0,0,49,186", "美里 藍", name_plate("Aoi", "Misato"))
 
@@ -362,8 +362,8 @@ _hall = title_fn([(138, 16, 44, 122)], [("Hall of|Clashing|Swords", (96, 16, 128
 for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 15), ("DATY/FIVE_BG/HENSEI.MFP", 9), ("DATY/SHOP/Y_BG.MFP", 38)):
     SPECS[(_f, _k)] = ("Hall of Clashing Swords", "138,16,44,122", "剣戟之間", _hall)
 _RT = "276,10,44,134"
-SPECS[("DATY/SHOP/Y_BG.MFP", 39)] = ("Ryusenji Temple Basement", _RT, "龍泉寺地下", title_fn(
-    [(274, 8, 46, 138, 170)], [("Ryusenji Temple|Basement", (110, 14, 200, 56), 24, "r")]))
+SPECS[("DATY/SHOP/Y_BG.MFP", 39)] = ("Ryuusenji Temple Basement", _RT, "龍泉寺地下", title_fn(
+    [(274, 8, 46, 138, 170)], [("Ryuusenji Temple|Basement", (110, 14, 200, 56), 24, "r")]))
 SPECS[("DATY/SHOP/Y_BG.MFP", 40)] = ("Oni Cave", _RT, "鬼岩窟", title_fn(
     [(274, 8, 46, 100, 170)], [("Oni Cave", (110, 14, 200, 30), 28, "r")]))
 SPECS[("DATY/SHOP/Y_BG.MFP", 41)] = ("Mount Konron", _RT, "崑崙山", title_fn(
@@ -371,7 +371,7 @@ SPECS[("DATY/SHOP/Y_BG.MFP", 41)] = ("Mount Konron", _RT, "崑崙山", title_fn(
 SPECS[("DATY/SHOP/Y_BG.MFP", 53)] = ("Ramen Den / Fight!!", "12,10,100,112;240,10,76,130", "闘将!! 拉麺洞", title_fn(
     [(14, 12, 92, 116, 236), (242, 10, 74, 138, 236)],
     [("Ramen|Den", (8, 14, 104, 100), 30, "c"), ("Fight!!", (180, 14, 134, 40), 30, "r")], thr=215))
-_H = [("Ryusenji|Temple|Basement", "龍泉寺地下"), ("Oni|Cave", "鬼岩窟"), ("Mount|Konron", "崑崙山"), ("Ramen Den|Fight!!", "闘将!! 拉麺洞")]
+_H = [("Ryuusenji|Temple|Basement", "龍泉寺地下"), ("Oni|Cave", "鬼岩窟"), ("Mount|Konron", "崑崙山"), ("Ramen Den|Fight!!", "闘将!! 拉麺洞")]
 for _k, (_t, _jp) in enumerate(_H):
     SPECS[("DATY/SHOP/HOLYLAND.MFP", _k)] = (_t.replace("|", " "), "56,2,45,148;4,2,94,60", _jp, title_fn(
         [(58, 2, 42, 146, {2: 225, 3: 236}.get(_k, 170))], [(_t, (4, 4, 94, 60), 16, "r")], thr=215))
@@ -524,6 +524,7 @@ def sword_grades(img, rel, k):
     return img
 
 
+# The 四大 element sprites beside the grades (x 204-235, y 12: 道 天 地 王, 8x10) stay kanji (D34: no established icons).
 for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 5), ("DATY/FIVE_BG/HENSEI.MFP", 2)):
     SPECS[(_f, _k)] = ("sword grades: " + " ".join(GRADES), "", "新_物 上手物 業_物 大業物 神代物",
                        lambda img, _f=_f, _k=_k: sword_grades(img, _f, _k))
@@ -609,6 +610,22 @@ for _f in ("DATY/FIVE_BG/DETAILS.MFP", "DATY/FIVE_BG/HENSEI.MFP"):
     SPECS[(_f, 0)] = ("Deployed; button help: " + " ".join(w for *_, w in HELP_WORDS if w), "",
                       "出陣之志士; 決定 入力 参見 詳細 / 戻る 実行 前へ 次へ / 装備 解除 出陣 選択",
                       lambda img, _f=_f: tim0(img, _f))
+
+
+# Status-header sprites (DETAILS 10 = HENSEI 5, 156x10): birthday 月 (x 97-102) and 日 (x 105-109) after the digit
+# sprites, rows 0-6 on a white field. 月 -> "/", 日 -> blank: "1/24" as the name-entry plate (D26).
+def birthday(img):
+    px = img.load()
+    white, ink = px[104, 0], px[98, 0]
+    for y in range(7):
+        for x in range(96, 112):
+            px[x, y] = white
+        px[102 - (5 * y + 3) // 6, y] = ink
+    return img
+
+
+for _f, _k in (("DATY/FIVE_BG/DETAILS.MFP", 10), ("DATY/FIVE_BG/HENSEI.MFP", 5)):
+    SPECS[(_f, _k)] = ("status header birthday: /", "", "月 日", birthday)
 
 
 def main(only=None):

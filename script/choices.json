@@ -105,8 +105,8 @@
    "scene": 21,
    "off": 378,
    "jp": "内藤新宿について話を聞く",
-   "en": "Ask about Naito-Shinjuku",
-   "tl": "Ask about Naito-Shinjuku"
+   "en": "Ask about Naitou-Shinjuku",
+   "tl": "Ask about Naitou-Shinjuku"
   },
   {
    "id": "SC_S/21@19C",
@@ -114,8 +114,8 @@
    "scene": 21,
    "off": 412,
    "jp": "内藤新宿について話を聞かない",
-   "en": "Don't ask about Naito-Shinjuku",
-   "tl": "Don't ask about Naito-Shinjuku"
+   "en": "Don't ask about Naitou-Shinjuku",
+   "tl": "Don't ask about Naitou-Shinjuku"
   },
   {
    "id": "SC_S/21@1E4",
@@ -240,8 +240,8 @@
    "scene": 31,
    "off": 2520,
    "jp": "桔梗に話をする",
-   "en": "Tell Kikyo",
-   "tl": "Tell Kikyo"
+   "en": "Tell Kikyou",
+   "tl": "Tell Kikyou"
   },
   {
    "id": "SC_S/31@9FA",
@@ -249,8 +249,8 @@
    "scene": 31,
    "off": 2554,
    "jp": "桔梗に話をしない",
-   "en": "Don't tell Kikyo",
-   "tl": "Don't tell Kikyo"
+   "en": "Don't tell Kikyou",
+   "tl": "Don't tell Kikyou"
   },
   {
    "id": "SC_S/31@A7C",
@@ -312,8 +312,8 @@
    "scene": 31,
    "off": 5616,
    "jp": "陰陽道について話を聞く",
-   "en": "Ask about Onmyodo",
-   "tl": "Ask about Onmyodo"
+   "en": "Ask about Onmyoudou",
+   "tl": "Ask about Onmyoudou"
   },
   {
    "id": "SC_S/31@1612",
@@ -357,8 +357,8 @@
    "scene": 31,
    "off": 5868,
    "jp": "陰陽道について話を聞く",
-   "en": "Ask about Onmyodo",
-   "tl": "Ask about Onmyodo"
+   "en": "Ask about Onmyoudou",
+   "tl": "Ask about Onmyoudou"
   },
   {
    "id": "SC_S/31@170E",
@@ -402,8 +402,8 @@
    "scene": 32,
    "off": 2348,
    "jp": "京梧を止める",
-   "en": "Stop Kyogo",
-   "tl": "Stop Kyogo"
+   "en": "Stop Kyougo",
+   "tl": "Stop Kyougo"
   },
   {
    "id": "SC_S/32@94E",
@@ -411,8 +411,8 @@
    "scene": 32,
    "off": 2382,
    "jp": "京梧を止めない",
-   "en": "Don't stop Kyogo",
-   "tl": "Don't stop Kyogo"
+   "en": "Don't stop Kyougo",
+   "tl": "Don't stop Kyougo"
   },
   {
    "id": "SC_S/32@1650",
@@ -456,8 +456,8 @@
    "scene": 41,
    "off": 876,
    "jp": "京梧と一緒に行く",
-   "en": "Go with Kyogo",
-   "tl": "Go with Kyogo"
+   "en": "Go with Kyougo",
+   "tl": "Go with Kyougo"
   },
   {
    "id": "SC_S/41@38E",
@@ -465,8 +465,8 @@
    "scene": 41,
    "off": 910,
    "jp": "龍泉寺に残る",
-   "en": "Stay at Ryusenji Temple",
-   "tl": "Stay at Ryusenji Temple"
+   "en": "Stay at Ryuusenji Temple",
+   "tl": "Stay at Ryuusenji Temple"
   },
   {
    "id": "SC_S/41@74C",
@@ -501,8 +501,8 @@
    "scene": 41,
    "off": 2012,
    "jp": "京梧を止める",
-   "en": "Stop Kyogo",
-   "tl": "Stop Kyogo"
+   "en": "Stop Kyougo",
+   "tl": "Stop Kyougo"
   },
   {
    "id": "SC_S/41@7FE",
@@ -735,8 +735,8 @@
    "scene": 61,
    "off": 4452,
    "jp": "京梧をかばう",
-   "en": "Shield Kyogo",
-   "tl": "Shield Kyogo"
+   "en": "Shield Kyougo",
+   "tl": "Shield Kyougo"
   },
   {
    "id": "SC_S/61@1186",
@@ -753,8 +753,8 @@
    "scene": 61,
    "off": 4520,
    "jp": "雄慶をかばう",
-   "en": "Shield Yukei",
-   "tl": "Shield Yukei"
+   "en": "Shield Yuukei",
+   "tl": "Shield Yuukei"
   },
   {
    "id": "SC_S/61@11CA",
@@ -825,8 +825,8 @@
    "scene": 62,
    "off": 3824,
    "jp": "京梧を止める",
-   "en": "Stop Kyogo",
-   "tl": "Stop Kyogo"
+   "en": "Stop Kyougo",
+   "tl": "Stop Kyougo"
   },
   {
    "id": "SC_S/62@F12",
@@ -933,8 +933,8 @@
    "scene": 71,
    "off": 1120,
    "jp": "京梧を待っていた",
-   "en": "Was waiting for Kyogo",
-   "tl": "Was waiting for Kyogo"
+   "en": "Was waiting for Kyougo",
+   "tl": "Was waiting for Kyougo"
   },
   {
    "id": "SC_S/71@482",
@@ -1005,8 +1005,8 @@
    "scene": 71,
    "off": 3776,
    "jp": "雄慶を待っていた",
-   "en": "Was waiting for Yukei",
-   "tl": "Was waiting for Yukei"
+   "en": "Was waiting for Yuukei",
+   "tl": "Was waiting for Yuukei"
   },
   {
    "id": "SC_S/71@EE2",
@@ -1374,8 +1374,8 @@
    "scene": 81,
    "off": 6298,
    "jp": "杏花に町の様子を聞く",
-   "en": "Ask Kyoka about the town",
-   "tl": "Ask Kyoka about the town"
+   "en": "Ask Kyouka about the town",
+   "tl": "Ask Kyouka about the town"
   },
   {
    "id": "SC_S/81@18BC",
@@ -1383,8 +1383,8 @@
    "scene": 81,
    "off": 6332,
    "jp": "両国へ向かう",
-   "en": "Head for Ryogoku",
-   "tl": "Head for Ryogoku"
+   "en": "Head for Ryougoku",
+   "tl": "Head for Ryougoku"
   },
   {
    "id": "SC_S/81@1B24",
@@ -1635,8 +1635,8 @@
    "scene": 83,
    "off": 132,
    "jp": "雹を救ける",
-   "en": "Save Hyo",
-   "tl": "Save Hyo"
+   "en": "Save Hyou",
+   "tl": "Save Hyou"
   },
   {
    "id": "SC_S/83@A6",
@@ -1644,8 +1644,8 @@
    "scene": 83,
    "off": 166,
    "jp": "雹を救けない",
-   "en": "Don't save Hyo",
-   "tl": "Don't save Hyo"
+   "en": "Don't save Hyou",
+   "tl": "Don't save Hyou"
   },
   {
    "id": "SC_S/91@926",
@@ -1716,8 +1716,8 @@
    "scene": 92,
    "off": 4598,
    "jp": "長命寺に行く",
-   "en": "Go to Chomeiji Temple",
-   "tl": "Go to Chomeiji Temple"
+   "en": "Go to Choumeiji Temple",
+   "tl": "Go to Choumeiji Temple"
   },
   {
    "id": "SC_S/92@2614",
@@ -1752,8 +1752,8 @@
    "scene": 101,
    "off": 730,
    "jp": "五色不動について",
-   "en": "About the Five-Colored Fudo",
-   "tl": "About the Five-Colored Fudo"
+   "en": "About the Five-Colored Fudou",
+   "tl": "About the Five-Colored Fudou"
   },
   {
    "id": "SC_S/101@2FC",
@@ -1779,8 +1779,8 @@
    "scene": 101,
    "off": 880,
    "jp": "五色不動について",
-   "en": "About the Five-Colored Fudo",
-   "tl": "About the Five-Colored Fudo"
+   "en": "About the Five-Colored Fudou",
+   "tl": "About the Five-Colored Fudou"
   },
   {
    "id": "SC_S/101@392",
@@ -1842,8 +1842,8 @@
    "scene": 101,
    "off": 1194,
    "jp": "五色不動について",
-   "en": "About the Five-Colored Fudo",
-   "tl": "About the Five-Colored Fudo"
+   "en": "About the Five-Colored Fudou",
+   "tl": "About the Five-Colored Fudou"
   },
   {
    "id": "SC_S/101@4CC",
@@ -1878,8 +1878,8 @@
    "scene": 101,
    "off": 1392,
    "jp": "五色不動について",
-   "en": "About the Five-Colored Fudo",
-   "tl": "About the Five-Colored Fudo"
+   "en": "About the Five-Colored Fudou",
+   "tl": "About the Five-Colored Fudou"
   },
   {
    "id": "SC_S/101@592",
@@ -1968,8 +1968,8 @@
    "scene": 101,
    "off": 4424,
    "jp": "屋敷に住む妖怪の話",
-   "en": "Tale of the mansion's yokai",
-   "tl": "Tale of the mansion's yokai"
+   "en": "Tale of the mansion's youkai",
+   "tl": "Tale of the mansion's youkai"
   },
   {
    "id": "SC_S/101@12E0",
@@ -2310,8 +2310,8 @@
    "scene": 131,
    "off": 1040,
    "jp": "杏花に会いに行く",
-   "en": "Go see Kyoka",
-   "tl": "Go see Kyoka"
+   "en": "Go see Kyouka",
+   "tl": "Go see Kyouka"
   },
   {
    "id": "SC_S/131@432",
@@ -2319,8 +2319,8 @@
    "scene": 131,
    "off": 1074,
    "jp": "円空に会いに行く",
-   "en": "Go see Enku",
-   "tl": "Go see Enku"
+   "en": "Go see Enkuu",
+   "tl": "Go see Enkuu"
   },
   {
    "id": "SC_S/131@86C",
@@ -2418,8 +2418,8 @@
    "scene": 141,
    "off": 1928,
    "jp": "桔梗を抱きとめる",
-   "en": "Catch Kikyo",
-   "tl": "Catch Kikyo"
+   "en": "Catch Kikyou",
+   "tl": "Catch Kikyou"
   },
   {
    "id": "SC_S/141@7AA",
@@ -2427,8 +2427,8 @@
    "scene": 141,
    "off": 1962,
    "jp": "桔梗を抱きとめない",
-   "en": "Don't catch Kikyo",
-   "tl": "Don't catch Kikyo"
+   "en": "Don't catch Kikyou",
+   "tl": "Don't catch Kikyou"
   },
   {
    "id": "SC_S/141@8B0",
@@ -2436,8 +2436,8 @@
    "scene": 141,
    "off": 2224,
    "jp": "桔梗の後を追う",
-   "en": "Follow Kikyo",
-   "tl": "Follow Kikyo"
+   "en": "Follow Kikyou",
+   "tl": "Follow Kikyou"
   },
   {
    "id": "SC_S/141@8D2",
@@ -2454,8 +2454,8 @@
    "scene": 141,
    "off": 2528,
    "jp": "早く桔梗の後を追う",
-   "en": "Hurry after Kikyo",
-   "tl": "Hurry after Kikyo"
+   "en": "Hurry after Kikyou",
+   "tl": "Hurry after Kikyou"
   },
   {
    "id": "SC_S/141@A02",
@@ -2823,8 +2823,8 @@
    "scene": 151,
    "off": 7656,
    "jp": "九角鬼修の事を知っている",
-   "en": "I know about Kishu Kozunu",
-   "tl": "I know about Kishu Kozunu"
+   "en": "I know about Kishuu Kozunu",
+   "tl": "I know about Kishuu Kozunu"
   },
   {
    "id": "SC_S/151@1E0A",
@@ -2994,8 +2994,8 @@
    "scene": 161,
    "off": 3534,
    "jp": "神田明神へ行く",
-   "en": "Go to Kanda Myojin",
-   "tl": "Go to Kanda Myojin"
+   "en": "Go to Kanda Myoujin",
+   "tl": "Go to Kanda Myoujin"
   },
   {
    "id": "SC_S/161@FA4",
@@ -3003,8 +3003,8 @@
    "scene": 161,
    "off": 4004,
    "jp": "神田明神について聞く",
-   "en": "Ask about Kanda Myojin",
-   "tl": "Ask about Kanda Myojin"
+   "en": "Ask about Kanda Myoujin",
+   "tl": "Ask about Kanda Myoujin"
   },
   {
    "id": "SC_S/161@FC6",
@@ -3012,8 +3012,8 @@
    "scene": 161,
    "off": 4038,
    "jp": "伝通院について聞く",
-   "en": "Ask about Denzuin",
-   "tl": "Ask about Denzuin"
+   "en": "Ask about Denzuuin",
+   "tl": "Ask about Denzuuin"
   },
   {
    "id": "SC_S/161@FE8",
@@ -3030,8 +3030,8 @@
    "scene": 161,
    "off": 4204,
    "jp": "神田明神について聞く",
-   "en": "Ask about Kanda Myojin",
-   "tl": "Ask about Kanda Myojin"
+   "en": "Ask about Kanda Myoujin",
+   "tl": "Ask about Kanda Myoujin"
   },
   {
    "id": "SC_S/161@108E",
@@ -3048,8 +3048,8 @@
    "scene": 161,
    "off": 4308,
    "jp": "伝通院について聞く",
-   "en": "Ask about Denzuin",
-   "tl": "Ask about Denzuin"
+   "en": "Ask about Denzuuin",
+   "tl": "Ask about Denzuuin"
   },
   {
    "id": "SC_S/161@10F6",
@@ -3102,8 +3102,8 @@
    "scene": 162,
    "off": 1644,
    "jp": "九桐が話すのに賛成",
-   "en": "Let Kudo do the talking",
-   "tl": "Let Kudo do the talking"
+   "en": "Let Kudou do the talking",
+   "tl": "Let Kudou do the talking"
   },
   {
    "id": "SC_S/162@68E",
@@ -3210,8 +3210,8 @@
    "scene": 171,
    "off": 604,
    "jp": "桔梗と吉原へ行く",
-   "en": "Go to Yoshiwara with Kikyo",
-   "tl": "Go to Yoshiwara with Kikyo"
+   "en": "Go to Yoshiwara with Kikyou",
+   "tl": "Go to Yoshiwara with Kikyou"
   },
   {
    "id": "SC_S/171@27E",
@@ -3219,8 +3219,8 @@
    "scene": 171,
    "off": 638,
    "jp": "風祭と浅草寺へ行く",
-   "en": "Go to Sensoji with Kazamatsuri",
-   "tl": "Go to Sensoji with Kazamatsuri"
+   "en": "Go to Sensouji with Kazamatsuri",
+   "tl": "Go to Sensouji with Kazamatsuri"
   },
   {
    "id": "SC_S/171@388",
@@ -3246,8 +3246,8 @@
    "scene": 171,
    "off": 2500,
    "jp": "お葉を捜す",
-   "en": "Look for Oyo",
-   "tl": "Look for Oyo"
+   "en": "Look for Oyou",
+   "tl": "Look for Oyou"
   },
   {
    "id": "SC_S/171@9E6",
@@ -3255,8 +3255,8 @@
    "scene": 171,
    "off": 2534,
    "jp": "お葉を捜さない",
-   "en": "Don't look for Oyo",
-   "tl": "Don't look for Oyo"
+   "en": "Don't look for Oyou",
+   "tl": "Don't look for Oyou"
   },
   {
    "id": "SC_S/172@328",
@@ -3687,8 +3687,8 @@
    "scene": 192,
    "off": 404,
    "jp": "九桐を止める",
-   "en": "Stop Kudo",
-   "tl": "Stop Kudo"
+   "en": "Stop Kudou",
+   "tl": "Stop Kudou"
   },
   {
    "id": "SC_S/192@1B6",
@@ -3696,8 +3696,8 @@
    "scene": 192,
    "off": 438,
    "jp": "九桐を止めない",
-   "en": "Don't stop Kudo",
-   "tl": "Don't stop Kudo"
+   "en": "Don't stop Kudou",
+   "tl": "Don't stop Kudou"
   },
   {
    "id": "SC_S/192@314",
@@ -3777,8 +3777,8 @@
    "scene": 192,
    "off": 3004,
    "jp": "桔梗を救ける",
-   "en": "Save Kikyo",
-   "tl": "Save Kikyo"
+   "en": "Save Kikyou",
+   "tl": "Save Kikyou"
   },
   {
    "id": "SC_S/192@BDE",
@@ -3786,8 +3786,8 @@
    "scene": 192,
    "off": 3038,
    "jp": "桔梗を救けない",
-   "en": "Don't save Kikyo",
-   "tl": "Don't save Kikyo"
+   "en": "Don't save Kikyou",
+   "tl": "Don't save Kikyou"
   },
   {
    "id": "SC_S/192@E58",
@@ -3849,8 +3849,8 @@
    "scene": 201,
    "off": 748,
    "jp": "桔梗と行く",
-   "en": "Go with Kikyo",
-   "tl": "Go with Kikyo"
+   "en": "Go with Kikyou",
+   "tl": "Go with Kikyou"
   },
   {
    "id": "SC_S/201@30E",
@@ -3858,8 +3858,8 @@
    "scene": 201,
    "off": 782,
    "jp": "九桐・風祭と行く",
-   "en": "Go with Kudo and Kazamatsuri",
-   "tl": "Go with Kudo and Kazamatsuri"
+   "en": "Go with Kudou and Kazamatsuri",
+   "tl": "Go with Kudou and Kazamatsuri"
   },
   {
    "id": "SC_S/201@4C4",
@@ -4335,8 +4335,8 @@
    "scene": 242,
    "off": 1884,
    "jp": "桔梗の後を追う",
-   "en": "Follow Kikyo",
-   "tl": "Follow Kikyo"
+   "en": "Follow Kikyou",
+   "tl": "Follow Kikyou"
   },
   {
    "id": "SC_S/242@77E",
@@ -4344,8 +4344,8 @@
    "scene": 242,
    "off": 1918,
    "jp": "桔梗の後を追わない",
-   "en": "Don't follow Kikyo",
-   "tl": "Don't follow Kikyo"
+   "en": "Don't follow Kikyou",
+   "tl": "Don't follow Kikyou"
   },
   {
    "id": "SC_S/242@10C0",
@@ -4425,8 +4425,8 @@
    "scene": 291,
    "off": 588,
    "jp": "杏花",
-   "en": "Kyoka",
-   "tl": "Kyoka"
+   "en": "Kyouka",
+   "tl": "Kyouka"
   },
   {
    "id": "SC_S/291@26E",
@@ -4551,8 +4551,8 @@
    "scene": 291,
    "off": 1204,
    "jp": "杏花",
-   "en": "Kyoka",
-   "tl": "Kyoka"
+   "en": "Kyouka",
+   "tl": "Kyouka"
   },
   {
    "id": "SC_S/291@4D6",
@@ -4794,8 +4794,8 @@
    "scene": 311,
    "off": 1044,
    "jp": "桔梗を探す",
-   "en": "Look for Kikyo",
-   "tl": "Look for Kikyo"
+   "en": "Look for Kikyou",
+   "tl": "Look for Kikyou"
   },
   {
    "id": "SC_S/311@436",
@@ -4812,8 +4812,8 @@
    "scene": 311,
    "off": 1156,
    "jp": "雹を探す",
-   "en": "Look for Hyo",
-   "tl": "Look for Hyo"
+   "en": "Look for Hyou",
+   "tl": "Look for Hyou"
   },
   {
    "id": "SC_S/311@4A6",
@@ -5010,8 +5010,8 @@
    "scene": 331,
    "off": 916,
    "jp": "龍泉寺へ行く",
-   "en": "Go to Ryusenji Temple",
-   "tl": "Go to Ryusenji Temple"
+   "en": "Go to Ryuusenji Temple",
+   "tl": "Go to Ryuusenji Temple"
   },
   {
    "id": "SC_S/331@3B6",
@@ -5055,8 +5055,8 @@
    "scene": 331,
    "off": 15098,
    "jp": "杏花",
-   "en": "Kyoka",
-   "tl": "Kyoka"
+   "en": "Kyouka",
+   "tl": "Kyouka"
   },
   {
    "id": "SC_S/331@3B1C",
@@ -5298,8 +5298,8 @@
    "scene": 331,
    "off": 16516,
    "jp": "桔梗",
-   "en": "Kikyo",
-   "tl": "Kikyo"
+   "en": "Kikyou",
+   "tl": "Kikyou"
   },
   {
    "id": "SC_S/331@40A6",
@@ -5316,8 +5316,8 @@
    "scene": 331,
    "off": 16624,
    "jp": "雹",
-   "en": "Hyo",
-   "tl": "Hyo"
+   "en": "Hyou",
+   "tl": "Hyou"
   },
   {
    "id": "SC_S/331@4112",
@@ -5361,8 +5361,8 @@
    "scene": 331,
    "off": 16864,
    "jp": "京梧",
-   "en": "Kyogo",
-   "tl": "Kyogo"
+   "en": "Kyougo",
+   "tl": "Kyougo"
   },
   {
    "id": "SC_S/331@4202",
@@ -5379,8 +5379,8 @@
    "scene": 331,
    "off": 16956,
    "jp": "雄慶",
-   "en": "Yukei",
-   "tl": "Yukei"
+   "en": "Yuukei",
+   "tl": "Yuukei"
   },
   {
    "id": "SC_S/331@425E",
@@ -5415,8 +5415,8 @@
    "scene": 331,
    "off": 17220,
    "jp": "十郎太",
-   "en": "Jurota",
-   "tl": "Jurota"
+   "en": "Juurouta",
+   "tl": "Juurouta"
   },
   {
    "id": "SC_S/331@4366",
@@ -5469,8 +5469,8 @@
    "scene": 331,
    "off": 17544,
    "jp": "劉",
-   "en": "Ryu",
-   "tl": "Ryu"
+   "en": "Ryuu",
+   "tl": "Ryuu"
   },
   {
    "id": "SC_S/331@44AA",
@@ -5505,8 +5505,8 @@
    "scene": 331,
    "off": 17728,
    "jp": "九桐",
-   "en": "Kudo",
-   "tl": "Kudo"
+   "en": "Kudou",
+   "tl": "Kudou"
   },
   {
    "id": "SC_S/331@4562",
@@ -5685,8 +5685,8 @@
    "scene": 331,
    "off": 19040,
    "jp": "嵐王",
-   "en": "Ran'o",
-   "tl": "Ran'o"
+   "en": "Ran'ou",
+   "tl": "Ran'ou"
   },
   {
    "id": "SC_S/331@4A82",
@@ -6297,8 +6297,8 @@
    "scene": 1911,
    "off": 176,
    "jp": "龍閃組の弱点",
-   "en": "The Ryusengumi's weak points",
-   "tl": "The Ryusengumi's weak points"
+   "en": "The Ryuusengumi's weak points",
+   "tl": "The Ryuusengumi's weak points"
   },
   {
    "id": "SC_I/1911@D2",
@@ -6891,8 +6891,8 @@
    "scene": 2211,
    "off": 114,
    "jp": "甲州街道",
-   "en": "Koshu Road",
-   "tl": "Koshu Road"
+   "en": "Koushuu Road",
+   "tl": "Koushuu Road"
   },
   {
    "id": "SC_I/2211@94",
@@ -6900,8 +6900,8 @@
    "scene": 2211,
    "off": 148,
    "jp": "龍泉寺",
-   "en": "Ryusenji Temple",
-   "tl": "Ryusenji Temple"
+   "en": "Ryuusenji Temple",
+   "tl": "Ryuusenji Temple"
   },
   {
    "id": "SC_I/2211@F8",
@@ -12345,8 +12345,8 @@
    "scene": 2825,
    "off": 104,
    "jp": "桔梗と一緒なら",
-   "en": "If it's with you, Kikyo",
-   "tl": "If it's with you, Kikyo"
+   "en": "If it's with you, Kikyou",
+   "tl": "If it's with you, Kikyou"
   },
   {
    "id": "SC_Y/2825@DC",
@@ -12732,8 +12732,8 @@
    "scene": 2926,
    "off": 36,
    "jp": "技の北辰一刀流",
-   "en": "Technique: Hokushin Itto-ryu",
-   "tl": "Technique: Hokushin Itto-ryu"
+   "en": "Technique: Hokushin Ittou-ryuu",
+   "tl": "Technique: Hokushin Ittou-ryuu"
   },
   {
    "id": "SC_Y/2926@46",
@@ -12741,8 +12741,8 @@
    "scene": 2926,
    "off": 70,
    "jp": "位の鏡新明智流",
-   "en": "Poise: Kyoshin Meichi-ryu",
-   "tl": "Poise: Kyoshin Meichi-ryu"
+   "en": "Poise: Kyoushin Meichi-ryuu",
+   "tl": "Poise: Kyoushin Meichi-ryuu"
   },
   {
    "id": "SC_Y/2926@68",
@@ -12750,8 +12750,8 @@
    "scene": 2926,
    "off": 104,
    "jp": "力の神道無念流",
-   "en": "Power: Shindo Munen-ryu",
-   "tl": "Power: Shindo Munen-ryu"
+   "en": "Power: Shindou Munen-ryuu",
+   "tl": "Power: Shindou Munen-ryuu"
   },
   {
    "id": "SC_Y/2926@DC",

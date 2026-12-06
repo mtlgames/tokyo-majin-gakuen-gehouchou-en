@@ -127,11 +127,15 @@ def main():
     (out / "README.txt").write_text(text, "utf-8", newline="\r\n")
     z = out / f"{TAG}_v{a.version}.zip"
     files = patches + [out / "README.txt"]
+    guide = sorted((ROOT / "guide").rglob("*.md"))  # player guide (D35), zipped as guide/...
+    names = [p.name for p in files] + [p.relative_to(ROOT).as_posix() for p in guide]
     with zipfile.ZipFile(z, "w", zipfile.ZIP_STORED) as zf:
         for p in files:
             zf.write(p, p.name)
+        for p in guide:
+            zf.write(p, p.relative_to(ROOT).as_posix())
     with zipfile.ZipFile(z) as zf:
-        assert sorted(zf.namelist()) == sorted(p.name for p in files), zf.namelist()
+        assert sorted(zf.namelist()) == sorted(names), zf.namelist()
     for n, (o, b) in info.items():
         print(f"disc {n}: built sha1 {b['sha1']} crc32 {b['crc32']}")
     print(f"release ok: {z} ({z.stat().st_size:,} bytes). Not published.")

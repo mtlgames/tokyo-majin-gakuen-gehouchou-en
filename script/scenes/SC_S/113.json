@@ -13,13 +13,13 @@
   {
    "id": "SC_S/113/0/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}美里ッ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Misato!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyougo】{r}Misato!{w}{c}",
    "tl": "Misato!"
   },
   {
    "id": "SC_S/113/0/2",
    "jp": "【京梧】{r}{l}九角{(}こいつ{)}は俺たちに任せて、{r}お前たちは美冬の方をッ。{w}{c}",
-   "en": "【Kyogo】{r}Leave Kozunu to us.{r}You lot go to Mifuyu!{w}{c}",
+   "en": "【Kyougo】{r}Leave Kozunu to us.{r}You lot go to Mifuyu!{w}{c}",
    "tl": "Leave Kozunu to us. / You lot go to Mifuyu!"
   },
   {
@@ -31,7 +31,7 @@
   {
    "id": "SC_S/113/0/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}待て、藍殿ッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Wait, Aoi-dono!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yuukei】{r}Wait, Aoi-dono!!{w}{c}",
    "tl": "Wait, Aoi-dono!!"
   },
   {
@@ -43,31 +43,31 @@
   {
    "id": "SC_S/113/0/6",
    "jp": "【雄慶】{r}下手に触わらぬ方が良い。{w}{c}",
-   "en": "【Yukei】{r}It is best not to touch her{r}carelessly.{w}{c}",
+   "en": "【Yuukei】{r}It is best not to touch her{r}carelessly.{w}{c}",
    "tl": "It is best not to touch her carelessly."
   },
   {
    "id": "SC_S/113/0/7",
    "jp": "【京梧】{r}何でだよ、雄慶ッ。{w}{c}",
-   "en": "【Kyogo】{r}Why not, Yukei!{w}{c}",
-   "tl": "Why not, Yukei!"
+   "en": "【Kyougo】{r}Why not, Yuukei!{w}{c}",
+   "tl": "Why not, Yuukei!"
   },
   {
    "id": "SC_S/113/0/8",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}{l}降霊{(}こうれい{)}の{l}儀{(}ぎ{)}により、美冬殿の魂は、{r}非常に不安定な状態にある。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}The rite of calling has left{r}Mifuyu-dono's{w}{c}【Yukei】{r}soul in a very unstable state.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yuukei】{r}The rite of calling has left{r}Mifuyu-dono's{w}{c}【Yuukei】{r}soul in a very unstable state.{w}{c}",
    "tl": "The rite of calling has left Mifuyu-dono's / soul in a very unstable state."
   },
   {
    "id": "SC_S/113/0/9",
    "jp": "【雄慶】{r}今、美冬殿の肉体と魂を{l}繋{(}つな{)}いでいるのは{r}さながら、細い{l}蜘蛛{(}く　も{)}の糸の様なものだ。{w}{c}",
-   "en": "【Yukei】{r}What ties Mifuyu-dono's body and{r}soul{w}{c}【Yukei】{r}together now is like a thin spider's{r}thread.{w}{c}",
+   "en": "【Yuukei】{r}What ties Mifuyu-dono's body and{r}soul{w}{c}【Yuukei】{r}together now is like a thin spider's{r}thread.{w}{c}",
    "tl": "What ties Mifuyu-dono's body and soul / together now is like a thin spider's thread."
   },
   {
    "id": "SC_S/113/0/10",
    "jp": "【雄慶】{r}何かの{l}拍子{(}ひょうし{)}に、その糸が切れれば、{r}二度と、目覚める事はないかもしれぬ。{w}{c}",
-   "en": "【Yukei】{r}If something should snap that{r}thread, she may never wake again.{w}{c}",
+   "en": "【Yuukei】{r}If something should snap that{r}thread, she may never wake again.{w}{c}",
    "tl": "If something should snap that thread, / she may never wake again."
   },
   {
@@ -85,7 +85,7 @@
   {
    "id": "SC_S/113/0/13",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -421,8 +421,8 @@
   {
    "id": "SC_S/113/12/15",
    "jp": "【九角】{r}そうだ。徳川に対する復讐こそ、{r}鬼道衆の意志。他にはない。{w}{c}",
-   "en": "【Kozunu】{r}Yes. Revenge on the Tokugawa is the{r}will{w}{c}【Kozunu】{r}of the Kido Clan. Nothing else.{w}{c}",
-   "tl": "Yes. Revenge on the Tokugawa is the will / of the Kido Clan. Nothing else."
+   "en": "【Kozunu】{r}Yes. Revenge on the Tokugawa is the{r}will{w}{c}【Kozunu】{r}of the Kidoushuu. Nothing else.{w}{c}",
+   "tl": "Yes. Revenge on the Tokugawa is the will / of the Kidoushuu. Nothing else."
   },
   {
    "id": "SC_S/113/12/16",
@@ -753,19 +753,19 @@
   {
    "id": "SC_S/113/22/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5230}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}そりゃあ、{r}てめェの理屈だろうよッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5230}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Well, that's just your logic, pal!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5230}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}Well, that's just your logic, pal!!{w}{c}",
    "tl": "Well, that's just your logic, pal!!"
   },
   {
    "id": "SC_S/113/22/2",
    "jp": "【京梧】{r}徳川がどうだろうと、この江戸を{r}どうこうしていい理由にゃならねェ。{w}{c}",
-   "en": "【Kyogo】{r}Tokugawa or no, that ain't a reason{r}to do as ya please with Edo.{w}{c}",
+   "en": "【Kyougo】{r}Tokugawa or no, that ain't a reason{r}to do as ya please with Edo.{w}{c}",
    "tl": "Tokugawa or no, that ain't a reason / to do as ya please with Edo."
   },
   {
    "id": "SC_S/113/22/3",
    "jp": "【京梧】{r}多くの人間の命を奪っていい理由にゃ{r}ならねェんだよッ！！{w}{c}",
-   "en": "【Kyogo】{r}It ain't a reason to take{r}all those people's lives!!{w}{c}",
+   "en": "【Kyougo】{r}It ain't a reason to take{r}all those people's lives!!{w}{c}",
    "tl": "It ain't a reason to take / all those people's lives!!"
   },
   {
@@ -899,7 +899,7 @@
   {
    "id": "SC_S/113/32/0",
    "jp": "【京梧】{r}てめェ・・・。{w}{c}",
-   "en": "【Kyogo】{r}Why, you...{w}{c}",
+   "en": "【Kyougo】{r}Why, you...{w}{c}",
    "tl": "Why, you..."
   },
   {
@@ -971,7 +971,7 @@
   {
    "id": "SC_S/113/32/12",
    "jp": "【雄慶】{r}みッ、美冬殿ッ。{w}{c}",
-   "en": "【Yukei】{r}M-Mifuyu-dono!{w}{c}",
+   "en": "【Yuukei】{r}M-Mifuyu-dono!{w}{c}",
    "tl": "M-Mifuyu-dono!"
   },
   {
@@ -995,7 +995,7 @@
   {
    "id": "SC_S/113/32/16",
    "jp": "【京梧】{r}なッ、何ていってんだ？{w}{c}",
-   "en": "【Kyogo】{r}Wh-What's she sayin'?{w}{c}",
+   "en": "【Kyougo】{r}Wh-What's she sayin'?{w}{c}",
    "tl": "Wh-What's she sayin'?"
   },
   {
@@ -1037,7 +1037,7 @@
   {
    "id": "SC_S/113/32/23",
    "jp": "{sbi0}{bk0}{ef52x+000y+000w+000h+000s3ci3}{ch11901}【京梧】{r}・・・・・・？{w}{c}",
-   "en": "{sbi0}{bk0}{ef52x+000y+000w+000h+000s3ci3}{ch11901}【Kyogo】{r}......?{w}{c}",
+   "en": "{sbi0}{bk0}{ef52x+000y+000w+000h+000s3ci3}{ch11901}【Kyougo】{r}......?{w}{c}",
    "tl": "......?"
   },
   {
@@ -1055,7 +1055,7 @@
   {
    "id": "SC_S/113/32/26",
    "jp": "【雄慶】{r}美冬殿の身体に降りた{r}お主は、一体、何者だ？{w}{c}",
-   "en": "【Yukei】{r}You who have come down into{r}Mifuyu-dono's{w}{c}【Yukei】{r}body, who in the world are you?{w}{c}",
+   "en": "【Yuukei】{r}You who have come down into{r}Mifuyu-dono's{w}{c}【Yuukei】{r}body, who in the world are you?{w}{c}",
    "tl": "You who have come down into Mifuyu-dono's / body, who in the world are you?"
   },
   {
@@ -1067,7 +1067,7 @@
   {
    "id": "SC_S/113/32/28",
    "jp": "【雄慶】{r}・・・・・・？{w}{c}",
-   "en": "【Yukei】{r}......?{w}{c}",
+   "en": "【Yuukei】{r}......?{w}{c}",
    "tl": "......?"
   },
   {
@@ -1079,7 +1079,7 @@
   {
    "id": "SC_S/113/32/30",
    "jp": "【京梧】{r}ぴせる～？{w}{c}",
-   "en": "【Kyogo】{r}Pi-sel~?{w}{c}",
+   "en": "【Kyougo】{r}Pi-sel~?{w}{c}",
    "tl": "Pi-sel~?"
   },
   {
@@ -1333,14 +1333,14 @@
   {
    "id": "SC_S/113/42/2",
    "jp": "【美里】{r}ここは、慶応二年の日本―――。{w}{c}",
-   "en": "【Misato】{r}This is Japan,{r}in the second year of Keio—{w}{c}",
-   "tl": "This is Japan, / in the second year of Keio—"
+   "en": "【Misato】{r}This is Japan,{r}in the second year of Keiou—{w}{c}",
+   "tl": "This is Japan, / in the second year of Keiou—"
   },
   {
    "id": "SC_S/113/42/3",
    "jp": "【ピセル】{r}ケイオウ？ニホン？{w}{c}",
-   "en": "【Pisel】{r}Keio? Japan?{w}{c}",
-   "tl": "Keio? Japan?"
+   "en": "【Pisel】{r}Keiou? Japan?{w}{c}",
+   "tl": "Keiou? Japan?"
   },
   {
    "id": "SC_S/113/42/4",
@@ -1399,7 +1399,7 @@
   {
    "id": "SC_S/113/42/13",
    "jp": "【京梧】{r}違うッ。こいつは{r}地鳴りなんかじゃねェッ！！{w}{c}",
-   "en": "【Kyogo】{r}No. This ain't no{r}rumblin' in the ground!!{w}{c}",
+   "en": "【Kyougo】{r}No. This ain't no{r}rumblin' in the ground!!{w}{c}",
    "tl": "No. This ain't no / rumblin' in the ground!!"
   },
   {
@@ -1411,37 +1411,37 @@
   {
    "id": "SC_S/113/42/15",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}本堂から離れろッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}Get away from the main hall!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00305}【Yuukei】{r}Get away from the main hall!!{w}{c}",
    "tl": "Get away from the main hall!!"
   },
   {
    "id": "SC_S/113/42/16",
    "jp": "【京梧】{r}{l}美冬{(}こいつ{)}は、どうすんだよッ。{w}{c}",
-   "en": "【Kyogo】{r}What about Mifuyu!{w}{c}",
+   "en": "【Kyougo】{r}What about Mifuyu!{w}{c}",
    "tl": "What about Mifuyu!"
   },
   {
    "id": "SC_S/113/42/17",
    "jp": "【雄慶】{r}うぬ―――ッ、{r}止むをえん、俺がッ。{w}{c}",
-   "en": "【Yukei】{r}Nngh—{r}no help for it, I shall carry her!{w}{c}",
+   "en": "【Yuukei】{r}Nngh—{r}no help for it, I shall carry her!{w}{c}",
    "tl": "Nngh— / no help for it, I shall carry her!"
   },
   {
    "id": "SC_S/113/42/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【美里】{r}急いで、雄慶さんッ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Hurry, Yukei-san!{w}{c}",
-   "tl": "Hurry, Yukei-san!"
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Misato】{r}Hurry, Yuukei-san!{w}{c}",
+   "tl": "Hurry, Yuukei-san!"
   },
   {
    "id": "SC_S/113/42/19",
    "jp": "【雄慶】{r}うむ。{w}{c}",
-   "en": "【Yukei】{r}Mm.{w}{c}",
+   "en": "【Yuukei】{r}Mm.{w}{c}",
    "tl": "Mm."
   },
   {
    "id": "SC_S/113/42/20",
    "jp": "{sbi0}{bk2}{w30}{sbo3}{bk1}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr3}{se005}{sbo0}{bk2}{sbi3}{bk1}{ef06x+000y+000w+000h+005s1bi3}{bg4298}{w30}{sbi0}{bk3}{w100}{sbo0}{bk3}【京梧】{r}こいつは―――。{w}{c}",
-   "en": "{sbi0}{bk2}{w30}{sbo3}{bk1}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr3}{se005}{sbo0}{bk2}{sbi3}{bk1}{ef06x+000y+000w+000h+005s1bi3}{bg4298}{w30}{sbi0}{bk3}{w100}{sbo0}{bk3}【Kyogo】{r}This is—{w}{c}",
+   "en": "{sbi0}{bk2}{w30}{sbo3}{bk1}{ef01x+000y+000w+000h+000s3bo3}{w60}{sbr3}{se005}{sbo0}{bk2}{sbi3}{bk1}{ef06x+000y+000w+000h+005s1bi3}{bg4298}{w30}{sbi0}{bk3}{w100}{sbo0}{bk3}【Kyougo】{r}This is—{w}{c}",
    "tl": "This is—"
   },
   {
@@ -1494,13 +1494,13 @@
   {
    "id": "SC_S/113/43/3",
    "jp": "【雄慶】{r}思い通りにさせてなるものか。{w}{c}",
-   "en": "【Yukei】{r}I shall not let them have their{r}way.{w}{c}",
+   "en": "【Yuukei】{r}I shall not let them have their{r}way.{w}{c}",
    "tl": "I shall not let them have their way."
   },
   {
    "id": "SC_S/113/43/4",
    "jp": "【雄慶】{r}仏法のお導きに従い、{r}成仏せよッ―――！！{w}{c}",
-   "en": "【Yukei】{r}Follow the guidance of the Dharma,{r}and find peace—!!{w}{c}",
+   "en": "【Yuukei】{r}Follow the guidance of the Dharma,{r}and find peace—!!{w}{c}",
    "tl": "Follow the guidance of the Dharma, / and find peace—!!"
   },
   {
@@ -1511,7 +1511,7 @@
   {
    "id": "SC_S/113/44/0",
    "jp": "【雄慶】{r}降霊の儀に引き寄せられた{r}土地の{l}無念仏{(}むねんぶつ{)}たちか・・・。{w}{c}",
-   "en": "【Yukei】{r}The restless dead of this land,{r}drawn by the rite of calling...{w}{c}",
+   "en": "【Yuukei】{r}The restless dead of this land,{r}drawn by the rite of calling...{w}{c}",
    "tl": "The restless dead of this land, / drawn by the rite of calling..."
   },
   {
@@ -1523,13 +1523,13 @@
   {
    "id": "SC_S/113/44/2",
    "jp": "【雄慶】{r}思い通りにさせてなるものか。{w}{c}",
-   "en": "【Yukei】{r}I shall not let them have their{r}way.{w}{c}",
+   "en": "【Yuukei】{r}I shall not let them have their{r}way.{w}{c}",
    "tl": "I shall not let them have their way."
   },
   {
    "id": "SC_S/113/44/3",
    "jp": "【雄慶】{r}仏法のお導きに従い、{r}成仏せよッ―――！！{w}{c}",
-   "en": "【Yukei】{r}Follow the guidance of the Dharma,{r}and find peace—!!{w}{c}",
+   "en": "【Yuukei】{r}Follow the guidance of the Dharma,{r}and find peace—!!{w}{c}",
    "tl": "Follow the guidance of the Dharma, / and find peace—!!"
   },
   {

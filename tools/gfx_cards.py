@@ -19,32 +19,32 @@ MINX = 0.66  # narrowest condensing before the size shrinks
 
 # JP place -> English lines ('|' = line break)
 PLACE = {
-    "龍泉寺地下": "Ryusenji|Temple|Basement", "鬼岩窟": "Oni|Cave", "崑崙山": "Mount|Konron", "拉麺洞": "Ramen|Cave",
-    "甲州街道": "Koshu|Road", "双羅山": "Mount|Futara", "鬼哭村": "Kikoku|Village",
-    "内藤新宿通り": "Naito-|Shinjuku|Street", "龍泉寺境内": "Ryusenji|Temple|Grounds", "旗本屋敷": "Bannerman|Mansion",
+    "龍泉寺地下": "Ryuusenji|Temple|Basement", "鬼岩窟": "Oni|Cave", "崑崙山": "Mount|Konron", "拉麺洞": "Ramen|Cave",
+    "甲州街道": "Koushuu|Road", "双羅山": "Mount|Futara", "鬼哭村": "Kikoku|Village",
+    "内藤新宿通り": "Naitou-|Shinjuku|Street", "龍泉寺境内": "Ryuusenji|Temple|Grounds", "旗本屋敷": "Bannerman|Mansion",
     "井上屋敷庭": "Inoue|Mansion|Garden", "荻原屋": "Ogiwaraya", "飛鳥山": "Asukayama",
     "小塚原刑場": "Kozukappara|Grounds", "御用船船倉": "Official|Ship|Hold", "京都祇園": "Kyoto|Gion",
-    "弁天堂裏手": "Behind|Bentendo", "民家屋根": "Townhouse|Roof", "屋形船船上": "Aboard the|Pleasure|Boat",
-    "郷蔵": "Village|Storehouse", "大川河原": "Okawa|Riverbank", "内藤新宿": "Naito-|Shinjuku",
-    "ヴラド邸": "Vlad|Mansion", "礼拝堂": "Chapel", "龍泉寺": "Ryusenji|Temple", "等々力渓谷": "Todoroki|Valley",
-    "等々力不動境内": "Todoroki|Fudo|Grounds", "善養寺": "Zenyoji|Temple", "竹林": "Bamboo|Grove",
-    "内藤新宿路地裏": "Naito-|Shinjuku|Back Alley", "小石川": "Koishikawa", "井上屋敷車屋": "Inoue|Mansion|Carriage|House",
-    "吉原": "Yoshiwara", "小伝馬町": "Kodenmacho", "京都山中": "Kyoto|Mountains", "池田屋前": "Outside|Ikedaya|Inn",
+    "弁天堂裏手": "Behind|Bentendou", "民家屋根": "Townhouse|Roof", "屋形船船上": "Aboard the|Pleasure|Boat",
+    "郷蔵": "Village|Storehouse", "大川河原": "Ookawa|Riverbank", "内藤新宿": "Naitou-|Shinjuku",
+    "ヴラド邸": "Vlad|Mansion", "礼拝堂": "Chapel", "龍泉寺": "Ryuusenji|Temple", "等々力渓谷": "Todoroki|Valley",
+    "等々力不動境内": "Todoroki|Fudou|Grounds", "善養寺": "Zenyoji|Temple", "竹林": "Bamboo|Grove",
+    "内藤新宿路地裏": "Naitou-|Shinjuku|Back Alley", "小石川": "Koishikawa", "井上屋敷車屋": "Inoue|Mansion|Carriage|House",
+    "吉原": "Yoshiwara", "小伝馬町": "Kodenmachou", "京都山中": "Kyoto|Mountains", "池田屋前": "Outside|Ikedaya|Inn",
     "花園稲荷裏手": "Behind|Hanazono|Inari", "鬼哭村広場": "Kikoku|Village|Square", "人形屋敷庭": "Doll|Mansion|Garden",
     "鈴ヶ森刑場": "Suzugamori|Grounds", "ヴラド邸裏山": "Behind|Vlad|Mansion", "品川宿外れ": "Edge of|Shinagawa",
     "呉服問屋前": "Outside|Dry Goods|Wholesaler", "晴明神社": "Seimei|Shrine", "荒羅土山": "Mount|Ararat",
     "洞窟内": "Inside|the Cave", "富士山中": "Mount|Fuji|Slopes", "富士山頂": "Mount|Fuji|Summit",
-    "龍泉洞": "Ryusen|Cave", "見世物小屋": "Sideshow|Tent", "内藤新宿長屋": "Naito-|Shinjuku|Tenement",
-    "小石川療養所": "Koishikawa|Clinic", "両国": "Ryogoku", "仙台堀": "Sendai|Canal", "浅草寺": "Sensoji|Temple",
+    "龍泉洞": "Ryuusen|Cave", "見世物小屋": "Sideshow|Tent", "内藤新宿長屋": "Naitou-|Shinjuku|Tenement",
+    "小石川療養所": "Koishikawa|Clinic", "両国": "Ryougoku", "仙台堀": "Sendai|Canal", "浅草寺": "Sensouji|Temple",
     "那智滝": "Nachi|Falls", "夜氏之杜": "Yoshi|Grove",
 }
 # JP defeat target -> English object ('' = all foes)
 FOE = {
-    "全": "all foes", "ジェフ": "Jeff", "九桐": "Kudo", "九角": "Kozunu", "十兵衛": "Jubei", "半蔵": "Hanzo",
-    "地縛霊": "the Haunt", "奈涸": "Nagare", "崑崙": "Konron", "嵐王": "Ran'o", "御神槌": "Mikazuchi",
-    "怪猫": "the Cat", "是怨": "Zenon", "晴明": "Seimei", "柳生": "Yagyu", "桔梗": "Kikyo", "武蔵": "Musashi",
+    "全": "all foes", "ジェフ": "Jeff", "九桐": "Kudou", "九角": "Kozunu", "十兵衛": "Juubei", "半蔵": "Hanzou",
+    "地縛霊": "the Haunt", "奈涸": "Nagare", "崑崙": "Konron", "嵐王": "Ran'ou", "御神槌": "Mikazuchi",
+    "怪猫": "the Cat", "是怨": "Zenon", "晴明": "Seimei", "柳生": "Yagyuu", "桔梗": "Kikyou", "武蔵": "Musashi",
     "沖田": "Okita", "泰山": "Taizan", "火邑": "Homura", "百鬼": "Nakiri", "神夷": "Kamui", "美冬": "Mifuyu",
-    "葛乃": "Katsuno", "蜉蝣": "Kagero", "邪龍": "the Wyrm", "雹": "Hyo", "黒蠅翁": "Kokujo-o",
+    "葛乃": "Katsuno", "蜉蝣": "Kagerou", "邪龍": "the Wyrm", "雹": "Hyou", "黒蠅翁": "Kokujou-ou",
 }
 # TIM -> JP, read off work/gfx/sweep/DATS_SLG_CARD.MFP_0*.png ("C:x" = condition card defeating x)
 SHEET = """

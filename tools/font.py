@@ -79,6 +79,32 @@ def digraph_rot(a, b):
     return bytes(out)
 
 
+def word_rot(text, cells=2, size=14):
+    """A short tab label (skill list Arts / Form, D34) turned 90 degrees clockwise, drawn whole in PT Sans Narrow
+    Bold (no antialias) centred across `cells` stacked 16x16 cells: the Spleen digraphs overhang the tab."""
+    from PIL import Image, ImageDraw, ImageFont
+    f = ImageFont.truetype(os.path.join(REPO, "fonts", "PTSansNarrow-Bold.ttf"), size)
+    img = Image.new("1", (64, 32), 0)
+    d = ImageDraw.Draw(img)
+    d.fontmode = "1"
+    d.text((2, 2), text, font=f, fill=1)
+    img = img.crop(img.getbbox()).rotate(-90, expand=True)
+    assert img.width <= 16 and img.height <= 16 * cells - 4, (text, img.size)
+    canvas = Image.new("1", (16, 16 * cells), 0)
+    canvas.paste(img, ((16 - img.width) // 2, (16 * cells - img.height) // 2))
+    px = canvas.load()
+    out = []
+    for c in range(cells):
+        g = bytearray()
+        for y in range(16 * c, 16 * c + 16):
+            v = 0
+            for x in range(16):
+                v = (v << 2) | (INK if px[x, y] else BG)
+            g += v.to_bytes(4, "big")
+        out.append(bytes(g))
+    return out
+
+
 # DATS/SYSTEM/EXTFONT.MFP: entry k = a TIM, 256x256 4bpp sheet of the 256 codes with lead byte EXT_LEADS[k] (EXE
 # table 0x80011008), cell = low byte (x low nibble, y high nibble); EXE 0x80034244 copies a cell back to 2bpp (the
 # nibble's low 2 bits) for the player name and the staff roll. Nibbles hold 0-3 only.

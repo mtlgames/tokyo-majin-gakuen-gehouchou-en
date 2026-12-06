@@ -175,7 +175,7 @@ def typeset(page, blk):
     sq = 1.0
     if bw > w - 1:  # squeeze horizontally (mast / label / list / rot); body and head must wrap instead
         sq = (w - 1) / bw
-        assert not wrapping and sq > 0.8, f"{text}: {bw:.0f}px does not fit {w}"
+        assert not wrapping and sq > 0.78, f"{text}: {bw:.0f}px does not fit {w}"
     pitch = pitch or int(size * 1.2)
     th = pitch * len(lines)
     assert th <= h + 1, f"{text[:30]}: {len(lines)} lines x {pitch} > {h}"

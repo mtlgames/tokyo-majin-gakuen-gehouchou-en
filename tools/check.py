@@ -13,6 +13,7 @@ def run(*args):
 if __name__ == "__main__":
     rc = run("-m", "pytest", "-q", str(ROOT / "tests"))
     rc |= run(str(ROOT / "tools/batches.py"), "--selftest")
+    rc |= run(str(ROOT / "tools/rename.py"), "--selftest")
     rc |= run(str(ROOT / "tools/batches.py"), "check")  # every shipped English line passes the batch rules
     # box gate (tools/boxes.py, copied from the skill): every group has a measured box and every line fits it
     text = ROOT / "work/text.tsv"

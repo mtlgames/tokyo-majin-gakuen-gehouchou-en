@@ -1,4 +1,4 @@
-"""Group signs: town-map destination signboards (KEEP.MFP), Koshu-kaido route map stations and the Magami
+"""Group signs: town-map destination signboards (KEEP.MFP), Koushuu-kaido route map stations and the Magami
 Academy gate sign (BGSCR.MFP). `python -X utf8 tools/gfx_signs.py` -> gfx/out/signs/*.png + gfx/signs.tsv.
 Vertical Japanese becomes English rotated 90 degrees (reads downward) where the sign is too narrow for horizontal
 lines (16 px strips, 20 px station pills); the gate sign gets horizontal lines."""
@@ -15,10 +15,10 @@ from gfx_menus import CZ, PB, bright, erase, finish, label, put  # noqa: E402
 
 INK = (36, 22, 10, 255)
 
-KEEP = {1: ("Ryusenji", "龍泉寺"), 2: ("Riverbed", "河原"), 3: ("Yoshiwara", "吉原"),
+KEEP = {1: ("Ryuusenji", "龍泉寺"), 2: ("Riverbed", "河原"), 3: ("Yoshiwara", "吉原"),
         4: ("Kisaragi Antiques", "如月骨董品店"), 5: ("Shop", "?屋 (illegible)"), 6: ("Soba Shop", "蕎麦屋"),
         7: ("Dojo", "道場"), 8: ("Oribe Shrine", "織部神社"), 9: ("Teahouse", "茶屋"), 10: ("Nachi Falls", "那智滝"),
-        11: ("Naito-Shinjuku", "内藤新宿"), 12: ("Plaza", "広場"), 13: ("Lookout", "見張り櫓"),
+        11: ("Naitou-Shinjuku", "内藤新宿"), 12: ("Plaza", "広場"), 13: ("Lookout", "見張り櫓"),
         14: ("Yoshi Grove", "夜氏之杜"), 15: ("Mount Futara", "双羅山"), 16: ("Chapel", "礼拝堂")}
 
 

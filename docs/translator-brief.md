@@ -1,7 +1,7 @@
 # Translator brief - Tokyo Majin Gakuen: Gehouchou (PS1, 2002)
 
 You translate part of the Japanese script of Tokyo Majin Gakuen: Gehouchou into English for a fan patch. Bakumatsu
-Edo, 1865: the silent protagonist (default name Tatsuto Hiyu, player-chosen: `{pn}` given name, `{pm}` surname,
+Edo, 1865: the silent protagonist (default name Tatsuto Hiyuu, player-chosen: `{pn}` given name, `{pm}` surname,
 `{pa}` the name others call him) falls in with sword fighters, monks and demons fighting over Edo's fate. Drama with
 banter, rough men, gentle healers, villains with grand speech, rustic dialects.
 Work only on the batches named in your dispatch (or the next unstarted ones, see Loop), one at a time, each to a
@@ -49,7 +49,7 @@ Aim for one window (72 letters); spill only when the meaning needs it.
   rough men's ぜ/ねぇ/てめえ ("ain't", "ya", "damn", clipped grammar), Edo merchants' べらんめえ ("I say", "pal"),
   feminine かしら/わよ/のね ("I wonder...", "you know"), rustic だ/だか/おら/だども ("ya", "ain't", dropped g's:
   "feelin'"). A line any speaker could have said is a mistake.
-- Names and terms exactly as in the glossary; honorifics kept (`{pm}さん` -> `{pm}-san`, 京梧さん -> Kyogo-san);
+- Names and terms exactly as in the glossary; honorifics kept (`{pm}さん` -> `{pm}-san`, 京梧さん -> Kyougo-san);
   Western order (美里藍 -> Aoi Misato). Never abbreviate to fit; if a line can't fit 144 letters, report `LONG: id`.
 - Punctuation: see glossary Style rules (・・・ -> ..., ――― -> —, 「」 -> "...").
 - Cries and stammers: ッ endings become "!" or "—"; うォォォッ！！ -> "Aaaagh!!"; お、鬼ッ -> "A-An oni!".

@@ -7,8 +7,8 @@
   {
    "id": "SC_S/121/0/0",
    "jp": "{sbr0}{se106}{sbr1}{se211}{sbr2}{se29}{sbr3}{se212}{sbi3}{bk3}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg5203}{w30}{fi}龍泉寺―――暁七ツ半刻{focw40}【雄慶】{r}もうすぐ、夜が明ける・・・。{w}{c}",
-   "en": "{sbr0}{se106}{sbr1}{se211}{sbr2}{se29}{sbr3}{se212}{sbi3}{bk3}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg5203}{w30}{fi}Ryusenji Temple—5 a.m.{focw40}【Yukei】{r}Dawn will break soon...{w}{c}",
-   "tl_cap": "Ryusenji Temple—5 a.m.",
+   "en": "{sbr0}{se106}{sbr1}{se211}{sbr2}{se29}{sbr3}{se212}{sbi3}{bk3}{fz}{ef01x+000y+000w+000h+000s3bi5}{bg5203}{w30}{fi}Ryuusenji Temple—5 a.m.{focw40}【Yuukei】{r}Dawn will break soon...{w}{c}",
+   "tl_cap": "Ryuusenji Temple—5 a.m.",
    "tl": "Dawn will break soon..."
   },
   {
@@ -32,8 +32,8 @@
   {
    "id": "SC_S/121/0/4",
    "jp": "【小鈴】{r}京梧と{pr04}も、火事の{r}後片付けから、まだ戻ってないし。{w}{c}",
-   "en": "【Kosuzu】{r}Kyogo and {pr04} still aren't{r}back from the fire cleanup.{w}{c}",
-   "tl": "Kyogo and {pr04} still aren't back from the fire cleanup."
+   "en": "【Kosuzu】{r}Kyougo and {pr04} still aren't{r}back from the fire cleanup.{w}{c}",
+   "tl": "Kyougo and {pr04} still aren't back from the fire cleanup."
   },
   {
    "id": "SC_S/121/0/5",
@@ -44,8 +44,8 @@
   {
    "id": "SC_S/121/0/6",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr2}{se52}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{mi3}{mu41}【火盗改方同心の声】{r}龍閃組に告ぐッ！！{w}{c}",
-   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr2}{se52}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{mi3}{mu41}【Patrol Constable's Voice】{r}Hear this, Ryusengumi!!{w}{c}",
-   "tl": "Hear this, Ryusengumi!!"
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w10}{sbr2}{se52}{sbi3}{bk1}{ef01x+000y+000w+000h+000s3bi3}{bg4009}{mi3}{mu41}【Patrol Constable's Voice】{r}Hear this, Ryuusengumi!!{w}{c}",
+   "tl": "Hear this, Ryuusengumi!!"
   },
   {
    "id": "SC_S/121/0/7",
@@ -98,7 +98,7 @@
   {
    "id": "SC_S/121/0/15",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -143,8 +143,8 @@
   {
    "id": "SC_S/121/3/0",
    "jp": "{sbr0}{se02}{sbr1}{se06}{sbr2}{se44}{sbr3}{se211}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4502}{fi}内藤新宿―――同刻{focw20}{sbi0}{bk2}{w20}{sbi0}{bk0}{w100}{sbo0}{bk0}{mi3}{mu41}【番衆・壱】{r}いたかッ―――！？{w}{c}",
-   "en": "{sbr0}{se02}{sbr1}{se06}{sbr2}{se44}{sbr3}{se211}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4502}{fi}Naito-Shinjuku—Same Hour{focw20}{sbi0}{bk2}{w20}{sbi0}{bk0}{w100}{sbo0}{bk0}{mi3}{mu41}【Guard 1】{r}Any sign of them—!?{w}{c}",
-   "tl_cap": "Naito-Shinjuku—Same Hour",
+   "en": "{sbr0}{se02}{sbr1}{se06}{sbr2}{se44}{sbr3}{se211}{fz}{sbi3}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4502}{fi}Naitou-Shinjuku—Then{focw20}{sbi0}{bk2}{w20}{sbi0}{bk0}{w100}{sbo0}{bk0}{mi3}{mu41}【Guard 1】{r}Any sign of them—!?{w}{c}",
+   "tl_cap": "Naitou-Shinjuku—Then",
    "tl": "Any sign of them—!?"
   },
   {
@@ -168,8 +168,8 @@
   {
    "id": "SC_S/121/3/4",
    "jp": "【番衆・壱】{r}逃がせば、第二の{l}由井正雪{(}ゆいしょうせつ{)}、{r}{l}丸橋忠弥{(}まるばしちゅうや{)}が生まれる事と思えッ。{w}{c}",
-   "en": "【Guard 1】{r}Let them get away, and you'll have a{r}second Shosetsu Yui or Chuya{w}{c}【Guard 1】{r}Marubashi on your hands.{w}{c}",
-   "tl": "Let them get away, and you'll have a second Shosetsu Yui or Chuya Marubashi on your hands."
+   "en": "【Guard 1】{r}Let them get away, and you'll have a{r}second Shousetsu Yui or Chuuya{w}{c}【Guard 1】{r}Marubashi on your hands.{w}{c}",
+   "tl": "Let them get away, and you'll have a second Shousetsu Yui or Chuuya Marubashi on your hands."
   },
   {
    "id": "SC_S/121/3/5",
@@ -180,32 +180,32 @@
   {
    "id": "SC_S/121/3/6",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}{w40}【京梧】{r}ちッ・・・。{w}{c}",
-   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}{w40}【Kyogo】{r}Tch...{w}{c}",
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}{w40}【Kyougo】{r}Tch...{w}{c}",
    "tl": "Tch..."
   },
   {
    "id": "SC_S/121/3/7",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}どっちへ行っても、{r}{l}御用提灯{(}ごようちょうちん{)}だらけだぜ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Whichever way we go, it's nothing{r}but constables' lanterns.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}Whichever way we go, it's nothing{r}but constables' lanterns.{w}{c}",
    "tl": "Whichever way we go, it's nothing but constables' lanterns."
   },
   {
    "id": "SC_S/121/3/8",
    "jp": "【京梧】{r}先刻は、百合ちゃんだけ、{r}しょっ引いて行きやがったが、{w}{c}",
-   "en": "【Kyogo】{r}Earlier they only hauled off{r}Yuri-chan,{w}{c}",
+   "en": "【Kyougo】{r}Earlier they only hauled off{r}Yuri-chan,{w}{c}",
    "tl": "Earlier they only hauled off Yuri-chan,"
   },
   {
    "id": "SC_S/121/3/9",
    "jp": "【京梧】{r}何だって急に、俺たちの事まで{r}捕える気になったんだ？{w}{c}",
-   "en": "【Kyogo】{r}so why'd they suddenly decide to nab{r}us too?{w}{c}",
+   "en": "【Kyougo】{r}so why'd they suddenly decide to nab{r}us too?{w}{c}",
    "tl": "so why'd they suddenly decide to nab us too?"
   },
   {
    "id": "SC_S/121/3/10",
    "jp": "【京梧】{r}この分だと、龍泉寺もやべェな。{w}{c}",
-   "en": "【Kyogo】{r}At this rate, Ryusenji Temple's in{r}trouble too.{w}{c}",
-   "tl": "At this rate, Ryusenji Temple's in trouble too."
+   "en": "【Kyougo】{r}At this rate, Ryuusenji Temple's in{r}trouble too.{w}{c}",
+   "tl": "At this rate, Ryuusenji Temple's in trouble too."
   },
   {
    "id": "SC_S/121/3/11",
@@ -215,20 +215,20 @@
   {
    "id": "SC_S/121/4/0",
    "jp": "【京梧】{r}あァ・・・、そうだったな。{r}龍泉寺には、あいつらがいるはずだ。{w}{c}",
-   "en": "【Kyogo】{r}Yeah... that's right. Those guys are{r}at Ryusenji Temple.{w}{c}",
-   "tl": "Yeah... that's right. Those guys are at Ryusenji Temple."
+   "en": "【Kyougo】{r}Yeah... that's right. Those guys are{r}at Ryuusenji Temple.{w}{c}",
+   "tl": "Yeah... that's right. Those guys are at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/4/1",
    "jp": "【京梧】{r}そして、あいつらなら―――、{w}{c}",
-   "en": "【Kyogo】{r}And those guys—{w}{c}",
+   "en": "【Kyougo】{r}And those guys—{w}{c}",
    "tl": "And those guys—"
   },
   {
    "id": "SC_S/121/4/2",
    "jp": "【京梧】{r}力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}they'll protect Ryusenji Temple with{r}all they've got.{w}{c}",
-   "tl": "they'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}they'll protect Ryuusenji Temple{r}with all they've got.{w}{c}",
+   "tl": "they'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/4/3",
@@ -238,20 +238,20 @@
   {
    "id": "SC_S/121/5/0",
    "jp": "{xa30003}【京梧】{r}すまねェ、俺とした事が・・・。{w}{c}",
-   "en": "{xa30003}【Kyogo】{r}Sorry, that ain't like me...{w}{c}",
+   "en": "{xa30003}【Kyougo】{r}Sorry, that ain't like me...{w}{c}",
    "tl": "Sorry, that ain't like me..."
   },
   {
    "id": "SC_S/121/5/1",
    "jp": "【京梧】{r}そうだな、龍泉寺には{r}あいつらがいるはずだ。{w}{c}",
-   "en": "【Kyogo】{r}Yeah, those guys are at Ryusenji{r}Temple.{w}{c}",
-   "tl": "Yeah, those guys are at Ryusenji Temple."
+   "en": "【Kyougo】{r}Yeah, those guys are at Ryuusenji{r}Temple.{w}{c}",
+   "tl": "Yeah, those guys are at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/5/2",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/5/3",
@@ -261,20 +261,20 @@
   {
    "id": "SC_S/121/6/0",
    "jp": "【京梧】{r}あァ・・・、そうだったな。{r}龍泉寺には、あいつらがいるはずだ。{w}{c}",
-   "en": "【Kyogo】{r}Yeah... that's right. Those guys are{r}at Ryusenji Temple.{w}{c}",
-   "tl": "Yeah... that's right. Those guys are at Ryusenji Temple."
+   "en": "【Kyougo】{r}Yeah... that's right. Those guys are{r}at Ryuusenji Temple.{w}{c}",
+   "tl": "Yeah... that's right. Those guys are at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/6/1",
    "jp": "【京梧】{r}そして、あいつらなら―――、{w}{c}",
-   "en": "【Kyogo】{r}And those guys—{w}{c}",
+   "en": "【Kyougo】{r}And those guys—{w}{c}",
    "tl": "And those guys—"
   },
   {
    "id": "SC_S/121/6/2",
    "jp": "【京梧】{r}力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}they'll protect Ryusenji Temple with{r}all they've got.{w}{c}",
-   "tl": "they'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}they'll protect Ryuusenji Temple{r}with all they've got.{w}{c}",
+   "tl": "they'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/6/3",
@@ -284,26 +284,26 @@
   {
    "id": "SC_S/121/7/0",
    "jp": "【京梧】{r}{pr01}・・・。{w}{c}",
-   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "en": "【Kyougo】{r}{pr01}...{w}{c}",
    "tl": "{pr01}..."
   },
   {
    "id": "SC_S/121/7/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}馬鹿ッ、不吉な事{r}いうんじゃねェよッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
    "tl": "Idiot, don't go sayin' unlucky stuff like that!!"
   },
   {
    "id": "SC_S/121/7/2",
    "jp": "【京梧】{r}龍泉寺にはあいつらがいる・・・。{w}{c}",
-   "en": "【Kyogo】{r}Those guys are at Ryusenji{r}Temple...{w}{c}",
-   "tl": "Those guys are at Ryusenji Temple..."
+   "en": "【Kyougo】{r}Those guys are at Ryuusenji{r}Temple...{w}{c}",
+   "tl": "Those guys are at Ryuusenji Temple..."
   },
   {
    "id": "SC_S/121/7/3",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/7/4",
@@ -313,20 +313,20 @@
   {
    "id": "SC_S/121/8/0",
    "jp": "{xa30003}【京梧】{r}すまねェ、俺とした事が・・・。{w}{c}",
-   "en": "{xa30003}【Kyogo】{r}Sorry, that ain't like me...{w}{c}",
+   "en": "{xa30003}【Kyougo】{r}Sorry, that ain't like me...{w}{c}",
    "tl": "Sorry, that ain't like me..."
   },
   {
    "id": "SC_S/121/8/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そうだな、龍泉寺には{r}あいつらがいるはずだ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah, those guys are at Ryusenji{r}Temple.{w}{c}",
-   "tl": "Yeah, those guys are at Ryusenji Temple."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyougo】{r}Yeah, those guys are at Ryuusenji{r}Temple.{w}{c}",
+   "tl": "Yeah, those guys are at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/8/2",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/8/3",
@@ -336,26 +336,26 @@
   {
    "id": "SC_S/121/9/0",
    "jp": "【京梧】{r}{pr01}・・・。{w}{c}",
-   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "en": "【Kyougo】{r}{pr01}...{w}{c}",
    "tl": "{pr01}..."
   },
   {
    "id": "SC_S/121/9/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}馬鹿ッ、不吉な事{r}いうんじゃねェよッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
    "tl": "Idiot, don't go sayin' unlucky stuff like that!!"
   },
   {
    "id": "SC_S/121/9/2",
    "jp": "【京梧】{r}龍泉寺にはあいつらがいる・・・。{w}{c}",
-   "en": "【Kyogo】{r}Those guys are at Ryusenji{r}Temple...{w}{c}",
-   "tl": "Those guys are at Ryusenji Temple..."
+   "en": "【Kyougo】{r}Those guys are at Ryuusenji{r}Temple...{w}{c}",
+   "tl": "Those guys are at Ryuusenji Temple..."
   },
   {
    "id": "SC_S/121/9/3",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/9/4",
@@ -365,20 +365,20 @@
   {
    "id": "SC_S/121/10/0",
    "jp": "{xa30003}【京梧】{r}すまねェ、俺とした事が・・・。{w}{c}",
-   "en": "{xa30003}【Kyogo】{r}Sorry, that ain't like me...{w}{c}",
+   "en": "{xa30003}【Kyougo】{r}Sorry, that ain't like me...{w}{c}",
    "tl": "Sorry, that ain't like me..."
   },
   {
    "id": "SC_S/121/10/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}そうだな、龍泉寺には{r}あいつらがいるはずだ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}Yeah, those guys are at Ryusenji{r}Temple.{w}{c}",
-   "tl": "Yeah, those guys are at Ryusenji Temple."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyougo】{r}Yeah, those guys are at Ryuusenji{r}Temple.{w}{c}",
+   "tl": "Yeah, those guys are at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/10/2",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/10/3",
@@ -388,26 +388,26 @@
   {
    "id": "SC_S/121/11/0",
    "jp": "【京梧】{r}{pr01}・・・。{w}{c}",
-   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "en": "【Kyougo】{r}{pr01}...{w}{c}",
    "tl": "{pr01}..."
   },
   {
    "id": "SC_S/121/11/1",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}馬鹿ッ、不吉な事{r}いうんじゃねェよッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}Idiot, don't go sayin' unlucky stuff{r}like that!!{w}{c}",
    "tl": "Idiot, don't go sayin' unlucky stuff like that!!"
   },
   {
    "id": "SC_S/121/11/2",
    "jp": "【京梧】{r}龍泉寺にはあいつらがいる・・・。{w}{c}",
-   "en": "【Kyogo】{r}Those guys are at Ryusenji{r}Temple...{w}{c}",
-   "tl": "Those guys are at Ryusenji Temple..."
+   "en": "【Kyougo】{r}Those guys are at Ryuusenji{r}Temple...{w}{c}",
+   "tl": "Those guys are at Ryuusenji Temple..."
   },
   {
    "id": "SC_S/121/11/3",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/11/4",
@@ -417,20 +417,20 @@
   {
    "id": "SC_S/121/12/0",
    "jp": "【京梧】{r}・・・・・・。{w}{c}",
-   "en": "【Kyogo】{r}......{w}{c}",
+   "en": "【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/121/12/1",
    "jp": "【京梧】{r}龍泉寺にはあいつらがいる・・・。{w}{c}",
-   "en": "【Kyogo】{r}Those guys are at Ryusenji{r}Temple...{w}{c}",
-   "tl": "Those guys are at Ryusenji Temple..."
+   "en": "【Kyougo】{r}Those guys are at Ryuusenji{r}Temple...{w}{c}",
+   "tl": "Those guys are at Ryuusenji Temple..."
   },
   {
    "id": "SC_S/121/12/2",
    "jp": "【京梧】{r}あいつらなら、力の限り龍泉寺を{r}護ってくれるはずだよなッ。{w}{c}",
-   "en": "【Kyogo】{r}Those guys'll protect Ryusenji{r}Temple with all they've got.{w}{c}",
-   "tl": "Those guys'll protect Ryusenji Temple with all they've got."
+   "en": "【Kyougo】{r}Those guys'll protect Ryuusenji{r}Temple with all they've got.{w}{c}",
+   "tl": "Those guys'll protect Ryuusenji Temple with all they've got."
   },
   {
    "id": "SC_S/121/12/3",
@@ -440,13 +440,13 @@
   {
    "id": "SC_S/121/13/0",
    "jp": "{sbr0}{se60}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【京梧】{r}―――急いで寺に戻ろう。{w}{c}",
-   "en": "{sbr0}{se60}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyogo】{r}—Let's hurry back to the temple.{w}{c}",
+   "en": "{sbr0}{se60}{ef14x+000y+000w+000h+000s3ci3}{ch00100}【Kyougo】{r}—Let's hurry back to the temple.{w}{c}",
    "tl": "—Let's hurry back to the temple."
   },
   {
    "id": "SC_S/121/13/1",
    "jp": "【京梧】{r}出来るだけ早く、あいつらの所に{r}戻りたい。{w}{c}",
-   "en": "【Kyogo】{r}I wanna get back to those guys as{r}fast as we can.{w}{c}",
+   "en": "【Kyougo】{r}I wanna get back to those guys as{r}fast as we can.{w}{c}",
    "tl": "I wanna get back to those guys as fast as we can."
   },
   {
@@ -462,26 +462,26 @@
   {
    "id": "SC_S/121/15/0",
    "jp": "【京梧】{r}ん、なんだこりゃ？{w}{c}",
-   "en": "【Kyogo】{r}Hm, what's this?{w}{c}",
+   "en": "【Kyougo】{r}Hm, what's this?{w}{c}",
    "tl": "Hm, what's this?"
   },
   {
    "id": "SC_S/121/15/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w40}{ig27n138}{ef14x+000y+000w+000h+000s3ci3}{ch00102}【京梧】{r}―――瓦版じゃねえか。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w40}{ig27n138}{ef14x+000y+000w+000h+000s3ci3}{ch00102}【Kyogo】{r}—It's a broadsheet.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w40}{ig27n138}{ef14x+000y+000w+000h+000s3ci3}{ch00102}【Kyougo】{r}—It's a broadsheet.{w}{c}",
    "tl": "—It's a broadsheet."
   },
   {
    "id": "SC_S/121/15/2",
    "jp": "【京梧】{r}へへ、ちょうどいいや。{w}{c}",
-   "en": "【Kyogo】{r}Heh, that's handy.{w}{c}",
+   "en": "【Kyougo】{r}Heh, that's handy.{w}{c}",
    "tl": "Heh, that's handy."
   },
   {
    "id": "SC_S/121/15/3",
    "jp": "【京梧】{r}{l}龍泉寺{(}な　か{)}のやつらに持ってく{r}土産が出来たぜ。{w}{c}",
-   "en": "【Kyogo】{r}Now I've got a souvenir to bring the{r}gang at Ryusenji Temple.{w}{c}",
-   "tl": "Now I've got a souvenir to bring the gang at Ryusenji Temple."
+   "en": "【Kyougo】{r}Now I've got a souvenir to bring the{r}gang at Ryuusenji Temple.{w}{c}",
+   "tl": "Now I've got a souvenir to bring the gang at Ryuusenji Temple."
   },
   {
    "id": "SC_S/121/15/4",
@@ -491,21 +491,21 @@
   {
    "id": "SC_S/121/16/0",
    "jp": "{sbr0}{se02}【京梧】{r}―――いくぜ。{w}{c}",
-   "en": "{sbr0}{se02}【Kyogo】{r}—Let's go.{w}{c}",
+   "en": "{sbr0}{se02}【Kyougo】{r}—Let's go.{w}{c}",
    "tl": "—Let's go."
   },
   {
    "id": "SC_S/121/16/1",
    "jp": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se69}{sbr1}{se29}{sbr2}{se212}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5203}{w20}{fi}龍泉寺―――明六ツ刻{foc}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w40}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}【雄慶】{r}くッ―――このままではッ！！{w}{c}",
-   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se69}{sbr1}{se29}{sbr2}{se212}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5203}{w20}{fi}Ryusenji Temple—6 a.m.{foc}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w40}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}【Yukei】{r}Kh—at this rate!!{w}{c}",
-   "tl_cap": "Ryusenji Temple—6 a.m.",
+   "en": "{sbo3}{bk3}{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbo0}{bk1}{sbr0}{se69}{sbr1}{se29}{sbr2}{se212}{sbr3}{se110}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg5203}{w20}{fi}Ryuusenji Temple—6 a.m.{foc}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w40}{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}{w30}【Yuukei】{r}Kh—at this rate!!{w}{c}",
+   "tl_cap": "Ryuusenji Temple—6 a.m.",
    "tl": "Kh—at this rate!!"
   },
   {
    "id": "SC_S/121/16/2",
    "jp": "【小鈴】{r}龍泉寺が―――ッ。{w}{c}",
-   "en": "【Kosuzu】{r}Ryusenji Temple is—!{w}{c}",
-   "tl": "Ryusenji Temple is—!"
+   "en": "【Kosuzu】{r}Ryuusenji Temple is—!{w}{c}",
+   "tl": "Ryuusenji Temple is—!"
   },
   {
    "id": "SC_S/121/16/3",
@@ -522,7 +522,7 @@
   {
    "id": "SC_S/121/16/5",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -570,7 +570,7 @@
   {
    "id": "SC_S/121/16/13",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【雄慶】{r}藍殿。{r}小鈴殿と美冬殿を頼む。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yukei】{r}Aoi-dono. I leave Kosuzu-dono and{r}Mifuyu-dono to you.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00306}【Yuukei】{r}Aoi-dono. I leave Kosuzu-dono and{r}Mifuyu-dono to you.{w}{c}",
    "tl": "Aoi-dono. I leave Kosuzu-dono and Mifuyu-dono to you."
   },
   {
@@ -582,49 +582,49 @@
   {
    "id": "SC_S/121/16/15",
    "jp": "【雄慶】{r}俺が、外へ出て、{r}{l}彼奴{(}きゃつ{)}らを迎え討つ。{w}{c}",
-   "en": "【Yukei】{r}I shall go out and take them on.{w}{c}",
+   "en": "【Yuukei】{r}I shall go out and take them on.{w}{c}",
    "tl": "I shall go out and take them on."
   },
   {
    "id": "SC_S/121/16/16",
    "jp": "【雄慶】{r}難しいかも知れぬが、{r}その内に―――。{w}{c}",
-   "en": "【Yukei】{r}It may be difficult, but in the{r}meantime—{w}{c}",
+   "en": "【Yuukei】{r}It may be difficult, but in the{r}meantime—{w}{c}",
    "tl": "It may be difficult, but in the meantime—"
   },
   {
    "id": "SC_S/121/16/17",
    "jp": "【美里】{r}そッ、そんな事、{r}雄慶さんが危険だわッ。{w}{c}",
-   "en": "【Misato】{r}Wh-What are you saying? You'll be in{r}danger, Yukei-san!{w}{c}",
-   "tl": "Wh-What are you saying? You'll be in danger, Yukei-san!"
+   "en": "【Misato】{r}Wh-What are you saying? You'll be in{r}danger, Yuukei-san!{w}{c}",
+   "tl": "Wh-What are you saying? You'll be in danger, Yuukei-san!"
   },
   {
    "id": "SC_S/121/16/18",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}危険なのは、百も承知だ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}I know full well it is dangerous.{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00300}【Yuukei】{r}I know full well it is dangerous.{w}{c}",
    "tl": "I know full well it is dangerous."
   },
   {
    "id": "SC_S/121/16/19",
    "jp": "{sbo3}{bk2}【雄慶】{r}だがな、藍殿。{w}{c}",
-   "en": "{sbo3}{bk2}【Yukei】{r}But, Aoi-dono.{w}{c}",
+   "en": "{sbo3}{bk2}【Yuukei】{r}But, Aoi-dono.{w}{c}",
    "tl": "But, Aoi-dono."
   },
   {
    "id": "SC_S/121/16/20",
    "jp": "{mi3}{mu46}【雄慶】{r}俺は、誰かを護るために闘えるので{r}あれば、幸せだと思っている。{w}{c}",
-   "en": "{mi3}{mu46}【Yukei】{r}If I can fight to protect someone, I{r}count myself happy.{w}{c}",
+   "en": "{mi3}{mu46}【Yuukei】{r}If I can fight to protect someone, I{r}count myself happy.{w}{c}",
    "tl": "If I can fight to protect someone, I count myself happy."
   },
   {
    "id": "SC_S/121/16/21",
    "jp": "【雄慶】{r}たとえ、その為に、{r}この命を落とす様な事になっても、{w}{c}",
-   "en": "【Yukei】{r}Even if it should cost me my life,{w}{c}",
+   "en": "【Yuukei】{r}Even if it should cost me my life,{w}{c}",
    "tl": "Even if it should cost me my life,"
   },
   {
    "id": "SC_S/121/16/22",
    "jp": "【雄慶】{r}大切な友や大切な仲間たちを護れる{r}のであれば、それは闘う意味がある。{w}{c}",
-   "en": "【Yukei】{r}if I can protect my dear friends and{r}comrades, the fight has meaning.{w}{c}",
+   "en": "【Yuukei】{r}if I can protect my dear friends and{r}comrades, the fight has meaning.{w}{c}",
    "tl": "if I can protect my dear friends and comrades, the fight has meaning."
   },
   {
@@ -636,7 +636,7 @@
   {
    "id": "SC_S/121/16/24",
    "jp": "【雄慶】{r}きっと、{pr03}なら、{r}こういうだろう。{w}{c}",
-   "en": "【Yukei】{r}I am sure {pr03} would say{r}the same.{w}{c}",
+   "en": "【Yuukei】{r}I am sure {pr03} would say{r}the same.{w}{c}",
    "tl": "I am sure {pr03} would say the same."
   },
   {
@@ -648,19 +648,19 @@
   {
    "id": "SC_S/121/16/26",
    "jp": "【雄慶】{r}思い起こせば、不思議な男だ。{w}{c}",
-   "en": "【Yukei】{r}Now that I think of it, he is a{r}strange man.{w}{c}",
+   "en": "【Yuukei】{r}Now that I think of it, he is a{r}strange man.{w}{c}",
    "tl": "Now that I think of it, he is a strange man."
   },
   {
    "id": "SC_S/121/16/27",
    "jp": "【雄慶】{r}今まで、何をしてきたのか、{r}どういう場所で暮らしてきたのか。{w}{c}",
-   "en": "【Yukei】{r}What he did before, what sort of{r}place he lived in...{w}{c}",
+   "en": "【Yuukei】{r}What he did before, what sort of{r}place he lived in...{w}{c}",
    "tl": "What he did before, what sort of place he lived in..."
   },
   {
    "id": "SC_S/121/16/28",
    "jp": "【雄慶】{r}俺たちの誰も知らない。{w}{c}",
-   "en": "【Yukei】{r}None of us knows.{w}{c}",
+   "en": "【Yuukei】{r}None of us knows.{w}{c}",
    "tl": "None of us knows."
   },
   {
@@ -672,37 +672,37 @@
   {
    "id": "SC_S/121/16/30",
    "jp": "【雄慶】{r}だが、そんな事を知らずとも、俺たちは{r}あの男から多くの事を教えて貰った。{w}{c}",
-   "en": "【Yukei】{r}Yet without knowing any of that, we{r}have learned so much from him.{w}{c}",
+   "en": "【Yuukei】{r}Yet without knowing any of that, we{r}have learned so much from him.{w}{c}",
    "tl": "Yet without knowing any of that, we have learned so much from him."
   },
   {
    "id": "SC_S/121/16/31",
    "jp": "【雄慶】{r}何かを護ろうという強い意思と{r}信じるという心を―――。{w}{c}",
-   "en": "【Yukei】{r}A strong will to protect something,{r}and a heart that believes—{w}{c}",
+   "en": "【Yuukei】{r}A strong will to protect something,{r}and a heart that believes—{w}{c}",
    "tl": "A strong will to protect something, and a heart that believes—"
   },
   {
    "id": "SC_S/121/16/32",
    "jp": "【雄慶】{r}俺は・・・{pr03}や{r}お主たちに出遭えて良かった。{w}{c}",
-   "en": "【Yukei】{r}I am... glad I met {pr03},{r}and all of you.{w}{c}",
+   "en": "【Yuukei】{r}I am... glad I met {pr03},{r}and all of you.{w}{c}",
    "tl": "I am... glad I met {pr03}, and all of you."
   },
   {
    "id": "SC_S/121/16/33",
    "jp": "【雄慶】{r}ありがとう。{w}{c}",
-   "en": "【Yukei】{r}Thank you.{w}{c}",
+   "en": "【Yuukei】{r}Thank you.{w}{c}",
    "tl": "Thank you."
   },
   {
    "id": "SC_S/121/16/34",
    "jp": "【美里】{r}雄慶さん・・・。{w}{c}",
-   "en": "【Misato】{r}Yukei-san...{w}{c}",
-   "tl": "Yukei-san..."
+   "en": "【Misato】{r}Yuukei-san...{w}{c}",
+   "tl": "Yuukei-san..."
   },
   {
    "id": "SC_S/121/16/35",
    "jp": "{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}【雄慶】{r}この寺も、そう長くは{l}保{(}も{)}たない。{r}ここで、お別れだ。{w}{c}",
-   "en": "{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}【Yukei】{r}This temple will not hold much{r}longer. Here we part.{w}{c}",
+   "en": "{sbi0}{bk0}{ef06x+000y+000w+000h+006s0bi0}{bg5203}{w10}{ef07x+000y+000w+000h+000s3bi0}{bg5203}【Yuukei】{r}This temple will not hold much{r}longer. Here we part.{w}{c}",
    "tl": "This temple will not hold much longer. Here we part."
   },
   {
@@ -714,19 +714,19 @@
   {
    "id": "SC_S/121/16/37",
    "jp": "【雄慶】{r}駄目だ。{r}それこそ、危険過ぎる。{w}{c}",
-   "en": "【Yukei】{r}No. That would be far too{r}dangerous.{w}{c}",
+   "en": "【Yuukei】{r}No. That would be far too{r}dangerous.{w}{c}",
    "tl": "No. That would be far too dangerous."
   },
   {
    "id": "SC_S/121/16/38",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00403}【小鈴】{r}ボクたちだって、龍閃組だよッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}We're Ryusengumi too, you know!!{w}{c}",
-   "tl": "We're Ryusengumi too, you know!!"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00403}【Kosuzu】{r}We're Ryuusengumi too, you know!!{w}{c}",
+   "tl": "We're Ryuusengumi too, you know!!"
   },
   {
    "id": "SC_S/121/16/39",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -738,31 +738,31 @@
   {
    "id": "SC_S/121/16/41",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/121/16/42",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00405}【小鈴】{r}雄慶クンッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Yukei-kun!!{w}{c}",
-   "tl": "Yukei-kun!!"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00405}【Kosuzu】{r}Yuukei-kun!!{w}{c}",
+   "tl": "Yuukei-kun!!"
   },
   {
    "id": "SC_S/121/16/43",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/121/16/44",
    "jp": "【雄慶】{r}・・・わかった。{w}{c}",
-   "en": "【Yukei】{r}...Very well.{w}{c}",
+   "en": "【Yuukei】{r}...Very well.{w}{c}",
    "tl": "...Very well."
   },
   {
    "id": "SC_S/121/16/45",
    "jp": "【雄慶】{r}その代わり、無理はするな。{r}危なくなったら逃げろ。{w}{c}",
-   "en": "【Yukei】{r}In return, do not push yourselves.{r}If it gets dangerous, run.{w}{c}",
+   "en": "【Yuukei】{r}In return, do not push yourselves.{r}If it gets dangerous, run.{w}{c}",
    "tl": "In return, do not push yourselves. If it gets dangerous, run."
   },
   {
@@ -780,13 +780,13 @@
   {
    "id": "SC_S/121/16/48",
    "jp": "【雄慶】{r}ふんッ、権力に{l}付随{(}ふずい{)}し、{l}事{(}こと{)}の真理も{r}{l}見極{(}みきわ{)}められぬ愚か者が揃いも揃ったり。{w}{c}",
-   "en": "【Yukei】{r}Hmph! Fools who cling to power and{r}cannot see the truth of things,{w}{c}【Yukei】{r}gathered one and all!{w}{c}",
+   "en": "【Yuukei】{r}Hmph! Fools who cling to power and{r}cannot see the truth of things,{w}{c}【Yuukei】{r}gathered one and all!{w}{c}",
    "tl": "Hmph! Fools who cling to power and cannot see the truth of things, gathered one and all!"
   },
   {
    "id": "SC_S/121/16/49",
    "jp": "【雄慶】{r}拙僧が成敗してくれるわッ！！{w}{c}",
-   "en": "【Yukei】{r}This humble monk shall strike you{r}down!!{w}{c}",
+   "en": "【Yuukei】{r}This humble monk shall strike you{r}down!!{w}{c}",
    "tl": "This humble monk shall strike you down!!"
   },
   {
@@ -810,25 +810,25 @@
   {
    "id": "SC_S/121/16/53",
    "jp": "【雄慶】{r}一切の{l}有偽{(}う　い{)}の法は、{r}夢と幻と泡と影の如く。{w}{c}",
-   "en": "【Yukei】{r}All conditioned dharmas are like a{r}dream, illusion, bubble, shadow.{w}{c}",
+   "en": "【Yuukei】{r}All conditioned dharmas are like a{r}dream, illusion, bubble, shadow.{w}{c}",
    "tl": "All conditioned dharmas are like a dream, illusion, bubble, shadow."
   },
   {
    "id": "SC_S/121/16/54",
    "jp": "【雄慶】{r}{l}露{(}つゆ{)}の如く、{r}また{l}電{(}かみなり{)}の如し。{w}{c}",
-   "en": "【Yukei】{r}Like the dew, and like lightning.{w}{c}",
+   "en": "【Yuukei】{r}Like the dew, and like lightning.{w}{c}",
    "tl": "Like the dew, and like lightning."
   },
   {
    "id": "SC_S/121/16/55",
    "jp": "【雄慶】{r}まさに、{l}是{(}かく{)}の如きの{r}{l}観{(}かん{)}を{l}作{(}な{)}すべし―――。{w}{c}",
-   "en": "【Yukei】{r}Thus should one contemplate them—{w}{c}",
+   "en": "【Yuukei】{r}Thus should one contemplate them—{w}{c}",
    "tl": "Thus should one contemplate them—"
   },
   {
    "id": "SC_S/121/16/56",
    "jp": "【雄慶】{r}この世の全ては{l}夢幻{(}ゆめまぼろし{)}よ。さすれば、{r}今{l}暫{(}しばら{)}く、その夢幻と共に遊ぼうぞ。{w}{c}",
-   "en": "【Yukei】{r}All in this world is a dream and an{r}illusion. So, let us play a while{w}{c}【Yukei】{r}longer with that dream.{w}{c}",
+   "en": "【Yuukei】{r}All in this world is a dream and an{r}illusion. So, let us play a while{w}{c}【Yuukei】{r}longer with that dream.{w}{c}",
    "tl": "All in this world is a dream and an illusion. So, let us play a while longer with that dream."
   },
   {
@@ -882,14 +882,14 @@
   {
    "id": "SC_S/121/16/65",
    "jp": "{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}{xa30005}【京梧】{r}へへへッ、待たせたな。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}{xa30005}【Kyogo】{r}Heh heh, sorry to keep ya waitin'.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bi3}{bg5204}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch00100}{xa30005}【Kyougo】{r}Heh heh, sorry to keep ya waitin'.{w}{c}",
    "tl": "Heh heh, sorry to keep ya waitin'."
   },
   {
    "id": "SC_S/121/16/66",
    "jp": "【雄慶】{r}{pr03}、蓬莱寺ッ！！{w}{c}",
-   "en": "【Yukei】{r}{pr03}! Horaiji!!{w}{c}",
-   "tl": "{pr03}! Horaiji!!"
+   "en": "【Yuukei】{r}{pr03}! Houraiji!!{w}{c}",
+   "tl": "{pr03}! Houraiji!!"
   },
   {
    "id": "SC_S/121/16/67",
@@ -1040,14 +1040,14 @@
   {
    "id": "SC_S/121/26/2",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}そんな事ァ、やってみなけりゃ{r}分からねェだろがッ。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Ya won't know that till ya try, will{r}ya!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}Ya won't know that till ya try, will{r}ya!{w}{c}",
    "tl": "Ya won't know that till ya try, will ya!"
   },
   {
    "id": "SC_S/121/26/3",
    "jp": "【小鈴】{r}京梧・・・。{w}{c}",
-   "en": "【Kosuzu】{r}Kyogo...{w}{c}",
-   "tl": "Kyogo..."
+   "en": "【Kosuzu】{r}Kyougo...{w}{c}",
+   "tl": "Kyougo..."
   },
   {
    "id": "SC_S/121/26/4",
@@ -1082,7 +1082,7 @@
   {
    "id": "SC_S/121/26/9",
    "jp": "【雄慶】{r}美冬殿、気がついたのか？{r}いや、しかし、その髪は・・・。{w}{c}",
-   "en": "【Yukei】{r}Mifuyu-dono, you have come to? No,{r}but that hair...{w}{c}",
+   "en": "【Yuukei】{r}Mifuyu-dono, you have come to? No,{r}but that hair...{w}{c}",
    "tl": "Mifuyu-dono, you have come to? No, but that hair..."
   },
   {
@@ -1094,7 +1094,7 @@
   {
    "id": "SC_S/121/26/11",
    "jp": "【雄慶】{r}お主、もしやッ・・・。{w}{c}",
-   "en": "【Yukei】{r}You... could it be...{w}{c}",
+   "en": "【Yuukei】{r}You... could it be...{w}{c}",
    "tl": "You... could it be..."
   },
   {
@@ -1142,7 +1142,7 @@
   {
    "id": "SC_S/121/26/19",
    "jp": "【雄慶】{r}ひとつの身体に、二つの魂？{r}そのような事が・・・。{w}{c}",
-   "en": "【Yukei】{r}Two souls in one body? Can such a{r}thing be...{w}{c}",
+   "en": "【Yuukei】{r}Two souls in one body? Can such a{r}thing be...{w}{c}",
    "tl": "Two souls in one body? Can such a thing be..."
   },
   {

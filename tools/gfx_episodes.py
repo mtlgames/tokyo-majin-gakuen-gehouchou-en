@@ -24,7 +24,7 @@ EN = {
     "燧火": "Signal Fire", "螺旋": "Spiral", "因果": "Cause and Effect", "外法": "Forbidden Arts", "異端": "Heresy",
     "情歌": "Love Song", "血契": "Blood Pact", "群狼": "Wolf Pack", "菩薩眼": "Bodhisattva Eye", "傀儡": "Puppet",
     "残照": "Afterglow", "魔教": "Demon Cult", "慟哭": "Lament", "虚空": "The Void", "無双": "Peerless",
-    "剣客": "Swordsman", "呪禁": "Curse Seal", "蟲姫": "Insect Princess", "前夜": "The Eve", "黄龍": "Golden Dragon",
+    "剣客": "Swordsman", "呪禁": "Curse Seal", "蟲姫": "Insect Princess", "前夜": "The Eve", "黄龍": "Kouryuu",
     "真神": "Magami", "幻燈": "Magic Lantern", "遠雷": "Distant Thunder",
 }
 # GRP card j (0-32): (Japanese title, part)

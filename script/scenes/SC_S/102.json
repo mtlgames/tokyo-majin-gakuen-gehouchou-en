@@ -17,14 +17,14 @@
   {
    "id": "SC_S/102/2/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}大丈夫か？{r}{pr03}、蓬莱寺―――。{w}{c}",
-   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Are you all right?{r}{pr03}, Horaiji—{w}{c}",
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yuukei】{r}Are you all right?{r}{pr03}, Houraiji—{w}{c}",
    "tl_cap": "A Room in Vlad's Mansion",
-   "tl": "Are you all right? / {pr03}, Horaiji—"
+   "tl": "Are you all right? / {pr03}, Houraiji—"
   },
   {
    "id": "SC_S/102/2/1",
    "jp": "【京梧】{r}お前ら・・・。{r}よくここがわかったな。{w}{c}",
-   "en": "【Kyogo】{r}You guys...{r}How'd you know we were here?{w}{c}",
+   "en": "【Kyougo】{r}You guys...{r}How'd you know we were here?{w}{c}",
    "tl": "You guys... / How'd you know we were here?"
   },
   {
@@ -54,13 +54,13 @@
   {
    "id": "SC_S/102/2/6",
    "jp": "【雄慶】{r}しかし、この者たちは{r}一体、何なのだ？{w}{c}",
-   "en": "【Yukei】{r}But who in the world{r}are these people?{w}{c}",
+   "en": "【Yuukei】{r}But who in the world{r}are these people?{w}{c}",
    "tl": "But who in the world / are these people?"
   },
   {
    "id": "SC_S/102/2/7",
    "jp": "【京梧】{r}正直なとこ、俺もよくは{r}わからねェんだが―――{w}{c}",
-   "en": "【Kyogo】{r}Truth is, I don't really{r}know either—{w}{c}",
+   "en": "【Kyougo】{r}Truth is, I don't really{r}know either—{w}{c}",
    "tl": "Truth is, I don't really / know either—"
   },
   {
@@ -180,7 +180,7 @@
   {
    "id": "SC_S/102/2/27",
    "jp": "【京梧】{r}・・・・・・。{w}{c}",
-   "en": "【Kyogo】{r}......{w}{c}",
+   "en": "【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -404,19 +404,19 @@
   {
    "id": "SC_S/102/12/3",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}《儀式》とかいうのは{r}何の事かわからねェ・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}\"The ritual,\" I got no idea{r}what that's about...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}\"The ritual,\" I got no idea{r}what that's about...{w}{c}",
    "tl": "\"The ritual,\" I got no idea / what that's about..."
   },
   {
    "id": "SC_S/102/12/4",
    "jp": "【京梧】{r}けど、ミカエルってのは―――{w}{c}",
-   "en": "【Kyogo】{r}But Michael—{w}{c}",
+   "en": "【Kyougo】{r}But Michael—{w}{c}",
    "tl": "But Michael—"
   },
   {
    "id": "SC_S/102/12/5",
    "jp": "【京梧】{r}・・・・・・。{w}{c}",
-   "en": "【Kyogo】{r}......{w}{c}",
+   "en": "【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -476,31 +476,31 @@
   {
    "id": "SC_S/102/12/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【京梧】{r}あの野郎、まさかッ・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyogo】{r}Don't tell me that bastard...{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyougo】{r}Don't tell me that bastard...{w}{c}",
    "tl": "Don't tell me that bastard..."
   },
   {
    "id": "SC_S/102/12/16",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}{pr01}、地下の礼拝堂だッ。{r}あの{l}娘{(}こ{)}が危ねェッ！！{w}{c}",
-   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}{pr01}, the underground chapel!{r}That girl's in danger!!{w}{c}",
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}{pr01}, the underground chapel!{r}That girl's in danger!!{w}{c}",
    "tl": "{pr01}, the underground chapel! / That girl's in danger!!"
   },
   {
    "id": "SC_S/102/12/17",
    "jp": "【京梧】{r}行こうぜッ！！{w}{c}",
-   "en": "【Kyogo】{r}Let's go!!{w}{c}",
+   "en": "【Kyougo】{r}Let's go!!{w}{c}",
    "tl": "Let's go!!"
   },
   {
    "id": "SC_S/102/12/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【雄慶】{r}おい、蓬莱寺ッ―――{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yukei】{r}Hey, Horaiji—{w}{c}",
-   "tl": "Hey, Horaiji—"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yuukei】{r}Hey, Houraiji—{w}{c}",
+   "tl": "Hey, Houraiji—"
   },
   {
    "id": "SC_S/102/12/19",
    "jp": "【雄慶】{r}とにかく、俺たちも行くぞ。{w}{c}",
-   "en": "【Yukei】{r}In any case, we are going too.{w}{c}",
+   "en": "【Yuukei】{r}In any case, we are going too.{w}{c}",
    "tl": "In any case, we are going too."
   },
   {
@@ -517,14 +517,14 @@
   {
    "id": "SC_S/102/13/0",
    "jp": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}ヴラド邸廊下{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}そうか、では―――この屋敷に{r}いるそのヴラドという男、{w}{c}",
-   "en": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}Vlad's Mansion—Hallway{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}I see, then—that man named Vlad{r}who is in this mansion{w}{c}",
+   "en": "{sbr0}{se006}{sbr1}{se005}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4269}{fi}Vlad's Mansion—Hallway{focw20}{sbi0}{bk2}{w60}{sbo0}{bk0}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yuukei】{r}I see, then—that man named Vlad{r}who is in this mansion{w}{c}",
    "tl_cap": "Vlad's Mansion—Hallway",
    "tl": "I see, then—that man named Vlad / who is in this mansion"
   },
   {
    "id": "SC_S/102/13/1",
    "jp": "【雄慶】{r}そのほのかという少女を―――ッ、{w}{c}",
-   "en": "【Yukei】{r}means to do that to the girl,{r}Honoka—{w}{c}",
+   "en": "【Yuukei】{r}means to do that to the girl,{r}Honoka—{w}{c}",
    "tl": "means to do that to the girl, / Honoka—"
   },
   {
@@ -553,20 +553,20 @@
   {
    "id": "SC_S/102/14/0",
    "jp": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}ヴラド邸の一室{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【雄慶】{r}みんな―――大丈夫か？{w}{c}",
-   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yukei】{r}Everyone—are you all right?{w}{c}",
+   "en": "{fz}{mi0}{mu27}{ef01x+000y+000w+000h+000s3bi3}{bg4420}{fi}A Room in Vlad's Mansion{focw20}{ef53x+000y+000w+000h+000s3ci3}{ch00300}【Yuukei】{r}Everyone—are you all right?{w}{c}",
    "tl_cap": "A Room in Vlad's Mansion",
    "tl": "Everyone—are you all right?"
   },
   {
    "id": "SC_S/102/14/1",
    "jp": "【京梧】{r}あァ、何とかな。{w}{c}",
-   "en": "【Kyogo】{r}Yeah, just about.{w}{c}",
+   "en": "【Kyougo】{r}Yeah, just about.{w}{c}",
    "tl": "Yeah, just about."
   },
   {
    "id": "SC_S/102/14/2",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}しかし、この者たちは{r}一体、何なのだ？{w}{c}",
-   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}But who in the world{r}are these people?{w}{c}",
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00305}【Yuukei】{r}But who in the world{r}are these people?{w}{c}",
    "tl": "But who in the world / are these people?"
   },
   {
@@ -692,7 +692,7 @@
   {
    "id": "SC_S/102/14/23",
    "jp": "【京梧】{r}・・・・・・。{w}{c}",
-   "en": "【Kyogo】{r}......{w}{c}",
+   "en": "【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -922,13 +922,13 @@
   {
    "id": "SC_S/102/24/4",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【京梧】{r}わからねェ・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyogo】{r}No idea...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef53x+000y+000w+000h+000s3ci3}{ch00104}【Kyougo】{r}No idea...{w}{c}",
    "tl": "No idea..."
   },
   {
    "id": "SC_S/102/24/5",
    "jp": "【京梧】{r}けど、確か―――{w}{c}",
-   "en": "【Kyogo】{r}But if I remember right—{w}{c}",
+   "en": "【Kyougo】{r}But if I remember right—{w}{c}",
    "tl": "But if I remember right—"
   },
   {
@@ -988,31 +988,31 @@
   {
    "id": "SC_S/102/24/15",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【京梧】{r}あの野郎、まさかッ・・・。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyogo】{r}Don't tell me that bastard...{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo3}{w20}{sbr1}{se110}{mi3}{mu29}{ef10x+000y+000w+000h+000s3bi3}{bg4420}{w10}【Kyougo】{r}Don't tell me that bastard...{w}{c}",
    "tl": "Don't tell me that bastard..."
   },
   {
    "id": "SC_S/102/24/16",
    "jp": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}{pr01}、地下の礼拝堂だッ。{r}あの{l}娘{(}こ{)}が危ねェッ！！{w}{c}",
-   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}{pr01}, the underground chapel!{r}That girl's in danger!!{w}{c}",
+   "en": "{ef53x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}{pr01}, the underground chapel!{r}That girl's in danger!!{w}{c}",
    "tl": "{pr01}, the underground chapel! / That girl's in danger!!"
   },
   {
    "id": "SC_S/102/24/17",
    "jp": "【京梧】{r}行こうぜッ！！{w}{c}",
-   "en": "【Kyogo】{r}Let's go!!{w}{c}",
+   "en": "【Kyougo】{r}Let's go!!{w}{c}",
    "tl": "Let's go!!"
   },
   {
    "id": "SC_S/102/24/18",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【雄慶】{r}待て、蓬莱寺ッ―――{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yukei】{r}Wait, Horaiji—{w}{c}",
-   "tl": "Wait, Horaiji—"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{sbi0}{bk0}{w40}{sbo0}{bk0}【Yuukei】{r}Wait, Houraiji—{w}{c}",
+   "tl": "Wait, Houraiji—"
   },
   {
    "id": "SC_S/102/24/19",
    "jp": "【雄慶】{r}とにかく、俺たちも行くぞ。{w}{c}",
-   "en": "【Yukei】{r}In any case, we are going too.{w}{c}",
+   "en": "【Yuukei】{r}In any case, we are going too.{w}{c}",
    "tl": "In any case, we are going too."
   },
   {
@@ -1029,20 +1029,20 @@
   {
    "id": "SC_S/102/25/0",
    "jp": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}地下礼拝堂{focw30}【雄慶】{r}ここが、その礼拝堂か。{w}{c}",
-   "en": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}Underground Chapel{focw30}【Yukei】{r}So this is that chapel.{w}{c}",
+   "en": "{sbr0}{se033}{sbr1}{se034}{sbr2}{se093}{fx}{sbi0}{bk0}{w60}{sbi0}{bk1}{w30}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{fi}Underground Chapel{focw30}【Yuukei】{r}So this is that chapel.{w}{c}",
    "tl_cap": "Underground Chapel",
    "tl": "So this is that chapel."
   },
   {
    "id": "SC_S/102/25/1",
    "jp": "{mi3}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch03600}{xa30539}【ヴラド】{r}{l}ブナ・セアラ{(}こ　ん　ば　ん　は{)}―――。{r}よくぞいらした、龍閃組の諸君！！{w}{c}",
-   "en": "{mi3}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch03600}{xa30539}【Vlad】{r}Buna seara... Good evening.{r}Welcome, all of the Ryusengumi!!{w}{c}",
-   "tl": "Buna seara... Good evening. / Welcome, all of the Ryusengumi!!"
+   "en": "{mi3}{mu41}{ef13x+000y+000w+000h+000s3ci3}{ch03600}{xa30539}【Vlad】{r}Buna seara... Good evening.{r}Welcome, all of the Ryuusengumi!!{w}{c}",
+   "tl": "Buna seara... Good evening. / Welcome, all of the Ryuusengumi!!"
   },
   {
    "id": "SC_S/102/25/2",
    "jp": "【京梧】{r}何ッ！？{w}{c}",
-   "en": "【Kyogo】{r}What!?{w}{c}",
+   "en": "【Kyougo】{r}What!?{w}{c}",
    "tl": "What!?"
   },
   {
@@ -1096,8 +1096,8 @@
   {
    "id": "SC_S/102/25/11",
    "jp": "{mo3}{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{w20}{mi0}{mu12}{ef13x+000y+000w+000h+000s3ci4}{ch02800}{xa30442}【義手の男】{r}俺の名は、{r}鬼道衆が一人、{l}火邑{(}ほむら{)}―――{w}{c}",
-   "en": "{mo3}{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{w20}{mi0}{mu12}{ef13x+000y+000w+000h+000s3ci4}{ch02800}{xa30442}【Man with an Artificial Arm】{r}My name is Homura,{r}one of the Kido Clan—{w}{c}",
-   "tl": "My name is Homura, / one of the Kido Clan—"
+   "en": "{mo3}{sbr0}{se215}{esc318}{w15}{sbo3}{bk0}{w20}{mi0}{mu12}{ef13x+000y+000w+000h+000s3ci4}{ch02800}{xa30442}【Man with an Artificial Arm】{r}My name is Homura,{r}one of the Kidoushuu—{w}{c}",
+   "tl": "My name is Homura, / one of the Kidoushuu—"
   },
   {
    "id": "SC_S/102/25/12",
@@ -1114,19 +1114,19 @@
   {
    "id": "SC_S/102/25/14",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}鬼道衆・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}The Kido Clan...{w}{c}",
-   "tl": "The Kido Clan..."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}The Kidoushuu...{w}{c}",
+   "tl": "The Kidoushuu..."
   },
   {
    "id": "SC_S/102/25/15",
    "jp": "【京梧】{r}てめェらが{r}裏で糸を引いてやがったのかッ。{w}{c}",
-   "en": "【Kyogo】{r}So you were the ones{r}pullin' the strings!{w}{c}",
+   "en": "【Kyougo】{r}So you were the ones{r}pullin' the strings!{w}{c}",
    "tl": "So you were the ones / pullin' the strings!"
   },
   {
    "id": "SC_S/102/25/16",
    "jp": "【京梧】{r}ほのかを使って{r}一体、何をする気だッ！！{w}{c}",
-   "en": "【Kyogo】{r}What are you plannin' to do{r}with Honoka!!{w}{c}",
+   "en": "【Kyougo】{r}What are you plannin' to do{r}with Honoka!!{w}{c}",
    "tl": "What are you plannin' to do / with Honoka!!"
   },
   {
@@ -1374,7 +1374,7 @@
   {
    "id": "SC_S/102/35/6",
    "jp": "【京梧】{r}――――――ッ！！{w}{c}",
-   "en": "【Kyogo】{r}——!!{w}{c}",
+   "en": "【Kyougo】{r}——!!{w}{c}",
    "tl": "——!!"
   },
   {
@@ -1392,7 +1392,7 @@
   {
    "id": "SC_S/102/35/9",
    "jp": "【雄慶】{r}《器》だと―――？{w}{c}",
-   "en": "【Yukei】{r}A \"Receptacle\"—?{w}{c}",
+   "en": "【Yuukei】{r}A \"Receptacle\"—?{w}{c}",
    "tl": "A \"Receptacle\"—?"
   },
   {
@@ -1470,19 +1470,19 @@
   {
    "id": "SC_S/102/35/22",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}ほのかッ！！{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}Honoka!!{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3bo3}{w10}{fx}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4271}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}Honoka!!{w}{c}",
    "tl": "Honoka!!"
   },
   {
    "id": "SC_S/102/35/23",
    "jp": "【雄慶】{r}意識が{l}混濁{(}こんだく{)}しているようだな。{r}ここからでは声は届かんかッ・・・。{w}{c}",
-   "en": "【Yukei】{r}Her mind is clouded. From here,{r}our voices will not reach her...{w}{c}",
+   "en": "【Yuukei】{r}Her mind is clouded. From here,{r}our voices will not reach her...{w}{c}",
    "tl": "Her mind is clouded. From here, / our voices will not reach her..."
   },
   {
    "id": "SC_S/102/35/24",
    "jp": "【京梧】{r}くそッ！！{w}{c}",
-   "en": "【Kyogo】{r}Damn it!!{w}{c}",
+   "en": "【Kyougo】{r}Damn it!!{w}{c}",
    "tl": "Damn it!!"
   },
   {
@@ -1500,37 +1500,37 @@
   {
    "id": "SC_S/102/35/27",
    "jp": "{mo3}【京梧】{r}・・・・・・。{w}{c}",
-   "en": "{mo3}【Kyogo】{r}......{w}{c}",
+   "en": "{mo3}【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/102/35/28",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【京梧】{r}お前はいってたじゃねェか、{r}雨の中で変わったと―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyogo】{r}You told us, didn't ya?{r}That you changed in the rain—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu46}{ef13x+000y+000w+000h+000s3ci3}{ch00101}【Kyougo】{r}You told us, didn't ya?{r}That you changed in the rain—{w}{c}",
    "tl": "You told us, didn't ya? / That you changed in the rain—"
   },
   {
    "id": "SC_S/102/35/29",
    "jp": "【京梧】{r}上着をかけてくれた男に{r}変えてもらったんだと・・・。{w}{c}",
-   "en": "【Kyogo】{r}that the man who gave you his coat{r}was the one who changed you...{w}{c}",
+   "en": "【Kyougo】{r}that the man who gave you his coat{r}was the one who changed you...{w}{c}",
    "tl": "that the man who gave you his coat / was the one who changed you..."
   },
   {
    "id": "SC_S/102/35/30",
    "jp": "【京梧】{r}そいつはお前を信じて、{r}託したんじゃねェのか！？{w}{c}",
-   "en": "【Kyogo】{r}Didn't he believe in you{r}and leave it in your hands!?{w}{c}",
+   "en": "【Kyougo】{r}Didn't he believe in you{r}and leave it in your hands!?{w}{c}",
    "tl": "Didn't he believe in you / and leave it in your hands!?"
   },
   {
    "id": "SC_S/102/35/31",
    "jp": "【京梧】{r}自分の未来を・・・。{w}{c}",
-   "en": "【Kyogo】{r}Your future...{w}{c}",
+   "en": "【Kyougo】{r}Your future...{w}{c}",
    "tl": "Your future..."
   },
   {
    "id": "SC_S/102/35/32",
    "jp": "【京梧】{r}そうだろ、ほのかッ！！{w}{c}",
-   "en": "【Kyogo】{r}Ain't that right, Honoka!!{w}{c}",
+   "en": "【Kyougo】{r}Ain't that right, Honoka!!{w}{c}",
    "tl": "Ain't that right, Honoka!!"
   },
   {
@@ -1559,25 +1559,25 @@
   {
    "id": "SC_S/102/36/3",
    "jp": "【京梧】{r}くそッ・・・。{w}{c}",
-   "en": "【Kyogo】{r}Dammit...{w}{c}",
+   "en": "【Kyougo】{r}Dammit...{w}{c}",
    "tl": "Dammit..."
   },
   {
    "id": "SC_S/102/36/4",
    "jp": "【雄慶】{r}蓬莱寺・・・。{w}{c}",
-   "en": "【Yukei】{r}Horaiji...{w}{c}",
-   "tl": "Horaiji..."
+   "en": "【Yuukei】{r}Houraiji...{w}{c}",
+   "tl": "Houraiji..."
   },
   {
    "id": "SC_S/102/36/5",
    "jp": "【京梧】{r}お前は・・・変わったんだろ？{w}{c}",
-   "en": "【Kyogo】{r}You... changed, didn't ya?{w}{c}",
+   "en": "【Kyougo】{r}You... changed, didn't ya?{w}{c}",
    "tl": "You... changed, didn't ya?"
   },
   {
    "id": "SC_S/102/36/6",
    "jp": "【京梧】{r}お前が変わったように、他の人にも{r}変わって欲しいと思ってるんだろ？{w}{c}",
-   "en": "【Kyogo】{r}And just like you changed, you want{r}other people to change too, right?{w}{c}",
+   "en": "【Kyougo】{r}And just like you changed, you want{r}other people to change too, right?{w}{c}",
    "tl": "And just like you changed, you want / other people to change too, right?"
   },
   {
@@ -1589,19 +1589,19 @@
   {
    "id": "SC_S/102/36/8",
    "jp": "【京梧】{r}だったら、簡単に諦めんなよ。{r}手前の夢は手前で叶えるしかねェだろ。{w}{c}",
-   "en": "【Kyogo】{r}Then don't give up so easy. Your{r}dream's yours to make come true.{w}{c}",
+   "en": "【Kyougo】{r}Then don't give up so easy. Your{r}dream's yours to make come true.{w}{c}",
    "tl": "Then don't give up so easy. / Your dream's yours to make come true."
   },
   {
    "id": "SC_S/102/36/9",
    "jp": "【京梧】{r}諦めちまったら・・・、{r}そこで全部が終わっちまうじゃねェか。{w}{c}",
-   "en": "【Kyogo】{r}If you give up... then that's the{r}end of everything, ain't it?{w}{c}",
+   "en": "【Kyougo】{r}If you give up... then that's the{r}end of everything, ain't it?{w}{c}",
    "tl": "If you give up... / then that's the end of everything, ain't it?"
   },
   {
    "id": "SC_S/102/36/10",
    "jp": "【京梧】{r}夢も希望も未来も、全部・・・。{r}そうだろう、{pr01}？{w}{c}",
-   "en": "【Kyogo】{r}Dreams, hope, the future, all of{r}it... Ain't that right, {pr01}?{w}{c}",
+   "en": "【Kyougo】{r}Dreams, hope, the future, all of{r}it... Ain't that right, {pr01}?{w}{c}",
    "tl": "Dreams, hope, the future, all of it... / Ain't that right, {pr01}?"
   },
   {
@@ -1612,25 +1612,25 @@
   {
    "id": "SC_S/102/37/0",
    "jp": "【京梧】{r}{pr01}・・・。{w}{c}",
-   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "en": "【Kyougo】{r}{pr01}...{w}{c}",
    "tl": "{pr01}..."
   },
   {
    "id": "SC_S/102/37/1",
    "jp": "【京梧】{r}あァ、そうだぜ。そいつは{r}簡単に諦めていいもんじゃねェ。{w}{c}",
-   "en": "【Kyogo】{r}Yeah, that's right. That ain't{r}somethin' you can just give up on.{w}{c}",
+   "en": "【Kyougo】{r}Yeah, that's right. That ain't{r}somethin' you can just give up on.{w}{c}",
    "tl": "Yeah, that's right. That ain't somethin' / you can just give up on."
   },
   {
    "id": "SC_S/102/37/2",
    "jp": "【京梧】{r}てめェの命にかけても、{r}譲れるもんじゃねェ。{w}{c}",
-   "en": "【Kyogo】{r}Even if it costs you your life, it{r}ain't somethin' you can hand over.{w}{c}",
+   "en": "【Kyougo】{r}Even if it costs you your life, it{r}ain't somethin' you can hand over.{w}{c}",
    "tl": "Even if it costs you your life, / it ain't somethin' you can hand over."
   },
   {
    "id": "SC_S/102/37/3",
    "jp": "【京梧】{r}そうだろう、ほのか？{w}{c}",
-   "en": "【Kyogo】{r}Ain't that right, Honoka?{w}{c}",
+   "en": "【Kyougo】{r}Ain't that right, Honoka?{w}{c}",
    "tl": "Ain't that right, Honoka?"
   },
   {
@@ -1647,13 +1647,13 @@
   {
    "id": "SC_S/102/38/0",
    "jp": "【京梧】{r}あァ、そうだ。そいつは{r}簡単に譲れるもんじゃねェ。{w}{c}",
-   "en": "【Kyogo】{r}Yeah, that's right. That ain't{r}somethin' you can just hand over.{w}{c}",
+   "en": "【Kyougo】{r}Yeah, that's right. That ain't{r}somethin' you can just hand over.{w}{c}",
    "tl": "Yeah, that's right. That ain't somethin' / you can just hand over."
   },
   {
    "id": "SC_S/102/38/1",
    "jp": "【京梧】{r}そうだろう、ほのか？{w}{c}",
-   "en": "【Kyogo】{r}Ain't that right, Honoka?{w}{c}",
+   "en": "【Kyougo】{r}Ain't that right, Honoka?{w}{c}",
    "tl": "Ain't that right, Honoka?"
   },
   {
@@ -1694,13 +1694,13 @@
   {
    "id": "SC_S/102/39/4",
    "jp": "【ほのか】{r}{pr11}、蓬莱寺さん・・・{r}私・・・{w}{c}",
-   "en": "【Honoka】{r}{pr11}, Horaiji-san...{r}I...{w}{c}",
-   "tl": "{pr11}, Horaiji-san... / I..."
+   "en": "【Honoka】{r}{pr11}, Houraiji-san...{r}I...{w}{c}",
+   "tl": "{pr11}, Houraiji-san... / I..."
   },
   {
    "id": "SC_S/102/39/5",
    "jp": "【京梧】{r}ほのかッ！！{w}{c}",
-   "en": "【Kyogo】{r}Honoka!!{w}{c}",
+   "en": "【Kyougo】{r}Honoka!!{w}{c}",
    "tl": "Honoka!!"
   },
   {
@@ -1716,7 +1716,7 @@
   {
    "id": "SC_S/102/41/0",
    "jp": "【京梧】{r}{pr01}ッ・・・。{w}{c}",
-   "en": "【Kyogo】{r}{pr01}...{w}{c}",
+   "en": "【Kyougo】{r}{pr01}...{w}{c}",
    "tl": "{pr01}..."
   },
   {
@@ -1757,13 +1757,13 @@
   {
    "id": "SC_S/102/42/4",
    "jp": "【ほのか】{r}蓬莱寺さん・・・{r}私・・・{w}{c}",
-   "en": "【Honoka】{r}Horaiji-san...{r}I...{w}{c}",
-   "tl": "Horaiji-san... / I..."
+   "en": "【Honoka】{r}Houraiji-san...{r}I...{w}{c}",
+   "tl": "Houraiji-san... / I..."
   },
   {
    "id": "SC_S/102/42/5",
    "jp": "【京梧】{r}ほのかッ！！{w}{c}",
-   "en": "【Kyogo】{r}Honoka!!{w}{c}",
+   "en": "【Kyougo】{r}Honoka!!{w}{c}",
    "tl": "Honoka!!"
   },
   {
@@ -1891,7 +1891,7 @@
   {
    "id": "SC_S/102/46/17",
    "jp": "【雄慶】{r}何ッ！？{w}{c}",
-   "en": "【Yukei】{r}What!?{w}{c}",
+   "en": "【Yuukei】{r}What!?{w}{c}",
    "tl": "What!?"
   },
   {

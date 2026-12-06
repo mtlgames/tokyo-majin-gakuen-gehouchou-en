@@ -9,7 +9,7 @@
   {
    "id": "SC_S/324/0/0",
    "jp": "{sbr0}{se078}{sbr1}{se211}{sbr2}{se214}{sbr3}{se079}{ef02x+0y+0w+0is}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg5243}{w30}{xa08047}{w40}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【京梧】{r}龍が―――。{w}{c}",
-   "en": "{sbr0}{se078}{sbr1}{se211}{sbr2}{se214}{sbr3}{se079}{ef02x+0y+0w+0is}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg5243}{w30}{xa08047}{w40}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【Kyogo】{r}The dragon—{w}{c}",
+   "en": "{sbr0}{se078}{sbr1}{se211}{sbr2}{se214}{sbr3}{se079}{ef02x+0y+0w+0is}{sbi3}{bk2}{ef01x+000y+000w+000h+000s3bi3}{bg5243}{w30}{xa08047}{w40}{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【Kyougo】{r}The dragon—{w}{c}",
    "tl": "The dragon—"
   },
   {
@@ -21,7 +21,7 @@
   {
    "id": "SC_S/324/0/2",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【九桐】{r}氣が鎮まっていく・・・。{w}{c}",
-   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【Kudo】{r}The ki is settling...{w}{c}",
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi3}{bg4117}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5243}【Kudou】{r}The ki is settling...{w}{c}",
    "tl": "The ki is settling..."
   },
   {
@@ -33,7 +33,7 @@
   {
    "id": "SC_S/324/0/4",
    "jp": "{sbi0}{bk0}【桔梗】{r}邪悪な氣の流れが、{r}元に戻っていく―――。{w}{c}",
-   "en": "{sbi0}{bk0}【Kikyo】{r}The evil flow of ki is going back to{r}how it was—{w}{c}",
+   "en": "{sbi0}{bk0}【Kikyou】{r}The evil flow of ki is going back to{r}how it was—{w}{c}",
    "tl": "The evil flow of ki is going back to how it was—"
   },
   {
@@ -45,7 +45,7 @@
   {
    "id": "SC_S/324/0/6",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -93,8 +93,8 @@
   {
    "id": "SC_S/324/0/14",
    "jp": "【九角】{r}所詮、柳生は《龍脈》の《力》を受け{r}入れるだけの器ではなかったのだ。{w}{c}",
-   "en": "【Kozunu】{r}In the end, Yagyu was no receptacle{r}fit for the dragon veins' power.{w}{c}",
-   "tl": "In the end, Yagyu was no receptacle / fit for the dragon veins' power."
+   "en": "【Kozunu】{r}In the end, Yagyuu was no receptacle{r}fit for the dragon veins' power.{w}{c}",
+   "tl": "In the end, Yagyuu was no receptacle / fit for the dragon veins' power."
   },
   {
    "id": "SC_S/324/0/15",
@@ -123,8 +123,8 @@
   {
    "id": "SC_S/324/0/19",
    "jp": "【九角】{r}柳生によって乱れた氣も{r}やがて、消えるだろう。{w}{c}",
-   "en": "【Kozunu】{r}The ki Yagyu disturbed will fade in{r}time as well.{w}{c}",
-   "tl": "The ki Yagyu disturbed will fade in time as well."
+   "en": "【Kozunu】{r}The ki Yagyuu disturbed will fade in{r}time as well.{w}{c}",
+   "tl": "The ki Yagyuu disturbed will fade in time as well."
   },
   {
    "id": "SC_S/324/0/20",
@@ -135,19 +135,19 @@
   {
    "id": "SC_S/324/0/21",
    "jp": "【九桐】{r}若―――。{w}{c}",
-   "en": "【Kudo】{r}Young lord—{w}{c}",
+   "en": "【Kudou】{r}Young lord—{w}{c}",
    "tl": "Young lord—"
   },
   {
    "id": "SC_S/324/0/22",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch01716}【九角】{r}ん？どうした、{l}尚雲{(}しょううん{)}。{w}{c}",
-   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}Hm? What is it, Shoun?{w}{c}",
-   "tl": "Hm? What is it, Shoun?"
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch01716}【Kozunu】{r}Hm? What is it, Shouun?{w}{c}",
+   "tl": "Hm? What is it, Shouun?"
   },
   {
    "id": "SC_S/324/0/23",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch01903}【九桐】{r}空を―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch01903}【Kudo】{r}The sky—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch01903}【Kudou】{r}The sky—{w}{c}",
    "tl": "The sky—"
   },
   {
@@ -159,7 +159,7 @@
   {
    "id": "SC_S/324/0/25",
    "jp": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【桔梗】{r}まだ、黒雲が晴れていないよ。{r}これは、一体・・・。{w}{c}",
-   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【Kikyo】{r}The black clouds still haven't{r}cleared. What on earth is this...{w}{c}",
+   "en": "{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5016}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5015}【Kikyou】{r}The black clouds still haven't{r}cleared. What on earth is this...{w}{c}",
    "tl": "The black clouds still haven't cleared. What on earth is this..."
   },
   {
@@ -171,79 +171,79 @@
   {
    "id": "SC_S/324/0/27",
    "jp": "【九角】{r}柳生の呪いが{r}解けていないという事か。{w}{c}",
-   "en": "【Kozunu】{r}Does that mean Yagyu's curse has not{r}been lifted?{w}{c}",
-   "tl": "Does that mean Yagyu's curse has not been lifted?"
+   "en": "【Kozunu】{r}Does that mean Yagyuu's curse has{r}not been lifted?{w}{c}",
+   "tl": "Does that mean Yagyuu's curse has not been lifted?"
   },
   {
    "id": "SC_S/324/0/28",
    "jp": "【京梧】{r}まさか―――、{w}{c}",
-   "en": "【Kyogo】{r}No way—{w}{c}",
+   "en": "【Kyougo】{r}No way—{w}{c}",
    "tl": "No way—"
   },
   {
    "id": "SC_S/324/0/29",
    "jp": "【柳生　宗崇の声】{r}ニンゲンめ・・・。{w}{c}",
-   "en": "【Munetaka Yagyu's Voice】{r}Wretched humans...{w}{c}",
+   "en": "【Munetaka Yagyuu's Voice】{r}Wretched humans...{w}{c}",
    "tl": "Wretched humans..."
   },
   {
    "id": "SC_S/324/0/30",
    "jp": "【京梧】{r}――――――ッ！！{w}{c}",
-   "en": "【Kyogo】{r}——!!{w}{c}",
+   "en": "【Kyougo】{r}——!!{w}{c}",
    "tl": "——!!"
   },
   {
    "id": "SC_S/324/0/31",
    "jp": "{sbo3}{bk1}{mi3}{mu60}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6540}【柳生　宗崇】{r}まさか、貴様らのようなニンゲンに、{r}我が{l}大願{(}たいがん{)}を{l}阻{(}はば{)}まれる事となろうとはな。{w}{c}",
-   "en": "{sbo3}{bk1}{mi3}{mu60}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6540}【Munetaka Yagyu】{r}Who would have thought my great{r}ambition would be thwarted by{w}{c}【Munetaka Yagyu】{r}humans such as you.{w}{c}",
+   "en": "{sbo3}{bk1}{mi3}{mu60}{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg6540}【Munetaka Yagyuu】{r}Who would have thought my great{r}ambition would be thwarted by{w}{c}【Munetaka Yagyuu】{r}humans such as you.{w}{c}",
    "tl": "Who would have thought my great ambition would be thwarted by humans such as you."
   },
   {
    "id": "SC_S/324/0/32",
    "jp": "【京梧】{r}柳生ッ！！{w}{c}",
-   "en": "【Kyogo】{r}Yagyu!!{w}{c}",
-   "tl": "Yagyu!!"
+   "en": "【Kyougo】{r}Yagyuu!!{w}{c}",
+   "tl": "Yagyuu!!"
   },
   {
    "id": "SC_S/324/0/33",
    "jp": "【柳生　宗崇】{r}《器》か・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}A receptacle, is it...{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}A receptacle, is it...{w}{c}",
    "tl": "A receptacle, is it..."
   },
   {
    "id": "SC_S/324/0/34",
    "jp": "【柳生　宗崇】{r}なるほど。確かに、《龍脈》の氣は、{r}我が身に受けるには、巨大過ぎた。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}I see. Indeed, the dragon veins' ki{r}was too vast for this body to hold.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}I see. Indeed, the dragon veins' ki{r}was too vast for this body to hold.{w}{c}",
    "tl": "I see. Indeed, the dragon veins' ki / was too vast for this body to hold."
   },
   {
    "id": "SC_S/324/0/35",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/324/0/36",
    "jp": "【柳生　宗崇】{r}だが、次は{l}こ{(}・{)}{l}う{(}・{)}はいかぬ。必ず、{r}この《力》を我が物にしてみせる。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}But next time shall be different. I{r}will surely make this power mine.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}But next time shall be different. I{r}will surely make this power mine.{w}{c}",
    "tl": "But next time shall be different. I / will surely make this power mine."
   },
   {
    "id": "SC_S/324/0/37",
    "jp": "【京梧】{r}てめェに、次はねェ。{r}ここで、死ぬんだからな。{w}{c}",
-   "en": "【Kyogo】{r}There ain't no next time for you.{r}'Cause you're dyin' right here.{w}{c}",
+   "en": "【Kyougo】{r}There ain't no next time for you.{r}'Cause you're dyin' right here.{w}{c}",
    "tl": "There ain't no next time for you. / 'Cause you're dyin' right here."
   },
   {
    "id": "SC_S/324/0/38",
    "jp": "【柳生　宗崇】{r}ふっふっふっ、いった筈だ。{r}俺は、不死身だと。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh heh heh, I told you, did I not?{r}I am immortal.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh heh heh, I told you, did I not?{r}I am immortal.{w}{c}",
    "tl": "Heh heh heh, I told you, did I not? I am immortal."
   },
   {
    "id": "SC_S/324/0/39",
    "jp": "【柳生　宗崇】{r}何度でも甦り、何度でも{r}この世を闇に染めてやる。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}I shall rise again and again, and{r}shroud this world in darkness anew.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}I shall rise again and again, and{r}shroud this world in darkness anew.{w}{c}",
    "tl": "I shall rise again and again, and / shroud this world in darkness anew."
   },
   {
@@ -255,7 +255,7 @@
   {
    "id": "SC_S/324/0/41",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -273,13 +273,13 @@
   {
    "id": "SC_S/324/0/44",
    "jp": "【柳生　宗崇】{r}ふんッ。命に限りがある貴様ら{r}ニンゲンが俺と闘い続ける事はできぬ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph. You humans, with your limited{r}lives, cannot fight me forever.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Hmph. You humans, with your limited{r}lives, cannot fight me forever.{w}{c}",
    "tl": "Hmph. You humans, with your limited / lives, cannot fight me forever."
   },
   {
    "id": "SC_S/324/0/45",
    "jp": "【柳生　宗崇】{r}それが、ニンゲンの{r}{l}宿命{(}さだめ{)}というものだ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Such is the fate of humans.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Such is the fate of humans.{w}{c}",
    "tl": "Such is the fate of humans."
   },
   {
@@ -497,7 +497,7 @@
   {
    "id": "SC_S/324/10/0",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -787,13 +787,13 @@
   {
    "id": "SC_S/324/20/0",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/324/20/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03700}{xa30546}【柳生　宗崇】{r}愚かな・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03700}{xa30546}【Munetaka Yagyu】{r}Fools...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{w20}{ef19x+000y+000w+000h+000s3ci3}{ch03700}{xa30546}【Munetaka Yagyuu】{r}Fools...{w}{c}",
    "tl": "Fools..."
   },
   {
@@ -805,7 +805,7 @@
   {
    "id": "SC_S/324/20/3",
    "jp": "【柳生　宗崇】{r}この{l}期{(}ご{)}に{l}及{(}およ{)}んで、{r}まだそんな{l}戯言{(}たわごと{)}を口にするとは。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Even at this stage, you still spout{r}such nonsense.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Even at this stage, you still spout{r}such nonsense.{w}{c}",
    "tl": "Even at this stage, you still spout such nonsense."
   },
   {
@@ -817,13 +817,13 @@
   {
    "id": "SC_S/324/20/5",
    "jp": "{ef19x+000y+000w+000h+000s3ci3}{ch03701}【柳生　宗崇】{r}{pm}　{pn}―――貴様か。{r}貴様が、こいつらの希望という訳か。{w}{c}",
-   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyu】{r}{pn} {pm}— so it is you. You{r}are the hope of this lot.{w}{c}",
+   "en": "{ef19x+000y+000w+000h+000s3ci3}{ch03701}【Munetaka Yagyuu】{r}{pn} {pm}— so it is you. You{r}are the hope of this lot.{w}{c}",
    "tl": "{pn} {pm}— so it is you. You are the hope of this lot."
   },
   {
    "id": "SC_S/324/20/6",
    "jp": "【柳生　宗崇】{r}たかがニンゲンの分際で。{r}俺と対等のつもりか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}A mere human. Do you think yourself{r}my equal?{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}A mere human. Do you think yourself{r}my equal?{w}{c}",
    "tl": "A mere human. Do you think yourself my equal?"
   },
   {
@@ -834,7 +834,7 @@
   {
    "id": "SC_S/324/21/0",
    "jp": "【柳生　宗崇】{r}ふッ・・・俺と貴様が{r}同じだとでもいうのか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... Do you claim that you and I{r}are the same?{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh... Do you claim that you and I{r}are the same?{w}{c}",
    "tl": "Heh... Do you claim that you and I are the same?"
   },
   {
@@ -845,7 +845,7 @@
   {
    "id": "SC_S/324/22/0",
    "jp": "【柳生　宗崇】{r}ふッ・・・俺と貴様が{r}同じだとでもいうのか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... Do you claim that you and I{r}are the same?{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh... Do you claim that you and I{r}are the same?{w}{c}",
    "tl": "Heh... Do you claim that you and I are the same?"
   },
   {
@@ -856,7 +856,7 @@
   {
    "id": "SC_S/324/23/0",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -867,7 +867,7 @@
   {
    "id": "SC_S/324/24/0",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -878,7 +878,7 @@
   {
    "id": "SC_S/324/25/0",
    "jp": "【柳生　宗崇】{r}お前が、俺より{r}優れているとでもいうのか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Do you claim you are superior to{r}me?{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Do you claim you are superior to{r}me?{w}{c}",
    "tl": "Do you claim you are superior to me?"
   },
   {
@@ -889,7 +889,7 @@
   {
    "id": "SC_S/324/26/0",
    "jp": "【柳生　宗崇】{r}お前は、所詮、ニンゲンだ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}In the end, you are only human.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}In the end, you are only human.{w}{c}",
    "tl": "In the end, you are only human."
   },
   {
@@ -900,7 +900,7 @@
   {
    "id": "SC_S/324/27/0",
    "jp": "【柳生　宗崇】{r}・・・・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}......{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -911,7 +911,7 @@
   {
    "id": "SC_S/324/28/0",
    "jp": "【柳生　宗崇】{r}お前は、所詮、ニンゲンだ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}In the end, you are only human.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}In the end, you are only human.{w}{c}",
    "tl": "In the end, you are only human."
   },
   {
@@ -922,7 +922,7 @@
   {
    "id": "SC_S/324/29/0",
    "jp": "【柳生　宗崇】{r}お前は、所詮、ニンゲンだ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}In the end, you are only human.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}In the end, you are only human.{w}{c}",
    "tl": "In the end, you are only human."
   },
   {
@@ -933,7 +933,7 @@
   {
    "id": "SC_S/324/30/0",
    "jp": "【柳生　宗崇】{r}お前の《力》如きで、俺を{r}斃せるとでも思っているのか？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Do you think power such as yours can{r}slay me?{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Do you think power such as yours can{r}slay me?{w}{c}",
    "tl": "Do you think power such as yours can slay me?"
   },
   {
@@ -944,19 +944,19 @@
   {
    "id": "SC_S/324/31/0",
    "jp": "【柳生　宗崇】{r}《愛》・・・だと！？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Love... you say?!{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Love... you say?!{w}{c}",
    "tl": "Love... you say?!"
   },
   {
    "id": "SC_S/324/31/1",
    "jp": "【柳生　宗崇】{r}そんなくだらぬ《力》で{r}俺を倒せると、{w}{c}",
-   "en": "【Munetaka Yagyu】{r}You truly believe such a worthless{r}power{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}You truly believe such a worthless{r}power{w}{c}",
    "tl": "You truly believe such a worthless power"
   },
   {
    "id": "SC_S/324/31/2",
    "jp": "【柳生　宗崇】{r}本気で信じているのか！？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}can defeat me?!{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}can defeat me?!{w}{c}",
    "tl": "can defeat me?!"
   },
   {
@@ -967,19 +967,19 @@
   {
    "id": "SC_S/324/32/0",
    "jp": "【柳生　宗崇】{r}《友情》・・・だと！？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Friendship... you say?!{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Friendship... you say?!{w}{c}",
    "tl": "Friendship... you say?!"
   },
   {
    "id": "SC_S/324/32/1",
    "jp": "【柳生　宗崇】{r}そんなくだらぬ《力》で{r}俺を倒せると、{w}{c}",
-   "en": "【Munetaka Yagyu】{r}You truly believe such a worthless{r}power{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}You truly believe such a worthless{r}power{w}{c}",
    "tl": "You truly believe such a worthless power"
   },
   {
    "id": "SC_S/324/32/2",
    "jp": "【柳生　宗崇】{r}本気で信じているのか！？{w}{c}",
-   "en": "【Munetaka Yagyu】{r}can defeat me?!{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}can defeat me?!{w}{c}",
    "tl": "can defeat me?!"
   },
   {
@@ -990,7 +990,7 @@
   {
    "id": "SC_S/324/33/0",
    "jp": "【柳生　宗崇】{r}ふん・・・面白い。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph... Interesting.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Hmph... Interesting.{w}{c}",
    "tl": "Hmph... Interesting."
   },
   {
@@ -1001,7 +1001,7 @@
   {
    "id": "SC_S/324/34/0",
    "jp": "【柳生　宗崇】{r}ふん・・・面白い。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph... Interesting.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Hmph... Interesting.{w}{c}",
    "tl": "Hmph... Interesting."
   },
   {
@@ -1012,13 +1012,13 @@
   {
    "id": "SC_S/324/35/0",
    "jp": "【柳生　宗崇】{r}《怒り》で俺を倒さんとするのか。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}So you would defeat me with anger.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}So you would defeat me with anger.{w}{c}",
    "tl": "So you would defeat me with anger."
   },
   {
    "id": "SC_S/324/35/1",
    "jp": "【柳生　宗崇】{r}ふん・・・面白い。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph... Interesting.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Hmph... Interesting.{w}{c}",
    "tl": "Hmph... Interesting."
   },
   {
@@ -1029,7 +1029,7 @@
   {
    "id": "SC_S/324/36/0",
    "jp": "【柳生　宗崇】{r}ふ・・・己が力の限界を{r}わかっているようだな。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... It seems you know the limits{r}of your own strength.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh... It seems you know the limits{r}of your own strength.{w}{c}",
    "tl": "Heh... It seems you know the limits of your own strength."
   },
   {
@@ -1040,7 +1040,7 @@
   {
    "id": "SC_S/324/37/0",
    "jp": "【柳生　宗崇】{r}ふん・・・面白い。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Hmph... Interesting.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Hmph... Interesting.{w}{c}",
    "tl": "Hmph... Interesting."
   },
   {
@@ -1051,13 +1051,13 @@
   {
    "id": "SC_S/324/38/0",
    "jp": "【柳生　宗崇】{r}ふ・・・己が力の限界も{r}知らぬとは・・・。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... Not even knowing the limits{r}of your own strength...{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh... Not even knowing the limits{r}of your own strength...{w}{c}",
    "tl": "Heh... Not even knowing the limits of your own strength..."
   },
   {
    "id": "SC_S/324/38/1",
    "jp": "【柳生　宗崇】{r}やはり貴様は、{r}弱きニンゲンよ。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}You truly are a weak human.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}You truly are a weak human.{w}{c}",
    "tl": "You truly are a weak human."
   },
   {
@@ -1068,7 +1068,7 @@
   {
    "id": "SC_S/324/39/0",
    "jp": "【柳生　宗崇】{r}ふ・・・己が力の限界を{r}わかっているようだな。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Heh... It seems you know the limits{r}of your own strength.{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Heh... It seems you know the limits{r}of your own strength.{w}{c}",
    "tl": "Heh... It seems you know the limits of your own strength."
   },
   {
@@ -1079,13 +1079,13 @@
   {
    "id": "SC_S/324/40/0",
    "jp": "{sbi0}{bk0}{ef19x+000y+000w+000h+000s3ci3}{ch03700}【柳生　宗崇】{r}それでは、見せてみろ。{r}貴様の《力》というのを。{w}{c}",
-   "en": "{sbi0}{bk0}{ef19x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyu】{r}Then show me. This power of yours.{w}{c}",
+   "en": "{sbi0}{bk0}{ef19x+000y+000w+000h+000s3ci3}{ch03700}【Munetaka Yagyuu】{r}Then show me. This power of yours.{w}{c}",
    "tl": "Then show me. This power of yours."
   },
   {
    "id": "SC_S/324/40/1",
    "jp": "【柳生　宗崇】{r}貴様らニンゲンの{r}《力》というのをッ！！{w}{c}",
-   "en": "【Munetaka Yagyu】{r}The power of you humans!!{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}The power of you humans!!{w}{c}",
    "tl": "The power of you humans!!"
   },
   {
@@ -1097,13 +1097,13 @@
   {
    "id": "SC_S/324/40/3",
    "jp": "【京梧】{r}{pr01}ッ！！{w}{c}",
-   "en": "【Kyogo】{r}{pr01}!!{w}{c}",
+   "en": "【Kyougo】{r}{pr01}!!{w}{c}",
    "tl": "{pr01}!!"
   },
   {
    "id": "SC_S/324/40/4",
    "jp": "【柳生　宗崇】{r}死ね―――。{w}{c}",
-   "en": "【Munetaka Yagyu】{r}Die—{w}{c}",
+   "en": "【Munetaka Yagyuu】{r}Die—{w}{c}",
    "tl": "Die—"
   },
   {
@@ -1120,7 +1120,7 @@
   {
    "id": "SC_S/324/41/1",
    "jp": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{ef01x+000y+000w+000h+000s3co3}【柳生　宗崇】{r}破ァァァァァッ！！{w}{c}",
-   "en": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{ef01x+000y+000w+000h+000s3co3}【Munetaka Yagyu】{r}Haaaaaaah!!{w}{c}",
+   "en": "{sbi0}{bk3}{ef01x+000y+000w+000h+000s3bo0}{ef01x+000y+000w+000h+000s3bi0}{bg4111}{w10}{ef01x+000y+000w+000h+000s3bo3}{ef01x+000y+000w+000h+000s3bi3}{bg5256}{ef01x+000y+000w+000h+000s3co3}【Munetaka Yagyuu】{r}Haaaaaaah!!{w}{c}",
    "tl": "Haaaaaaah!!"
   },
   {

@@ -8,7 +8,7 @@ Tales of Wonder
 No.|9
 
 @list 258,19,86,16 clear=257,18,89,17
-Naito-Shinjuku Vanishings
+Naitou-Shinjuku Vanishings
 @list 258,37,82,16 clear=257,36,85,17
 Field Raider Unmasked
 @list 258,55,82,16 clear=257,54,85,17
@@ -16,11 +16,11 @@ The Hair-Cutter Yokai
 
 # picture caption 内藤新宿之図
 @label 42,93,84,20 clear=36,92,92,21
-Naito-Shinjuku
+Naitou-Shinjuku
 
 # front page, left block (内藤新宿に神隠し起き ...) and right block (桜の季節に市ヶ谷にて ...)
 @body 177,92,59,181 clear=176,91,61,185 raw=1
-Vanishings|have struck|Naito-|Shinjuku, and|all are afraid.|The missing|were found|days later|as skin and|bones, their|remains left|in the open.
+Vanishings|have struck|Naitou-|Shinjuku, and|all are afraid.|The missing|were found|days later|as skin and|bones, their|remains left|in the open.
 @body 243,92,59,181 clear=242,91,61,185 raw=1
 The vanishings at Ichigaya in cherry blossom season were like this. Could the two be connected? How eerie.
 
@@ -31,7 +31,7 @@ Kisaragi Antiques
 @label 145,292,82,22 clear=137,297,97,12;144,294,83,3;144,309,83,4 raw=1
 Kusuya
 @label 251,292,82,22 clear=244,292,95,21 raw=1
-Bentendo
+Bentendou
 # (edge strips of the front-page boxes and advert boxes: Japanese ink runs up to the frame; no text)
 @label 181,87,56,12 clear=181,87,56,4;180,276,57,7;243,87,56,4;243,276,56,7;38,291,87,3;38,313,87,2;144,291,83,3;144,313,83,2;223,292,6,6;173,97,5,180;240,91,3,185 raw=1
 
@@ -45,12 +45,12 @@ A white horse appeared in Tama village, and every field in the village was raide
 @head 209,327,114,26 clear=196,346,11,7;207,326,118,27
 The Hair-Cutter Yokai
 @body 193,356,146,190 clear=190,352,152,196
-Strange incidents occur in which the hair of those out walking at night is cut off. Those whose hair was cut cannot tell where they lost it. The yokai that appeared in Matsusaka in Ise, whose deeds resemble the hair-cutter's: could it have flown all the way to Edo?
+Strange incidents occur in which the hair of those out walking at night is cut off. Those whose hair was cut cannot tell where they lost it. The youkai that appeared in Matsusaka in Ise, whose deeds resemble the hair-cutter's: could it have flown all the way to Edo?
 
 # signature: 慶応弐年 文月 / 綺傳讀賣 杏花 (the square seal stays)
 @label 206,556,88,42
-Keio 2, Fumizuki|Tales of Wonder|Kyoka
+Keiou 2, Fumizuki|Tales of Wonder|Kyouka
 
 # left border date strip, reads bottom to top: 慶応弐年 文月 / 七月 / 千八百六拾六年
 @rot 0,122,13,294 clear=0,122,14,294 raw=1
-Keio 2 (Fumizuki) - July 1866
+Keiou 2 (Fumizuki) - July 1866

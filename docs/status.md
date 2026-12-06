@@ -4,6 +4,28 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session bv: player guide (D35)** `guide/` (README index + systems/legend/credits, episodes/01-33a, notes,
+  kawaraban, shikigami, weapons, gear; ~220 KB), zipped by `tools/release.py`. Source mirrored by `tools/guide.py`
+  (mary's PS1 guide; kawaguchi walkthrough is 404/unarchived), 9 translator agents per `docs/guide-brief.md`,
+  normalized: (chime)/(no chime), (hero), handles romanised. Open: owner should get the source author's permission
+  before publishing; unconfirmed reader notes left as the source has them (e.g. 20.md enemy names, 31 vs 32 shake).
+- **Session bv (2026-12-02, owner report):** skill-list tabs 技/方陣 now turned "Arts"/"Form" in a small font
+  (`"rot": "tab"` -> `font.word_rot`, D34; 技 y +0x14 -> +0x0B, `insert.CODE_PATCHES`); status-header birthday
+  sprites 月日 (DETAILS 10 = HENSEI 5) -> "/" + blank (`gfx_menus.birthday`). Seen:
+  `work/qa/regen/sched_square/warp.png`, `work/qa/arts/final.png`. HUD 四大 element under the name stays kanji
+  (D34: no established icons) (EXE 0x80059FF0: `*(0x800E3C88)+0x44` 0-3 -> sprite 0x8007FD44, 8x10 cells u 0xCC+8n v 0xDC = DETAILS TIM 5 /
+  HENSEI TIM 2 x 204..235 y 12 道天地王; 0xFF -> "?"). Repro save: card +0x135C=1 (`sq_el1`). v1.0 zip stale.
+- **Session bu (2026-12-01): D33 prequel consistency** (kenpuuchou patch: long-vowel romanization + its terms).
+  `tools/rename.py` + `work/romaji/map.tsv` (365 rules, agent-made from JP readings, ambiguous ones `?JP`-guarded)
+  + `terms.tsv` (Kidoushuu, Kidou, Kouryuu, Genin, Destiny Star, Combo, Onmyoudou); batches rn_lord (御屋形様 ->
+  my lord/our lord), rn_names (3584), rn_fit (152 reworded to fit), rn_hand(2). `batches.py check` 0 problems.
+  Glossary/briefs/gfx tsv respelled; gfx_*.py strings + re-render by graphics agent. 22 tiny fields keep the old
+  short spelling (4-10 byte name slots: Hiyu, Soha, Kudo, Kyoshi, Kagero, Jurota, Rikuchu.., "Kido Gehou"): engine
+  work if wanted. News pages: gfx/news/terms.tsv respelled, issue 3/4 signature box widened, gfx_news squeeze 0.78.
+  Fields widened (owner): GROWN_IDS (BATTLE x6, REI_ENEM, HOUJIN x2; HOUJIN.MFP now in GROWN_MSCD) + MOVED
+  EXE@D4098 Kudou; 11 stay short (see D33). Regen b000 ok, reijou_battle loads (route entry, no warp:ok as always).
+  Build disc 1 `1deed298` / 2 `c777527b` / 3 `382eb3b3`, check.py 0 (boxes 0), smoke ok. Not yet: in-game look of
+  reworded descriptions/captions and redrawn graphics (tour/regen), uncommitted; v1.0 zip stale.
 - **Session bt (done):** all 14 `docs/review-notes.tsv` notes. Options labels in full (Sound, Vibration, Ally/Foe
   Animation; D31: `insert.MOVED`, 2 more libcd strings in `FREE_EXE`, group `slps_033.options` box 14; shot
   `work/qa/tour/config/final.png`, centred). Detour help line was already fixed (stale tour frame; reshot).

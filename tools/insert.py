@@ -107,9 +107,10 @@ class Encoder:
         self.free = iter(font.pool(used))
         self.map = {"  ": 0x8140}
 
-    def plan(self, texts):
-        """Fix the pair -> code map from every English text, sorted (stable across builds)."""
-        need = set()
+    def plan(self, texts, tabs=()):
+        """Fix the pair -> code map from every English text, sorted (stable across builds). tabs: "rot": "tab"
+        labels (whole word in 2 turned cells, font.word_rot)."""
+        need = {k for t in tabs for k in self.keys(t, "tab")}
         for t in texts:
             for run, rot in self.runs(t):
                 for chunk in self.chunks(run):
@@ -117,7 +118,8 @@ class Encoder:
                         need.update(self.keys(chunk, rot))
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = next(self.free)
-        self.glyph = {c: font.digraph_rot(*p[1]) if isinstance(p, tuple) else font.digraph(*p)
+        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else
+                      font.word_rot(p[1])[p[2]] if p[0] == "t" else font.digraph_rot(*p[1])
                       for p, c in self.map.items()}
 
     @staticmethod
@@ -133,7 +135,10 @@ class Encoder:
 
     @staticmethod
     def keys(chunk, rot):
-        """Letter pairs -> map keys: ('r', pair) for turned caption glyphs (a blank pair is the same either way)."""
+        """Letter pairs -> map keys: ('r', pair) for turned caption glyphs (a blank pair is the same either way);
+        ('t', word, cell) for a "tab" label."""
+        if rot == "tab":
+            return [("t", chunk, i) for i in range(2)]
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
     @staticmethod
@@ -200,8 +205,14 @@ ADV_DRAWN = {"DATS/OV/OV_ADV.BIN", "DATS/ADV/NAME.MFP", "DATS/ADV/ADVSYS.MFP"}  
 GROWN_MSCD = {"DATS/EFFECT/EFCADV.MFP": 40, "DATS/EFFECT/EFCSLG.MFP": 40, "DAT/SYSTEM/SIKI_SCR.MFP": 40,
               "DAT/SYSTEM/STAT_SCR.MFP": 46,
               # battle map / 霊場 enemy scripts: no jumps; grown for the one-kanji names (土 terrain, 侍 units)
-              "DAT/MAP/BATTLE.MFP": 40, "DAT/MAP/REI_ENEM.MFP": 26}
-GROWN_ONE = {"DAT/MAP/BATTLE.MFP", "DAT/MAP/REI_ENEM.MFP"}  # only their one-kanji strings grow; the rest stay in place
+              "DAT/MAP/BATTLE.MFP": 40, "DAT/MAP/REI_ENEM.MFP": 26,
+              "DAT/SYSTEM/HOUJIN.MFP": 40}  # battle help formation names (D33)
+# only their one-kanji strings and GROWN_IDS grow; the rest stay in place
+GROWN_ONE = {"DAT/MAP/BATTLE.MFP", "DAT/MAP/REI_ENEM.MFP", "DAT/SYSTEM/HOUJIN.MFP"}
+# D33 long-vowel names past their JP bytes (Kudo -> Kudou), in GROWN_ONE files
+GROWN_IDS = {"DAT/MAP/BATTLE.MFP@9B0E", "DAT/MAP/BATTLE.MFP@16B6A", "DAT/MAP/BATTLE.MFP@48112",
+             "DAT/MAP/BATTLE.MFP@E0EAA", "DAT/MAP/BATTLE.MFP@104C26", "DAT/MAP/BATTLE.MFP@11E7AE",
+             "DAT/MAP/REI_ENEM.MFP@5034A", "DAT/SYSTEM/HOUJIN.MFP@45F2", "DAT/SYSTEM/HOUJIN.MFP@78A2"}
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
@@ -213,7 +224,9 @@ CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0
                 (0x80024B38, 0x94640014, 0x3C048001), (0x80024B58, 0x00431021, 0x00441021),
                 (0x80024B60, 0x804A0000, 0x804A2EC2), (0x80024B64, 0x804B0001, 0x804B2EC3),
                 (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
-                (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034)]
+                (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034),
+                # skill-list tab 技 (one cell, y+0x14 to centre it) -> y+0x0B as 方陣: "Arts" is 2 turned cells (D28)
+                (0x80053904, 0x24E70014, 0x24E7000B), (0x800638AC, 0x24E70014, 0x24E7000B)]
 EXE = "SLPS_033.30"
 # Hub / pre-battle menu labels: OV_DTL calls 0x800ED394(prim, col, row, x, y) draw single 25x25 cells of the label
 # sheet (DETAILS 6 / HENSEI 8) at a 30 px pitch, which split English words. Each call's `addiu a3, zero, x` moves
@@ -245,7 +258,12 @@ MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,
          # 四大 on the birthday plate (王 地 天 道: King Earth Heaven Way), backlog emotion names (怒 .. 愛)
          **{f"DATS/OV/OV_ADV.BIN@{o:X}": 8 for o in (0x8A4, 0x8A8, 0x8AC, 0x8B0, *range(0xAE4, 0xB04, 4))},
          # options screen labels written out in full (owner 2026-12-01): Sound, Vibration, Ally/Foe Animation
-         "SLPS_033.30@D3B44": 7, "SLPS_033.30@D3B3C": 11, "SLPS_033.30@14E0": 15, "SLPS_033.30@14D4": 15}
+         "SLPS_033.30@D3B44": 7, "SLPS_033.30@D3B3C": 11, "SLPS_033.30@14E0": 15, "SLPS_033.30@14D4": 15,
+         # D33 long-vowel name 九桐 Kudou (pointer table 0x800E3878..). Not 緋勇 OV_ADV@4 / EXE@D3A28: the default
+         # surname is copied as one word into the player's 4-byte name buffer (OV_ADV+B74, EXE+5934: lw, sw; NUL
+         # at +4), so it stays "Hiyu" (EXE+A9788 is the $gp setup, not a ref)
+         "SLPS_033.30@D4098": 8}
+MOVED_REFS = {}  # entry id -> refs to use instead of the extracted ones
 # SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
 FREE_EXE = [(0x80013AA4, b"GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x\n"),
             (0x80013930, b"SetGraphDebug:level:%d,type:%d reverse:%d\n"),
@@ -298,7 +316,7 @@ def moves(docs):
             slot = next(f for f in free if f[1] - f[0] >= n)
             new, slot[0] = slot[0], slot[0] + n
             patches = []
-            for r in e["refs"]:
+            for r in MOVED_REFS.get(e["id"], e["refs"]):
                 rel, off = r.split("+")
                 off = int(off, 16)
                 code = open(os.path.join(TREE, rel.replace(".w", "")), "rb").read()
@@ -319,7 +337,7 @@ def grown_max(e):
     if e["id"] in MOVED:
         return MOVED[e["id"]] - 1  # NUL
     rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
-    if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2):
+    if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2 or e["id"] in GROWN_IDS):
         return max(GROWN_MSCD[rel], e["max"])
     g = GROWN_LISTS.get(rel)
     return g[3] if g and g[1] <= e["off"] < g[2] else None
@@ -439,8 +457,10 @@ def main(argv=None):
     opts_en = {k: {e["off"]: en_of(e) for e in v if en_of(e)} for k, v in opts.items()}
     used = jp_used()
     enc = Encoder(used)
-    enc.plan([t for t, english in pages.values() if english] + [("{fi}" if e.get("rot") else "") + t for _, e, t in strings]
-             + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()])
+    enc.plan([t for t, english in pages.values() if english]
+             + [("{fi}" if e.get("rot") else "") + t for _, e, t in strings if e.get("rot") != "tab"]
+             + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
+             [t for _, e, t in strings if e.get("rot") == "tab"])
     forms_drawn = set()
     open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
         f"{c:04X}\t{p}\n" for p, c in sorted(enc.map.items(), key=lambda x: x[1]))  # code -> pair, for font bugs

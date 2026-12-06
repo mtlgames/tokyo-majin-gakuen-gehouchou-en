@@ -62,7 +62,7 @@
   {
    "id": "SC_S/301/0/9",
    "jp": "{mo0}【雄慶】{r}どうした、小鈴殿ッ！？{w}{c}",
-   "en": "{mo0}【Yukei】{r}What is it, Kosuzu-dono?!{w}{c}",
+   "en": "{mo0}【Yuukei】{r}What is it, Kosuzu-dono?!{w}{c}",
    "tl": "What is it, Kosuzu-dono?!"
   },
   {
@@ -86,7 +86,7 @@
   {
    "id": "SC_S/301/0/13",
    "jp": "{mi3}{mu16}{w10}【京梧】{r}何だよ、虫ぐらいで{r}ぎゃあぎゃあ騒ぐなよ。{w}{c}",
-   "en": "{mi3}{mu16}{w10}【Kyogo】{r}Geez, don't go screamin' your head{r}off over a few bugs.{w}{c}",
+   "en": "{mi3}{mu16}{w10}【Kyougo】{r}Geez, don't go screamin' your head{r}off over a few bugs.{w}{c}",
    "tl": "Geez, don't go screamin' your head off over a few bugs."
   },
   {
@@ -104,19 +104,19 @@
   {
    "id": "SC_S/301/0/16",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}虫か。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Bugs, is it?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Bugs, is it?{w}{c}",
    "tl": "Bugs, is it?"
   },
   {
    "id": "SC_S/301/0/17",
    "jp": "【九桐】{r}このような場所にも、{r}ちゃんと生き物がいるのだな。{w}{c}",
-   "en": "【Kudo】{r}So even in a place like this, living{r}things manage to dwell.{w}{c}",
+   "en": "【Kudou】{r}So even in a place like this, living{r}things manage to dwell.{w}{c}",
    "tl": "So even in a place like this, living things manage to dwell."
   },
   {
    "id": "SC_S/301/0/18",
    "jp": "【九桐】{r}正に、命の奇跡といった所か。{w}{c}",
-   "en": "【Kudo】{r}Truly, one might call it a miracle{r}of life.{w}{c}",
+   "en": "【Kudou】{r}Truly, one might call it a miracle{r}of life.{w}{c}",
    "tl": "Truly, one might call it a miracle of life."
   },
   {
@@ -158,7 +158,7 @@
   {
    "id": "SC_S/301/0/25",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}簡単に触るんじゃないよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}Don't go touching things so{r}carelessly.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}Don't go touching things so{r}carelessly.{w}{c}",
    "tl": "Don't go touching things so carelessly."
   },
   {
@@ -170,7 +170,7 @@
   {
    "id": "SC_S/301/0/27",
    "jp": "【桔梗】{r}知らないのかい？綺麗な虫ほど{r}毒を持っている―――ってね。{w}{c}",
-   "en": "【Kikyo】{r}Don't you know? The prettier a bug,{r}the deadlier its poison, they say.{w}{c}",
+   "en": "【Kikyou】{r}Don't you know? The prettier a bug,{r}the deadlier its poison, they say.{w}{c}",
    "tl": "Don't you know? The prettier a bug, / the deadlier its poison, they say."
   },
   {
@@ -182,14 +182,14 @@
   {
    "id": "SC_S/301/0/29",
    "jp": "【雄慶】{r}そうだな。こう洞窟の中ばかりだと{r}どれぐらいの刻が経ったのか判らぬな。{w}{c}",
-   "en": "【Yukei】{r}Indeed. All these caves— I cannot{r}tell how much time has passed.{w}{c}",
+   "en": "【Yuukei】{r}Indeed. All these caves— I cannot{r}tell how much time has passed.{w}{c}",
    "tl": "Indeed. All these caves— I cannot / tell how much time has passed."
   },
   {
    "id": "SC_S/301/0/30",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00416}【小鈴】{r}それに、龍泉寺を出てから、{r}どれくらい経ってるのかな？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}And how long has it been since we{r}left Ryusenji Temple?{w}{c}",
-   "tl": "And how long has it been since we left Ryusenji Temple?"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00416}【Kosuzu】{r}And how long has it been since we{r}left Ryuusenji Temple?{w}{c}",
+   "tl": "And how long has it been since we left Ryuusenji Temple?"
   },
   {
    "id": "SC_S/301/0/31",
@@ -412,43 +412,43 @@
   {
    "id": "SC_S/301/10/2",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}信じる心―――そういう意味でしたら、{r}大丈夫だと思いますわ、天戒様。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}If you mean a believing heart, I{r}think we'll be fine, Tenkai-sama.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}If you mean a believing heart, I{r}think we'll be fine, Tenkai-sama.{w}{c}",
    "tl": "If you mean a believing heart, I / think we'll be fine, Tenkai-sama."
   },
   {
    "id": "SC_S/301/10/3",
    "jp": "【桔梗】{r}ここにいる誰もが、富士に{r}行かなくてはならない―――、{w}{c}",
-   "en": "【Kikyo】{r}Everyone here presses on with one{r}thought in their heart—{w}{c}",
+   "en": "【Kikyou】{r}Everyone here presses on with one{r}thought in their heart—{w}{c}",
    "tl": "Everyone here presses on with one thought in their heart—"
   },
   {
    "id": "SC_S/301/10/4",
    "jp": "【桔梗】{r}そういう想いを{r}胸に進んでいますからね。{w}{c}",
-   "en": "【Kikyo】{r}that we must get to Fuji, no matter{r}what.{w}{c}",
+   "en": "【Kikyou】{r}that we must get to Fuji, no matter{r}what.{w}{c}",
    "tl": "that we must get to Fuji, no matter what."
   },
   {
    "id": "SC_S/301/10/5",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01913}【九桐】{r}俺たちはただ、{r}信じる道を進むだけ―――か。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01913}【Kudo】{r}We just walk the path we believe in—{r}is that it?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01913}【Kudou】{r}We just walk the path we believe in—{r}is that it?{w}{c}",
    "tl": "We just walk the path we believe in— is that it?"
   },
   {
    "id": "SC_S/301/10/6",
    "jp": "【九桐】{r}それならば確かに{r}迷う心配はなさそうだ。{w}{c}",
-   "en": "【Kudo】{r}Then there seems little fear of{r}losing our way.{w}{c}",
+   "en": "【Kudou】{r}Then there seems little fear of{r}losing our way.{w}{c}",
    "tl": "Then there seems little fear of losing our way."
   },
   {
    "id": "SC_S/301/10/7",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までも俺たちは{r}そうして進んできたんだからな。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}That is how we have always come this{r}far, after all.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}That is how we have always come this{r}far, after all.{w}{c}",
    "tl": "That is how we have always come this far, after all."
   },
   {
    "id": "SC_S/301/10/8",
    "jp": "【九桐】{r}そうだろう？{pr19}。{w}{c}",
-   "en": "【Kudo】{r}Isn't that right, {pr19}?{w}{c}",
+   "en": "【Kudou】{r}Isn't that right, {pr19}?{w}{c}",
    "tl": "Isn't that right, {pr19}?"
   },
   {
@@ -459,19 +459,19 @@
   {
    "id": "SC_S/301/11/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【九桐】{r}ははは、そんなに感心する程の{r}事でもないだろう。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【Kudo】{r}Hahaha, it's hardly something to be{r}so impressed by.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【Kudou】{r}Hahaha, it's hardly something to be{r}so impressed by.{w}{c}",
    "tl": "Hahaha, it's hardly something to be so impressed by."
   },
   {
    "id": "SC_S/301/11/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/11/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -482,13 +482,13 @@
   {
    "id": "SC_S/301/12/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}あァ、今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Yes, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Yes, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
    "tl": "Yes, nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/12/1",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -499,13 +499,13 @@
   {
    "id": "SC_S/301/13/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}あァ、今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Yes, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Yes, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
    "tl": "Yes, nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/13/1",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -516,19 +516,19 @@
   {
    "id": "SC_S/301/14/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【九桐】{r}ははは、相変わらず{r}気負いがないな、{pr19}は。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【Kudo】{r}Hahaha, as unruffled as ever, aren't{r}you, {pr19}?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01912}【Kudou】{r}Hahaha, as unruffled as ever, aren't{r}you, {pr19}?{w}{c}",
    "tl": "Hahaha, as unruffled as ever, aren't you, {pr19}?"
   },
   {
    "id": "SC_S/301/14/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}確かに今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Indeed, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Indeed, nothing has changed from{r}before. Wherever this place may be—{w}{c}",
    "tl": "Indeed, nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/14/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -539,19 +539,19 @@
   {
    "id": "SC_S/301/15/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【九桐】{r}どうした、{pr19}。{r}下手な気負いは心身に乱れを生むぞ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudo】{r}What's wrong, {pr19}?{r}Needless strain only throws body{w}{c}【Kudo】{r}and mind into disorder.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudou】{r}What's wrong, {pr19}?{r}Needless strain only throws body{w}{c}【Kudou】{r}and mind into disorder.{w}{c}",
    "tl": "What's wrong, {pr19}? Needless strain only throws body and mind into disorder."
   },
   {
    "id": "SC_S/301/15/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/15/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -562,19 +562,19 @@
   {
    "id": "SC_S/301/16/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【九桐】{r}どうした、{pr19}。{r}それほど不安になる事ではあるまい？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudo】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudou】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
    "tl": "What's wrong, {pr19}? / Surely this is no cause for unease?"
   },
   {
    "id": "SC_S/301/16/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/16/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -585,19 +585,19 @@
   {
    "id": "SC_S/301/17/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【九桐】{r}どうした、{pr19}。{r}下手な気負いは心身に乱れを生むぞ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudo】{r}What's wrong, {pr19}?{r}Needless strain only throws body{w}{c}【Kudo】{r}and mind into disorder.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudou】{r}What's wrong, {pr19}?{r}Needless strain only throws body{w}{c}【Kudou】{r}and mind into disorder.{w}{c}",
    "tl": "What's wrong, {pr19}? Needless strain only throws body and mind into disorder."
   },
   {
    "id": "SC_S/301/17/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/17/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -608,19 +608,19 @@
   {
    "id": "SC_S/301/18/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【九桐】{r}どうした、{pr19}。{r}それほど不安になる事ではあるまい？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudo】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudou】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
    "tl": "What's wrong, {pr19}? / Surely this is no cause for unease?"
   },
   {
    "id": "SC_S/301/18/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/18/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -631,19 +631,19 @@
   {
    "id": "SC_S/301/19/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【九桐】{r}どうした、{pr19}。{r}それほど不安になる事ではあるまい？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudo】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01916}【Kudou】{r}What's wrong, {pr19}?{r}Surely this is no cause for unease?{w}{c}",
    "tl": "What's wrong, {pr19}? / Surely this is no cause for unease?"
   },
   {
    "id": "SC_S/301/19/1",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}今までと何ら変わる事は無い。{r}たとえここが、何処であれ―――、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}Nothing has changed from before.{r}Wherever this place may be—{w}{c}",
    "tl": "Nothing has changed from before. Wherever this place may be—"
   },
   {
    "id": "SC_S/301/19/2",
    "jp": "【九桐】{r}俺たちは目的の為に{r}先へと歩を進めるだけだ。{w}{c}",
-   "en": "【Kudo】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
+   "en": "【Kudou】{r}we simply keep moving forward toward{r}our goal.{w}{c}",
    "tl": "we simply keep moving forward toward our goal."
   },
   {
@@ -684,7 +684,7 @@
   {
    "id": "SC_S/301/20/5",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -702,7 +702,7 @@
   {
    "id": "SC_S/301/20/8",
    "jp": "【桔梗】{r}これは・・・そうだね。{r}{l}妬{(}ねた{)}みの視線っていった感じかね。{w}{c}",
-   "en": "【Kikyo】{r}This is... yes. The gaze of envy,{r}I'd say.{w}{c}",
+   "en": "【Kikyou】{r}This is... yes. The gaze of envy,{r}I'd say.{w}{c}",
    "tl": "This is... yes. The gaze of envy, / I'd say."
   },
   {
@@ -732,7 +732,7 @@
   {
    "id": "SC_S/301/20/13",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk2}{w30}【雄慶】{r}藍殿ッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk2}{w30}【Yukei】{r}Aoi-dono!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk2}{w30}【Yuukei】{r}Aoi-dono!!{w}{c}",
    "tl": "Aoi-dono!!"
   },
   {
@@ -774,20 +774,20 @@
   {
    "id": "SC_S/301/20/20",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【蜉蝣】{r}久方ぶりだねェ、鬼道衆。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【Kagero】{r}Been a while, hasn't it, Kido Clan.{w}{c}",
-   "tl": "Been a while, hasn't it, Kido Clan."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【Kagerou】{r}Been a while, hasn't it, Kidoushuu.{w}{c}",
+   "tl": "Been a while, hasn't it, Kidoushuu."
   },
   {
    "id": "SC_S/301/20/21",
    "jp": "【蜉蝣】{r}まさか、あたしを忘れちゃあ{r}いないだろうねェ。{w}{c}",
-   "en": "【Kagero】{r}Surely you haven't forgotten me,{r}now.{w}{c}",
+   "en": "【Kagerou】{r}Surely you haven't forgotten me,{r}now.{w}{c}",
    "tl": "Surely you haven't forgotten me, now."
   },
   {
    "id": "SC_S/301/20/22",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}この、柳生が配下―――、{r}{l}蜉蝣{(}かげろう{)}をさァ！！{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}Yagyu's servant— Kagero!!{w}{c}",
-   "tl": "Yagyu's servant— Kagero!!"
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagerou】{r}Yagyuu's servant— Kagerou!!{w}{c}",
+   "tl": "Yagyuu's servant— Kagerou!!"
   },
   {
    "id": "SC_S/301/20/23",
@@ -798,19 +798,19 @@
   {
    "id": "SC_S/301/20/24",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【蜉蝣】{r}ほほほほッ、あたしは{l}こ{(}・{)}{l}こ{(}・{)}で{r}ずうっと待っていたのさ。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【Kagero】{r}Ho ho ho ho, I've been waiting right{r}HERE the whole time.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}【Kagerou】{r}Ho ho ho ho, I've been waiting right{r}HERE the whole time.{w}{c}",
    "tl": "Ho ho ho ho, I've been waiting right HERE the whole time."
   },
   {
    "id": "SC_S/301/20/25",
    "jp": "【蜉蝣】{r}あんたたちが来るのを。{w}{c}",
-   "en": "【Kagero】{r}Waiting for you lot to show up.{w}{c}",
+   "en": "【Kagerou】{r}Waiting for you lot to show up.{w}{c}",
    "tl": "Waiting for you lot to show up."
   },
   {
    "id": "SC_S/301/20/26",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}あんたたちをみんな―――毒の海に{r}{l}溺{(}おぼ{)}れさせる為にね。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}So I could drown every last one of{r}you— in a sea of poison.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagerou】{r}So I could drown every last one of{r}you— in a sea of poison.{w}{c}",
    "tl": "So I could drown every last one of you— in a sea of poison."
   },
   {
@@ -822,19 +822,19 @@
   {
    "id": "SC_S/301/20/28",
    "jp": "【蜉蝣】{r}毒―――そう、いい言葉だろ？{w}{c}",
-   "en": "【Kagero】{r}Poison— yes, isn't that a lovely{r}word?{w}{c}",
+   "en": "【Kagerou】{r}Poison— yes, isn't that a lovely{r}word?{w}{c}",
    "tl": "Poison— yes, isn't that a lovely word?"
   },
   {
    "id": "SC_S/301/20/29",
    "jp": "【蜉蝣】{r}沼地の蛇、草むらの{l}蜘{(}ク{)}{l}蛛{(}モ{)}、{r}砂漠の{l}蠍{(}サソリ{)}―――{w}{c}",
-   "en": "【Kagero】{r}Swamp snake, grass spider,{r}desert scorpion—{w}{c}",
+   "en": "【Kagerou】{r}Swamp snake, grass spider,{r}desert scorpion—{w}{c}",
    "tl": "Swamp snake, grass spider, / desert scorpion—"
   },
   {
    "id": "SC_S/301/20/30",
    "jp": "【蜉蝣】{r}それがあたしの名前、{r}あたしの魂―――さ。{w}{c}",
-   "en": "【Kagero】{r}That's my name, my very soul.{w}{c}",
+   "en": "【Kagerou】{r}That's my name, my very soul.{w}{c}",
    "tl": "That's my name, my very soul."
   },
   {
@@ -846,200 +846,200 @@
   {
    "id": "SC_S/301/20/32",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}ああ、そうさ。{r}しかもそいつは特別な毒だよ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}Oh, that I did. And it's a special{r}poison, too.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagerou】{r}Oh, that I did. And it's a special{r}poison, too.{w}{c}",
    "tl": "Oh, that I did. And it's a special poison, too."
   },
   {
    "id": "SC_S/301/20/33",
    "jp": "【蜉蝣】{r}少しずつ命と美しさを削る毒さ。{w}{c}",
-   "en": "【Kagero】{r}A poison that whittles away life and{r}beauty bit by bit.{w}{c}",
+   "en": "【Kagerou】{r}A poison that whittles away life and{r}beauty bit by bit.{w}{c}",
    "tl": "A poison that whittles away life and beauty bit by bit."
   },
   {
    "id": "SC_S/301/20/34",
    "jp": "【蜉蝣】{r}刺された場所から{r}熱となって命がこぼれ、{w}{c}",
-   "en": "【Kagero】{r}From where she was stung, her life{r}spills out as fever,{w}{c}",
+   "en": "【Kagerou】{r}From where she was stung, her life{r}spills out as fever,{w}{c}",
    "tl": "From where she was stung, her life spills out as fever,"
   },
   {
    "id": "SC_S/301/20/35",
    "jp": "【蜉蝣】{r}腐れ落ちて美しさを削ぐ。{w}{c}",
-   "en": "【Kagero】{r}and her beauty rots and sloughs{r}away.{w}{c}",
+   "en": "【Kagerou】{r}and her beauty rots and sloughs{r}away.{w}{c}",
    "tl": "and her beauty rots and sloughs away."
   },
   {
    "id": "SC_S/301/20/36",
    "jp": "【蜉蝣】{r}そして、{r}決して助かる事の無い毒。{w}{c}",
-   "en": "【Kagero】{r}And it's a poison no one ever{r}survives.{w}{c}",
+   "en": "【Kagerou】{r}And it's a poison no one ever{r}survives.{w}{c}",
    "tl": "And it's a poison no one ever survives."
   },
   {
    "id": "SC_S/301/20/37",
    "jp": "【蜉蝣】{r}はは！！{r}その女もきっと気に入ってくれるさ。{w}{c}",
-   "en": "【Kagero】{r}Ha!! I'm sure the girl will just{r}love it.{w}{c}",
+   "en": "【Kagerou】{r}Ha!! I'm sure the girl will just{r}love it.{w}{c}",
    "tl": "Ha!! I'm sure the girl will just love it."
   },
   {
    "id": "SC_S/301/20/38",
    "jp": "【蜉蝣】{r}あたしの{l}蠱毒{(}こどく{)}、{r}たっぷりと味わっておくれよ？{w}{c}",
-   "en": "【Kagero】{r}Savor my kodoku poison to the{r}fullest, won't you?{w}{c}",
+   "en": "【Kagerou】{r}Savor my kodoku poison to the{r}fullest, won't you?{w}{c}",
    "tl": "Savor my kodoku poison to the fullest, won't you?"
   },
   {
    "id": "SC_S/301/20/39",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}{xa30563}【蜉蝣】{r}あはははははッ！！{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}{xa30563}【Kagero】{r}Ahahahahaha!!{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch04102}{xa30563}【Kagerou】{r}Ahahahahaha!!{w}{c}",
    "tl": "Ahahahahaha!!"
   },
   {
    "id": "SC_S/301/20/40",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}おのれッ、妖怪ッ！！！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Damn you, you fiend!!!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yuukei】{r}Damn you, you fiend!!!!{w}{c}",
    "tl": "Damn you, you fiend!!!!"
   },
   {
    "id": "SC_S/301/20/41",
    "jp": "{xa30041}【雄慶】{r}―――悪霊退散ッ！！{w}{c}",
-   "en": "{xa30041}【Yukei】{r}—Evil spirits, begone!!{w}{c}",
+   "en": "{xa30041}【Yuukei】{r}—Evil spirits, begone!!{w}{c}",
    "tl": "—Evil spirits, begone!!"
   },
   {
    "id": "SC_S/301/20/42",
    "jp": "{w5}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}おっと、くくく・・・、{w}{c}",
-   "en": "{w5}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}Whoa there, heh heh heh...{w}{c}",
+   "en": "{w5}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch04100}【Kagerou】{r}Whoa there, heh heh heh...{w}{c}",
    "tl": "Whoa there, heh heh heh..."
   },
   {
    "id": "SC_S/301/20/43",
    "jp": "【蜉蝣】{r}坊主はご免―――、{w}{c}",
-   "en": "【Kagero】{r}No monks for me, thanks—{w}{c}",
+   "en": "【Kagerou】{r}No monks for me, thanks—{w}{c}",
    "tl": "No monks for me, thanks—"
   },
   {
    "id": "SC_S/301/20/44",
    "jp": "{xa30563}【蜉蝣】{r}おさらばだよッ！！{w}{c}",
-   "en": "{xa30563}【Kagero】{r}Farewell!!{w}{c}",
+   "en": "{xa30563}【Kagerou】{r}Farewell!!{w}{c}",
    "tl": "Farewell!!"
   },
   {
    "id": "SC_S/301/20/45",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【雄慶】{r}き、消えたッ！？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yukei】{r}Sh-She vanished?!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00301}【Yuukei】{r}Sh-She vanished?!{w}{c}",
    "tl": "Sh-She vanished?!"
   },
   {
    "id": "SC_S/301/20/46",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}【蜉蝣の声】{r}{l}坊主{(}あんたら{)}はあたしの{r}好みじゃないんでねえ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Kagero's Voice】{r}You monks just aren't my type, you{r}see.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}【Kagerou's Voice】{r}You monks just aren't my type, you{r}see.{w}{c}",
    "tl": "You monks just aren't my type, you see."
   },
   {
    "id": "SC_S/301/20/47",
    "jp": "【蜉蝣の声】{r}・・・・・・。{w}{c}",
-   "en": "【Kagero's Voice】{r}......{w}{c}",
+   "en": "【Kagerou's Voice】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/48",
    "jp": "【蜉蝣の声】{r}だけど、{r}これで終わりじゃないよ、{w}{c}",
-   "en": "【Kagero's Voice】{r}But don't think this is the end.{w}{c}",
+   "en": "【Kagerou's Voice】{r}But don't think this is the end.{w}{c}",
    "tl": "But don't think this is the end."
   },
   {
    "id": "SC_S/301/20/49",
    "jp": "【蜉蝣の声】{r}これからはいつでも一緒さ。{w}{c}",
-   "en": "【Kagero's Voice】{r}From now on, we'll always be{r}together.{w}{c}",
+   "en": "【Kagerou's Voice】{r}From now on, we'll always be{r}together.{w}{c}",
    "tl": "From now on, we'll always be together."
   },
   {
    "id": "SC_S/301/20/50",
    "jp": "【蜉蝣の声】{r}あたしの{l}蟲{(}むし{)}たちは、{r}いつでもアンタたちのそばにいる。{w}{c}",
-   "en": "【Kagero's Voice】{r}My little bugs will always be close{r}by you.{w}{c}",
+   "en": "【Kagerou's Voice】{r}My little bugs will always be close{r}by you.{w}{c}",
    "tl": "My little bugs will always be close by you."
   },
   {
    "id": "SC_S/301/20/51",
    "jp": "【蜉蝣の声】{r}アンタたちのすぐそば、{w}{c}",
-   "en": "【Kagero's Voice】{r}Right beside you,{w}{c}",
+   "en": "【Kagerou's Voice】{r}Right beside you,{w}{c}",
    "tl": "Right beside you,"
   },
   {
    "id": "SC_S/301/20/52",
    "jp": "【蜉蝣の声】{r}岩の影、荷物の下―――、{w}{c}",
-   "en": "【Kagero's Voice】{r}in the shadows of rocks, under your{r}packs—{w}{c}",
+   "en": "【Kagerou's Voice】{r}in the shadows of rocks, under your{r}packs—{w}{c}",
    "tl": "in the shadows of rocks, under your packs—"
   },
   {
    "id": "SC_S/301/20/53",
    "jp": "【蜉蝣の声】{r}履き物の、髪の、{r}友人の背中に―――ね。{w}{c}",
-   "en": "【Kagero's Voice】{r}in your sandals, in your hair, on{r}your friend's back— you hear?{w}{c}",
+   "en": "【Kagerou's Voice】{r}in your sandals, in your hair, on{r}your friend's back— you hear?{w}{c}",
    "tl": "in your sandals, in your hair, on / your friend's back— you hear?"
   },
   {
    "id": "SC_S/301/20/54",
    "jp": "【蜉蝣の声】{r}ほほほほほほほ・・・・。{w}{c}",
-   "en": "【Kagero's Voice】{r}Ho ho ho ho ho ho ho....{w}{c}",
+   "en": "【Kagerou's Voice】{r}Ho ho ho ho ho ho ho....{w}{c}",
    "tl": "Ho ho ho ho ho ho ho...."
   },
   {
    "id": "SC_S/301/20/55",
    "jp": "【蜉蝣の声】{r}{l}そ{(}・{)}{l}う{(}・{)}{l}い{(}・{)}{l}う{(}・{)}{l}場{(}・{)}{l}所{(}・{)}じゃ{r}ないかい、ここは！！{w}{c}",
-   "en": "【Kagero's Voice】{r}That's just the KIND of place this{r}is, isn't it?!{w}{c}",
+   "en": "【Kagerou's Voice】{r}That's just the KIND of place this{r}is, isn't it?!{w}{c}",
    "tl": "That's just the KIND of place this is, isn't it?!"
   },
   {
    "id": "SC_S/301/20/56",
    "jp": "{mo3}{w10}{fq}{sbr1}{se096}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi5}{bg4485}{w100}{ef10x+000y+000w+000h+000s3bi5}{bg4488}{w10}{fy}{fi}地下の沼地{focw20}{fy}{w10}{mi3}{mu41}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01905}【九桐】{r}こ、ここは・・・。{w}{c}",
-   "en": "{mo3}{w10}{fq}{sbr1}{se096}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi5}{bg4485}{w100}{ef10x+000y+000w+000h+000s3bi5}{bg4488}{w10}{fy}{fi}Underground Marsh{focw20}{fy}{w10}{mi3}{mu41}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01905}【Kudo】{r}Wh-What is this place...{w}{c}",
+   "en": "{mo3}{w10}{fq}{sbr1}{se096}{sbi0}{bk3}{ef47x+000y+000w+000h+000s3bi5}{bg4485}{w100}{ef10x+000y+000w+000h+000s3bi5}{bg4488}{w10}{fy}{fi}Underground Marsh{focw20}{fy}{w10}{mi3}{mu41}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01905}【Kudou】{r}Wh-What is this place...{w}{c}",
    "tl_cap": "Underground Marsh",
    "tl": "Wh-What is this place..."
   },
   {
    "id": "SC_S/301/20/57",
    "jp": "【九桐】{r}さっきまでは{r}ただの洞窟だったのに。{w}{c}",
-   "en": "【Kudo】{r}Until a moment ago, it was just a{r}cave.{w}{c}",
+   "en": "【Kudou】{r}Until a moment ago, it was just a{r}cave.{w}{c}",
    "tl": "Until a moment ago, it was just a cave."
   },
   {
    "id": "SC_S/301/20/58",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【雄慶】{r}これが円空先生のいっていた事か。{r}距離は関係ないと・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【Yukei】{r}So this is what Enku-sensei meant.{r}Distance has no meaning here...{w}{c}",
-   "tl": "So this is what Enku-sensei meant. / Distance has no meaning here..."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00305}【Yuukei】{r}So this is what Enkuu-sensei meant.{r}Distance has no meaning here...{w}{c}",
+   "tl": "So this is what Enkuu-sensei meant. / Distance has no meaning here..."
   },
   {
    "id": "SC_S/301/20/59",
    "jp": "【京梧】{r}あの女に誘いこまれた―――。{w}{c}",
-   "en": "【Kyogo】{r}That woman lured us in—.{w}{c}",
+   "en": "【Kyougo】{r}That woman lured us in—.{w}{c}",
    "tl": "That woman lured us in—."
   },
   {
    "id": "SC_S/301/20/60",
    "jp": "【京梧】{r}ここは―――ヤツの{l}住処{(}すみか{)}と{r}いう訳か。{w}{c}",
-   "en": "【Kyogo】{r}So this place is— her lair, huh.{w}{c}",
+   "en": "【Kyougo】{r}So this place is— her lair, huh.{w}{c}",
    "tl": "So this place is— her lair, huh."
   },
   {
    "id": "SC_S/301/20/61",
    "jp": "【雄慶】{r}ふむ。あの女には{r}ぴったりの場所だな。{w}{c}",
-   "en": "【Yukei】{r}Hmm. A fitting place for that{r}woman.{w}{c}",
+   "en": "【Yuukei】{r}Hmm. A fitting place for that{r}woman.{w}{c}",
    "tl": "Hmm. A fitting place for that woman."
   },
   {
    "id": "SC_S/301/20/62",
    "jp": "【雄慶】{r}ヤツを倒さぬ限り、ここからは{r}出られないという訳か。{w}{c}",
-   "en": "【Yukei】{r}So unless we defeat her, we cannot{r}leave this place?{w}{c}",
+   "en": "【Yuukei】{r}So unless we defeat her, we cannot{r}leave this place?{w}{c}",
    "tl": "So unless we defeat her, we cannot leave this place?"
   },
   {
    "id": "SC_S/301/20/63",
    "jp": "【京梧】{r}だろうな。{w}{c}",
-   "en": "【Kyogo】{r}Guess so.{w}{c}",
+   "en": "【Kyougo】{r}Guess so.{w}{c}",
    "tl": "Guess so."
   },
   {
    "id": "SC_S/301/20/64",
    "jp": "【京梧】{r}迂回させてくれるほど、{r}優しかねえだろ。{w}{c}",
-   "en": "【Kyogo】{r}She ain't the kind to be nice enough{r}to let us go around.{w}{c}",
+   "en": "【Kyougo】{r}She ain't the kind to be nice enough{r}to let us go around.{w}{c}",
    "tl": "She ain't the kind to be nice enough to let us go around."
   },
   {
@@ -1057,7 +1057,7 @@
   {
    "id": "SC_S/301/20/67",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w30}{mi3}{mu25}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}ちょっとそこの{l}小鈴{(}あんた{)}！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w30}{mi3}{mu25}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}Hey, you there, Kosuzu!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mo3}{w30}{mi3}{mu25}{w10}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}Hey, you there, Kosuzu!!{w}{c}",
    "tl": "Hey, you there, Kosuzu!!"
   },
   {
@@ -1069,19 +1069,19 @@
   {
    "id": "SC_S/301/20/69",
    "jp": "【桔梗】{r}{l}美里{(}かのじょ{)}の上着を{r}少し脱がしてやるんだ。{w}{c}",
-   "en": "【Kikyo】{r}Get Misato's outer robe{r}off a little.{w}{c}",
+   "en": "【Kikyou】{r}Get Misato's outer robe{r}off a little.{w}{c}",
    "tl": "Get Misato's outer robe / off a little."
   },
   {
    "id": "SC_S/301/20/70",
    "jp": "【桔梗】{r}そこに何か着物でも敷いて―――、{w}{c}",
-   "en": "【Kikyo】{r}Then lay out some clothing under{r}her—{w}{c}",
+   "en": "【Kikyou】{r}Then lay out some clothing under{r}her—{w}{c}",
    "tl": "Then lay out some clothing under her—"
   },
   {
    "id": "SC_S/301/20/71",
    "jp": "【桔梗】{r}坊やッ！！{w}{c}",
-   "en": "【Kikyo】{r}Little boy!!{w}{c}",
+   "en": "【Kikyou】{r}Little boy!!{w}{c}",
    "tl": "Little boy!!"
   },
   {
@@ -1093,7 +1093,7 @@
   {
    "id": "SC_S/301/20/73",
    "jp": "【桔梗】{r}服をお脱ぎッ！！{w}{c}",
-   "en": "【Kikyo】{r}Take your clothes off!!{w}{c}",
+   "en": "【Kikyou】{r}Take your clothes off!!{w}{c}",
    "tl": "Take your clothes off!!"
   },
   {
@@ -1105,7 +1105,7 @@
   {
    "id": "SC_S/301/20/75",
    "jp": "【桔梗】{r}いいからお脱ぎッ！！{w}{c}",
-   "en": "【Kikyo】{r}Just take them off!!{w}{c}",
+   "en": "【Kikyou】{r}Just take them off!!{w}{c}",
    "tl": "Just take them off!!"
   },
   {
@@ -1117,7 +1117,7 @@
   {
    "id": "SC_S/301/20/77",
    "jp": "{sbi0}{bk1}【桔梗】{r}これでよし―――。{w}{c}",
-   "en": "{sbi0}{bk1}【Kikyo】{r}There, that'll do—.{w}{c}",
+   "en": "{sbi0}{bk1}【Kikyou】{r}There, that'll do—.{w}{c}",
    "tl": "There, that'll do—."
   },
   {
@@ -1129,13 +1129,13 @@
   {
    "id": "SC_S/301/20/79",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}天戒様―――火も{r}小さくしてくださいまし。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}Tenkai-sama— please make the fire{r}smaller, too.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}Tenkai-sama— please make the fire{r}smaller, too.{w}{c}",
    "tl": "Tenkai-sama— please make the fire smaller, too."
   },
   {
    "id": "SC_S/301/20/80",
    "jp": "【桔梗】{r}こういう時、強い光は―――、{w}{c}",
-   "en": "【Kikyo】{r}At times like this, bright light—{w}{c}",
+   "en": "【Kikyou】{r}At times like this, bright light—{w}{c}",
    "tl": "At times like this, bright light—"
   },
   {
@@ -1159,7 +1159,7 @@
   {
    "id": "SC_S/301/20/84",
    "jp": "【雄慶】{r}藍殿ッ！！{w}{c}",
-   "en": "【Yukei】{r}Aoi-dono!!{w}{c}",
+   "en": "【Yuukei】{r}Aoi-dono!!{w}{c}",
    "tl": "Aoi-dono!!"
   },
   {
@@ -1177,13 +1177,13 @@
   {
    "id": "SC_S/301/20/87",
    "jp": "【九角】{r}桔梗―――！！{w}{c}",
-   "en": "【Kozunu】{r}Kikyo—!!{w}{c}",
-   "tl": "Kikyo—!!"
+   "en": "【Kozunu】{r}Kikyou—!!{w}{c}",
+   "tl": "Kikyou—!!"
   },
   {
    "id": "SC_S/301/20/88",
    "jp": "【桔梗】{r}はいッ、{w}{c}",
-   "en": "【Kikyo】{r}Yes!{w}{c}",
+   "en": "【Kikyou】{r}Yes!{w}{c}",
    "tl": "Yes!"
   },
   {
@@ -1201,14 +1201,14 @@
   {
    "id": "SC_S/301/20/91",
    "jp": "【京梧】{r}おいッ、{r}一体、何がどうなってんだよ！？{w}{c}",
-   "en": "【Kyogo】{r}Hey! What the hell is going on{r}here?!{w}{c}",
+   "en": "【Kyougo】{r}Hey! What the hell is going on{r}here?!{w}{c}",
    "tl": "Hey! What the hell is going on here?!"
   },
   {
    "id": "SC_S/301/20/92",
    "jp": "【九角】{r}説明は後だ。{r}桔梗―――。{w}{c}",
-   "en": "【Kozunu】{r}Explanations later. Kikyo—{w}{c}",
-   "tl": "Explanations later. Kikyo—"
+   "en": "【Kozunu】{r}Explanations later. Kikyou—{w}{c}",
+   "tl": "Explanations later. Kikyou—"
   },
   {
    "id": "SC_S/301/20/93",
@@ -1219,7 +1219,7 @@
   {
    "id": "SC_S/301/20/94",
    "jp": "【桔梗】{r}は、はい、{r}―――もちろん。{w}{c}",
-   "en": "【Kikyo】{r}Y-yes— Of course.{w}{c}",
+   "en": "【Kikyou】{r}Y-yes— Of course.{w}{c}",
    "tl": "Y-yes— Of course."
   },
   {
@@ -1231,7 +1231,7 @@
   {
    "id": "SC_S/301/20/96",
    "jp": "【桔梗】{r}美里、あたしの{r}声が聞こえるかい？{w}{c}",
-   "en": "【Kikyo】{r}Misato, can you hear my voice?{w}{c}",
+   "en": "【Kikyou】{r}Misato, can you hear my voice?{w}{c}",
    "tl": "Misato, can you hear my voice?"
   },
   {
@@ -1243,19 +1243,19 @@
   {
    "id": "SC_S/301/20/98",
    "jp": "【桔梗】{r}―――よし。{w}{c}",
-   "en": "【Kikyo】{r}—Good.{w}{c}",
+   "en": "【Kikyou】{r}—Good.{w}{c}",
    "tl": "—Good."
   },
   {
    "id": "SC_S/301/20/99",
    "jp": "【桔梗】{r}まだ人の声がわかるんだね？{w}{c}",
-   "en": "【Kikyo】{r}So you can still make out voices?{w}{c}",
+   "en": "【Kikyou】{r}So you can still make out voices?{w}{c}",
    "tl": "So you can still make out voices?"
   },
   {
    "id": "SC_S/301/20/100",
    "jp": "【桔梗】{r}でも、熱がすごい―――頭が{r}くらくらするんじゃないかい？{w}{c}",
-   "en": "【Kikyo】{r}But this fever's something awful—{r}Your head's spinning, isn't it?{w}{c}",
+   "en": "【Kikyou】{r}But this fever's something awful—{r}Your head's spinning, isn't it?{w}{c}",
    "tl": "But this fever's something awful— Your head's spinning, isn't it?"
   },
   {
@@ -1273,37 +1273,37 @@
   {
    "id": "SC_S/301/20/103",
    "jp": "【桔梗】{r}―――冷静だね。{w}{c}",
-   "en": "【Kikyo】{r}—You're keeping calm.{w}{c}",
+   "en": "【Kikyou】{r}—You're keeping calm.{w}{c}",
    "tl": "—You're keeping calm."
   },
   {
    "id": "SC_S/301/20/104",
    "jp": "【桔梗】{r}自覚できてるうちは{r}まだ、大丈夫さ。{w}{c}",
-   "en": "【Kikyo】{r}As long as you can tell that much,{r}you're still all right.{w}{c}",
+   "en": "【Kikyou】{r}As long as you can tell that much,{r}you're still all right.{w}{c}",
    "tl": "As long as you can tell that much, you're still all right."
   },
   {
    "id": "SC_S/301/20/105",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/106",
    "jp": "【桔梗】{r}あとは・・・、{w}{c}",
-   "en": "【Kikyo】{r}Now then...{w}{c}",
+   "en": "【Kikyou】{r}Now then...{w}{c}",
    "tl": "Now then..."
   },
   {
    "id": "SC_S/301/20/107",
    "jp": "【桔梗】{r}こらッ！！男共ッ！！{w}{c}",
-   "en": "【Kikyo】{r}Hey!! You men!!{w}{c}",
+   "en": "【Kikyou】{r}Hey!! You men!!{w}{c}",
    "tl": "Hey!! You men!!"
   },
   {
    "id": "SC_S/301/20/108",
    "jp": "【桔梗】{r}あんたらはおよびじゃないよッ、{r}さっさと消えておくれッ！！{w}{c}",
-   "en": "【Kikyo】{r}Nobody asked for you lot! Now clear{r}out, and quick!!{w}{c}",
+   "en": "【Kikyou】{r}Nobody asked for you lot! Now clear{r}out, and quick!!{w}{c}",
    "tl": "Nobody asked for you lot! Now clear out, and quick!!"
   },
   {
@@ -1315,7 +1315,7 @@
   {
    "id": "SC_S/301/20/110",
    "jp": "【桔梗】{r}坊やも早く消えるんだよッ！！{w}{c}",
-   "en": "【Kikyo】{r}You too, boy! Get lost!!{w}{c}",
+   "en": "【Kikyou】{r}You too, boy! Get lost!!{w}{c}",
    "tl": "You too, boy! Get lost!!"
   },
   {
@@ -1327,13 +1327,13 @@
   {
    "id": "SC_S/301/20/112",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}【桔梗】{r}・・・よし。{w}{c}",
-   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}【Kikyo】{r}...Right.{w}{c}",
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}【Kikyou】{r}...Right.{w}{c}",
    "tl": "...Right."
   },
   {
    "id": "SC_S/301/20/113",
    "jp": "【桔梗】{r}さ―――美里。{r}《虫》に刺された場所はどこだい？{w}{c}",
-   "en": "【Kikyo】{r}Now— Misato. Where did the insect{r}sting you?{w}{c}",
+   "en": "【Kikyou】{r}Now— Misato. Where did the insect{r}sting you?{w}{c}",
    "tl": "Now— Misato. Where did the insect sting you?"
   },
   {
@@ -1345,13 +1345,13 @@
   {
    "id": "SC_S/301/20/115",
    "jp": "【桔梗】{r}ん・・・、{r}ちょっと見えないねえ、{w}{c}",
-   "en": "【Kikyo】{r}Mm... I can't quite see it,{w}{c}",
+   "en": "【Kikyou】{r}Mm... I can't quite see it,{w}{c}",
    "tl": "Mm... I can't quite see it,"
   },
   {
    "id": "SC_S/301/20/116",
    "jp": "【桔梗】{r}少し起きあがって、{r}そう―――ここに座れるかい？{w}{c}",
-   "en": "【Kikyo】{r}Sit up a little... That's it— Can{r}you sit here?{w}{c}",
+   "en": "【Kikyou】{r}Sit up a little... That's it— Can{r}you sit here?{w}{c}",
    "tl": "Sit up a little... That's it— Can you sit here?"
   },
   {
@@ -1363,13 +1363,13 @@
   {
    "id": "SC_S/301/20/118",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef14x+000y+000w+000h+000s3bi3}{bg6535}【桔梗】{r}・・・・・・？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef14x+000y+000w+000h+000s3bi3}{bg6535}【Kikyo】{r}......?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef14x+000y+000w+000h+000s3bi3}{bg6535}【Kikyou】{r}......?{w}{c}",
    "tl": "......?"
   },
   {
    "id": "SC_S/301/20/119",
    "jp": "【桔梗】{r}これ・・・かい？{w}{c}",
-   "en": "【Kikyo】{r}This... is it?{w}{c}",
+   "en": "【Kikyou】{r}This... is it?{w}{c}",
    "tl": "This... is it?"
   },
   {
@@ -1381,25 +1381,25 @@
   {
    "id": "SC_S/301/20/121",
    "jp": "【桔梗】{r}―――前からあるアザ？{w}{c}",
-   "en": "【Kikyo】{r}—A mark she's always had?{w}{c}",
+   "en": "【Kikyou】{r}—A mark she's always had?{w}{c}",
    "tl": "—A mark she's always had?"
   },
   {
    "id": "SC_S/301/20/122",
    "jp": "【桔梗】{r}どこかで見た事が・・・、{w}{c}",
-   "en": "【Kikyo】{r}I've seen this somewhere before...{w}{c}",
+   "en": "【Kikyou】{r}I've seen this somewhere before...{w}{c}",
    "tl": "I've seen this somewhere before..."
   },
   {
    "id": "SC_S/301/20/123",
    "jp": "【桔梗】{r}・・・・・・？{w}{c}",
-   "en": "【Kikyo】{r}......?{w}{c}",
+   "en": "【Kikyou】{r}......?{w}{c}",
    "tl": "......?"
   },
   {
    "id": "SC_S/301/20/124",
    "jp": "【桔梗】{r}！！！！{w}{c}",
-   "en": "【Kikyo】{r}!!!!{w}{c}",
+   "en": "【Kikyou】{r}!!!!{w}{c}",
    "tl": "!!!!"
   },
   {
@@ -1411,7 +1411,7 @@
   {
    "id": "SC_S/301/20/126",
    "jp": "【桔梗】{r}こ、このアザ{r}―――いつからあったの？{w}{c}",
-   "en": "【Kikyo】{r}Th-this mark— How long has she had{r}it?{w}{c}",
+   "en": "【Kikyou】{r}Th-this mark— How long has she had{r}it?{w}{c}",
    "tl": "Th-this mark— How long has she had it?"
   },
   {
@@ -1447,31 +1447,31 @@
   {
    "id": "SC_S/301/20/132",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/133",
    "jp": "【桔梗】{r}このアザ―――。{w}{c}",
-   "en": "【Kikyo】{r}This mark—{w}{c}",
+   "en": "【Kikyou】{r}This mark—{w}{c}",
    "tl": "This mark—"
   },
   {
    "id": "SC_S/301/20/134",
    "jp": "【桔梗】{r}このアザは―――{l}あ{(}・{)}{l}の{(}・{)}{l}方{(}・{)}と同じ？{w}{c}",
-   "en": "【Kikyo】{r}This mark is— the same as THAT{r}person's?{w}{c}",
+   "en": "【Kikyou】{r}This mark is— the same as THAT{r}person's?{w}{c}",
    "tl": "This mark is— the same as THAT / person's?"
   },
   {
    "id": "SC_S/301/20/135",
    "jp": "【小鈴】{r}ね、桔梗サンッ！？{w}{c}",
-   "en": "【Kosuzu】{r}Hey, Kikyo-san?!{w}{c}",
-   "tl": "Hey, Kikyo-san?!"
+   "en": "【Kosuzu】{r}Hey, Kikyou-san?!{w}{c}",
+   "tl": "Hey, Kikyou-san?!"
   },
   {
    "id": "SC_S/301/20/136",
    "jp": "【桔梗】{r}あッ？{r}ああ―――。{w}{c}",
-   "en": "【Kikyo】{r}Huh? Oh—{w}{c}",
+   "en": "【Kikyou】{r}Huh? Oh—{w}{c}",
    "tl": "Huh? Oh—"
   },
   {
@@ -1483,19 +1483,19 @@
   {
    "id": "SC_S/301/20/138",
    "jp": "【桔梗】{r}よしッ―――じゃあ、{r}まず、手ぬぐいを。{w}{c}",
-   "en": "【Kikyo】{r}Right— Then first, a hand towel.{w}{c}",
+   "en": "【Kikyou】{r}Right— Then first, a hand towel.{w}{c}",
    "tl": "Right— Then first, a hand towel."
   },
   {
    "id": "SC_S/301/20/139",
    "jp": "【桔梗】{r}水で濡らしてくるんだ。{w}{c}",
-   "en": "【Kikyo】{r}Go and wet it with water.{w}{c}",
+   "en": "【Kikyou】{r}Go and wet it with water.{w}{c}",
    "tl": "Go and wet it with water."
   },
   {
    "id": "SC_S/301/20/140",
    "jp": "【桔梗】{r}はやくね！！{w}{c}",
-   "en": "【Kikyo】{r}Quickly, now!!{w}{c}",
+   "en": "【Kikyou】{r}Quickly, now!!{w}{c}",
    "tl": "Quickly, now!!"
   },
   {
@@ -1507,43 +1507,43 @@
   {
    "id": "SC_S/301/20/142",
    "jp": "{sbi0}{bk2}{w60}{sbo0}{bk2}【桔梗】{r}・・・・・・、{w}{c}",
-   "en": "{sbi0}{bk2}{w60}{sbo0}{bk2}【Kikyo】{r}......{w}{c}",
+   "en": "{sbi0}{bk2}{w60}{sbo0}{bk2}【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/143",
    "jp": "【桔梗】{r}美里藍―――なんでお前に{r}天戒様と同じアザが？{w}{c}",
-   "en": "【Kikyo】{r}Aoi Misato— Why do you bear the same{r}mark as Tenkai-sama?{w}{c}",
+   "en": "【Kikyou】{r}Aoi Misato— Why do you bear the same{r}mark as Tenkai-sama?{w}{c}",
    "tl": "Aoi Misato— Why do you bear the same mark as Tenkai-sama?"
   },
   {
    "id": "SC_S/301/20/144",
    "jp": "【桔梗】{r}―――なぜ？{w}{c}",
-   "en": "【Kikyo】{r}—Why?{w}{c}",
+   "en": "【Kikyou】{r}—Why?{w}{c}",
    "tl": "—Why?"
   },
   {
    "id": "SC_S/301/20/145",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{mo3}{w10}{sbr0}{se007}{sbr1}{se003}{fx}{mi3}{mu46}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【雄慶】{r}藍殿―――大丈夫だろうか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{mo3}{w10}{sbr0}{se007}{sbr1}{se003}{fx}{mi3}{mu46}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【Yukei】{r}Aoi-dono— Will she be all right?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{mo3}{w10}{sbr0}{se007}{sbr1}{se003}{fx}{mi3}{mu46}{w10}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【Yuukei】{r}Aoi-dono— Will she be all right?{w}{c}",
    "tl": "Aoi-dono— Will she be all right?"
   },
   {
    "id": "SC_S/301/20/146",
    "jp": "【京梧】{r}・・・・・・。{w}{c}",
-   "en": "【Kyogo】{r}......{w}{c}",
+   "en": "【Kyougo】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/147",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00114}【京梧】{r}よォ、九角。{r}さっきいってたのは何だよ？{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00114}【Kyogo】{r}Hey, Kozunu. What was that you said{r}back there?{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00114}【Kyougo】{r}Hey, Kozunu. What was that you said{r}back there?{w}{c}",
    "tl": "Hey, Kozunu. What was that you said back there?"
   },
   {
    "id": "SC_S/301/20/148",
    "jp": "【京梧】{r}その―――蠱毒って奴は。{w}{c}",
-   "en": "【Kyogo】{r}That— kodoku thing.{w}{c}",
+   "en": "【Kyougo】{r}That— kodoku thing.{w}{c}",
    "tl": "That— kodoku thing."
   },
   {
@@ -1561,7 +1561,7 @@
   {
    "id": "SC_S/301/20/151",
    "jp": "【京梧】{r}蟲の霊・・・？{w}{c}",
-   "en": "【Kyogo】{r}An insect's spirit...?{w}{c}",
+   "en": "【Kyougo】{r}An insect's spirit...?{w}{c}",
    "tl": "An insect's spirit...?"
   },
   {
@@ -1591,7 +1591,7 @@
   {
    "id": "SC_S/301/20/156",
    "jp": "【雄慶】{r}・・・・・・。{w}{c}",
-   "en": "【Yukei】{r}......{w}{c}",
+   "en": "【Yuukei】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -1615,8 +1615,8 @@
   {
    "id": "SC_S/301/20/160",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【京梧】{r}つまり、そういう事なんだな。{r}あの蜉蝣って女は・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【Kyogo】{r}So that's what it is. That Kagero{r}woman...{w}{c}",
-   "tl": "So that's what it is. That Kagero woman..."
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w20}{ef10x+000y+000w+000h+000s3bi3}{bg4488}【Kyougo】{r}So that's what it is. That Kagerou{r}woman...{w}{c}",
+   "tl": "So that's what it is. That Kagerou woman..."
   },
   {
    "id": "SC_S/301/20/161",
@@ -1633,13 +1633,13 @@
   {
    "id": "SC_S/301/20/163",
    "jp": "【九桐】{r}若・・・。{w}{c}",
-   "en": "【Kudo】{r}Young lord...{w}{c}",
+   "en": "【Kudou】{r}Young lord...{w}{c}",
    "tl": "Young lord..."
   },
   {
    "id": "SC_S/301/20/164",
    "jp": "{sbi0}{bk1}{w40}{sbo0}{bk1}【京梧】{r}お―――？{r}どうやら終わったみたいだぜ。{w}{c}",
-   "en": "{sbi0}{bk1}{w40}{sbo0}{bk1}【Kyogo】{r}Oh—? Looks like they're done.{w}{c}",
+   "en": "{sbi0}{bk1}{w40}{sbo0}{bk1}【Kyougo】{r}Oh—? Looks like they're done.{w}{c}",
    "tl": "Oh—? Looks like they're done."
   },
   {
@@ -1651,7 +1651,7 @@
   {
    "id": "SC_S/301/20/166",
    "jp": "{sbi0}{bk1}{w60}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01813}【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01813}【Kikyo】{r}......{w}{c}",
+   "en": "{sbi0}{bk1}{w60}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01813}【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
@@ -1663,61 +1663,61 @@
   {
    "id": "SC_S/301/20/168",
    "jp": "【桔梗】{r}・・・良くないねえ。{w}{c}",
-   "en": "【Kikyo】{r}...Not good, I'm afraid.{w}{c}",
+   "en": "【Kikyou】{r}...Not good, I'm afraid.{w}{c}",
    "tl": "...Not good, I'm afraid."
   },
   {
    "id": "SC_S/301/20/169",
    "jp": "【京梧】{r}な、なんだとッ、{r}おいッ！！{w}{c}",
-   "en": "【Kyogo】{r}Wh-what?! Hey!!{w}{c}",
+   "en": "【Kyougo】{r}Wh-what?! Hey!!{w}{c}",
    "tl": "Wh-what?! Hey!!"
   },
   {
    "id": "SC_S/301/20/170",
    "jp": "【京梧】{r}そいつはどういう事だ！？{w}{c}",
-   "en": "【Kyogo】{r}What's that supposed to mean?!{w}{c}",
+   "en": "【Kyougo】{r}What's that supposed to mean?!{w}{c}",
    "tl": "What's that supposed to mean?!"
   },
   {
    "id": "SC_S/301/20/171",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/172",
    "jp": "【桔梗】{r}毒がね―――{r}毒の種類がわからないのさ。{w}{c}",
-   "en": "【Kikyo】{r}The poison— I can't tell what kind{r}of poison it is.{w}{c}",
+   "en": "【Kikyou】{r}The poison— I can't tell what kind{r}of poison it is.{w}{c}",
    "tl": "The poison— I can't tell what kind of poison it is."
   },
   {
    "id": "SC_S/301/20/173",
    "jp": "【京梧】{r}―――種類だと？{w}{c}",
-   "en": "【Kyogo】{r}—What kind?{w}{c}",
+   "en": "【Kyougo】{r}—What kind?{w}{c}",
    "tl": "—What kind?"
   },
   {
    "id": "SC_S/301/20/174",
    "jp": "【桔梗】{r}ああ。{r}どんなモノかも見当もつかない。{w}{c}",
-   "en": "【Kikyo】{r}Yeah. I haven't the faintest idea{r}what it could be.{w}{c}",
+   "en": "【Kikyou】{r}Yeah. I haven't the faintest idea{r}what it could be.{w}{c}",
    "tl": "Yeah. I haven't the faintest idea what it could be."
   },
   {
    "id": "SC_S/301/20/175",
    "jp": "【桔梗】{r}蠱毒の治療法はまさに、{r}毒を持って毒を制す―――。{w}{c}",
-   "en": "【Kikyo】{r}The cure for kodoku is just as they{r}say: fight poison with poison—{w}{c}",
+   "en": "【Kikyou】{r}The cure for kodoku is just as they{r}say: fight poison with poison—{w}{c}",
    "tl": "The cure for kodoku is just as they say: fight poison with poison—"
   },
   {
    "id": "SC_S/301/20/176",
    "jp": "【桔梗】{r}つまり何の蠱を使ったのかがわからない{r}事には、対処のしようがないんだよ。{w}{c}",
-   "en": "【Kikyo】{r}So unless I know which ko was used,{r}there's no way to treat it.{w}{c}",
+   "en": "【Kikyou】{r}So unless I know which ko was used,{r}there's no way to treat it.{w}{c}",
    "tl": "So unless I know which ko was used, there's no way to treat it."
   },
   {
    "id": "SC_S/301/20/177",
    "jp": "【京梧】{r}くッ・・・。{w}{c}",
-   "en": "【Kyogo】{r}Ngh...{w}{c}",
+   "en": "【Kyougo】{r}Ngh...{w}{c}",
    "tl": "Ngh..."
   },
   {
@@ -1729,25 +1729,25 @@
   {
    "id": "SC_S/301/20/179",
    "jp": "【桔梗】{r}あたしは生まれてから随分と{r}いろいろな所を旅したり、{w}{c}",
-   "en": "【Kikyo】{r}I've traveled to a good many places{r}in my life,{w}{c}",
+   "en": "【Kikyou】{r}I've traveled to a good many places{r}in my life,{w}{c}",
    "tl": "I've traveled to a good many places in my life,"
   },
   {
    "id": "SC_S/301/20/180",
    "jp": "【桔梗】{r}聞いたりしてきたけどさ、{w}{c}",
-   "en": "【Kikyo】{r}and heard a good many things, but,{w}{c}",
+   "en": "【Kikyou】{r}and heard a good many things, but,{w}{c}",
    "tl": "and heard a good many things, but,"
   },
   {
    "id": "SC_S/301/20/181",
    "jp": "【桔梗】{r}今―――美里を苦しめてる{r}毒の種類がまったくわからない。{w}{c}",
-   "en": "【Kikyo】{r}this poison tormenting Misato now— I{r}can't tell what it is at all.{w}{c}",
+   "en": "【Kikyou】{r}this poison tormenting Misato now— I{r}can't tell what it is at all.{w}{c}",
    "tl": "this poison tormenting Misato now— I can't tell what it is at all."
   },
   {
    "id": "SC_S/301/20/182",
    "jp": "【桔梗】{r}こんな蠱毒が―――この{l}国{(}・{)}にある{r}なんて聞いた事もない。{w}{c}",
-   "en": "【Kikyo】{r}I've never even heard of kodoku like{r}this— not in this country.{w}{c}",
+   "en": "【Kikyou】{r}I've never even heard of kodoku like{r}this— not in this country.{w}{c}",
    "tl": "I've never even heard of kodoku like this— not in this country."
   },
   {
@@ -1765,7 +1765,7 @@
   {
    "id": "SC_S/301/20/185",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01815}【桔梗】{r}て、天戒様ッ、いけませんッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01815}【Kikyo】{r}T-Tenkai-sama, you mustn't!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef16x+000y+000w+000h+000s3ci3}{ch01815}【Kikyou】{r}T-Tenkai-sama, you mustn't!!{w}{c}",
    "tl": "T-Tenkai-sama, you mustn't!!"
   },
   {
@@ -1795,37 +1795,37 @@
   {
    "id": "SC_S/301/20/190",
    "jp": "【桔梗】{r}と、とにかく、今はいけませんッ！！{w}{c}",
-   "en": "【Kikyo】{r}Wh-whatever the case, not now!!{w}{c}",
+   "en": "【Kikyou】{r}Wh-whatever the case, not now!!{w}{c}",
    "tl": "Wh-whatever the case, not now!!"
   },
   {
    "id": "SC_S/301/20/191",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}・・・そ、そう、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}...Y-yes, you see,{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}...Y-yes, you see,{w}{c}",
    "tl": "...Y-yes, you see,"
   },
   {
    "id": "SC_S/301/20/192",
    "jp": "【桔梗】{r}今は人が近くにいる事ですら、{r}彼女の体力を奪うのです。{w}{c}",
-   "en": "【Kikyo】{r}right now, even having people nearby{r}saps her strength.{w}{c}",
+   "en": "【Kikyou】{r}right now, even having people nearby{r}saps her strength.{w}{c}",
    "tl": "right now, even having people nearby saps her strength."
   },
   {
    "id": "SC_S/301/20/193",
    "jp": "【桔梗】{r}彼女の事は大丈夫です。{w}{c}",
-   "en": "【Kikyo】{r}She will be fine.{w}{c}",
+   "en": "【Kikyou】{r}She will be fine.{w}{c}",
    "tl": "She will be fine."
   },
   {
    "id": "SC_S/301/20/194",
    "jp": "【桔梗】{r}友人の―――、{r}{l}桜井{(}むすめ{)}が側についております。{w}{c}",
-   "en": "【Kikyo】{r}Her friend— the Sakurai girl is by{r}her side.{w}{c}",
+   "en": "【Kikyou】{r}Her friend— the Sakurai girl is by{r}her side.{w}{c}",
    "tl": "Her friend— the Sakurai girl is by her side."
   },
   {
    "id": "SC_S/301/20/195",
    "jp": "【桔梗】{r}今はそっとして{r}おいてやってくださいませ。{w}{c}",
-   "en": "【Kikyo】{r}Please, leave her be for now.{w}{c}",
+   "en": "【Kikyou】{r}Please, leave her be for now.{w}{c}",
    "tl": "Please, leave her be for now."
   },
   {
@@ -1849,103 +1849,103 @@
   {
    "id": "SC_S/301/20/199",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00113}【京梧】{r}なんだよ、{r}じゃあ、俺たちもダメなのか？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00113}【Kyogo】{r}What, so we can't see her either?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00113}【Kyougo】{r}What, so we can't see her either?{w}{c}",
    "tl": "What, so we can't see her either?"
   },
   {
    "id": "SC_S/301/20/200",
    "jp": "【桔梗】{r}ああ―――心配なのはわかるがね。{w}{c}",
-   "en": "【Kikyo】{r}Right— I know you're worried, mind{r}you.{w}{c}",
+   "en": "【Kikyou】{r}Right— I know you're worried, mind{r}you.{w}{c}",
    "tl": "Right— I know you're worried, mind / you."
   },
   {
    "id": "SC_S/301/20/201",
    "jp": "【桔梗】{r}今、彼女に{r}必要なのは静かにしている事。{w}{c}",
-   "en": "【Kikyo】{r}What she needs now is to rest{r}quietly.{w}{c}",
+   "en": "【Kikyou】{r}What she needs now is to rest{r}quietly.{w}{c}",
    "tl": "What she needs now is to rest quietly."
   },
   {
    "id": "SC_S/301/20/202",
    "jp": "【桔梗】{r}{l}近{(}ちか{)}しい人、{r}特にあんたたちはダメだ。{w}{c}",
-   "en": "【Kikyo】{r}Those close to her—you lot{r}especially—stay out.{w}{c}",
+   "en": "【Kikyou】{r}Those close to her—you lot{r}especially—stay out.{w}{c}",
    "tl": "Those close to her—you lot especially—stay out."
   },
   {
    "id": "SC_S/301/20/203",
    "jp": "【雄慶】{r}そうか―――、{w}{c}",
-   "en": "【Yukei】{r}I see—{w}{c}",
+   "en": "【Yuukei】{r}I see—{w}{c}",
    "tl": "I see—"
   },
   {
    "id": "SC_S/301/20/204",
    "jp": "【雄慶】{r}それにしてもなぜ、{r}近しい人間がダメなのだ？{w}{c}",
-   "en": "【Yukei】{r}But why must those close to her stay{r}away?{w}{c}",
+   "en": "【Yuukei】{r}But why must those close to her stay{r}away?{w}{c}",
    "tl": "But why must those close to her stay away?"
   },
   {
    "id": "SC_S/301/20/205",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01816}【桔梗】{r}そ、そいつは・・・、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01816}【Kikyo】{r}W-well, that's...{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01816}【Kikyou】{r}W-well, that's...{w}{c}",
    "tl": "W-well, that's..."
   },
   {
    "id": "SC_S/301/20/206",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/20/207",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}ち、近しい人にこそ、気を使う・・・、{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}Sh-she'd fret most over the people{r}closest to her...{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}Sh-she'd fret most over the people{r}closest to her...{w}{c}",
    "tl": "Sh-she'd fret most over the people closest to her..."
   },
   {
    "id": "SC_S/301/20/208",
    "jp": "【桔梗】{r}そういう女じゃないのかい？{r}{l}美里藍{(}あのむすめ{)}は？{w}{c}",
-   "en": "【Kikyo】{r}Isn't that the kind of woman she is?{r}That girl?{w}{c}",
+   "en": "【Kikyou】{r}Isn't that the kind of woman she is?{r}That girl?{w}{c}",
    "tl": "Isn't that the kind of woman she is? That girl?"
   },
   {
    "id": "SC_S/301/20/209",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00313}【雄慶】{r}む―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00313}【Yukei】{r}Mm—{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00313}【Yuukei】{r}Mm—{w}{c}",
    "tl": "Mm—"
   },
   {
    "id": "SC_S/301/20/210",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00313}【雄慶】{r}うむ―――。{r}拙僧の考えが足りなかった。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00313}【Yukei】{r}Indeed— I did not think it through.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00313}【Yuukei】{r}Indeed— I did not think it through.{w}{c}",
    "tl": "Indeed— I did not think it through."
   },
   {
    "id": "SC_S/301/20/211",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch00310}【雄慶】{r}すまぬ、桔梗殿。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00310}【Yukei】{r}Forgive me, Kikyo-dono.{w}{c}",
-   "tl": "Forgive me, Kikyo-dono."
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch00310}【Yuukei】{r}Forgive me, Kikyou-dono.{w}{c}",
+   "tl": "Forgive me, Kikyou-dono."
   },
   {
    "id": "SC_S/301/20/212",
    "jp": "【雄慶】{r}藍殿の事、よろしく頼む。{w}{c}",
-   "en": "【Yukei】{r}Please take good care of Aoi-dono.{w}{c}",
+   "en": "【Yuukei】{r}Please take good care of Aoi-dono.{w}{c}",
    "tl": "Please take good care of Aoi-dono."
   },
   {
    "id": "SC_S/301/20/213",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}―――ああ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}—Sure.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}—Sure.{w}{c}",
    "tl": "—Sure."
   },
   {
    "id": "SC_S/301/20/214",
    "jp": "【桔梗】{r}そういう訳だ。{w}{c}",
-   "en": "【Kikyo】{r}So that's how it is.{w}{c}",
+   "en": "【Kikyou】{r}So that's how it is.{w}{c}",
    "tl": "So that's how it is."
   },
   {
    "id": "SC_S/301/20/215",
    "jp": "【桔梗】{r}あんたも遠慮しとくれ、{r}―――{pr18}。{w}{c}",
-   "en": "【Kikyo】{r}You keep away too— {pr18}.{w}{c}",
+   "en": "【Kikyou】{r}You keep away too— {pr18}.{w}{c}",
    "tl": "You keep away too— {pr18}."
   },
   {
@@ -1956,13 +1956,13 @@
   {
    "id": "SC_S/301/21/0",
    "jp": "【桔梗】{r}―――そうだ。{w}{c}",
-   "en": "【Kikyo】{r}—That's right.{w}{c}",
+   "en": "【Kikyou】{r}—That's right.{w}{c}",
    "tl": "—That's right."
   },
   {
    "id": "SC_S/301/21/1",
    "jp": "【桔梗】{r}今は―――祈ってやる事が{r}必要なんだよ。{w}{c}",
-   "en": "【Kikyo】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
+   "en": "【Kikyou】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
    "tl": "Right now— what she needs is for you to pray for her."
   },
   {
@@ -1973,13 +1973,13 @@
   {
    "id": "SC_S/301/22/0",
    "jp": "【桔梗】{r}―――そうだ。{w}{c}",
-   "en": "【Kikyo】{r}—That's right.{w}{c}",
+   "en": "【Kikyou】{r}—That's right.{w}{c}",
    "tl": "—That's right."
   },
   {
    "id": "SC_S/301/22/1",
    "jp": "【桔梗】{r}今は―――祈ってやる事が{r}必要なんだよ。{w}{c}",
-   "en": "【Kikyo】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
+   "en": "【Kikyou】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
    "tl": "Right now— what she needs is for you to pray for her."
   },
   {
@@ -1990,13 +1990,13 @@
   {
    "id": "SC_S/301/23/0",
    "jp": "【桔梗】{r}―――そうだ。{w}{c}",
-   "en": "【Kikyo】{r}—That's right.{w}{c}",
+   "en": "【Kikyou】{r}—That's right.{w}{c}",
    "tl": "—That's right."
   },
   {
    "id": "SC_S/301/23/1",
    "jp": "【桔梗】{r}今は―――祈ってやる事が{r}必要なんだよ。{w}{c}",
-   "en": "【Kikyo】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
+   "en": "【Kikyou】{r}Right now— what she needs is for you{r}to pray for her.{w}{c}",
    "tl": "Right now— what she needs is for you to pray for her."
   },
   {
@@ -2007,13 +2007,13 @@
   {
    "id": "SC_S/301/24/0",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/24/1",
    "jp": "【桔梗】{r}今はそんな風に茶化す{r}場面じゃないんだよ？{w}{c}",
-   "en": "【Kikyo】{r}This is no time to be making light{r}of things, you know?{w}{c}",
+   "en": "【Kikyou】{r}This is no time to be making light{r}of things, you know?{w}{c}",
    "tl": "This is no time to be making light of things, you know?"
   },
   {
@@ -2024,31 +2024,31 @@
   {
    "id": "SC_S/301/25/0",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/25/1",
    "jp": "【桔梗】{r}あんたの気持ちも{r}わからなくもないが・・・、{w}{c}",
-   "en": "【Kikyo】{r}I can understand how you feel,{r}but...{w}{c}",
+   "en": "【Kikyou】{r}I can understand how you feel,{r}but...{w}{c}",
    "tl": "I can understand how you feel, but..."
   },
   {
    "id": "SC_S/301/25/2",
    "jp": "【桔梗】{r}今、もしここに美里の{l}親{(}・{)}{l}兄{(}・{)}{l}弟{(}・{)}が{r}いたとしても―――、{w}{c}",
-   "en": "【Kikyo】{r}even if Misato's own family were{r}here right now—{w}{c}",
+   "en": "【Kikyou】{r}even if Misato's own family were{r}here right now—{w}{c}",
    "tl": "even if Misato's own family were here right now—"
   },
   {
    "id": "SC_S/301/25/3",
    "jp": "【桔梗】{r}医の心得をもたない者を{r}会わす訳にはいかない。{w}{c}",
-   "en": "【Kikyo】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
+   "en": "【Kikyou】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
    "tl": "I couldn't let anyone without medical training see her."
   },
   {
    "id": "SC_S/301/25/4",
    "jp": "【桔梗】{r}わかっておくれ？{w}{c}",
-   "en": "【Kikyo】{r}Try to understand, won't you?{w}{c}",
+   "en": "【Kikyou】{r}Try to understand, won't you?{w}{c}",
    "tl": "Try to understand, won't you?"
   },
   {
@@ -2059,37 +2059,37 @@
   {
    "id": "SC_S/301/26/0",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/26/1",
    "jp": "【桔梗】{r}あんたの気持ちも{r}わからなくもないが・・・、{w}{c}",
-   "en": "【Kikyo】{r}I can understand how you feel,{r}but...{w}{c}",
+   "en": "【Kikyou】{r}I can understand how you feel,{r}but...{w}{c}",
    "tl": "I can understand how you feel, but..."
   },
   {
    "id": "SC_S/301/26/2",
    "jp": "【桔梗】{r}今、もしここに美里の{l}親{(}・{)}{l}兄{(}・{)}{l}弟{(}・{)}が{r}いたとしても―――、{w}{c}",
-   "en": "【Kikyo】{r}even if Misato's own family were{r}here right now—{w}{c}",
+   "en": "【Kikyou】{r}even if Misato's own family were{r}here right now—{w}{c}",
    "tl": "even if Misato's own family were here right now—"
   },
   {
    "id": "SC_S/301/26/3",
    "jp": "【桔梗】{r}医の心得をもたない者を{r}会わす訳にはいかない。{w}{c}",
-   "en": "【Kikyo】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
+   "en": "【Kikyou】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
    "tl": "I couldn't let anyone without medical training see her."
   },
   {
    "id": "SC_S/301/26/4",
    "jp": "【桔梗】{r}わかっておくれ？{w}{c}",
-   "en": "【Kikyo】{r}Try to understand, won't you?{w}{c}",
+   "en": "【Kikyou】{r}Try to understand, won't you?{w}{c}",
    "tl": "Try to understand, won't you?"
   },
   {
    "id": "SC_S/301/26/5",
    "jp": "【桔梗】{r}そして今、{r}できる事をするんだ。{w}{c}",
-   "en": "【Kikyo】{r}And do what you can, right now.{w}{c}",
+   "en": "【Kikyou】{r}And do what you can, right now.{w}{c}",
    "tl": "And do what you can, right now."
   },
   {
@@ -2100,19 +2100,19 @@
   {
    "id": "SC_S/301/27/0",
    "jp": "【桔梗】{r}今は言い争いをしてる時じゃない。{w}{c}",
-   "en": "【Kikyo】{r}This is no time to argue.{w}{c}",
+   "en": "【Kikyou】{r}This is no time to argue.{w}{c}",
    "tl": "This is no time to argue."
   },
   {
    "id": "SC_S/301/27/1",
    "jp": "【桔梗】{r}もし、あんたが自分の好きにする{r}というなら・・・、{w}{c}",
-   "en": "【Kikyo】{r}If you insist on doing as you{r}please...{w}{c}",
+   "en": "【Kikyou】{r}If you insist on doing as you{r}please...{w}{c}",
    "tl": "If you insist on doing as you please..."
   },
   {
    "id": "SC_S/301/27/2",
    "jp": "【桔梗】{r}天戒様にお止めしてもらわないと{r}いけないよ。{w}{c}",
-   "en": "【Kikyo】{r}I'll have to ask Tenkai-sama to stop{r}you.{w}{c}",
+   "en": "【Kikyou】{r}I'll have to ask Tenkai-sama to stop{r}you.{w}{c}",
    "tl": "I'll have to ask Tenkai-sama to stop you."
   },
   {
@@ -2123,31 +2123,31 @@
   {
    "id": "SC_S/301/28/0",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/28/1",
    "jp": "【桔梗】{r}あんたの気持ちも{r}わからなくもないが・・・、{w}{c}",
-   "en": "【Kikyo】{r}I can understand how you feel,{r}but...{w}{c}",
+   "en": "【Kikyou】{r}I can understand how you feel,{r}but...{w}{c}",
    "tl": "I can understand how you feel, but..."
   },
   {
    "id": "SC_S/301/28/2",
    "jp": "【桔梗】{r}今、もしここに美里の{l}親{(}・{)}{l}兄{(}・{)}{l}弟{(}・{)}が{r}いたとしても―――、{w}{c}",
-   "en": "【Kikyo】{r}even if Misato's own family were{r}here right now—{w}{c}",
+   "en": "【Kikyou】{r}even if Misato's own family were{r}here right now—{w}{c}",
    "tl": "even if Misato's own family were here right now—"
   },
   {
    "id": "SC_S/301/28/3",
    "jp": "【桔梗】{r}医の心得をもたない者を{r}会わす訳にはいかない。{w}{c}",
-   "en": "【Kikyo】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
+   "en": "【Kikyou】{r}I couldn't let anyone without{r}medical training see her.{w}{c}",
    "tl": "I couldn't let anyone without medical training see her."
   },
   {
    "id": "SC_S/301/28/4",
    "jp": "【桔梗】{r}わかっておくれ？{w}{c}",
-   "en": "【Kikyo】{r}Try to understand, won't you?{w}{c}",
+   "en": "【Kikyou】{r}Try to understand, won't you?{w}{c}",
    "tl": "Try to understand, won't you?"
   },
   {
@@ -2158,13 +2158,13 @@
   {
    "id": "SC_S/301/29/0",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/29/1",
    "jp": "【桔梗】{r}ま、しょうがない―――か。{w}{c}",
-   "en": "【Kikyo】{r}Well, can't be helped— I suppose.{w}{c}",
+   "en": "【Kikyou】{r}Well, can't be helped— I suppose.{w}{c}",
    "tl": "Well, can't be helped— I suppose."
   },
   {
@@ -2175,20 +2175,20 @@
   {
    "id": "SC_S/301/30/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【九桐】{r}桔梗に毒の種類が{r}わからぬとなれば―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudo】{r}If even Kikyo cannot tell what the{r}poison is—{w}{c}",
-   "tl": "If even Kikyo cannot tell what the poison is—"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01910}【Kudou】{r}If even Kikyou cannot tell what the{r}poison is—{w}{c}",
+   "tl": "If even Kikyou cannot tell what the poison is—"
   },
   {
    "id": "SC_S/301/30/1",
    "jp": "【九桐】{r}―――手はひとつ。{w}{c}",
-   "en": "【Kudo】{r}—there is only one way.{w}{c}",
+   "en": "【Kudou】{r}—there is only one way.{w}{c}",
    "tl": "—there is only one way."
   },
   {
    "id": "SC_S/301/30/2",
    "jp": "【九桐】{r}蜉蝣なる女、ヤツから{r}聞くしか手はありませぬ。{w}{c}",
-   "en": "【Kudo】{r}We have no choice but to hear it{r}from that woman, Kagero.{w}{c}",
-   "tl": "We have no choice but to hear it from that woman, Kagero."
+   "en": "【Kudou】{r}We have no choice but to hear it{r}from that woman, Kagerou.{w}{c}",
+   "tl": "We have no choice but to hear it from that woman, Kagerou."
   },
   {
    "id": "SC_S/301/30/3",
@@ -2199,13 +2199,13 @@
   {
    "id": "SC_S/301/30/4",
    "jp": "【九角】{r}・・・桔梗ッ！！{w}{c}",
-   "en": "【Kozunu】{r}...Kikyo!!{w}{c}",
-   "tl": "...Kikyo!!"
+   "en": "【Kozunu】{r}...Kikyou!!{w}{c}",
+   "tl": "...Kikyou!!"
   },
   {
    "id": "SC_S/301/30/5",
    "jp": "【桔梗】{r}はいッ、ここに。{w}{c}",
-   "en": "【Kikyo】{r}Yes, my lord. Here.{w}{c}",
+   "en": "【Kikyou】{r}Yes, my lord. Here.{w}{c}",
    "tl": "Yes, my lord. Here."
   },
   {
@@ -2228,13 +2228,13 @@
   {
    "id": "SC_S/301/31/0",
    "jp": "{ef16x+000y+000w+000h+000s3ci3}{ch01610}【劉】{r}俺もここに残る。{w}{c}",
-   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01610}【Ryu】{r}I'll stay here too.{w}{c}",
+   "en": "{ef16x+000y+000w+000h+000s3ci3}{ch01610}【Ryuu】{r}I'll stay here too.{w}{c}",
    "tl": "I'll stay here too."
   },
   {
    "id": "SC_S/301/31/1",
    "jp": "【劉】{r}―――構わないな？{w}{c}",
-   "en": "【Ryu】{r}—You don't mind, do you?{w}{c}",
+   "en": "【Ryuu】{r}—You don't mind, do you?{w}{c}",
    "tl": "—You don't mind, do you?"
   },
   {
@@ -2263,8 +2263,8 @@
   {
    "id": "SC_S/301/32/1",
    "jp": "【風祭】{r}俺も{r}残るんですか―――御屋形様？{w}{c}",
-   "en": "【Kazamatsuri】{r}I have to stay too— Master?{w}{c}",
-   "tl": "I have to stay too— Master?"
+   "en": "【Kazamatsuri】{r}I have to stay too— my lord?{w}{c}",
+   "tl": "I have to stay too— my lord?"
   },
   {
    "id": "SC_S/301/32/2",
@@ -2299,19 +2299,19 @@
   {
    "id": "SC_S/301/32/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00110}【京梧】{r}こんな時だ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00110}【Kyogo】{r}At a time like this,{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch00110}【Kyougo】{r}At a time like this,{w}{c}",
    "tl": "At a time like this,"
   },
   {
    "id": "SC_S/301/32/8",
    "jp": "【京梧】{r}うだうだいってる暇はねェ。{w}{c}",
-   "en": "【Kyogo】{r}there's no time for grumbling.{w}{c}",
+   "en": "【Kyougo】{r}there's no time for grumbling.{w}{c}",
    "tl": "there's no time for grumbling."
   },
   {
    "id": "SC_S/301/32/9",
    "jp": "【京梧】{r}あんたの指示に従おう。{w}{c}",
-   "en": "【Kyogo】{r}We'll follow your lead.{w}{c}",
+   "en": "【Kyougo】{r}We'll follow your lead.{w}{c}",
    "tl": "We'll follow your lead."
   },
   {
@@ -2323,13 +2323,13 @@
   {
    "id": "SC_S/301/32/11",
    "jp": "【九角】{r}桔梗―――？{w}{c}",
-   "en": "【Kozunu】{r}Kikyo—?{w}{c}",
-   "tl": "Kikyo—?"
+   "en": "【Kozunu】{r}Kikyou—?{w}{c}",
+   "tl": "Kikyou—?"
   },
   {
    "id": "SC_S/301/32/12",
    "jp": "【桔梗】{r}は、はいッ！？{w}{c}",
-   "en": "【Kikyo】{r}Y-yes?!{w}{c}",
+   "en": "【Kikyou】{r}Y-yes?!{w}{c}",
    "tl": "Y-yes?!"
   },
   {
@@ -2341,7 +2341,7 @@
   {
    "id": "SC_S/301/32/14",
    "jp": "【桔梗】{r}も、もちろんでございます。{r}お任せください。{w}{c}",
-   "en": "【Kikyo】{r}O-of course, my lord. Leave it to{r}me.{w}{c}",
+   "en": "【Kikyou】{r}O-of course, my lord. Leave it to{r}me.{w}{c}",
    "tl": "O-of course, my lord. Leave it to me."
   },
   {
@@ -2359,7 +2359,7 @@
   {
    "id": "SC_S/301/32/17",
    "jp": "【桔梗】{r}い、いえッ{r}―――お任せくださいませ。{w}{c}",
-   "en": "【Kikyo】{r}N-no! —Please, leave it to me.{w}{c}",
+   "en": "【Kikyou】{r}N-no! —Please, leave it to me.{w}{c}",
    "tl": "N-no! —Please, leave it to me."
   },
   {
@@ -2383,25 +2383,25 @@
   {
    "id": "SC_S/301/32/21",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w60}{sbo0}{bk1}{w30}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w60}{sbo0}{bk1}{w30}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}......{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk1}{w60}{sbo0}{bk1}{w30}{ef16x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/32/22",
    "jp": "【桔梗】{r}さ、あたしらも{r}美里の所へ戻ろう。{w}{c}",
-   "en": "【Kikyo】{r}Now, let's head back to Misato{r}ourselves.{w}{c}",
+   "en": "【Kikyou】{r}Now, let's head back to Misato{r}ourselves.{w}{c}",
    "tl": "Now, let's head back to Misato / ourselves."
   },
   {
    "id": "SC_S/301/32/23",
    "jp": "【桔梗】{r}―――行くよ。{w}{c}",
-   "en": "【Kikyo】{r}—Come on.{w}{c}",
+   "en": "【Kikyou】{r}—Come on.{w}{c}",
    "tl": "—Come on."
   },
   {
    "id": "SC_S/301/32/24",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{mo3}{w120}{sbr0}{se001}{sbr1}{se003}{sbr2}{se083}{mi3}{mu25}{w10}{ef14x+000y+000w+000h+000s3bi5}{bg4486}{w10}{fy}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}―――様子はどうだい？{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{mo3}{w120}{sbr0}{se001}{sbr1}{se003}{sbr2}{se083}{mi3}{mu25}{w10}{ef14x+000y+000w+000h+000s3bi5}{bg4486}{w10}{fy}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}—How's she doing?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{mo3}{w120}{sbr0}{se001}{sbr1}{se003}{sbr2}{se083}{mi3}{mu25}{w10}{ef14x+000y+000w+000h+000s3bi5}{bg4486}{w10}{fy}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}—How's she doing?{w}{c}",
    "tl": "—How's she doing?"
   },
   {
@@ -2419,13 +2419,13 @@
   {
    "id": "SC_S/301/32/27",
    "jp": "【桔梗】{r}あの女をぶっとばしにいったよ。{w}{c}",
-   "en": "【Kikyo】{r}They went off to give that woman a{r}thrashing.{w}{c}",
+   "en": "【Kikyou】{r}They went off to give that woman a{r}thrashing.{w}{c}",
    "tl": "They went off to give that woman a thrashing."
   },
   {
    "id": "SC_S/301/32/28",
    "jp": "【桔梗】{r}あたしたちはここで彼女の看護さ。{w}{c}",
-   "en": "【Kikyo】{r}We're staying here to nurse her.{w}{c}",
+   "en": "【Kikyou】{r}We're staying here to nurse her.{w}{c}",
    "tl": "We're staying here to nurse her."
   },
   {
@@ -2443,13 +2443,13 @@
   {
    "id": "SC_S/301/32/31",
    "jp": "【桔梗】{r}熱が下がるまで、何度でも手ぬぐいを{r}濡らして換えてやるんだ。{w}{c}",
-   "en": "【Kikyo】{r}Until the fever breaks, keep wetting{r}the hand towel and changing it, as{w}{c}【Kikyo】{r}often as it takes.{w}{c}",
+   "en": "【Kikyou】{r}Until the fever breaks, keep wetting{r}the hand towel and changing it, as{w}{c}【Kikyou】{r}often as it takes.{w}{c}",
    "tl": "Until the fever breaks, keep wetting the hand towel and changing it, as often as it takes."
   },
   {
    "id": "SC_S/301/32/32",
    "jp": "【桔梗】{r}―――出来るね？{w}{c}",
-   "en": "【Kikyo】{r}—Can you do that?{w}{c}",
+   "en": "【Kikyou】{r}—Can you do that?{w}{c}",
    "tl": "—Can you do that?"
   },
   {
@@ -2467,43 +2467,43 @@
   {
    "id": "SC_S/301/32/35",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【桔梗】{r}―――そうだ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【Kikyo】{r}—That's right.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01810}【Kikyou】{r}—That's right.{w}{c}",
    "tl": "—That's right."
   },
   {
    "id": "SC_S/301/32/36",
    "jp": "【桔梗】{r}それでいい。{w}{c}",
-   "en": "【Kikyo】{r}Good.{w}{c}",
+   "en": "【Kikyou】{r}Good.{w}{c}",
    "tl": "Good."
   },
   {
    "id": "SC_S/301/32/37",
    "jp": "【桔梗】{r}・・・・・・{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/32/38",
    "jp": "【桔梗】{r}同じ形のアザ―――、{w}{c}",
-   "en": "【Kikyo】{r}A mark of the same shape—{w}{c}",
+   "en": "【Kikyou】{r}A mark of the same shape—{w}{c}",
    "tl": "A mark of the same shape—"
   },
   {
    "id": "SC_S/301/32/39",
    "jp": "【桔梗】{r}偶然―――？{r}そんな事があるんだろうか。{w}{c}",
-   "en": "【Kikyo】{r}Coincidence—? Can that really be?{w}{c}",
+   "en": "【Kikyou】{r}Coincidence—? Can that really be?{w}{c}",
    "tl": "Coincidence—? Can that really be?"
   },
   {
    "id": "SC_S/301/32/40",
    "jp": "【桔梗】{r}・・・・・・。{w}{c}",
-   "en": "【Kikyo】{r}......{w}{c}",
+   "en": "【Kikyou】{r}......{w}{c}",
    "tl": "......"
   },
   {
    "id": "SC_S/301/32/41",
    "jp": "【桔梗】{r}―――わからない。{w}{c}",
-   "en": "【Kikyo】{r}—I don't know.{w}{c}",
+   "en": "【Kikyou】{r}—I don't know.{w}{c}",
    "tl": "—I don't know."
   },
   {
@@ -2515,13 +2515,13 @@
   {
    "id": "SC_S/301/32/43",
    "jp": "【桔梗】{r}いや、なんでもないよ。{w}{c}",
-   "en": "【Kikyo】{r}No, it's nothing.{w}{c}",
+   "en": "【Kikyou】{r}No, it's nothing.{w}{c}",
    "tl": "No, it's nothing."
   },
   {
    "id": "SC_S/301/32/44",
    "jp": "【桔梗】{r}少し―――頼むね、{r}桜井　小鈴、それに{pr18}。{w}{c}",
-   "en": "【Kikyo】{r}I'm counting on you both for a bit—{r}Kosuzu Sakurai, {pr18}.{w}{c}",
+   "en": "【Kikyou】{r}I'm counting on you both for a bit—{r}Kosuzu Sakurai, {pr18}.{w}{c}",
    "tl": "I'm counting on you both for a bit— / Kosuzu Sakurai, {pr18}."
   },
   {
@@ -2835,8 +2835,8 @@
   {
    "id": "SC_S/301/42/2",
    "jp": "【小鈴】{r}{l}良仁{(}りょうじん{)}先生の所から、{r}勝手にお薬持ち出したよね。{w}{c}",
-   "en": "【Kosuzu】{r}so we snuck some medicine out of{r}Ryojin-sensei's place, remember?{w}{c}",
-   "tl": "so we snuck some medicine out of Ryojin-sensei's place, remember?"
+   "en": "【Kosuzu】{r}so we snuck some medicine out of{r}Ryoujin-sensei's place, remember?{w}{c}",
+   "tl": "so we snuck some medicine out of Ryoujin-sensei's place, remember?"
   },
   {
    "id": "SC_S/301/42/3",
@@ -2883,8 +2883,8 @@
   {
    "id": "SC_S/301/42/10",
    "jp": "【小鈴】{r}だからね、こうして龍閃組の{r}仲間になって―――、{w}{c}",
-   "en": "【Kosuzu】{r}So I figured, by joining the{r}Ryusengumi like this—{w}{c}",
-   "tl": "So I figured, by joining the Ryusengumi like this—"
+   "en": "【Kosuzu】{r}So I figured, by joining the{r}Ryuusengumi like this—{w}{c}",
+   "tl": "So I figured, by joining the Ryuusengumi like this—"
   },
   {
    "id": "SC_S/301/42/11",
@@ -3183,8 +3183,8 @@
   {
    "id": "SC_S/301/42/60",
    "jp": "【風祭】{r}《{l}龍閃組{(}おまえら{)}》はいつも{r}メチャクチャでよ。{w}{c}",
-   "en": "【Kazamatsuri】{r}You Ryusengumi are always such a{r}mess.{w}{c}",
-   "tl": "You Ryusengumi are always such a mess."
+   "en": "【Kazamatsuri】{r}You Ryuusengumi are always such a{r}mess.{w}{c}",
+   "tl": "You Ryuusengumi are always such a mess."
   },
   {
    "id": "SC_S/301/42/61",
@@ -3273,19 +3273,19 @@
   {
    "id": "SC_S/301/42/75",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu41}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch04100}{xa30566}【蜉蝣】{r}タルイなぁ―――あんた。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu41}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch04100}{xa30566}【Kagero】{r}You're such a drag— you know that?{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi3}{mu41}{w10}{ef14x+000y+000w+000h+000s3ci3}{ch04100}{xa30566}【Kagerou】{r}You're such a drag— you know that?{w}{c}",
    "tl": "You're such a drag— you know that?"
   },
   {
    "id": "SC_S/301/42/76",
    "jp": "【蜉蝣】{r}今、ここに現れる―――、{w}{c}",
-   "en": "【Kagero】{r}Who else would show up here right{r}now—{w}{c}",
+   "en": "【Kagerou】{r}Who else would show up here right{r}now—{w}{c}",
    "tl": "Who else would show up here right now—"
   },
   {
    "id": "SC_S/301/42/77",
    "jp": "【蜉蝣】{r}そんなヤツがアタシ以外、{r}いるってのかい？{w}{c}",
-   "en": "【Kagero】{r}besides me, huh?{w}{c}",
+   "en": "【Kagerou】{r}besides me, huh?{w}{c}",
    "tl": "besides me, huh?"
   },
   {
@@ -3297,13 +3297,13 @@
   {
    "id": "SC_S/301/42/79",
    "jp": "【蜉蝣】{r}くくく、{r}察しの悪いヤツは―――、{w}{c}",
-   "en": "【Kagero】{r}Heh heh heh, someone that slow on{r}the uptake—{w}{c}",
+   "en": "【Kagerou】{r}Heh heh heh, someone that slow on{r}the uptake—{w}{c}",
    "tl": "Heh heh heh, someone that slow on the uptake—"
   },
   {
    "id": "SC_S/301/42/80",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04102}【蜉蝣】{r}死ぬよ―――ほほほッ！！{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04102}【Kagero】{r}is gonna die— Ho ho ho!!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04102}【Kagerou】{r}is gonna die— Ho ho ho!!{w}{c}",
    "tl": "is gonna die— Ho ho ho!!"
   },
   {
@@ -3321,31 +3321,31 @@
   {
    "id": "SC_S/301/42/83",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04100}【蜉蝣】{r}ほほほッ！！{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04100}【Kagero】{r}Ho ho ho!!{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04100}【Kagerou】{r}Ho ho ho!!{w}{c}",
    "tl": "Ho ho ho!!"
   },
   {
    "id": "SC_S/301/42/84",
    "jp": "【蜉蝣】{r}お前らがあたしを捜して{r}《沼地》へ出るのは計算済みさ。{w}{c}",
-   "en": "【Kagero】{r}I knew you'd all go out to the marsh{r}looking for me.{w}{c}",
+   "en": "【Kagerou】{r}I knew you'd all go out to the marsh{r}looking for me.{w}{c}",
    "tl": "I knew you'd all go out to the marsh looking for me."
   },
   {
    "id": "SC_S/301/42/85",
    "jp": "【蜉蝣】{r}そしてその女を{l}看{(}み{)}るために{r}少数の人を残すだろうってのもねえ。{w}{c}",
-   "en": "【Kagero】{r}And that you'd leave a few behind to{r}look after that woman, too.{w}{c}",
+   "en": "【Kagerou】{r}And that you'd leave a few behind to{r}look after that woman, too.{w}{c}",
    "tl": "And that you'd leave a few behind to look after that woman, too."
   },
   {
    "id": "SC_S/301/42/86",
    "jp": "【蜉蝣】{r}あとはそれをあたしが狩るだけ。{w}{c}",
-   "en": "【Kagero】{r}All that's left is for me to hunt{r}them down.{w}{c}",
+   "en": "【Kagerou】{r}All that's left is for me to hunt{r}them down.{w}{c}",
    "tl": "All that's left is for me to hunt them down."
   },
   {
    "id": "SC_S/301/42/87",
    "jp": "【蜉蝣】{r}一人一人ね―――最後には{r}誰もいなくなるって寸法さ。{w}{c}",
-   "en": "【Kagero】{r}One by one— until there's nobody{r}left. That's the plan.{w}{c}",
+   "en": "【Kagerou】{r}One by one— until there's nobody{r}left. That's the plan.{w}{c}",
    "tl": "One by one— until there's nobody left. That's the plan."
   },
   {
@@ -3375,20 +3375,20 @@
   {
    "id": "SC_S/301/42/92",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch04101}【蜉蝣】{r}―――誰だッ！？{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04101}【Kagero】{r}—Who's there?!{w}{c}",
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch04101}【Kagerou】{r}—Who's there?!{w}{c}",
    "tl": "—Who's there?!"
   },
   {
    "id": "SC_S/301/42/93",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef14x+000y+000w+000h+000s3ci3}{ch01710}【九角】{r}貴様の様な{l}下{(}ゲ{)}{l}衆{(}ス{)}が考える事ぐらい{r}見通せなくて、鬼道衆頭領は務まらぬ。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef14x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}I could hardly lead the Kido Clan if{r}I could not see through the schemes{w}{c}【Kozunu】{r}of lowlife like you.{w}{c}",
-   "tl": "I could hardly lead the Kido Clan if I could not see through the schemes of lowlife like you."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk1}{w10}{sbo0}{bk1}{ef14x+000y+000w+000h+000s3ci3}{ch01710}【Kozunu】{r}I could hardly lead the Kidoushuu if{r}I could not see through the schemes{w}{c}【Kozunu】{r}of lowlife like you.{w}{c}",
+   "tl": "I could hardly lead the Kidoushuu if I could not see through the schemes of lowlife like you."
   },
   {
    "id": "SC_S/301/42/94",
    "jp": "【風祭】{r}御屋形様ッ！！{w}{c}",
-   "en": "【Kazamatsuri】{r}Master!!{w}{c}",
-   "tl": "Master!!"
+   "en": "【Kazamatsuri】{r}My lord!!{w}{c}",
+   "tl": "My lord!!"
   },
   {
    "id": "SC_S/301/42/95",
@@ -3417,8 +3417,8 @@
   {
    "id": "SC_S/301/42/99",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}{l}《鬼道衆》と《龍閃組》{(}お　　れ　　た　　ち{)}が{r}相手になってやるッ、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}The Kido Clan and the Ryusengumi—{r}we'll take you on,{w}{c}",
-   "tl": "The Kido Clan and the Ryusengumi— we'll take you on,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}The Kidoushuu and the Ryuusengumi—{r}we'll take you on,{w}{c}",
+   "tl": "The Kidoushuu and the Ryuusengumi— we'll take you on,"
   },
   {
    "id": "SC_S/301/42/100",

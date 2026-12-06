@@ -6,8 +6,12 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 ## Rulings (asked of the user once; options and reasons in docs/decisions.md)
 - Honorifics: kept, hyphenated (-san, -dono, -sama, -kun, -chan, -sensei). Name order: Western (given name first).
   Titles stay English words (Lord, Master, Sensei only as a suffix).
-- Romanisation: no official English release or earlier fan patch exists, so Hepburn without macrons, from the
-  game's own readings (`DATY/SHOP/EQUIP2.MFP` roster, page furigana): おう -> o, うう -> u, ん before a vowel -> n'.
+- Romanisation (D33, replaces D2's Hepburn): the prequel patch's (tokyo-majin-gakuen-kenpuuchou-psx) anime style, long
+  vowels written out, from the game's own readings (`DATY/SHOP/EQUIP2.MFP` roster, page furigana): おう -> ou,
+  うう -> uu, おお -> oo (遠野 = Tohno), ん before a vowel -> n'. Kept: Tokyo, Kyoto, Osaka, Edo and English loanwords
+  (shogun, daimyo, ronin, ryo); staff credits keep their own spellings. Characters both games share are spelled as
+  the prequel spells them (Hiyuu, Houraiji, Munetaka Yagyuu, Kishuu Kozunu, Ryuu); its terms too (Kidoushuu,
+  Kouryuu, Genin, my lord). Map used for the switch: work/romaji/map.tsv (tools/rename.py).
 - Credits: English.
 - Register: Bakumatsu Edo (1860s). Plain modern English, no thee/thou; light period flavour through words (ronin,
   shogunate, magistrate, ryo, sake), never through fake archaism. Each character keeps a voice (docs/style-reference.md).
@@ -32,10 +36,10 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 ## Characters
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 緋勇 / 龍斗 | Hiyu / Tatsuto | | protagonist's default name; in text he is {pm}/{pn} | |
-| 蓬莱寺 / 京梧 | Horaiji / Kyogo | | Kyogo Horaiji, swordsman | Kyougo |
+| 緋勇 / 龍斗 | Hiyuu / Tatsuto | | protagonist's default name; in text he is {pm}/{pn} | |
+| 蓬莱寺 / 京梧 | Houraiji / Kyougo | | Kyougo Houraiji, swordsman | Kyogo |
 | 美里 / 藍 | Misato / Aoi | | Aoi Misato | |
-| 醍醐 / 雄慶 | Daigo / Yukei | | Yukei Daigo, warrior monk | Yuukei |
+| 醍醐 / 雄慶 | Daigo / Yuukei | | Yuukei Daigo, warrior monk | Yukei |
 | 桜井 / 小鈴 | Sakurai / Kosuzu | | Kosuzu Sakurai, archer | |
 | 涼浬 | Suzuri | | | |
 | 紅影 | Akakage | | | |
@@ -47,145 +51,145 @@ edits this file (`tools/batches.py merge` appends batch `spk:` rows to the Speak
 | 織部 / 葛乃 | Oribe / Katsuno | | Katsuno Oribe | Kuzuno |
 | 支奴 / 洒門 | Shido / Shamon | | Shamon Shido | |
 | 桧神 / 美冬 | Hinokami / Mifuyu | | Mifuyu Hinokami | |
-| 劉 | Ryu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!"), but his Cantonese ruby phrases romanized as Cantonese: M goi (thanks), Joigin (bye), M hou yi si (sorry), San nin hou (happy new year), Ding nei go fai | |
+| 劉 | Ryuu | | Chinese youth; the game reads it りゅう (D2); 客家封龍 -> the Hakka Fenglong clan; Chinese lines in pinyin ("Ni hao!"), but his Cantonese ruby phrases romanized as Cantonese: M goi (thanks), Joigin (bye), M hou yi si (sorry), San nin hou (happy new year), Ding nei go fai | |
 | 是怨 | Zenon | | Shido's name as Munetaka's servant (SC_S/132); 霊珠 -> spirit orb | |
-| 童В | Tanki | | Ryu's monkey (garbled glyph, ruby タンキー) | |
-| 仙道 | xiandao | | Ryu's art; 仙道士 -> xiandao adept; 神仙道 -> the immortals' way; 仙境 -> land of immortals | |
+| 童В | Tanki | | Ryuu's monkey (garbled glyph, ruby タンキー) | |
+| 仙道 | xiandao | | Ryuu's art; 仙道士 -> xiandao adept; 神仙道 -> the immortals' way; 仙境 -> land of immortals | |
 | 九角 / 天戒 | Kozunu / Tenkai | | Tenkai Kozunu (reading こづぬ) | Kuzumi |
-| 桔梗 | Kikyo | | | |
-| 九桐 / 尚雲 | Kudo / Shoun | | Shoun Kudo | |
+| 桔梗 | Kikyou | | | |
+| 九桐 / 尚雲 | Kudou / Shouun | | Shouun Kudou | |
 | 風祭 / 澳継 | Kazamatsuri / Okitsugu | | Okitsugu Kazamatsuri | |
 | 御神槌 | Mikazuchi | | | |
 | 弥勒 / 万斎 | Miroku / Bansai | | Bansai Miroku | |
 | 奈涸 | Nagare | | | |
-| 壬生 / 霜葉 | Mibu / Soha | | Soha Mibu | |
+| 壬生 / 霜葉 | Mibu / Souha | | Souha Mibu | |
 | 們天丸 | Montenmaru | | | |
-| 雹 | Hyo | | | |
+| 雹 | Hyou | | | |
 | 泰山 | Taizan | | | |
 | 火邑 | Homura | | | |
 | クリス | Chris | | | |
 | 比良坂 | Hirasaka | | | |
-| 嵐王 | Ran'o | | | Rano |
-| 時諏佐 / 百合 | Tokisuza / Yuri | | Yuri Tokisuza, Ryusenji's mistress, founds the Ryusengumi (SC_S/23) | |
-| 遠野 / 杏花 | Tono / Kyoka | | Kyoka Tono, broadsheet writer (Tales of Wonder) | |
+| 嵐王 | Ran'ou | | | Rano |
+| 時諏佐 / 百合 | Tokisuza / Yuri | | Yuri Tokisuza, Ryuusenji's mistress, founds the Ryuusengumi (SC_S/23) | |
+| 遠野 / 杏花 | Tohno / Kyouka | | Kyouka Tohno, broadsheet writer (Tales of Wonder) | |
 | 御厨 | Mikuriya | | | |
-| 円空 | Enku | | | |
-| 風々斎 | Fufusai | | Fufusai Sokoyama (損山 そこやま), shogunate escort on the Osaka ship (SC_S/61); laid-back Edo uncle, "Now, don't be like that", "my tongue slipped"; quotes Katsu on America | |
-| 龍馬 / 坂本 | Ryoma / Sakamoto | | Fufusai's acquaintance (SC_S/61) | |
+| 円空 | Enkuu | | | |
+| 風々斎 | Fuufuusai | | Fuufuusai Sokoyama (損山 そこやま), shogunate escort on the Osaka ship (SC_S/61); laid-back Edo uncle, "Now, don't be like that", "my tongue slipped"; quotes Katsu on America | |
+| 龍馬 / 坂本 | Ryouma / Sakamoto | | Fuufuusai's acquaintance (SC_S/61) | |
 | 武流 | Takeru | | | |
 | 花音 | Kanon | | | |
 | 犬神 | Inugami | | the "Unshaven Man" of the Kusuya scene (SC_S/21), lives in the row house | |
-| 十郎太 | Jurota | | | |
+| 十郎太 | Juurouta | | | |
 | お凛 | Orin | | | |
-| 柳生 / 宗祟 / 宗崇 | Yagyu / Munetaka | | Munetaka Yagyu (the game spells 宗祟 and 宗崇) | |
-| 十兵衛 | Jubei | | Jubei Yagyu | |
-| 百鬼 | Nakiri | | Yodo Nakiri (妖堂), shogunate's hired torturer "Sensei" (SC_S/162); manic stretched speech, "the great me" (俺サマ), "Ihhihihi!" | |
+| 柳生 / 宗祟 / 宗崇 | Yagyuu / Munetaka | | Munetaka Yagyuu (the game spells 宗祟 and 宗崇) | |
+| 十兵衛 | Juubei | | Juubei Yagyuu | |
+| 百鬼 | Nakiri | | Youdou Nakiri (妖堂), shogunate's hired torturer "Sensei" (SC_S/162); manic stretched speech, "the great me" (俺サマ), "Ihhihihi!" | |
 | 松平 / 容保 | Matsudaira / Katamori | | Katamori Matsudaira | |
 | 崑崙 | Konron | | | |
 | 与助 | Yosuke | | | |
 | 美弥 | Miya | | | |
-| お葉 | Oyo | | | |
+| お葉 | Oyou | | | |
 | ピセル | Pisel | | | |
 | ヴラド | Vlad | | | |
 | 真由 | Mayu | | | |
-| 蜉蝣 | Kagero | | | |
-| 金剛 | Kongo | | | |
+| 蜉蝣 | Kagerou | | | |
+| 金剛 | Kongou | | | |
 | お政 | Omasa | | | |
 | 安倍 / 晴明 | Abe / Seimei | | Abe no Seimei | |
 | サマエル | Samael | | | |
 | ケムエル | Kemuel | | | |
 | 榊 | Sakaki | | | |
-| 黒蝿翁 / 黒蠅翁 | Kokujo-o | | | |
-| 又一郎 | Mataichiro | | | |
+| 黒蝿翁 / 黒蠅翁 | Kokujou-ou | | | |
+| 又一郎 | Mataichirou | | | |
 | 徳川 / 家茂 | Tokugawa / Iemochi | | Iemochi Tokugawa, 14th shogun | |
-| 沖田 / 総司 | Okita / Soji | | Soji Okita | |
-| 神夷 / 京士浪 | Kamui / Kyoshiro | | Kyoshiro Kamui | |
-| 麟太郎 | Rintaro | | Rintaro Katsu (surname 勝 = also "win": not a check term) | |
+| 沖田 / 総司 | Okita / Souji | | Souji Okita | |
+| 神夷 / 京士浪 | Kamui / Kyoushirou | | Kyoushirou Kamui | |
+| 麟太郎 | Rintarou | | Rintarou Katsu (surname 勝 = also "win": not a check term) | |
 | ジェフ | Jeff | | | |
-| 惣洲 | Soshu | | Soshu Mikuriya, Arson and Theft Patrol (火附盗賊改) | |
-| 良仁 | Ryojin | | Ryojin-sensei, Dutch-studies doctor Misato works for | |
-| 小五郎 | Kogoro | | Kogoro Katsura (桂), Renpeikan head student | |
+| 惣洲 | Soushuu | | Soushuu Mikuriya, Arson and Theft Patrol (火附盗賊改) | |
+| 良仁 | Ryoujin | | Ryoujin-sensei, Dutch-studies doctor Misato works for | |
+| 小五郎 | Kogorou | | Kogorou Katsura (桂), Renpeikan head student | |
 | お花 | Ohana | | teahouse girl (SC_S/11) | |
 | 千手の支奴 | Thousand-Hands Shido | | Shido's nickname | |
 | 茂保衛門 | Mohoemon | | Mohoemon Sakaki, inspector (与力) of the Arson and Theft Patrol; effeminate, "Ohhh ho ho ho!" | |
-| 京さん | Kyo-san | | what Oyo calls Kyogo | |
-| 但馬守 | Lord Tajima | | Munenori Yagyu's title; 但馬守殿 -> Lord Tajima (SC_S/302) | |
-| 三厳 | Mitsuyoshi | | Jubei Yagyu's given name; 三厳様 -> Mitsuyoshi-sama | |
+| 京さん | Kyo-san | | what Oyou calls Kyougo | |
+| 但馬守 | Lord Tajima | | Munenori Yagyuu's title; 但馬守殿 -> Lord Tajima (SC_S/302) | |
+| 三厳 | Mitsuyoshi | | Juubei Yagyuu's given name; 三厳様 -> Mitsuyoshi-sama | |
 
 ## Places
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
 | 江戸 | Edo | | | |
-| 龍泉寺 | Ryusenji Temple | | | |
-| 内藤新宿 | Naito-Shinjuku | | | |
+| 龍泉寺 | Ryuusenji Temple | | | |
+| 内藤新宿 | Naitou-Shinjuku | | | |
 | 鬼哭村 | Kikoku Village | | | |
 | 那智滝 | Nachi Falls | | Kikoku sacred site, named after Kumano's falls; caption "Nachi Falls" | |
-| 双羅山 | Mount Futara | | Kikoku sacred site (Nikko's 二荒山 / 男体山 -> Mount Futara / Mount Nantai) | |
+| 双羅山 | Mount Futara | | Kikoku sacred site (Nikkou's 二荒山 / 男体山 -> Mount Futara / Mount Nantai) | |
 | 夜氏之杜 | Yoshi Grove | | Kikoku sacred site (after 吉野森 -> Yoshino Forest, 吉野山 -> Mount Yoshino) | |
 | 鬼岩窟 | Oni Cave | | Kikoku sacred site, said to lead to the Land of the Dead (黄泉) | |
 | 仙台堀 | Sendai Canal | | Kanda cut dug on the Date lord's orders; caption "Sendai Canal—9 p.m." (SC_S/161) | |
-| 神田明神 | Kanda Myojin | | god 平将門 -> Taira no Masakado; 神田祭り -> the Kanda Festival; 黒衣の宰相 -> the Black-Robed Chancellor | |
-| 伝通院 | Denzuin | | Tokugawa family temple (菩提寺); 千姫 -> Princess Sen | |
-| 礼拝堂 | chapel | | Mikazuchi's chapel in Kikoku; 大浦の天主堂 -> the Cathedral in Oura | |
+| 神田明神 | Kanda Myoujin | | god 平将門 -> Taira no Masakado; 神田祭り -> the Kanda Festival; 黒衣の宰相 -> the Black-Robed Chancellor | |
+| 伝通院 | Denzuuin | | Tokugawa family temple (菩提寺); 千姫 -> Princess Sen | |
+| 礼拝堂 | chapel | | Mikazuchi's chapel in Kikoku; 大浦の天主堂 -> the Cathedral in Ooura | |
 | 新撰組 | Shinsengumi | | 壬生の狼 -> "Wolves of Mibu"; 局中法度 -> the Articles of the Corps; 一番隊 -> First Unit; 局抜け -> desert(ing) the corps; 屯所 -> headquarters | |
-| 芹沢 / 鴨 | Serizawa / Kamo | | Kamo Serizawa, former Shinsengumi leader, ghost on the Sanjo riverbed (SC_S/62); 芹沢はん -> Serizawa-han | |
-| 近藤 / 勇 | Kondo / Isami | | Isami Kondo, Shinsengumi leader | |
+| 芹沢 / 鴨 | Serizawa / Kamo | | Kamo Serizawa, former Shinsengumi leader, ghost on the Sanjou riverbed (SC_S/62); 芹沢はん -> Serizawa-han | |
+| 近藤 / 勇 | Kondou / Isami | | Isami Kondou, Shinsengumi leader | |
 | 会津 | Aizu | | Matsudaira's domain; 京都守護職 -> Protector of Kyoto | |
-| 天然理心流 | Tennen Rishin-ryu | | Okita's sword style | |
-| 太郎坊 | Taro-bo | | tengu of Mount Atago (愛宕山) | |
+| 天然理心流 | Tennen Rishin-ryuu | | Okita's sword style | |
+| 太郎坊 | Tarou-bou | | tengu of Mount Atago (愛宕山) | |
 | 幕府 | shogunate | | | |
-| 久寿屋 | Kusuya | | soba shop, Naito-Shinjuku | |
-| 練兵館 | Renpeikan | | dojo, Sanbancho | |
-| 臥龍館 | Garyukan | | dojo, Yotsuya-mitsuke (Hinokami) | |
-| 甲州街道 | Koshu Road | | | |
+| 久寿屋 | Kusuya | | soba shop, Naitou-Shinjuku | |
+| 練兵館 | Renpeikan | | dojo, Sanbanchou | |
+| 臥龍館 | Garyuukan | | dojo, Yotsuya-mitsuke (Hinokami) | |
+| 甲州街道 | Koushuu Road | | | |
 | 小石川療養所 | Koishikawa Clinic | | caption "Koishikawa Clinic—Night"; 老先生 there = "the old doctor"; 代理の先生 = stand-in doctor | |
-| 大蛇屋敷 | Serpent Mansion | | ruined bannerman's house by Sokeiji (宋慶寺), SC_S/162; Mikazuchi raises its snake's curse as a plague | |
-| 宗慶寺 | Sokeiji Temple | | with the Gokurakusui (極楽水) spring | |
+| 大蛇屋敷 | Serpent Mansion | | ruined bannerman's house by Soukeiji (宋慶寺), SC_S/162; Mikazuchi raises its snake's curse as a plague | |
+| 宗慶寺 | Soukeiji Temple | | with the Gokurakusui (極楽水) spring | |
 | 瓦版 | broadsheet | | | |
 | 織部神社 | Oribe Shrine | | Katsuno's shrine, toward Umeda Village (梅田村); 爺様 there = "Grandpa" | |
 | 郷蔵 | storehouse | | "the village storehouse" in dialogue (rice-tax store); caption "Storehouse—6 p.m." (24 limit) | |
 | 青雲寺 | Seiunji Temple | | 《ひぐらしの里》 -> "the Village Where Day Slips Away"; 長屋通り caption -> "Row House Lane" | |
-| 長命寺 | Chomeiji Temple | | sakura mochi; 長命水 -> the Chomei Water ("long-life water"); 寺島村 -> Terajima Village; 竹町河原 -> Takecho Riverbank; 本所石原町 -> Honjo Ishiwara-cho | |
+| 長命寺 | Choumeiji Temple | | sakura mochi; 長命水 -> the Choumei Water ("long-life water"); 寺島村 -> Terajima Village; 竹町河原 -> Takechou Riverbank; 本所石原町 -> Honjo Ishiwara-chou | |
 | 秋月 | Akizuki | | star-reading family (星詠み -> star-reading); 御門 -> Mikado (family) | |
-| 九角 / 鬼修 | Kozunu / Kishu | | Kishu Kozunu; 静姫 -> Princess Shizu, 家慶公 -> Lord Ieyoshi, 等々力 -> Todoroki, 鬼道 -> Kido (the demonic art) | |
+| 九角 / 鬼修 | Kozunu / Kishuu | | Kishuu Kozunu; 静姫 -> Princess Shizu, 家慶公 -> Lord Ieyoshi, 等々力 -> Todoroki, 鬼道 -> Kidou (the demonic art) | |
 | 岡っ引 | okappiki | | Yosuke's job | |
-| 長屋 | row house | | where Kyoka and Shido live | tenement |
-| 萩原屋 | Hagiwaraya | | Oyo's house in the Yoshiwara; caption "Hagiwaraya—9 p.m."; 大門 -> Great Gate; 遊女 -> courtesan | |
+| 長屋 | row house | | where Kyouka and Shido live | tenement |
+| 萩原屋 | Hagiwaraya | | Oyou's house in the Yoshiwara; caption "Hagiwaraya—9 p.m."; 大門 -> Great Gate; 遊女 -> courtesan | |
 | 小日向 | Kohinata | | in Koishikawa; caption "Kohinata—Inoue Mansion" | |
 | 切支丹屋敷 | Christian Mansion | | Inoue Masashige's prison for Christians (SC_S/32) | |
 | 奉行所 | magistrate's office | | 番所 -> guardhouse, 同心 -> constable | |
-| 浅草寺 | Sensoji | | "Sensoji Temple" where it stands alone | |
-| 奥山 | Okuyama | | stall district behind Sensoji; caption "Sensoji Temple—Okuyama" | |
-| 八丁堀 | Hatchobori | | constables' quarter, also slang for a constable | |
+| 浅草寺 | Sensouji | | "Sensouji Temple" where it stands alone | |
+| 奥山 | Okuyama | | stall district behind Sensouji; caption "Sensouji Temple—Okuyama" | |
+| 八丁堀 | Hatchoubori | | constables' quarter, also slang for a constable | |
 | 高田村 | Takada Village | | | |
 | 神田川 | Kanda River | | | |
 | 四谷見附 | Yotsuya-mitsuke | | | |
-| 浄閑寺 | Jokanji Temple | | courtesans' burial temple; caption "Jokanji Temple—6 a.m." (SC_S/43) | |
-| 投込寺 | Dumping Temple | | Jokanji's other name, in quotes | |
+| 浄閑寺 | Joukanji Temple | | courtesans' burial temple; caption "Joukanji Temple—6 a.m." (SC_S/43) | |
+| 投込寺 | Dumping Temple | | Joukanji's other name, in quotes | |
 | 飛鳥山 | Asukayama | | cherry-blossom hill; caption "Asukayama—Noon" | |
-| 王子 | Oji | | north of Edo; 王子稲荷 -> Oji Inari Shrine | |
-| 板橋宿 | Itabashi | | post town on the 中山道 Nakasendo Road: "Itabashi Station" alone, "Itabashi" in a list of post towns | |
+| 王子 | Ouji | | north of Edo; 王子稲荷 -> Ouji Inari Shrine | |
+| 板橋宿 | Itabashi | | post town on the 中山道 Nakasendou Road: "Itabashi Station" alone, "Itabashi" in a list of post towns | |
 | 小塚原刑場 | Kozukappara execution ground / Kozukappara Grounds | | "Kozukappara Grounds" only in the 24-letter caption (SC_S/52/139/9) | |
 | 如月骨董品店 | Kisaragi Antiques | | the antique shop in Oji (SC_S/51); 如月 -> Kisaragi | |
 | 深川 | Fukagawa | | 深川御船蔵 -> Fukagawa Docks (caption) / the shogunate's boathouses (dialogue) | |
-| 江戸城 | Edo Castle | | built by Dokan Ota (太田道灌); 鬼門 / 裏鬼門 -> demon gate / back demon gate; 不忍池 Shinobazu Pond, 弁天島 Benten Island, 大川 Okawa River | |
+| 江戸城 | Edo Castle | | built by Doukan Oota (太田道灌); 鬼門 / 裏鬼門 -> demon gate / back demon gate; 不忍池 Shinobazu Pond, 弁天島 Benten Island, 大川 Ookawa River | |
 | 京都 | Kyoto | | 京 alone -> Kyoto too (not a check term: 京さん, 京梧) | |
 | 木屋町通り | Kiyamachi Street | | | |
 | 池田屋 | Ikedaya Inn | | 旅籠池田屋 | |
 | 祇園 | Gion | | 祇樹給孤独園 -> Gijukikkodoku-on; 島原 -> the Shimabara quarter | |
-| 三条河原 | Sanjo riverbed | | 三条大橋 -> Sanjo Bridge | |
+| 三条河原 | Sanjou riverbed | | 三条大橋 -> Sanjou Bridge | |
 | 鞍馬寺 | Kurama Temple | | 毘沙門天 -> Bishamonten-sama | |
-| 東大寺 | Todaiji Temple | | 今昔物語 -> the Tales of Times Now Past | |
+| 東大寺 | Toudaiji Temple | | 今昔物語 -> the Tales of Times Now Past | |
 | 堺 | Sakai | | port in Osaka (大坂 -> Osaka) | |
 | 日本橋 | Nihonbashi | | | |
-| 薩摩 / 長州 | Satsuma / Choshu | | 長州征伐 -> the Choshu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
+| 薩摩 / 長州 | Satsuma / Choushuu | | 長州征伐 -> the Choushuu campaign; 佐幕 -> pro-shogunate, 倒幕 -> "Down with the shogunate" | |
 | 米国 / アメリカ | America / US | | "US" in 米国東インド艦隊 -> US East India Squadron | |
-| 両国 | Ryogoku | | by the Okawa (大川); 両国花火 -> the Ryogoku fireworks; caption "Along the Okawa—6 p.m." (SC_S/71) | |
-| 蛤御門 | Hamaguri Gate | | Homura's Choshu past (SC_S/232); 御所 -> the palace, 朝敵 -> Enemies of the Court; 桂 / 久坂 -> Katsura / Kusaka | |
+| 両国 | Ryougoku | | by the Ookawa (大川); 両国花火 -> the Ryougoku fireworks; caption "Along the Ookawa—6 p.m." (SC_S/71) | |
+| 蛤御門 | Hamaguri Gate | | Homura's Choushuu past (SC_S/232); 御所 -> the palace, 朝敵 -> Enemies of the Court; 桂 / 久坂 -> Katsura / Kusaka | |
 | 桑名 | Kuwana | | | |
-| 鈴ヶ森 | Suzugamori | | execution ground on the Tokaido (caption "Suzugamori—7 p.m."); 首洗いの井戸 -> Head-Washing Well | |
+| 鈴ヶ森 | Suzugamori | | execution ground on the Toukaidou (caption "Suzugamori—7 p.m."); 首洗いの井戸 -> Head-Washing Well | |
 | 品川宿 | Shinagawa | | "Shinagawa Station" in dialogue (SC_S/232); caption "Shinagawa Outskirts" | |
-| 本所 | Honjo | | 本所七不思議 -> the Seven Wonders of Honjo (SC_S/71/308: Leave-It-Behind Canal, One-Sided Reeds, Tanuki Music, the foot that asks to be washed, Following Clappers 送り拍子木, Unquenchable Lantern, Following Lantern); 本所三笠町 -> Honjo Mikasa-cho | |
+| 本所 | Honjo | | 本所七不思議 -> the Seven Wonders of Honjo (SC_S/71/308: Leave-It-Behind Canal, One-Sided Reeds, Tanuki Music, the foot that asks to be washed, Following Clappers 送り拍子木, Unquenchable Lantern, Following Lantern); 本所三笠町 -> Honjo Mikasa-chou | |
 
 ## Stat / status terms (UI labels; a list, not a table, so `check` does not bind them: data descriptions split
 a term across rows)
@@ -200,11 +204,11 @@ a term across rows)
   蛍 Firefly, 紅絢 Crimson, 燧火 Signal Fire, 螺旋 Spiral, 因果 Cause and Effect, 外法 Forbidden Arts, 異端 Heresy,
   情歌 Love Song, 血契 Blood Pact, 群狼 Wolf Pack, 菩薩眼 Bodhisattva Eye, 傀儡 Puppet, 残照 Afterglow, 魔教 Demon Cult,
   慟哭 Lament, 虚空 The Void, 無双 Peerless, 剣客 Swordsman, 呪禁 Curse Seal, 蟲姫 Insect Princess, 前夜 The Eve,
-  黄龍 Golden Dragon, 真神 Magami, 幻燈 Magic Lantern, 遠雷 Distant Thunder; 第N話 Episode N, 前編/後編 Part 1/2,
+  黄龍 Kouryuu, 真神 Magami, 幻燈 Magic Lantern, 遠雷 Distant Thunder; 第N話 Episode N, 前編/後編 Part 1/2,
   外伝壱話 Side Story 1, 最終話 Final Episode.
 - Discs: 陰之章 Yin Chapter, 邪之章 Evil Chapter. Save cards: 無題 Untitled, 不可 Unusable.
 - Turn banners: 味方行動 Ally Turn, 敵行動 Enemy Turn, 勝負 Fight!. Battle cards: 勝利条件 Victory Condition; places as
-  `gfx/cards.tsv` (e.g. 小塚原刑場 Kozukappara Grounds, 鈴ヶ森刑場 Suzugamori Grounds, 龍泉寺地下 Ryusenji Temple Basement).
+  `gfx/cards.tsv` (e.g. 小塚原刑場 Kozukappara Grounds, 鈴ヶ森刑場 Suzugamori Grounds, 龍泉寺地下 Ryuusenji Temple Basement).
 - Hub buttons (the menus draw single-word cells: insert.CELL_X): 予定入力 Set Schedule, 寄り道 Detour (the 寄り道 screen's plaque is EXE text, 6 bytes max), 記録 Save,
   読込 Load, 設定 Settings, 次の話へ Next Episode, 編成 Formation, 戦闘開始 Start Battle; unused rows 戦場確認 Check
   Battlefield, あらすじ Story So Far, 分岐選択 Choose Branch, 辞書 Book;
@@ -220,43 +224,43 @@ clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy, 
 
 | JP | EN | max | notes | Avoid |
 |---|---|---|---|---|
-| 鬼道衆 | Kido Clan | | | |
-| 龍閃組 | Ryusengumi | | the hero's group (cf. Shinsengumi) | |
-| 公儀隠密 | shogunate secret agent | | what Tokisuza calls the Ryusengumi | |
-| 綺傳讀賣 | Tales of Wonder | | Kyoka's broadsheet | |
+| 鬼道衆 | Kidoushuu | | | |
+| 龍閃組 | Ryuusengumi | | the hero's group (cf. Shinsengumi) | |
+| 公儀隠密 | shogunate secret agent | | what Tokisuza calls the Ryuusengumi | |
+| 綺傳讀賣 | Tales of Wonder | | Kyouka's broadsheet | |
 | 式神羅写 | Shikigami Rasha | | Shido's image-projecting paper (and the menu); phase 7 menus must match; 14-letter item-name fields (ITEM_U, SIKI, OMIT_SK, HEN_DAT) use the D23 short form "Shiki Rasha" | |
-| 陰陽道 | Onmyodo | | 陰陽師 -> onmyoji, 五行説 -> Five Phases | |
+| 陰陽道 | Onmyoudou | | 陰陽師 -> onmyouji, 五行説 -> Five Phases | |
 | 呪禁 | Jugon | | Nakiri's art (SC_S/163); 呪禁道 -> the Jugon arts | |
 | 太極 | Supreme Ultimate | | 陰陽相交わり太極となる -> "Yin and yang unite to become the Supreme Ultimate" (golden-haired girl, SC_S/81) | |
-| ガンリュウ | Ganryu | | Hyo's giant puppet (SC_S/82) | |
+| ガンリュウ | Ganryuu | | Hyou's giant puppet (SC_S/82) | |
 | 屋形船 | pleasure boat | | the shogun's boat at the River Opening; caption "Pleasure Boat—7 p.m." | |
-| 見世物小屋 | freak show / sideshow | | Okuyama / Ryogoku tents; the "mermaid" (golden-haired girl) | |
+| 見世物小屋 | freak show / sideshow | | Okuyama / Ryougoku tents; the "mermaid" (golden-haired girl) | |
 | 花園稲荷 | Hanazono Inari | | Shinjuku's guardian shrine; caption "Hanazono Inari—Noon" | |
 | 吉原細見 | Yoshiwara Guide | | 吉原 = Yoshiwara | |
-| 祈祷衆 | Weirdo Clan | | Kyogo's mangling of 鬼道衆 (SC_S/31) | |
+| 祈祷衆 | Weirdo Clan | | Kyougo's mangling of 鬼道衆 (SC_S/31) | |
 | 外法 | Gehou | | the forbidden arts; title 外法帖 = Gehouchou | |
 | 式神 | shikigami | | | |
 | 方陣 | formation | | | |
-| 宿星 | destiny star | | | |
+| 宿星 | Destiny Star | | | |
 | 菩薩眼 | Bodhisattva Eye | | | |
-| 鬼道書 | Kido Book | | plural "Kido Books"; Himiko's two books, 陰 Yin / 陽 Yang (SC_S/151); 反魂 -> resurrection, 厭魅 -> cursing, 練丹 -> alchemy | |
-| 参番隊 | Third Unit | | Kido Clan unit sent along the Koshu Road | |
-| 黄龍 | Golden Dragon | | | |
+| 鬼道書 | Kidou Book | | plural "Kidou Books"; Himiko's two books, 陰 Yin / 陽 Yang (SC_S/151); 反魂 -> resurrection, 厭魅 -> cursing, 練丹 -> alchemy | |
+| 参番隊 | Third Unit | | Kidoushuu unit sent along the Koushuu Road | |
+| 黄龍 | Kouryuu | | | |
 | 両 | ryo | | currency | |
-| お杏 | Okyo | | Kyoka's nickname (Misato: お杏さん -> Okyo-san) | |
+| お杏 | Okyou | | Kyouka's nickname (Misato: お杏さん -> Okyou-san) | |
 | 切支丹 | Christian | | Misato's hidden faith (SC_S/22) | Kirishitan |
 | 妖氣 | evil aura | | | |
 | 心毒 | heart-poison | | "the dark ki that builds up in a heart"; 氣 alone -> ki (not a check term) | |
-| 御屋形様 | Master | | capital M ("the Master", "our Master"); leader of the Kido Clan (Mikazuchi, SC_S/32) | |
+| 御屋形様 | my lord / lord / lorrrd | | D33, as the prequel: "my lord" / "our lord" (clan and retainers), vocative "My lord"; an outsider: "this 'lord' of yours"; leader of the Kidoushuu (Mikazuchi, SC_S/32) | |
 | 夜魔族 | Midian | | ruby ミディアン; Vlad's vampire race (SC_S/102) | |
 | 鬼兵隊 | Oni Corps | | the shogunate's trial unit (Mifuyu's?), SC_S/104 | |
 | 泉岳寺 | Sengakuji | | caption "Sengakuji—Afternoon" (24 limit) | |
 | 天の岩戸 | Heavenly Rock Cave | | SC_S/104 Grave Voice | |
-| 金王八幡 | Konno Hachiman | | 金王八幡神社 -> Konno Hachiman Shrine, Kongo's shrine in Hanezawa Village (羽根沢村) on the Shibukawa (渋川), SC_S/111 | |
-| 龍穴 | dragon point | | where dragon veins gather (Kongo, SC_S/111) | |
+| 金王八幡 | Konnou Hachiman | | 金王八幡神社 -> Konnou Hachiman Shrine, Kongou's shrine in Hanezawa Village (羽根沢村) on the Shibukawa (渋川), SC_S/111 | |
+| 龍穴 | dragon point | | where dragon veins gather (Kongou, SC_S/111) | |
 | 市子 | medium | | 市子のお七 -> Oshichi the medium; 口寄せ -> call up (the dead); 梓弓 -> azusa bow | |
 | 家光 | Iemitsu | | Lord Iemitsu, 3rd shogun; mother 春日局 -> Lady Kasuga | |
-| 卑弥呼 | Himiko | | of Yamatai (邪馬台国); her 鬼道 -> the Kido; 外法箱 -> gehou box; 『皇都午睡』 -> "Koto Gosui" (SC_S/111) | |
+| 卑弥呼 | Himiko | | of Yamatai (邪馬台国); her 鬼道 -> the Kidou; 外法箱 -> gehou box; 『皇都午睡』 -> "Kouto Gosui" (SC_S/111) | |
 | 切支丹宗門奉行 | Commissioner of Christian Affairs | | Inoue Chikugo-no-kami Masashige (井上筑後守正重, historical; title kept in Japanese order); his descendant Shigehisa Inoue = Armory Magistrate (留守居具足奉行) | |
 | 火盗改 | Arson and Theft Patrol | | Mikuriya's office (火附盗賊改) | |
 | 旗本 | bannerman | | 旗本屋敷 caption -> "Bannerman Mansion" | hatamoto |
@@ -264,22 +268,22 @@ clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy, 
 | 付喪神 | tsukumogami | | object spirits; 物の怪 -> mononoke, "thing-spirit"; 付喪 = 九十九 "ninety-nine" | |
 | 龍樹菩薩眼 | Nagarjuna Bodhisattva Eye | | full name of the Bodhisattva Eye | |
 | 忘八 | brothel master | | 忘八屋 too | |
-| 仲の町 | Nakanocho | | Yoshiwara main street; caption "Nakanocho—6 p.m." | |
+| 仲の町 | Nakanochou | | Yoshiwara main street; caption "Nakanochou—6 p.m." | |
 | 女衒 | procurer | | buys poor girls and sells them to the quarters (SC_S/41) | zegen |
 | 風水 | feng shui | | Tokisuza's lecture (SC_S/51); 龍脈 -> dragon veins, 氣脈 -> ki channels | |
 | 四神 | Four Gods | | 青龍 Azure Dragon (E), 朱雀 Vermilion Bird (S), 白虎 White Tiger (W), 玄武 Black Tortoise (N) | |
 | 四神相応 | Four Gods Accord | | in quotes: the "Four Gods Accord" | |
 | 天海 | Tenkai | | historical monk, 天海僧正 -> High Priest Tenkai (not Tenkai Kozunu 天戒) | |
 | 飛水流 | Hisui School | | Suzuri's ninja line, guarded by the Black Tortoise; 苦無 -> kunai | |
-| 木魂 | kodama | | tree spirit (Yukei's tale) | |
+| 木魂 | kodama | | tree spirit (Yuukei's tale) | |
 | 大宇宙党 | Great Cosmos Squad | | the noble-thief trio in red / black / pink ninja garb (read おおぞらとう; SC_S/71); "the Great Cosmos Squad"; 義賊 -> noble thieves | |
 | 送り提灯 | Following Lantern | | capitalised, the Honjo wonder (SC_S/71); Shido: ball lightning (雷球) | |
-| 川開き | River Opening | | the Okawa festival with fireworks; the shogun is to watch (SC_S/71) | |
-| 弁天堂 | Bentendo | | Takeru's fireworks house in Ryogoku (Miya's father = "the master"); 《弁天》 -> "Benten" | |
+| 川開き | River Opening | | the Ookawa festival with fireworks; the shogun is to watch (SC_S/71) | |
+| 弁天堂 | Bentendou | | Takeru's fireworks house in Ryougoku (Miya's father = "the master"); 《弁天》 -> "Benten" | |
 | 玉屋 | Tamaya | | Edo fireworks house ("the Tamaya"; cry "Tamaya!"); 玉屋市兵衛 -> Ichibei Tamaya | |
 | 鍵屋 | Kagiya | | Edo fireworks house ("the Kagiya"; cry "Kagiya!") | |
 | 玉手箱 | treasure box | | Shido's "treasure box for when you're in trouble" (holds Takeru's costume) | |
-| 鼠小僧 | Nezumi Kozo | | 鼠小僧次郎吉 -> Nezumi Kozo Jirokichi, the famous thief | |
+| 鼠小僧 | Nezumi Kozou | | 鼠小僧次郎吉 -> Nezumi Kozou Jirokichi, the famous thief | |
 | 依代 | vessel | | Tenkai's spirit is to be brought down into a "vessel" that is a "person"; 器 -> "receptacle" (not a check term: 器 is in 武器 etc.) | |
 | 勾玉 | Magatama | | "the Magatama"; 陽之勾玉 / 陰之勾玉 -> Yang / Yin Magatama (SC_S/302) | |
 | 呪禁師 | Jugon master | | 呪禁道 -> the Way of Jugon; 禁呪 -> forbidden curse; 《禁》 -> "Forbid!" (SC_S/291) | |
@@ -290,30 +294,30 @@ clockwork puppet, おいてけ堀 Leave-It-Behind Canal, 地相占術 geomancy, 
 Speaker plates (the window's first line). One English plate per JP tag; `spk:` batch rows add to this table.
 | JP | EN |
 |---|---|
-| 京梧 | Kyogo |
-| 桔梗 | Kikyo |
+| 京梧 | Kyougo |
+| 桔梗 | Kikyou |
 | 九角 | Kozunu |
-| 雄慶 | Yukei |
+| 雄慶 | Yuukei |
 | 美里 | Misato |
 | 風祭 | Kazamatsuri |
-| 九桐 | Kudo |
+| 九桐 | Kudou |
 | 小鈴 | Kosuzu |
 | 御神槌 | Mikazuchi |
 | 涼浬 | Suzuri |
 | 時諏佐 | Tokisuza |
-| 杏花 | Kyoka |
+| 杏花 | Kyouka |
 | 火邑 | Homura |
 | ほのか | Honoka |
-| 雹 | Hyo |
+| 雹 | Hyou |
 | 葛乃 | Katsuno |
 | 真那 | Mana |
 | 美冬 | Mifuyu |
 | 支奴 | Shido |
 | 御厨 | Mikuriya |
-| 嵐王 | Ran'o |
-| 円空 | Enku |
+| 嵐王 | Ran'ou |
+| 円空 | Enkuu |
 | 梅月 | Baigetsu |
-| 風々斎 | Fufusai |
+| 風々斎 | Fuufuusai |
 | 武流 | Takeru |
 | 壬生 | Mibu |
 | 奈涸 | Nagare |
@@ -323,25 +327,25 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 泰山 | Taizan |
 | 比良坂 | Hirasaka |
 | 弥勒 | Miroku |
-| 劉 | Ryu |
+| 劉 | Ryuu |
 | 犬神 | Inugami |
-| 十郎太 | Jurota |
+| 十郎太 | Juurouta |
 | お凛 | Orin |
-| 柳生　宗祟 | Munetaka Yagyu |
-| 柳生　宗崇 | Munetaka Yagyu |
-| 柳生　十兵衛 | Jubei Yagyu |
+| 柳生　宗祟 | Munetaka Yagyuu |
+| 柳生　宗崇 | Munetaka Yagyuu |
+| 柳生　十兵衛 | Juubei Yagyuu |
 | 百鬼 | Nakiri |
 | 京都守護職・松平容保 | Lord Katamori Matsudaira |
 | 崑崙 | Konron |
 | 与助 | Yosuke |
 | 美弥 | Miya |
-| お葉 | Oyo |
+| お葉 | Oyou |
 | ピセル | Pisel |
 | ヴラド | Vlad |
 | ヴラド伯爵 | Count Vlad |
 | 真由 | Mayu |
-| 蜉蝣 | Kagero |
-| 金剛 | Kongo |
+| 蜉蝣 | Kagerou |
+| 金剛 | Kongou |
 | お政 | Omasa |
 | 安倍　晴明 | Abe no Seimei |
 | サマエル | Samael |
@@ -349,16 +353,16 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 紅影 | Akakage |
 | 黒影 | Kurokage |
 | 榊 | Sakaki |
-| 黒蝿翁 | Kokujo-o |
-| 黒蠅翁 | Kokujo-o |
-| 又一郎 | Mataichiro |
+| 黒蝿翁 | Kokujou-ou |
+| 黒蠅翁 | Kokujou-ou |
+| 又一郎 | Mataichirou |
 | 十四代将軍・徳川家茂 | Shogun Iemochi Tokugawa |
-| 新撰組隊士・沖田　総司 | Shinsengumi's Soji Okita |
-| 沖田　総司 | Soji Okita |
+| 新撰組隊士・沖田　総司 | Shinsengumi's Souji Okita |
+| 沖田　総司 | Souji Okita |
 | 沖田 | Okita |
-| 高野山阿闍梨・円空 | Enku, Koya Abbot |
-| 神夷　京士浪 | Kyoshiro Kamui |
-| 軍艦奉行・勝麟太郎 | Navy Magistrate Rintaro Katsu |
+| 高野山阿闍梨・円空 | Enkuu, Kouya Abbot |
+| 神夷　京士浪 | Kyoushirou Kamui |
+| 軍艦奉行・勝麟太郎 | Navy Magistrate Rintarou Katsu |
 | ジェフ | Jeff |
 | 少年 | Boy |
 | 少女 | Girl |
@@ -388,10 +392,10 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 若い僧侶の声 | Young Monk's Voice |
 | 浪人 | Ronin |
 | 若い男 | Young Man |
-| {l}大坂城城代{(}おおさかじょうじょうだい{)}・{l}大久保{(}おおくぼ{)}{l}一翁{(}いちおう{)} | Osaka Castellan Ichio Okubo |
-| 大坂城城代・大久保一翁 | Osaka Castellan Ichio Okubo |
+| {l}大坂城城代{(}おおさかじょうじょうだい{)}・{l}大久保{(}おおくぼ{)}{l}一翁{(}いちおう{)} | Osaka Castellan Ichiou Okubo |
+| 大坂城城代・大久保一翁 | Osaka Castellan Ichiou Okubo |
 | 十四代将軍・{l}徳川家茂{(}とくがわいえもち{)} | Shogun Iemochi Tokugawa |
-| {l}高野山阿闍梨{(}こうやさんあじゃり{)}・{l}円空{(}えんくう{)} | Enku, Koya Abbot |
+| {l}高野山阿闍梨{(}こうやさんあじゃり{)}・{l}円空{(}えんくう{)} | Enkuu, Kouya Abbot |
 | 軽そうな若い男の声 | Flippant Young Man's Voice |
 | 軽そうな若い男 | Flippant Young Man |
 | 十手をさした男 | Man with a Jitte |
@@ -413,7 +417,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 病人・壱 | Patient 1 |
 | 病人・弐 | Patient 2 |
 | 大蛇 | Giant Serpent |
-| 京梧・雄慶 | Kyogo and Yukei |
+| 京梧・雄慶 | Kyougo and Yuukei |
 | {l}妖艶{(}ようえん{)}な女の声 | Alluring Woman's Voice |
 | 妖艶な女 | Alluring Woman |
 | 切れ長の目の女 | Almond-Eyed Woman |
@@ -431,7 +435,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 黒服の男 | Man in Black |
 | 見張り・壱 | Guard 1 |
 | 見張り・弐 | Guard 2 |
-| 京梧の声 | Kyogo's Voice |
+| 京梧の声 | Kyougo's Voice |
 | 耳障りな声 | Grating Voice |
 | 太った男 | Fat Man |
 | 留守居具足奉行・井上　重久 | Armory Magistrate Shigehisa Inoue |
@@ -474,7 +478,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 時諏佐の声 | Tokisuza's Voice |
 | 女衒の男の霊 | Procurer's Ghost |
 | 与助の声 | Yosuke's Voice |
-| お葉の声 | Oyo's Voice |
+| お葉の声 | Oyou's Voice |
 | 黒髪の男 | Black-Haired Man |
 | {l}細身{(}ほそみ{)}の少女 | Slender Girl |
 | 細身の少女 | Slender Girl |
@@ -503,7 +507,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 男の大声 | Man's Loud Voice |
 | 船乗り・壱 | Sailor 1 |
 | 船乗り・弐 | Sailor 2 |
-| 雄慶の声 | Yukei's Voice |
+| 雄慶の声 | Yuukei's Voice |
 | 謎の兵 | Mysterious Soldier |
 | 船乗りの声 | Sailor's Voice |
 | 中年の男の声 | Middle-Aged Man's Voice |
@@ -559,7 +563,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 花火師・壱 | Fireworks Maker 1 |
 | 花火師・弐 | Fireworks Maker 2 |
 | 花火師・参 | Fireworks Maker 3 |
-| 弁天堂の親方 | Bentendo's Master |
+| 弁天堂の親方 | Bentendou's Master |
 | 美弥の声 | Miya's Voice |
 | 聞き覚えのある声 | Familiar Voice |
 | 花火職人の若者・壱 | Young Fireworks Maker 1 |
@@ -572,10 +576,10 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 浪人・四 | Ronin 4 |
 | 花火職人の若者たち | Young Fireworks Makers |
 | 陰気な声 | Gloomy Voice |
-| 臥龍館門下生・壱 | Garyukan Disciple 1 |
-| 臥龍館門下生・弐 | Garyukan Disciple 2 |
-| 臥龍館門下生・参 | Garyukan Disciple 3 |
-| 臥龍館門下生・四 | Garyukan Disciple 4 |
+| 臥龍館門下生・壱 | Garyuukan Disciple 1 |
+| 臥龍館門下生・弐 | Garyuukan Disciple 2 |
+| 臥龍館門下生・参 | Garyuukan Disciple 3 |
+| 臥龍館門下生・四 | Garyuukan Disciple 4 |
 | 門下生たち | Disciples |
 | 侍 | Samurai |
 | 人形に乗った女 | Woman Riding a Puppet |
@@ -594,7 +598,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 幕臣の声 | Retainer's Voice |
 | 幕臣 | Shogunate Retainer |
 | 幕臣たち | Shogunate Retainers |
-| ガンリュウ | Ganryu |
+| ガンリュウ | Ganryuu |
 | 魚屋 | Fishmonger |
 | 豪快な女の声 | Bold Woman's Voice |
 | 豪快な女 | Bold Woman |
@@ -605,7 +609,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 百姓たち | Farmers |
 | 百姓？ | Farmer? |
 | 偽百姓 | Fake Farmer |
-| {l}神夷{(}かむい{)}　{l}京士浪{(}きょうしろう{)} | Kyoshiro Kamui |
+| {l}神夷{(}かむい{)}　{l}京士浪{(}きょうしろう{)} | Kyoushirou Kamui |
 | 道着姿の少年 | Boy in Training Garb |
 | 河原の無宿人たち | Riverbank Drifters |
 | 病弱な少女 | Sickly Girl |
@@ -615,7 +619,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 町人 | Townsman |
 | 少年らしい声 | Boyish Voice |
 | 真那の声 | Mana's Voice |
-| 下忍 | Lesser Ninja |
+| 下忍 | Genin |
 | 清楚な少女 | Demure Girl |
 | もう一人の少女の声 | Other Girl's Voice |
 | 黄金の髪の青年 | Golden-Haired Young Man |
@@ -640,7 +644,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 男の声・弐 | Man's Voice 2 |
 | 道着姿の男・壱 | Man in Training Garb 1 |
 | 道着姿の男・弐 | Man in Training Garb 2 |
-| 臥龍館門下生たち | Garyukan Disciples |
+| 臥龍館門下生たち | Garyuukan Disciples |
 | 紅蓮の髪の男 | Crimson-Haired Man |
 | 天海 | Tenkai |
 | ピュセル | Pucelle |
@@ -663,16 +667,16 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 火盗改の声 | Patrol Officer's Voice |
 | 鬼兵隊 | Oni Corps |
 | 火盗改たち | Patrol Officers |
-| 軍艦奉行・勝{l}麟太郎{(}りんたろう{)} | Navy Magistrate Rintaro Katsu |
+| 軍艦奉行・勝{l}麟太郎{(}りんたろう{)} | Navy Magistrate Rintarou Katsu |
 | {l}漆黒{(}しっこく{)}の影 | Jet-Black Shadow |
 | 漆黒の影 | Jet-Black Shadow |
 | 猿を連れた少年 | Boy with a Monkey |
 | 小猿 | Little Monkey |
-| 杏花の声 | Kyoka's Voice |
-| 円空の声 | Enku's Voice |
+| 杏花の声 | Kyouka's Voice |
+| 円空の声 | Enkuu's Voice |
 | 猿の声 | Monkey's Voice |
 | 童В | Tanki |
-| 黒蝿翁の影 | Kokujo-o's Shadow |
+| 黒蝿翁の影 | Kokujou-ou's Shadow |
 | {l}威圧的{(}いあつてき{)}な男の声 | Imposing Man's Voice |
 | {l}紅蓮{(}ぐれん{)}の髪の男 | Crimson-Haired Man |
 | {l}馬上{(}ばじょう{)}の男 | Man on Horseback |
@@ -689,7 +693,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 獣のような{l}哭{(}な{)}き声 | Beastly Howl |
 | {l}妖{(}あや{)}しく光る眼 | Eerily Glowing Eyes |
 | 妖しく光る眼 | Eerily Glowing Eyes |
-| 桔梗の声 | Kikyo's Voice |
+| 桔梗の声 | Kikyou's Voice |
 | {l}大柄{(}おおがら{)}な僧侶 | Burly Monk |
 | {l}門番{(}もんばん{)}の声 | Gatekeeper's Voice |
 | 門番の声 | Gatekeeper's Voice |
@@ -723,12 +727,12 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 人相の悪い武士・弐 | Mean-Looking Samurai 2 |
 | 眼光鋭い女 | Sharp-Eyed Woman |
 | 若い僧 | Young Monk |
-| 臥龍館門下生 | Garyukan Disciple |
+| 臥龍館門下生 | Garyuukan Disciple |
 | {l}御神槌{(}みかづち{)} | Mikazuchi |
 | 御神槌の声 | Mikazuchi's Voice |
 | 村人たち | Villagers |
 | 村の少年 | Village Boy |
-| 鬼道衆 | Kido Clan |
+| 鬼道衆 | Kidoushuu |
 | 療養所の助手 | Clinic Assistant |
 | 浪人風の男たち | Ronin-Like Men |
 | 浪人風の男・壱 | Ronin-Like Man 1 |
@@ -752,15 +756,15 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 鍛冶屋 | Blacksmith |
 | 役人・壱 | Official 1 |
 | 役人・弐 | Official 2 |
-| 下忍たち | Lesser Ninjas |
+| 下忍たち | Genin |
 | 甲高い雄叫び | Shrill Howl |
 | 忍装束の大猿 | Great Ape in Ninja Garb |
-| 服部　半蔵 | Hanzo Hattori |
+| 服部　半蔵 | Hanzou Hattori |
 | 長い髪の少女 | Long-Haired Girl |
 | 役人たち | Officials |
 | 里長 | Village Elder |
 | 如月家当主 | Head of the Kisaragi House |
-| 桔梗・九桐・風祭 | Kikyo, Kudo & Kazamatsuri |
+| 桔梗・九桐・風祭 | Kikyou, Kudou & Kazamatsuri |
 | {l}飄々{(}ひょうひょう{)}とした男の声 | Easygoing Man's Voice |
 | 飄々とした男の声 | Easygoing Man's Voice |
 | 行商人風の男 | Peddler-Looking Man |
@@ -786,19 +790,19 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 岡っ引の男 | Okappiki Man |
 | 町同心 | Town Constable |
 | 子供たちの声 | Children's Voices |
-| 見張りの下忍・壱 | Lookout Lesser Ninja 1 |
-| 見張りの下忍・弐 | Lookout Lesser Ninja 2 |
-| 下忍の声 | Lesser Ninja's Voice |
-| 下忍・壱 | Lesser Ninja 1 |
-| 九桐の声 | Kudo's Voice |
+| 見張りの下忍・壱 | Lookout Genin 1 |
+| 見張りの下忍・弐 | Lookout Genin 2 |
+| 下忍の声 | Genin's Voice |
+| 下忍・壱 | Genin 1 |
+| 九桐の声 | Kudou's Voice |
 | 獣のような哭き声 | Beastlike Wail |
-| 傷ついた若い下忍 | Wounded Young Lesser Ninja |
-| 他の下忍 | Another Lesser Ninja |
-| 下忍・弐 | Lesser Ninja 2 |
+| 傷ついた若い下忍 | Wounded Young Genin |
+| 他の下忍 | Another Genin |
+| 下忍・弐 | Genin 2 |
 | 無表情な少女 | Expressionless Girl |
-| 嵐王の声 | Ran'o's Voice |
-| 下忍・弍 | Lesser Ninja 2 |
-| 雹の声 | Hyo's Voice |
+| 嵐王の声 | Ran'ou's Voice |
+| 下忍・弍 | Genin 2 |
+| 雹の声 | Hyou's Voice |
 | {l}厳{(}いか{)}めしい男 | Stern-Looking Man |
 | 厳めしい男 | Stern-Looking Man |
 | 幕臣の声・壱 | Retainer's Voice 1 |
@@ -815,7 +819,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 狼 | Wolf |
 | 大きな声 | Loud Voice |
 | 異形のもの | Misshapen Thing |
-| {l}沖田{(}おきた{)}　{l}総司{(}そうじ{)} | Soji Okita |
+| {l}沖田{(}おきた{)}　{l}総司{(}そうじ{)} | Souji Okita |
 | 怯えた男の声 | Frightened Man's Voice |
 | 異装の男 | Oddly Dressed Man |
 | メイド・壱 | Maid 1 |
@@ -837,8 +841,8 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | ヴラドの声 | Vlad's Voice |
 | 鈴ヶ森の大怨霊 | Great Vengeful Spirit |
 | 柔和な老人 | Gentle Old Man |
-| 鬼道衆下忍 | Kido Clan Lesser Ninja |
-| 又一郎・お政 | Mataichiro and Omasa |
+| 鬼道衆下忍 | Kidoushuu Genin |
+| 又一郎・お政 | Mataichirou and Omasa |
 | 鈴の{l}音{(}ね{)}のような女の声 | Bell-Like Voice |
 | {l}下卑{(}げ　ひ{)}た男の声 | Vulgar Man's Voice |
 | お政の悲鳴 | Omasa's Scream |
@@ -852,17 +856,17 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 端正な顔立ちの少年 | Fine-Featured Boy |
 | 半妖の狐 | Half-Yokai Fox |
 | 紅い髪の少年 | Red-Haired Boy |
-| 九桐少年の声 | Young Kudo's Voice |
+| 九桐少年の声 | Young Kudou's Voice |
 | {l}比良坂{(}ひらさか{)} | Hirasaka |
 | {l}威丈高{(}いたけだか{)}な声 | Overbearing Voice |
 | 馬上の侍 | Mounted Samurai |
 | 馬から落ちている侍 | Unhorsed Samurai |
 | 遠き日の天戒 | Tenkai, Long Ago |
-| 遠き日の桔梗 | Kikyo, Long Ago |
+| 遠き日の桔梗 | Kikyou, Long Ago |
 | しわがれた女の声 | Hoarse Woman's Voice |
 | 肉感的な女 | Voluptuous Woman |
-| {l}蜉蝣{(}かげろう{)} | Kagero |
-| {l}柳生{(}やぎゅう{)}　{l}宗祟{(}むねたか{)} | Munetaka Yagyu |
+| {l}蜉蝣{(}かげろう{)} | Kagerou |
+| {l}柳生{(}やぎゅう{)}　{l}宗祟{(}むねたか{)} | Munetaka Yagyuu |
 | 気の強そうな女の声 | Spirited Woman's Voice |
 | 静かな声 | Quiet Voice |
 | 男の叫び声 | Man's Scream |
@@ -870,7 +874,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 風流人らしき男・弐 | Man of Taste 2 |
 | 細い男の声 | Thin Man's Voice |
 | 優男 | Dandy |
-| 平野凡堂 | Bondo Hirano |
+| 平野凡堂 | Bondou Hirano |
 | 叫び声 | Scream |
 | 女の影 | Woman's Shadow |
 | 香具師の男 | Peddler |
@@ -887,15 +891,15 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 百鬼の声 | Nakiri's Voice |
 | 怪しい声 | Eerie Voice |
 | 真由の声 | Mayu's Voice |
-| 京梧の寝言 | Kyogo Talking in His Sleep |
-| 京梧の寝息 | Kyogo's Snoring |
+| 京梧の寝言 | Kyougo Talking in His Sleep |
+| 京梧の寝息 | Kyougo's Snoring |
 | 若武者 | Young Warrior |
 | 武将 | Warlord |
 
 | 低い声の男 | Low-Voiced Man |
 | 女の子の声 | Little Girl's Voice |
 | 元気な声 | Cheerful Voice |
-| 蜉蝣の声 | Kagero's Voice |
+| 蜉蝣の声 | Kagerou's Voice |
 | 男の低い声 | Man's Low Voice |
 | 行商の男・壱 | Peddler 1 |
 | 行商の男・弐 | Peddler 2 |
@@ -903,11 +907,11 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 獣の声 | Beast's Voice |
 | 熊 | Bear |
 | 武流の声 | Takeru's Voice |
-| 柳生　宗崇の声 | Munetaka Yagyu's Voice |
+| 柳生　宗崇の声 | Munetaka Yagyuu's Voice |
 | 振り袖の少女 | Girl in a Furisode |
-| 十郎太の声 | Jurota's Voice |
+| 十郎太の声 | Juurouta's Voice |
 | 気弱な声 | Timid Voice |
-| 少年剣士・宗一 | Young Swordsman Soichi |
+| 少年剣士・宗一 | Young Swordsman Souichi |
 | 少年剣士・三也 | Young Swordsman Mitsuya |
 | 美冬の声 | Mifuyu's Voice |
 | 花火職人・壱 | Fireworks Maker 1 |

@@ -149,7 +149,7 @@ def draw_397(orig, pal):
 
 def draw_398(orig, pal):
     size = fit_size([(t, r + 4) for _, _, r, t in STAT398], 15)
-    edits = [dict(rect=(17, 1, 32, 13), kind="sans", text="Hiyu", x=19, cy=7, size=9, outline=DARK, min=190)]
+    edits = [dict(rect=(17, 1, 32, 13), kind="sans", text="Hiyuu", x=19, cy=7, size=9, outline=DARK, min=190)]
     base = label_sheet(orig, pal, edits, textured=True)
     edits = [dict(rect=(0, y, 124, h), kind="sans", text=t, x=2, cy=y + h / 2, size=size) for y, h, r, t in STAT398]
     return label_sheet(base, pal, edits)
@@ -408,7 +408,7 @@ def main():
     ef = bp.load(EF, ks)
     for k, fn, en, note in [
         (397, draw_397, "Wood / Fire / Earth / Metal / Water", "木属性 火属性 土属性 金属性 水属性"),
-        (398, draw_398, "Hiyu; Level, Shikigami Weakness, Experience, Attack, Defense, Spirit, AP, HP, Five Phases",
+        (398, draw_398, "Hiyuu; Level, Shikigami Weakness, Experience, Attack, Defense, Spirit, AP, HP, Five Phases",
          "緋勇 レベル 式神弱点 経験値 攻撃力 防御力 精神力 行動力 生命力 五行属性"),
         (399, draw_399, "Ronin; Skill No., Five Phases, Skill Form, Skill Level, Effect Power, AP Cost, Range, Element, "
                         "Class, Target Area", "浪人 技番号 五行属性 技型 技レベル 効果力 消費行動力 射程 属性 種別 攻撃個所"),

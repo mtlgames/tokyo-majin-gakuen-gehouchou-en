@@ -27,7 +27,7 @@ PW, PH = 480, 1024
 BLOCKS = """
 # top date strip 慶応弐年 四月拾日
 @rot 326,4,364,17 clear=320,3,376,21
-Keio 2 (1866) - April 10
+Keiou 2 (1866) - April 10
 
 # masthead 綺傳讀賣
 @mast 930,38,72,278 clear=929,37,74,280
@@ -47,13 +47,13 @@ Kisaragi Antiques
 @label 557,195,24,110 clear=554,189,31,120 raw=1
 Kusuya
 @label 557,336,24,110 clear=554,331,31,118 raw=1
-Bentendo
+Bentendou
 
 # article 1: 風光明媚也御殿山 (江戸品川)
 @head 861,271,39,181 clear=860,270,41,183
 Shinagawa, Edo|Gotenyama's Scenic Beauty
 @list 834,280,20,170 clear=832,278,24,174
-Keio 2, April 10 - Gotenyama
+Keiou 2, April 10 - Gotenyama
 @body 603,280,225,170 clear=601,278,229,174
 Since early April the Yoshino cherries of Gotenyama have been opening, and now they bloom riotously, with Mt. Fuji spread far across the view. This place is Edo's very paradise. Some visitors have even come all the way from Kamigata to see the blossoms. Teahouses at the foot of Gotenyama and merchants and peddlers in great numbers gather, and the place bustles.
 
@@ -61,7 +61,7 @@ Since early April the Yoshino cherries of Gotenyama have been opening, and now t
 @head 499,67,29,153 clear=498,66,31,155
 Origin of Gotenyama
 @body 43,52,444,187 clear=41,50,448,191
-Gotenyama's origins reach back to the days of the third shogun. It is the site of Dokan Ota's mansion, a place of scenic beauty where Yoshino cherries, brought over from Mt. Yoshino itself, bloom riotously. It came to be called Gotenyama, the Palace Hill, because the third shogun, Iemitsu, had a lodge built here to rest in during his falconry outings. When he visited, it served as the tea gathering ground of Kobori Enshu, the priest Takuan and others, and it still keeps that air. Since the Kyoho era it has been known across the land as a cherry blossom spot, and it has become a famous sight of Edo. Teahouses line the foot of the hill, and the whole place bustles.
+Gotenyama's origins reach back to the days of the third shogun. It is the site of Doukan Oota's mansion, a place of scenic beauty where Yoshino cherries, brought over from Mt. Yoshino itself, bloom riotously. It came to be called Gotenyama, the Palace Hill, because the third shogun, Iemitsu, had a lodge built here to rest in during his falconry outings. When he visited, it served as the tea gathering ground of Kobori Enshu, the priest Takuan and others, and it still keeps that air. Since the Kyouhou era it has been known across the land as a cherry blossom spot, and it has become a famous sight of Edo. Teahouses line the foot of the hill, and the whole place bustles.
 
 # article 3: 綺譚桜之花
 @head 499,287,29,134 clear=498,285,31,138
@@ -71,7 +71,7 @@ A single cherry tree stands deep in Gotenyama. It is a tree that never blooms. A
 
 # signature 慶応弐年 四月拾日 / 綺傳讀賣 杏花 (the square seal stays)
 @label 208,258,38,132 clear=206,256,40,136
-Keio 2, April 10|Tales of Wonder, Kyoka
+Keiou 2, April 10|Tales of Wonder, Kyouka
 """
 
 

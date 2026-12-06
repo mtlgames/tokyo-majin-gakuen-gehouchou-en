@@ -2,8 +2,9 @@ Tokyo Majin Gakuen: Gehouchou (PlayStation) - English translation v{version}
 ============================================================================
 
 Unofficial fan translation of Tokyo Majin Gakuen: Gehouchou (Asmik Ace, Japan only) into English.
-This zip holds patches only. You need your own dump of all three Japanese discs (the Genteiban
-release). Do not ask for, or share, pre-patched images.
+This zip holds the patches and an English player guide (guide/README.md: walkthrough, systems,
+broadsheets, shikigami, weapons, accessories). You need your own dump of all three Japanese discs
+(the Genteiban release). Do not ask for, or share, pre-patched images.
 
 What you need (Redump, "Tokyo Majin Gakuen - Gehouchou (Japan)"), BIN/CUE:
 

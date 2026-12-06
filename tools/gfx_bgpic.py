@@ -105,11 +105,11 @@ CARD = [  # white report cards, Cinzel on black
     (BP, 53, "June 4, 9 p.m.|A fire breaks out at|a sake wholesaler's.", "六月四日、宵五ツ半刻。酒問屋ヨリ出火。"),
     (BP, 237, "The next day, June 5, midnight.|The fire is out.|24 lightly injured.|3 seriously injured.|No deaths.",
      "翌六月五日、夜九ツ刻。鎮火。軽傷二十四名。重傷三名。死者ナシ。"),
-    (BP, 239, "June 5, 3 a.m.|Interrogation of Soshu Mikuriya,|constable of the Arson|and Theft Patrol.",
+    (BP, 239, "June 5, 3 a.m.|Interrogation of Soushuu Mikuriya,|constable of the Arson|and Theft Patrol.",
      "六月五日、夜八ツ半刻。火附盗賊改同心 御厨惣洲ニ対スル吟味。"),
     (BP, 243, "June 5, 4 a.m.|Order to arrest|Yuri Tokisuza.", "六月五日、暁七ツ刻。時諏佐百合ニ対スル捕縛命令。"),
     (BP, 244, "June 5, 5 a.m.|The arrest is carried out.", "六月五日、暁七ツ半刻。同捕縛。"),
-    (BP, 245, "June 5, the same hour.|Order to arrest|the Ryusengumi.|Those who resist may be|killed or wounded if need be.",
+    (BP, 245, "June 5, the same hour.|Order to arrest|the Ryuusengumi.|Those who resist may be|killed or wounded if need be.",
      "六月五日、同刻。龍閃組ニ対シ捕縛命令。抵抗セシ者ハ殺傷モ止無シトスル。"),
     (BP, 769, "June 5, 4 a.m.|The arrest is carried out.", "六月五日、暁七ツ刻。同捕縛。"),
 ]
@@ -122,9 +122,9 @@ TITLE = [  # red brush captions, Kaushan
     (BP, 617, "Awaken—", "目醒めよ―"),
 ]
 DATE = [  # vertical dated headings -> two horizontal lines
-    (BP, 375, "Keio 2 (1866)|Spring", "慶応二年（一八六六年）春―"),
-    (BP, 750, "Keio 2 (1866)|September 5", "慶応二年（一八六六年）九月五日"),
-    (BP, 802, "Keio 2 (1866)|~", "慶応二年（一八六六年）～"),
+    (BP, 375, "Keiou 2 (1866)|Spring", "慶応二年（一八六六年）春―"),
+    (BP, 750, "Keiou 2 (1866)|September 5", "慶応二年（一八六六年）九月五日"),
+    (BP, 802, "Keiou 2 (1866)|~", "慶応二年（一八六六年）～"),
     (BP, 838, "Kaei 6 (1853)|June 3, Evening", "嘉永六年（一八五三年）六月三日―夕刻"),
 ]
 NARR = [
@@ -150,7 +150,7 @@ RULE = 34
 STATIONS = [  # (pill interior x,y,w,h holding the kanji, English)
     ((1, 75, 17, 80), "Kobotoke"), ((37, 70, 17, 78), "Komagino"), ((75, 95, 17, 75), "Yokoyama"),
     ((111, 118, 17, 77), "Hino"), ((148, 93, 17, 75), "Fuchu"), ((179, 78, 17, 74), "Fuda Gojuku"),
-    ((210, 64, 19, 82), "Kami-Takaido"), ((244, 62, 17, 85), "Shimo-Takaido"), ((274, 64, 21, 84), "Naito-Shinjuku"),
+    ((210, 64, 19, 82), "Kami-Takaido"), ((244, 62, 17, 85), "Shimo-Takaido"), ((274, 64, 21, 84), "Naitou-Shinjuku"),
     ((19, 140, 19, 52), "Mt. Takao"),
 ]
 
@@ -391,7 +391,7 @@ def draw_speech(orig, pal, lines, ys, x=12):
 
 
 def draw_552(orig, pal):
-    return draw_speech(orig, pal, ["[Ran'o]", "That man... has he", "brought hope?"], [63, 73, 83])
+    return draw_speech(orig, pal, ["[Ran'ou]", "That man... has he", "brought hope?"], [63, 73, 83])
 
 
 def draw_kan(orig, pal):
@@ -441,7 +441,7 @@ def main():
     save(CHR, 0, draw_ep1(o, p), "episode", "Episode 1 / Bonds", "", "第壱話 縁（えにし）")
     ef = load(EF, [552])
     o, p = ef[552]
-    save(EF, 552, draw_552(o, p), "speech", "[Ran'o] That man... has he brought hope?", "6,58,114,38",
+    save(EF, 552, draw_552(o, p), "speech", "[Ran'ou] That man... has he brought hope?", "6,58,114,38",
          "【嵐王】あの男が、希望を連れて来たか・・・")
     with open(os.path.join(gfx.GFX, "bgpic.tsv"), "w", encoding="utf-8", newline="") as f:
         f.write("file\ttim\tclass\ten\trects\tnote\n")
