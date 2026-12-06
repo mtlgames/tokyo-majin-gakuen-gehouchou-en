@@ -4,7 +4,10 @@ A walkthrough and reference for the English patch of the PlayStation game (Asmik
 Names of characters, places, items, skills and shikigami follow the patch, so they match what you see on screen.
 
 This guide is a translation of Japanese fan guides written in 2002 (see **Credits**). Their authors played the
-original Japanese release; notes marked "unconfirmed" or "?" were uncertain in the source too.
+original Japanese release; notes marked "unconfirmed" or "?" were uncertain in the source too. Many branches the
+source left unconfirmed were filled in from the game's own event script (the patch team reads every branch); in
+emotion questions, "Yes" means Love, Joy, Pal or Pity and "No" means Worry, Sad, Cold, Anger or no input.
+Affection numbers are on the game's internal 0-999 scale.
 
 ## Contents
 
@@ -142,5 +145,8 @@ Notation on the episode pages:
   "Tokyo Majin Gakuen" fan site (http://www.linkclub.or.jp/~mary/tmg/main4.html), 2002.
 - Elem meanings, birth month bonus and recruit settings: the 2ch strategy thread 「東京魔人學園外法帖」よろず攻略
   スレッド弐本目 (2002, archived at http://mimizun.com/log/2ch/gameover/1012584006/).
+- Some notes the source left open (Ryuu's monkey, broadsheets 3/11/12, Hirasaka, Jeff, the palm strike): the
+  感情入力メモ play log on abc-f.net (https://abc-f.net/acf/tower/tmg-m.html, 2002) and XNEO's recruit and broadsheet
+  tables for the PS2 remake Keppuuroku (https://xneo.jp/majin-keppu/).
 - Five Phases: Game Watch's preview of the game (https://game.watch.impress.co.jp/docs/20011015/asmikace.htm).
 - English translation: the Gehouchou English patch team.

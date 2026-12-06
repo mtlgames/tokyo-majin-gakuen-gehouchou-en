@@ -6,6 +6,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
 - **Session bw (2026-12-06, owner): emotion orbs as icons (D36)** `gfx_menus.ORB_ICONS` (kenpuuchou-psx art).
   Build + check.py ok; not yet seen in-game (no warp scene reaches the 感情入力 prompt). v1.0 zip stale.
+  Guide: README icon key; "unconfirmed" branches filled from abc-f.net/XNEO and from the scene flow blocks
+  (`docs/re/text.md` entry 0), incl. the ep31 Kanon/Mana/Katsuno routes and 15 missing 33a endings. Battle rewards
+  decoded from BATTLE.MFP (`docs/re/formats.md` §MSCD) and filled for eps 9, 13, 17, 26; ep22 Kazamatsuri/Kozunu
+  routes filled. No "unconfirmed / not researched / unknown if" notes left in `guide/`. Open: which emotion scores best
+  (the per-emotion score fields in the emotion blocks don't map cleanly to the source's picks), so filled notes give
+  the answers that keep a scene going, not a "best".
 - **Session bv: player guide (D35)** `guide/` (README index + systems/legend/credits, episodes/01-33a, notes,
   kawaraban, shikigami, weapons, gear; ~220 KB), zipped by `tools/release.py`. Source mirrored by `tools/guide.py`
   (mary's PS1 guide; kawaguchi walkthrough is 404/unarchived), 9 translator agents per `docs/guide-brief.md`,

@@ -38,6 +38,13 @@ host commands of 4/8/12/16/20 bytes (VM yields with the pointer; the args are (f
 seen). Only op 5 carries an address, so strings can grow: `mscd.rebuild` re-lays the code and relocates jumps.
 Used by `DAT/MAP/BATTLE.MFP`, `REI_ENEM.MFP`, `DATS/EFFECT/EFCSLG.MFP`, `EFCADV.MFP`, `EFCSIKI.MFP`.
 
+**Battle rewards** (read 2026-12-06, matches ~35 guide reward lists; not traced in code): each BATTLE.MFP entry
+(= battle id) sets op-7 vars 2..12 in a run: turn limit 1, turn limit 2 (usually 5, 7), money for the three turn
+ranges, then three (category, index) item pairs. Category 27 = `ITEM_U.MTP` (index = byte before the name), 26 =
+accessories, other values = weapon/armor type; for those two the pair is the two bytes 3 and 2 before the name
+field in `ACCESARY`/`WEAPON`/`E_ALL.MTP`. Other var 2..12 runs exist in the same scripts: the reward one is the run
+whose money values fall (e.g. 400/200/100).
+
 ## FPK font pack (verified on OPEN.FPK, ALL_ITEM.FPK, FONT1.FPK)
 
 u32 count, u16 Shift-JIS code × count (little-endian u16, e.g. `40 81` = 0x8140 `　`), then count glyphs of 64
