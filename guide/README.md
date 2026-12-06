@@ -110,6 +110,19 @@ Instead of picking lines, you answer people with emotions — Love, Joy, Pal, Pi
 with Yes / No. Answers change affection, which decides who joins you and how scenes play out; the episode pages
 list the answers that matter.
 
+In the patch the emotion orbs show icons instead of kanji. The episode pages use these names:
+
+| Name | Kanji | Orb | Icon |
+|---|---|---|---|
+| Love | 愛 | green | heart |
+| Worry | 悩 | red | spiral |
+| Joy | 喜 | green | smiling face |
+| Pal | 友 | green | two figures |
+| Pity | 同 | green | two linked rings |
+| Sad | 悲 | red | teardrop |
+| Cold | 冷 | red | snowflake |
+| Anger | 怒 | red | flame |
+
 Notation on the episode pages:
 
 - **(chime)** / **(no chime)**: whether the game plays a chime for that answer. A chime means the answer raised
