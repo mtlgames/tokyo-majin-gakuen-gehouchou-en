@@ -33,7 +33,8 @@ TREE = os.path.join(REPO, "work", "disc1", "tree")
 SUBSET_MAX = 4096
 SCENE_MAX = 0x60000
 FILLER = "The quick brown fox jumps over the lazy dog. "
-FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44"}  # tiny reading bars above names: blank (decision D9)
+FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44", "equip2.28"}  # tiny reading bars above names: blank (D9)
+FURIGANA_FORCE = {"equip2.28"}  # unit-name readings: English there draws white cells (no ruby glyphs), blank anyway
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
 # glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
 EMBEDDED_FPK = {"DATS/SYSTEM/DISC.MFP": [0], "DATS/TALK/KEEP.MFP": [0], "DATY/FONT/EX_BUKI.MFP": list(range(17))}
@@ -532,7 +533,9 @@ def main(argv=None):
                 pages[e["id"]] = (en, True) if en else ((marker(e), True) if marked(e["id"]) else (e["jp"], False))
     data_docs = load_docs("data/*.json")
     import groups  # noqa: E402 (imports this module)
-    furigana = {i for i, g, _, _ in groups.rows() if g in FURIGANA_GROUPS}
+    rows = list(groups.rows())
+    furigana = {i for i, g, _, _ in rows if g in FURIGANA_GROUPS}
+    forced = {i for i, g, _, _ in rows if g in FURIGANA_FORCE}
     strings, tags = [], []  # (doc, entry, English text) for every data string that changes
     for d in data_docs:
         for e in d["entries"]:
@@ -541,7 +544,7 @@ def main(argv=None):
             tag = f"#{len(tags):05d}"
             tags.append(f"{tag}\t{e['id']}\n")
             en = yes_no(e["jp"], en_of(e))
-            if not en and not args.no_en and e["id"] in furigana:  # D9: reading bars drawn blank, same byte length
+            if (not en or e["id"] in forced) and not args.no_en and e["id"] in furigana:  # D9: reading bars drawn blank, same byte length
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):
                 strings.append((d, e, en or data_marker(e, tag, args.fill)))
