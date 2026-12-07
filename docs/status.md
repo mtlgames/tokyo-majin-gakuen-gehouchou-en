@@ -4,6 +4,15 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session cb (2026-12-07, uncommitted):** D41: all digraph text (names, menus, dialogue, romaji, vertical
+  captions, EFCEAT pixel labels) drawn in the description font (PT Sans Narrow 14, `font.cell`), 8-px pitch kept.
+  Seen: shop menu, shop sell list, equip detail. Then item names proportional (VWF bytes, `batches.name_lines`)
+  incl. the list routine 0x80035F30 (`insert.VWF2`, `tools/vwf2.asm`); seen: shop buy/sell, equip list + slot bar,
+  equip detail, hensei. **Open:** battle item menu / drop box not seen (routes fail): if a name there draws blank,
+  that renderer needs the VWF bytes too; other text still fixed 8-px cells (next: menus via routines 1/2, then
+  dialogue / battle renderers); descriptions of records without a `(reading)` line (~1200: shikigami, many
+  weapons/accessories) still digraph-wrapped at 22 letters (desc.py only finds readings); dialogue boxes, vertical
+  captions, name picker not seen with the new glyphs.
 - **Session ca (2026-12-07, owner: "was it compromised? use a different font and render method", game-like font;
   uncommitted, on top of bz):** item descriptions now draw in a proportional font (D40, docs/re/font.md): one-byte
   letters 0xA0-0xDF through the table text routine 0x8003557C (`insert.VWF`, 47 words in TURN_CODE's dead tail +

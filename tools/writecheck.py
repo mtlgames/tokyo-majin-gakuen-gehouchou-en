@@ -44,6 +44,8 @@ def slots():
     out.setdefault(insert.EXE, []).append((o, o + 4 * len(insert.VWF_CODE) + 32))
     for addr, _, _ in insert.VWF_HOOKS:
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
+    for addr, words in [(a, new) for a, _, new in insert.VWF2] + [insert.VWF2_W]:  # list routine (D41)
+        out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4 * len(words)))
     at, orig = insert.NAME_ROT  # card-name strcpy + its table, and the two jals to it
     out.setdefault(insert.EXE, []).append((insert.exe_off(at), insert.exe_off(at) + len(orig)))
     for addr in insert.NAME_JALS:

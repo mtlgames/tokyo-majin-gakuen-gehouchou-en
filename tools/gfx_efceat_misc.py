@@ -5,7 +5,6 @@ lanterns, speech stills, effect captions.
 
 Reuses the scan cache and helpers of tools/gfx_bgpic.py (load, grow, nearest, text_layer, font)."""
 import os
-import re
 import sys
 
 import numpy as np
@@ -13,6 +12,7 @@ from PIL import Image, ImageDraw
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
+import font  # noqa: E402
 import gfx  # noqa: E402
 import gfx_bgpic as bp  # noqa: E402
 
@@ -21,34 +21,17 @@ EF = bp.EF
 WHITE = (248, 248, 248, 255)
 DARK = (24, 24, 24, 255)
 
-_spleen = None
-
-
-def spleen():
-    """{char: 16 row ints, bit 7 = leftmost pixel} of fonts/spleen-8x16.bdf (the game's English font)."""
-    global _spleen
-    if _spleen is None:
-        _spleen = {}
-        txt = open(os.path.join(gfx.FONTS, "spleen-8x16.bdf"), encoding="ascii").read()
-        for m in re.finditer(r"ENCODING (\d+)\n.*?BITMAP\n(.*?)ENDCHAR", txt, re.S):
-            rows = [int(x, 16) for x in m[2].split()]
-            if len(rows) == 16:
-                _spleen[chr(int(m[1]))] = rows
-    return _spleen
-
-
-def pixel_width(text):
-    return 8 * len(text)
-
-
 def pixel_text(lay, x, y, text, fill=WHITE):
-    """Draw text in Spleen 8x16 with its top-left at (x, y)."""
-    G, px = spleen(), lay.load()
-    for i, ch in enumerate(text):
-        for r, bits in enumerate(G[ch]):
-            for c in range(8):
-                if bits & (0x80 >> c) and 0 <= x + 8 * i + c < lay.width and 0 <= y + r < lay.height:
-                    px[x + 8 * i + c, y + r] = fill
+    """Draw text in the game's English letter cells (font.digraph) with its top-left at (x, y); the two brightest
+    of the 2bpp shades become solid pixels."""
+    px = lay.load()
+    for i, p in enumerate(font.pairs(text)):
+        g = font.digraph(*p)
+        for r in range(16):
+            v = int.from_bytes(g[4 * r:4 * r + 4], "big")
+            for c in range(16):
+                if (v >> (30 - 2 * c)) & 3 <= 1 and 0 <= x + 16 * i + c < lay.width and 0 <= y + r < lay.height:
+                    px[x + 16 * i + c, y + r] = fill
 
 
 def whiten(a, rect, min_ch=150):

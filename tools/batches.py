@@ -289,6 +289,14 @@ def desc_lines():
     return frozenset(i for d in desc.descriptions().values() for _, ids in d["copies"] for i in ids)
 
 
+@functools.cache
+def name_lines():
+    """ids of every item name above a description whose English fits its field in proportional letters (D41)"""
+    import desc
+    import font
+    return frozenset(e["id"] for e in desc.names() if font.prop_len(e.get("en", "")) <= e["max"])
+
+
 def problems(u, en, gl):
     """Every rule, on one line of English."""
     terms, speakers, names = gl

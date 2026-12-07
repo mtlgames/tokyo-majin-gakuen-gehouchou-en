@@ -1,19 +1,18 @@
 """FPK glyph packs and the English digraph font (docs/re/font.md).
 
 FPK: u32 count, u16 Shift-JIS code x count (sorted), 64-byte glyphs (16x16, 2 bpp, MSB pixel first, 3 = background).
-English: the renderer draws 16x16 cells at a fixed pitch, so each cell holds two 8-px letters (Spleen 8x16, BSD-2,
-fonts/spleen-LICENSE). A letter pair gets a Shift-JIS code from a pool of kanji codes no Japanese text uses.
+English: the renderer draws 16x16 cells at a fixed pitch, so each cell holds two letters, each centred in 8 px
+(PT Sans Narrow 14, the item-description font, D41). A letter pair gets a Shift-JIS code from a pool of kanji codes
+no Japanese text uses.
 
     python -X utf8 tools/font.py OUT.png "text"   render text with the digraph font (preview)
 """
 import os
-import re
 import struct
 import sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.join(HERE, "..")
-BDF = os.path.join(REPO, "fonts", "spleen-8x16.bdf")
 INK, BG = 0, 3  # 2bpp values: 0 brightest ink, 3 transparent
 CHARSET = "".join(map(chr, range(0x20, 0x7F))) + "…—éè"
 
@@ -31,52 +30,56 @@ def fpk_build(glyphs):
     return struct.pack(f"<I{len(codes)}H", len(codes), *codes) + b"".join(glyphs[c] for c in codes)
 
 
-_letters = None
+def _ink_cols(c):
+    """A letter of the proportional font (prop_letters) as its inked columns, each 16 2bpp values; [] for space."""
+    px = prop_letters()[c][0]
+    cols = [[px[y][x] for y in range(16)] for x in range(16)]
+    ink = [x for x, col in enumerate(cols) if any(v != BG for v in col)]
+    return cols[ink[0]:ink[-1] + 1] if ink else []
 
 
-def letters():
-    """{char: 16 row bytes (bit 7 = leftmost pixel)} from the BDF."""
-    global _letters
-    if _letters is None:
-        _letters = {}
-        for m in re.finditer(r"ENCODING (\d+)\n.*?BITMAP\n(.*?)ENDCHAR", open(BDF, encoding="ascii").read(), re.S):
-            rows = [int(x, 16) for x in m[2].split()]
-            assert len(rows) == 16, m[1]
-            _letters[chr(int(m[1]))] = rows
-        for c in "T*":  # keep column 7 blank: it is the gap to the next letter
-            _letters[c] = [r & 0xFE for r in _letters[c]]
-        _letters["…"] = [0] * 12 + [0x92] + [0] * 3  # three dots in 8 px
-        _letters["—"] = [0] * 8 + [0xFF] + [0] * 7  # the only letter that joins its neighbours
-        missing = set(CHARSET) - set(_letters)
-        assert not missing, missing
-    return _letters
+def cell(text, rot=False):
+    """1-3 letters in the item-description font (PT Sans Narrow 14, D41) -> one 64-byte glyph. One or two letters
+    sit centred in the 8-px halves (a steady rhythm across cells); a pair that won't fit that way, or three letters,
+    is packed with 1-px gaps (widest letter loses middle columns until it fits). rot: turned 90 degrees clockwise
+    (vertical location captions stack cells top to bottom, so the English reads down like a book spine)."""
+    cols = [_ink_cols(c) for c in text]
+    flat = None
+    if len(cols) <= 2:
+        xs = [8 * i + (8 - len(c)) // 2 for i, c in enumerate(cols)]
+        if all(len(c) <= 8 for c in cols) and (len(cols) < 2 or not cols[0] or not cols[1]
+                                                or xs[0] + len(cols[0]) < xs[1]):
+            flat = [[BG] * 16 for _ in range(16)]
+            for x0, c in zip(xs, cols):
+                flat[x0:x0 + len(c)] = c
+    if flat is None:
+        cols = [c for c in cols if c]
+        while sum(map(len, cols)) + len(cols) - 1 > 16:
+            w = max(cols, key=len)
+            del w[len(w) // 2]
+        flat = [col for c in cols for col in c + [[BG] * 16]][:-1]
+        pad = (16 - len(flat)) // 2
+        flat = [[BG] * 16] * pad + flat + [[BG] * 16] * (16 - pad - len(flat))
+    px = [[flat[x][y] for x in range(16)] for y in range(16)]  # px[y][x]
+    if rot:  # cell (x, y) = upright pixel (column y, row 15 - x)
+        px = [[px[15 - x][y] for x in range(16)] for y in range(16)]
+    out = bytearray()
+    for r in px:
+        v = 0
+        for p in r:
+            v = (v << 2) | p
+        out += v.to_bytes(4, "big")
+    return bytes(out)
 
 
 def digraph(a, b):
-    """Two letters -> one 64-byte glyph (a in pixels 0-7, b in 8-15)."""
-    L = letters()
-    out = bytearray()
-    for r in range(16):
-        bits = (L[a][r] << 8) | L[b][r]
-        v = 0
-        for x in range(16):
-            v = (v << 2) | (INK if bits & (0x8000 >> x) else BG)
-        out += v.to_bytes(4, "big")
-    return bytes(out)
+    """Two letters -> one 64-byte glyph."""
+    return cell(a + b)
 
 
 def digraph_rot(a, b):
-    """Two letters turned 90 degrees clockwise -> one glyph (a in rows 0-7, b in 8-15): the vertical location
-    caption stacks cells top to bottom, so the English reads down like a book spine."""
-    L = letters()
-    out = bytearray()
-    for y in range(16):
-        rows = L[a if y < 8 else b]
-        v = 0
-        for x in range(16):  # cell (x, y) = letter pixel (column y % 8, row 15 - x)
-            v = (v << 2) | (INK if rows[15 - x] & (0x80 >> (y % 8)) else BG)
-        out += v.to_bytes(4, "big")
-    return bytes(out)
+    """Two letters turned 90 degrees clockwise -> one glyph (vertical location captions)."""
+    return cell(a + b, rot=True)
 
 
 def word_rot(text, cells=2, size=14):
@@ -178,32 +181,8 @@ def kana_romaji():
 
 
 def romaji(text, rot=False):
-    """A 1-3 letter syllable -> one 64-byte glyph, left-aligned so the next cell follows on. Three letters are
-    cropped to their ink and squeezed (a middle column of the widest dropped) to fit 16 px. rot: turned 90 degrees
-    clockwise, as digraph_rot."""
-    L = letters()
-    if len(text) < 3:
-        rows = [(L[text[0]][r] << 8) | L[(text + " ")[1]][r] for r in range(16)]
-    else:
-        cols = []  # per letter: column bitmasks (bit r = row r inked)
-        for ch in text:
-            c = [sum(1 << r for r in range(16) if L[ch][r] & (0x80 >> x)) for x in range(8)]
-            ink = [x for x in range(8) if c[x]]
-            cols.append(c[ink[0]:ink[-1] + 1])
-        while sum(map(len, cols)) + len(cols) > 16:  # 1 px gap after each letter
-            w = max(cols, key=len)
-            del w[len(w) // 2]
-        flat = [0] + [x for c in cols for x in c + [0]]
-        rows = [sum(0x8000 >> x for x, col in enumerate(flat[:16]) if col >> r & 1) for r in range(16)]
-    if rot:  # cell (x, y) = upright pixel (column y, row 15 - x)
-        rows = [sum(0x8000 >> x for x in range(16) if rows[15 - x] & (0x8000 >> y)) for y in range(16)]
-    out = bytearray()
-    for bits in rows:
-        v = 0
-        for x in range(16):
-            v = (v << 2) | (INK if bits & (0x8000 >> x) else BG)
-        out += v.to_bytes(4, "big")
-    return bytes(out)
+    """A 1-3 letter syllable -> one 64-byte glyph (font.cell). rot: turned 90 degrees clockwise, as digraph_rot."""
+    return cell(text, rot)
 
 
 # Proportional text (VWF): item descriptions (box 176 px, 28-byte fields), one letter per glyph, left-aligned in its

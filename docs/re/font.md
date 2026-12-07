@@ -4,7 +4,7 @@
 
 The ADV renderer draws 16x16 glyph cells at a fixed 16-px pitch, looking each Shift-JIS code up in the scene's
 glyph subset (scene sub-entry 2, FPK, codes sorted: binary search guess). No code change is needed for English:
-each cell holds **two 8-px letters** (Spleen 8x16, BSD-2, `fonts/`), and each letter pair gets a Shift-JIS code
+each cell holds **two 8-px letters** (Spleen 8x16 until D41; now PT Sans Narrow 14, the description glyphs, each centred in 8 px: `font.cell`), and each letter pair gets a Shift-JIS code
 from a pool of kanji codes that no Japanese text uses (`font.pool`, ~3,500 codes; a full marker build uses 178).
 Why not a VWF: every table field is a fixed byte slot, and a digraph costs 1 byte per letter, the same as a
 single-byte VWF would; the 8-px pitch exactly doubles the letters per Japanese glyph in every box and field. D4
@@ -109,6 +109,20 @@ EXTFONT writes). Font: PT Sans Narrow 14, quantised to the 2bpp shades (comma ta
 fits only ~23. Packs grow by the ~100 letter glyphs only (PLAN 1911, STATIC 2046, ALL_ITEM 1865). A first try with
 2-letter proportional cells (~800 unique) grew PLAN to 2559 and every menu hung (heap, D24). Seen: equip detail,
 shop (`work/qa/regen/eq_detail|shop_sell`). Not seen: the battle item / drop box (routes fail).
+
+### Item names + the list routine (D41, session cb)
+
+Item names (14-byte field above a description run, `desc.names`, 3696 ids, `batches.name_lines`; the few whose
+rare letters overflow the field stay digraphs) are encoded as proportional letters too. List rows and equip slots
+draw through a second routine family: upload **0x80035E14**, draw **0x80035F30** (69 refs; 12-px cells: the 16x16
+glyph drawn at 3/4 scale; x at 0x18(sp), += 12 per code, vertical mode y += 12). `insert.VWF2` rewrites its byte
+tests in place (no free space needed: the ASCII / lead / letter tests reordered, letter = lead 0xFA and the string
+pointer stepped back so the existing `lbu` reloads the byte as the code's low half); draw also keeps the first
+byte at 0x2C(sp) (unused slot) and the advance calls `VWF2_W` (0x8001339C, after NAME_ROT_CODE over intr.c's
+error strings + the DMA error's MADR format): 3/4 of the VWF_TABLE width (w - w/4), else 12. armips source:
+`tools/vwf2.asm` (words copied into insert.py). A third family (upload 0x80036678 / draw 0x80036794, 1 EXE
+ref) is not patched: not seen drawing item names. Seen: shop buy / sell lists, equip list + slot bar, equip
+detail, hensei. Not seen: battle item menu / drop box (routes fail).
 
 ## Dialogue box (measured, `work/qa/m5/s21/f004500.png` zoom)
 

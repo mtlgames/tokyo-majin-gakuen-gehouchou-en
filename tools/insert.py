@@ -254,6 +254,23 @@ VWF_HOOKS = [(0x800359E4, 0x8FA80034, 0x080092AF), (0x800359E8, 0x00000000, 0x8F
              (0x8003577C, 0x104000A8, 0x1040BCDD), (0x800354E0, 0x10400017, 0x1040BD8B),  # beqz v0, DRAW / UPLOAD
              (0x80033F54, 0x0C03426C, 0x0C0092CB)]  # jal strlen -> jal CELLS
 assert VWF_AT >= TURN_AT + 4 * len(TURN_CODE) and VWF_AT + 4 * len(VWF_CODE) == VWF_TABLE <= 0x80024B84 - 32
+# D41: the same letters in the list text routine (upload 0x80035E14, draw 0x80035F30; 12-px cells: list rows, equip
+# slots), patched in place (armips source tools/vwf2.asm): the byte tests take 0xA0-0xDF as code 0xFA00|byte, draw
+# keeps the first byte at 0x2C(sp) (unused) and the advance calls VWF2_W at 0x8001339C (intr.c error strings after
+# NAME_ROT_CODE + the DMA error's MADR format): 3/4 of the VWF_TABLE width, else 12. (address, original, new words)
+VWF2 = [(0x80035E78, [0x00000000, 0x2622FF80, 0x2C420020, 0x14400005, 0x26520001, 0x2622FF20, 0x2C420020, 0x10400017,
+                      0x00000000],
+         [0x26520001, 0x2E220080, 0x1440001C, 0x2622FF60, 0x2C420040, 0x10400003, 0x00000000, 0x241100FA, 0x2652FFFF]),
+        (0x800360F0, [0x00000000, 0x2462FF80, 0x2C420020, 0x14400005, 0x26730001, 0x2462FF20, 0x2C420020, 0x10400097,
+                      0x00000000],
+         [0x26730001, 0x2C620080, 0x1440009C, 0x2462FF60, 0x2C420040, 0x10400003, 0xAFA3002C, 0x240300FA, 0x2673FFFF]),
+        (0x80036340, [0x3C02800E, 0x8442406E, 0x00000000, 0x14400006, 0x00000000, 0x97A90018, 0x00000000, 0x2529000C,
+                      0x0800D8DB, 0xA7A90018, 0x27DE000C],
+         [0x8FA8002C, 0x0C004CE7, 0x2503FF60, 0x3C03800E, 0x8463406E, 0x97A90018, 0x14600003, 0x01224821, 0x0800D8DB,
+          0xA7A90018, 0x27DE000C])]
+VWF2_W = (0x8001339C, [0x2C630040, 0x1060000C, 0x3102003F, 0x00021842, 0x3C0A8002, 0x01435021, 0x914A4B58, 0x30420001,
+                       0x00021080, 0x004A5006, 0x314A000F, 0x000A1082, 0x03E00008, 0x01421023, 0x03E00008, 0x2402000C])
+assert VWF_TABLE == 0x80024B58  # VWF2_W reads it (lui 0x8002 / 0x4B58)
 # (address, original, new word)
 CODE_PATCHES = [(0x80024B94, 0x24060014, 0x24060008), (0x80024BD0, 0x24060015, 0x24060009),  # turn text x
                 (0x80024BA8, 0x8F8508F8, 0x3C058001), (0x80024BB0, 0x24A501EA, 0x24A534C4),  # a1 = TURN_BUF
@@ -531,8 +548,8 @@ def main(argv=None):
     stays = set().union(*map(codes, stays_jp))  # codes the Japanese left in the build still draws
     rot_k = kana_rot_k(used, stays)
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
-    from batches import desc_lines  # lazy: batches imports insert
-    vwf = desc_lines() if VWF else frozenset()  # item description lines: proportional cells (font.prop_cells)
+    from batches import desc_lines, name_lines  # lazy: batches imports insert
+    vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
     rot_of = {id(e): "vwf" if e["id"] in vwf else e.get("rot", False) for _, e, _ in strings}
     enc.plan([t for t, english in pages.values() if english]
              + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if rot_of[id(e)] not in ("tab", "vwf")]
@@ -681,6 +698,15 @@ def main(argv=None):
         assert f[exe_off(at):exe_off(at) + len(orig)] == orig, "NAME_ROT: not the original bytes"
         code = b"".join((w | rot_k if i == 12 else w).to_bytes(4, "little") for i, w in enumerate(NAME_ROT_CODE))
         f[exe_off(at):exe_off(at) + len(code)] = code
+        if VWF:
+            w_at, w = VWF2_W
+            o = exe_off(w_at)
+            assert w_at == at + len(code) and f[o + 0x34:o + 0x3C] == b"MADR[%d]", "VWF2_W: not the free bytes"
+            f[o:o + 4 * len(w)] = b"".join(x.to_bytes(4, "little") for x in w)
+            for addr, old, new in VWF2:
+                o = exe_off(addr)
+                assert f[o:o + 4 * len(old)] == b"".join(x.to_bytes(4, "little") for x in old), f"VWF2 {addr:08X}"
+                f[o:o + 4 * len(new)] = b"".join(x.to_bytes(4, "little") for x in new)
         f = blob(OV_MEM)
         for addr in NAME_JALS:
             o = ov_off(addr)

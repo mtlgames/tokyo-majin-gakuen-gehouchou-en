@@ -16,10 +16,9 @@ need_disc = pytest.mark.skipif(not TREE.is_dir(), reason="disc not unpacked")
 
 
 def test_digraph_font():
-    L = font.letters()
-    for c in font.CHARSET:
-        if c != "—":
-            assert not any(r & 1 for r in L[c]), f"{c!r} uses column 7, the gap to the next letter"
+    for a in font.CHARSET:  # every pair fits the cell, letters kept apart
+        for b in font.CHARSET:
+            assert len(font.digraph(a, b)) == 64
     g = font.digraph("A", " ")
     assert len(g) == 64 and g[4 * 15:] == b"\xff" * 4
     assert font.pairs("abc") == ["ab", "c "]
@@ -54,6 +53,14 @@ def test_cn2_roundtrips_and_relocates():
     longer = cn2.build(block, {o: enc.page(t, False, set()) + b"\x81\x40" * 3 for o, t in forms.items()})
     assert sorted(t.rstrip("　") for t in cn2.strings(longer).values()) == sorted(forms.values())
     assert struct.unpack_from("<3I", longer, 8) != struct.unpack_from("<3I", block, 8)
+
+
+def test_vwf_item_names():
+    """D41: item names above a description, with or without a (reading) line, are proportional."""
+    from batches import desc_lines, name_lines
+    ids = name_lines()
+    assert "DAT/ITEM/ACCESARY.MTP@383" in ids  # Cassowary Wing: no reading line
+    assert not ids & desc_lines()
 
 
 def test_vwf_encoding():

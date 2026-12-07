@@ -58,6 +58,21 @@ def descriptions():
     return out
 
 
+def names():
+    """The 14-byte item-name entry above every description run (with or without a `(reading)` line between),
+    in every live file."""
+    out = []
+    for p in live_files():
+        es = json.loads(p.read_text("utf-8"))["entries"]
+        for i, e in enumerate(es[:-1]):
+            n = es[i + 1]
+            if n["max"] == 30 and n["jp"].startswith("(") and i + 2 < len(es):
+                n = es[i + 2]
+            if e["max"] == 14 and n["max"] == FIELD and n.get("kind") == "field":
+                out.append(e)
+    return out
+
+
 def size(line, vwf=None):
     """A line's width: px of the proportional font (insert.VWF), else letters."""
     return font.prop_px(line) if (insert.VWF if vwf is None else vwf) else len(line)
