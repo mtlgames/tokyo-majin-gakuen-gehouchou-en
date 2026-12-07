@@ -35,6 +35,9 @@ SCENE_MAX = 0x60000
 FILLER = "The quick brown fox jumps over the lazy dog. "
 FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44", "equip2.28"}  # tiny reading bars above names: blank (D9)
 FURIGANA_FORCE = {"equip2.28"}  # unit-name readings: English there draws white cells (no ruby glyphs), blank anyway
+# battle "(reading)" lines under skill/enemy names: the attack popup draws them in the ruby font (white cells): blank
+READING_GROUPS = {"battle.mscd", "rei_enem.mscd"}
+READING = re.compile(r"\(?[　ぁ-ヿ・ー]+\)")
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
 # glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
 EMBEDDED_FPK = {"DATS/SYSTEM/DISC.MFP": [0], "DATS/TALK/KEEP.MFP": [0], "DATY/FONT/EX_BUKI.MFP": list(range(17))}
@@ -536,6 +539,7 @@ def main(argv=None):
     rows = list(groups.rows())
     furigana = {i for i, g, _, _ in rows if g in FURIGANA_GROUPS}
     forced = {i for i, g, _, _ in rows if g in FURIGANA_FORCE}
+    reading_rows = {i for i, g, _, _ in rows if g in READING_GROUPS}
     strings, tags = [], []  # (doc, entry, English text) for every data string that changes
     for d in data_docs:
         for e in d["entries"]:
@@ -544,7 +548,8 @@ def main(argv=None):
             tag = f"#{len(tags):05d}"
             tags.append(f"{tag}\t{e['id']}\n")
             en = yes_no(e["jp"], en_of(e))
-            if (not en or e["id"] in forced) and not args.no_en and e["id"] in furigana:  # D9: reading bars drawn blank, same byte length
+            reading = e["id"] in reading_rows and READING.fullmatch(e["jp"])
+            if not args.no_en and (e["id"] in furigana and (not en or e["id"] in forced) or reading):  # D9/D21: blank
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):
                 strings.append((d, e, en or data_marker(e, tag, args.fill)))
