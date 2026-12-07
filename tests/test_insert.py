@@ -136,6 +136,16 @@ def test_mscd_place():
     assert x_of(staff) == (88 * 2 + 144 - 272) // 2  # re-centred
 
 
+def test_yes_no():
+    """Yes / No centred in the slots of はい / いいえ (where the cursor bar is), JP spaces kept."""
+    from insert import yes_no
+    assert yes_no("はい　　いいえ", "Yes    No") == " Yes　　  No  "
+    assert yes_no("は　い　　いいえ", "x") == "  Yes 　　  No  "
+    assert yes_no("いいえ", "No") == "  No  "
+    assert yes_no("いいえ、良い", "No, fine") == "No, fine"  # dialogue untouched
+    assert yes_no("はい", "") == ""  # untranslated stays JP
+
+
 def test_mscd_recentre():
     """Tutorial page (EFCSLG 1148): centred lines (x half px, x + width = 320) re-centre; an icon-gap line keeps x."""
     import mscd

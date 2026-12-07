@@ -460,6 +460,22 @@ def speakers(entry, tag_en, enc):
     return build54(entry, recs)
 
 
+YES_NO = re.compile(r"(?:は　?い|いいえ|　)+")
+
+
+def yes_no(jp, en):
+    """Yes/No menus: the cursor bar sits on each JP word's cells, so Yes / No is centred in the 8-px letter slots
+    of はい / いいえ, JP spaces kept (same bytes). Applies to every translated string that is only those words."""
+    if not en or not YES_NO.fullmatch(jp):
+        return en
+
+    def put(m):
+        w, n = ("No" if m[0] == "いいえ" else "Yes"), 2 * len(m[0])
+        k = (n - len(w) + 1) // 2
+        return " " * k + w + " " * (n - len(w) - k)
+    return re.sub(r"は　?い|いいえ", put, jp)
+
+
 def load_docs(pattern):
     return [json.load(open(p, encoding="utf-8")) for p in sorted(glob.glob(os.path.join(REPO, "script", pattern)))]
 
@@ -524,7 +540,7 @@ def main(argv=None):
                 continue
             tag = f"#{len(tags):05d}"
             tags.append(f"{tag}\t{e['id']}\n")
-            en = en_of(e)
+            en = yes_no(e["jp"], en_of(e))
             if not en and not args.no_en and e["id"] in furigana:  # D9: reading bars drawn blank, same byte length
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):

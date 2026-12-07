@@ -4,6 +4,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session cc (2026-12-07, uncommitted):** D42: Yes/No strings laid out from the JP at insert (`insert.yes_no`,
+  `test_yes_no`); seen end-turn prompt (scene `b000_endturn`). Not seen: save/load and shop Yes/No.
 - **Session cb (2026-12-07, uncommitted):** D41: all digraph text (names, menus, dialogue, romaji, vertical
   captions, EFCEAT pixel labels) drawn in the description font (PT Sans Narrow 14, `font.cell`), 8-px pitch kept.
   Seen: shop menu, shop sell list, equip detail. Then item names proportional (VWF bytes, `batches.name_lines`)

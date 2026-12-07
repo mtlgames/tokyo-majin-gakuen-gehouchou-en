@@ -92,6 +92,8 @@ b000_square save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*
 # 戦術指南 tutorial page (EFCSLG MSCD, battle heap: hung when STATIC.FPK grew, docs/re/font.md): play session tc
 b000_tactics save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,triangle*8,w400,up*8,w400,circle*8,w1600,circle*8,w1600,circle*8,w2400
 b000_roster save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,triangle*8,w400,down*8,w200,circle*8,w2400
+# end-turn Yes/No prompt (cross closes the enemy unit's menu, start on the map; cursor on No)
+b000_endturn save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,cross*8,w400,start*8,w600
 b001 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=1 route=w900
 b002 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=2 route=w900
 b003 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=3 route=w900
