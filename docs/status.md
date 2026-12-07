@@ -8,8 +8,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the
   ruby font. Owner: blank -> battle/rei_enem readings all `　` (D21 note). **Not seen:** no scene reaches an attack
-  popup (b000 enemies don't reach the party in 4 turns): build one. If player-skill popups (stat_scr readings?)
-  show the bar too, same fix. `reijou_battle` regen failed (final frame, hub timing?) on this build: unchecked.
+  popup (b000 enemies don't reach the party in 4 turns): build one. Player arts popup ("Palm", owner shot) =
+  stat_scr readings: blanked too, with siki_scr / houjin (D21 note); not seen either. `reijou_battle` regen failed (final frame, hub timing?) on this build: unchecked.
 - **Session cc (2026-12-07, uncommitted):** D42: Yes/No strings laid out from the JP at insert (`insert.yes_no`,
   `test_yes_no`); seen end-turn prompt (scene `b000_endturn`). Not seen: save/load and shop Yes/No.
 - **Session cb (2026-12-07, uncommitted):** D41: all digraph text (names, menus, dialogue, romaji, vertical

@@ -36,7 +36,7 @@ FILLER = "The quick brown fox jumps over the lazy dog. "
 FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44", "equip2.28"}  # tiny reading bars above names: blank (D9)
 FURIGANA_FORCE = {"equip2.28"}  # unit-name readings: English there draws white cells (no ruby glyphs), blank anyway
 # battle "(reading)" lines under skill/enemy names: the attack popup draws them in the ruby font (white cells): blank
-READING_GROUPS = {"battle.mscd", "rei_enem.mscd"}
+READING_GROUPS = {"battle.mscd", "rei_enem.mscd", "stat_scr.mscd", "siki_scr.mscd", "houjin.mscd"}
 READING = re.compile(r"\(?[　ぁ-ヿ・ー]+\)")
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
 # glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
