@@ -98,6 +98,7 @@ def scene_rows(e):
 
 
 def rows():
+    from batches import desc_lines  # lazy: batches -> desc -> groups
     out = []
     for d in load_docs("scenes/*/*.json"):
         for e in d["entries"]:
@@ -129,6 +130,8 @@ def rows():
             group = f"{fam}.{next(name for lo, name in EXE_SPLIT[fam] if off >= lo)}"
         else:
             group = f"{fam}.{e['kind']}"
+        if e["id"] in desc_lines():  # proportional letters (insert.VWF): measured in px by desc.fits, not cells
+            group = "item.vwf"
         out.append((e["id"], group, jp, e["en"]))
     for e in json.load(open(os.path.join(REPO, "script", "cn2.json"), encoding="utf-8"))["entries"]:
         out.append((e["id"], "address", e["jp"], e["en"]))  # {prNN} forms, inline in dialogue (tools/cn2.py)

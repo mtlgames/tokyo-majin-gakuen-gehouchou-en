@@ -90,6 +90,26 @@ Fonts the screens draw from (marker build shows English in each):
   RAM glyph-buffer family as the name-entry bug. Next: dump VRAM at the roll (where the glyph atlas lives, who
   uploads it from which file), then put the roll's digraphs in that source.
 
+## Proportional text (VWF) for item descriptions (session ca, 2026-12-07, owner: fuller descriptions, game-like font)
+
+Table text draws through **0x8003557C** (a0 slot, a1 string, a2 x, a3 y; probe `tools/lua/watch_text.lua`): the
+glyph upload loop 0x80035460 copies each code's glyph from the pack into a VRAM atlas cell (one cell per code,
+`work/qa/vwf0/atlas.png`), then one 16x16 SPRT per code at x, transparent background; x += 8 for codes
+0x8740-0x8784 (0x800359EC), else 16. Bytes that lead no 2-byte code are skipped. The slot's cell count (+2) =
+strlen / 2 (0x80033F54), and the loop stops past it. Equip detail draws one call per line (slots DC/DD/DE, x 86,
+y 106/124/142).
+
+`insert.VWF_CODE` (47 words incl. a 32-byte width table, in TURN_CODE's dead tail 0x80024ABC; hooks
+`insert.VWF_HOOKS`): bytes 0xA0-0xDF (half-width kana: never in this game's text) are one letter each, drawn as
+code 0xFA00|byte, x += its 4-bit width; strlen there counts them twice so the cell count is right. Description
+lines (`batches.desc_lines`) are encoded so (`font.PROP_SINGLE`, 64 letters by use); others (J Q U V X Z [ ] ( ) !)
+take a 2-byte 0x87xx code, which the game already steps by 8 (only FONT1 holds glyphs there: kept out of the FONT1 /
+EXTFONT writes). Font: PT Sans Narrow 14, quantised to the 2bpp shades (comma tail hand-set). A line = 28 bytes and
+176 px (`desc.fits`): ~27 letters, vs 22 in digraph cells; the game's own full-width Latin (FONT1, ~8 px a letter)
+fits only ~23. Packs grow by the ~100 letter glyphs only (PLAN 1911, STATIC 2046, ALL_ITEM 1865). A first try with
+2-letter proportional cells (~800 unique) grew PLAN to 2559 and every menu hung (heap, D24). Seen: equip detail,
+shop (`work/qa/regen/eq_detail|shop_sell`). Not seen: the battle item / drop box (routes fail).
+
 ## Dialogue box (measured, `work/qa/m5/s21/f004500.png` zoom)
 
 Text starts at x=16; 19 cells are visible to the screen edge (x=320); the page-wait cursor sits near cell 18 on

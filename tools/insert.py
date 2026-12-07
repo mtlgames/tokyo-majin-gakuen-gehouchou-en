@@ -107,18 +107,20 @@ class Encoder:
         self.free = iter(font.pool(used))
         self.map = {"  ": 0x8140}
 
-    def plan(self, texts, tabs=()):
+    def plan(self, texts, tabs=(), vwf=()):
         """Fix the pair -> code map from every English text, sorted (stable across builds). tabs: "rot": "tab"
-        labels (whole word in 2 turned cells, font.word_rot)."""
+        labels (whole word in 2 turned cells, font.word_rot); vwf: proportional texts (item descriptions)."""
         need = {k for t in tabs for k in self.keys(t, "tab")}
+        need |= {k for t in vwf for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, "vwf")}
         for t in texts:
             for run, rot in self.runs(t):
                 for chunk in self.chunks(run):
                     if isinstance(chunk, str):
                         need.update(self.keys(chunk, rot))
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
-            self.map[p] = next(self.free)
-        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else
+            self.map[p] = font.prop_code(p[1]) if p[:1] == ("v",) else next(self.free)
+        self.vwf = {c for p, c in self.map.items() if p[:1] == ("v",)}  # not written into FONT1 / EXTFONT
+        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_glyph(p[1]) if p[0] == "v" else
                       font.word_rot(p[1])[p[2]] if p[0] == "t" else font.digraph_rot(*p[1])
                       for p, c in self.map.items()}
 
@@ -136,9 +138,11 @@ class Encoder:
     @staticmethod
     def keys(chunk, rot):
         """Letter pairs -> map keys: ('r', pair) for turned caption glyphs (a blank pair is the same either way);
-        ('t', word, cell) for a "tab" label."""
+        ('t', word, cell) for a "tab" label; ('v', cell) for proportional text (rot "vwf", font.prop_cells)."""
         if rot == "tab":
             return [("t", chunk, i) for i in range(2)]
+        if rot == "vwf":
+            return [("v", c) for c in chunk]
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
     @staticmethod
@@ -167,7 +171,7 @@ class Encoder:
         for c in self.chunks(text):
             if isinstance(c, str):
                 for p in self.keys(c, rot):
-                    out += self.map[p].to_bytes(2, "big")
+                    out += font.prop_bytes(self.map[p]) if p[:1] == ("v",) else self.map[p].to_bytes(2, "big")
                     drawn.add(self.map[p])
             elif c[0] == "raw":
                 out.append(c[1])
@@ -218,15 +222,42 @@ GROWN_IDS = {"DAT/MAP/BATTLE.MFP@9B0E", "DAT/MAP/BATTLE.MFP@16B6A", "DAT/MAP/BAT
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
-# Battle turn counter (第N戦 top-left, EXE 0x80024A08): kanji numerals -> digits. Tens " t" come from the numeral
-# table 0x800D4D28 (now " 1".." 9","10", + "0 " at 0x4D3C), units "u " from the debug string 0x80012EC4 (now
-# "1 ".."9 ", " 1"); 11-19 and 21+ draw two cells, not three (docs/re/hud.md). (address, original, new word)
-CODE_PATCHES = [(0x80024A50, 0x3C04800D, 0x3C048001), (0x80024A60, 0x94824D3A, 0x94822ED6),
-                (0x80024A64, 0x24844D3A, 0x24842ED6), (0x80024AFC, 0x94440014, 0x94440016),
-                (0x80024B38, 0x94640014, 0x3C048001), (0x80024B58, 0x00431021, 0x00441021),
-                (0x80024B60, 0x804A0000, 0x804A2EC2), (0x80024B64, 0x804B0001, 0x804B2EC3),
-                (0x80024B68, 0xA0AA01EE, 0xA0AA01EC), (0x80024B6C, 0xA0AB01EF, 0xA0AB01ED),
-                (0x80024B78, 0xA04001F0, 0xA04001EE), (0x80024B80, 0x24020044, 0x24020034),
+# ...but its tutorial pages' lines centred on the screen (x in half pixels) are re-centred (mscd.recentre)
+TUTORIAL_MSCD = ("DATS/EFFECT/EFCSLG.MFP", range(1138, 1149))
+# Battle turn counter (第N戦 top-left, docs/re/hud.md): "Turn 13" as text. The 第/戦 sprites are blanked
+# (gfx_menus.sim_pack); TURN_CODE replaces the numeral builder at 0x80024A08 and writes the number cells after
+# "Tu" "rn" in TURN_BUF (entry SLPS_033.30@3CC4, an unused libcd printf): 1-9 one tens-table cell " n" (0x800D4D28),
+# 10-99 tens " t" + units "u " (0x80012EC4; "0 " at 0x800D4D3C). Both draw calls read TURN_BUF, x 0x14 -> 8.
+TURN_BUF = 0x800134C4
+TURN_AT, TURN_ORIG = 0x80024A08, (0x310500FF, 0x2CA2000B)  # andi a1,t0,0xFF; sltiu v0,a1,11 (asserted)
+TURN_CODE = [  # armips, 45 words; exits to 0x80024B84 with v1 = [gp+0x8F8], v0 = 0x14 + 0x10 * cells
+    0x310500FF, 0x3C098001, 0x252934C4, 0x2CA20064, 0x14400002, 0x00000000, 0x34050063, 0x3402000A, 0x00A2001B,
+    0x00005012, 0x00005810, 0x3C03800D, 0x11400016, 0x24634D26, 0x000A1040, 0x00431021, 0x90440000, 0x90460001,
+    0xA1240004, 0xA1260005, 0x11600006, 0x3C028001, 0x000B2040, 0x00441021, 0x90442EC2, 0x10000003, 0x90462EC3,
+    0x90640016, 0x90660017, 0xA1240006, 0xA1260007, 0xA1200008, 0x8F8308F8, 0x080092E1, 0x34020054, 0x00051040,
+    0x00431021, 0x90440000, 0x90460001, 0xA1240004, 0xA1260005, 0xA1200006, 0x8F8308F8, 0x080092E1, 0x34020044]
+# Proportional text (VWF, item descriptions, docs/re/font.md): the text-draw routine 0x8003557C (per code: glyph
+# upload loop 0x80035460, sprite at x, x += 8 for codes 0x8740-0x8784 else 16) skipped bytes that lead no 2-byte
+# code. VWF_CODE (armips, in TURN_CODE's dead tail: the old numeral builder, nothing jumps or branches into it):
+# ADV (x += the 4-bit width table entry for codes 0xFAxx), DRAW / UPLOAD (a byte 0xA0-0xDF goes on as code
+# 0xFA00|byte), CELLS (strlen for the slot's cell count, + 1 per such byte), then font.prop_table() at VWF_TABLE.
+# VWF = False: descriptions in digraph cells again (desc.py WIDTH 22).
+VWF = True
+VWF_AT, VWF_ORIG, VWF_TABLE = 0x80024ABC, 0x3C02CCCC, 0x80024B58  # lui v0, 0xCCCC (old builder, asserted)
+VWF_CODE = [
+    0x3C098002, 0x00081A02, 0x2463FF06, 0x146043C8, 0x3102003F, 0x00021842, 0x01234821, 0x91294B58, 0x30420001,
+    0x00021080, 0x00494806, 0x3129000F, 0x0800D688, 0x02E9B821, 0x2462FF60, 0x2C420040, 0x104043C8, 0x00601021,
+    0x240300FA, 0x0800D5E2, 0x2694FFFF, 0x2622FF60, 0x2C420040, 0x10404289, 0x02201021, 0x241100FA, 0x0800D53B,
+    0x2652FFFF, 0x00001021, 0x90830000, 0x24840001, 0x10600005, 0x24420001, 0x2463FF60, 0x2C630040, 0x1000FFF9,
+    0x00431021, 0x03E00008, 0x2442FFFF]
+VWF_HOOKS = [(0x800359E4, 0x8FA80034, 0x080092AF), (0x800359E8, 0x00000000, 0x8FA80034),  # j ADV; lw t0,0x34(sp)
+             (0x8003577C, 0x104000A8, 0x1040BCDD), (0x800354E0, 0x10400017, 0x1040BD8B),  # beqz v0, DRAW / UPLOAD
+             (0x80033F54, 0x0C03426C, 0x0C0092CB)]  # jal strlen -> jal CELLS
+assert VWF_AT >= TURN_AT + 4 * len(TURN_CODE) and VWF_AT + 4 * len(VWF_CODE) == VWF_TABLE <= 0x80024B84 - 32
+# (address, original, new word)
+CODE_PATCHES = [(0x80024B94, 0x24060014, 0x24060008), (0x80024BD0, 0x24060015, 0x24060009),  # turn text x
+                (0x80024BA8, 0x8F8508F8, 0x3C058001), (0x80024BB0, 0x24A501EA, 0x24A534C4),  # a1 = TURN_BUF
+                (0x80024BD8, 0x8F8508F8, 0x3C058001), (0x80024BE4, 0x24A501EA, 0x24A534C4),
                 # skill-list tab 技 (one cell, y+0x14 to centre it) -> y+0x0B as 方陣: "Arts" is 2 turned cells (D28)
                 (0x80053904, 0x24E70014, 0x24E7000B), (0x800638AC, 0x24E70014, 0x24E7000B),
                 # status header, player: given name + its reading at x 0x63 = surname x + 3 cells, so a 3-syllable
@@ -303,8 +334,7 @@ FREE_EXE = [(0x80013AA4, b"GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x\n"),
             (0x80013930, b"SetGraphDebug:level:%d,type:%d reverse:%d\n"),
             (0x800134F4, b"CD_newmedia: Read error (PT:%08x)\n"), (0x8001354C, b"CD_newmedia: %d dir entries found\n"),
             (0x80013454, b"CdSearchFile: searching %s...\n"), (0x800135D0, b"CD_cachefile: %d files found\n"),
-            (0x80013490, b"CD_newmedia: Read error in cd_read(PVD)\n"),
-            (0x800134C4, b"CD_newmedia: Disc format error in cd_read(PVD)\n")]
+            (0x80013490, b"CD_newmedia: Read error in cd_read(PVD)\n")]  # 0x800134C4: TURN_BUF
 
 
 def exe_off(addr):
@@ -501,10 +531,13 @@ def main(argv=None):
     stays = set().union(*map(codes, stays_jp))  # codes the Japanese left in the build still draws
     rot_k = kana_rot_k(used, stays)
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
+    from batches import desc_lines  # lazy: batches imports insert
+    vwf = desc_lines() if VWF else frozenset()  # item description lines: proportional cells (font.prop_cells)
+    rot_of = {id(e): "vwf" if e["id"] in vwf else e.get("rot", False) for _, e, _ in strings}
     enc.plan([t for t, english in pages.values() if english]
-             + [("{fi}" if e.get("rot") else "") + t for _, e, t in strings if e.get("rot") != "tab"]
+             + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if rot_of[id(e)] not in ("tab", "vwf")]
              + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
-             [t for _, e, t in strings if e.get("rot") == "tab"])
+             [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"])
     kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
     enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
     enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})
@@ -601,7 +634,7 @@ def main(argv=None):
     for d, e, text in strings:
         jp = TBL.encode(e["jp"])
         new_drawn = set()
-        b = enc.run(text, True, new_drawn, e.get("rot", False))  # rot: a vertical label, glyphs turned (D28)
+        b = enc.run(text, True, new_drawn, rot_of[id(e)])  # rot: a vertical label, glyphs turned (D28); "vwf"
         # drawn_as: the JP text whose packs draw this string (a slot reused for another screen: CODE_PATCHES)
         drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn))
         if e["id"] in moved:  # written to FREE_EXE, references repointed, old slot zeroed
@@ -633,6 +666,17 @@ def main(argv=None):
             o = exe_off(addr)
             assert f[o:o + 4] == old.to_bytes(4, "little"), f"EXE {addr:08X}: not the original code"
             f[o:o + 4] = new.to_bytes(4, "little")
+        o = exe_off(TURN_AT)
+        assert f[o:o + 8] == b"".join(w.to_bytes(4, "little") for w in TURN_ORIG), "TURN_AT: not the original code"
+        f[o:o + 4 * len(TURN_CODE)] = b"".join(w.to_bytes(4, "little") for w in TURN_CODE)
+        if VWF:
+            o = exe_off(VWF_AT)
+            assert f[o:o + 4] == VWF_ORIG.to_bytes(4, "little"), "VWF_AT: not the original code"
+            f[o:o + 4 * len(VWF_CODE) + 32] = b"".join(w.to_bytes(4, "little") for w in VWF_CODE) + font.prop_table()
+            for addr, old, new in VWF_HOOKS:
+                o = exe_off(addr)
+                assert f[o:o + 4] == old.to_bytes(4, "little"), f"VWF hook {addr:08X}: not the original code"
+                f[o:o + 4] = new.to_bytes(4, "little")
         at, orig = NAME_ROT
         assert f[exe_off(at):exe_off(at) + len(orig)] == orig, "NAME_ROT: not the original bytes"
         code = b"".join((w | rot_k if i == 12 else w).to_bytes(4, "little") for i, w in enumerate(NAME_ROT_CODE))
@@ -660,7 +704,11 @@ def main(argv=None):
             ents = mfp.parse(f)[1]
             def entry(k, t):  # credits / tutorial lines: x redone for the English width (mscd.place)
                 m = f[ents[k][1]:ents[k][1] + ents[k][2]]
-                return mscd.rebuild(mscd.place(m, t) if rel in PLACED_MSCD else m, t)
+                if rel in PLACED_MSCD:
+                    m = mscd.place(m, t)
+                elif rel == TUTORIAL_MSCD[0] and k in TUTORIAL_MSCD[1]:
+                    m = mscd.recentre(m, t)
+                return mscd.rebuild(m, t)
             blob(rel)[:] = mfp.rebuild(f, {k: entry(k, t) for k, t in texts.items()})
             continue
         k, lo, hi, _ = GROWN_LISTS[rel]
@@ -678,13 +726,13 @@ def main(argv=None):
         n = int.from_bytes(f[:4], "little")
         index = {int.from_bytes(f[4 + 2 * i:6 + 2 * i], "little"): 4 + 2 * n + 64 * i for i in range(n)}
         for c, g in enc.glyph.items():
-            if c != 0x8140 and c in index:
+            if c != 0x8140 and c in index and c not in enc.vwf:  # vwf: FONT1's own 0x87xx symbols stay
                 f[index[c]:index[c] + 64] = g
     # EXTFONT.MFP sheets (font.EXT_LEADS): the player name and the staff roll draw from them
     f = blob(EXTFONT)
     ents = mfp.parse(bytes(f))[1]
     for c, g in enc.glyph.items():
-        if c != 0x8140 and c >> 8 in font.EXT_LEADS:
+        if c != 0x8140 and c >> 8 in font.EXT_LEADS and c not in enc.vwf:
             _, o, s = ents[font.EXT_LEADS.index(c >> 8)]
             tim = f[o:o + s]
             font.ext_put(tim, c, g)

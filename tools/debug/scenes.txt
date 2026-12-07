@@ -15,6 +15,7 @@ disc_prompt save 11 card=work/saves/ep01_end.mcd+ep15
 sched save 2 card=work/saves/ep01_end.mcd route=circle,w300
 sched_triangle save 2 card=work/saves/ep01_end.mcd route=circle,w300,triangle,w300
 eq_test save 2 card=work/saves/ep01_end.mcd+0x1BE0=4+0x140F=0x001a+0x1411=0+0x1413=0x011a+0x1415=0+0x1417=0x0500+0x1419=0+0x141B=0x0200+0x141D=0x0101 route=circle,w300,triangle,w300
+eq_detail save 2 card=work/saves/ep01_end.mcd+0x1BE0=4+0x140F=0x001a+0x1411=0+0x1413=0x011a+0x1415=0+0x1417=0x0500+0x1419=0+0x141B=0x0200+0x141D=0x0101 route=circle,w300,triangle,w300,square,w200
 eq_empty save 2 card=work/saves/ep01_end.mcd+0x1BE0=0 route=circle,w300,triangle,w300
 sched_square save 2 card=work/saves/ep01_end.mcd route=circle,w300,square,w300
 sched_square_open save 2 card=work/saves/ep01_end.mcd route=circle,w300,square,w300,circle,w300
@@ -85,6 +86,7 @@ b000 save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w900
 # battle screens (b000, the ep-5 tutorial battle): command menu after the help box, then one submenu each
 b000_waza save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,down*8,w200,circle*8,w300
 b000_tri save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,triangle*8,w400
+b000_item save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,down*8,w100,down*8,w200,circle*8,w300
 b000_start save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,start*8,w400
 b000_square save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,square*8,w400
 # 戦術指南 tutorial page (EFCSLG MSCD, battle heap: hung when STATIC.FPK grew, docs/re/font.md): play session tc

@@ -153,8 +153,8 @@
     "SLPS_033.30.w+C5544"
    ],
    "jp": "　　　　終了しますか？",
-   "en": "      turn?",
-   "tl": "      turn?"
+   "en": "        turn?",
+   "tl": "        turn?"
   },
   {
    "id": "SLPS_033.30@CA8",
@@ -167,8 +167,8 @@
     "SLPS_033.30.w+C5540"
    ],
    "jp": "味方のターンを　　　　",
-   "en": "End your party's",
-   "tl": "End your party's"
+   "en": "   End your party's",
+   "tl": "   End your party's"
   },
   {
    "id": "SLPS_033.30@D20",
@@ -181,8 +181,8 @@
     "SLPS_033.30.w+C5570"
    ],
    "jp": "　　　持っていません",
-   "en": "      items.",
-   "tl": "      items."
+   "en": "   usable items.",
+   "tl": "   usable items."
   },
   {
    "id": "SLPS_033.30@D38",
@@ -195,8 +195,8 @@
     "SLPS_033.30.w+C556C"
    ],
    "jp": "使用可能な道具を　　",
-   "en": "You have no usable",
-   "tl": "You have no usable"
+   "en": "    You have no",
+   "tl": "    You have no"
   },
   {
    "id": "SLPS_033.30@F64",
@@ -279,8 +279,8 @@
     "SLPS_033.30.w+C5588"
    ],
    "jp": "　　　　　捨てますか？",
-   "en": "    to discard?",
-   "tl": "    to discard?"
+   "en": "     to discard?",
+   "tl": "     to discard?"
   },
   {
    "id": "SLPS_033.30@1040",
@@ -293,8 +293,8 @@
     "SLPS_033.30.w+C5584"
    ],
    "jp": "どちらの装備品を　　　",
-   "en": "Which equipment",
-   "tl": "Which equipment"
+   "en": "   Which equipment",
+   "tl": "   Which equipment"
   },
   {
    "id": "SLPS_033.30@1058",
@@ -307,8 +307,8 @@
     "SLPS_033.30.w+C5590"
    ],
    "jp": "　　　何か捨てますか？",
-   "en": "  Discard one?",
-   "tl": "  Discard one?"
+   "en": "     Discard one?",
+   "tl": "     Discard one?"
   },
   {
    "id": "SLPS_033.30@1070",
@@ -321,8 +321,8 @@
     "SLPS_033.30.w+C558C"
    ],
    "jp": "装備品がいっぱいです　",
-   "en": "Equipment is full.",
-   "tl": "Equipment is full."
+   "en": "  Equipment is full.",
+   "tl": "  Equipment is full."
   },
   {
    "id": "SLPS_033.30@1088",
@@ -335,8 +335,8 @@
     "SLPS_033.30.w+C5598"
    ],
    "jp": "　　　　　よろしいですか？",
-   "en": "  equipment. OK?",
-   "tl": "  equipment. OK?"
+   "en": "      equipment. OK?",
+   "tl": "      equipment. OK?"
   },
   {
    "id": "SLPS_033.30@10A4",
@@ -349,8 +349,8 @@
     "SLPS_033.30.w+C5594"
    ],
    "jp": "取得装備品をあきらめます　",
-   "en": "You'll give up the new",
-   "tl": "You'll give up the new"
+   "en": "  You'll give up the new",
+   "tl": "  You'll give up the new"
   },
   {
    "id": "SLPS_033.30@10C0",
@@ -363,8 +363,8 @@
     "SLPS_033.30.w+C55A0"
    ],
    "jp": "　この品を捨てますか？",
-   "en": "discard this one?",
-   "tl": "discard this one?"
+   "en": "  discard this one?",
+   "tl": "  discard this one?"
   },
   {
    "id": "SLPS_033.30@10D8",
@@ -729,8 +729,8 @@
     "SLPS_033.30.w+C5608"
    ],
    "jp": "　　　　　やり直しますか？",
-   "en": "     start over?",
-   "tl": "     start over?"
+   "en": "       start over?",
+   "tl": "       start over?"
   },
   {
    "id": "SLPS_033.30@143C",
@@ -743,8 +743,8 @@
     "SLPS_033.30.w+C5604"
    ],
    "jp": "セーブデータをロードして　",
-   "en": "load saved data and",
-   "tl": "load saved data and"
+   "en": "   Load saved data and",
+   "tl": "   Load saved data and"
   },
   {
    "id": "SLPS_033.30@1458",
@@ -757,8 +757,8 @@
     "SLPS_033.30.w+C5614"
    ],
    "jp": "　　　　　よろしいですか？",
-   "en": "  equipment. OK?",
-   "tl": "  equipment. OK?"
+   "en": "       Is that OK?",
+   "tl": "       Is that OK?"
   },
   {
    "id": "SLPS_033.30@1474",
@@ -771,8 +771,8 @@
     "SLPS_033.30.w+C5610"
    ],
    "jp": "　　失われてしまいますが　",
-   "en": "  will be lost, but",
-   "tl": "  will be lost, but"
+   "en": "      will be lost.",
+   "tl": "      will be lost."
   },
   {
    "id": "SLPS_033.30@1490",
@@ -785,8 +785,8 @@
     "SLPS_033.30.w+C560C"
    ],
    "jp": "現在のゲームデータは　　　",
-   "en": "Current game data",
-   "tl": "Current game data"
+   "en": "    Current game data",
+   "tl": "    Current game data"
   },
   {
    "id": "SLPS_033.30@14C4",
@@ -1614,6 +1614,21 @@
    "drawn_as": "壱弐参四伍六七八九拾",
    "jp": "敵人数 = %d , 霊場 = %d[0A]",
    "en": "1 2 3 4 5 6 7 8 9  1"
+  },
+  {
+   "id": "SLPS_033.30@3CC4",
+   "path": "",
+   "off": 15556,
+   "max": 12,
+   "term": "20",
+   "kind": "exe",
+   "addr": "800134C4",
+   "refs": [],
+   "note": "hand-added: unused libcd printf reused as the turn counter's text buffer (insert.TURN_BUF): \"Turn\" + the number cells TURN_CODE writes",
+   "drawn_as": "壱弐参四伍六七八九拾",
+   "jp": "CD_newmedia:",
+   "en": "Turn",
+   "tl": "Turn"
   },
   {
    "id": "SLPS_033.30@36FC",
@@ -3426,8 +3441,8 @@
     "SLPS_033.30+2A510"
    ],
    "jp": "はい",
-   "en": "Yes",
-   "tl": "Yes"
+   "en": " Yes",
+   "tl": " Yes"
   },
   {
    "id": "SLPS_033.30@D3C48",
@@ -3440,8 +3455,8 @@
     "SLPS_033.30+2A544"
    ],
    "jp": "いいえ",
-   "en": "No",
-   "tl": "No"
+   "en": "  No",
+   "tl": "  No"
   },
   {
    "id": "SLPS_033.30@D3C94",

@@ -36,7 +36,13 @@ def slots():
             if e["kind"] != "noise":
                 for rel in d["files"]:
                     out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
-    for addr, _, _ in insert.CODE_PATCHES:  # the turn-counter code words
+    for addr, _, _ in insert.CODE_PATCHES:  # single code words (turn-counter draws, tab y, name x)
+        out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
+    o = insert.exe_off(insert.TURN_AT)  # the turn-counter builder
+    out.setdefault(insert.EXE, []).append((o, o + 4 * len(insert.TURN_CODE)))
+    o = insert.exe_off(insert.VWF_AT)  # proportional text: routines + width table, and their hooks
+    out.setdefault(insert.EXE, []).append((o, o + 4 * len(insert.VWF_CODE) + 32))
+    for addr, _, _ in insert.VWF_HOOKS:
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
     at, orig = insert.NAME_ROT  # card-name strcpy + its table, and the two jals to it
     out.setdefault(insert.EXE, []).append((insert.exe_off(at), insert.exe_off(at) + len(orig)))

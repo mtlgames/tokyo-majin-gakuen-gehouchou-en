@@ -4,6 +4,36 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session ca (2026-12-07, owner: "was it compromised? use a different font and render method", game-like font;
+  uncommitted, on top of bz):** item descriptions now draw in a proportional font (D40, docs/re/font.md): one-byte
+  letters 0xA0-0xDF through the table text routine 0x8003557C (`insert.VWF`, 47 words in TURN_CODE's dead tail +
+  5 hooks), PT Sans Narrow 14 2bpp (`font.prop_*`). 28 bytes / 176 px a line (`desc.fits`, box `item.vwf` px):
+  ~75 letters per 3-line description vs 66. All 625 re-expanded from the JP (`work/tl/ds01-08`; the 66-letter
+  versions in `work/tl/ds_short/`), merged; build writecheck 0, check 0. Seen: equip detail, shop
+  (`work/qa/vwf_zoom2.png`), hub / hensei / shikigami / b001 load. **Open:** battle item menu / item-drop box not
+  seen (b000_item / b000_waza routes land on an enemy unit); new terms to add to glossary.md: 神行法 Divine Walk,
+  十絶陣 Ten Arrays, 里見八犬士 Eight Dogs; translator UNSURE lists (Saitai Ouya, Menghuo Yougui, Bichuwa,
+  Little Li Guang) not reviewed. First try (2-letter proportional cells, ~800 glyphs) grew PLAN to 2559 glyphs and
+  every menu hung: keep VWF glyph count small (D24).
+- **Session bz (2026-12-06, owner screenshot report, uncommitted):** (1) New Game intro card `OPENING.MFP` TIM 10
+  (遠き動乱の世…《幕末》) was in no gfx table: drawn in `gfx_bgpic.py` NARR; also missed BGPIC 33 (嘉永元年 師走) and
+  862 (明治元年 春) -> DATE. Not seen in game (mode 25 stays black in Redux). (2) Yes/No `SLPS@D3C40/48` padded
+  " Yes" / "  No" to centre in the 3-cell bars (name-entry confirm; not seen: name_entry route fails). (3) EFCSLG
+  tutorial x is in half pixels (JP centred lines: x + width = 320): `mscd.recentre` for entries 1138-1148
+  (`insert.TUTORIAL_MSCD`, test `test_mscd_recentre`); icon-gap lines keep x. (4) Icon legends (1140/1141 rows)
+  rebuilt cell-aligned (word right after its icon cell); "Rasetsu" = `ラせつ` (romaji kana glyphs, 3 cells; ids in
+  `batches.KANA_NAMES`, D39); Knockback -> Knock in the legend. (6) 2-3 line alert prompts (`SLPS@CA8..1490`, table
+  .w+C5540) centred; seen `work/qa/regen/b000_tactics/final.png`. Dedupe mistranslations fixed: EFCSLG 説明します
+  "colors." x3, 表しています "are strong.", SLPS@1458 "equipment. OK?" (load prompt). Build b2535047/e53e4c16/06d3046f,
+  check 0, smoke ok. (5) Turn counter now text "Turn 13" (`insert.TURN_CODE`, docs/re/hud.md; 第/戦 sprites
+  blank): seen `work/qa/turn_b001.png`, 2-11 by one `work/qa/turn_seq3.png`. (7) Item descriptions had been
+  translated line by line and deduped on identical JP lines (shared lines carried another item's words): all 625
+  re-translated whole (`tools/desc.py`, `work/tl/ds01-08`), fitted to the 3x22 box, merged. Glossary on description
+  lines is now judged on the whole text by `desc.py check` (`batches.desc_lines` skips them; the 42 per-line
+  "desc28 rewrap" waivers dropped, SIKI ones kept). Seen: shop `work/qa/regen/shop_sell/warp.png`, equip detail
+  `work/qa/regen/eq_detail/warp.png` (new scene). Build 5e1c3e4d/08d9019d/d8f38910, check 0. Translator trims
+  (lore names dropped to fit) listed in their reports only, not reviewed by a reviewer agent.
+  Tutorial pages 1140/1141/1148 not seen in game: `b000_tactics` route now opens the unit menu (needs a new route).
 - **Session by (2026-12-06, owner): English player names = romaji kana (D38) + vertical save card (D37)**.
   SAVELOAD@2BC `"rot"`; kana glyphs drawn as romaji everywhere; card turns them (`insert.NAME_ROT`, kana + K);
   reading furigana blank; status-header gap. Seen: picker `work/qa/ne1|ne2/final.png` (hira/kata grids),

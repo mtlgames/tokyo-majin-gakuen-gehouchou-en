@@ -39,8 +39,8 @@
    "max": 28,
    "kind": "field",
    "jp": "薬草を混ぜた薬。生命力　　　",
-   "en": "with several herbs.",
-   "tl": "with several herbs."
+   "en": "mixed with several herbs.",
+   "tl": "mixed with several herbs."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2C5",
@@ -78,8 +78,8 @@
    "max": 28,
    "kind": "field",
    "jp": "塩で味付けし、竹の皮に　　　",
-   "en": "Salted rice in bamboo",
-   "tl": "Salted rice in bamboo"
+   "en": "Classic trail food, salted",
+   "tl": "Classic trail food, salted"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@350",
@@ -88,8 +88,8 @@
    "max": 28,
    "kind": "field",
    "jp": "包んだ携帯食の定番。生　　　",
-   "en": "bark: travel staple.",
-   "tl": "bark: travel staple."
+   "en": "and wrapped in bamboo",
+   "tl": "and wrapped in bamboo"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@36D",
@@ -98,8 +98,8 @@
    "max": 28,
    "kind": "field",
    "jp": "命力が少し回復する。　　　　",
-   "en": "Restores a little HP.",
-   "tl": "Restores a little HP."
+   "en": "bark. Restores a little HP.",
+   "tl": "bark. Restores a little HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3AD",
@@ -127,8 +127,8 @@
    "max": 28,
    "kind": "field",
    "jp": "しっとりとした柔らかさ　　　",
-   "en": "Moist, soft dumplings",
-   "tl": "Moist, soft dumplings"
+   "en": "Soft, moist dango",
+   "tl": "Soft, moist dango"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3F8",
@@ -137,8 +137,8 @@
    "max": 28,
    "kind": "field",
    "jp": "と素直な味付けの団子。　　　",
-   "en": "with honest flavor.",
-   "tl": "with honest flavor."
+   "en": "with an honest flavor.",
+   "tl": "with an honest flavor."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@415",
@@ -176,8 +176,8 @@
    "max": 28,
    "kind": "field",
    "jp": "とろ火でじっくり焼いた　　　",
-   "en": "Hard soy rice cracker",
-   "tl": "Hard soy rice cracker"
+   "en": "Hard soy senbei slowly",
+   "tl": "Hard soy senbei slowly"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4A0",
@@ -186,8 +186,8 @@
    "max": 28,
    "kind": "field",
    "jp": "堅焼き醤油煎餅。生命力　　　",
-   "en": "baked slow on low heat",
-   "tl": "baked slow on low heat"
+   "en": "baked over low heat.",
+   "tl": "baked over low heat."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4BD",
@@ -225,8 +225,8 @@
    "max": 28,
    "kind": "field",
    "jp": "庶民向けに作られた鮨。　　　",
-   "en": "Sushi for common folk.",
-   "tl": "Sushi for common folk."
+   "en": "Sushi made for common",
+   "tl": "Sushi made for common"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@548",
@@ -235,8 +235,8 @@
    "max": 28,
    "kind": "field",
    "jp": "安価だがネタが新鮮で美　　　",
-   "en": "Cheap, fresh, tasty.",
-   "tl": "Cheap, fresh, tasty."
+   "en": "folk. Cheap, but fresh and",
+   "tl": "folk. Cheap, but fresh and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@565",
@@ -245,8 +245,8 @@
    "max": 28,
    "kind": "field",
    "jp": "味。生命力が少し回復。　　　",
-   "en": "Restores a little HP.",
-   "tl": "Restores a little HP."
+   "en": "tasty. Restores a little HP.",
+   "tl": "tasty. Restores a little HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5A5",
@@ -274,8 +274,8 @@
    "max": 28,
    "kind": "field",
    "jp": "薩摩芋を薄く切って乾燥　　　",
-   "en": "Thin slices of sweet",
-   "tl": "Thin slices of sweet"
+   "en": "Thin-sliced dried",
+   "tl": "Thin-sliced dried"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5F0",
@@ -284,8 +284,8 @@
    "max": 28,
    "kind": "field",
    "jp": "させたもの。生命力が少　　　",
-   "en": "potato left to dry.",
-   "tl": "potato left to dry."
+   "en": "sweet potato.",
+   "tl": "sweet potato."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@60D",
@@ -323,8 +323,8 @@
    "max": 28,
    "kind": "field",
    "jp": "新鮮な野菜を五十年もの　　　",
-   "en": "Fresh veg, pickled in",
-   "tl": "Fresh veg, pickled in"
+   "en": "Fresh vegetables",
+   "tl": "Fresh vegetables"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@698",
@@ -333,8 +333,8 @@
    "max": 28,
    "kind": "field",
    "jp": "のぬかでつけた浅漬け。　　　",
-   "en": "bran aged 50 years.",
-   "tl": "bran aged 50 years."
+   "en": "quick-pickled in 50-year-old",
+   "tl": "quick-pickled in 50-year-old"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6B5",
@@ -343,8 +343,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生命力が少し回復する。　　　",
-   "en": "Restores a little HP.",
-   "tl": "Restores a little HP."
+   "en": "bran. Restores a little HP.",
+   "tl": "bran. Restores a little HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6F5",
@@ -372,8 +372,8 @@
    "max": 28,
    "kind": "field",
    "jp": "あんこがたっぷり詰まっ　　　",
-   "en": "Bean-packed manju,",
-   "tl": "Bean-packed manju,"
+   "en": "Japanese manju packed",
+   "tl": "Japanese manju packed"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@740",
@@ -382,8 +382,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た和饅頭。犬神の好物。　　　",
-   "en": "Inugami's favorite.",
-   "tl": "Inugami's favorite."
+   "en": "with bean paste. Inugami's",
+   "tl": "with bean paste. Inugami's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@75D",
@@ -392,8 +392,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生命力の最大値が上昇。　　　",
-   "en": "Raises max HP.",
-   "tl": "Raises max HP."
+   "en": "favorite. Raises max HP.",
+   "tl": "favorite. Raises max HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@801",
@@ -461,8 +461,8 @@
    "max": 28,
    "kind": "field",
    "jp": "魚のすり身を油で揚げた　　　",
-   "en": "Ground fish paste",
-   "tl": "Ground fish paste"
+   "en": "Fish paste fried",
+   "tl": "Fish paste fried"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@8F4",
@@ -471,8 +471,8 @@
    "max": 28,
    "kind": "field",
    "jp": "もの。あつあつを頂くの　　　",
-   "en": "fried in oil. Best",
-   "tl": "fried in oil. Best"
+   "en": "in oil. Best eaten",
+   "tl": "in oil. Best eaten"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@911",
@@ -481,8 +481,8 @@
    "max": 28,
    "kind": "field",
    "jp": "が最高。　　　　　　　　　　",
-   "en": "enjoyed piping hot.",
-   "tl": "enjoyed piping hot."
+   "en": "piping hot.",
+   "tl": "piping hot."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@951",
@@ -510,8 +510,8 @@
    "max": 28,
    "kind": "field",
    "jp": "新鮮な小魚や貝などを濃　　　",
-   "en": "Small fish and shell-",
-   "tl": "Small fish and shell-"
+   "en": "Small fish and shellfish",
+   "tl": "Small fish and shellfish"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@99C",
@@ -520,8 +520,8 @@
    "max": 28,
    "kind": "field",
    "jp": "い醤油で煮つけた佃煮。　　　",
-   "en": "fish simmered in soy.",
-   "tl": "fish simmered in soy."
+   "en": "simmered in rich soy. Good",
+   "tl": "simmered in rich soy. Good"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@9B9",
@@ -530,8 +530,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ご飯のお供、お土産に。　　　",
-   "en": "With rice, or as gift.",
-   "tl": "With rice, or as gift."
+   "en": "with rice, or as a gift.",
+   "tl": "with rice, or as a gift."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@9F9",
@@ -569,8 +569,8 @@
    "max": 28,
    "kind": "field",
    "jp": "仙丹の一種。生命力を大　　　",
-   "en": "by Taoist alchemy.",
-   "tl": "by Taoist alchemy."
+   "en": "through Taoist alchemy.",
+   "tl": "through Taoist alchemy."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@A61",
@@ -579,8 +579,8 @@
    "max": 28,
    "kind": "field",
    "jp": "きく回復させる。　　　　　　",
-   "en": "Greatly restores HP.",
-   "tl": "Greatly restores HP."
+   "en": "Restores a lot of HP.",
+   "tl": "Restores a lot of HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@AA1",
@@ -608,8 +608,8 @@
    "max": 28,
    "kind": "field",
    "jp": "鯵の干物。ご飯、味噌汁　　　",
-   "en": "Dried horse mackerel.",
-   "tl": "Dried horse mackerel."
+   "en": "Dried aji. A breakfast",
+   "tl": "Dried aji. A breakfast"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@AEC",
@@ -618,8 +618,8 @@
    "max": 28,
    "kind": "field",
    "jp": "と共に朝食に欠かせない　　　",
-   "en": "A breakfast staple.",
-   "tl": "A breakfast staple."
+   "en": "must with rice and miso",
+   "tl": "must with rice and miso"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@B09",
@@ -628,8 +628,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。生命力を大きく回復。　　　",
-   "en": "Greatly restores HP.",
-   "tl": "Greatly restores HP."
+   "en": "soup. Restores a lot of HP.",
+   "tl": "soup. Restores a lot of HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@B49",
@@ -657,8 +657,8 @@
    "max": 28,
    "kind": "field",
    "jp": "稲荷神社に奉られる宇迦　　　",
-   "en": "Mochi for Ukanomitama,",
-   "tl": "Mochi for Ukanomitama,"
+   "en": "Mochi for Uka-no-Mitama,",
+   "tl": "Mochi for Uka-no-Mitama,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@B94",
@@ -667,8 +667,8 @@
    "max": 28,
    "kind": "field",
    "jp": "之御霊神に供える餅。生　　　",
-   "en": "god of Inari shrines.",
-   "tl": "god of Inari shrines."
+   "en": "enshrined at Inari shrines.",
+   "tl": "enshrined at Inari shrines."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@BB1",
@@ -677,8 +677,8 @@
    "max": 28,
    "kind": "field",
    "jp": "命力が大きく回復。　　　　　",
-   "en": "Greatly restores HP.",
-   "tl": "Greatly restores HP."
+   "en": "Restores a lot of HP.",
+   "tl": "Restores a lot of HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@BF1",
@@ -706,8 +706,8 @@
    "max": 28,
    "kind": "field",
    "jp": "京都の伝統的な和菓子。　　　",
-   "en": "Classic Kyoto sweet,",
-   "tl": "Classic Kyoto sweet,"
+   "en": "A traditional Kyoto sweet,",
+   "tl": "A traditional Kyoto sweet,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@C3C",
@@ -716,8 +716,8 @@
    "max": 28,
    "kind": "field",
    "jp": "上品な甘みが人気の秘密　　　",
-   "en": "loved for its delicacy",
-   "tl": "loved for its delicacy"
+   "en": "loved for its refined taste.",
+   "tl": "loved for its refined taste."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@C59",
@@ -726,8 +726,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。生命力が大きく回復。　　　",
-   "en": "Greatly restores HP.",
-   "tl": "Greatly restores HP."
+   "en": "Restores a lot of HP.",
+   "tl": "Restores a lot of HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@C99",
@@ -755,8 +755,8 @@
    "max": 28,
    "kind": "field",
    "jp": "陰長生が創った仙丹で、　　　",
-   "en": "Yin Changsheng's pill,",
-   "tl": "Yin Changsheng's pill,"
+   "en": "Yin Changsheng's elixir,",
+   "tl": "Yin Changsheng's elixir,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@CE4",
@@ -765,8 +765,8 @@
    "max": 28,
    "kind": "field",
    "jp": "昇天できるといわれる。　　　",
-   "en": "said to grant ascent.",
-   "tl": "said to grant ascent."
+   "en": "said to let one ascend to",
+   "tl": "said to let one ascend to"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@D01",
@@ -775,8 +775,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生命力が全て回復する。　　　",
-   "en": "Fully restores HP.",
-   "tl": "Fully restores HP."
+   "en": "heaven. Fully restores HP.",
+   "tl": "heaven. Fully restores HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@D41",
@@ -844,8 +844,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ウェールズの森に住む小　　　",
-   "en": "Glittering dust from",
-   "tl": "Glittering dust from"
+   "en": "Glittering scales from the",
+   "tl": "Glittering scales from the"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@E34",
@@ -854,8 +854,8 @@
    "max": 28,
    "kind": "field",
    "jp": "妖精の羽から取れる煌く　　　",
-   "en": "Welsh fairies' wings.",
-   "tl": "Welsh fairies' wings."
+   "en": "wings of Welsh forest",
+   "tl": "wings of Welsh forest"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@E51",
@@ -864,8 +864,8 @@
    "max": 28,
    "kind": "field",
    "jp": "鱗粉。生命力を全回復。　　　",
-   "en": "Fully restores HP.",
-   "tl": "Fully restores HP."
+   "en": "fairies. Fully restores HP.",
+   "tl": "fairies. Fully restores HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@E91",
@@ -973,8 +973,8 @@
    "max": 28,
    "kind": "field",
    "jp": "つきたての小豆餅。三方　　　",
-   "en": "Azuki mochi, eaten by",
-   "tl": "Azuki mochi, eaten by"
+   "en": "Fresh azuki mochi the",
+   "tl": "Fresh azuki mochi the"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@104C",
@@ -983,8 +983,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ヶ原で敗走した徳川軍が　　　",
-   "en": "Tokugawa, routed at",
-   "tl": "Tokugawa, routed at"
+   "en": "Tokugawa army ate fleeing",
+   "tl": "Tokugawa army ate fleeing"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1069",
@@ -993,8 +993,8 @@
    "max": 28,
    "kind": "field",
    "jp": "食べた。行動力が回復。　　　",
-   "en": "Mikatagahara. Heals AP",
-   "tl": "Mikatagahara. Heals AP"
+   "en": "Mikatagahara. Restores AP.",
+   "tl": "Mikatagahara. Restores AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@10A9",
@@ -1022,8 +1022,8 @@
    "max": 28,
    "kind": "field",
    "jp": "深川名物の花梨糖。黒糖　　　",
-   "en": "Fukagawa's karinto.",
-   "tl": "Fukagawa's karinto."
+   "en": "Fukagawa's famous karintou.",
+   "tl": "Fukagawa's famous karintou."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@10F4",
@@ -1032,8 +1032,8 @@
    "max": 28,
    "kind": "field",
    "jp": "は健康にもよく、美味。　　　",
-   "en": "Healthy brown sugar.",
-   "tl": "Healthy brown sugar."
+   "en": "Brown sugar is healthy and",
+   "tl": "Brown sugar is healthy and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1111",
@@ -1042,8 +1042,8 @@
    "max": 28,
    "kind": "field",
    "jp": "行動力が少し回復。　　　　　",
-   "en": "Restores a little AP.",
-   "tl": "Restores a little AP."
+   "en": "tasty. Restores a little AP.",
+   "tl": "tasty. Restores a little AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1151",
@@ -1071,8 +1071,8 @@
    "max": 28,
    "kind": "field",
    "jp": "笹で包んだ草団子。甘さ　　　",
-   "en": "Leaf-wrapped herb",
-   "tl": "Leaf-wrapped herb"
+   "en": "Herb dango in bamboo",
+   "tl": "Herb dango in bamboo"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@119C",
@@ -1081,8 +1081,8 @@
    "max": 28,
    "kind": "field",
    "jp": "控えめの餡が美味。行動　　　",
-   "en": "dumplings, mild azuki.",
-   "tl": "dumplings, mild azuki."
+   "en": "leaf, with mild, tasty bean",
+   "tl": "leaf, with mild, tasty bean"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@11B9",
@@ -1091,8 +1091,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力が少し回復。　　　　　　　",
-   "en": "Restores a little AP.",
-   "tl": "Restores a little AP."
+   "en": "paste. Restores a little AP.",
+   "tl": "paste. Restores a little AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@11F9",
@@ -1120,8 +1120,8 @@
    "max": 28,
    "kind": "field",
    "jp": "もち米を麹で醸して造っ　　　",
-   "en": "Mochi rice brewed with",
-   "tl": "Mochi rice brewed with"
+   "en": "Fragrant chilled summer sake",
+   "tl": "Fragrant chilled summer sake"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1244",
@@ -1130,8 +1130,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た香りのいい夏の冷酒。　　　",
-   "en": "koji; a summer cooler.",
-   "tl": "koji; a summer cooler."
+   "en": "brewed from sticky rice and",
+   "tl": "brewed from sticky rice and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1261",
@@ -1140,8 +1140,8 @@
    "max": 28,
    "kind": "field",
    "jp": "行動力が少し回復する。　　　",
-   "en": "Restores a little AP.",
-   "tl": "Restores a little AP."
+   "en": "koji. Restores a little AP.",
+   "tl": "koji. Restores a little AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@12A1",
@@ -1169,8 +1169,8 @@
    "max": 28,
    "kind": "field",
    "jp": "上品な甘さの餡と柔らか　　　",
-   "en": "Elegantly sweet bean",
-   "tl": "Elegantly sweet bean"
+   "en": "A gem with soft texture",
+   "tl": "A gem with soft texture"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@12EC",
@@ -1179,8 +1179,8 @@
    "max": 28,
    "kind": "field",
    "jp": "さにこだわりぬいた逸品　　　",
-   "en": "paste, perfectly soft.",
-   "tl": "paste, perfectly soft."
+   "en": "and refined, sweet bean",
+   "tl": "and refined, sweet bean"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1309",
@@ -1189,8 +1189,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。行動力が少し回復。　　　　",
-   "en": "Restores a little AP.",
-   "tl": "Restores a little AP."
+   "en": "paste. Restores a little AP.",
+   "tl": "paste. Restores a little AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1349",
@@ -1218,8 +1218,8 @@
    "max": 28,
    "kind": "field",
    "jp": "酢飯に海老や錦糸卵など　　　",
-   "en": "Vinegar rice topped",
-   "tl": "Vinegar rice topped"
+   "en": "Vinegared rice topped",
+   "tl": "Vinegared rice topped"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1394",
@@ -1228,8 +1228,8 @@
    "max": 28,
    "kind": "field",
    "jp": "を散らした鮨。行動力が　　　",
-   "en": "with shrimp, egg, etc.",
-   "tl": "with shrimp, egg, etc."
+   "en": "with shrimp, egg strips and",
+   "tl": "with shrimp, egg strips and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@13B1",
@@ -1238,8 +1238,8 @@
    "max": 28,
    "kind": "field",
    "jp": "大きく回復する。　　　　　　",
-   "en": "Greatly restores AP.",
-   "tl": "Greatly restores AP."
+   "en": "more. Restores a lot of AP.",
+   "tl": "more. Restores a lot of AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@13F1",
@@ -1267,8 +1267,8 @@
    "max": 28,
    "kind": "field",
    "jp": "中国の道士葛洪の肘後法　　　",
-   "en": "Elixir in Ge Hong's",
-   "tl": "Elixir in Ge Hong's"
+   "en": "An elixir recorded in",
+   "tl": "An elixir recorded in"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@143C",
@@ -1277,8 +1277,8 @@
    "max": 28,
    "kind": "field",
    "jp": "に記された仙薬。行動力　　　",
-   "en": "Zhouhou Fang (Taoist).",
-   "tl": "Zhouhou Fang (Taoist)."
+   "en": "Taoist Ge Hong's Zhouhou",
+   "tl": "Taoist Ge Hong's Zhouhou"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1459",
@@ -1287,8 +1287,8 @@
    "max": 28,
    "kind": "field",
    "jp": "が大きく回復する。　　　　　",
-   "en": "Greatly restores AP.",
-   "tl": "Greatly restores AP."
+   "en": "Fang. Restores a lot of AP.",
+   "tl": "Fang. Restores a lot of AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1499",
@@ -1356,8 +1356,8 @@
    "max": 28,
    "kind": "field",
    "jp": "須弥山の頂上の洞窟で咲　　　",
-   "en": "Fabled nectar flower",
-   "tl": "Fabled nectar flower"
+   "en": "Phantom flower of nectar",
+   "tl": "Phantom flower of nectar"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@158C",
@@ -1366,8 +1366,8 @@
    "max": 28,
    "kind": "field",
    "jp": "く甘露を持つ幻の花。行　　　",
-   "en": "in a cave atop Sumeru.",
-   "tl": "in a cave atop Sumeru."
+   "en": "in a cave atop Mount",
+   "tl": "in a cave atop Mount"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@15A9",
@@ -1376,8 +1376,8 @@
    "max": 28,
    "kind": "field",
    "jp": "動力が大きく回復する。　　　",
-   "en": "Greatly restores AP.",
-   "tl": "Greatly restores AP."
+   "en": "Meru. Restores a lot of AP.",
+   "tl": "Meru. Restores a lot of AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@15E9",
@@ -1405,8 +1405,8 @@
    "max": 28,
    "kind": "field",
    "jp": "麝香鹿から採った香料で　　　",
-   "en": "Pills made with musk",
-   "tl": "Pills made with musk"
+   "en": "A pill made with musk",
+   "tl": "A pill made with musk"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1634",
@@ -1415,8 +1415,8 @@
    "max": 28,
    "kind": "field",
    "jp": "つくられた丸薬。毒気を　　　",
-   "en": "from the musk deer.",
-   "tl": "from the musk deer."
+   "en": "from musk deer. Draws",
+   "tl": "from musk deer. Draws"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1651",
@@ -1425,8 +1425,8 @@
    "max": 28,
    "kind": "field",
    "jp": "抜く効果がある。　　　　　　",
-   "en": "Cures poison.",
-   "tl": "Cures poison."
+   "en": "out poison: cures Poison.",
+   "tl": "out poison: cures Poison."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1691",
@@ -1454,8 +1454,8 @@
    "max": 28,
    "kind": "field",
    "jp": "建御雷之男神が進軍する　　　",
-   "en": "Stone flute blown by",
-   "tl": "Stone flute blown by"
+   "en": "Takemikazuchi's stone",
+   "tl": "Takemikazuchi's stone"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@16DC",
@@ -1464,8 +1464,8 @@
    "max": 28,
    "kind": "field",
    "jp": "際に吹き鳴らした石笛。　　　",
-   "en": "Takemikazuchi at war.",
-   "tl": "Takemikazuchi at war."
+   "en": "flute, blown on the march.",
+   "tl": "flute, blown on the march."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@16F9",
@@ -1474,8 +1474,8 @@
    "max": 28,
    "kind": "field",
    "jp": "複数の毒を治す。　　　　　　",
-   "en": "Cures group poison.",
-   "tl": "Cures group poison."
+   "en": "Cures Poison on several.",
+   "tl": "Cures Poison on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1739",
@@ -1503,8 +1503,8 @@
    "max": 28,
    "kind": "field",
    "jp": "犀の角の先端を擦って粉　　　",
-   "en": "Powder ground from the",
-   "tl": "Powder ground from the"
+   "en": "Powder ground from",
+   "tl": "Powder ground from"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1784",
@@ -1513,8 +1513,8 @@
    "max": 28,
    "kind": "field",
    "jp": "末状にしたもの。麻痺を　　　",
-   "en": "tip of a rhino horn.",
-   "tl": "tip of a rhino horn."
+   "en": "the tip of a rhino",
+   "tl": "the tip of a rhino"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@17A1",
@@ -1523,8 +1523,8 @@
    "max": 28,
    "kind": "field",
    "jp": "治す。　　　　　　　　　　　",
-   "en": "Cures paralysis.",
-   "tl": "Cures paralysis."
+   "en": "horn. Cures Paralysis.",
+   "tl": "horn. Cures Paralysis."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1801",
@@ -1552,8 +1552,8 @@
    "max": 28,
    "kind": "field",
    "jp": "大黒天が勝道上人の日光　　　",
-   "en": "Daikokuten's charm for",
-   "tl": "Daikokuten's charm for"
+   "en": "Daikokuten's gift to help",
+   "tl": "Daikokuten's gift to help"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@184C",
@@ -1562,8 +1562,8 @@
    "max": 28,
    "kind": "field",
    "jp": "登山を助けるために与え　　　",
-   "en": "Shoudou's Nikkou trek.",
-   "tl": "Shoudou's Nikkou trek."
+   "en": "Shoudou climb Nikkou.",
+   "tl": "Shoudou climb Nikkou."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1869",
@@ -1572,8 +1572,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た符。複数の麻痺を治す　　　",
-   "en": "Cures group paralysis.",
-   "tl": "Cures group paralysis."
+   "en": "Cures Paralysis on several.",
+   "tl": "Cures Paralysis on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@18A9",
@@ -1601,8 +1601,8 @@
    "max": 28,
    "kind": "field",
    "jp": "出産、子育ての神鬼子母　　　",
-   "en": "Kishimojin, goddess of",
-   "tl": "Kishimojin, goddess of"
+   "en": "Pomegranate held in the",
+   "tl": "Pomegranate held in the"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@18F4",
@@ -1611,8 +1611,8 @@
    "max": 28,
    "kind": "field",
    "jp": "神が右手に持つザクロ。　　　",
-   "en": "birth; her pomegranate",
-   "tl": "birth; her pomegranate"
+   "en": "right hand of Kishimojin,",
+   "tl": "right hand of Kishimojin,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1911",
@@ -1621,8 +1621,8 @@
    "max": 28,
    "kind": "field",
    "jp": "魅了の効果を消す。　　　　　",
-   "en": "Cures charm.",
-   "tl": "Cures charm."
+   "en": "birth goddess. Cures Charm.",
+   "tl": "birth goddess. Cures Charm."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1951",
@@ -1650,8 +1650,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義に記された天地　　　",
-   "en": "A Fengshen treasure of",
-   "tl": "A Fengshen treasure of"
+   "en": "Fengshen treasure",
+   "tl": "Fengshen treasure"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@199C",
@@ -1660,8 +1660,8 @@
    "max": 28,
    "kind": "field",
    "jp": "森羅万象の理を表す宝貝　　　",
-   "en": "the law of creation.",
-   "tl": "the law of creation."
+   "en": "showing the law of all",
+   "tl": "showing the law of all"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@19B9",
@@ -1670,8 +1670,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。魅了の効果を消す。　　　　",
-   "en": "Cures charm.",
-   "tl": "Cures charm."
+   "en": "creation. Cures Charm.",
+   "tl": "creation. Cures Charm."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@19F9",
@@ -1699,8 +1699,8 @@
    "max": 28,
    "kind": "field",
    "jp": "賀茂建角身命が神武天皇　　　",
-   "en": "Kamo Taketsunumi's",
-   "tl": "Kamo Taketsunumi's"
+   "en": "Feather of the crow Kamo",
+   "tl": "Feather of the crow Kamo"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1A44",
@@ -1709,8 +1709,8 @@
    "max": 28,
    "kind": "field",
    "jp": "を導いた時に化身した鴉　　　",
-   "en": "plume, Jimmu's crow.",
-   "tl": "plume, Jimmu's crow."
+   "en": "Taketsunumi became to guide",
+   "tl": "Taketsunumi became to guide"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1A61",
@@ -1719,8 +1719,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の羽。暗闇を消す。　　　　　",
-   "en": "Cures blindness.",
-   "tl": "Cures blindness."
+   "en": "Jimmu. Cures Darkness.",
+   "tl": "Jimmu. Cures Darkness."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1AA1",
@@ -1748,8 +1748,8 @@
    "max": 28,
    "kind": "field",
    "jp": "山海経にある霊草の実。　　　",
-   "en": "A Shan Hai Jing fruit.",
-   "tl": "A Shan Hai Jing fruit."
+   "en": "Shan Hai Jing herb fruit.",
+   "tl": "Shan Hai Jing herb fruit."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1AEC",
@@ -1758,8 +1758,8 @@
    "max": 28,
    "kind": "field",
    "jp": "複数の仲間の暗闇を消す　　　",
-   "en": "Cures group blindness.",
-   "tl": "Cures group blindness."
+   "en": "Cures Darkness on several.",
+   "tl": "Cures Darkness on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1B49",
@@ -1787,8 +1787,8 @@
    "max": 28,
    "kind": "field",
    "jp": "心身についた罪・汚れを　　　",
-   "en": "Rite tool that purges",
-   "tl": "Rite tool that purges"
+   "en": "Shinto rite tool for purging",
+   "tl": "Shinto rite tool for purging"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1B94",
@@ -1797,8 +1797,8 @@
    "max": 28,
    "kind": "field",
    "jp": "取り除く祓の儀に使う神　　　",
-   "en": "body and soul of sin.",
-   "tl": "body and soul of sin."
+   "en": "sin and filth from body",
+   "tl": "sin and filth from body"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1BB1",
@@ -1807,8 +1807,8 @@
    "max": 28,
    "kind": "field",
    "jp": "具。呪詛の効果を消す。　　　",
-   "en": "Cures curse.",
-   "tl": "Cures curse."
+   "en": "and mind. Cures Curse.",
+   "tl": "and mind. Cures Curse."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1BF1",
@@ -1836,8 +1836,8 @@
    "max": 28,
    "kind": "field",
    "jp": "地底の亡者を鎮めるため　　　",
-   "en": "The Satomi princess",
-   "tl": "The Satomi princess"
+   "en": "Flute a Satomi princess blew",
+   "tl": "Flute a Satomi princess blew"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1C3C",
@@ -1846,8 +1846,8 @@
    "max": 28,
    "kind": "field",
    "jp": "里見の姫が吹いた霊笛。　　　",
-   "en": "piped it for the dead.",
-   "tl": "piped it for the dead."
+   "en": "to calm the dead below.",
+   "tl": "to calm the dead below."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1C59",
@@ -1856,8 +1856,8 @@
    "max": 28,
    "kind": "field",
    "jp": "複数の味方の呪詛を消す　　　",
-   "en": "Cures curse (multi).",
-   "tl": "Cures curse (multi)."
+   "en": "Cures Curse on several.",
+   "tl": "Cures Curse on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1C99",
@@ -1885,8 +1885,8 @@
    "max": 28,
    "kind": "field",
    "jp": "インド国王が即位の時に　　　",
-   "en": "Four-sea water used to",
-   "tl": "Four-sea water used to"
+   "en": "Water of the four great",
+   "tl": "Water of the four great"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1CE4",
@@ -1895,8 +1895,8 @@
    "max": 28,
    "kind": "field",
    "jp": "使う四大海の水。石化を　　　",
-   "en": "crown Indian kings.",
-   "tl": "crown Indian kings."
+   "en": "seas, used at Indian kings'",
+   "tl": "seas, used at Indian kings'"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1D01",
@@ -1905,8 +1905,8 @@
    "max": 28,
    "kind": "field",
    "jp": "治す。　　　　　　　　　　　",
-   "en": "Cures paralysis.",
-   "tl": "Cures paralysis."
+   "en": "crownings. Cures Stone.",
+   "tl": "crownings. Cures Stone."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1D41",
@@ -1934,8 +1934,8 @@
    "max": 28,
    "kind": "field",
    "jp": "錬丹術により鉱物類と金　　　",
-   "en": "Liquid of minerals and",
-   "tl": "Liquid of minerals and"
+   "en": "Ores and gold blended",
+   "tl": "Ores and gold blended"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1D8C",
@@ -1944,8 +1944,8 @@
    "max": 28,
    "kind": "field",
    "jp": "を儀式を交え調合した液　　　",
-   "en": "gold mixed by alchemy.",
-   "tl": "gold mixed by alchemy."
+   "en": "by alchemy in a ritual.",
+   "tl": "by alchemy in a ritual."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1DA9",
@@ -1954,8 +1954,8 @@
    "max": 28,
    "kind": "field",
    "jp": "体。複数の石化を消す。　　　",
-   "en": "Cures petrify (multi).",
-   "tl": "Cures petrify (multi)."
+   "en": "Cures Stone on several.",
+   "tl": "Cures Stone on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1DE9",
@@ -1983,8 +1983,8 @@
    "max": 28,
    "kind": "field",
    "jp": "山海経の三つ首六つ尾の　　　",
-   "en": "A Shan Hai Jing bird's",
-   "tl": "A Shan Hai Jing bird's"
+   "en": "Meat of the Shan Hai Jing",
+   "tl": "Meat of the Shan Hai Jing"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1E34",
@@ -1993,8 +1993,8 @@
    "max": 28,
    "kind": "field",
    "jp": "鳥の肉。睡眠の効果を消　　　",
-   "en": "meat: 3 heads, 6 tails",
-   "tl": "meat: 3 heads, 6 tails"
+   "en": "bird with three heads and",
+   "tl": "bird with three heads and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1E51",
@@ -2003,8 +2003,8 @@
    "max": 28,
    "kind": "field",
    "jp": "す。　　　　　　　　　　　　",
-   "en": "Cures sleep.",
-   "tl": "Cures sleep."
+   "en": "six tails. Cures Sleep.",
+   "tl": "six tails. Cures Sleep."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1E91",
@@ -2032,8 +2032,8 @@
    "max": 28,
    "kind": "field",
    "jp": "僧が陀羅尼呪を唱える際　　　",
-   "en": "Pills monks take while",
-   "tl": "Pills monks take while"
+   "en": "A pill monks take",
+   "tl": "A pill monks take"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1EDC",
@@ -2042,8 +2042,8 @@
    "max": 28,
    "kind": "field",
    "jp": "に服用するという丸薬。　　　",
-   "en": "chanting dharani.",
-   "tl": "chanting dharani."
+   "en": "when chanting dharani",
+   "tl": "when chanting dharani"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1EF9",
@@ -2052,8 +2052,8 @@
    "max": 28,
    "kind": "field",
    "jp": "睡眠の効果を消す。　　　　　",
-   "en": "Cures sleep.",
-   "tl": "Cures sleep."
+   "en": "spells. Cures Sleep.",
+   "tl": "spells. Cures Sleep."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1F39",
@@ -2081,8 +2081,8 @@
    "max": 28,
    "kind": "field",
    "jp": "密法で、読経などの時に　　　",
-   "en": "Esoteric tool struck",
-   "tl": "Esoteric tool struck"
+   "en": "Esoteric ritual tool struck",
+   "tl": "Esoteric ritual tool struck"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1F84",
@@ -2091,8 +2091,8 @@
    "max": 28,
    "kind": "field",
    "jp": "叩いて音を出す法具。複　　　",
-   "en": "during sutra chanting.",
-   "tl": "during sutra chanting."
+   "en": "to make sound during sutras.",
+   "tl": "to make sound during sutras."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@1FA1",
@@ -2101,8 +2101,8 @@
    "max": 28,
    "kind": "field",
    "jp": "数の睡眠を癒す。　　　　　　",
-   "en": "Cures sleep (multi).",
-   "tl": "Cures sleep (multi)."
+   "en": "Cures Sleep on several.",
+   "tl": "Cures Sleep on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2001",
@@ -2130,8 +2130,8 @@
    "max": 28,
    "kind": "field",
    "jp": "山海経にある有翼魚の肉　　　",
-   "en": "Shan Hai Jing's winged",
-   "tl": "Shan Hai Jing's winged"
+   "en": "Meat of a winged fish from",
+   "tl": "Meat of a winged fish from"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@204C",
@@ -2140,8 +2140,8 @@
    "max": 28,
    "kind": "field",
    "jp": "で、清浄な心を呼び戻し　　　",
-   "en": "fish. Clears the mind.",
-   "tl": "fish. Clears the mind."
+   "en": "the Shan Hai Jing. Restores",
+   "tl": "the Shan Hai Jing. Restores"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2069",
@@ -2150,8 +2150,8 @@
    "max": 28,
    "kind": "field",
    "jp": "混乱の効果を消す。　　　　　",
-   "en": "Cures confusion.",
-   "tl": "Cures confusion."
+   "en": "a pure mind; cures Daze.",
+   "tl": "a pure mind; cures Daze."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@20A9",
@@ -2179,8 +2179,8 @@
    "max": 28,
    "kind": "field",
    "jp": "雅楽家、源博雅が朱雀門　　　",
-   "en": "Flute Suzakumon's oni",
-   "tl": "Flute Suzakumon's oni"
+   "en": "Flute gagaku player Hiromasa",
+   "tl": "Flute gagaku player Hiromasa"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@20F4",
@@ -2189,8 +2189,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の鬼から授かったという　　　",
-   "en": "gave musician Hiromasa",
-   "tl": "gave musician Hiromasa"
+   "en": "got from the Suzakumon oni.",
+   "tl": "got from the Suzakumon oni."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2111",
@@ -2199,8 +2199,8 @@
    "max": 28,
    "kind": "field",
    "jp": "笛。複数の混乱を消す。　　　",
-   "en": "Multi-cures confusion.",
-   "tl": "Multi-cures confusion."
+   "en": "Cures Daze on several.",
+   "tl": "Cures Daze on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2151",
@@ -2228,8 +2228,8 @@
    "max": 28,
    "kind": "field",
    "jp": "薬効と酒の神、少彦名命　　　",
-   "en": "Sukunabikona's sake,",
-   "tl": "Sukunabikona's sake,"
+   "en": "Sake of Sukunabikona,",
+   "tl": "Sake of Sukunabikona,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@219C",
@@ -2238,8 +2238,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿った酒。状態　　　",
-   "en": "god of medicine, sake.",
-   "tl": "god of medicine, sake."
+   "en": "god of medicine and",
+   "tl": "god of medicine and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@21B9",
@@ -2248,8 +2248,8 @@
    "max": 28,
    "kind": "field",
    "jp": "不能を全て回復。　　　　　　",
-   "en": "Cures all ailments.",
-   "tl": "Cures all ailments."
+   "en": "sake. Cures all Disabled.",
+   "tl": "sake. Cures all Disabled."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@21F9",
@@ -2317,8 +2317,8 @@
    "max": 28,
    "kind": "field",
    "jp": "密法において如来の説法　　　",
-   "en": "Esoteric tool for the",
-   "tl": "Esoteric tool for the"
+   "en": "Esoteric horn symbolizing",
+   "tl": "Esoteric horn symbolizing"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@22EC",
@@ -2327,8 +2327,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の声を象徴する法具。複　　　",
-   "en": "voice of Buddha's law.",
-   "tl": "voice of Buddha's law."
+   "en": "the Buddha's sermons.",
+   "tl": "the Buddha's sermons."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2309",
@@ -2337,8 +2337,8 @@
    "max": 28,
    "kind": "field",
    "jp": "数の状態不能を回復する　　　",
-   "en": "Multi-cures ailments.",
-   "tl": "Multi-cures ailments."
+   "en": "Cures Disabled on several.",
+   "tl": "Cures Disabled on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2349",
@@ -2366,8 +2366,8 @@
    "max": 28,
    "kind": "field",
    "jp": "富士の霊山を流れる滝の　　　",
-   "en": "Sake from the water of",
-   "tl": "Sake from the water of"
+   "en": "Sake made from waterfall",
+   "tl": "Sake made from waterfall"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2394",
@@ -2376,8 +2376,8 @@
    "max": 28,
    "kind": "field",
    "jp": "水からつくられた清酒。　　　",
-   "en": "a holy Mt. Fuji falls.",
-   "tl": "a holy Mt. Fuji falls."
+   "en": "water on sacred Mount",
+   "tl": "water on sacred Mount"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@23B1",
@@ -2386,8 +2386,8 @@
    "max": 28,
    "kind": "field",
    "jp": "羅刹の効果がある。　　　　　",
-   "en": "Grants Rasetsu.",
-   "tl": "Grants Rasetsu."
+   "en": "Fuji. Grants Rasetsu.",
+   "tl": "Fuji. Grants Rasetsu."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@23F1",
@@ -2415,8 +2415,8 @@
    "max": 28,
    "kind": "field",
    "jp": "抹香鯨の胆嚢から見つか　　　",
-   "en": "Incense from crystals",
-   "tl": "Incense from crystals"
+   "en": "Incense from crystals in",
+   "tl": "Incense from crystals in"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@243C",
@@ -2425,8 +2425,8 @@
    "max": 28,
    "kind": "field",
    "jp": "る結晶から作る香。複数　　　",
-   "en": "in sperm whale gall.",
-   "tl": "in sperm whale gall."
+   "en": "sperm whale gallbladders.",
+   "tl": "sperm whale gallbladders."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2459",
@@ -2435,8 +2435,8 @@
    "max": 28,
    "kind": "field",
    "jp": "に羅刹の効果を与える。　　　",
-   "en": "Grants Rasetsu (multi)",
-   "tl": "Grants Rasetsu (multi)"
+   "en": "Grants Rasetsu to several.",
+   "tl": "Grants Rasetsu to several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2499",
@@ -2464,8 +2464,8 @@
    "max": 28,
    "kind": "field",
    "jp": "御伽草子の酒天童子にあ　　　",
-   "en": "Holy sake for the oni",
-   "tl": "Holy sake for the oni"
+   "en": "Divine sake used on the oni",
+   "tl": "Divine sake used on the oni"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@24E4",
@@ -2474,8 +2474,8 @@
    "max": 28,
    "kind": "field",
    "jp": "る、大江山の鬼に使われ　　　",
-   "en": "at Oeyama: Shuten Doji",
-   "tl": "at Oeyama: Shuten Doji"
+   "en": "of Mount Ooe in Otogizoshi's",
+   "tl": "of Mount Ooe in Otogizoshi's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2501",
@@ -2484,8 +2484,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た神酒。金剛の効果。　　　　",
-   "en": "Grants Kongou.",
-   "tl": "Grants Kongou."
+   "en": "Shuten Douji. Grants Kongou.",
+   "tl": "Shuten Douji. Grants Kongou."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2541",
@@ -2513,8 +2513,8 @@
    "max": 28,
    "kind": "field",
    "jp": "二つの幹が陰陽を表す桑　　　",
-   "en": "Yin-yang mulberry's",
-   "tl": "Yin-yang mulberry's"
+   "en": "A two-trunked yin-yang",
+   "tl": "A two-trunked yin-yang"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@258C",
@@ -2523,8 +2523,8 @@
    "max": 28,
    "kind": "field",
    "jp": "が九千年に一度つける実　　　",
-   "en": "fruit, every 9,000 yrs",
-   "tl": "fruit, every 9,000 yrs"
+   "en": "mulberry's 9000-year fruit.",
+   "tl": "mulberry's 9000-year fruit."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@25A9",
@@ -2533,8 +2533,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。複数に金剛の効果。　　　　",
-   "en": "Grants Kongou (multi).",
-   "tl": "Grants Kongou (multi)."
+   "en": "Grants Kongou to several.",
+   "tl": "Grants Kongou to several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@25E9",
@@ -2562,8 +2562,8 @@
    "max": 28,
    "kind": "field",
    "jp": "人魚の下半身から採れる　　　",
-   "en": "Oil from a mermaid's",
-   "tl": "Oil from a mermaid's"
+   "en": "Lovely rainbow-gleaming",
+   "tl": "Lovely rainbow-gleaming"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2634",
@@ -2572,8 +2572,8 @@
    "max": 28,
    "kind": "field",
    "jp": "美しい七色に光る油。孔　　　",
-   "en": "tail; glows 7 colors.",
-   "tl": "tail; glows 7 colors."
+   "en": "oil taken from a mermaid's",
+   "tl": "oil taken from a mermaid's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2651",
@@ -2582,8 +2582,8 @@
    "max": 28,
    "kind": "field",
    "jp": "雀の効果がある。　　　　　　",
-   "en": "Grants Kujaku.",
-   "tl": "Grants Kujaku."
+   "en": "lower half. Grants Kujaku.",
+   "tl": "lower half. Grants Kujaku."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2691",
@@ -2651,8 +2651,8 @@
    "max": 28,
    "kind": "field",
    "jp": "天界にある西王母の蟠桃　　　",
-   "en": "Queen Mother of the",
-   "tl": "Queen Mother of the"
+   "en": "Peach from Xiwangmu's",
+   "tl": "Peach from Xiwangmu's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2784",
@@ -2661,8 +2661,8 @@
    "max": 28,
    "kind": "field",
    "jp": "園で採れる桃。祝福の効　　　",
-   "en": "West's heavenly peach.",
-   "tl": "West's heavenly peach."
+   "en": "Pantao garden in",
+   "tl": "Pantao garden in"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@27A1",
@@ -2671,8 +2671,8 @@
    "max": 28,
    "kind": "field",
    "jp": "果がある。　　　　　　　　　",
-   "en": "Grants Blessing.",
-   "tl": "Grants Blessing."
+   "en": "heaven. Grants Bless.",
+   "tl": "heaven. Grants Bless."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2801",
@@ -2700,8 +2700,8 @@
    "max": 28,
    "kind": "field",
    "jp": "本につく紙魚が神仙の文　　　",
-   "en": "Bookworm changed by",
-   "tl": "Bookworm changed by"
+   "en": "Silverfish changed by",
+   "tl": "Silverfish changed by"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@284C",
@@ -2710,8 +2710,8 @@
    "max": 28,
    "kind": "field",
    "jp": "字を三度食って変化した　　　",
-   "en": "eating sage's words 3x",
-   "tl": "eating sage's words 3x"
+   "en": "eating sages' script thrice.",
+   "tl": "eating sages' script thrice."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2869",
@@ -2720,8 +2720,8 @@
    "max": 28,
    "kind": "field",
    "jp": "もの。複数に祝福の効果　　　",
-   "en": "Gives Blessing (multi)",
-   "tl": "Gives Blessing (multi)"
+   "en": "Grants Bless to several.",
+   "tl": "Grants Bless to several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@28A9",
@@ -2749,8 +2749,8 @@
    "max": 28,
    "kind": "field",
    "jp": "錬金術の法、アルス・マ　　　",
-   "en": "Stone born of the Ars",
-   "tl": "Stone born of the Ars"
+   "en": "Stone made by the alchemical",
+   "tl": "Stone made by the alchemical"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@28F4",
@@ -2759,8 +2759,8 @@
    "max": 28,
    "kind": "field",
    "jp": "グナによって生成された　　　",
-   "en": "Magna, alchemy's art.",
-   "tl": "Magna, alchemy's art."
+   "en": "art of the Ars Magna. Grants",
+   "tl": "art of the Ars Magna. Grants"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2911",
@@ -2769,8 +2769,8 @@
    "max": 28,
    "kind": "field",
    "jp": "石。複数に祝福の効果。　　　",
-   "en": "Gives Blessing (multi)",
-   "tl": "Gives Blessing (multi)"
+   "en": "Bless to several.",
+   "tl": "Bless to several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2951",
@@ -2798,8 +2798,8 @@
    "max": 28,
    "kind": "field",
    "jp": "人体のツボを刺激する針　　　",
-   "en": "Pressure-point needle.",
-   "tl": "Pressure-point needle."
+   "en": "A needle that stimulates",
+   "tl": "A needle that stimulates"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@299C",
@@ -2808,8 +2808,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。昏倒状態を回復する。　　　",
-   "en": "Cures Stun.",
-   "tl": "Cures Stun."
+   "en": "acupoints. Cures Stun.",
+   "tl": "acupoints. Cures Stun."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@29F9",
@@ -2837,8 +2837,8 @@
    "max": 28,
    "kind": "field",
    "jp": "近衛天皇の寵妃に化けた　　　",
-   "en": "Remains of a 9-tailed",
-   "tl": "Remains of a 9-tailed"
+   "en": "Remains of the nine-tailed",
+   "tl": "Remains of the nine-tailed"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2A44",
@@ -2847,8 +2847,8 @@
    "max": 28,
    "kind": "field",
    "jp": "九尾の狐のなれの果て。　　　",
-   "en": "fox, Konoe's consort.",
-   "tl": "fox, Konoe's consort."
+   "en": "fox who posed as Konoe's",
+   "tl": "fox who posed as Konoe's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2A61",
@@ -2857,8 +2857,8 @@
    "max": 28,
    "kind": "field",
    "jp": "毒の効果。　　　　　　　　　",
-   "en": "Inflicts poison.",
-   "tl": "Inflicts poison."
+   "en": "consort. Inflicts Poison.",
+   "tl": "consort. Inflicts Poison."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2AA1",
@@ -2886,8 +2886,8 @@
    "max": 28,
    "kind": "field",
    "jp": "道教において、死期を早　　　",
-   "en": "Taoist jar with the 3",
-   "tl": "Taoist jar with the 3"
+   "en": "Jar sealing the Taoist",
+   "tl": "Jar sealing the Taoist"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2AEC",
@@ -2896,8 +2896,8 @@
    "max": 28,
    "kind": "field",
    "jp": "める三尸を封じた瓶。毒　　　",
-   "en": "death-speeding Corpses",
-   "tl": "death-speeding Corpses"
+   "en": "sanshi, which hasten one's",
+   "tl": "sanshi, which hasten one's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2B09",
@@ -2906,8 +2906,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の効果。　　　　　　　　　　",
-   "en": "Inflicts poison.",
-   "tl": "Inflicts poison."
+   "en": "death. Inflicts Poison.",
+   "tl": "death. Inflicts Poison."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2B49",
@@ -2935,8 +2935,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義にある蜈蜂（む　　　",
-   "en": "A Fengshen treasure",
-   "tl": "A Fengshen treasure"
+   "en": "Fengshen treasure",
+   "tl": "Fengshen treasure"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2B94",
@@ -2945,8 +2945,8 @@
    "max": 28,
    "kind": "field",
    "jp": "かでばち）を収めた宝貝　　　",
-   "en": "of centipede-wasps.",
-   "tl": "of centipede-wasps."
+   "en": "holding centipede wasps.",
+   "tl": "holding centipede wasps."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2BB1",
@@ -2955,8 +2955,8 @@
    "max": 28,
    "kind": "field",
    "jp": "。複数に毒の効果。　　　　　",
-   "en": "Poisons many foes.",
-   "tl": "Poisons many foes."
+   "en": "Inflicts Poison on several.",
+   "tl": "Inflicts Poison on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2BF1",
@@ -2984,8 +2984,8 @@
    "max": 28,
    "kind": "field",
    "jp": "養生術の始祖、華陀（か　　　",
-   "en": "Anesthetic by Hua Tuo,",
-   "tl": "Anesthetic by Hua Tuo,"
+   "en": "Anesthetic made by Hua",
+   "tl": "Anesthetic made by Hua"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2C3C",
@@ -2994,8 +2994,8 @@
    "max": 28,
    "kind": "field",
    "jp": "だ）の作った麻酔薬。相　　　",
-   "en": "father of healing art.",
-   "tl": "father of healing art."
+   "en": "Tuo, founder of the health",
+   "tl": "Tuo, founder of the health"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2C59",
@@ -3004,8 +3004,8 @@
    "max": 28,
    "kind": "field",
    "jp": "手に麻痺を与える。　　　　　",
-   "en": "Inflicts paralysis.",
-   "tl": "Inflicts paralysis."
+   "en": "arts. Inflicts Paralysis.",
+   "tl": "arts. Inflicts Paralysis."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2C99",
@@ -3033,8 +3033,8 @@
    "max": 28,
    "kind": "field",
    "jp": "放置した古雑巾が変化し　　　",
-   "en": "Scrap of a youkai born",
-   "tl": "Scrap of a youkai born"
+   "en": "Scrap of a yokai born from",
+   "tl": "Scrap of a yokai born from"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2CE4",
@@ -3043,8 +3043,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た妖怪の切れ端。強烈な　　　",
-   "en": "from an old rag. Its",
-   "tl": "from an old rag. Its"
+   "en": "an old, neglected rag. Its",
+   "tl": "an old, neglected rag. Its"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2D01",
@@ -3053,8 +3053,8 @@
    "max": 28,
    "kind": "field",
    "jp": "悪臭が身体を麻痺させる　　　",
-   "en": "foul stench paralyzes.",
-   "tl": "foul stench paralyzes."
+   "en": "stench inflicts Paralysis.",
+   "tl": "stench inflicts Paralysis."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2D41",
@@ -3082,8 +3082,8 @@
    "max": 28,
    "kind": "field",
    "jp": "金角銀角の持つ呪文を唱　　　",
-   "en": "Gold and Silver Horn's",
-   "tl": "Gold and Silver Horn's"
+   "en": "Gold and Silver Horn's spell",
+   "tl": "Gold and Silver Horn's spell"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2D8C",
@@ -3092,8 +3092,8 @@
    "max": 28,
    "kind": "field",
    "jp": "えると何でも縛ってしま　　　",
-   "en": "spell-rope binds all.",
-   "tl": "spell-rope binds all."
+   "en": "rope binds all. Inflicts",
+   "tl": "rope binds all. Inflicts"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2DA9",
@@ -3102,8 +3102,8 @@
    "max": 28,
    "kind": "field",
    "jp": "う縄。複数に麻痺の効果　　　",
-   "en": "Paralyzes many foes.",
-   "tl": "Paralyzes many foes."
+   "en": "Paralysis on several.",
+   "tl": "Paralysis on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2DE9",
@@ -3131,8 +3131,8 @@
    "max": 28,
    "kind": "field",
    "jp": "歌舞する小猿で、紂王に　　　",
-   "en": "A tiny dancing monkey,",
-   "tl": "A tiny dancing monkey,"
+   "en": "A singing, dancing",
+   "tl": "A singing, dancing"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2E34",
@@ -3141,8 +3141,8 @@
    "max": 28,
    "kind": "field",
    "jp": "献上された鎖国異宝のひ　　　",
-   "en": "tribute to King Zhou.",
-   "tl": "tribute to King Zhou."
+   "en": "monkey, a rare gift to",
+   "tl": "monkey, a rare gift to"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2E51",
@@ -3151,8 +3151,8 @@
    "max": 28,
    "kind": "field",
    "jp": "とつ。相手を魅了する。　　　",
-   "en": "Charms a foe.",
-   "tl": "Charms a foe."
+   "en": "King Zhou. Inflicts Charm.",
+   "tl": "King Zhou. Inflicts Charm."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2E91",
@@ -3180,8 +3180,8 @@
    "max": 28,
    "kind": "field",
    "jp": "聖獣である一角獣の対局　　　",
-   "en": "Horn of a lewd bicorn,",
-   "tl": "Horn of a lewd bicorn,"
+   "en": "Horn of the bicorn, a lewd",
+   "tl": "Horn of the bicorn, a lewd"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2EDC",
@@ -3190,8 +3190,8 @@
    "max": 28,
    "kind": "field",
    "jp": "に位置する淫獣、二角獣　　　",
-   "en": "unicorn's opposite.",
-   "tl": "unicorn's opposite."
+   "en": "beast, opposite of the holy",
+   "tl": "beast, opposite of the holy"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2EF9",
@@ -3200,8 +3200,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の角。相手を魅了する。　　　",
-   "en": "Charms a foe.",
-   "tl": "Charms a foe."
+   "en": "unicorn. Inflicts Charm.",
+   "tl": "unicorn. Inflicts Charm."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2F39",
@@ -3229,8 +3229,8 @@
    "max": 28,
    "kind": "field",
    "jp": "古事記に記された木船か　　　",
-   "en": "A koto made from a",
-   "tl": "A koto made from a"
+   "en": "Koto made from the wooden",
+   "tl": "Koto made from the wooden"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2F84",
@@ -3239,8 +3239,8 @@
    "max": 28,
    "kind": "field",
    "jp": "らつくられた琴。複数の　　　",
-   "en": "Kojiki wooden boat.",
-   "tl": "Kojiki wooden boat."
+   "en": "ship Karano in the Kojiki.",
+   "tl": "ship Karano in the Kojiki."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@2FA1",
@@ -3249,8 +3249,8 @@
    "max": 28,
    "kind": "field",
    "jp": "相手を魅了する。　　　　　　",
-   "en": "Charms many foes.",
-   "tl": "Charms many foes."
+   "en": "Inflicts Charm on several.",
+   "tl": "Inflicts Charm on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3001",
@@ -3278,8 +3278,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義にある相手を棍　　　",
-   "en": "A Fengshen treasure",
-   "tl": "A Fengshen treasure"
+   "en": "Fengshen treasure that",
+   "tl": "Fengshen treasure that"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@304C",
@@ -3288,8 +3288,8 @@
    "max": 28,
    "kind": "field",
    "jp": "棒のように動けなくする　　　",
-   "en": "that makes foes stiff.",
-   "tl": "that makes foes stiff."
+   "en": "leaves foes stiff as a",
+   "tl": "leaves foes stiff as a"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3069",
@@ -3298,8 +3298,8 @@
    "max": 28,
    "kind": "field",
    "jp": "宝貝。石化の効果。　　　　　",
-   "en": "Petrifies a foe.",
-   "tl": "Petrifies a foe."
+   "en": "staff. Inflicts Stone.",
+   "tl": "staff. Inflicts Stone."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@30A9",
@@ -3367,8 +3367,8 @@
    "max": 28,
    "kind": "field",
    "jp": "鬼に転じた阿倍中麻呂が　　　",
-   "en": "Oni Nakamaro's gift to",
-   "tl": "Oni Nakamaro's gift to"
+   "en": "Sun-and-moon sugoroku that",
+   "tl": "Sun-and-moon sugoroku that"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@319C",
@@ -3377,8 +3377,8 @@
    "max": 28,
    "kind": "field",
    "jp": "吉備真備に与えた日月を　　　",
-   "en": "Makibi; seals sun/moon",
-   "tl": "Makibi; seals sun/moon"
+   "en": "oni Nakamaro gave Makibi.",
+   "tl": "oni Nakamaro gave Makibi."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@31B9",
@@ -3387,8 +3387,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封じる双六。複数を石化　　　",
-   "en": "Petrifies many foes.",
-   "tl": "Petrifies many foes."
+   "en": "Inflicts Stone on several.",
+   "tl": "Inflicts Stone on several."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@31F9",
@@ -3416,8 +3416,8 @@
    "max": 28,
    "kind": "field",
    "jp": "浦島太郎が竜宮城から持　　　",
-   "en": "Urashima Tarou's jewel",
-   "tl": "Urashima Tarou's jewel"
+   "en": "Jeweled box Urashima Tarou",
+   "tl": "Jeweled box Urashima Tarou"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3244",
@@ -3426,8 +3426,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ち帰った玉匣（ぎょくこ　　　",
-   "en": "box from Dragon Palace",
-   "tl": "box from Dragon Palace"
+   "en": "brought from the Dragon",
+   "tl": "brought from the Dragon"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3261",
@@ -3436,8 +3436,8 @@
    "max": 28,
    "kind": "field",
    "jp": "う）。呪詛の効果。　　　　　",
-   "en": "Inflicts curse.",
-   "tl": "Inflicts curse."
+   "en": "Palace. Inflicts Curse.",
+   "tl": "Palace. Inflicts Curse."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@32A1",
@@ -3465,8 +3465,8 @@
    "max": 28,
    "kind": "field",
    "jp": "厭魅（えんみ）という呪　　　",
-   "en": "Skull for enmi curses.",
-   "tl": "Skull for enmi curses."
+   "en": "Skull used in the curse",
+   "tl": "Skull used in the curse"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@32EC",
@@ -3475,8 +3475,8 @@
    "max": 28,
    "kind": "field",
    "jp": "術に使われた髑髏。広範　　　",
-   "en": "Inflicts curse over a",
-   "tl": "Inflicts curse over a"
+   "en": "rite called enmi. Inflicts",
+   "tl": "rite called enmi. Inflicts"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3309",
@@ -3485,8 +3485,8 @@
    "max": 28,
    "kind": "field",
    "jp": "囲に呪詛効果。　　　　　　　",
-   "en": "wide area.",
-   "tl": "wide area."
+   "en": "Curse on a wide area.",
+   "tl": "Curse on a wide area."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3349",
@@ -3514,8 +3514,8 @@
    "max": 28,
    "kind": "field",
    "jp": "強力な怨霊と化した崇徳　　　",
-   "en": "Blood-lettered sutra",
-   "tl": "Blood-lettered sutra"
+   "en": "Blood sutra with the grudge",
+   "tl": "Blood sutra with the grudge"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3394",
@@ -3524,8 +3524,8 @@
    "max": 28,
    "kind": "field",
    "jp": "上皇の恨みが宿る血文字　　　",
-   "en": "holding Sutoku's hate.",
-   "tl": "holding Sutoku's hate."
+   "en": "of Sutoku, a mighty vengeful",
+   "tl": "of Sutoku, a mighty vengeful"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@33B1",
@@ -3534,8 +3534,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の経文。複数に呪詛効果　　　",
-   "en": "Curses many foes.",
-   "tl": "Curses many foes."
+   "en": "ghost. Curses a group.",
+   "tl": "ghost. Curses a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@33F1",
@@ -3603,8 +3603,8 @@
    "max": 28,
    "kind": "field",
    "jp": "仙人・鐘離権の持つ枕で　　　",
-   "en": "Zhongli Quan's pillow",
-   "tl": "Zhongli Quan's pillow"
+   "en": "Immortal Zhongli Quan's",
+   "tl": "Immortal Zhongli Quan's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@34E4",
@@ -3613,8 +3613,8 @@
    "max": 28,
    "kind": "field",
    "jp": "寝る者の望む人生の夢を　　　",
-   "en": "shows the life wished.",
-   "tl": "shows the life wished."
+   "en": "pillow: dream of the life",
+   "tl": "pillow: dream of the life"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3501",
@@ -3623,8 +3623,8 @@
    "max": 28,
    "kind": "field",
    "jp": "見せる。睡眠の効果。　　　　",
-   "en": "Inflicts sleep.",
-   "tl": "Inflicts sleep."
+   "en": "you wish. Inflicts Sleep.",
+   "tl": "you wish. Inflicts Sleep."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3541",
@@ -3662,8 +3662,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の琵琶の名手、蝉丸の琵　　　",
-   "en": "master of Osakayama.",
-   "tl": "master of Osakayama."
+   "en": "biwa master of Mt. Ousaka.",
+   "tl": "biwa master of Mt. Ousaka."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@35A9",
@@ -3672,8 +3672,8 @@
    "max": 28,
    "kind": "field",
    "jp": "琶。複数に睡眠の効果。　　　",
-   "en": "Puts many to sleep.",
-   "tl": "Puts many to sleep."
+   "en": "Inflicts Sleep on a group.",
+   "tl": "Inflicts Sleep on a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@35E9",
@@ -3701,8 +3701,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義にある紅い瓢箪　　　",
-   "en": "Needle treasures in a",
-   "tl": "Needle treasures in a"
+   "en": "Needle treasure in a red",
+   "tl": "Needle treasure in a red"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3634",
@@ -3711,8 +3711,8 @@
    "max": 28,
    "kind": "field",
    "jp": "（ひょうたん）に入った　　　",
-   "en": "red gourd (Fengshen).",
-   "tl": "red gourd (Fengshen)."
+   "en": "gourd, from Fengshen.",
+   "tl": "gourd, from Fengshen."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3651",
@@ -3721,8 +3721,8 @@
    "max": 28,
    "kind": "field",
    "jp": "針型の宝貝。暗闇の効果　　　",
-   "en": "Inflicts blindness.",
-   "tl": "Inflicts blindness."
+   "en": "Inflicts Darkness.",
+   "tl": "Inflicts Darkness."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3691",
@@ -3790,8 +3790,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義にある五色の光　　　",
-   "en": "Fengshen treasure orb",
-   "tl": "Fengshen treasure orb"
+   "en": "Fengshen orb treasure",
+   "tl": "Fengshen orb treasure"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3784",
@@ -3800,8 +3800,8 @@
    "max": 28,
    "kind": "field",
    "jp": "を放つ珠型の宝貝。複数　　　",
-   "en": "of five-color light.",
-   "tl": "of five-color light."
+   "en": "that shines in five colors.",
+   "tl": "that shines in five colors."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@37A1",
@@ -3810,8 +3810,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の相手に暗闇の効果。　　　　",
-   "en": "Blinds many foes.",
-   "tl": "Blinds many foes."
+   "en": "Darkness on a group.",
+   "tl": "Darkness on a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3801",
@@ -3879,8 +3879,8 @@
    "max": 28,
    "kind": "field",
    "jp": "封神演義に記された魔礼　　　",
-   "en": "Mo Lihong's treasure",
-   "tl": "Mo Lihong's treasure"
+   "en": "Ma Lihong's treasure,",
+   "tl": "Ma Lihong's treasure,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@38F4",
@@ -3889,8 +3889,8 @@
    "max": 28,
    "kind": "field",
    "jp": "紅の宝貝。複数の相手に　　　",
-   "en": "from Fengshen Yanyi.",
-   "tl": "from Fengshen Yanyi."
+   "en": "from Fengshen. Inflicts",
+   "tl": "from Fengshen. Inflicts"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3911",
@@ -3899,8 +3899,8 @@
    "max": 28,
    "kind": "field",
    "jp": "混乱の効果を与える。　　　　",
-   "en": "Confuses many foes.",
-   "tl": "Confuses many foes."
+   "en": "Daze on a group.",
+   "tl": "Daze on a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3951",
@@ -3968,8 +3968,8 @@
    "max": 28,
    "kind": "field",
    "jp": "崑崙の北に居た九面の毒　　　",
-   "en": "North of Konron: blood",
-   "tl": "North of Konron: blood"
+   "en": "Venom blood of Xiangliu,",
+   "tl": "Venom blood of Xiangliu,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3A44",
@@ -3978,8 +3978,8 @@
    "max": 28,
    "kind": "field",
    "jp": "大蛇、相柳氏の猛毒の血　　　",
-   "en": "of 9-faced Xiangliu.",
-   "tl": "of 9-faced Xiangliu."
+   "en": "nine-faced serpent north of",
+   "tl": "nine-faced serpent north of"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3A61",
@@ -3988,8 +3988,8 @@
    "max": 28,
    "kind": "field",
    "jp": "液。毒と麻痺を与える。　　　",
-   "en": "Poisons and paralyzes.",
-   "tl": "Poisons and paralyzes."
+   "en": "Konron. Poison, Paralysis.",
+   "tl": "Konron. Poison, Paralysis."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3AA1",
@@ -4017,8 +4017,8 @@
    "max": 28,
    "kind": "field",
    "jp": "怪談牡丹灯篭のお露とお　　　",
-   "en": "Lantern of Otsuyu and",
-   "tl": "Lantern of Otsuyu and"
+   "en": "Lantern of Otsuyu and Oyone",
+   "tl": "Lantern of Otsuyu and Oyone"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3AEC",
@@ -4027,8 +4027,8 @@
    "max": 28,
    "kind": "field",
    "jp": "米が持っていた灯篭。相　　　",
-   "en": "Oyone (Peony Lantern)",
-   "tl": "Oyone (Peony Lantern)"
+   "en": "in the ghost tale Botan",
+   "tl": "in the ghost tale Botan"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3B09",
@@ -4037,8 +4037,8 @@
    "max": 28,
    "kind": "field",
    "jp": "手に魅了と毒を与える。　　　",
-   "en": "Charms, poisons a foe.",
-   "tl": "Charms, poisons a foe."
+   "en": "Dourou. Charm and Poison.",
+   "tl": "Dourou. Charm and Poison."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3B49",
@@ -4066,8 +4066,8 @@
    "max": 28,
    "kind": "field",
    "jp": "明時代の中国で使われた　　　",
-   "en": "Ming-era box weapon",
-   "tl": "Ming-era box weapon"
+   "en": "Poison-smoke box weapon",
+   "tl": "Poison-smoke box weapon"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3B94",
@@ -4076,8 +4076,8 @@
    "max": 28,
    "kind": "field",
    "jp": "箱状の毒煙兵器。広範囲　　　",
-   "en": "of poison smoke.",
-   "tl": "of poison smoke."
+   "en": "of Ming China. Darkness and",
+   "tl": "of Ming China. Darkness and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3BB1",
@@ -4086,8 +4086,8 @@
    "max": 28,
    "kind": "field",
    "jp": "に暗闇と毒を与える。　　　　",
-   "en": "Wide: blinds, poisons.",
-   "tl": "Wide: blinds, poisons."
+   "en": "Poison over a wide area.",
+   "tl": "Poison over a wide area."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3BF1",
@@ -4115,8 +4115,8 @@
    "max": 28,
    "kind": "field",
    "jp": "広げると仙人達を集める　　　",
-   "en": "Unfurled, this banner",
-   "tl": "Unfurled, this banner"
+   "en": "A banner that, unfurled,",
+   "tl": "A banner that, unfurled,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3C3C",
@@ -4135,8 +4135,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ルを上昇させる。　　　　　　",
-   "en": "Raises skill level.",
-   "tl": "Raises skill level."
+   "en": "Raises Skill LV.",
+   "tl": "Raises Skill LV."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3C99",
@@ -4164,8 +4164,8 @@
    "max": 28,
    "kind": "field",
    "jp": "西蔵国（チベット）のラ　　　",
-   "en": "A poison handed down",
-   "tl": "A poison handed down"
+   "en": "A poison passed down",
+   "tl": "A poison passed down"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3CE4",
@@ -4174,8 +4174,8 @@
    "max": 28,
    "kind": "field",
    "jp": "マ僧によって伝えられる　　　",
-   "en": "by the lamas of Tibet.",
-   "tl": "by the lamas of Tibet."
+   "en": "by the lama monks of",
+   "tl": "by the lama monks of"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3D01",
@@ -4184,8 +4184,8 @@
    "max": 28,
    "kind": "field",
    "jp": "毒。祝福の効果を消す。　　　",
-   "en": "Removes Blessing.",
-   "tl": "Removes Blessing."
+   "en": "Tibet. Cancels Bless.",
+   "tl": "Tibet. Cancels Bless."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3D41",
@@ -4213,8 +4213,8 @@
    "max": 28,
    "kind": "field",
    "jp": "名を呼び、答えた者の魂　　　",
-   "en": "Gourd calling names,",
-   "tl": "Gourd calling names,"
+   "en": "Eerie gourd that calls a",
+   "tl": "Eerie gourd that calls a"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3D8C",
@@ -4223,8 +4223,8 @@
    "max": 28,
    "kind": "field",
    "jp": "を吸い込む、妖力を宿し　　　",
-   "en": "sucking in answerers'",
-   "tl": "sucking in answerers'"
+   "en": "name and swallows the soul",
+   "tl": "name and swallows the soul"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3DA9",
@@ -4233,8 +4233,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た葫蘆。昏倒の効果。　　　　",
-   "en": "souls. Inflicts Stun.",
-   "tl": "souls. Inflicts Stun."
+   "en": "that answers. Inflicts Stun.",
+   "tl": "that answers. Inflicts Stun."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3DE9",
@@ -4262,8 +4262,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける商業神、恵　　　",
-   "en": "Spirit water of Ebisu,",
-   "tl": "Spirit water of Ebisu,"
+   "en": "Spirit water of Ebisu, god",
+   "tl": "Spirit water of Ebisu, god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3E34",
@@ -4272,8 +4272,8 @@
    "max": 28,
    "kind": "field",
    "jp": "比須の霊力が宿る霊水。　　　",
-   "en": "trade god of fortune.",
-   "tl": "trade god of fortune."
+   "en": "of trade who grants good",
+   "tl": "of trade who grants good"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3E51",
@@ -4282,8 +4282,8 @@
    "max": 28,
    "kind": "field",
    "jp": "レベルが１上昇する。　　　　",
-   "en": "Raises Level by 1.",
-   "tl": "Raises Level by 1."
+   "en": "fortune. Raises level by 1.",
+   "tl": "fortune. Raises level by 1."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3E91",
@@ -4311,8 +4311,8 @@
    "max": 28,
    "kind": "field",
    "jp": "伎楽・蓄財の女神、弁財　　　",
-   "en": "Spirit water of the",
-   "tl": "Spirit water of the"
+   "en": "Spirit water of Benzaiten,",
+   "tl": "Spirit water of Benzaiten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3EDC",
@@ -4321,8 +4321,8 @@
    "max": 28,
    "kind": "field",
    "jp": "天の霊力が宿る霊水。行　　　",
-   "en": "arts goddess Benzaiten",
-   "tl": "arts goddess Benzaiten"
+   "en": "goddess of the arts and",
+   "tl": "goddess of the arts and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3EF9",
@@ -4331,8 +4331,8 @@
    "max": 28,
    "kind": "field",
    "jp": "動力の最大値が上がる。　　　",
-   "en": "Raises max AP.",
-   "tl": "Raises max AP."
+   "en": "of wealth. Raises max AP.",
+   "tl": "of wealth. Raises max AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3F39",
@@ -4360,8 +4360,8 @@
    "max": 28,
    "kind": "field",
    "jp": "護国護法の神、毘沙門天　　　",
-   "en": "Bishamonten, guardian",
-   "tl": "Bishamonten, guardian"
+   "en": "Spirit water of Bishamonten,",
+   "tl": "Spirit water of Bishamonten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3F84",
@@ -4370,8 +4370,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿った霊水。筋　　　",
-   "en": "god of realm and Law.",
-   "tl": "god of realm and Law."
+   "en": "guardian of realm and Law.",
+   "tl": "guardian of realm and Law."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@3FA1",
@@ -4380,8 +4380,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力の最大値が上がる。　　　　",
-   "en": "Max Strength goes up.",
-   "tl": "Max Strength goes up."
+   "en": "Raises max Strength.",
+   "tl": "Raises max Strength."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4001",
@@ -4409,8 +4409,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける神、大黒天　　　",
-   "en": "Daikokuten, god who",
-   "tl": "Daikokuten, god who"
+   "en": "Spirit water of Daikokuten,",
+   "tl": "Spirit water of Daikokuten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@404C",
@@ -4419,8 +4419,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿る霊水。耐久　　　",
-   "en": "grants fortune. Max",
-   "tl": "grants fortune. Max"
+   "en": "god who grants good fortune.",
+   "tl": "god who grants good fortune."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4069",
@@ -4429,8 +4429,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力の最大値が上がる。　　　　",
-   "en": "Endurance goes up.",
-   "tl": "Endurance goes up."
+   "en": "Raises max Endurance.",
+   "tl": "Raises max Endurance."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@40A9",
@@ -4458,8 +4458,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける南極星の神　　　",
-   "en": "Spirit water of South",
-   "tl": "Spirit water of South"
+   "en": "Spirit water of Fukurokuju,",
+   "tl": "Spirit water of Fukurokuju,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@40F4",
@@ -4468,8 +4468,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福禄寿の力が宿る霊水。　　　",
-   "en": "Star god Fukurokuju.",
-   "tl": "Star god Fukurokuju."
+   "en": "luck god of the South Pole",
+   "tl": "luck god of the South Pole"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4111",
@@ -4478,8 +4478,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生命力の最大値が上がる　　　",
-   "en": "Raises max HP.",
-   "tl": "Raises max HP."
+   "en": "Star. Raises max HP.",
+   "tl": "Star. Raises max HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4151",
@@ -4507,8 +4507,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける南極星の神　　　",
-   "en": "Spirit water of South",
-   "tl": "Spirit water of South"
+   "en": "Spirit water of Juroujin,",
+   "tl": "Spirit water of Juroujin,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@419C",
@@ -4517,8 +4517,8 @@
    "max": 28,
    "kind": "field",
    "jp": "寿老人の力が宿る霊水。　　　",
-   "en": "Star god Juroujin.",
-   "tl": "Star god Juroujin."
+   "en": "luck god of the South Pole",
+   "tl": "luck god of the South Pole"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@41B9",
@@ -4527,8 +4527,8 @@
    "max": 28,
    "kind": "field",
    "jp": "精神力の最大値が上がる　　　",
-   "en": "Raises max Spirit.",
-   "tl": "Raises max Spirit."
+   "en": "Star. Raises max Spirit.",
+   "tl": "Star. Raises max Spirit."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@41F9",
@@ -4556,8 +4556,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳円満の神、布袋の霊　　　",
-   "en": "Hotei, god of fortune",
-   "tl": "Hotei, god of fortune"
+   "en": "Spirit water of Hotei, god",
+   "tl": "Spirit water of Hotei, god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4244",
@@ -4566,8 +4566,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力が宿る霊水。ランダム　　　",
-   "en": "and joy; spirit water.",
-   "tl": "and joy; spirit water."
+   "en": "of fortune and contentment.",
+   "tl": "of fortune and contentment."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4261",
@@ -4605,8 +4605,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける商業神、恵　　　",
-   "en": "Holy water of Ebisu,",
-   "tl": "Holy water of Ebisu,"
+   "en": "Divine water of Ebisu, god",
+   "tl": "Divine water of Ebisu, god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@42EC",
@@ -4615,8 +4615,8 @@
    "max": 28,
    "kind": "field",
    "jp": "比須の力が宿った神水。　　　",
-   "en": "trade god of fortune.",
-   "tl": "trade god of fortune."
+   "en": "of trade who grants good",
+   "tl": "of trade who grants good"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4309",
@@ -4625,8 +4625,8 @@
    "max": 28,
    "kind": "field",
    "jp": "レベルが２上昇する。　　　　",
-   "en": "Raises Level by 2.",
-   "tl": "Raises Level by 2."
+   "en": "fortune. Raises level by 2.",
+   "tl": "fortune. Raises level by 2."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4349",
@@ -4654,8 +4654,8 @@
    "max": 28,
    "kind": "field",
    "jp": "伎楽・蓄財の女神、弁財　　　",
-   "en": "Spirit water of the",
-   "tl": "Spirit water of the"
+   "en": "Spirit water of Benzaiten,",
+   "tl": "Spirit water of Benzaiten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4394",
@@ -4664,8 +4664,8 @@
    "max": 28,
    "kind": "field",
    "jp": "天の霊力が宿る霊水。行　　　",
-   "en": "arts goddess Benzaiten",
-   "tl": "arts goddess Benzaiten"
+   "en": "goddess of the arts and",
+   "tl": "goddess of the arts and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@43B1",
@@ -4674,8 +4674,8 @@
    "max": 28,
    "kind": "field",
    "jp": "動力の最大値が上がる。　　　",
-   "en": "Raises max AP.",
-   "tl": "Raises max AP."
+   "en": "of wealth. Raises max AP.",
+   "tl": "of wealth. Raises max AP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@43F1",
@@ -4703,8 +4703,8 @@
    "max": 28,
    "kind": "field",
    "jp": "護国護法の神、毘沙門天　　　",
-   "en": "Bishamonten, guardian",
-   "tl": "Bishamonten, guardian"
+   "en": "Divine water of Bishamonten,",
+   "tl": "Divine water of Bishamonten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@443C",
@@ -4713,8 +4713,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿った神水。筋　　　",
-   "en": "god of realm and Law.",
-   "tl": "god of realm and Law."
+   "en": "guardian of realm and Law.",
+   "tl": "guardian of realm and Law."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4459",
@@ -4723,8 +4723,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力の最大値が上がる。　　　　",
-   "en": "Max Strength goes up.",
-   "tl": "Max Strength goes up."
+   "en": "Raises max Strength.",
+   "tl": "Raises max Strength."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4499",
@@ -4752,8 +4752,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける神、大黒天　　　",
-   "en": "Daikokuten, god who",
-   "tl": "Daikokuten, god who"
+   "en": "Divine water of Daikokuten,",
+   "tl": "Divine water of Daikokuten,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@44E4",
@@ -4762,8 +4762,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿る神水。耐久　　　",
-   "en": "grants fortune. Max",
-   "tl": "grants fortune. Max"
+   "en": "god who grants good fortune.",
+   "tl": "god who grants good fortune."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4501",
@@ -4772,8 +4772,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力の最大値が上がる。　　　　",
-   "en": "Endurance goes up.",
-   "tl": "Endurance goes up."
+   "en": "Raises max Endurance.",
+   "tl": "Raises max Endurance."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4541",
@@ -4801,8 +4801,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける南極星の神　　　",
-   "en": "Holy water of South",
-   "tl": "Holy water of South"
+   "en": "Divine water of Fukurokuju,",
+   "tl": "Divine water of Fukurokuju,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@458C",
@@ -4811,8 +4811,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福禄寿の霊力が宿る神水　　　",
-   "en": "Star god Fukurokuju.",
-   "tl": "Star god Fukurokuju."
+   "en": "luck god of the South Pole",
+   "tl": "luck god of the South Pole"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@45A9",
@@ -4821,8 +4821,8 @@
    "max": 28,
    "kind": "field",
    "jp": "生命力の最大値が上がる　　　",
-   "en": "Raises max HP.",
-   "tl": "Raises max HP."
+   "en": "Star. Raises max HP.",
+   "tl": "Star. Raises max HP."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@45E9",
@@ -4850,8 +4850,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳を授ける南極星の神　　　",
-   "en": "Holy water of South",
-   "tl": "Holy water of South"
+   "en": "Divine water of Juroujin,",
+   "tl": "Divine water of Juroujin,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4634",
@@ -4860,8 +4860,8 @@
    "max": 28,
    "kind": "field",
    "jp": "寿老人の力が宿る神水。　　　",
-   "en": "Star god Juroujin.",
-   "tl": "Star god Juroujin."
+   "en": "luck god of the South Pole",
+   "tl": "luck god of the South Pole"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4651",
@@ -4870,8 +4870,8 @@
    "max": 28,
    "kind": "field",
    "jp": "精神力の最大値が上がる　　　",
-   "en": "Raises max Spirit.",
-   "tl": "Raises max Spirit."
+   "en": "Star. Raises max Spirit.",
+   "tl": "Star. Raises max Spirit."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4691",
@@ -4899,8 +4899,8 @@
    "max": 28,
    "kind": "field",
    "jp": "福徳円満の神、布袋の霊　　　",
-   "en": "Hotei, god of fortune",
-   "tl": "Hotei, god of fortune"
+   "en": "Divine water of Hotei, god",
+   "tl": "Divine water of Hotei, god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@46DC",
@@ -4909,8 +4909,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力が宿る神水。ランダム　　　",
-   "en": "and joy; holy water.",
-   "tl": "and joy; holy water."
+   "en": "of fortune and contentment.",
+   "tl": "of fortune and contentment."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@46F9",
@@ -4948,8 +4948,8 @@
    "max": 28,
    "kind": "field",
    "jp": "火をおこす火神の霊力が　　　",
-   "en": "Holds the power of the",
-   "tl": "Holds the power of the"
+   "en": "Spirit orb of a fire god",
+   "tl": "Spirit orb of a fire god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4784",
@@ -4958,8 +4958,8 @@
    "max": 28,
    "kind": "field",
    "jp": "宿った霊玉。火属性ダメ　　　",
-   "en": "god of fire. Deals",
-   "tl": "god of fire. Deals"
+   "en": "who kindles flame.",
+   "tl": "who kindles flame."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@47A1",
@@ -4968,8 +4968,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ージを与える。　　　　　　　",
-   "en": "Fire damage.",
-   "tl": "Fire damage."
+   "en": "Deals Fire damage.",
+   "tl": "Deals Fire damage."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4801",
@@ -4997,8 +4997,8 @@
    "max": 28,
    "kind": "field",
    "jp": "古事記に記された火の神　　　",
-   "en": "The Kojiki's fire god;",
-   "tl": "The Kojiki's fire god;"
+   "en": "Spirit orb of the fire",
+   "tl": "Spirit orb of the fire"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@484C",
@@ -5007,8 +5007,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿った霊玉。複　　　",
-   "en": "his power in this orb.",
-   "tl": "his power in this orb."
+   "en": "god in the Kojiki. Deals",
+   "tl": "god in the Kojiki. Deals"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4869",
@@ -5017,8 +5017,8 @@
    "max": 28,
    "kind": "field",
    "jp": "数に火属性ダメージ。　　　　",
-   "en": "Fire damage (multi).",
-   "tl": "Fire damage (multi)."
+   "en": "Fire damage to a group.",
+   "tl": "Fire damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@48A9",
@@ -5046,8 +5046,8 @@
    "max": 28,
    "kind": "field",
    "jp": "水や雨をあやつる水神の　　　",
-   "en": "Holds the power of the",
-   "tl": "Holds the power of the"
+   "en": "Spirit orb of a god of",
+   "tl": "Spirit orb of a god of"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@48F4",
@@ -5056,8 +5056,8 @@
    "max": 28,
    "kind": "field",
    "jp": "霊力が宿った霊玉。水属　　　",
-   "en": "god of water and rain.",
-   "tl": "god of water and rain."
+   "en": "water and rain. Deals",
+   "tl": "water and rain. Deals"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4911",
@@ -5066,8 +5066,8 @@
    "max": 28,
    "kind": "field",
    "jp": "性ダメージを与える。　　　　",
-   "en": "Deals Water damage.",
-   "tl": "Deals Water damage."
+   "en": "Water damage.",
+   "tl": "Water damage."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4951",
@@ -5095,8 +5095,8 @@
    "max": 28,
    "kind": "field",
    "jp": "古事記に記された龍蛇の　　　",
-   "en": "Kojiki dragon-serpent",
-   "tl": "Kojiki dragon-serpent"
+   "en": "Spirit orb of the Kojiki's",
+   "tl": "Spirit orb of the Kojiki's"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@499C",
@@ -5105,8 +5105,8 @@
    "max": 28,
    "kind": "field",
    "jp": "水神の霊力が宿る霊玉。　　　",
-   "en": "water god's orb.",
-   "tl": "water god's orb."
+   "en": "dragon-serpent water god.",
+   "tl": "dragon-serpent water god."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@49B9",
@@ -5115,8 +5115,8 @@
    "max": 28,
    "kind": "field",
    "jp": "複数に水属性ダメージ。　　　",
-   "en": "Water damage (multi).",
-   "tl": "Water damage (multi)."
+   "en": "Water damage to a group.",
+   "tl": "Water damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@49F9",
@@ -5144,8 +5144,8 @@
    "max": 28,
    "kind": "field",
    "jp": "雷をおこす雷神の霊力が　　　",
-   "en": "Holds the power of the",
-   "tl": "Holds the power of the"
+   "en": "Spirit orb of a thunder",
+   "tl": "Spirit orb of a thunder"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4A44",
@@ -5154,8 +5154,8 @@
    "max": 28,
    "kind": "field",
    "jp": "宿った霊玉。金属性ダメ　　　",
-   "en": "god of thunder. Deals",
-   "tl": "god of thunder. Deals"
+   "en": "god who calls lightning.",
+   "tl": "god who calls lightning."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4A61",
@@ -5164,8 +5164,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ージを与える。　　　　　　　",
-   "en": "Metal damage.",
-   "tl": "Metal damage."
+   "en": "Deals Metal damage.",
+   "tl": "Deals Metal damage."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4AA1",
@@ -5193,8 +5193,8 @@
    "max": 28,
    "kind": "field",
    "jp": "神話で国譲りを成功させ　　　",
-   "en": "Orb of the thunder god",
-   "tl": "Orb of the thunder god"
+   "en": "Orb of the thunder god who",
+   "tl": "Orb of the thunder god who"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4AEC",
@@ -5203,8 +5203,8 @@
    "max": 28,
    "kind": "field",
    "jp": "た雷神の力が宿る霊玉。　　　",
-   "en": "of the land's cession.",
-   "tl": "of the land's cession."
+   "en": "won the Land Transfer myth.",
+   "tl": "won the Land Transfer myth."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4B09",
@@ -5213,8 +5213,8 @@
    "max": 28,
    "kind": "field",
    "jp": "複数に金属性ダメージ。　　　",
-   "en": "Metal damage (multi).",
-   "tl": "Metal damage (multi)."
+   "en": "Metal damage to a group.",
+   "tl": "Metal damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4B49",
@@ -5242,8 +5242,8 @@
    "max": 28,
    "kind": "field",
    "jp": "冷気を司る星神の霊力が　　　",
-   "en": "Holds the power of the",
-   "tl": "Holds the power of the"
+   "en": "Spirit orb of a star",
+   "tl": "Spirit orb of a star"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4B94",
@@ -5252,8 +5252,8 @@
    "max": 28,
    "kind": "field",
    "jp": "宿る霊玉。相手を凍結さ　　　",
-   "en": "star god of the cold.",
-   "tl": "star god of the cold."
+   "en": "god who rules the",
+   "tl": "god who rules the"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4BB1",
@@ -5262,8 +5262,8 @@
    "max": 28,
    "kind": "field",
    "jp": "せる。　　　　　　　　　　　",
-   "en": "Freezes a foe.",
-   "tl": "Freezes a foe."
+   "en": "cold. Inflicts Freeze.",
+   "tl": "cold. Inflicts Freeze."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4BF1",
@@ -5291,8 +5291,8 @@
    "max": 28,
    "kind": "field",
    "jp": "紀記神話に記された太陽　　　",
-   "en": "Orb of the myths' god",
-   "tl": "Orb of the myths' god"
+   "en": "Orb of the god who froze",
+   "tl": "Orb of the god who froze"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4C3C",
@@ -5301,8 +5301,8 @@
    "max": 28,
    "kind": "field",
    "jp": "をも凍てつかせた神の霊　　　",
-   "en": "who froze even the sun",
-   "tl": "who froze even the sun"
+   "en": "even the sun, per the old",
+   "tl": "even the sun, per the old"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4C59",
@@ -5311,8 +5311,8 @@
    "max": 28,
    "kind": "field",
    "jp": "玉。複数の相手を凍結。　　　",
-   "en": "Freezes foes (multi).",
-   "tl": "Freezes foes (multi)."
+   "en": "chronicles. Freezes a group.",
+   "tl": "chronicles. Freezes a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4C99",
@@ -5340,8 +5340,8 @@
    "max": 28,
    "kind": "field",
    "jp": "死者の集う黄泉の国の霊　　　",
-   "en": "Aura of Yomi, home of",
-   "tl": "Aura of Yomi, home of"
+   "en": "Spirit orb with the aura",
+   "tl": "Spirit orb with the aura"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4CE4",
@@ -5350,8 +5350,8 @@
    "max": 28,
    "kind": "field",
    "jp": "気が宿った霊玉。水属性　　　",
-   "en": "the dead. Deals Water",
-   "tl": "the dead. Deals Water"
+   "en": "of Yomi, land of the dead.",
+   "tl": "of Yomi, land of the dead."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4D01",
@@ -5360,8 +5360,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ダメージを与える。　　　　　",
-   "en": "damage.",
-   "tl": "damage."
+   "en": "Deals Water damage.",
+   "tl": "Deals Water damage."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4D41",
@@ -5389,8 +5389,8 @@
    "max": 28,
    "kind": "field",
    "jp": "月と暦を司る夜の神の霊　　　",
-   "en": "Power of the night god",
-   "tl": "Power of the night god"
+   "en": "Spirit orb of the night god",
+   "tl": "Spirit orb of the night god"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4D8C",
@@ -5399,8 +5399,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力が宿った霊玉。複数に　　　",
-   "en": "of moon and calendar.",
-   "tl": "of moon and calendar."
+   "en": "of the moon and calendar.",
+   "tl": "of the moon and calendar."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4DA9",
@@ -5409,8 +5409,8 @@
    "max": 28,
    "kind": "field",
    "jp": "水属性ダメージ。　　　　　　",
-   "en": "Water damage (multi).",
-   "tl": "Water damage (multi)."
+   "en": "Water damage to a group.",
+   "tl": "Water damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4DE9",
@@ -5438,8 +5438,8 @@
    "max": 28,
    "kind": "field",
    "jp": "光に包まれた高天原の霊　　　",
-   "en": "Holds the aura of",
-   "tl": "Holds the aura of"
+   "en": "Spirit orb with the aura",
+   "tl": "Spirit orb with the aura"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4E34",
@@ -5448,8 +5448,8 @@
    "max": 28,
    "kind": "field",
    "jp": "気が宿る霊玉。土属性ダ　　　",
-   "en": "radiant Takamagahara.",
-   "tl": "radiant Takamagahara."
+   "en": "of radiant Takamagahara.",
+   "tl": "of radiant Takamagahara."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4E51",
@@ -5487,8 +5487,8 @@
    "max": 28,
    "kind": "field",
    "jp": "太陽の霊威を司る陽の神　　　",
-   "en": "Orb of the yang god of",
-   "tl": "Orb of the yang god of"
+   "en": "Orb of the god who wields",
+   "tl": "Orb of the god who wields"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4EDC",
@@ -5497,8 +5497,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の霊力が宿った霊玉。複　　　",
-   "en": "the sun's might.",
-   "tl": "the sun's might."
+   "en": "the sun's divine might.",
+   "tl": "the sun's divine might."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4EF9",
@@ -5507,8 +5507,8 @@
    "max": 28,
    "kind": "field",
    "jp": "数に土属性ダメージ。　　　　",
-   "en": "Earth damage (multi).",
-   "tl": "Earth damage (multi)."
+   "en": "Earth damage to a group.",
+   "tl": "Earth damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4F39",
@@ -5536,8 +5536,8 @@
    "max": 28,
    "kind": "field",
    "jp": "天地開闢に際して混沌よ　　　",
-   "en": "Orb of 3 gods born of",
-   "tl": "Orb of 3 gods born of"
+   "en": "Orb of the three gods born",
+   "tl": "Orb of the three gods born"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4F84",
@@ -5546,8 +5546,8 @@
    "max": 28,
    "kind": "field",
    "jp": "り生まれた三神の霊玉。　　　",
-   "en": "chaos at creation.",
-   "tl": "chaos at creation."
+   "en": "from chaos when heaven and",
+   "tl": "from chaos when heaven and"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@4FA1",
@@ -5556,8 +5556,8 @@
    "max": 28,
    "kind": "field",
    "jp": "土属性ダメージ。　　　　　　",
-   "en": "Earth damage.",
-   "tl": "Earth damage."
+   "en": "earth began. Earth damage.",
+   "tl": "earth began. Earth damage."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5001",
@@ -5585,8 +5585,8 @@
    "max": 28,
    "kind": "field",
    "jp": "産霊（むすび）の力を司　　　",
-   "en": "Orb of Kamimusubi, god",
-   "tl": "Orb of Kamimusubi, god"
+   "en": "Orb of Kamimusubi, god of",
+   "tl": "Orb of Kamimusubi, god of"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@504C",
@@ -5595,8 +5595,8 @@
    "max": 28,
    "kind": "field",
    "jp": "る神魂神の霊玉。複数に　　　",
-   "en": "of musubi. Many foes",
-   "tl": "of musubi. Many foes"
+   "en": "musubi, the creative force.",
+   "tl": "musubi, the creative force."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5069",
@@ -5605,8 +5605,8 @@
    "max": 28,
    "kind": "field",
    "jp": "土属性ダメージ。　　　　　　",
-   "en": "take Earth damage.",
-   "tl": "take Earth damage."
+   "en": "Earth damage to a group.",
+   "tl": "Earth damage to a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@50A9",
@@ -5634,8 +5634,8 @@
    "max": 28,
    "kind": "field",
    "jp": "猛々しく荒ぶる男神の霊　　　",
-   "en": "Holds the power of a",
-   "tl": "Holds the power of a"
+   "en": "Spirit orb of a fierce,",
+   "tl": "Spirit orb of a fierce,"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@50F4",
@@ -5644,8 +5644,8 @@
    "max": 28,
    "kind": "field",
    "jp": "力が宿った霊玉。相手に　　　",
-   "en": "fierce, raging male",
-   "tl": "fierce, raging male"
+   "en": "raging male god. Deals",
+   "tl": "raging male god. Deals"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5111",
@@ -5654,8 +5654,8 @@
    "max": 28,
    "kind": "field",
    "jp": "ダメージを与える。　　　　　",
-   "en": "god. Deals damage.",
-   "tl": "god. Deals damage."
+   "en": "damage to a foe.",
+   "tl": "damage to a foe."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5151",
@@ -5683,8 +5683,8 @@
    "max": 28,
    "kind": "field",
    "jp": "八俣大蛇を退治し、武勇　　　",
-   "en": "Orochi slayer's orb;",
-   "tl": "Orochi slayer's orb;"
+   "en": "Orb of the god who slew",
+   "tl": "Orb of the god who slew"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@519C",
@@ -5693,8 +5693,8 @@
    "max": 28,
    "kind": "field",
    "jp": "余って天を追放された神　　　",
-   "en": "banished from heaven.",
-   "tl": "banished from heaven."
+   "en": "Orochi, cast from heaven for",
+   "tl": "Orochi, cast from heaven for"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@51B9",
@@ -5703,8 +5703,8 @@
    "max": 28,
    "kind": "field",
    "jp": "の玉。複数にダメージ。　　　",
-   "en": "Deals damage (multi).",
-   "tl": "Deals damage (multi)."
+   "en": "wild valor. Hits a group.",
+   "tl": "wild valor. Hits a group."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@51F9",
@@ -5812,8 +5812,8 @@
    "max": 28,
    "kind": "field",
    "jp": "記憶した映像を投影する　　　",
-   "en": "Mystic paper that",
-   "tl": "Mystic paper that"
+   "en": "Strange paper that projects",
+   "tl": "Strange paper that projects"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5784",
@@ -5822,8 +5822,8 @@
    "max": 28,
    "kind": "field",
    "jp": "不思議な紙。式神の素と　　　",
-   "en": "shows stored images;",
-   "tl": "shows stored images;"
+   "en": "images it has stored. The",
+   "tl": "images it has stored. The"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@57A1",
@@ -5832,8 +5832,8 @@
    "max": 28,
    "kind": "field",
    "jp": "なる。　　　　　　　　　　　",
-   "en": "it makes shikigami.",
-   "tl": "it makes shikigami."
+   "en": "stuff of shikigami.",
+   "tl": "stuff of shikigami."
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5801",
@@ -5861,8 +5861,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版壱号】　　　　　　　　",
-   "en": "Broadsheet 1",
-   "tl": "Broadsheet 1"
+   "en": "[Broadsheet No. 1]",
+   "tl": "[Broadsheet No. 1]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@58A9",
@@ -5890,8 +5890,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版弐号】　　　　　　　　",
-   "en": "Broadsheet 2",
-   "tl": "Broadsheet 2"
+   "en": "[Broadsheet No. 2]",
+   "tl": "[Broadsheet No. 2]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5951",
@@ -5919,8 +5919,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版参号】　　　　　　　　",
-   "en": "Broadsheet 3",
-   "tl": "Broadsheet 3"
+   "en": "[Broadsheet No. 3]",
+   "tl": "[Broadsheet No. 3]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@59F9",
@@ -5948,8 +5948,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版四号】　　　　　　　　",
-   "en": "Broadsheet 4",
-   "tl": "Broadsheet 4"
+   "en": "[Broadsheet No. 4]",
+   "tl": "[Broadsheet No. 4]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5AA1",
@@ -5977,8 +5977,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版伍号】　　　　　　　　",
-   "en": "Broadsheet 5",
-   "tl": "Broadsheet 5"
+   "en": "[Broadsheet No. 5]",
+   "tl": "[Broadsheet No. 5]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5B49",
@@ -6006,8 +6006,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版六号】　　　　　　　　",
-   "en": "Broadsheet 6",
-   "tl": "Broadsheet 6"
+   "en": "[Broadsheet No. 6]",
+   "tl": "[Broadsheet No. 6]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5BF1",
@@ -6035,8 +6035,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版七号】　　　　　　　　",
-   "en": "Broadsheet 7",
-   "tl": "Broadsheet 7"
+   "en": "[Broadsheet No. 7]",
+   "tl": "[Broadsheet No. 7]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5C99",
@@ -6064,8 +6064,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版八号】　　　　　　　　",
-   "en": "Broadsheet 8",
-   "tl": "Broadsheet 8"
+   "en": "[Broadsheet No. 8]",
+   "tl": "[Broadsheet No. 8]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5D41",
@@ -6093,8 +6093,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版九号】　　　　　　　　",
-   "en": "Broadsheet 9",
-   "tl": "Broadsheet 9"
+   "en": "[Broadsheet No. 9]",
+   "tl": "[Broadsheet No. 9]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5DE9",
@@ -6122,8 +6122,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾号】　　　　　　　　",
-   "en": "Broadsheet 10",
-   "tl": "Broadsheet 10"
+   "en": "[Broadsheet No. 10]",
+   "tl": "[Broadsheet No. 10]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5E91",
@@ -6151,8 +6151,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾壱号】　　　　　　　",
-   "en": "Broadsheet 11",
-   "tl": "Broadsheet 11"
+   "en": "[Broadsheet No. 11]",
+   "tl": "[Broadsheet No. 11]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@5F39",
@@ -6180,8 +6180,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾弐号】　　　　　　　",
-   "en": "Broadsheet 12",
-   "tl": "Broadsheet 12"
+   "en": "[Broadsheet No. 12]",
+   "tl": "[Broadsheet No. 12]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6001",
@@ -6209,8 +6209,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾参号】　　　　　　　",
-   "en": "Broadsheet 13",
-   "tl": "Broadsheet 13"
+   "en": "[Broadsheet No. 13]",
+   "tl": "[Broadsheet No. 13]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@60A9",
@@ -6238,8 +6238,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾四号】　　　　　　　",
-   "en": "Broadsheet 14",
-   "tl": "Broadsheet 14"
+   "en": "[Broadsheet No. 14]",
+   "tl": "[Broadsheet No. 14]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6151",
@@ -6267,8 +6267,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾伍号】　　　　　　　",
-   "en": "Broadsheet 15",
-   "tl": "Broadsheet 15"
+   "en": "[Broadsheet No. 15]",
+   "tl": "[Broadsheet No. 15]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@61F9",
@@ -6296,8 +6296,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾六号】　　　　　　　",
-   "en": "Broadsheet 16",
-   "tl": "Broadsheet 16"
+   "en": "[Broadsheet No. 16]",
+   "tl": "[Broadsheet No. 16]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@62A1",
@@ -6325,8 +6325,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾七号】　　　　　　　",
-   "en": "Broadsheet 17",
-   "tl": "Broadsheet 17"
+   "en": "[Broadsheet No. 17]",
+   "tl": "[Broadsheet No. 17]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6349",
@@ -6354,8 +6354,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾八号】　　　　　　　",
-   "en": "Broadsheet 18",
-   "tl": "Broadsheet 18"
+   "en": "[Broadsheet No. 18]",
+   "tl": "[Broadsheet No. 18]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@63F1",
@@ -6383,8 +6383,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版拾九号】　　　　　　　",
-   "en": "Broadsheet 19",
-   "tl": "Broadsheet 19"
+   "en": "[Broadsheet No. 19]",
+   "tl": "[Broadsheet No. 19]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6499",
@@ -6412,8 +6412,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版弐拾号】　　　　　　　",
-   "en": "Broadsheet 20",
-   "tl": "Broadsheet 20"
+   "en": "[Broadsheet No. 20]",
+   "tl": "[Broadsheet No. 20]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@6541",
@@ -6441,8 +6441,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版弐拾壱号】　　　　　　",
-   "en": "Broadsheet 21",
-   "tl": "Broadsheet 21"
+   "en": "[Broadsheet No. 21]",
+   "tl": "[Broadsheet No. 21]"
   },
   {
    "id": "DAT/ITEM/ITEM_U.MTP@65E9",
@@ -6470,8 +6470,8 @@
    "max": 28,
    "kind": "field",
    "jp": "【瓦版弐拾弐号】　　　　　　",
-   "en": "Broadsheet 22",
-   "tl": "Broadsheet 22"
+   "en": "[Broadsheet No. 22]",
+   "tl": "[Broadsheet No. 22]"
   }
  ]
 }

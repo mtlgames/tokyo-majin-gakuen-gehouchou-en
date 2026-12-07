@@ -126,12 +126,16 @@ DATE = [  # vertical dated headings -> two horizontal lines
     (BP, 750, "Keiou 2 (1866)|September 5", "慶応二年（一八六六年）九月五日"),
     (BP, 802, "Keiou 2 (1866)|~", "慶応二年（一八六六年）～"),
     (BP, 838, "Kaei 6 (1853)|June 3, Evening", "嘉永六年（一八五三年）六月三日―夕刻"),
+    (BP, 33, "Kaei 1 (1848)|December", "嘉永元年（一八四八年）師走"),
+    (BP, 862, "Meiji 1 (1868)|Spring—", "明治元年 春―――。"),
 ]
 NARR = [
     (BP, 859, "This event, known as|the Restoration of|Imperial Rule, brought down|the Tokugawa shogunate,|which had stood for|over two hundred years.",
      "《大政奉還》と呼ばれるこの出来事で二百余年続いた徳川幕府は崩壊する事となる。"),
     (BP, 861, "Less than a year later,|on a petition from the|Tosa and Aki domains,|the 15th Shogun,|Yoshinobu Tokugawa,|tendered his resignation.",
      "この時より、一年を待たずして、土佐藩と安芸藩の建白を受け、十五代将軍徳川慶喜が上表。"),
+    ("DATY/FIVE_BG/OPENING.MFP", 10, "A distant age of upheaval—|later to be known as|the Bakumatsu.",
+     "遠き動乱の世――後に、《幕末》と呼ばれる時代 (New Game intro card)"),
 ]
 RED = (248, 0, 0, 255)
 WHITE = (248, 248, 248, 255)
@@ -412,7 +416,8 @@ def main():
         img.save(os.path.join(OUT, gfx.key(rel, k) + ".png"))
         rows.append((rel, k, cls, en, rects, note))
 
-    bp = load(BP, [k for k in range(40, 54)] + [r[1] for r in CARD + TITLE + DATE + NARR] + [279, 636])
+    bp = load(BP, [k for k in range(40, 54)] + [r[1] for r in CARD + TITLE + DATE + NARR if r[0] == BP] + [279, 636])
+    bp.update({k: load(rel, [k])[k] for rel, k, _, _ in NARR if rel != BP})  # OPENING 10 (tim numbers don't collide)
     for rel, k, en, note in CARD:
         o, p = bp[k]
         save(rel, k, draw_card(o, p, en), "card", en.replace("|", " / "), "", note)

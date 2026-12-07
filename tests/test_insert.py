@@ -56,6 +56,23 @@ def test_cn2_roundtrips_and_relocates():
     assert struct.unpack_from("<3I", longer, 8) != struct.unpack_from("<3I", block, 8)
 
 
+def test_vwf_encoding():
+    """Proportional letters (insert.VWF): one byte 0xA0-0xDF each (glyph 0xFA00|byte), others a 0x87xx code;
+    the advance table the EXE reads (index byte & 0x3F) holds each one-byte letter's width."""
+    import font
+    from insert import Encoder
+    enc = Encoder(set())
+    enc.plan([], (), ["Ax, Q."])
+    drawn = set()
+    b = enc.run("Ax, Q.", True, drawn, "vwf")
+    assert len(b) == 7 and all(0xA0 <= c < 0xE0 for c in b[:4] + b[6:]) and b[4] == 0x87
+    assert drawn == {font.prop_code(c) for c in "Ax, Q."} and 0xFA00 | b[0] in enc.vwf
+    t = font.prop_table()
+    for c in "Ax, .":
+        byte = font.prop_code(c) & 0xFF
+        assert (t[(byte & 0x3F) >> 1] >> 4 * (byte & 1)) & 15 == font.prop_adv(c)
+
+
 def test_mfp_rebuild_roundtrips():
     n = 0
     for p in glob.glob(str(TREE / "**" / "*.MFP"), recursive=True):
@@ -110,6 +127,21 @@ def test_mscd_place():
     assert x_of(cast) == 320 - 8 - 8 * 38  # the long cast line ends 8 px from the edge
     assert all(a == x_of(cast) for b, a in moved.values() if b == 64)  # its column moved as one
     assert x_of(staff) == (88 * 2 + 144 - 272) // 2  # re-centred
+
+
+def test_mscd_recentre():
+    """Tutorial page (EFCSLG 1148): centred lines (x half px, x + width = 320) re-centre; an icon-gap line keeps x."""
+    import mscd
+    data = open(TREE / "DATS/EFFECT/EFCSLG.MFP", "rb").read()
+    _, o, s = mfp.parse(data)[1][1148]
+    m = data[o:o + s]
+    xs = lambda b: {p: int.from_bytes(b[p + 8:p + 12], "little") for p, op, _ in mscd.walk(b)
+                    if op == 7 and b[p + 2:p + 6] == b"\xb3\0\0\0"}
+    x_of = lambda b, t: xs(b)[max(p for p in xs(b) if p < t)]
+    first, second, icon = 15352, 15516, 16528  # まず、基本となる (192) / ユニットの移動の…(64) / 　ボタンを押すと (192)
+    assert (x_of(m, first), x_of(m, second), x_of(m, icon)) == (192, 64, 192)
+    new = mscd.recentre(m, {first: b"F" * 16, second: b"S" * 18, icon: b"and"})
+    assert (x_of(new, first), x_of(new, second), x_of(new, icon)) == (320 - 128, 320 - 144, 192)
 
 
 @need_disc

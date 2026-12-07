@@ -16,6 +16,7 @@ Copied from the skill's assets/batches.py, adapter rewritten for this game. Unit
 Identical units (same speaker + text, or same group + text) are one batch row; merge writes every copy.
 Batch TSV: id, speaker, form, limit, JP. Output: work/tl/bNNN.out.tsv, id<TAB>English, every id once, same order.
 """
+import functools
 import json
 import re
 import sys
@@ -66,7 +67,9 @@ CHARSET = set(map(chr, range(0x20, 0x7F))) | set("…—éè")  # tools/font.py 
 KEEP_CHARS = set("【】Ψσ　")  # drawn from the Japanese font, 2 bytes each
 # default player names: kana on purpose, the glyphs draw romaji (ヒゆ = Hiyu, D38)
 KANA_NAMES = {f"DATS/OV/OV_ADV.BIN@{o}" for o in ("4", "C", "14", "1C", "83C", "844", "870", "878")} | {
-    f"SLPS_033.30@{o}" for o in ("D3A28", "D3A30", "D3A38", "D3A40")}
+    f"SLPS_033.30@{o}" for o in ("D3A28", "D3A30", "D3A38", "D3A40")} | {
+    # tutorial icon legend: ラせつ draws "Rasetsu" in the 3 cells between two icons
+    f"DATS/EFFECT/EFCSLG.MFP@{o}" for o in ("18C791E", "18D1E26")}
 NO_TL_GROUPS = {"item.ruby", "item.30", "skill.44"}  # furigana bars: blank (D9), filled in phase 7
 VARIABLE = r"\{p[mna]\}|\{pr\d+\}"
 # D1 keeps honorifics: a glossary name followed by one of these needs the English suffix
@@ -279,6 +282,13 @@ def glossary():
     return terms, speakers, names
 
 
+@functools.cache
+def desc_lines():
+    """ids of every item-description line (tools/desc.py)"""
+    import desc  # here, not at the top: desc imports this module
+    return frozenset(i for d in desc.descriptions().values() for _, ids in d["copies"] for i in ids)
+
+
 def problems(u, en, gl):
     """Every rule, on one line of English."""
     terms, speakers, names = gl
@@ -302,7 +312,8 @@ def problems(u, en, gl):
     en_flat = " ".join(TOKEN.sub(" ", en).replace(" / ", " ").split()).lower()
     # a data field too short for every glossary form can only hold an abbreviation (b394-b397 name labels)
     room = int(u["limit"][:-1]) if u["kind"] == "data" else None
-    for jps, ens, avoid in terms:
+    # a description wraps one text over its lines, so a term can land on a neighbour line: desc.py check judges it
+    for jps, ens, avoid in (() if u.get("id") in desc_lines() else terms):
         hit = [ens[k] for k, j in enumerate(jps) if has_term(jp_plain, j)] if len(ens) == len(jps) else ens
         if room is not None and all(data_bytes(e) > room for e in hit):  # 龍斗 alone needs Tatsuto, not Hiyu
             continue
@@ -325,6 +336,10 @@ def problems(u, en, gl):
             out.append(f"{len(lines)} lines: over {MAX_PAGES} windows of {LINES}, tighten it")
     elif u["kind"] == "caption" and len(en) > CAPTION_MAX:
         out.append(f"caption over {CAPTION_MAX} letters")
+    elif u["kind"] == "data" and u.get("id") in desc_lines():  # proportional letters (insert.VWF): desc.fits
+        import desc
+        if not desc.fits(desc.RAW_PREFIX.sub("", en)):
+            out.append(f"over {desc.FIELD} bytes or the {desc.font.PROP_BOX} px box (proportional, desc.fits)")
     elif u["kind"] == "data":
         if (4 if u.get("tab") else data_bytes(en)) > int(u["limit"][:-1]):  # a tab word is 2 turned cells (font.word_rot)
             out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")

@@ -9438,8 +9438,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　毒　　　　　石化　　　　凍結",
-   "en": "  Poison      Stone       Ice",
-   "tl": "  Poison      Stone       Ice"
+   "en": "  Poison      Stone       Freeze",
+   "tl": "  Poison      Stone       Freeze"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18C699A",
@@ -9460,8 +9460,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　魅了　　　　暗闇　　　　呪詛",
-   "en": "  Charm       Darkness    Hex",
-   "tl": "  Charm       Darkness    Hex"
+   "en": "  Charm       Darkness    Curse",
+   "tl": "  Charm       Darkness    Curse"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18C6A8A",
@@ -9482,8 +9482,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　状態回復　　回復　　　　蘇生",
-   "en": "  Cure        Heal        Rise",
-   "tl": "  Cure        Heal        Rise"
+   "en": "  Cure        Heal        Revive",
+   "tl": "  Cure        Heal        Revive"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18C6B66",
@@ -9515,7 +9515,7 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　羅刹　　金剛　　　孔雀　　　祝福",
-   "en": "Rasetsu Kongou    Kujaku    Bless",
+   "en": "  ラせつ  Kongou    Kujaku    Bless",
    "tl": "Rasetsu Kongou    Kujaku    Bless"
   },
   {
@@ -9537,8 +9537,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　変生　　吹飛　　　炸裂　　　写せ身",
-   "en": "Awaken  Knockback Burst     Mimic",
-   "tl": "Awaken  Knockback Burst     Mimic"
+   "en": "  Awaken  Knock     Burst     Mimic",
+   "tl": "  Awaken  Knock     Burst     Mimic"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18C7A92",
@@ -9559,8 +9559,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　拳　　　武　　　飛　　　氣　　　術",
-   "en": "Fist    Weapon  Ranged  Ki    Art",
-   "tl": "Fist    Weapon  Ranged  Ki    Art"
+   "en": "  Fist    Weapon  Ranged  Ki      Art",
+   "tl": "  Fist    Weapon  Ranged  Ki      Art"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18CB2EE",
@@ -9669,8 +9669,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　　睡眠　　混乱　　魅了　　暗闇",
-   "en": "    Sleep   Daze    Charm   Dark",
-   "tl": "    Sleep   Daze    Charm   Dark"
+   "en": "    Sleep   Daze    Charm   Darkness",
+   "tl": "    Sleep   Daze    Charm   Darkness"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18CCF2E",
@@ -9999,8 +9999,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "　　羅刹　　金剛　　孔雀　　祝福",
-   "en": "Rasetsu Kongou   Kujaku Bless",
-   "tl": "Rasetsu Kongou   Kujaku Bless"
+   "en": "    ラせつ  Kongou  Kujaku  Bless",
+   "tl": "Rasetsu Kongou Kujaku Bless"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18D213E",
@@ -10263,8 +10263,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "種別はその技が特殊な技であることを",
-   "en": "A class marks a special skill.",
-   "tl": "A class marks a special skill."
+   "en": "A class shows that a skill",
+   "tl": "A class shows that a skill"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18D7F92",
@@ -10274,8 +10274,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "表しています",
-   "en": "are strong.",
-   "tl": "are strong."
+   "en": "is a special one.",
+   "tl": "is a special one."
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18D801A",
@@ -10923,8 +10923,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "説明します",
-   "en": "colors.",
-   "tl": "colors."
+   "en": "Let me explain.",
+   "tl": "Let me explain."
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18E67D6",
@@ -11616,8 +11616,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "それでは、【相剋】の法則について",
-   "en": "Now, the rules of 【Overcome】.",
-   "tl": "Now, the rules of 【Overcome】."
+   "en": "Now, let me explain",
+   "tl": "Now, let me explain"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18F313A",
@@ -11627,8 +11627,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "説明します",
-   "en": "colors.",
-   "tl": "colors."
+   "en": "the rules of 【Overcome】.",
+   "tl": "the rules of 【Overcome】."
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@18F42A2",
@@ -14201,8 +14201,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "最後に【ターンの終了】について",
-   "en": "Finally, about 【End Turn】.",
-   "tl": "Finally, about 【End Turn】."
+   "en": "Finally, let me explain",
+   "tl": "Finally, let me explain"
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@191F5D2",
@@ -14212,8 +14212,8 @@
    "kind": "mscd",
    "slot": 185,
    "jp": "説明します",
-   "en": "colors.",
-   "tl": "colors."
+   "en": "【End Turn】.",
+   "tl": "【End Turn】."
   },
   {
    "id": "DATS/EFFECT/EFCSLG.MFP@191F70E",

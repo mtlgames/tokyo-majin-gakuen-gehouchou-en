@@ -71,6 +71,23 @@ def place(m, texts, screen=320, margin=8):
     return bytes(out)
 
 
+def recentre(m, texts, screen=320):
+    """EFCSLG tutorial pages: x counts half pixels (a JP line centred on the screen has x + 8 px a byte = 320).
+    -> m with those centred lines re-centred for their new widths. Lines placed beside figures, or holding a
+    button-icon gap (a 　 the icon is drawn over at a fixed spot), keep their x. Same size, so offsets keep."""
+    out, xpos = bytearray(m), None
+    for p, op, _ in walk(m):
+        if op == 7 and m[p + 2:p + 6] == b"\xb3\0\0\0":
+            xpos = p + 8
+        elif op == 8:
+            n = int.from_bytes(m[p + 4:p + 6], "little") - 1
+            if xpos is not None and p in texts and "　" not in m[p + 6:p + 6 + n].decode("cp932", "replace") \
+                    and abs(int.from_bytes(m[xpos:xpos + 4], "little") + 8 * n - screen) <= 16:
+                out[xpos:xpos + 4] = max(0, screen - 8 * len(texts[p])).to_bytes(4, "little")
+            xpos = None
+    return bytes(out)
+
+
 def rebuild(m, texts):
     """texts: {offset of an op-8 instruction: new string bytes (no NUL)} -> new entry, jumps relocated."""
     ins = walk(m)

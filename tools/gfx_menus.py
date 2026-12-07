@@ -589,8 +589,8 @@ for _i, (_w, _jp) in enumerate([("LOVE", "愛"), ("WORRY", "悩"), ("JOY", "喜"
 def sim_pack(img):
     # (box to refill, new text, size, colour of the glyph) - the old glyph pixels are replaced by the plate's background
     # 188/200: not 熱戦 but the 第 and 戦 the battle HUD draws around the turn number (第壱戦, EXE 0x80024A08):
-    # 第 -> "Rd" (11 px: no room for "Turn", D25), 戦 -> blank; the number itself is text (insert.CODE_PATCHES)
-    items = [((188, 5, 11, 15), "Rd", 16), ((200, 7, 13, 13), "", 0), ((190, 23, 34, 34), "BAN", 13),
+    # both blank: "Turn 13" is all text now (insert.TURN_CODE, owner 2026-12-06; was "Rd", D25)
+    items = [((188, 5, 11, 15), "", 0), ((200, 7, 13, 13), "", 0), ((190, 23, 34, 34), "BAN", 13),
              ((224, 120, 26, 11), "Evade", 9), ((227, 133, 20, 11), "Miss", 9), ((224, 188, 28, 12), "Tiles", 9)]
     for box, t, s in items:
         x, y, w, h = box
@@ -605,7 +605,7 @@ def sim_pack(img):
     return img
 
 
-SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("Rd (turn); Ban; Evade; Miss; Tiles",
+SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("(blank: turn text); Ban; Evade; Miss; Tiles",
                                       "188,5,11,15;200,7,13,13;190,23,34,34;224,120,26,11;227,133,20,11;224,188,28,12",
                                       "第 戦 (turn counter frame) 禁 見切り ミス マスく", sim_pack)
 

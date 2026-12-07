@@ -206,6 +206,88 @@ def romaji(text, rot=False):
     return bytes(out)
 
 
+# Proportional text (VWF): item descriptions (box 176 px, 28-byte fields), one letter per glyph, left-aligned in its
+# 16x16 cell. PROP_SINGLE letters are one byte each, 0xA0 + index (the half-width kana bytes, which the renderer
+# skipped): drawn as glyph code 0xFA00 | byte, x advanced by the letter's width (insert.VWF_CODE, table
+# prop_table()). Any other letter is a 2-byte code from PROP_RARE (0x8740.., which the game already advances by 8:
+# no JIS text uses them, only FONT1 holds glyphs there). PT Sans Narrow (OFL, docs/fonts.md): thin and
+# anti-aliased like the game's own full-width Latin (FONT1), which is ~8 px a letter (22-23 letters a line).
+PROP_TTF = os.path.join(REPO, "fonts", "PTSansNarrow-Regular.ttf")
+PROP_SIZE = 14
+PROP_BOX = 176  # px: description lines start at x 86, the stat icons at 262 (docs/boxes.tsv item.28)
+PROP_SINGLE = "abcdefghijklmnopqrstuvwxyzSABCHTFKDPRIGNMOWELY0123456789 .,'-\":;"  # by use in descriptions
+PROP_RARE = 0x8740  # .. 0x8784
+_prop = None
+assert len(PROP_SINGLE) == 64 == len(set(PROP_SINGLE))
+
+
+def prop_letters():
+    """{char: (16 rows of 16 2bpp values, advance px)} for CHARSET, one shared baseline that fits the 16 rows."""
+    global _prop
+    if _prop is None:
+        from PIL import Image, ImageDraw, ImageFont
+        f = ImageFont.truetype(PROP_TTF, PROP_SIZE)
+        boxes = [f.getbbox(c) for c in CHARSET if c.strip()]
+        top, bottom = min(b[1] for b in boxes), max(b[3] for b in boxes)
+        assert bottom - top <= 16, (top, bottom)
+        dy = -top
+        _prop = {}
+        for c in CHARSET:
+            im = Image.new("L", (16, 16), 0)
+            ImageDraw.Draw(im).text((0, dy), c, font=f, fill=255)
+            px = [[INK if v >= 190 else 1 if v >= 120 else 2 if v >= 50 else BG
+                   for v in (im.getpixel((x, y)) for x in range(16))] for y in range(16)]
+            _prop[c] = (px, max(1, round(f.getlength(c))))
+        for c in ",;":  # the 1-px tail rendered too faint: the comma read as a full stop in game
+            px = _prop[c][0]
+            px[11][1], px[12][0] = INK, 1
+    return _prop
+
+
+def prop_code(c):
+    """Letter -> its glyph code: 0xFA00 | byte (one byte in the text) or a PROP_RARE code (two bytes)."""
+    if c in PROP_SINGLE:
+        return 0xFA00 | 0xA0 + PROP_SINGLE.index(c)
+    return PROP_RARE + [x for x in CHARSET if x not in PROP_SINGLE].index(c)
+
+
+def prop_bytes(code):
+    return bytes([code & 0xFF]) if code >> 8 == 0xFA else code.to_bytes(2, "big")
+
+
+def prop_adv(c):
+    """x advance in px: the letter's width (4-bit table), or 8 for a PROP_RARE code (the game's half-width step)."""
+    return min(15, prop_letters()[c][1]) if c in PROP_SINGLE else 8
+
+
+def prop_table():
+    """The advance table insert writes after VWF_CODE: 64 nibbles, index byte & 0x3F, low nibble first."""
+    w = [0] * 64
+    for i, c in enumerate(PROP_SINGLE):
+        w[(0xA0 + i) & 0x3F] = prop_adv(c)
+    return bytes(w[i] | w[i + 1] << 4 for i in range(0, 64, 2))
+
+
+def prop_glyph(c):
+    """One letter -> a 64-byte glyph, left-aligned."""
+    out = bytearray()
+    for r in prop_letters()[c][0]:
+        v = 0
+        for p in r:
+            v = (v << 2) | p
+        out += v.to_bytes(4, "big")
+    return bytes(out)
+
+
+def prop_px(text):
+    return sum(map(prop_adv, text))
+
+
+def prop_len(text):
+    """Bytes the text takes in proportional letters."""
+    return sum(1 if c in PROP_SINGLE else 2 for c in text)
+
+
 def to_png(glyphs, path, scale=3):
     """Glyph list (64-byte cells) -> one row PNG, white ink on dark grey."""
     from PIL import Image

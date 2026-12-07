@@ -34,6 +34,7 @@ Agent notes to verify in game: KEEP 5 read as "Shop" (illegible), KEEP 13/14/15 
 | Save/load cards | `DATS/MEM/SAVELOAD.MFP` | 67, 68 | `無題` (untitled), `不可` (unavailable) | redraw |
 | Disc swap screens | `DATS/SYSTEM/DISC.MFP` | 1, 2 (320×240) | `陰之章を入れて下さい【DISC 2へ】`, `邪之章を入れて下さい【DISC 3へ】` | redraw |
 | Opening (prologue) calligraphy | `DATY/FIVE_BG/OPENING.MFP` | 0-8 (96×192) | 太極 妖變 宿星 外法 鬼道 龍脈 式神 菩薩 眼 | redraw (keyword cards) |
+| New Game intro card | `DATY/FIVE_BG/OPENING.MFP` | 10 (320×224, red + ruby) | 遠き動乱の世――後に、《幕末》と呼ばれる時代 (9 = © line, kept) | redrawn (`gfx_bgpic.py` NARR); found 2026-12-06 |
 | Battle turn banners | `DAT/TIM/MIKATA.TIM`, `TEKI.TIM`, `SYOUBU.TIM` | 0 | 味方行動, 敵行動, 勝負 (brush calligraphy) | redraw |
 | Battle legend | `DAT/TIM/SIM_PACK.TIM` | 0 | small labels (`禁`, `マス`…) | redraw (zoom check in tour) |
 | Demo banner | `DAT/TIM/GAMESHOW.TIM` | 0 | `2001年 夏 発売予定 乞うご期待!!` | keep (unused trade-show leftover; check it never shows) |
@@ -72,7 +73,7 @@ Title menu `始めから`/`続きから` is font text in `DATY/OV/OV_OP.BIN`, no
 | Title logo, end message | `EFCEAT.MFP` | 463, 521 | `東京魔人學園外法帖`; `長い時間 外法帖を 遊んで頂き ありがとう…` | logo keep (D5); message redraw |
 | Misc. effect text | `EFCEAT.MFP` | 183-186, 373-374, 377, 402, 404, 470, 547, 551 | `目醒めよ―`, `大盗`, `第弐戦`, `【杏】おやすみなさい…`, `闇が誘う…` | redraw |
 | Skill-effect calligraphy | `EFCEAT.MFP` | 3, 44-51, 82-108, 175, 202, 218, 234, 237, 334 | 臨兵闘者皆陣列在前, single-kanji bursts (鋼 刃 斬…), 仁義礼智, 色即是空, `絶妙剣 一閃` | redraw the phrases that read as captions (`絶妙剣 一閃`, `勇気 友情 愛`); keep single-kanji bursts and mantras as decorative (decide in the tour, log in decisions.md) |
-| Story time cards | `DATS/ADV/BGPIC.MFP` | 237-245, 375, 376, 518, 703, 750, 769, 790, 802, 838, 859-861 | `慶応二年（一八六六年）春`, `半年後`, `翌日`, `三月後`, `三日後`, dated report cards (`六月五日、暁七ツ刻…`), ending narration (`《大政奉還》と呼ばれる…`) | redraw |
+| Story time cards | `DATS/ADV/BGPIC.MFP` | 237-245, 375, 376, 518, 703, 750, 769, 790, 802, 838, 859-862, 33 | `慶応二年（一八六六年）春`, `半年後`, `翌日`, `三月後`, `三日後`, dated report cards (`六月五日、暁七ツ刻…`), ending narration (`《大政奉還》と呼ばれる…`) | redraw |
 | Narration screens | `BGPIC.MFP` | 40-53 | `風水―― 中国古来より伝わる地相占術。…` (prologue text over art) | redraw |
 | `To be continued`, prompts | `BGPIC.MFP` 279, 617; `CHR.MFP` 0, 353 | | `つづく`, `目醒めよ―`, `第壱話 縁`, `完` | redraw |
 | Background route map | `BGPIC.MFP` | 636 | `小仏・駒木野・高尾山・横山・日野・府中…` | redraw (map labels) |
