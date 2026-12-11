@@ -4752,13 +4752,13 @@
   {
    "id": "SC_S/291/178/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04916}【御厨】{r}待て、与助。{pr49}を{r}連れて行く事はできん。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04916}【Mikuriya】{r}Wait, Yosuke. We can't take{r}{pr49} with us.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch04916}【Mikuriya】{r}Wait, Yosuke. We can't take {pr49}{r}with us.{w}{c}",
    "tl": "Wait, Yosuke. We can't take {pr49} with us."
   },
   {
    "id": "SC_S/291/178/1",
    "jp": "【御厨】{r}{pr49}は、しばらく{r}この江戸を留守にするそうだ。{w}{c}",
-   "en": "【Mikuriya】{r}{pr49} will be away from Edo{r}for a while, it seems.{w}{c}",
+   "en": "【Mikuriya】{r}{pr49} will be away from Edo for a{r}while, it seems.{w}{c}",
    "tl": "{pr49} will be away from Edo for a while, it seems."
   },
   {

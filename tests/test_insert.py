@@ -22,6 +22,11 @@ def test_digraph_font():
     g = font.digraph("A", " ")
     assert len(g) == 64 and g[4 * 15:] == b"\xff" * 4
     assert font.pairs("abc") == ["ab", "c "]
+    assert font.pairs("Hey, ") == ["He", "y, "] and font.pairs("a b ") == ["a ", "b "] and font.pairs(" ") == ["  "]
+    w = font.digraph(" ", "W")  # the wide W stays right of its space, the space of "y, " stays on the right
+    assert all(r & 0xFFF00000 == 0xFFF00000 for r in (int.from_bytes(w[i:i + 4], "big") for i in range(0, 64, 4)))
+    t = font.digraph("y", ",", " ")
+    assert all(r & 0x3FFF == 0x3FFF for r in (int.from_bytes(t[i:i + 4], "big") for i in range(0, 64, 4)))
     glyphs = {0x8140: g, 0x889F: font.digraph("h", "i")}
     assert font.fpk_parse(font.fpk_build(glyphs)) == glyphs
 

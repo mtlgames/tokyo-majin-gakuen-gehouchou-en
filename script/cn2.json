@@ -109,8 +109,8 @@
    "id": "CN2@44B",
    "off": 1099,
    "jp": "{pn1}先生",
-   "en": "{pn1}-sensei",
-   "tl": "{pn1}-sensei"
+   "en": "{pn}-sensei",
+   "tl": "{pn}-sensei"
   },
   {
    "id": "CN2@453",
@@ -165,8 +165,8 @@
    "id": "CN2@482",
    "off": 1154,
    "jp": "{pn1}さん",
-   "en": "{pn1}-san",
-   "tl": "{pn1}-san"
+   "en": "{pn}-san",
+   "tl": "{pn}-san"
   },
   {
    "id": "CN2@48A",
@@ -200,8 +200,8 @@
    "id": "CN2@4A4",
    "off": 1188,
    "jp": "{pn1}",
-   "en": "{pn1}",
-   "tl": "{pn1}"
+   "en": "{pn}",
+   "tl": "{pn}"
   },
   {
    "id": "CN2@4A8",
@@ -228,8 +228,8 @@
    "id": "CN2@4BF",
    "off": 1215,
    "jp": "{pn1}君",
-   "en": "{pn1}-kun",
-   "tl": "{pn1}-kun"
+   "en": "{pn}-kun",
+   "tl": "{pn}-kun"
   },
   {
    "id": "CN2@4C5",
@@ -249,8 +249,8 @@
    "id": "CN2@4CF",
    "off": 1231,
    "jp": "{pn1}々",
-   "en": "{pn1}-chan",
-   "tl": "{pn1}-chan"
+   "en": "{pn}-chan",
+   "tl": "{pn}-chan"
   },
   {
    "id": "CN2@4D5",
@@ -270,8 +270,8 @@
    "id": "CN2@4E3",
    "off": 1251,
    "jp": "{pn1}様",
-   "en": "{pn1}-sama",
-   "tl": "{pn1}-sama"
+   "en": "{pn}-sama",
+   "tl": "{pn}-sama"
   },
   {
    "id": "CN2@4E9",
@@ -326,22 +326,22 @@
    "id": "CN2@52A",
    "off": 1322,
    "jp": "{pn1}坊",
-   "en": "{pn1}-bou",
-   "tl": "{pn1}-bou"
+   "en": "{pn}-bou",
+   "tl": "{pn}-bou"
   },
   {
    "id": "CN2@530",
    "off": 1328,
    "jp": "{pn1}の字",
-   "en": "Good ol' {pn1}",
-   "tl": "Good ol' {pn1}"
+   "en": "{pn}",
+   "tl": "{pn}"
   },
   {
    "id": "CN2@538",
    "off": 1336,
    "jp": "{pm1}さん",
-   "en": "{pm1}-san",
-   "tl": "{pm1}-san"
+   "en": "{pm}-san",
+   "tl": "{pm}-san"
   }
  ]
 }

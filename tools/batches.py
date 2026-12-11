@@ -311,7 +311,10 @@ def problems(u, en, gl):
         out.append("escape sequence or tab in the English")
     if u["kind"] == "dlg" and "【" in en:  # the renderer adds plates; one in the body shows as text (SC_S/142/63/0)
         out.append("【speaker】 plate inside a dialogue body")
-    want, have = Counter(TOKEN.findall(u["view"])), Counter(TOKEN.findall(en))
+    # {pn1}/{pm1} (first character) draw a broken half name with romaji kana (D38): English uses the whole name;
+    # a printf %s must stay raw ASCII bytes, or it pairs into a digraph and prints as "%s"
+    view = re.sub(r"\{p([nm])1\}", r"{p\1}", u["view"]).replace("%s", "[25][73]")
+    want, have = Counter(TOKEN.findall(view)), Counter(TOKEN.findall(en))
     if want != have:
         out.append(f"control codes differ: JP {dict(want)} EN {dict(have)}")
     if re.search(f"({VARIABLE})(st|nd|rd|th)\\b", en):

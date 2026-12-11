@@ -46,8 +46,10 @@ def cell(text, rot=False):
     cols = [_ink_cols(c) for c in text]
     flat = None
     if len(cols) <= 2:
-        xs = [8 * i + (8 - len(c)) // 2 for i, c in enumerate(cols)]
-        if all(len(c) <= 8 for c in cols) and (len(cols) < 2 or not cols[0] or not cols[1]
+        # a letter over 8 px beside a space (" W", "W ") stays on its own side, clamped into the cell: centring it
+        # whole ate the space ("Heh.What", "AlluringW oman")
+        xs = [min(max(8 * i + (8 - len(c)) // 2, 0), 16 - len(c)) for i, c in enumerate(cols)]
+        if (all(len(c) <= 8 for c in cols) or len(cols) == 2 and not all(cols)) and (len(cols) < 2 or not cols[0] or not cols[1]
                                                 or xs[0] + len(cols[0]) < xs[1]):
             flat = [[BG] * 16 for _ in range(16)]
             for x0, c in zip(xs, cols):
@@ -58,7 +60,8 @@ def cell(text, rot=False):
             w = max(cols, key=len)
             del w[len(w) // 2]
         flat = [col for c in cols for col in c + [[BG] * 16]][:-1]
-        pad = (16 - len(flat)) // 2
+        # "xy " (pairs: odd run before a name) keeps its space as the cell's right side
+        pad = min(1, 16 - len(flat)) if len(text) == 3 and text[2] == " " else (16 - len(flat)) // 2
         flat = [[BG] * 16] * pad + flat + [[BG] * 16] * (16 - pad - len(flat))
     px = [[flat[x][y] for x in range(16)] for y in range(16)]  # px[y][x]
     if rot:  # cell (x, y) = upright pixel (column y, row 15 - x)
@@ -72,14 +75,14 @@ def cell(text, rot=False):
     return bytes(out)
 
 
-def digraph(a, b):
-    """Two letters -> one 64-byte glyph."""
-    return cell(a + b)
+def digraph(*letters):
+    """Two (or three, see pairs) letters -> one 64-byte glyph."""
+    return cell("".join(letters))
 
 
-def digraph_rot(a, b):
-    """Two letters turned 90 degrees clockwise -> one glyph (vertical location captions)."""
-    return cell(a + b, rot=True)
+def digraph_rot(*letters):
+    """Two (or three) letters turned 90 degrees clockwise -> one glyph (vertical location captions)."""
+    return cell("".join(letters), rot=True)
 
 
 def word_rot(text, cells=2, size=14):
@@ -139,7 +142,10 @@ def ext_get(tim, code):
 
 
 def pairs(text):
-    """English text -> letter pairs (odd length padded with a space)."""
+    """English text -> letter pairs (odd length padded with a space). An odd run ending in a space (text before an
+    inserted name) ends in one 3-letter cell "xy " instead: the pad made a double space ("Hey,  Hiyu")."""
+    if len(text) % 2 and len(text) >= 3 and text[-1] == " " and " " not in text[-3:-1]:
+        return pairs(text[:-3]) + [text[-3:]]
     if len(text) % 2:
         text += " "
     return [text[i:i + 2] for i in range(0, len(text), 2)]

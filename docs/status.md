@@ -4,6 +4,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session ce (2026-12-11): playtest list `work/playtest/ISSUES.md`** (33 eps, bot). Fixed: A1 capital-W
+  spacing (`font.cell`), A2 double space before names (`font.pairs` 3-letter "xy " cell), A3 "Ta—-san" (D43,
+  cn2.json whole-name forms, 41 pages rewrapped), A5 raw `%s` in skill LV-up (raw bytes). Seen: A1+A2 in s331
+  (`work/qa/pt_s331t`). Not seen: A3, A5. **Next from the list:** A4 staff-roll white blocks, B1 deploy-card names
+  cut at 6, A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.
 - **Session cd (2026-12-07):** owner: white bar above names. Equip/status header (Kyogo): EQUIP2 reading
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the
