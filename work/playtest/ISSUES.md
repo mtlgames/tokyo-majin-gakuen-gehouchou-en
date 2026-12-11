@@ -66,7 +66,8 @@ Province picker 4th column cut by scroll bar ("Rikuze", "Shimos", "Shinan") and 
 The fragments are the caption's fade-out frames: the same runs show the whole caption first ("Mount Fuji—Mountainside" ep31/0001, "A Room in Vlad's Mansion" ep10/0026). "Inside Osaka / Castle" is two columns ({r}, SC_S/13/0/69).
 Turned captions are by design (D28), but several show only a clipped tail at the right edge: "rance", "ansion" (ep10/0010, 0014), "nside" (ep31/0001), "a.m." (ep32/0001, ep33), "0 a.m." (ep08/0002.digest3), "nce" (ep30/0020). ep10/0026: "ansion" stays on screen after the battle. Dialogue also runs into a caption: "…out here." touches "Edge of Naitou-Shinjuku" (tmgg-play1/0378.sheet3). "Inside Osaka" looks truncated (tmgg-play1/0218).
 
-### B4. Fonts and overlaps (Low)
+### B4. Fonts and overlaps (Low) — PARTLY FIXED 2026-12-11
+Fixed: 設定 "Settings" (13 pt in 2 cells) -> "Setup" at 17 pt (`gfx_menus.MENU_CELLS`); odd speaker plates no longer pad before 】 (D47). As designed / same as JP: prize names use the item VWF font (D40); the 2bpp font has no outline (JP kanji are white on the same portrait); the long plates fit the 18-cell line (touch, don't clip); the page-wait cases were the old dash glyphs (fixed in C/D).
 "Settings" smaller than the other pre-battle menu items (tmgg-play1/0064); prize "Tsukuyomi Orb" in a smaller font (ep02c/0001); prize name unreadable over a bright portrait (ep15/0040); text touching the page-wait icon (tmgg-play1/0059, 0060); long plates touch the box edge: "【Arson and Theft Patrol Constable】" (ep11d/0047), "【Navy Magistrate Rintarou Katsu】" (ep12b/0013), "[Finance Magistrate Saemon Kuramae ]" (ep24/0029).
 
 ## C. Names and glossary

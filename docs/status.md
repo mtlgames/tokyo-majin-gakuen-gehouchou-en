@@ -19,8 +19,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
   B1 cut unit names: data strings may carry `"fit": N` (N cells of 2-3 letters, `font.fit`; batches / groups
   count it as N cells): 39 EQUIP2 + EXE name-table names whole; seen `hensei_party`, `eq_kyogo`.
   A2 trailing pad: address forms end in a 3-letter cell ("Hiyuu-dono.", seen `work/qa/dono4`); VWF brackets.
-  **Next from the list:** A6 壱/弐 in battle UI (graphics), B2-B4 layout, C2/C3/D script wording (translator
-  batch), A2 leftovers ("Tatsuto  Hiyuu" needs a narrow space in the ADV renderer; "『Palm Hakkei 』").
+  C/D wording batch done (a9bba99). Then (2026-12-11/12): B2 name-entry / birthday screens (D46: fit-3 province
+  names, OV_ADV window patches for the 出身地 and birthday boxes, 四大 picker line in English with the province
+  cursor, NAME.MFP entry 4 grown; `GROWN_LISTS` takes a list per file); seen `work/qa/provT`, `provV` (replay:
+  scratchpad-style chain warp name_entry -> Done/Yes x2 -> R1 -> Start/Left/Circle -> R1 x66 -> picker). B3 not a
+  bug (caption fade-out frames). A6 壱..拾 sprites in SIM_PACK.TIM -> digits 1-10 (seen Arts cards, `work/qa/a6t`).
+  D47: the run before 】 ends in a 3-letter cell (plates, `Encoder.plate`; speaker table encodes `tag + 】`), seen
+  `work/qa/plateS`; odd STAT_SCR skill names the same ("skill mastered", not seen). B4 "Setup" menu cell.
+  **Open:** "Tatsuto  Hiyuu" (CN2@48A, needs a leading-space kana block + copy patch like NAME_ROT); B1 names still
+  cut in 2-cell fields (EXE name table / EQUIP2 4-byte); **skill names differ across screens** (430 of 605 JP
+  skills have 2-3 English forms across skill.22 / stat_scr.mscd / battle.mscd, e.g. 掌底・発勁 Palm Heel: Hakkei /
+  Palm Hakkei / Palm Blast): a translator pass for one form per skill that fits the smallest field. `--full` check
+  and a fresh release zip still to run.
 - **Session cd (2026-12-07):** owner: white bar above names. Equip/status header (Kyogo): EQUIP2 reading
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the
