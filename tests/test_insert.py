@@ -87,6 +87,18 @@ def test_vwf_encoding():
         assert (t[(byte & 0x3F) >> 1] >> 4 * (byte & 1)) & 15 == font.prop_adv(c)
 
 
+def test_credits_rare_letter_cells():
+    """Credits ("vwfp", D45): a rare letter's 16-px cell keeps every letter in order and starts on an even byte
+    (the credits drew a 2-byte code at an odd offset white: "Arts █sion")."""
+    from insert import Encoder
+    for t in ("Arts Vision", "Production & Publicity", "Vlad  Akimitsu Takase", "(C)", "Shout! Designworks"):
+        keys, off = Encoder.keys(t, "vwfp"), 0
+        assert "".join(k[1] for k in keys) == t
+        for k in keys:
+            assert k[0] == "v" or off % 2 == 0, (t, k)
+            off += 1 if k[0] == "v" else 2
+
+
 def test_mfp_rebuild_roundtrips():
     n = 0
     for p in glob.glob(str(TREE / "**" / "*.MFP"), recursive=True):
@@ -134,7 +146,9 @@ def test_mscd_place():
                     if op == 7 and b[p + 2:p + 6] == b"\xb3\0\0\0"}
     assert mscd.place(m, {}) == m  # JP widths: nothing moves
     cast, staff = 0x3EBC8 - o, 0x3F2D8 - o  # 松平容保..清水敏孝 at 64; 作・編曲：新田高史 centred at 88
-    new = mscd.place(m, {cast: b"A" * 38, staff: b"B" * 34})
+    cell = b"\x88\x9f"  # one 16-px digraph cell: 2 letters (font.text_px)
+    new = mscd.place(m, {cast: cell * 19, staff: cell * 17})
+    assert font.text_px(b"\xa0\xa1" + cell + b"\x87\x40") == font.prop_adv("a") + font.prop_adv("b") + 16 + 8
     before, after = xs(m), xs(new)
     moved = {p: (before[p], after[p]) for p in before if before[p] != after[p]}
     x_of = lambda t: after[max(p for p in after if p < t)]  # the last `var 0xB3 = x` before the text

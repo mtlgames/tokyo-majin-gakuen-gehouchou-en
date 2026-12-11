@@ -131,7 +131,7 @@ class Encoder:
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = font.prop_code(p[1]) if p[:1] == ("v",) else next(self.free)
         self.vwf = {c for p, c in self.map.items() if p[:1] == ("v",)}  # not written into FONT1 / EXTFONT
-        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_glyph(p[1]) if p[0] == "v" else
+        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_run(p[1]) if p[0] in "vp" else
                       font.word_rot(p[1])[p[2]] if p[0] == "t" else font.digraph_rot(*p[1])
                       for p, c in self.map.items()}
 
@@ -154,6 +154,19 @@ class Encoder:
             return [("t", chunk, i) for i in range(2)]
         if rot == "vwf":
             return [("v", c) for c in chunk]
+        if rot == "vwfp":  # credits (D44): a rare letter goes in a 16-px cell with its neighbours, all drawn at
+            out, i = [], 0  # their own advances (font.prop_window). The credits draw a 2-byte code white at an odd
+            while i < len(chunk):  # byte offset ("Arts █sion"): the cell then takes an odd count of letters before it
+                if chunk[i] in font.PROP_SINGLE:
+                    out.append(("v", chunk[i]))
+                    i += 1
+                    continue
+                odd = sum(1 if k[0] == "v" else 2 for k in out) % 2
+                singles = len(out) - next((j + 1 for j in range(len(out) - 1, -1, -1) if out[j][0] != "v"), 0)
+                a, b = font.prop_window(chunk, i, [k for k in (odd, odd + 2, odd + 4) if k <= singles] or [odd])
+                out = out[:len(out) - (i - a)] + [("p", chunk[a:b])]
+                i = b
+            return out
         if isinstance(rot, tuple):  # ("fit", cells): a name packed into its field (font.fit)
             return font.fit(chunk, rot[1])
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
@@ -235,6 +248,7 @@ GROWN_IDS = {"DAT/MAP/BATTLE.MFP@9B0E", "DAT/MAP/BATTLE.MFP@16B6A", "DAT/MAP/BAT
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
+VWF_MSCD = "DATS/EFFECT/EFCADV.MFP"  # its lines draw in the proportional font (credits beside photos, D44)
 # ...but its tutorial pages' lines centred on the screen (x in half pixels) are re-centred (mscd.recentre)
 TUTORIAL_MSCD = ("DATS/EFFECT/EFCSLG.MFP", range(1138, 1149))
 # Battle turn counter (第N戦 top-left, docs/re/hud.md): "Turn 13" as text. The 第/戦 sprites are blanked
@@ -356,7 +370,8 @@ MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,
          "SLPS_033.30@D3B44": 7, "SLPS_033.30@D3B3C": 11, "SLPS_033.30@14E0": 15, "SLPS_033.30@14D4": 15,
          # D33 long-vowel name 九桐 Kudou (pointer table 0x800E3878..). Not 緋勇 OV_ADV@4 / EXE@D3A28: the default
          # surname is copied as one word into the player's 4-byte name buffer (OV_ADV+B74, EXE+5934: lw, sw; NUL
-         # at +4), so it stays "Hiyu" (EXE+A9788 is the $gp setup, not a ref)
+         # at +4), so it stays 2 cells: ヒゑ "Hiyuu" (font.kana_romaji; EXE+A9788 is the $gp setup, not a ref). The
+         # given name 龍斗 the same (EXE+5970 lwl/lwr + lb: 4 bytes + NUL): "Tatsu"
          "SLPS_033.30@D4098": 8}
 MOVED_REFS = {}  # entry id -> refs to use instead of the extracted ones
 # SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
@@ -551,6 +566,9 @@ def main(argv=None):
     reading_rows = {i for i, g, _, _ in rows if g in READING_GROUPS}
     from batches import desc_lines, name_lines  # lazy: batches imports insert
     vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
+    # cast / staff credits, chapter cards: the MSCD text op draws through the same routine (D44)
+    credits = {e["id"] for d in data_docs if VWF_MSCD in d["files"] for e in d["entries"]} if VWF else frozenset()
+    vwf |= credits
     strings, tags = [], []  # (doc, entry, English text) for every data string that changes
     for d in data_docs:
         for e in d["entries"]:
@@ -584,14 +602,14 @@ def main(argv=None):
     # no English: no romaji names, so no turned block (an all-JP build leaves no free lead-byte block for it)
     rot_k = 0 if args.no_en else kana_rot_k(used, stays)
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
-    rot_of = {id(e): "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit") else e.get("rot", False)
-              for _, e, _ in strings}
-    plain = lambda r: r not in ("tab", "vwf") and not isinstance(r, tuple)  # noqa: E731
+    rot_of = {id(e): "vwfp" if e["id"] in credits else "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit")
+              else e.get("rot", False) for _, e, _ in strings}
+    plain = lambda r: r not in ("tab", "vwf", "vwfp") and not isinstance(r, tuple)  # noqa: E731
     enc.plan([t for t, english in pages.values() if english]
              + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if plain(rot_of[id(e)])]
              + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
              [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"],
-             [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple)])
+             [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple) or rot_of[id(e)] == "vwfp"])
     kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
     enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
     enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})

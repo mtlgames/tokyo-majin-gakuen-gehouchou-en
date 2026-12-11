@@ -8,8 +8,13 @@ Updated at the end of every session. Keep it to what the next session needs; his
   spacing (`font.cell`), A2 double space before names (`font.pairs` 3-letter "xy " cell), A3 "Ta—-san" (D43,
   cn2.json whole-name forms, 41 pages rewrapped), A5 raw `%s` in skill LV-up (raw bytes). Seen: A1+A2 in s331
   (`work/qa/pt_s331t`). Not seen: A3, A5. A4 white cells in episode-end credits: ALL_ITEM.FPK now gets every EFCADV
-  digraph (`insert.PACK_ALSO`), seen ep10 credits; open: photos cover wide credit lines (needs shorter text, owner).
-  `test_insert_identity_and_marker` (slow) fails "no free code block for the turned kana": already at 222cfe2.
+  digraph (`insert.PACK_ALSO`). Then D44: EFCADV lines draw in the proportional font (`"vwfp"`, mscd.place sizes
+  in px, `font.text_px`): no line reaches the photos now. A 2-byte code at an odd byte offset drew white there
+  ("Arts █sion", "Production █ublicity"): a rare letter takes a 16-px cell of its neighbours at their own advances,
+  starting on an even byte (`font.prop_window` / `prop_run`). Seen clean: ep10 credits (`work/qa/cred10h`), staff
+  roll (`roll5`). ALL_ITEM 1767 -> 1880 glyphs: eq_detail, shop_sell, hensei_party, reijou_battle load.
+  Slow test fixed (no turned kana under `--no-en`; VWF markers sized in px). Default surname ヒゑ "Hiyuu" (ゑ cell
+  = "yuu", not in the picker); given name stays "Tatsu": the default is copied as 4 bytes + NUL (EXE+5970).
   B1 cut unit names: data strings may carry `"fit": N` (N cells of 2-3 letters, `font.fit`; batches / groups
   count it as N cells): 39 EQUIP2 + EXE name-table names whole; seen `hensei_party`, `eq_kyogo`.
   **Next from the list:** A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.

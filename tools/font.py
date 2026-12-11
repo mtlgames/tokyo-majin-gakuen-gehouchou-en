@@ -205,6 +205,9 @@ def kana_romaji():
             if ch != "ゔ":  # no Shift-JIS code (ヴ has one)
                 out[int.from_bytes(ch.encode("cp932"), "big")] = s
     out.update({0x8395: "Ka", 0x8396: "Ke"})
+    # ゑ is in no picker grid (NAME.MFP rows skip ゐ ゑ ゎ), so its cell carries the default surname's "yuu":
+    # ヒゑ = Hiyuu in 2 cells (ヒゆう drew "Hiyu u": a lone vowel centred in its 16-px cell)
+    out[0x82EF] = "yuu"
     return out
 
 
@@ -262,6 +265,22 @@ def prop_bytes(code):
     return bytes([code & 0xFF]) if code >> 8 == 0xFA else code.to_bytes(2, "big")
 
 
+def text_px(b):
+    """Drawn width of encoded table text (routine 0x8003557C + insert.VWF): a proportional letter byte 0xA0-0xDF
+    its advance, a PROP_RARE code 8 px, any other 2-byte code 16 (a digraph cell, a kanji), other bytes nothing."""
+    px, i = 0, 0
+    while i < len(b):
+        if 0xA0 <= b[i] <= 0xDF:
+            px += prop_adv(PROP_SINGLE[b[i] - 0xA0])
+            i += 1
+        elif b[i] >= 0x81 and i + 1 < len(b):
+            px += 8 if PROP_RARE <= (b[i] << 8 | b[i + 1]) <= 0x8784 else 16
+            i += 2
+        else:
+            i += 1
+    return px
+
+
 def prop_adv(c):
     """x advance in px: the letter's width (4-bit table), or 8 for a PROP_RARE code (the game's half-width step)."""
     return min(15, prop_letters()[c][1]) if c in PROP_SINGLE else 8
@@ -277,13 +296,40 @@ def prop_table():
 
 def prop_glyph(c):
     """One letter -> a 64-byte glyph, left-aligned."""
+    return prop_run(c)
+
+
+def prop_run(text):
+    """Letters at their own advances from x 0, cut at 16 px -> one 64-byte glyph (credits: a rare letter's cell).
+    Letters over 16 px wide close up 1 px a gap until they fit, gaps beside a space last ("ArtsVision")."""
+    px, x = [[BG] * 16 for _ in range(16)], 0
+    over = sum(prop_letters()[c][1] for c in text) - 16
+    tight = sorted(range(len(text) - 1), key=lambda n: " " in text[n:n + 2])[:max(over, 0)]
+    for n, c in enumerate(text):
+        g, adv = prop_letters()[c]
+        for y in range(16):
+            for dx in range(16 - x):
+                if g[y][dx] != BG:
+                    px[y][x + dx] = g[y][dx]
+        x += adv - (n in tight)
     out = bytearray()
-    for r in prop_letters()[c][0]:
+    for r in px:
         v = 0
         for p in r:
             v = (v << 2) | p
         out += v.to_bytes(4, "big")
     return bytes(out)
+
+
+def prop_window(text, i, back):
+    """Credits (D44): the 16-px cell for the rare letter text[i] (no 1-byte code): letters text[a:b] drawn at their
+    own advances, a = i - k for k in `back` (letters before it the cell may take), the window that fills 16 px best
+    (closing up at most 1 px a gap, prop_run) -> (a, b)."""
+    w = lambda s: sum(prop_letters()[c][1] for c in s)  # noqa: E731
+    fits = [(abs(16 - w(s)), k, b) for k in back for b in range(i + 1, len(text) + 1)
+            if w(s := text[i - k:b]) <= 16 + len(s) - 1]
+    _, k, b = min(fits) if fits else (0, back[0], i + 1)
+    return i - k, b
 
 
 def prop_px(text):

@@ -7,8 +7,12 @@ Header: 'MSCD', u32 3, u32 size, u32 ?; code from 0x10. Instructions (u16 op fir
   7 var op 12   8 text: u16 slot, u16 len incl NUL, 6 + len   9 compare (skips the next instruction) 12
   10 host 4   11 host 8   12 host 12   13 host 16   14 host 20
 """
+import os
 import sys
 from collections import Counter
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import font  # noqa: E402
 
 FIXED = {7: 12, 9: 12, 10: 4, 11: 8, 12: 12, 13: 16, 14: 20, 5: 8}
 
@@ -53,7 +57,7 @@ def place(m, texts, screen=320, margin=8):
             if xpos is not None:
                 wj = 8 * (int.from_bytes(m[p + 4:p + 6], "little") - 1)
                 lines.append((xpos, int.from_bytes(m[xpos:xpos + 4], "little"), wj,
-                              8 * len(texts[p]) if p in texts else wj))
+                              font.text_px(texts[p]) if p in texts else wj))  # px: proportional credits (D44)
             xpos = None
     centre = Counter()
     for _, x, wj, _ in {(0, x, wj, 0) for _, x, wj, _ in lines}:
