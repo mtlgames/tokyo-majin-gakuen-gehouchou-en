@@ -170,8 +170,8 @@ def fit(text, cells):
             i += n
         return out
 
-    def squeeze(cut):
-        return sum(max(0, sum(len(_ink_cols(c)) + 1 for c in s) - 17) for s in cut if len(s) == 3)
+    def squeeze(cut):  # a space in a 3-letter cell shrinks to the 1-px gap ("TeahouseGirl"): last resort
+        return sum(max(0, sum(len(_ink_cols(c)) + 1 for c in s) - 17) + 100 * (" " in s) for s in cut if len(s) == 3)
     return min((split(set(t)) for t in combinations(range(cells), extra)), key=squeeze)
 
 

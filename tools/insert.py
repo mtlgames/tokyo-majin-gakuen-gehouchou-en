@@ -127,15 +127,23 @@ class Encoder:
         for t in [*texts, *tails]:
             runs = self.runs(t)
             for n, (run, rot) in enumerate(runs):
-                for chunk in self.chunks(run):
+                cs = self.chunks(run)
+                for i, chunk in enumerate(cs):
                     if isinstance(chunk, str):
-                        need.update(self.keys(chunk, "tail" if t in tails and n == len(runs) - 1 else rot))
+                        need.update(self.keys(chunk, "tail" if t in tails and n == len(runs) - 1
+                                              else self.plate(cs, i, rot)))
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = font.prop_code(p[1]) if p[:1] == ("v",) else next(self.free)
         self.vwf = {c for p, c in self.map.items() if p[:1] == ("v",)}  # not written into FONT1 / EXTFONT
         self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_glyph(p[1]) if p[0] == "v" else font.prop_run(p[1]) if p[0] == "p" else
                       font.word_rot(p[1])[p[2]] if p[0] == "t" else font.digraph_rot(*p[1])
                       for p, c in self.map.items()}
+
+    @staticmethod
+    def plate(chunks, i, rot):
+        """A run right before 】 (a speaker plate's name, a [Turn Flow] term): an odd one ends in a 3-letter cell,
+        not a pad half-cell (【Omasa 】, D29). speakers() encodes the table's names the same way (OV_ADV strcmp)."""
+        return "tail" if not rot and i + 1 < len(chunks) and chunks[i + 1] == ("jp", "】") else rot
 
     @staticmethod
     def runs(text):
@@ -199,9 +207,10 @@ class Encoder:
             drawn.update(c for c in map(code_of, RAW.sub("", text)) if c)
             return TBL.encode(text)
         out = bytearray()
-        for c in self.chunks(text):
+        cs = self.chunks(text)
+        for i, c in enumerate(cs):
             if isinstance(c, str):
-                for p in self.keys(c, rot):
+                for p in self.keys(c, self.plate(cs, i, rot)):
                     out += font.prop_bytes(self.map[p]) if p[:1] == ("v",) else self.map[p].to_bytes(2, "big")
                     drawn.add(self.map[p])
             elif c[0] == "raw":
@@ -506,7 +515,8 @@ def speakers(entry, tag_en, enc):
         jp = TBL.decode(name, length=len(name))[0]
         en = tag_en.get(jp, set())
         assert len(en) <= 1, f"speaker 【{jp}】 has several English tags: {en}"
-        new = enc.run(next(iter(en)), True, set()) if en else name
+        # encoded as the page's plate (Encoder.plate: the run before 】 ends in a 3-letter cell), then 】 cut off
+        new = enc.run(next(iter(en)) + "】", True, set())[:-2] if en else name
         assert ids.setdefault(new, rest[0]) == rest[0], f"speaker 【{jp}】: English tag already names id {ids[new]}"
         rec = new + b"\0" + rest[:1]
         recs.append(rec + b"\0" * (len(rec) % 2) if new != name else r)

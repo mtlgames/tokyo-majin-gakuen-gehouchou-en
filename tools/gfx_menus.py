@@ -279,7 +279,7 @@ def card(k):
 for _k in range(9):
     SPECS[("DATY/FIVE_BG/OPENING.MFP", _k)] = (CARD_EN[_k], "0,0,96,192", CARD_JP[_k], card(_k))
 
-MENU_EN = ["Detour / Settings", "Formation / Load", "Check Battlefield", "Story So Far", "Choose Branch",
+MENU_EN = ["Detour / Setup","Formation / Load", "Check Battlefield", "Story So Far", "Choose Branch",
            "Save / Book", "Next Episode", "Start Battle", "Set Schedule"]
 MENU_JP = ["寄り道設定", "編成読込", "戦場確認", "あらすじ", "分岐選択", "記録辞書", "次の話へ", "戦闘開始", "予定入力"]
 MENU_Y = [(4, 21), (29, 46), (54, 71), (80, 95), (104, 121), (130, 147), (155, 171), (180, 197), (205, 221)]
@@ -289,7 +289,7 @@ MENU_RECTS = ";".join(f"0,{a - 2},126,{b - a + 6}" for a, b in MENU_Y)
 # The hub / pre-battle menus draw single 25x25 cells of this sheet (insert.CELL_X), so a word must lie in the cells
 # its kanji held: row -> [(first cell, cells, word)]. 寄り道|設定, 編成|読込, 記録|辞書 are separate buttons.
 # Optional 4th field: x shift inside the cells (the hub draws 寄り道's 3 cells 5 px left of the column centre).
-MENU_CELLS = {0: [(0, 3, "Detour", 5), (3, 2, "Settings")], 1: [(0, 2, "Formation"), (2, 2, "Load")],
+MENU_CELLS = {0: [(0, 3, "Detour", 5), (3, 2, "Setup")],  # "Settings" shrank to 13 pt (playtest B4) 1: [(0, 2, "Formation"), (2, 2, "Load")],
               5: [(0, 2, "Save"), (2, 2, "Book")], 6: [(0, 4, "Next Episode")], 7: [(0, 4, "Start Battle")],
               8: [(0, 4, "Set Schedule")]}
 
