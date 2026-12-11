@@ -339,8 +339,8 @@
   {
    "id": "SC_S/114/0/55",
    "jp": "【与助】{r}あッ、いッ、いや！！おいらが{r}いったんじゃなくて―――、{w}{c}",
-   "en": "【Yosuke】{r}Ah, n-no!! It wasn't{r}me who said it—,{w}{c}",
-   "tl": "Ah, n-no!! It wasn't / me who said it—,"
+   "en": "【Yosuke】{r}Ah, n-no!! It wasn't{r}me who said it—{w}{c}",
+   "tl": "Ah, n-no!! It wasn't / me who said it—"
   },
   {
    "id": "SC_S/114/0/56",
@@ -1224,9 +1224,9 @@
   {
    "id": "SC_S/114/21/1",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{sbo3}{bk2}{mo3}{escstop}{ef01x+000y+000w+000h+000s3bo5}{w90}{sbo0}{bk0}{w60}{fq}{sbr0}{se054}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5179}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5180}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5181}{w120}{ef01x+000y+000w+000h+000s3bo3}{w100}{fz}{sbr1}{se031}{sbr2}{se212}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4511}{w30}{fi}火附盗賊改詰所{focw30}{sbi0}{bk1}{w30}【御厨】{r}御厨　惣洲―――{r}御呼びにより参上{l}仕{(}つかまつ{)}りました。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{sbo3}{bk2}{mo3}{escstop}{ef01x+000y+000w+000h+000s3bo5}{w90}{sbo0}{bk0}{w60}{fq}{sbr0}{se054}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5179}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5180}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5181}{w120}{ef01x+000y+000w+000h+000s3bo3}{w100}{fz}{sbr1}{se031}{sbr2}{se212}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4511}{w30}{fi}Patrol Headquarters{focw30}{sbi0}{bk1}{w30}【Mikuriya】{r}Soushuu Mikuriya—,{r}reporting as summoned.{w}{c}",
+   "en": "{ef01x+000y+000w+000h+000s3co3}{sbi0}{bk0}{w30}{sbo3}{bk2}{mo3}{escstop}{ef01x+000y+000w+000h+000s3bo5}{w90}{sbo0}{bk0}{w60}{fq}{sbr0}{se054}{sbi0}{bk0}{ef01x+000y+000w+000h+000s3bi0}{bg5179}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5180}{w120}{ef01x+000y+000w+000h+000s3bi3}{bg5181}{w120}{ef01x+000y+000w+000h+000s3bo3}{w100}{fz}{sbr1}{se031}{sbr2}{se212}{sbi0}{bk2}{ef01x+000y+000w+000h+000s3bi5}{bg4511}{w30}{fi}Patrol Headquarters{focw30}{sbi0}{bk1}{w30}【Mikuriya】{r}Soushuu Mikuriya—{r}reporting as summoned.{w}{c}",
    "tl_cap": "Patrol Headquarters",
-   "tl": "Soushuu Mikuriya—, / reporting as summoned."
+   "tl": "Soushuu Mikuriya— / reporting as summoned."
   },
   {
    "id": "SC_S/114/21/2",
@@ -1297,8 +1297,8 @@
   {
    "id": "SC_S/114/21/13",
    "jp": "【榊】{r}失くしたって、{r}御厨さん―――、{w}{c}",
-   "en": "【Sakaki】{r}Lost it?{r}Mikuriya-san—,{w}{c}",
-   "tl": "Lost it? / Mikuriya-san—,"
+   "en": "【Sakaki】{r}Lost it?{r}Mikuriya-san—{w}{c}",
+   "tl": "Lost it? / Mikuriya-san—"
   },
   {
    "id": "SC_S/114/21/14",
@@ -1495,8 +1495,8 @@
   {
    "id": "SC_S/114/21/46",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【榊】{r}ね？御厨さん？{r}以後、気をつける様に―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Sakaki】{r}Right? Mikuriya-san?{r}Be more careful from now on—,{w}{c}",
-   "tl": "Right? Mikuriya-san? / Be more careful from now on—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Sakaki】{r}Right? Mikuriya-san?{r}Be more careful from now on—{w}{c}",
+   "tl": "Right? Mikuriya-san? / Be more careful from now on—"
   },
   {
    "id": "SC_S/114/21/47",
@@ -1585,8 +1585,8 @@
   {
    "id": "SC_S/114/21/61",
    "jp": "【榊】{r}もう、嫌だァん。{r}こんな時に、そんな冗談なんて―――、{w}{c}",
-   "en": "【Sakaki】{r}Oh, stop it, you! Making jokes like{r}that at a time like this—,{w}{c}",
-   "tl": "Oh, stop it, you! / Making jokes like that at a time like this—,"
+   "en": "【Sakaki】{r}Oh, stop it, you! Making jokes like{r}that at a time like this—{w}{c}",
+   "tl": "Oh, stop it, you! / Making jokes like that at a time like this—"
   },
   {
    "id": "SC_S/114/21/62",
@@ -1687,8 +1687,8 @@
   {
    "id": "SC_S/114/21/78",
    "jp": "【御厨】{r}正義とは何なのか―――、{r}真実とは何なのか―――、{w}{c}",
-   "en": "【Mikuriya】{r}What is justice—,{r}what is truth—,{w}{c}",
-   "tl": "What is justice—, / what is truth—,"
+   "en": "【Mikuriya】{r}What is justice—{r}what is truth—{w}{c}",
+   "tl": "What is justice— / what is truth—"
   },
   {
    "id": "SC_S/114/21/79",
@@ -1831,8 +1831,8 @@
   {
    "id": "SC_S/114/22/9",
    "jp": "【京梧】{r}その餓鬼は、俺たちが一緒に{r}あの火事から救い出した―――、{w}{c}",
-   "en": "【Kyougo】{r}That brat, we pulled him{r}out of that fire together—,{w}{c}",
-   "tl": "That brat, we pulled him / out of that fire together—,"
+   "en": "【Kyougo】{r}That brat, we pulled him{r}out of that fire together—{w}{c}",
+   "tl": "That brat, we pulled him / out of that fire together—"
   },
   {
    "id": "SC_S/114/22/10",
@@ -2091,8 +2091,8 @@
   {
    "id": "SC_S/114/32/2",
    "jp": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4228}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03400}【時諏佐】{r}例えば、遠い未来―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4228}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Say, in the far future—,{w}{c}",
-   "tl": "Say, in the far future—,"
+   "en": "{ef01x+000y+000w+000h+000s3bo3}{w10}{ef01x+000y+000w+000h+000s3bi3}{bg4228}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch03400}【Tokisuza】{r}Say, in the far future—{w}{c}",
+   "tl": "Say, in the far future—"
   },
   {
    "id": "SC_S/114/32/3",
@@ -2115,8 +2115,8 @@
   {
    "id": "SC_S/114/32/6",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch03403}【時諏佐】{r}だけどね―――、{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Tokisuza】{r}But, you know—,{w}{c}",
-   "tl": "But, you know—,"
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch03403}【Tokisuza】{r}But, you know—{w}{c}",
+   "tl": "But, you know—"
   },
   {
    "id": "SC_S/114/32/7",
@@ -2477,14 +2477,14 @@
   {
    "id": "SC_S/114/42/23",
    "jp": "【京梧】{r}なッ、何だとォッ！！{r}てめェ、俺たちを誰だと―――、{w}{c}",
-   "en": "【Kyougo】{r}Wh-What did you say!!{r}You bastard, who do you think we—,{w}{c}",
-   "tl": "Wh-What did you say!! / You bastard, who do you think we—,"
+   "en": "【Kyougo】{r}Wh-What did you say!!{r}You bastard, who do you think we—{w}{c}",
+   "tl": "Wh-What did you say!! / You bastard, who do you think we—"
   },
   {
    "id": "SC_S/114/42/24",
    "jp": "【火盗改同心】{r}名を龍閃組―――、{r}この名に{l}相違{(}そうい{)}ないな？{w}{c}",
-   "en": "【Arson and Theft Patrol Constable】{r}Called the Ryuusengumi—,{r}you do not deny it?{w}{c}",
-   "tl": "Called the Ryuusengumi—, / you do not deny it?"
+   "en": "【Arson and Theft Patrol Constable】{r}Called the Ryuusengumi—{r}you do not deny it?{w}{c}",
+   "tl": "Called the Ryuusengumi— / you do not deny it?"
   },
   {
    "id": "SC_S/114/42/25",

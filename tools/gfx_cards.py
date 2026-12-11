@@ -22,7 +22,7 @@ PLACE = {
     "龍泉寺地下": "Ryuusenji|Temple|Basement", "鬼岩窟": "Oni|Cave", "崑崙山": "Mount|Konron", "拉麺洞": "Ramen|Cave",
     "甲州街道": "Koushuu|Road", "双羅山": "Mount|Futara", "鬼哭村": "Kikoku|Village",
     "内藤新宿通り": "Naitou-|Shinjuku|Street", "龍泉寺境内": "Ryuusenji|Temple|Grounds", "旗本屋敷": "Bannerman|Mansion",
-    "井上屋敷庭": "Inoue|Mansion|Garden", "荻原屋": "Ogiwaraya", "飛鳥山": "Asukayama",
+    "井上屋敷庭": "Inoue|Mansion|Garden", "荻原屋": "Hagiwaraya", "飛鳥山": "Asukayama",  # 荻原屋: the card's 荻 for 萩原屋
     "小塚原刑場": "Kozukappara|Grounds", "御用船船倉": "Official|Ship|Hold", "京都祇園": "Kyoto|Gion",
     "弁天堂裏手": "Behind|Bentendou", "民家屋根": "Townhouse|Roof", "屋形船船上": "Aboard the|Pleasure|Boat",
     "郷蔵": "Village|Storehouse", "大川河原": "Ookawa|Riverbank", "内藤新宿": "Naitou-|Shinjuku",

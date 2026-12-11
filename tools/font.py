@@ -43,14 +43,16 @@ def cell(text, rot=False):
     sit centred in the 8-px halves (a steady rhythm across cells); a pair that won't fit that way, or three letters,
     is packed with 1-px gaps (widest letter loses middle columns until it fits). rot: turned 90 degrees clockwise
     (vertical location captions stack cells top to bottom, so the English reads down like a book spine)."""
-    cols = [_ink_cols(c) for c in text]
+    # an em dash fills its whole 8-px half, so dashes join across cells: its 7 px read as a hyphen ("wilds-with",
+    # "--!!" for ——————!!)
+    cols = [[_ink_cols(c)[1]] * 8 if c == "—" else _ink_cols(c) for c in text]
     flat = None
     if len(cols) <= 2:
         # a letter over 8 px beside a space (" W", "W ") stays on its own side, clamped into the cell: centring it
         # whole ate the space ("Heh.What", "AlluringW oman")
         xs = [min(max(8 * i + (8 - len(c)) // 2, 0), 16 - len(c)) for i, c in enumerate(cols)]
         if (all(len(c) <= 8 for c in cols) or len(cols) == 2 and not all(cols)) and (len(cols) < 2 or not cols[0] or not cols[1]
-                                                or xs[0] + len(cols[0]) < xs[1]):
+                                                or xs[0] + len(cols[0]) < xs[1] + ("—" in text)):
             flat = [[BG] * 16 for _ in range(16)]
             for x0, c in zip(xs, cols):
                 flat[x0:x0 + len(c)] = c
@@ -251,6 +253,9 @@ def prop_letters():
         for c in ",;":  # the 1-px tail rendered too faint: the comma read as a full stop in game
             px = _prop[c][0]
             px[11][1], px[12][0] = INK, 1
+        px = _prop['"'][0]  # its two strokes merged into one blob: read as ' (playtest "mixed quotes")
+        for y, row in ((1, (INK, BG, INK)), (2, (INK, BG, INK)), (3, (1, BG, 1))):
+            px[y][:4] = [*row, BG]
     return _prop
 
 

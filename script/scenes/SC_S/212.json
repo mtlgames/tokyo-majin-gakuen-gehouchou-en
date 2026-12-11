@@ -847,8 +847,8 @@
   {
    "id": "SC_S/212/27/3",
    "jp": "{ef01x+000y+000w+000h+000s3ci3}{ch03102}【嵐王】{r}刺せ―――。儂に、{r}止めを刺せ、{pr31}ッ・・・。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03102}【Ran'ou】{r}Finish it—. Finish me,{r}{pr31}...{w}{c}",
-   "tl": "Finish it—. Finish me, {pr31}..."
+   "en": "{ef01x+000y+000w+000h+000s3ci3}{ch03102}【Ran'ou】{r}Finish it— Finish me,{r}{pr31}...{w}{c}",
+   "tl": "Finish it— Finish me, {pr31}..."
   },
   {
    "id": "SC_S/212/27/4",
@@ -1198,8 +1198,8 @@
   {
    "id": "SC_S/212/37/22",
    "jp": "【九角】{r}{pr17}―――、{w}{c}",
-   "en": "【Kozunu】{r}{pr17}—,{w}{c}",
-   "tl": "{pr17}—,"
+   "en": "【Kozunu】{r}{pr17}—{w}{c}",
+   "tl": "{pr17}—"
   },
   {
    "id": "SC_S/212/37/23",
@@ -1398,8 +1398,8 @@
   {
    "id": "SC_S/212/47/7",
    "jp": "{ef01x+000y+000w+000h+000s3co3}【九角】{r}行くぞ―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Let's go—.{w}{c}",
-   "tl": "Let's go—."
+   "en": "{ef01x+000y+000w+000h+000s3co3}【Kozunu】{r}Let's go—{w}{c}",
+   "tl": "Let's go—"
   },
   {
    "id": "SC_S/212/47/8",
@@ -1446,8 +1446,8 @@
   {
    "id": "SC_S/212/48/6",
    "jp": "【下忍・壱】{r}お恥ずかしい次第で―――。{w}{c}",
-   "en": "【Genin 1】{r}It's shameful—.{w}{c}",
-   "tl": "It's shameful—."
+   "en": "【Genin 1】{r}It's shameful—{w}{c}",
+   "tl": "It's shameful—"
   },
   {
    "id": "SC_S/212/48/7",
@@ -1849,8 +1849,8 @@
   {
    "id": "SC_S/212/60/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}ばッ―――、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Y—,{w}{c}",
-   "tl": "Y—,"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Y—{w}{c}",
+   "tl": "Y—"
   },
   {
    "id": "SC_S/212/60/1",
@@ -1888,8 +1888,8 @@
   {
    "id": "SC_S/212/63/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【風祭】{r}ばッ―――、{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Y—,{w}{c}",
-   "tl": "Y—,"
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch02005}【Kazamatsuri】{r}Y—{w}{c}",
+   "tl": "Y—"
   },
   {
    "id": "SC_S/212/63/1",
@@ -2262,8 +2262,8 @@
   {
    "id": "SC_S/212/80/11",
    "jp": "【九角】{r}できれば無駄な戦闘は避け、俺たちは{r}雹の脱出に備えて待つ―――。{w}{c}",
-   "en": "【Kozunu】{r}We avoid needless fighting if we can{r}and stand ready for Hyou's escape—.{w}{c}",
-   "tl": "We avoid needless fighting if we can / and stand ready for Hyou's escape—."
+   "en": "【Kozunu】{r}We avoid needless fighting if we can{r}and stand ready for Hyou's escape—{w}{c}",
+   "tl": "We avoid needless fighting if we can / and stand ready for Hyou's escape—"
   },
   {
    "id": "SC_S/212/80/12",
@@ -2480,15 +2480,15 @@
   {
    "id": "SC_S/212/90/4",
    "jp": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【桔梗】{r}雹の事、頼んだよ―――。{w}{c}",
-   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【Kikyou】{r}Take care of Hyou for me—.{w}{c}",
-   "tl": "Take care of Hyou for me—."
+   "en": "{ef15x+000y+000w+000h+000s3ci3}{ch01804}【Kikyou】{r}Take care of Hyou for me—{w}{c}",
+   "tl": "Take care of Hyou for me—"
   },
   {
    "id": "SC_S/212/90/5",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se030}{sbr2}{se107}{sbr3}{se059}{sbi0}{bk0}{w30}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4141}{fi}雹の屋敷{foc}{sbi0}{bk1}{w30}{mi0}{mu41}【風祭】{r}おい、雹ッ―――。{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se030}{sbr2}{se107}{sbr3}{se059}{sbi0}{bk0}{w30}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4141}{fi}Hyou's Manor{foc}{sbi0}{bk1}{w30}{mi0}{mu41}【Kazamatsuri】{r}Hey, Hyou—.{w}{c}",
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}{ef01x+000y+000w+000h+000s3bo5}{w120}{sbr0}{se029}{sbr1}{se030}{sbr2}{se107}{sbr3}{se059}{sbi0}{bk0}{w30}{fy}{ef01x+000y+000w+000h+000s3bi3}{bg4141}{fi}Hyou's Manor{foc}{sbi0}{bk1}{w30}{mi0}{mu41}【Kazamatsuri】{r}Hey, Hyou—{w}{c}",
    "tl_cap": "Hyou's Manor",
-   "tl": "Hey, Hyou—."
+   "tl": "Hey, Hyou—"
   },
   {
    "id": "SC_S/212/90/6",
@@ -3013,8 +3013,8 @@
   {
    "id": "SC_S/212/110/13",
    "jp": "【風祭】{r}そ、それはだなッ―――、{w}{c}",
-   "en": "【Kazamatsuri】{r}W-Well, that's—,{w}{c}",
-   "tl": "W-Well, that's—,"
+   "en": "【Kazamatsuri】{r}W-Well, that's—{w}{c}",
+   "tl": "W-Well, that's—"
   },
   {
    "id": "SC_S/212/110/14",
@@ -3401,8 +3401,8 @@
   {
    "id": "SC_S/212/130/2",
    "jp": "{mo3}{ef01x+000y+000w+000h+000s3co3}【雹】{r}今より少し前の事―――、{w}{c}",
-   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}【Hyou】{r}It was not so long ago—,{w}{c}",
-   "tl": "It was not so long ago—,"
+   "en": "{mo3}{ef01x+000y+000w+000h+000s3co3}【Hyou】{r}It was not so long ago—{w}{c}",
+   "tl": "It was not so long ago—"
   },
   {
    "id": "SC_S/212/130/3",
@@ -3425,8 +3425,8 @@
   {
    "id": "SC_S/212/130/6",
    "jp": "【雹】{r}じゃがある日―――、{r}その静寂を打ち破ったものがある。{w}{c}",
-   "en": "【Hyou】{r}But one day—, something shattered{r}that stillness.{w}{c}",
-   "tl": "But one day—, something shattered that stillness."
+   "en": "【Hyou】{r}But one day—something shattered that{r}stillness.{w}{c}",
+   "tl": "But one day—something shattered that stillness."
   },
   {
    "id": "SC_S/212/130/7",
@@ -3461,8 +3461,8 @@
   {
    "id": "SC_S/212/130/12",
    "jp": "【雹】{r}山を包んだ霧は幾日も晴れる事なく、{r}そうして、ある日―――。{w}{c}",
-   "en": "【Hyou】{r}For days on end the mountain fog{r}did not lift, and then, one day—.{w}{c}",
-   "tl": "For days on end the mountain fog / did not lift, and then, one day—."
+   "en": "【Hyou】{r}For days on end the mountain fog{r}did not lift, and then, one day—{w}{c}",
+   "tl": "For days on end the mountain fog / did not lift, and then, one day—"
   },
   {
    "id": "SC_S/212/130/13",
@@ -3533,8 +3533,8 @@
   {
    "id": "SC_S/212/130/24",
    "jp": "【雹】{r}燃え盛る炎の中を、{r}逃げ惑う村人たち―――。{w}{c}",
-   "en": "【Hyou】{r}villagers fleeing this way and that{r}through the raging flames—.{w}{c}",
-   "tl": "villagers fleeing this way and that through the raging flames—."
+   "en": "【Hyou】{r}villagers fleeing this way and that{r}through the raging flames—{w}{c}",
+   "tl": "villagers fleeing this way and that through the raging flames—"
   },
   {
    "id": "SC_S/212/130/25",
@@ -3575,8 +3575,8 @@
   {
    "id": "SC_S/212/130/31",
    "jp": "【厳めしい男】{r}ふん・・・因果なものよのう、{r}あのような人形さえ―――、{w}{c}",
-   "en": "【Stern-Looking Man】{r}Hmph... What a twist of fate. If{r}only that puppet had not—,{w}{c}",
-   "tl": "Hmph... What a twist of fate. If only that puppet had not—,"
+   "en": "【Stern-Looking Man】{r}Hmph... What a twist of fate. If{r}only that puppet had not—{w}{c}",
+   "tl": "Hmph... What a twist of fate. If only that puppet had not—"
   },
   {
    "id": "SC_S/212/130/32",
@@ -3665,8 +3665,8 @@
   {
    "id": "SC_S/212/130/46",
    "jp": "【侍・弐】{r}それもそうだな―――。{w}{c}",
-   "en": "【Samurai 2】{r}Now there's an idea—.{w}{c}",
-   "tl": "Now there's an idea—."
+   "en": "【Samurai 2】{r}Now there's an idea—{w}{c}",
+   "tl": "Now there's an idea—"
   },
   {
    "id": "SC_S/212/130/47",
@@ -3719,8 +3719,8 @@
   {
    "id": "SC_S/212/130/55",
    "jp": "{ef01x+000y+000w+000h+000s3bo5}{w30}【雹】{r}ガンリュウの身体から延びた{r}《繰り糸》―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3bo5}{w30}【Hyou】{r}The puppet strings that stretched{r}from Ganryuu's body—.{w}{c}",
-   "tl": "The puppet strings that stretched from Ganryuu's body—."
+   "en": "{ef01x+000y+000w+000h+000s3bo5}{w30}【Hyou】{r}The puppet strings that stretched{r}from Ganryuu's body—{w}{c}",
+   "tl": "The puppet strings that stretched from Ganryuu's body—"
   },
   {
    "id": "SC_S/212/130/56",
@@ -3827,8 +3827,8 @@
   {
    "id": "SC_S/212/130/73",
    "jp": "【雹】{r}この珠の導くまま進むがいい―――と。{r}そして、わらわは今、ここにおる。{w}{c}",
-   "en": "【Hyou】{r}\"Go wherever this orb leads you—.\"{r}And so I am here now.{w}{c}",
-   "tl": "\"Go wherever this orb leads you—.\" And so I am here now."
+   "en": "【Hyou】{r}\"Go wherever this orb leads you—\"{r}And so I am here now.{w}{c}",
+   "tl": "\"Go wherever this orb leads you—\" And so I am here now."
   },
   {
    "id": "SC_S/212/130/74",
@@ -3972,8 +3972,8 @@
   {
    "id": "SC_S/212/135/1",
    "jp": "【雹】{r}心ある故に悪逆を働くというならば、{r}そのようなものはない方が良い―――。{w}{c}",
-   "en": "【Hyou】{r}If it is the heart that leads to{r}wickedness, better to have none—.{w}{c}",
-   "tl": "If it is the heart that leads to / wickedness, better to have none—."
+   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—{w}{c}",
+   "tl": "If a heart leads one to wickedness, / better to have none at all—"
   },
   {
    "id": "SC_S/212/135/2",
@@ -3989,8 +3989,8 @@
   {
    "id": "SC_S/212/136/1",
    "jp": "【雹】{r}心ある故に悪逆を働くというならば、{r}そのようなものはない方が良い―――。{w}{c}",
-   "en": "【Hyou】{r}If it is the heart that leads to{r}wickedness, better to have none—.{w}{c}",
-   "tl": "If it is the heart that leads to / wickedness, better to have none—."
+   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—{w}{c}",
+   "tl": "If a heart leads one to wickedness, / better to have none at all—"
   },
   {
    "id": "SC_S/212/136/2",
@@ -4006,8 +4006,8 @@
   {
    "id": "SC_S/212/137/1",
    "jp": "【雹】{r}心ある故に悪逆を働くというならば、{r}そのようなものはない方が良い―――。{w}{c}",
-   "en": "【Hyou】{r}If it is the heart that leads to{r}wickedness, better to have none—.{w}{c}",
-   "tl": "If it is the heart that leads to / wickedness, better to have none—."
+   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—{w}{c}",
+   "tl": "If a heart leads one to wickedness, / better to have none at all—"
   },
   {
    "id": "SC_S/212/137/2",
@@ -4029,8 +4029,8 @@
   {
    "id": "SC_S/212/138/2",
    "jp": "【雹】{r}心ある故に悪逆を働くというならば、{r}そのようなものはない方が良い―――。{w}{c}",
-   "en": "【Hyou】{r}If it is the heart that leads to{r}wickedness, better to have none—.{w}{c}",
-   "tl": "If it is the heart that leads to / wickedness, better to have none—."
+   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—{w}{c}",
+   "tl": "If a heart leads one to wickedness, / better to have none at all—"
   },
   {
    "id": "SC_S/212/138/3",
@@ -4046,8 +4046,8 @@
   {
    "id": "SC_S/212/139/1",
    "jp": "【雹】{r}心ある故に悪逆を働くというならば、{r}そのようなものはない方が良い―――。{w}{c}",
-   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—.{w}{c}",
-   "tl": "If a heart leads one to wickedness, / better to have none at all—."
+   "en": "【Hyou】{r}If a heart leads one to wickedness,{r}better to have none at all—{w}{c}",
+   "tl": "If a heart leads one to wickedness, / better to have none at all—"
   },
   {
    "id": "SC_S/212/139/2",
@@ -4153,8 +4153,8 @@
   {
    "id": "SC_S/212/140/16",
    "jp": "【九角】{r}そういった想いもまた、{r}人の心こそが抱けるもの―――。{w}{c}",
-   "en": "【Kozunu】{r}Such feelings, too, are something{r}only a human heart can hold—.{w}{c}",
-   "tl": "Such feelings, too, are something only a human heart can hold—."
+   "en": "【Kozunu】{r}Such feelings, too, are something{r}only a human heart can hold—{w}{c}",
+   "tl": "Such feelings, too, are something only a human heart can hold—"
   },
   {
    "id": "SC_S/212/140/17",
@@ -4183,8 +4183,8 @@
   {
    "id": "SC_S/212/140/21",
    "jp": "【九角】{r}澳継―――。{w}{c}",
-   "en": "【Kozunu】{r}Okitsugu—.{w}{c}",
-   "tl": "Okitsugu—."
+   "en": "【Kozunu】{r}Okitsugu—{w}{c}",
+   "tl": "Okitsugu—"
   },
   {
    "id": "SC_S/212/140/22",
@@ -4347,8 +4347,8 @@
   {
    "id": "SC_S/212/150/2",
    "jp": "【九角】{r}鬼道衆とは{r}人の想いが生み出した鬼―――、{w}{c}",
-   "en": "【Kozunu】{r}The Kidoushuu are oni born of human{r}feelings—,{w}{c}",
-   "tl": "The Kidoushuu are oni born of human feelings—,"
+   "en": "【Kozunu】{r}The Kidoushuu are oni born of human{r}feelings—{w}{c}",
+   "tl": "The Kidoushuu are oni born of human feelings—"
   },
   {
    "id": "SC_S/212/150/3",
@@ -4371,8 +4371,8 @@
   {
    "id": "SC_S/212/150/6",
    "jp": "【九角】{r}うむ。{r}では俺たちも参るとしよう―――。{w}{c}",
-   "en": "【Kozunu】{r}Good. Then let us be off as well—.{w}{c}",
-   "tl": "Good. Then let us be off as well—."
+   "en": "【Kozunu】{r}Good. Then let us be off as well—{w}{c}",
+   "tl": "Good. Then let us be off as well—"
   },
   {
    "id": "SC_S/212/150/7",
@@ -4675,8 +4675,8 @@
   {
    "id": "SC_S/212/159/1",
    "jp": "【杏花】{r}そりゃいかにも残念って{r}とこだけど―――、{w}{c}",
-   "en": "【Kyouka】{r}That's a real shame, but—,{w}{c}",
-   "tl": "That's a real shame, but—,"
+   "en": "【Kyouka】{r}That's a real shame, but—{w}{c}",
+   "tl": "That's a real shame, but—"
   },
   {
    "id": "SC_S/212/159/2",
@@ -4698,8 +4698,8 @@
   {
    "id": "SC_S/212/160/1",
    "jp": "【杏花】{r}そりゃいかにも残念って{r}とこだけど―――、{w}{c}",
-   "en": "【Kyouka】{r}That's a real shame, but—,{w}{c}",
-   "tl": "That's a real shame, but—,"
+   "en": "【Kyouka】{r}That's a real shame, but—{w}{c}",
+   "tl": "That's a real shame, but—"
   },
   {
    "id": "SC_S/212/160/2",
@@ -6136,14 +6136,14 @@
   {
    "id": "SC_S/212/217/19",
    "jp": "【幕臣の声・弐】{r}今宵の策が事無きを得た暁には、{r}あの人形遣いの娘を捕らえて―――、{w}{c}",
-   "en": "【Retainer's Voice 2】{r}Once tonight's plan has gone off{r}without a hitch, we shall seize{w}{c}【Retainer's Voice 2】{r}that puppeteer girl—,{w}{c}",
-   "tl": "Once tonight's plan has gone off without a hitch, we shall seize that puppeteer girl—,"
+   "en": "【Retainer's Voice 2】{r}Once tonight's plan has gone off{r}without a hitch, we shall seize{w}{c}【Retainer's Voice 2】{r}that puppeteer girl—{w}{c}",
+   "tl": "Once tonight's plan has gone off without a hitch, we shall seize that puppeteer girl—"
   },
   {
    "id": "SC_S/212/217/20",
    "jp": "【幕臣の声・壱】{r}ふふふ、将軍が我らが{l}傀儡{(}かいらい{)}とは{r}これは{l}愉快{(}ゆかい{)}―――。{w}{c}",
-   "en": "【Retainer's Voice 1】{r}Heh heh heh, the shogun as our{r}puppet—how delightful—.{w}{c}",
-   "tl": "Heh heh heh, the shogun as our puppet—how delightful—."
+   "en": "【Retainer's Voice 1】{r}Heh heh heh, the shogun as our{r}puppet—how delightful—{w}{c}",
+   "tl": "Heh heh heh, the shogun as our puppet—how delightful—"
   },
   {
    "id": "SC_S/212/217/21",
@@ -6184,8 +6184,8 @@
   {
    "id": "SC_S/212/217/27",
    "jp": "【九桐】{r}その可能性を恐れて幕府は{r}雹の村を焼いた―――。{w}{c}",
-   "en": "【Kudou】{r}Fearing that possibility, the{r}shogunate burned Hyou's village—.{w}{c}",
-   "tl": "Fearing that possibility, the shogunate burned Hyou's village—."
+   "en": "【Kudou】{r}Fearing that possibility, the{r}shogunate burned Hyou's village—{w}{c}",
+   "tl": "Fearing that possibility, the shogunate burned Hyou's village—"
   },
   {
    "id": "SC_S/212/217/28",
@@ -6244,8 +6244,8 @@
   {
    "id": "SC_S/212/217/37",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【九角】{r}これで奴らを{r}生かしておく道理は無くなった―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Now there is no reason left to let{r}them live—.{w}{c}",
-   "tl": "Now there is no reason left to let them live—."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch01706}【Kozunu】{r}Now there is no reason left to let{r}them live—{w}{c}",
+   "tl": "Now there is no reason left to let them live—"
   },
   {
    "id": "SC_S/212/217/38",
@@ -6408,8 +6408,8 @@
   {
    "id": "SC_S/212/227/0",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}くそッ、雹の合図さえあれば{r}こんな奴ら簡単に―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Damn it, if Hyou would just give the{r}signal, these guys would be easy—,{w}{c}",
-   "tl": "Damn it, if Hyou would just give the signal, these guys would be easy—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef14x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Damn it, if Hyou would just give the{r}signal, these guys would be easy—{w}{c}",
+   "tl": "Damn it, if Hyou would just give the signal, these guys would be easy—"
   },
   {
    "id": "SC_S/212/227/1",
@@ -6426,8 +6426,8 @@
   {
    "id": "SC_S/212/227/3",
    "jp": "【桔梗】{r}確かにこれは―――、{w}{c}",
-   "en": "【Kikyou】{r}It's true, this is—,{w}{c}",
-   "tl": "It's true, this is—,"
+   "en": "【Kikyou】{r}It's true, this is—{w}{c}",
+   "tl": "It's true, this is—"
   },
   {
    "id": "SC_S/212/227/4",
@@ -6669,8 +6669,8 @@
   {
    "id": "SC_S/212/236/0",
    "jp": "{ef14x+000y+000w+000h+000s3ci3}{ch01801}【桔梗】{r}あんたにはもう頼まないッ。{r}天戒様ッ―――。{w}{c}",
-   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01801}【Kikyou】{r}I won't ask you anymore!{r}Tenkai-sama—.{w}{c}",
-   "tl": "I won't ask you anymore! Tenkai-sama—."
+   "en": "{ef14x+000y+000w+000h+000s3ci3}{ch01801}【Kikyou】{r}I won't ask you anymore!{r}Tenkai-sama—{w}{c}",
+   "tl": "I won't ask you anymore! Tenkai-sama—"
   },
   {
    "id": "SC_S/212/236/1",
@@ -6753,8 +6753,8 @@
   {
    "id": "SC_S/212/237/12",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01700}{xa30271}【九角】{r}我らは鬼道衆―――。{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01700}{xa30271}【Kozunu】{r}We are the Kidoushuu—.{w}{c}",
-   "tl": "We are the Kidoushuu—."
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch01700}{xa30271}【Kozunu】{r}We are the Kidoushuu—{w}{c}",
+   "tl": "We are the Kidoushuu—"
   },
   {
    "id": "SC_S/212/237/13",
@@ -6795,8 +6795,8 @@
   {
    "id": "SC_S/212/237/19",
    "jp": "{mo2}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02001}【風祭】{r}ごちゃごちゃいうんじゃねェ！！{r}とっとと隅っこへ―――、{w}{c}",
-   "en": "{mo2}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Quit your yapping!! Get over in the{r}corner—,{w}{c}",
-   "tl": "Quit your yapping!! Get over in the corner—,"
+   "en": "{mo2}{ef01x+000y+000w+000h+000s3co3}{w20}{ef16x+000y+000w+000h+000s3ci3}{ch02001}【Kazamatsuri】{r}Quit your yapping!! Get over in the{r}corner—{w}{c}",
+   "tl": "Quit your yapping!! Get over in the corner—"
   },
   {
    "id": "SC_S/212/237/20",
@@ -6813,8 +6813,8 @@
   {
    "id": "SC_S/212/237/22",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{ef16x+000y+000w+000h+000s3ci3}{ch01401}{xa30211}【美冬】{r}ふんッ、どうもおかしな臭いが{r}すると思えば―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{ef16x+000y+000w+000h+000s3ci3}{ch01401}{xa30211}【Mifuyu】{r}Hmph, I thought something smelled{r}fishy—,{w}{c}",
-   "tl": "Hmph, I thought something smelled / fishy—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{mi0}{mu12}{ef16x+000y+000w+000h+000s3ci3}{ch01401}{xa30211}【Mifuyu】{r}Hmph, I thought something smelled{r}fishy—{w}{c}",
+   "tl": "Hmph, I thought something smelled / fishy—"
   },
   {
    "id": "SC_S/212/237/23",
@@ -7066,20 +7066,20 @@
   {
    "id": "SC_S/212/248/8",
    "jp": "{sbo3}{bk3}【九桐】{r}ひとまずは、{r}川原の方に出て―――、{w}{c}",
-   "en": "{sbo3}{bk3}【Kudou】{r}For now, let's head out toward the{r}riverbank—,{w}{c}",
-   "tl": "For now, let's head out toward the riverbank—,"
+   "en": "{sbo3}{bk3}【Kudou】{r}For now, let's head out toward the{r}riverbank—{w}{c}",
+   "tl": "For now, let's head out toward the riverbank—"
   },
   {
    "id": "SC_S/212/248/9",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w30}【力強い女の声】{r}おっと―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w30}【Strong Woman's Voice】{r}Whoops—,{w}{c}",
-   "tl": "Whoops—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{sbi0}{bk0}{w30}【Strong Woman's Voice】{r}Whoops—{w}{c}",
+   "tl": "Whoops—"
   },
   {
    "id": "SC_S/212/248/10",
    "jp": "【九桐】{r}おッ、これは失敬―――。{w}{c}",
-   "en": "【Kudou】{r}Oh, pardon me—.{w}{c}",
-   "tl": "Oh, pardon me—."
+   "en": "【Kudou】{r}Oh, pardon me—{w}{c}",
+   "tl": "Oh, pardon me—"
   },
   {
    "id": "SC_S/212/248/11",
@@ -7374,8 +7374,8 @@
   {
    "id": "SC_S/212/258/19",
    "jp": "【葛乃】{r}確か、その極意である写せ身には、{r}捕らえられぬ技はないという―――。{w}{c}",
-   "en": "【Katsuno】{r}They say its deepest art, the Mirror{r}Body, has no move it can't catch—.{w}{c}",
-   "tl": "They say its deepest art, the Mirror Body, has no move it can't catch—."
+   "en": "【Katsuno】{r}They say its deepest art, the Mirror{r}Body, has no move it can't catch—{w}{c}",
+   "tl": "They say its deepest art, the Mirror Body, has no move it can't catch—"
   },
   {
    "id": "SC_S/212/258/20",
@@ -7857,8 +7857,8 @@
   {
    "id": "SC_S/212/273/1",
    "jp": "【九角】{r}何故だッ！？{r}何故、お前は―――。{w}{c}",
-   "en": "【Kozunu】{r}Why!? Why do you—.{w}{c}",
-   "tl": "Why!? Why do you—."
+   "en": "【Kozunu】{r}Why!? Why do you—{w}{c}",
+   "tl": "Why!? Why do you—"
   },
   {
    "id": "SC_S/212/273/2",
@@ -7874,8 +7874,8 @@
   {
    "id": "SC_S/212/274/0",
    "jp": "{ef13x+000y+000w+000h+000s3ci3}{ch01705}【九角】{r}無理だというのか・・・？{r}{pr17}、お前はッ―――。{w}{c}",
-   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}You say it is impossible...?{r}{pr17}, you—.{w}{c}",
-   "tl": "You say it is impossible...? {pr17}, you—."
+   "en": "{ef13x+000y+000w+000h+000s3ci3}{ch01705}【Kozunu】{r}You say it is impossible...?{r}{pr17}, you—{w}{c}",
+   "tl": "You say it is impossible...? {pr17}, you—"
   },
   {
    "id": "SC_S/212/274/1",
@@ -7972,8 +7972,8 @@
   {
    "id": "SC_S/212/278/4",
    "jp": "{sbi0}{bk2}【頭に響く女の声】{r}だから・・・、{r}傾いてはいけない―――。{w}{c}",
-   "en": "{sbi0}{bk2}【Woman's Voice in His Head】{r}So... you must not lean to one{r}side—.{w}{c}",
-   "tl": "So... you must not lean to one side—."
+   "en": "{sbi0}{bk2}【Woman's Voice in His Head】{r}So... you must not lean to one{r}side—{w}{c}",
+   "tl": "So... you must not lean to one side—"
   },
   {
    "id": "SC_S/212/278/5",
@@ -8256,8 +8256,8 @@
   {
    "id": "SC_S/212/288/4",
    "jp": "【怪しげな男】{r}お、俺は覚えてるぞッ！！{r}あの時、あの山小屋でッ―――、{w}{c}",
-   "en": "【Shady Man】{r}I-I remember you!! That time, in{r}that mountain hut—,{w}{c}",
-   "tl": "I-I remember you!! That time, in that mountain hut—,"
+   "en": "【Shady Man】{r}I-I remember you!! That time, in{r}that mountain hut—{w}{c}",
+   "tl": "I-I remember you!! That time, in that mountain hut—"
   },
   {
    "id": "SC_S/212/288/5",
@@ -8555,8 +8555,8 @@
   {
    "id": "SC_S/212/301/6",
    "jp": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【九桐】{r}ふむ。ではこのままここで、{r}息の根を止めておくか―――、{w}{c}",
-   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudou】{r}Hmm. Then shall we finish him off{r}right here—,{w}{c}",
-   "tl": "Hmm. Then shall we finish him off right here—,"
+   "en": "{ef01x+000y+000w+000h+000s3co3}{w20}{ef13x+000y+000w+000h+000s3ci3}{ch01906}【Kudou】{r}Hmm. Then shall we finish him off{r}right here—{w}{c}",
+   "tl": "Hmm. Then shall we finish him off right here—"
   },
   {
    "id": "SC_S/212/301/7",
@@ -9143,8 +9143,8 @@
   {
    "id": "SC_S/212/319/2",
    "jp": "【九角】{r}人には時に、己の命より大切なものが{r}あるという事を―――。{w}{c}",
-   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—.{w}{c}",
-   "tl": "that sometimes there are things more precious than one's own life—."
+   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—{w}{c}",
+   "tl": "that sometimes there are things more precious than one's own life—"
   },
   {
    "id": "SC_S/212/319/3",
@@ -9166,8 +9166,8 @@
   {
    "id": "SC_S/212/320/2",
    "jp": "【九角】{r}人には時に、己の命より大切なものが{r}あるという事を―――。{w}{c}",
-   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—.{w}{c}",
-   "tl": "that sometimes there are things more precious than one's own life—."
+   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—{w}{c}",
+   "tl": "that sometimes there are things more precious than one's own life—"
   },
   {
    "id": "SC_S/212/320/3",
@@ -9189,8 +9189,8 @@
   {
    "id": "SC_S/212/321/2",
    "jp": "【九角】{r}人には時に、己の命より大切なものが{r}あるという事を―――。{w}{c}",
-   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—.{w}{c}",
-   "tl": "that sometimes there are things more precious than one's own life—."
+   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—{w}{c}",
+   "tl": "that sometimes there are things more precious than one's own life—"
   },
   {
    "id": "SC_S/212/321/3",
@@ -9212,8 +9212,8 @@
   {
    "id": "SC_S/212/322/2",
    "jp": "【九角】{r}人には時に、己の命より大切なものが{r}あるという事を―――。{w}{c}",
-   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—.{w}{c}",
-   "tl": "that sometimes there are things more precious than one's own life—."
+   "en": "【Kozunu】{r}that sometimes there are things more{r}precious than one's own life—{w}{c}",
+   "tl": "that sometimes there are things more precious than one's own life—"
   },
   {
    "id": "SC_S/212/322/3",
@@ -9464,8 +9464,8 @@
   {
    "id": "SC_S/212/334/1",
    "jp": "【九桐】{r}そうだな。{r}そろそろ日が暮れる―――。{w}{c}",
-   "en": "【Kudou】{r}Right. The sun'll be setting soon—.{w}{c}",
-   "tl": "Right. The sun'll be setting soon—."
+   "en": "【Kudou】{r}Right. The sun'll be setting soon—{w}{c}",
+   "tl": "Right. The sun'll be setting soon—"
   },
   {
    "id": "SC_S/212/334/2",
@@ -9476,8 +9476,8 @@
   {
    "id": "SC_S/212/334/3",
    "jp": "【九角】{r}では、参るとしよう―――。{w}{c}",
-   "en": "【Kozunu】{r}Then let us go—.{w}{c}",
-   "tl": "Then let us go—."
+   "en": "【Kozunu】{r}Then let us go—{w}{c}",
+   "tl": "Then let us go—"
   },
   {
    "id": "SC_S/212/334/4",

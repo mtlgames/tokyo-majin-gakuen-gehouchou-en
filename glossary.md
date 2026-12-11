@@ -463,7 +463,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | 色白の男 | Pale Man |
 | 甲高い男の声 | Shrill Man's Voice |
 | 目つきの妖しい男 | Shifty-Eyed Man |
-| 妖艶な女の声 | Bewitching Woman's Voice |
+| 妖艶な女の声 | Alluring Woman's Voice |
 | 妖艶な遊女 | Bewitching Courtesan |
 | {l}番頭新造{(}ばんとうしんぞう{)}の女 | Courtesan's Attendant |
 | 番頭新造の女 | Courtesan's Attendant |
@@ -854,7 +854,7 @@ Speaker plates (the window's first line). One English plate per JP tag; `spk:` b
 | お政の声 | Omasa's Voice |
 | {l}端正{(}たんせい{)}な{l}顔立{(}かおだ{)}ちの少年 | Fine-Featured Boy |
 | 端正な顔立ちの少年 | Fine-Featured Boy |
-| 半妖の狐 | Half-Yokai Fox |
+| 半妖の狐 | Half-Youkai Fox |
 | 紅い髪の少年 | Red-Haired Boy |
 | 九桐少年の声 | Young Kudou's Voice |
 | {l}比良坂{(}ひらさか{)} | Hirasaka |
