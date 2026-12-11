@@ -677,7 +677,8 @@ def main(argv=None):
         new_drawn = set()
         b = enc.run(text, True, new_drawn, rot_of[id(e)])  # rot: a vertical label, glyphs turned (D28); "vwf"
         # drawn_as: the JP text whose packs draw this string (a slot reused for another screen: CODE_PATCHES)
-        drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn))
+        drawn_by.append(({c for c in map(code_of, RAW.sub("", e.get("drawn_as", e["jp"]))) if c} - {0x8140}, new_drawn,
+                         d["files"]))
         if e["id"] in moved:  # written to FREE_EXE, references repointed, old slot zeroed
             new, patches = moved[e["id"]]
             assert len(b) <= grown_max(e) and b"\0" not in b, f"{e['id']}: {len(b)} bytes > moved max"
@@ -828,6 +829,11 @@ def main(argv=None):
     return written
 
 
+# pack -> files whose strings it must draw though their JP also used other glyphs: the episode-end cast/staff
+# credits (EFCADV) draw from ALL_ITEM.FPK + the scene subset; pairs in neither drew white ("█rics", playtest A4)
+PACK_ALSO = {"DAT/FONT/ALL_ITEM.FPK": {"DATS/EFFECT/EFCADV.MFP"}}
+
+
 def fpks(blob, enc, drawn_by, keep, freq, full):
     """Table glyph packs (every standalone FPK but the full fonts): a pack that holds every glyph a changed string
     drew gets the glyphs its new text draws. Each new glyph takes the slot of a kanji no Japanese text left in
@@ -837,7 +843,8 @@ def fpks(blob, enc, drawn_by, keep, freq, full):
     docs/re/font.md."""
     def grow(name, data):
         old = font.fpk_parse(data)
-        add = set().union(set(), *(new for jp, new in drawn_by if jp and jp <= old.keys()))
+        add = set().union(set(), *(new for jp, new, files in drawn_by if jp and jp <= old.keys()
+                                   or set(files) & PACK_ALSO.get(name, set())))
         kana = {c for c in old if c in ROMAJI and c in enc.glyph}  # romaji kana for the player name (D38)
         if not add and not kana:
             return None

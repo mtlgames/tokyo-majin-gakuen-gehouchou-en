@@ -7,8 +7,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
 - **Session ce (2026-12-11): playtest list `work/playtest/ISSUES.md`** (33 eps, bot). Fixed: A1 capital-W
   spacing (`font.cell`), A2 double space before names (`font.pairs` 3-letter "xy " cell), A3 "Ta—-san" (D43,
   cn2.json whole-name forms, 41 pages rewrapped), A5 raw `%s` in skill LV-up (raw bytes). Seen: A1+A2 in s331
-  (`work/qa/pt_s331t`). Not seen: A3, A5. **Next from the list:** A4 staff-roll white blocks, B1 deploy-card names
-  cut at 6, A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.
+  (`work/qa/pt_s331t`). Not seen: A3, A5. A4 white cells in episode-end credits: ALL_ITEM.FPK now gets every EFCADV
+  digraph (`insert.PACK_ALSO`), seen ep10 credits; open: photos cover wide credit lines (needs shorter text, owner).
+  `test_insert_identity_and_marker` (slow) fails "no free code block for the turned kana": already at 222cfe2.
+  **Next from the list:** B1 deploy-card names cut at 6, A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.
 - **Session cd (2026-12-07):** owner: white bar above names. Equip/status header (Kyogo): EQUIP2 reading
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the
