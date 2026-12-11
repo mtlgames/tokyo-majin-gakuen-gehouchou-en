@@ -25,11 +25,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@118",
+   "drawn_as": "緋勇龍斗",
    "path": "0",
    "off": 280,
    "max": 28,
    "kind": "field",
    "jp": "　ひゆう　　　たつと　　　　",
+   "fit": 6,
    "en": "Tatsuto Hiyuu",
    "tl": "Tatsuto Hiyuu"
   },
@@ -68,11 +70,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@154",
+   "drawn_as": "蓬莱寺京梧",
    "path": "0",
    "off": 340,
    "max": 28,
    "kind": "field",
    "jp": "　ほうらいじ　　きょうご　　",
+   "fit": 6,
    "en": "Kyougo Houraiji",
    "tl": "Kyougo Houraiji"
   },
@@ -108,6 +112,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@190",
+   "drawn_as": "美里藍",
    "path": "0",
    "off": 400,
    "max": 28,
@@ -149,6 +154,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@1CC",
+   "drawn_as": "醍醐雄慶",
    "path": "0",
    "off": 460,
    "max": 28,
@@ -191,11 +197,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@208",
+   "drawn_as": "桜井小鈴",
    "path": "0",
    "off": 520,
    "max": 28,
    "kind": "field",
    "jp": "　さくらい　　こすず　　　　",
+   "fit": 6,
    "en": "Kosuzu Sakurai",
    "tl": "Kosuzu Sakurai"
   },
@@ -221,6 +229,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@244",
+   "drawn_as": "涼浬",
    "path": "0",
    "off": 580,
    "max": 28,
@@ -252,6 +261,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@280",
+   "drawn_as": "紅影",
    "path": "0",
    "off": 640,
    "max": 28,
@@ -284,6 +294,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@2BC",
+   "drawn_as": "黒影",
    "path": "0",
    "off": 700,
    "max": 28,
@@ -316,6 +327,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@2F8",
+   "drawn_as": "桃影",
    "path": "0",
    "off": 760,
    "max": 28,
@@ -347,6 +359,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@334",
+   "drawn_as": "真那",
    "path": "0",
    "off": 820,
    "max": 28,
@@ -387,11 +400,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@370",
+   "drawn_as": "霞梅月",
    "path": "0",
    "off": 880,
    "max": 28,
    "kind": "field",
    "jp": "かすみ　　　ばいげつ　　　　",
+   "fit": 6,
    "en": "Baigetsu Kasumi",
    "tl": "Baigetsu Kasumi"
   },
@@ -413,6 +428,17 @@
    "max": 6,
    "kind": "field",
    "jp": "ほのか",
+   "en": "Honoka",
+   "tl": "Honoka"
+  },
+  {
+   "id": "DATY/SHOP/EQUIP2.MFP@3AC",
+   "drawn_as": "ほのか",
+   "path": "0",
+   "off": 940,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　　　　　　　　　　　　　",
    "en": "Honoka",
    "tl": "Honoka"
   },
@@ -448,11 +474,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@3E8",
+   "drawn_as": "織部葛乃",
    "path": "0",
    "off": 1000,
    "max": 28,
    "kind": "field",
    "jp": "　おりべ　　　かつの　　　　",
+   "fit": 6,
    "en": "Katsuno Oribe",
    "tl": "Katsuno Oribe"
   },
@@ -490,6 +518,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@424",
+   "drawn_as": "支奴洒門",
    "path": "0",
    "off": 1060,
    "max": 28,
@@ -532,11 +561,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@460",
+   "drawn_as": "桧神美冬",
    "path": "0",
    "off": 1120,
    "max": 28,
    "kind": "field",
    "jp": "ひのかみ　　　みふゆ　　　　",
+   "fit": 6,
    "en": "Mifuyu Hinokami",
    "tl": "Mifuyu Hinokami"
   },
@@ -562,6 +593,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@49C",
+   "drawn_as": "劉",
    "path": "0",
    "off": 1180,
    "max": 28,
@@ -603,11 +635,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@4F0",
+   "drawn_as": "九角天戒",
    "path": "0",
    "off": 1264,
    "max": 28,
    "kind": "field",
    "jp": "　こづぬ　　　てんかい　　　",
+   "fit": 6,
    "en": "Tenkai Kozunu",
    "tl": "Tenkai Kozunu"
   },
@@ -633,6 +667,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@52C",
+   "drawn_as": "桔梗",
    "path": "0",
    "off": 1324,
    "max": 28,
@@ -674,6 +709,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@568",
+   "drawn_as": "九桐尚雲",
    "path": "0",
    "off": 1384,
    "max": 28,
@@ -714,12 +750,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@5A4",
+   "drawn_as": "風祭澳継",
    "path": "0",
    "off": 1444,
    "max": 28,
    "kind": "field",
    "jp": "かざまつり　おきつぐ　　　　",
-   "en": "Okitsugu Kazamatsuri",
+   "en": "Kazamatsuri",
    "tl": "Okitsugu Kazamatsuri"
   },
   {
@@ -745,6 +782,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@5E0",
+   "drawn_as": "御神槌",
    "path": "0",
    "off": 1504,
    "max": 28,
@@ -787,11 +825,13 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@61C",
+   "drawn_as": "弥勒万斎",
    "path": "0",
    "off": 1564,
    "max": 28,
    "kind": "field",
    "jp": "　みろく　　　ばんさい　　　",
+   "fit": 6,
    "en": "Bansai Miroku",
    "tl": "Bansai Miroku"
   },
@@ -817,6 +857,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@658",
+   "drawn_as": "奈涸",
    "path": "0",
    "off": 1624,
    "max": 28,
@@ -858,6 +899,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@694",
+   "drawn_as": "壬生霜葉",
    "path": "0",
    "off": 1684,
    "max": 28,
@@ -888,6 +930,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@6D0",
+   "drawn_as": "們天丸",
    "path": "0",
    "off": 1744,
    "max": 28,
@@ -918,6 +961,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@70C",
+   "drawn_as": "雹",
    "path": "0",
    "off": 1804,
    "max": 28,
@@ -948,6 +992,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@748",
+   "drawn_as": "泰山",
    "path": "0",
    "off": 1864,
    "max": 28,
@@ -978,6 +1023,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@784",
+   "drawn_as": "火邑",
    "path": "0",
    "off": 1924,
    "max": 28,
@@ -1007,6 +1053,17 @@
    "tl": "Chris"
   },
   {
+   "id": "DATY/SHOP/EQUIP2.MFP@7C0",
+   "drawn_as": "クリス",
+   "path": "0",
+   "off": 1984,
+   "max": 28,
+   "kind": "field",
+   "jp": "　　　　　　　　　　　　　　",
+   "en": "Chris",
+   "tl": "Chris"
+  },
+  {
    "id": "DATY/SHOP/EQUIP2.MFP@7DD",
    "path": "0",
    "off": 2013,
@@ -1029,6 +1086,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@7FC",
+   "drawn_as": "比良坂",
    "path": "0",
    "off": 2044,
    "max": 28,
@@ -1060,6 +1118,7 @@
   },
   {
    "id": "DATY/SHOP/EQUIP2.MFP@838",
+   "drawn_as": "嵐王",
    "path": "0",
    "off": 2104,
    "max": 28,

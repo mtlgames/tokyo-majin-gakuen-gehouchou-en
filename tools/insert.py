@@ -33,8 +33,8 @@ TREE = os.path.join(REPO, "work", "disc1", "tree")
 SUBSET_MAX = 4096
 SCENE_MAX = 0x60000
 FILLER = "The quick brown fox jumps over the lazy dog. "
-FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44", "equip2.28"}  # tiny reading bars above names: blank (D9)
-FURIGANA_FORCE = {"equip2.28"}  # unit-name readings: English there draws white cells (no ruby glyphs), blank anyway
+FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44"}  # tiny reading bars above names: blank (D9)
+# equip2.28 (unit-name readings) is no longer a reading: the status header draws it as the full name (D50)
 # battle "(reading)" lines under skill/enemy names: the attack popup draws them in the ruby font (white cells): blank
 READING_GROUPS = {"battle.mscd", "rei_enem.mscd", "stat_scr.mscd", "siki_scr.mscd", "houjin.mscd"}
 READING = re.compile(r"\(?[　ぁ-ヿ・ー]+\)")
@@ -335,6 +335,10 @@ CODE_PATCHES = [(0x80024B94, 0x24060014, 0x24060008), (0x80024BD0, 0x24060015, 0
                 # status header, player: given name + its reading at x 0x63 = surname x + 3 cells, so a 3-syllable
                 # romaji surname ran into it ("Ken taHaruto"); +8 px (D38)
                 (0x8005C364, 0x24060063, 0x2406006B), (0x8005C3E8, 0x24060063, 0x2406006B),
+                # status header, party unit (EQUIP2 record s0): surname +0 and given +7 (4 bytes: "Kasumi Baig") ->
+                # one Western-order full name from the reading field +0xC; then j to the epilogue 0x8005C518 skips
+                # the given name and the ruby reading bar (an empty string there hung the menus) (D50)
+                (0x8005C470, 0x02002821, 0x2605000C), (0x8005C4A8, 0x26050007, 0x08017146),
                 # default given name 龍斗 (D45): copied as 4 bytes + NUL (lwl/lwr + lb, swl/swr + sb) into an 8-byte
                 # buffer (its reading follows), so "Tatsuto" (タつと) was cut. Now two words: lb -> lw, sb -> swl, and
                 # the next reload of the same struct pointer -> swr. The source slot's zero pad gives the NULs (PADDED)
@@ -555,7 +559,7 @@ YES_NO = re.compile(r"(?:は　?い|いいえ|　)+")
 def yes_no(jp, en):
     """Yes/No menus: the cursor bar sits on each JP word's cells, so Yes / No is centred in the 8-px letter slots
     of はい / いいえ, JP spaces kept (same bytes). Applies to every translated string that is only those words."""
-    if not en or not YES_NO.fullmatch(jp):
+    if not en or not YES_NO.fullmatch(jp) or not jp.strip("　"):  # an all-blank JP slot is no menu
         return en
 
     def put(m):
@@ -623,7 +627,6 @@ def main(argv=None):
     import groups  # noqa: E402 (imports this module)
     rows = list(groups.rows())
     furigana = {i for i, g, _, _ in rows if g in FURIGANA_GROUPS}
-    forced = {i for i, g, _, _ in rows if g in FURIGANA_FORCE}
     reading_rows = {i for i, g, _, _ in rows if g in READING_GROUPS}
     from batches import desc_lines, name_lines  # lazy: batches imports insert
     vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
@@ -639,7 +642,7 @@ def main(argv=None):
             tags.append(f"{tag}\t{e['id']}\n")
             en = yes_no(e["jp"], en_of(e))
             reading = e["id"] in reading_rows and READING.fullmatch(e["jp"])
-            if not args.no_en and (e["id"] in furigana and (not en or e["id"] in forced) or reading):  # D9/D21: blank
+            if not args.no_en and (e["id"] in furigana and not en or reading):  # D9/D21: blank
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):
                 strings.append((d, e, en or data_marker(e, tag, args.fill, e["id"] in vwf)))

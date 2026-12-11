@@ -4,6 +4,14 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session cg (2026-12-12): status-header full names (D50).** EXE 0x8005C2F8 unit path draws EQUIP2 +0xC (reading
+  field, now the Western full name, `fit` 6 past 12 letters, `drawn_as` the record kanji) and skips given + ruby bar
+  (`CODE_PATCHES`). Added readings for Honoka / Chris (@3AC, @7C0; blank JP). Bug fixed: `insert.yes_no` took an
+  all-blank JP slot for a Yes/No menu and wrote blanks. Seen: all 16 party units (`work/qa/d50/status_header_compare.png`),
+  regen hub shop sched eq_* shikigami hensei_party b000_* ok; reijou_battle fails as before. Player name on the
+  `ep01_end` card is JP 緋勇龍斗 (save data, unchanged). Not seen: units 16-31 (Kazamatsuri etc.: card party is 16).
+  **Still short:** equip tab "Wpn", talk-menu / formation-card Kazamatsuri, Montenmaru, Kyoushirou (3-cell OV_TALK
+  boxes), name-entry "Nick" / "Shimot.", Od/Ev.
 - **Session cf (2026-12-12): fit audit (D49).** Owner: "check all text that doesn't fit; expand the box or
   scroll on the cursor". **Hub hang fixed first:** every save-based hub scene (hub, shop, sched, eq_*) timed out
   on HEAD; bisected to b49b9af (STAT_SCR tail cells: PLAN.FPK 1935 -> 2024 glyphs, D48 took it to 2096; heap, D24).
