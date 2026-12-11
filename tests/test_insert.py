@@ -25,6 +25,8 @@ def test_digraph_font():
     assert font.pairs("Hey, ") == ["He", "y, "] and font.pairs("a b ") == ["a ", "b "] and font.pairs(" ") == ["  "]
     w = font.digraph(" ", "W")  # the wide W stays right of its space, the space of "y, " stays on the right
     assert all(r & 0xFFF00000 == 0xFFF00000 for r in (int.from_bytes(w[i:i + 4], "big") for i in range(0, 64, 4)))
+    assert font.fit("Momoka", 3) == ["Mo", "mo", "ka"] and "".join(font.fit("Akakage", 3)) == "Akakage"
+    assert sorted(map(len, font.fit("Mikazuchi", 3))) == [3, 3, 3] and len(font.fit("Kyougo", 2)) == 2
     t = font.digraph("y", ",", " ")
     assert all(r & 0x3FFF == 0x3FFF for r in (int.from_bytes(t[i:i + 4], "big") for i in range(0, 64, 4)))
     glyphs = {0x8140: g, 0x889F: font.digraph("h", "i")}

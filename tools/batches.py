@@ -177,7 +177,7 @@ def units():
             continue
         mx = insert.grown_max(e) or e["max"]  # a record list insert rebuilds (names past the JP bytes)
         out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{mx - len(junk)}b",
-                        path=path, eid=i, field="tl", junk=junk, tab=e.get("rot") == "tab"))
+                        path=path, eid=i, field="tl", junk=junk, tab=e.get("rot") == "tab", fit=e.get("fit")))
     return out
 
 
@@ -352,10 +352,15 @@ def problems(u, en, gl):
         if not desc.fits(desc.RAW_PREFIX.sub("", en)):
             out.append(f"over {desc.FIELD} bytes or the {desc.font.PROP_BOX} px box (proportional, desc.fits)")
     elif u["kind"] == "data":
-        if (4 if u.get("tab") else data_bytes(en)) > int(u["limit"][:-1]):  # a tab word is 2 turned cells (font.word_rot)
-            out.append(f"{data_bytes(en)} bytes over the field's {u['limit']}")
+        # a tab word is 2 turned cells (font.word_rot); "fit": N cells of up to 3 letters (font.fit)
+        fit = u.get("fit")
+        if fit and len(en) > 3 * fit:
+            out.append(f"{len(en)} letters over {fit} cells of 3 (fit)")
+        size = 4 if u.get("tab") else 2 * fit if fit and len(en) > 2 * fit else data_bytes(en)
+        if size > int(u["limit"][:-1]):
+            out.append(f"{size} bytes over the field's {u['limit']}")
         box = box_max().get(u["group"])
-        if box and cells(en) > box:  # the drawn box can be narrower than the field (item.28: stat icons at letter 23)
+        if box and (2 * fit if fit else cells(en)) > box:  # the drawn box can be narrower than the field (item.28: stat icons at letter 23)
             out.append(f"{cells(en)} letters over the {u['group']} box's {box} (docs/boxes.tsv)")
     return out
 

@@ -132,7 +132,8 @@ def rows():
             group = f"{fam}.{e['kind']}"
         if e["id"] in desc_lines():  # proportional letters (insert.VWF): measured in px by desc.fits, not cells
             group = "item.vwf"
-        out.append((e["id"], group, jp, e["en"]))
+        # "fit": N cells of up to 3 letters (font.fit, checked by batches.problems): the gate sees its 2N-letter width
+        out.append((e["id"], group, jp, e["en"][:2 * e["fit"]] if e.get("fit") else e["en"]))
     for e in json.load(open(os.path.join(REPO, "script", "cn2.json"), encoding="utf-8"))["entries"]:
         out.append((e["id"], "address", e["jp"], e["en"]))  # {prNN} forms, inline in dialogue (tools/cn2.py)
     for e in json.load(open(os.path.join(REPO, "script", "choices.json"), encoding="utf-8"))["entries"]:

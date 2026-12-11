@@ -111,10 +111,12 @@ class Encoder:
         self.free = iter(font.pool(used))
         self.map = {"  ": 0x8140}
 
-    def plan(self, texts, tabs=(), vwf=()):
+    def plan(self, texts, tabs=(), vwf=(), fits=()):
         """Fix the pair -> code map from every English text, sorted (stable across builds). tabs: "rot": "tab"
-        labels (whole word in 2 turned cells, font.word_rot); vwf: proportional texts (item descriptions)."""
+        labels (whole word in 2 turned cells, font.word_rot); vwf: proportional texts (item descriptions);
+        fits: (text, ("fit", cells)) names packed into their field."""
         need = {k for t in tabs for k in self.keys(t, "tab")}
+        need |= {k for t, f in fits for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, f)}
         need |= {k for t in vwf for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, "vwf")}
         for t in texts:
             for run, rot in self.runs(t):
@@ -147,6 +149,8 @@ class Encoder:
             return [("t", chunk, i) for i in range(2)]
         if rot == "vwf":
             return [("v", c) for c in chunk]
+        if isinstance(rot, tuple):  # ("fit", cells): a name packed into its field (font.fit)
+            return font.fit(chunk, rot[1])
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
     @staticmethod
@@ -574,11 +578,14 @@ def main(argv=None):
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
     from batches import desc_lines, name_lines  # lazy: batches imports insert
     vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
-    rot_of = {id(e): "vwf" if e["id"] in vwf else e.get("rot", False) for _, e, _ in strings}
+    rot_of = {id(e): "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit") else e.get("rot", False)
+              for _, e, _ in strings}
+    plain = lambda r: r not in ("tab", "vwf") and not isinstance(r, tuple)  # noqa: E731
     enc.plan([t for t, english in pages.values() if english]
-             + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if rot_of[id(e)] not in ("tab", "vwf")]
+             + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if plain(rot_of[id(e)])]
              + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
-             [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"])
+             [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"],
+             [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple)])
     kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
     enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
     enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})

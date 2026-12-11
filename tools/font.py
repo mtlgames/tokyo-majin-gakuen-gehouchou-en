@@ -151,6 +151,28 @@ def pairs(text):
     return [text[i:i + 2] for i in range(0, len(text), 2)]
 
 
+def fit(text, cells):
+    """English text -> `cells` cells of 2 or 3 letters (a name longer than its field's 2 letters a cell: deploy-card
+    "Akakage" in 3 cells, playtest B1); the 3-letter cells go where the letters squeeze least."""
+    from itertools import combinations
+    extra = len(text) - 2 * cells
+    if extra <= 0:
+        return pairs(text)
+    assert extra <= cells, f"{text!r} does not fit {cells} cells"
+
+    def split(threes):
+        out, i = [], 0
+        for k in range(cells):
+            n = 3 if k in threes else 2
+            out.append(text[i:i + n])
+            i += n
+        return out
+
+    def squeeze(cut):
+        return sum(max(0, sum(len(_ink_cols(c)) + 1 for c in s) - 17) for s in cut if len(s) == 3)
+    return min((split(set(t)) for t in combinations(range(cells), extra)), key=squeeze)
+
+
 def sjis_ok(code):
     try:
         return len(bytes([code >> 8, code & 0xFF]).decode("cp932")) == 1
