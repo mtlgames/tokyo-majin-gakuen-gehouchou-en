@@ -4001,7 +4001,8 @@
    "kind": "field",
    "jp": "陸前",
    "en": "Rikuzen",
-   "tl": "Rikuzen"
+   "tl": "Rikuzen",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4534",
@@ -4020,8 +4021,9 @@
    "max": 4,
    "kind": "field",
    "jp": "岩代",
-   "en": "Iwashi.",
-   "tl": "Iwashi."
+   "en": "Iwashiro",
+   "tl": "Iwashiro",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4544",
@@ -4081,7 +4083,8 @@
    "kind": "field",
    "jp": "下総",
    "en": "Shimosa",
-   "tl": "Shimosa"
+   "tl": "Shimosa",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4574",
@@ -4201,7 +4204,8 @@
    "kind": "field",
    "jp": "信濃",
    "en": "Shinano",
-   "tl": "Shinano"
+   "tl": "Shinano",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@45D4",
@@ -4300,8 +4304,9 @@
    "max": 4,
    "kind": "field",
    "jp": "山城",
-   "en": "Yamash.",
-   "tl": "Yamash."
+   "en": "Yamashiro",
+   "tl": "Yamashiro",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4624",
@@ -4440,8 +4445,9 @@
    "max": 4,
    "kind": "field",
    "jp": "美作",
-   "en": "Mimasa.",
-   "tl": "Mimasa."
+   "en": "Mimasaka",
+   "tl": "Mimasaka",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4694",
@@ -4600,8 +4606,9 @@
    "max": 4,
    "kind": "field",
    "jp": "筑前",
-   "en": "Chikuz.",
-   "tl": "Chikuz."
+   "en": "Chikuzen",
+   "tl": "Chikuzen",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4714",
@@ -4700,8 +4707,9 @@
    "max": 4,
    "kind": "field",
    "jp": "対馬",
-   "en": "Tsushi.",
-   "tl": "Tsushi."
+   "en": "Tsushima",
+   "tl": "Tsushima",
+   "fit": 3
   },
   {
    "id": "DATS/ADV/NAME.MFP@4764",
@@ -4718,9 +4726,10 @@
    "path": "4",
    "off": 18592,
    "max": 14,
-   "kind": "noise",
+   "kind": "field",
    "jp": "道　天　地　王",
-   "en": ""
+   "en": "Way     Heaven  Earth   King",
+   "tl": "Way     Heaven  Earth   King"
   }
  ]
 }

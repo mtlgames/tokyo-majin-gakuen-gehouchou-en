@@ -229,9 +229,10 @@ class Encoder:
 
 TAG = re.compile(r"【([^】]*)】")
 # record lists (0x54 layout below) whose strings insert rebuilds instead of writing in place, so they can grow past
-# the JP bytes: file -> (entry index, entry offset, end, max English bytes). NAME.MFP is read whole into the heap.
-# NAME.MFP entry 3 = 出身地 province picker, 7 letters per column (docs/boxes/name_province.png)
-GROWN_LISTS = {"DATS/ADV/NAME.MFP": (3, 0x43E0, 0x4774, 8)}
+# the JP bytes: file -> [(entry index, entry offset, end, max English bytes)]. NAME.MFP is read whole into the heap.
+# NAME.MFP entry 3 = 出身地 province picker, 7 letters per column (docs/boxes/name_province.png); entry 4 record 2 =
+# 四大 picker line (道　天　地　王, 2 cells an item): 4 cells an item, OV_ADV_PATCHES give it the province cursor
+GROWN_LISTS = {"DATS/ADV/NAME.MFP": [(3, 0x43E0, 0x4774, 8), (4, 0x4774, 0x48B0, 34)]}
 # MSCD files whose text instructions insert rewrites at any length (tools/mscd.py relocates the jumps): staff roll /
 # cast credits / chapter cards (EFCADV), battle tutorial and 方陣技 cut-ins (EFCSLG). Lines are centred or start
 # left on the 320-px screen: 40 letters (docs/boxes.tsv efcadv/efcslg)
@@ -319,7 +320,18 @@ CODE_PATCHES = [(0x80024B94, 0x24060014, 0x24060008), (0x80024BD0, 0x24060015, 0
                 (0x8001517C, 0x81690004, 0x8D690004), (0x80015188, 0xA069002A, 0xA869002D),
                 (0x8001518C, 0x8F830888, 0xB869002A)]
 OV_ADV_PATCHES = [(0x800ED784, 0x81270004, 0x8D270004), (0x800ED790, 0xA087005A, 0xA887005D),  # the same in OV_ADV
-                  (0x800ED794, 0x8C643B04, 0xB887005A)]
+                  (0x800ED794, 0x8C643B04, 0xB887005A),
+                  # 出身地 box (window 0 of the province screen): 76 px wide left the name 2 cells after the label at
+                  # x 42 ("Origin Musa"); 108 px holds 4 (the underline already runs to 106), x moved to stay centred
+                  (0x801002EC, 0x2405007A, 0x2405006A), (0x801002FC, 0x2405004C, 0x2405006C),
+                  # birthday box: the 四大 word sat at x 136 of 154 px ("Born Wa"); after "Born" at 112, box 8 px
+                  # wider for Heaven / Earth (3 cells), x moved to stay centred
+                  (0x8010100C, 0x24060088, 0x24060070), (0x801010B8, 0x24050053, 0x2405004F),
+                  (0x801010C8, 0x2405009A, 0x240500A2),
+                  # 四大 picker (mode 3): its cursor took 2 cells an item; branch to the province picker's (64 px
+                  # slots, x 2 + 64 col); window 7 in that mode 116 -> 260 px wide, centred (GROWN_LISTS line)
+                  (0x800FC278, 0x86420024, 0x1000FFBB), (0x80100D4C, 0x24050066, 0x2405001E),
+                  (0x80100D98, 0x24050074, 0x24050104)]
 PADDED = {"SLPS_033.30@D3A38": 6, "DATS/OV/OV_ADV.BIN@14": 6}  # entry -> bytes it may take of its zero-padded slot
 EXE = "SLPS_033.30"
 # Player names (D38): typed with the kana picker and saved as kana codes, which every glyph pack keeps; each kana
@@ -462,8 +474,7 @@ def grown_max(e):
     rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
     if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2 or e["id"] in GROWN_IDS):
         return max(GROWN_MSCD[rel], e["max"])
-    g = GROWN_LISTS.get(rel)
-    return g[3] if g and g[1] <= e["off"] < g[2] else None
+    return next((mx for _, lo, hi, mx in GROWN_LISTS.get(rel, ()) if lo <= e["off"] < hi), None)
 
 
 def list54(entry):
@@ -661,7 +672,10 @@ def main(argv=None):
         if any(f in ADV_DRAWN for f in doc["files"]):
             jp = {c for c in map(code_of, RAW.sub("", e["jp"])) if c and c != 0x8140}
             en = set()
-            enc.page(t, True, en)
+            if isinstance(rot_of[id(e)], tuple):  # fit names (provinces): their squeezed cells
+                enc.run(t, True, en, rot_of[id(e)])
+            else:
+                enc.page(t, True, en)
             if jp:
                 adv_strings.append((jp, en))
     _, ents = mfp.parse(advsys)
@@ -815,14 +829,17 @@ def main(argv=None):
                 return mscd.rebuild(m, t)
             blob(rel)[:] = mfp.rebuild(f, {k: entry(k, t) for k, t in texts.items()})
             continue
-        k, lo, hi, _ = GROWN_LISTS[rel]
         f = bytes(blob(rel))
         _, ents = mfp.parse(f)
-        assert ents[k][1:] == (lo, hi - lo), f"{rel} entry {k} moved"
-        recs = [new.pop(lo + p, None) for p, _ in list54(f[lo:hi])]
-        recs = [r[:r.index(b"\0") + 1] if n is None else n + b"\0" for (_, r), n in zip(list54(f[lo:hi]), recs)]
+        rebuilt = {}
+        for k, lo, hi, _ in GROWN_LISTS[rel]:
+            assert ents[k][1:] == (lo, hi - lo), f"{rel} entry {k} moved"
+            recs = [new.pop(lo + p, None) for p, _ in list54(f[lo:hi])]
+            if any(recs):  # untouched records stay whole (the birthday month/day records hold several lines)
+                rebuilt[k] = build54(f[lo:hi], [r if n is None else n + b"\0"
+                                                 for (_, r), n in zip(list54(f[lo:hi]), recs)])
         assert not new, f"{rel}: strings that are no record start: {sorted(map(hex, new))}"
-        blob(rel)[:] = mfp.rebuild(f, {k: build54(f[lo:hi], recs)})
+        blob(rel)[:] = mfp.rebuild(f, rebuilt)
     # full fonts (JIS level 1 / 2: every pool code is in one): menus such as the memory-card screen draw from
     # them by code, so each digraph overwrites its kanji in place (no Japanese text uses those codes)
     for rel in ("DATS/ADV/FONT1.FPK", "DATS/ADV/FONT2.FPK"):

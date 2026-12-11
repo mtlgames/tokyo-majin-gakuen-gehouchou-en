@@ -86,7 +86,7 @@ def check_file(rel, old, new, sl):
             if a == b or rel in SCENE_MFPS:
                 continue
             ok = ((rel == "DATS/ADV/ADVSYS.MFP" and (k == 0 or a[:4 + 8 * 2] != b[:4 + 8 * 2]))  # speakers, scene headers
-                  or (rel in insert.GROWN_LISTS and k == insert.GROWN_LISTS[rel][0])
+                  or k in [g[0] for g in insert.GROWN_LISTS.get(rel, ())]
                   or (rel in insert.GROWN_MSCD and a[:4] == b"MSCD" and any(o1 <= lo < o1 + s1 for lo, _ in sl))
                   or k in insert.EMBEDDED_FPK.get(rel, [])
                   or (rel == insert.NAME_MFP and k == 5 and len(a) == len(b)))  # name-entry ruby kana blanked
