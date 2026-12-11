@@ -289,7 +289,8 @@ MENU_RECTS = ";".join(f"0,{a - 2},126,{b - a + 6}" for a, b in MENU_Y)
 # The hub / pre-battle menus draw single 25x25 cells of this sheet (insert.CELL_X), so a word must lie in the cells
 # its kanji held: row -> [(first cell, cells, word)]. 寄り道|設定, 編成|読込, 記録|辞書 are separate buttons.
 # Optional 4th field: x shift inside the cells (the hub draws 寄り道's 3 cells 5 px left of the column centre).
-MENU_CELLS = {0: [(0, 3, "Detour", 5), (3, 2, "Setup")],  # "Settings" shrank to 13 pt (playtest B4) 1: [(0, 2, "Formation"), (2, 2, "Load")],
+# 設定: "Settings" shrank to 13 pt in its 2 cells (playtest B4)
+MENU_CELLS = {0: [(0, 3, "Detour", 5), (3, 2, "Setup")], 1: [(0, 2, "Formation"), (2, 2, "Load")],
               5: [(0, 2, "Save"), (2, 2, "Book")], 6: [(0, 4, "Next Episode")], 7: [(0, 4, "Start Battle")],
               8: [(0, 4, "Set Schedule")]}
 
