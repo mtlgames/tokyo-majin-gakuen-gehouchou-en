@@ -79,10 +79,15 @@ def marker(e):
 DATA_RUN = re.compile(r"【|】|[Ψσ　]|\[[0-9A-Fa-f]{2}\]|[\x20-\x7e]|[^\x20-\x7e【】Ψσ　\[]+")
 
 
-def data_marker(e, tag, fill=False):
+def data_marker(e, tag, fill=False, vwf=False):
     """Japanese data string -> marker in place: every SJIS run becomes letters at its byte width, the first run
     starting with `tag`; 【】Ψσ, `　`, raw bytes and ASCII (often a record byte the scan grew over) stay as bytes.
-    fill: `　` padding becomes letters too, so a shot shows whether the whole field fits its box (width gate)."""
+    fill: `　` padding becomes letters too, so a shot shows whether the whole field fits its box (width gate).
+    vwf: a proportional field (D40/D41), where a letter outside font.PROP_SINGLE (the tag's #) takes 2 bytes."""
+    def cut(s, width):
+        while vwf and sum(1 if c in font.PROP_SINGLE else 2 for c in s) > width:
+            s = s[:-1]
+        return s[:width]
     out, first = [], True
     jp = re.sub("　+", lambda m: "ﾛ" * (2 * len(m[0])), e["jp"]) if fill else e["jp"]  # 1-byte stand-ins
     for m in DATA_RUN.finditer(jp):
@@ -94,7 +99,7 @@ def data_marker(e, tag, fill=False):
         else:
             width = len(TBL.encode(s))
             fill = (tag + " " if first else "") + FILLER * (width // len(FILLER) + 1)
-            out.append(fill[:width])
+            out.append(cut(fill, width))
             first = False
     return "".join(out)
 
@@ -544,6 +549,8 @@ def main(argv=None):
     furigana = {i for i, g, _, _ in rows if g in FURIGANA_GROUPS}
     forced = {i for i, g, _, _ in rows if g in FURIGANA_FORCE}
     reading_rows = {i for i, g, _, _ in rows if g in READING_GROUPS}
+    from batches import desc_lines, name_lines  # lazy: batches imports insert
+    vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
     strings, tags = [], []  # (doc, entry, English text) for every data string that changes
     for d in data_docs:
         for e in d["entries"]:
@@ -556,7 +563,7 @@ def main(argv=None):
             if not args.no_en and (e["id"] in furigana and (not en or e["id"] in forced) or reading):  # D9/D21: blank
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):
-                strings.append((d, e, en or data_marker(e, tag, args.fill)))
+                strings.append((d, e, en or data_marker(e, tag, args.fill, e["id"] in vwf)))
     # address forms ({prNN}): one table copied into every scene's sub-entry 4 (tools/cn2.py)
     cn2_doc = json.load(open(cn2.JSON, encoding="utf-8"))["entries"]
     forms = {e["off"]: (en_of(e) or (cn2_marker(e["jp"], k) if marked(e["id"]) else e["jp"]))
@@ -574,10 +581,9 @@ def main(argv=None):
     stays_jp += [t for o, t in forms.items() if o not in forms_en]
     stays_jp += [e["jp"] for k, v in opts.items() for e in v if e["off"] not in opts_en.get(k, {})]
     stays = set().union(*map(codes, stays_jp))  # codes the Japanese left in the build still draws
-    rot_k = kana_rot_k(used, stays)
+    # no English: no romaji names, so no turned block (an all-JP build leaves no free lead-byte block for it)
+    rot_k = 0 if args.no_en else kana_rot_k(used, stays)
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
-    from batches import desc_lines, name_lines  # lazy: batches imports insert
-    vwf = desc_lines() | name_lines() if VWF else frozenset()  # item descriptions + names: proportional (D40, D41)
     rot_of = {id(e): "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit") else e.get("rot", False)
               for _, e, _ in strings}
     plain = lambda r: r not in ("tab", "vwf") and not isinstance(r, tuple)  # noqa: E731
