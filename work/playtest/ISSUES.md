@@ -47,7 +47,8 @@ White filled block replaces a letter pair in the cast/staff roll, every episode 
 The `%s` was paired into a digraph glyph so sprintf never saw it; now raw bytes `[25][73]`, text "Skill LV up to %s!!" (OV_SLG@244).
 "『Overhead』 / 's Skill LV now %s!!" (tmgg-play1/0210). Format arg not substituted, and line 2 starts with a dangling "'s".
 
-### A6. Japanese left in battle UI (Med, verify)
+### A6. Japanese left in battle UI (Med, verify) — FIXED 2026-12-11
+壱..拾 are 7x7 sprites in `DAT/TIM/SIM_PACK.TIM` image 0 (x 0-34, y 124-137): redrawn as pixel digits 1-10 (`gfx_menus.sim_pack`). Arts cards read "1" / "2" (`work/qa/a6t`). 大 is the unit/target icon, not text; the HUD 四大 sprites stay kanji (owner, D34).
 壱 / 弐 on the terrain panel next to "Road 3AP" and as Arts card headers (tmgg-play1/0073, 0078; ep11/0051). "大" badge probably a range icon. Check whether these plates were meant to be redrawn.
 
 ## B. Layout and clipping

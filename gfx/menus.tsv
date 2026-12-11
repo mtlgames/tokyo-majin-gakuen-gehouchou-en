@@ -38,7 +38,7 @@ DATS/ADV/ADVSYS.MFP	11	menus	Pity	1,1,22,22	同
 DATS/ADV/ADVSYS.MFP	12	menus	Sad	1,1,22,22	悲
 DATS/ADV/ADVSYS.MFP	13	menus	Cold	1,1,22,22	冷
 DATS/ADV/ADVSYS.MFP	14	menus	Anger	1,1,22,22	怒
-DAT/TIM/SIM_PACK.TIM	0	menus	(blank: turn text); Ban; Evade; Miss; Tiles	188,5,33,50;224,121,24,21;224,189,26,11	第 戦 (turn counter frame) 禁 見切り ミス マスく
+DAT/TIM/SIM_PACK.TIM	0	menus	(blank: turn text); Ban; Evade; Miss; Tiles; numerals 1-10	188,5,33,50;224,121,24,21;0,124,35,14;224,189,26,11	第 戦 (turn counter frame) 禁 見切り ミス マスく 壱弐参四伍六七八九拾
 DATY/FIVE_BG/DETAILS.MFP	5	menus	sword grades: NEW FINE SHARP GREAT DIVINE	84,12,120,12	新_物 上手物 業_物 大業物 神代物
 DATY/FIVE_BG/HENSEI.MFP	2	menus	sword grades: NEW FINE SHARP GREAT DIVINE	84,12,120,12	新_物 上手物 業_物 大業物 神代物
 DATY/SHOP/YORI_1.MFP	0	menus	signboards: Kisaragi Antiques; Broadsheet Seller; Holy Ground	12,9,59,145;86,10,63,136;160,15,64,125	如月骨董品店 瓦版屋 霊場

@@ -602,12 +602,32 @@ def sim_pack(img):
         img = erase(img, box, "fill", fill=bg)
         if t:
             put(img, t, box, PB, s, fill=light, stroke=0, shadow=(1, 1, (60, 36, 12, 255)), minx=0.8)
+    # 7x7 kanji numerals 壱..伍 / 六..拾 at (7k, 124 / 131): the Arts card numbers and the terrain panel's card slots
+    # (playtest A6) -> pixel digits 1..10 in the glyphs' ink (index 7 at 2,125) on the clear index (0,124)
+    ink, clear = img.getpixel((2, 125)), img.getpixel((0, 124))
+    for k in range(10):
+        x0, y0, s = 7 * (k % 5), 124 + 7 * (k // 5), str(k + 1)
+        for y in range(7):
+            for x in range(7):
+                img.putpixel((x0 + x, y0 + y), clear)
+        left = x0 + (7 - (4 * len(s) - 1)) // 2
+        for i, ch in enumerate(s):
+            for gy, row in enumerate(DIGITS35[ch]):
+                for gx, v in enumerate(row):
+                    if v == "#":
+                        img.putpixel((left + 4 * i + gx, y0 + 1 + gy), ink)
     return img
 
 
-SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("(blank: turn text); Ban; Evade; Miss; Tiles",
-                                      "188,5,11,15;200,7,13,13;190,23,34,34;224,120,26,11;227,133,20,11;224,188,28,12",
-                                      "第 戦 (turn counter frame) 禁 見切り ミス マスく", sim_pack)
+DIGITS35 = {"0": ["###", "# #", "# #", "# #", "###"], "1": [" # ", "## ", " # ", " # ", "###"],
+            "2": ["###", "  #", "###", "#  ", "###"], "3": ["###", "  #", " ##", "  #", "###"],
+            "4": ["# #", "# #", "###", "  #", "  #"], "5": ["###", "#  ", "###", "  #", "###"],
+            "6": ["###", "#  ", "###", "# #", "###"], "7": ["###", "  #", "  #", " # ", " # "],
+            "8": ["###", "# #", "###", "# #", "###"], "9": ["###", "# #", "###", "  #", "###"]}
+SPECS[("DAT/TIM/SIM_PACK.TIM", 0)] = ("(blank: turn text); Ban; Evade; Miss; Tiles; numerals 1-10",
+                                      "188,5,11,15;200,7,13,13;190,23,34,34;224,120,26,11;227,133,20,11;224,188,28,12;"
+                                      "0,124,35,14",
+                                      "第 戦 (turn counter frame) 禁 見切り ミス マスく 壱弐参四伍六七八九拾", sim_pack)
 
 
 # Button help glyphs (DETAILS / HENSEI TIM 0, docs/re/graphics.md): a 12x12 cell grid at x 144, y 191 drawn with
