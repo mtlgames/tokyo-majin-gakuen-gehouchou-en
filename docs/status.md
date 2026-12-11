@@ -27,10 +27,10 @@ Updated at the end of every session. Keep it to what the next session needs; his
   D47: the run before 】 ends in a 3-letter cell (plates, `Encoder.plate`; speaker table encodes `tag + 】`), seen
   `work/qa/plateS`; odd STAT_SCR skill names the same ("skill mastered", not seen). B4 "Setup" menu cell.
   **Open:** "Tatsuto  Hiyuu" (CN2@48A, needs a leading-space kana block + copy patch like NAME_ROT); B1 names still
-  cut in 2-cell fields (EXE name table / EQUIP2 4-byte); **skill names differ across screens** (430 of 605 JP
-  skills have 2-3 English forms across skill.22 / stat_scr.mscd / battle.mscd, e.g. 掌底・発勁 Palm Heel: Hakkei /
-  Palm Hakkei / Palm Blast): a translator pass for one form per skill that fits the smallest field. `--full` check
-  and a fresh release zip still to run.
+  cut in 2-cell fields (EXE name table / EQUIP2 4-byte). D48 skill names: one English name per skill on every
+  screen (prequel's `tech|` name where it has one, else the skill-list form); skill names in BATTLE / REI_ENEM /
+  HOUJIN MSCD grow (`insert.skill_names`); `Encoder.plan` now keys tails per string, not per text. 1256 entries.
+  Not seen in battle (enemy / formation popups). `--full` check and a fresh release zip still to run.
 - **Session cd (2026-12-07):** owner: white bar above names. Equip/status header (Kyogo): EQUIP2 reading
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the

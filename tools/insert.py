@@ -123,14 +123,14 @@ class Encoder:
         need = {k for t in tabs for k in self.keys(t, "tab")}
         need |= {k for t, f in fits for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, f)}
         need |= {k for t in vwf for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, "vwf")}
-        tails = set(tails)
-        for t in [*texts, *tails]:
+        # by position, not text: one name can be plain in one file and a tail in another (WAZA_IN / STAT_SCR)
+        for t, tail in [*((t, False) for t in texts), *((t, True) for t in tails)]:
             runs = self.runs(t)
             for n, (run, rot) in enumerate(runs):
                 cs = self.chunks(run)
                 for i, chunk in enumerate(cs):
                     if isinstance(chunk, str):
-                        need.update(self.keys(chunk, "tail" if t in tails and n == len(runs) - 1
+                        need.update(self.keys(chunk, "tail" if tail and n == len(runs) - 1
                                               else self.plate(cs, i, rot)))
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = font.prop_code(p[1]) if p[:1] == ("v",) else next(self.free)
@@ -261,6 +261,18 @@ GROWN_ONE = {"DAT/MAP/BATTLE.MFP", "DAT/MAP/REI_ENEM.MFP", "DAT/SYSTEM/HOUJIN.MF
 GROWN_IDS = {"DAT/MAP/BATTLE.MFP@9B0E", "DAT/MAP/BATTLE.MFP@16B6A", "DAT/MAP/BATTLE.MFP@48112",
              "DAT/MAP/BATTLE.MFP@E0EAA", "DAT/MAP/BATTLE.MFP@104C26", "DAT/MAP/BATTLE.MFP@11E7AE",
              "DAT/MAP/REI_ENEM.MFP@5034A", "DAT/SYSTEM/HOUJIN.MFP@45F2", "DAT/SYSTEM/HOUJIN.MFP@78A2"}
+# skill / formation names grow there too, so each skill has one English name everywhere (D48); JSONs of the lists
+SKILL_LISTS = ("DATY_FONT_WAZA_IN.MFP", "DATY_FONT_SKILL_WAZA_Y.MFP", "DATY_FONT_HOUJIN.MTP")
+_skill_names = None
+
+
+def skill_names():
+    """JP names in the skill / formation lists (trailing 　 dropped)."""
+    global _skill_names
+    if _skill_names is None:
+        _skill_names = frozenset(e["jp"].rstrip("　") for f in SKILL_LISTS for e in json.load(
+            open(os.path.join(REPO, "script", "data", f + ".json"), encoding="utf-8"))["entries"])
+    return _skill_names
 # MSCD files whose lines carry their own x (op 7 var 0xB3, set for the JP width): insert re-places them. Not
 # EFCSLG: its tutorial pages set x per fragment beside figures (docs/boxes.tsv efcslg: English fits in place)
 PLACED_MSCD = {"DATS/EFFECT/EFCADV.MFP"}
@@ -481,7 +493,8 @@ def grown_max(e):
     if e["id"] in MOVED:
         return MOVED[e["id"]] - 1  # NUL
     rel = e["files"][0] if "files" in e else e["id"].split("@")[0]
-    if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2 or e["id"] in GROWN_IDS):
+    if rel in GROWN_MSCD and e["kind"] == "mscd" and (rel not in GROWN_ONE or e["max"] == 2 or e["id"] in GROWN_IDS
+                                                             or e["jp"] in skill_names()):
         return max(GROWN_MSCD[rel], e["max"])
     return next((mx for _, lo, hi, mx in GROWN_LISTS.get(rel, ()) if lo <= e["off"] < hi), None)
 
@@ -639,7 +652,7 @@ def main(argv=None):
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
     # STAT_SCR skill names go into "『%s』 skill mastered!!" (OV_SLG@200): an odd one ends in a 3-letter cell, not
     # a pad half-cell before the bracket ("『Palm Hakkei 』", playtest A2; RAM copy traced to its MSCD)
-    skill_jp = {e["jp"].rstrip("　") for d, e, _ in strings if "DATY/FONT/WAZA_IN.MFP" in d["files"]}
+    skill_jp = skill_names()
     rot_of = {id(e): "vwfp" if e["id"] in credits else "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit")
               else "tail" if "DAT/SYSTEM/STAT_SCR.MFP" in d["files"] and e["jp"] in skill_jp and len(t) % 2
               else e.get("rot", False) for d, e, t in strings}
