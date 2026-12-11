@@ -56,6 +56,7 @@ The `%s` was paired into a digraph glyph so sprintf never saw it; now raw bytes 
 
 ### B1. Deploy-card unit names cut at ~6 letters (Med) — FIXED 2026-12-11 (most)
 Name fields (EQUIP2 4/6-byte fields, EXE name table SLPS@D3E74/D403C-D411C) were truncated to 2 letters a cell. New per-string `"fit": N` packs the full name into N cells of 2-3 letters (`font.fit`, squeezed 3-letter cells). 39 names. Seen: formation grid `hensei_party` (Momokage, Akakage, Kurokage, Baigetsu, Katsuno, Mifuyu), status header "Houraiji Kyougo" (`eq_kyogo`). Still cut (over 3 letters a cell): Kazamatsuri, Montenmaru (3 cells); Tatsuto, Baigetsu, Katsuno, Okitsugu, Momokage, Kurokage, Akakage in the 2-cell fields (EXE table / EQUIP2 4-byte). Battle deploy card itself not re-seen.
+2026-12-12 (D49): gift-message names (EXE table 0x800D541C) moved and whole; talk-menu names fit 3 (Mikuriya .. Juurouta); left: Kazamatsuri / Montenmaru / Kyoushirou (3-cell boxes), status-header given names (EQUIP2 4-byte).
 "Momoka" "Akakag" "Kuroka" (ep07b/0010), "18 Baiget" (ep09/0038), "Kazama" (ep14/0060), "Tats", "Mikazu" (ep16/0012).
 
 ### B2. Name-entry / birthday screens (Med) — FIXED 2026-12-11 (D46)

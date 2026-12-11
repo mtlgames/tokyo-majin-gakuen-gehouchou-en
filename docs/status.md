@@ -4,6 +4,18 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session cf (2026-12-12): fit audit (D49).** Owner: "check all text that doesn't fit; expand the box or
+  scroll on the cursor". **Hub hang fixed first:** every save-based hub scene (hub, shop, sched, eq_*) timed out
+  on HEAD; bisected to b49b9af (STAT_SCR tail cells: PLAN.FPK 1935 -> 2024 glyphs, D48 took it to 2096; heap, D24).
+  `insert.PACK_NEVER`: DATY/FONT menu packs skip glyphs only battle files (DAT/MAP, DAT/SYSTEM) need: PLAN 1932.
+  Seen ok: hub shop eq_kyogo sched shikigami hensei_party eq_detail b000_square (regen). Fits done: EXE 霊場
+  rooms/prizes, Setup/Female/Total/Appraisal/Effect via `fit`; "<item> from <name>" names, 霊場 prizes, shop
+  "Appraise" moved whole (`MOVED`, 12 libgpu debug formats added to `FREE_EXE`; groups slps_033.giver/.prize);
+  OV_TALK talk-menu names fit 3. Seen: shop "Appraise". Not seen: talk menu, 霊場 prize list, gift message.
+  **Still short (engine, next):** equip tab "Wpn" (turned 2-cell), status-header given names (EQUIP2 4-byte:
+  "Kasumi Baig", "Oribe Kats", "Kazama Okit"), Kazamatsuri/Montenmaru (formation card, talk menu) and Kyoushirou
+  (talk menu) in 3-cell boxes, "Nick", "Shimot.", Od/Ev. Each needs its box widened (draw-code x/width patch) or
+  a cursor marquee hook; widening first (D49).
 - **Session ce (2026-12-11): playtest list `work/playtest/ISSUES.md`** (33 eps, bot). Fixed: A1 capital-W
   spacing (`font.cell`), A2 double space before names (`font.pairs` 3-letter "xy " cell), A3 "Ta—-san" (D43,
   cn2.json whole-name forms, 41 pages rewrapped), A5 raw `%s` in skill LV-up (raw bytes). Seen: A1+A2 in s331

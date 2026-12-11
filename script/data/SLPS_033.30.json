@@ -1374,8 +1374,9 @@
     "SLPS_033.30+952F0"
    ],
    "jp": "修羅之間",
-   "en": "Asura Rm",
-   "tl": "Asura Rm"
+   "en": "Asura Room",
+   "tl": "Asura Room",
+   "fit": 4
   },
   {
    "id": "SLPS_033.30@34C4",
@@ -1388,8 +1389,9 @@
     "SLPS_033.30+95300"
    ],
    "jp": "黄金之間",
-   "en": "Gold Rm",
-   "tl": "Gold Rm"
+   "en": "Gold Room",
+   "tl": "Gold Room",
+   "fit": 4
   },
   {
    "id": "SLPS_033.30@34D0",
@@ -1429,8 +1431,8 @@
     "SLPS_033.30.w+CB478"
    ],
    "jp": "伏姫の鑿",
-   "en": "Chisel",
-   "tl": "Chisel"
+   "en": "Fusehime Gouge",
+   "tl": "Fusehime Gouge"
   },
   {
    "id": "SLPS_033.30@35F0",
@@ -1443,8 +1445,9 @@
     "SLPS_033.30.w+CB474"
    ],
    "jp": "七砲身銃",
-   "en": "7-Barrel",
-   "tl": "7-Barrel"
+   "en": "Volley Gun",
+   "tl": "Volley Gun",
+   "fit": 4
   },
   {
    "id": "SLPS_033.30@35FC",
@@ -1457,8 +1460,9 @@
     "SLPS_033.30.w+CB470"
    ],
    "jp": "汪無別の斧",
-   "en": "Ou's Axe",
-   "tl": "Ou's Axe"
+   "en": "Wang Wubie Axe",
+   "tl": "Wang Wubie Axe",
+   "fit": 5
   },
   {
    "id": "SLPS_033.30@3608",
@@ -1485,8 +1489,9 @@
     "SLPS_033.30.w+CB45C"
    ],
    "jp": "李大白の筆",
-   "en": "Li's Brush",
-   "tl": "Li's Brush"
+   "en": "Li Bai's Brush",
+   "tl": "Li Bai's Brush",
+   "fit": 5
   },
   {
    "id": "SLPS_033.30@3624",
@@ -1499,8 +1504,8 @@
     "SLPS_033.30.w+CB458"
    ],
    "jp": "活閃婆の靴",
-   "en": "Hag Shoes",
-   "tl": "Hag Shoes"
+   "en": "Huo Shanpo",
+   "tl": "Huo Shanpo"
   },
   {
    "id": "SLPS_033.30@3630",
@@ -1541,8 +1546,8 @@
     "SLPS_033.30.w+CB43C"
    ],
    "jp": "挂甲足纏",
-   "en": "Greaves",
-   "tl": "Greaves"
+   "en": "Keikou Greaves",
+   "tl": "Keikou Greaves"
   },
   {
    "id": "SLPS_033.30@365C",
@@ -1555,8 +1560,9 @@
     "SLPS_033.30.w+CB438"
    ],
    "jp": "板額の弓",
-   "en": "Hngk Bow",
-   "tl": "Hngk Bow"
+   "en": "Hangaku Bow",
+   "tl": "Hangaku Bow",
+   "fit": 4
   },
   {
    "id": "SLPS_033.30@3668",
@@ -1583,8 +1589,8 @@
     "SLPS_033.30.w+CB430"
    ],
    "jp": "備前長船",
-   "en": "Osafune",
-   "tl": "Osafune"
+   "en": "Bizen Osafune",
+   "tl": "Bizen Osafune"
   },
   {
    "id": "SLPS_033.30@3684",
@@ -1597,8 +1603,9 @@
     "SLPS_033.30.w+CB42C"
    ],
    "jp": "鷲ノ巣甲",
-   "en": "Eyrie",
-   "tl": "Eyrie"
+   "en": "Washinosu",
+   "tl": "Washinosu",
+   "fit": 4
   },
   {
    "id": "SLPS_033.30@36C4",
@@ -3161,8 +3168,9 @@
     "SLPS_033.30.w+C53C8"
    ],
    "jp": "設定",
-   "en": "Opts",
-   "tl": "Opts"
+   "en": "Setup",
+   "tl": "Setup",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D3A74",
@@ -3329,8 +3337,9 @@
     "SLPS_033.30+1F528"
    ],
    "jp": "女性",
-   "en": "Fem.",
-   "tl": "Fem."
+   "en": "Female",
+   "tl": "Female",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D3B24",
@@ -4049,8 +4058,9 @@
     "SLPS_033.30+66444"
    ],
    "jp": "女性",
-   "en": "Fem.",
-   "tl": "Fem."
+   "en": "Female",
+   "tl": "Female",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D3E90",
@@ -4091,8 +4101,9 @@
     "SLPS_033.30+679A0"
    ],
    "jp": "合計",
-   "en": "Sum",
-   "tl": "Sum"
+   "en": "Total",
+   "tl": "Total",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D3EA4",
@@ -4105,8 +4116,9 @@
     "SLPS_033.30+67DAC"
    ],
    "jp": "鑑定中",
-   "en": "Appr.",
-   "tl": "Appr."
+   "en": "Appraisal",
+   "tl": "Appraisal",
+   "fit": 3
   },
   {
    "id": "SLPS_033.30@D3EBC",
@@ -4150,8 +4162,9 @@
     "SLPS_033.30+6E6F4"
    ],
    "jp": "鑑定",
-   "en": "Appr",
-   "tl": "Appr"
+   "en": "Appraise",
+   "tl": "Appraise",
+   "fit": 3
   },
   {
    "id": "SLPS_033.30@D3ED4",
@@ -4422,8 +4435,9 @@
     "SLPS_033.30+84CB4"
    ],
    "jp": "効果",
-   "en": "Eff.",
-   "tl": "Eff."
+   "en": "Effect",
+   "tl": "Effect",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D403C",
@@ -4524,8 +4538,8 @@
     "SLPS_033.30.w+C5C80"
    ],
    "jp": "們天丸",
-   "en": "Monten",
-   "tl": "Monten"
+   "en": "Montenmaru",
+   "tl": "Montenmaru"
   },
   {
    "id": "SLPS_033.30@D4070",
@@ -4597,8 +4611,8 @@
     "SLPS_033.30.w+C5C6C"
    ],
    "jp": "風祭",
-   "en": "Kaza",
-   "tl": "Kaza"
+   "en": "Kazamatsuri",
+   "tl": "Kazamatsuri"
   },
   {
    "id": "SLPS_033.30@D4098",
@@ -4699,8 +4713,8 @@
     "SLPS_033.30.w+C5C4C"
    ],
    "jp": "葛乃",
-   "en": "Kats",
-   "tl": "Kats"
+   "en": "Katsuno",
+   "tl": "Katsuno"
   },
   {
    "id": "SLPS_033.30@D40CC",
@@ -4727,8 +4741,8 @@
     "SLPS_033.30.w+C5C44"
    ],
    "jp": "梅月",
-   "en": "Bai",
-   "tl": "Bai"
+   "en": "Baigetsu",
+   "tl": "Baigetsu"
   },
   {
    "id": "SLPS_033.30@D40DC",
@@ -4755,8 +4769,8 @@
     "SLPS_033.30.w+C5C3C"
    ],
    "jp": "桃影",
-   "en": "Momo",
-   "tl": "Momo"
+   "en": "Momokage",
+   "tl": "Momokage"
   },
   {
    "id": "SLPS_033.30@D40EC",
@@ -4769,8 +4783,8 @@
     "SLPS_033.30.w+C5C38"
    ],
    "jp": "黒影",
-   "en": "Kuro",
-   "tl": "Kuro"
+   "en": "Kurokage",
+   "tl": "Kurokage"
   },
   {
    "id": "SLPS_033.30@D40F4",
@@ -4783,8 +4797,8 @@
     "SLPS_033.30.w+C5C34"
    ],
    "jp": "紅影",
-   "en": "Aka",
-   "tl": "Aka"
+   "en": "Akakage",
+   "tl": "Akakage"
   },
   {
    "id": "SLPS_033.30@D40FC",
@@ -5005,8 +5019,8 @@
     "SLPS_033.30.w+CB46C"
    ],
    "jp": "ジュル",
-   "en": "Jules",
-   "tl": "Jules"
+   "en": "Jur",
+   "tl": "Jur"
   },
   {
    "id": "SLPS_033.30@D41E0",
@@ -5019,8 +5033,8 @@
     "SLPS_033.30.w+CB468"
    ],
    "jp": "鎌之助",
-   "en": "Kamano",
-   "tl": "Kamano"
+   "en": "Kamanosuke",
+   "tl": "Kamanosuke"
   },
   {
    "id": "SLPS_033.30@D41E8",
@@ -5033,8 +5047,8 @@
     "SLPS_033.30.w+CB460"
    ],
    "jp": "芭蕉扇",
-   "en": "Fan",
-   "tl": "Fan"
+   "en": "Plantain Fan",
+   "tl": "Plantain Fan"
   },
   {
    "id": "SLPS_033.30@D41F0",
@@ -5047,8 +5061,8 @@
     "SLPS_033.30.w+CB450"
    ],
    "jp": "安氏鈴",
-   "en": "Bell",
-   "tl": "Bell"
+   "en": "An Lushan Bell",
+   "tl": "An Lushan Bell"
   },
   {
    "id": "SLPS_033.30@D41F8",
@@ -5061,8 +5075,8 @@
     "SLPS_033.30.w+CB448"
    ],
    "jp": "千里眼",
-   "en": "Seer",
-   "tl": "Seer"
+   "en": "Clairvoyance",
+   "tl": "Clairvoyance"
   },
   {
    "id": "SLPS_033.30@D4200",
@@ -5075,8 +5089,8 @@
     "SLPS_033.30.w+CB444"
    ],
    "jp": "鬼武",
-   "en": "Oni",
-   "tl": "Oni"
+   "en": "Onitake",
+   "tl": "Onitake"
   },
   {
    "id": "SLPS_033.30@D4208",
@@ -5089,8 +5103,8 @@
     "SLPS_033.30.w+CB440"
    ],
    "jp": "光俊",
-   "en": "Mits",
-   "tl": "Mits"
+   "en": "Mitsutoshi",
+   "tl": "Mitsutoshi"
   },
   {
    "id": "SLPS_033.30@D4220",
@@ -5187,8 +5201,9 @@
     "SLPS_033.30+9ECF4"
    ],
    "jp": "効果",
-   "en": "Eff.",
-   "tl": "Eff."
+   "en": "Effect",
+   "tl": "Effect",
+   "fit": 2
   },
   {
    "id": "SLPS_033.30@D4264",

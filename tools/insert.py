@@ -419,14 +419,27 @@ MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,
          # surname is copied as one word into the player's 4-byte name buffer (OV_ADV+B74, EXE+5934: lw, sw; NUL
          # at +4), so it stays 2 cells: ヒゑ "Hiyuu" (font.kana_romaji; EXE+A9788 is the $gp setup, not a ref). The
          # given name's copy is patched instead (CODE_PATCHES, D45)
-         "SLPS_033.30@D4098": 8}
+         "SLPS_033.30@D4098": 8,
+         # D49 full names where the box has room: "<item> from <name>" message (pointer table 0x800D541C), shop
+         # menu 鑑定 (3 cells shown), 霊場 prize names (pointer table 0x800DAC04; JP fields run to 7 cells)
+         "SLPS_033.30@D4090": 13, "SLPS_033.30@D4068": 11, "SLPS_033.30@D40C4": 9, "SLPS_033.30@D40D4": 9,
+         "SLPS_033.30@D40E4": 9, "SLPS_033.30@D40EC": 9, "SLPS_033.30@D40F4": 9, "SLPS_033.30@D3ECC": 7,
+         "SLPS_033.30@35E4": 15, "SLPS_033.30@3650": 15, "SLPS_033.30@3678": 15, "SLPS_033.30@D4208": 11,
+         "SLPS_033.30@D4200": 9, "SLPS_033.30@D41F8": 13, "SLPS_033.30@D41F0": 15, "SLPS_033.30@D41E8": 13,
+         "SLPS_033.30@D41E0": 11}
 MOVED_REFS = {}  # entry id -> refs to use instead of the extracted ones
 # SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
 FREE_EXE = [(0x80013AA4, b"GPU timeout:que=%d,stat=%08x,chcr=%08x,madr=%08x\n"),
             (0x80013930, b"SetGraphDebug:level:%d,type:%d reverse:%d\n"),
             (0x800134F4, b"CD_newmedia: Read error (PT:%08x)\n"), (0x8001354C, b"CD_newmedia: %d dir entries found\n"),
             (0x80013454, b"CdSearchFile: searching %s...\n"), (0x800135D0, b"CD_cachefile: %d files found\n"),
-            (0x80013490, b"CD_newmedia: Read error in cd_read(PVD)\n")]  # 0x800134C4: TURN_BUF
+            (0x80013490, b"CD_newmedia: Read error in cd_read(PVD)\n"),  # 0x800134C4: TURN_BUF
+            (0x800138FC, b"ResetGraph:jtb=%08x,env=%08x\n"), (0x80013970, b"DrawSyncCallback(%08x)...\n"),
+            (0x80013A14, b"ClearOTag(%08x,%d)...\n"), (0x80013A2C, b"ClearOTagR(%08x,%d)...\n"),
+            (0x80013A58, b"PutDrawEnv(%08x)...\n"), (0x80013A70, b"DrawOTagEnv(%08x,&08x)...\n"),
+            (0x80013A8C, b"PutDispEnv(%08x)...\n"), (0x8001391C, b"ResetGraph(%d)...\n"),
+            (0x8001395C, b"SetGrapQue(%d)...\n"), (0x8001398C, b"SetDispMask(%d)...\n"),
+            (0x800139A0, b"DrawSync(%d)...\n"), (0x80013A44, b"DrawOTag(%08x)...\n")]
 
 
 def exe_off(addr):
@@ -929,6 +942,9 @@ def main(argv=None):
 # pack -> files whose strings it must draw though their JP also used other glyphs: the episode-end cast/staff
 # credits (EFCADV) draw from ALL_ITEM.FPK + the scene subset; pairs in neither drew white ("█rics", playtest A4)
 PACK_ALSO = {"DAT/FONT/ALL_ITEM.FPK": {"DATS/EFFECT/EFCADV.MFP"}}
+# menu packs (DATY/FONT) never draw battle-only files: their skill / unit names (STAT_SCR tails, D48 battle copies)
+# grew PLAN.FPK 1935 -> 2096 glyphs and the hub hung on load (heap, D24; bisected to b49b9af)
+PACK_NEVER = {"DATY/FONT/": ("DAT/MAP/", "DAT/SYSTEM/")}
 
 
 def fpks(blob, enc, drawn_by, keep, freq, full):
@@ -940,7 +956,9 @@ def fpks(blob, enc, drawn_by, keep, freq, full):
     docs/re/font.md."""
     def grow(name, data):
         old = font.fpk_parse(data)
-        add = set().union(set(), *(new for jp, new, files in drawn_by if jp and jp <= old.keys()
+        never = next((v for k, v in PACK_NEVER.items() if name.startswith(k)), ())
+        add = set().union(set(), *(new for jp, new, files in drawn_by
+                                   if (jp and jp <= old.keys() and not (never and all(f.startswith(never) for f in files)))
                                    or set(files) & PACK_ALSO.get(name, set())))
         kana = {c for c in old if c in ROMAJI and c in enc.glyph}  # romaji kana for the player name (D38)
         if not add and not kana:
