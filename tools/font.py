@@ -295,14 +295,18 @@ def prop_table():
 
 
 def prop_glyph(c):
-    """One letter -> a 64-byte glyph, left-aligned."""
-    return prop_run(c)
+    """One letter -> a 64-byte glyph, left-aligned. A rare letter steps a fixed 8 px (prop_adv): an opening bracket
+    sits at the right of its 8 px, a closing one / ! ? at the left, others centred ("[ Broadsheet", playtest A2)."""
+    if c in PROP_SINGLE:
+        return prop_run(c)
+    w = prop_letters()[c][1]
+    return prop_run(c, max(0, 8 - w) if c in "([{" else 0 if c in ")]}!?" else max(0, (8 - w) // 2))
 
 
-def prop_run(text):
-    """Letters at their own advances from x 0, cut at 16 px -> one 64-byte glyph (credits: a rare letter's cell).
+def prop_run(text, x=0):
+    """Letters at their own advances from x, cut at 16 px -> one 64-byte glyph (credits: a rare letter's cell).
     Letters over 16 px wide close up 1 px a gap until they fit, gaps beside a space last ("ArtsVision")."""
-    px, x = [[BG] * 16 for _ in range(16)], 0
+    px = [[BG] * 16 for _ in range(16)]
     over = sum(prop_letters()[c][1] for c in text) - 16
     tight = sorted(range(len(text) - 1), key=lambda n: " " in text[n:n + 2])[:max(over, 0)]
     for n, c in enumerate(text):

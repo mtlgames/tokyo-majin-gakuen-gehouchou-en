@@ -116,22 +116,24 @@ class Encoder:
         self.free = iter(font.pool(used))
         self.map = {"  ": 0x8140}
 
-    def plan(self, texts, tabs=(), vwf=(), fits=()):
+    def plan(self, texts, tabs=(), vwf=(), fits=(), tails=()):
         """Fix the pair -> code map from every English text, sorted (stable across builds). tabs: "rot": "tab"
         labels (whole word in 2 turned cells, font.word_rot); vwf: proportional texts (item descriptions);
-        fits: (text, ("fit", cells)) names packed into their field."""
+        fits: (text, ("fit", cells)) names packed into their field; tails: texts paged with page(tail=True)."""
         need = {k for t in tabs for k in self.keys(t, "tab")}
         need |= {k for t, f in fits for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, f)}
         need |= {k for t in vwf for c in self.chunks(t) if isinstance(c, str) for k in self.keys(c, "vwf")}
-        for t in texts:
-            for run, rot in self.runs(t):
+        tails = set(tails)
+        for t in [*texts, *tails]:
+            runs = self.runs(t)
+            for n, (run, rot) in enumerate(runs):
                 for chunk in self.chunks(run):
                     if isinstance(chunk, str):
-                        need.update(self.keys(chunk, rot))
+                        need.update(self.keys(chunk, "tail" if t in tails and n == len(runs) - 1 else rot))
         for p in sorted(need - set(self.map), key=lambda p: (isinstance(p, tuple), p)):
             self.map[p] = font.prop_code(p[1]) if p[:1] == ("v",) else next(self.free)
         self.vwf = {c for p, c in self.map.items() if p[:1] == ("v",)}  # not written into FONT1 / EXTFONT
-        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_run(p[1]) if p[0] in "vp" else
+        self.glyph = {c: font.digraph(*p) if isinstance(p, str) else font.prop_glyph(p[1]) if p[0] == "v" else font.prop_run(p[1]) if p[0] == "p" else
                       font.word_rot(p[1])[p[2]] if p[0] == "t" else font.digraph_rot(*p[1])
                       for p, c in self.map.items()}
 
@@ -169,6 +171,9 @@ class Encoder:
             return out
         if isinstance(rot, tuple):  # ("fit", cells): a name packed into its field (font.fit)
             return font.fit(chunk, rot[1])
+        if rot == "tail":  # an address form's end: the dialogue goes on after it, so an odd run takes one 3-letter
+            return font.fit(chunk, len(chunk) // 2) if len(chunk) % 2 and len(chunk) > 2 else font.pairs(chunk)
+            # cell where letters squeeze least, not a pad half-cell ("Hiyuu-dono ." playtest A2)
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
     @staticmethod
@@ -206,12 +211,13 @@ class Encoder:
                 drawn.add(code_of(c[1]))
         return bytes(out)
 
-    def page(self, text, english, drawn):
+    def page(self, text, english, drawn, tail=False):
         """Page text with {cmd} tokens -> bytes; codes drawn in the main font go to `drawn` (not ruby readings,
-        which use the RPK subset, nor the lists after {_})."""
+        which use the RPK subset, nor the lists after {_}). tail: the last run ends mid-sentence (keys "tail")."""
         out, pos, quiet, rot = bytearray(), 0, False, False
         for m in list(CMD_TOKEN.finditer(text)) + [None]:
-            out += self.run(text[pos:m.start() if m else len(text)], english, set() if quiet else drawn, rot)
+            out += self.run(text[pos:m.start() if m else len(text)], english, set() if quiet else drawn,
+                            "tail" if tail and not m else rot)
             if m:
                 out += m[1].encode("ascii")
                 pos = m.end()
@@ -615,9 +621,10 @@ def main(argv=None):
     plain = lambda r: r not in ("tab", "vwf", "vwfp") and not isinstance(r, tuple)  # noqa: E731
     enc.plan([t for t, english in pages.values() if english]
              + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if plain(rot_of[id(e)])]
-             + [forms[o] for o in forms_en] + [t for v in opts_en.values() for t in v.values()],
+             + [t for v in opts_en.values() for t in v.values()],
              [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"],
-             [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple) or rot_of[id(e)] == "vwfp"])
+             [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple) or rot_of[id(e)] == "vwfp"],
+             [forms[o] for o in forms_en])
     kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
     enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
     enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})
@@ -625,7 +632,7 @@ def main(argv=None):
     open(os.path.join(REPO, "work", "digraphs.tsv"), "w", encoding="utf-8").writelines(
         f"{c:04X}\t{p}\n" for p, c in sorted(enc.map.items(), key=lambda x: x[1]))  # code -> pair, for font bugs
     orig4 = cn2.original()
-    sub4 = cn2.build(orig4, {o: enc.page(t, o in forms_en, forms_drawn) for o, t in forms.items()})
+    sub4 = cn2.build(orig4, {o: enc.page(t, o in forms_en, forms_drawn, tail=True) for o, t in forms.items()})
 
     blobs = {}  # disc path -> bytearray, loaded from the pristine tree on first use
 
