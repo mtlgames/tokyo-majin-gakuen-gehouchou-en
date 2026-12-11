@@ -627,16 +627,20 @@ def main(argv=None):
     # no English: no romaji names, so no turned block (an all-JP build leaves no free lead-byte block for it)
     rot_k = 0 if args.no_en else kana_rot_k(used, stays)
     enc = Encoder(set(used) | {c + rot_k for c in ROMAJI})  # the turned-kana block stays out of the digraph pool
+    # STAT_SCR skill names go into "『%s』 skill mastered!!" (OV_SLG@200): an odd one ends in a 3-letter cell, not
+    # a pad half-cell before the bracket ("『Palm Hakkei 』", playtest A2; RAM copy traced to its MSCD)
+    skill_jp = {e["jp"].rstrip("　") for d, e, _ in strings if "DATY/FONT/WAZA_IN.MFP" in d["files"]}
     rot_of = {id(e): "vwfp" if e["id"] in credits else "vwf" if e["id"] in vwf else ("fit", e["fit"]) if e.get("fit")
-              else e.get("rot", False) for _, e, _ in strings}
-    plain = lambda r: r not in ("tab", "vwf", "vwfp") and not isinstance(r, tuple)  # noqa: E731
+              else "tail" if "DAT/SYSTEM/STAT_SCR.MFP" in d["files"] and e["jp"] in skill_jp and len(t) % 2
+              else e.get("rot", False) for d, e, t in strings}
+    plain = lambda r: r not in ("tab", "vwf", "vwfp", "tail") and not isinstance(r, tuple)  # noqa: E731
     enc.plan([t for t, english in pages.values() if english]
              + [("{fi}" if rot_of[id(e)] else "") + t for _, e, t in strings if plain(rot_of[id(e)])]
              + [t for v in opts_en.values() for t in v.values()],
              [t for _, e, t in strings if rot_of[id(e)] == "tab"], [t for _, e, t in strings if rot_of[id(e)] == "vwf"],
              [(t, rot_of[id(e)]) for _, e, t in strings if isinstance(rot_of[id(e)], tuple) or rot_of[id(e)] == "vwfp"],
-             [forms[o] for o in forms_en])
-    kana = {} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
+             [forms[o] for o in forms_en] + [t for _, e, t in strings if rot_of[id(e)] == "tail"])
+    kana ={} if args.no_en else {c: font.romaji(r) for c, r in ROMAJI.items()}
     enc.glyph.update(kana)  # full fonts + EXTFONT get them below with the digraphs
     enc.glyph.update({c + rot_k: font.romaji(ROMAJI[c], rot=True) for c in kana})
     forms_drawn = set()
