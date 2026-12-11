@@ -18,7 +18,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   entry (`work/qa/ne4`); the EXE copy (new-game init) not seen on its own.
   B1 cut unit names: data strings may carry `"fit": N` (N cells of 2-3 letters, `font.fit`; batches / groups
   count it as N cells): 39 EQUIP2 + EXE name-table names whole; seen `hensei_party`, `eq_kyogo`.
-  **Next from the list:** A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.
+  A2 trailing pad: address forms end in a 3-letter cell ("Hiyuu-dono.", seen `work/qa/dono4`); VWF brackets.
+  **Next from the list:** A6 壱/弐 in battle UI (graphics), B2-B4 layout, C2/C3/D script wording (translator
+  batch), A2 leftovers ("Tatsuto  Hiyuu" needs a narrow space in the ADV renderer; "『Palm Hakkei 』").
 - **Session cd (2026-12-07):** owner: white bar above names. Equip/status header (Kyogo): EQUIP2 reading
   `equip2.28` had English -> ruby font white cells; now blanked (D9 note). Seen: scene `eq_kyogo`. **Open:** battle
   skill popup ("Cleave", owner shot) same white bar: battle.mscd `[28]kabutowari` reading (D21 romaji) in the
