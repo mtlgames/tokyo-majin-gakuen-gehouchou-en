@@ -13,8 +13,9 @@ Updated at the end of every session. Keep it to what the next session needs; his
   ("Arts █sion", "Production █ublicity"): a rare letter takes a 16-px cell of its neighbours at their own advances,
   starting on an even byte (`font.prop_window` / `prop_run`). Seen clean: ep10 credits (`work/qa/cred10h`), staff
   roll (`roll5`). ALL_ITEM 1767 -> 1880 glyphs: eq_detail, shop_sell, hensei_party, reijou_battle load.
-  Slow test fixed (no turned kana under `--no-en`; VWF markers sized in px). Default surname ヒゑ "Hiyuu" (ゑ cell
-  = "yuu", not in the picker); given name stays "Tatsu": the default is copied as 4 bytes + NUL (EXE+5970).
+  Slow test fixed (no turned kana under `--no-en`; VWF markers sized in px). Default name "Hiyuu Tatsuto" (D45):
+  ヒゑ (ゑ cell = "yuu", not in the picker); タつと via a 2-word default copy (EXE + OV_ADV code patch). Seen: name
+  entry (`work/qa/ne4`); the EXE copy (new-game init) not seen on its own.
   B1 cut unit names: data strings may carry `"fit": N` (N cells of 2-3 letters, `font.fit`; batches / groups
   count it as N cells): 39 EQUIP2 + EXE name-table names whole; seen `hensei_party`, `eq_kyogo`.
   **Next from the list:** A2 trailing pad ("Hiyu-dono ."), A6 壱/弐 in battle UI, C/D script items.

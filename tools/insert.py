@@ -306,7 +306,15 @@ CODE_PATCHES = [(0x80024B94, 0x24060014, 0x24060008), (0x80024BD0, 0x24060015, 0
                 (0x80053904, 0x24E70014, 0x24E7000B), (0x800638AC, 0x24E70014, 0x24E7000B),
                 # status header, player: given name + its reading at x 0x63 = surname x + 3 cells, so a 3-syllable
                 # romaji surname ran into it ("Ken taHaruto"); +8 px (D38)
-                (0x8005C364, 0x24060063, 0x2406006B), (0x8005C3E8, 0x24060063, 0x2406006B)]
+                (0x8005C364, 0x24060063, 0x2406006B), (0x8005C3E8, 0x24060063, 0x2406006B),
+                # default given name 龍斗 (D45): copied as 4 bytes + NUL (lwl/lwr + lb, swl/swr + sb) into an 8-byte
+                # buffer (its reading follows), so "Tatsuto" (タつと) was cut. Now two words: lb -> lw, sb -> swl, and
+                # the next reload of the same struct pointer -> swr. The source slot's zero pad gives the NULs (PADDED)
+                (0x8001517C, 0x81690004, 0x8D690004), (0x80015188, 0xA069002A, 0xA869002D),
+                (0x8001518C, 0x8F830888, 0xB869002A)]
+OV_ADV_PATCHES = [(0x800ED784, 0x81270004, 0x8D270004), (0x800ED790, 0xA087005A, 0xA887005D),  # the same in OV_ADV
+                  (0x800ED794, 0x8C643B04, 0xB887005A)]
+PADDED = {"SLPS_033.30@D3A38": 6, "DATS/OV/OV_ADV.BIN@14": 6}  # entry -> bytes it may take of its zero-padded slot
 EXE = "SLPS_033.30"
 # Player names (D38): typed with the kana picker and saved as kana codes, which every glyph pack keeps; each kana
 # glyph is redrawn as its romaji (font.romaji), so the name reads as English wherever it is drawn.
@@ -371,7 +379,7 @@ MOVED = {"SLPS_033.30@D3A94": 6, "SLPS_033.30@D3CE4": 6, "SLPS_033.30@D3DA4": 6,
          # D33 long-vowel name 九桐 Kudou (pointer table 0x800E3878..). Not 緋勇 OV_ADV@4 / EXE@D3A28: the default
          # surname is copied as one word into the player's 4-byte name buffer (OV_ADV+B74, EXE+5934: lw, sw; NUL
          # at +4), so it stays 2 cells: ヒゑ "Hiyuu" (font.kana_romaji; EXE+A9788 is the $gp setup, not a ref). The
-         # given name 龍斗 the same (EXE+5970 lwl/lwr + lb: 4 bytes + NUL): "Tatsu"
+         # given name's copy is patched instead (CODE_PATCHES, D45)
          "SLPS_033.30@D4098": 8}
 MOVED_REFS = {}  # entry id -> refs to use instead of the extracted ones
 # SDK debug printf formats (libgpu / libcd: TTY only, never drawn): free for MOVED strings. (address, original)
@@ -726,13 +734,15 @@ def main(argv=None):
             for rel in d["files"]:
                 grown.setdefault(rel, {})[e["off"]] = b
             continue
-        assert len(b) <= e["max"], f"{e['id']}: {len(b)} bytes > max {e['max']}"
+        mx = PADDED.get(e["id"], e["max"])
+        assert len(b) <= mx, f"{e['id']}: {len(b)} bytes > max {mx}"
         pad = b"\x81\x40" if jp.endswith(b"\x81\x40") else b"\0\0"
         b += pad * ((e["max"] - len(b)) // 2) + b"\0" * ((e["max"] - len(b)) % 2)
         for rel in d["files"]:  # byte-identical copies
             f = blob(rel)
             assert f[e["off"]:e["off"] + len(jp)] == jp, f"{rel}@{e['off']:X}: not the extracted bytes"
-            f[e["off"]:e["off"] + e["max"]] = b
+            assert mx == e["max"] or not any(f[e["off"] + e["max"]:e["off"] + mx + 2]), f"{rel}: PADDED slot not 0"
+            f[e["off"]:e["off"] + len(b)] = b
     if not args.no_en:
         f = blob(EXE)
         for addr, old, new in CODE_PATCHES:
@@ -768,6 +778,11 @@ def main(argv=None):
             o = ov_off(addr)
             assert f[o:o + 4] == (0x0C000000 | 0x800D0990 >> 2 & 0x3FFFFFF).to_bytes(4, "little"), f"{OV_MEM} {addr:08X}"
             f[o:o + 4] = (0x0C000000 | at >> 2 & 0x3FFFFFF).to_bytes(4, "little")
+        f = blob("DATS/OV/OV_ADV.BIN")
+        for addr, old, new in OV_ADV_PATCHES:
+            o = ov_off(addr)
+            assert f[o:o + 4] == old.to_bytes(4, "little"), f"OV_ADV {addr:08X}: not the original code"
+            f[o:o + 4] = new.to_bytes(4, "little")
         f = blob(OV_DTL)
         for addr, old, new in CELL_X:
             o = ov_off(addr)

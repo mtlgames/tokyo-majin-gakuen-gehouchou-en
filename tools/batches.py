@@ -175,7 +175,7 @@ def units():
         core = e["jp"][len(junk):].rstrip("　")
         if not core.strip("　"):
             continue
-        mx = insert.grown_max(e) or e["max"]  # a record list insert rebuilds (names past the JP bytes)
+        mx = insert.grown_max(e) or insert.PADDED.get(i, e["max"])  # a record list insert rebuilds / zero pad
         out.append(dict(id=i, kind="data", group=group, speaker="", view=core, limit=f"{mx - len(junk)}b",
                         path=path, eid=i, field="tl", junk=junk, tab=e.get("rot") == "tab", fit=e.get("fit")))
     return out

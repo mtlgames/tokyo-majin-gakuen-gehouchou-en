@@ -35,7 +35,7 @@ def slots():
         for e in d["entries"]:
             if e["kind"] != "noise":
                 for rel in d["files"]:
-                    out.setdefault(rel, []).append((e["off"], e["off"] + e["max"]))
+                    out.setdefault(rel, []).append((e["off"], e["off"] + insert.PADDED.get(e["id"], e["max"])))
     for addr, _, _ in insert.CODE_PATCHES:  # single code words (turn-counter draws, tab y, name x)
         out.setdefault(insert.EXE, []).append((insert.exe_off(addr), insert.exe_off(addr) + 4))
     o = insert.exe_off(insert.TURN_AT)  # the turn-counter builder
@@ -50,6 +50,8 @@ def slots():
     out.setdefault(insert.EXE, []).append((insert.exe_off(at), insert.exe_off(at) + len(orig)))
     for addr in insert.NAME_JALS:
         out.setdefault(insert.OV_MEM, []).append((insert.ov_off(addr), insert.ov_off(addr) + 4))
+    for addr, _, _ in insert.OV_ADV_PATCHES:  # default given name copy (D45)
+        out.setdefault("DATS/OV/OV_ADV.BIN", []).append((insert.ov_off(addr), insert.ov_off(addr) + 4))
     for addr, _, _ in insert.CELL_X:  # hub label cell x immediates
         out.setdefault(insert.OV_DTL, []).append((insert.ov_off(addr), insert.ov_off(addr) + 2))
     for e, _, new, patches in insert.moves(insert.load_docs("data/*.json")):  # MOVED labels: new slot + repointed refs
