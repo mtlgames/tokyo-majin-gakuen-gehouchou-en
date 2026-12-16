@@ -2,8 +2,18 @@
 
 Updated at the end of every session. Keep it to what the next session needs; history is in git.
 
-- **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
-  v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Phase:** 9. Release: v1.0 rebuilt in session ci (see below); never published (D8).
+- **Session ci (2026-12-17): release v1.0 prep.** `release.py` stopped 3 times: (1) jp_left GRP.MFP EE3DE =
+  episode-card pixels (jp_known). (2) Tour stale -> full regen + tour (`regen.py` route entries need `--frames
+  40000`). (3) **Crash:** scene 333 (ending) exception f4176 and hub cold warp f4391; bisected to b49b9af: ALL_ITEM.FPK
+  (loaded by OV_ADV only; menus load PLAN, battle STATIC) grew 1892 -> 2027 glyphs from STAT_SCR / D48-D52 names and
+  the SC_S 333 heap peak (0x26DC free on v1.0) ran out. `insert.PACK_NEVER` ALL_ITEM: 1799 glyphs; 333 runs 12000
+  frames, hub clean. Regen/tour stop at landing / 600 frames, so a crash later in a scene slips past them.
+  vqa fixes: odd plates put the 3-letter cell last (`font.fit(end=True)`, 【Kud|ou】 lost K's stem), s121 / s92
+  page breaks, y1313, i2416 / i2828 / i2922 ある/ない -> "There is/isn't". Lead waivers (cosmetic, reasons):
+  `work/qa/tour/verdicts/zz_lead.tsv`. **Follow-up:** 8 more ある/ない "It has / It hasn't" choices (SC_I 1817
+  2116 2315 2410 2527 2618, SC_Y 816 2822) may not answer their question (e.g. "Have you ever...?" wants "I have"):
+  translator pass. `gh` cannot see the GitHub repo (`mtlgames/...` not found); main is ahead of origin.
 - **Session ch (2026-12-16): battle Gear header name (D51).** STAT_SCR unit names over 6 bytes overflowed the battle
   unit's 7-byte strncpy fields (EXE 0x80016480) -> "Hourai[block]" header. `fit` 3 / "Kaz.". Built ok. **Not seen:** no
   scene has a party unit in battle (b000/b002 from the ep01 card load enemies only; owner's DuckStation state can't
