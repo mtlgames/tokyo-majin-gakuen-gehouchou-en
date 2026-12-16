@@ -11,11 +11,11 @@ Updated at the end of every session. Keep it to what the next session needs; his
   frames, hub clean. Regen/tour stop at landing / 600 frames, so a crash later in a scene slips past them.
   vqa fixes: odd plates put the 3-letter cell last (`font.fit(end=True)`, 【Kud|ou】 lost K's stem), s121 / s92
   page breaks, y1313, i2416 / i2828 / i2922 ある/ない -> "There is/isn't". Lead waivers (cosmetic, reasons):
-  `work/qa/tour/verdicts/zz_lead.tsv`. **Follow-up:** 8 more ある/ない "It has / It hasn't" choices (SC_I 1817
-  2116 2315 2410 2527 2618, SC_Y 816 2822) may not answer their question (e.g. "Have you ever...?" wants "I have"):
-  translator pass. `gh` cannot see the GitHub repo (`mtlgames/...` not found); main is ahead of origin.
-  **Result:** `release.py --version 1.0 --force` green from d6d2637 -> `release/1.0/TMGG_EN_v1.0.zip` (30,010,633 B;
-  disc sha1 c92949c0 / 145af36a / da21f14a). Gate waived for that build (y1313 one-string fix re-toured). Not published.
+  `work/qa/tour/verdicts/zz_lead.tsv`. 8 more ある/ない choices now answer their question (I have / I do / There
+  is / There was; SC_I 1716 "Has that never happened" keeps It has). `gh` cannot see the GitHub repo
+  (`mtlgames/...` not found); main is ahead of origin.
+  **Result:** `release.py --version 1.0 --force` green -> `release/1.0/TMGG_EN_v1.0.zip` (30,005,303 B; disc sha1
+  9bd052b0 / 0862b64b / 5b7085f1). Gate waived for that build (9 changed scenes re-toured + vqa). Not published.
 - **Session ch (2026-12-16): battle Gear header name (D51).** STAT_SCR unit names over 6 bytes overflowed the battle
   unit's 7-byte strncpy fields (EXE 0x80016480) -> "Hourai[block]" header. `fit` 3 / "Kaz.". Built ok. **Not seen:** no
   scene has a party unit in battle (b000/b002 from the ep01 card load enemies only; owner's DuckStation state can't
