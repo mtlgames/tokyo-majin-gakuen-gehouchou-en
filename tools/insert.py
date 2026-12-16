@@ -795,6 +795,8 @@ def main(argv=None):
             continue
         if (mx := grown_max(dict(e, files=d["files"]))) is not None:
             assert len(b) <= mx and b"\0" not in b, f"{e['id']}: {len(b)} bytes > grown max {mx}"
+            if mx == 8:  # province picker centres each name in its slot: pad to 4 cells so names line up left
+                b += b"\x81\x40" * ((8 - len(b)) // 2)
             for rel in d["files"]:
                 grown.setdefault(rel, {})[e["off"]] = b
             continue

@@ -19,6 +19,8 @@ eq_detail save 2 card=work/saves/ep01_end.mcd+0x1BE0=4+0x140F=0x001a+0x1411=0+0x
 eq_empty save 2 card=work/saves/ep01_end.mcd+0x1BE0=0 route=circle,w300,triangle,w300
 # full party, R1 -> Kyogo: header name + EQUIP2 reading bar (equip2.28, blanked)
 eq_kyogo save 2 card=work/saves/ep01_end.mcd+0x1BE0=0+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F route=circle,w300,triangle,w300,r1,w200
+# same, circle -> gear select list (owner: white block in Kyogo's name, 2026-12-16)
+eq_kyogo_sel save 2 card=work/saves/ep01_end.mcd+0x1BE0=0+0x1378=0xFFF0+0x137A=0xFFFF+0x137C=0x000F route=circle,w300,triangle,w300,r1,w200,circle,w300
 sched_square save 2 card=work/saves/ep01_end.mcd route=circle,w300,square,w300
 sched_square_open save 2 card=work/saves/ep01_end.mcd route=circle,w300,square,w300,circle,w300
 sched_tab2 save 2 card=work/saves/ep01_end.mcd route=circle,w300,r2,w200
