@@ -182,7 +182,7 @@ class Encoder:
         if isinstance(rot, tuple):  # ("fit", cells): a name packed into its field (font.fit)
             return font.fit(chunk, rot[1])
         if rot == "tail":  # an address form's end: the dialogue goes on after it, so an odd run takes one 3-letter
-            return font.fit(chunk, len(chunk) // 2) if len(chunk) % 2 and len(chunk) > 2 else font.pairs(chunk)
+            return font.fit(chunk, len(chunk) // 2, end=True) if len(chunk) % 2 and len(chunk) > 2 else font.pairs(chunk)
             # cell where letters squeeze least, not a pad half-cell ("Hiyuu-dono ." playtest A2)
         return [("r", p) if rot and p != "  " else p for p in font.pairs(chunk)]
 
@@ -955,7 +955,10 @@ def main(argv=None):
 PACK_ALSO = {"DAT/FONT/ALL_ITEM.FPK": {"DATS/EFFECT/EFCADV.MFP"}}
 # menu packs (DATY/FONT) never draw battle-only files: their skill / unit names (STAT_SCR tails, D48 battle copies)
 # grew PLAN.FPK 1935 -> 2096 glyphs and the hub hung on load (heap, D24; bisected to b49b9af)
-PACK_NEVER = {"DATY/FONT/": ("DAT/MAP/", "DAT/SYSTEM/")}
+# ALL_ITEM.FPK loads in ADV only (OV_ADV; menus load PLAN, battle STATIC): battle / status / menu-only names grew it
+# 1892 -> 2027 glyphs and the ending scene (SC_S 333, the largest script) ran the heap out (crash, bisected to b49b9af)
+PACK_NEVER = {"DATY/FONT/": ("DAT/MAP/", "DAT/SYSTEM/"),
+              "DAT/FONT/ALL_ITEM.FPK": ("DAT/MAP/", "DAT/SYSTEM/", "DATY/FIVE_BG/", "DATY/FONT/", "DATY/COMP/")}
 
 
 def fpks(blob, enc, drawn_by, keep, freq, full):
