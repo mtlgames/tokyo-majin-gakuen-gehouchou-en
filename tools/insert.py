@@ -356,7 +356,10 @@ OV_ADV_PATCHES = [(0x800ED784, 0x81270004, 0x8D270004), (0x800ED790, 0xA087005A,
                   # 四大 picker (mode 3): its cursor took 2 cells an item; branch to the province picker's (64 px
                   # slots, x 2 + 64 col); window 7 in that mode 116 -> 260 px wide, centred (GROWN_LISTS line)
                   (0x800FC278, 0x86420024, 0x1000FFBB), (0x80100D4C, 0x24050066, 0x2405001E),
-                  (0x80100D98, 0x24050074, 0x24050104)]
+                  (0x80100D98, 0x24050074, 0x24050104),
+                  # province names drawn at x 64 col + 16 + 2, 16 px right of their cursor slot: a 7-letter name ran
+                  # under the next column's cursor; s7 16 -> 0 puts each name at its slot's left edge
+                  (0x800FC0B0, 0x24170010, 0x24170000)]
 PADDED = {"SLPS_033.30@D3A38": 6, "DATS/OV/OV_ADV.BIN@14": 6}  # entry -> bytes it may take of its zero-padded slot
 EXE = "SLPS_033.30"
 # Player names (D38): typed with the kana picker and saved as kana codes, which every glyph pack keeps; each kana
