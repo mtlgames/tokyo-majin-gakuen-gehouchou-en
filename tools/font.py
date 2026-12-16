@@ -153,9 +153,10 @@ def pairs(text):
     return [text[i:i + 2] for i in range(0, len(text), 2)]
 
 
-def fit(text, cells):
+def fit(text, cells, end=False):
     """English text -> `cells` cells of 2 or 3 letters (a name longer than its field's 2 letters a cell: deploy-card
-    "Akakage" in 3 cells, playtest B1); the 3-letter cells go where the letters squeeze least."""
+    "Akakage" in 3 cells, playtest B1); the 3-letter cells go where the letters squeeze least. end: a tie goes to
+    the last cells (a plate's first 3-letter cell met 【 and lost the K's stem: 【Kud|ou】, D47 means 【Ku|dou】)."""
     from itertools import combinations
     extra = len(text) - 2 * cells
     if extra <= 0:
@@ -172,7 +173,8 @@ def fit(text, cells):
 
     def squeeze(cut):  # a space in a 3-letter cell shrinks to the 1-px gap ("TeahouseGirl"): last resort
         return sum(max(0, sum(len(_ink_cols(c)) + 1 for c in s) - 17) + 100 * (" " in s) for s in cut if len(s) == 3)
-    return min((split(set(t)) for t in combinations(range(cells), extra)), key=squeeze)
+    order = list(combinations(range(cells), extra))
+    return min((split(set(t)) for t in (order[::-1] if end else order)), key=squeeze)
 
 
 def sjis_ok(code):

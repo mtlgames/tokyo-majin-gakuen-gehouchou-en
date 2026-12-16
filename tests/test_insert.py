@@ -27,6 +27,7 @@ def test_digraph_font():
     assert all(r & 0xFFF00000 == 0xFFF00000 for r in (int.from_bytes(w[i:i + 4], "big") for i in range(0, 64, 4)))
     assert font.fit("Momoka", 3) == ["Mo", "mo", "ka"] and "".join(font.fit("Akakage", 3)) == "Akakage"
     assert sorted(map(len, font.fit("Mikazuchi", 3))) == [3, 3, 3] and len(font.fit("Kyougo", 2)) == 2
+    assert font.fit("Kudou", 2, end=True) == ["Ku", "dou"]  # plate: the 3-letter cell last, not against 【
     t = font.digraph("y", ",", " ")
     assert all(r & 0x3FFF == 0x3FFF for r in (int.from_bytes(t[i:i + 4], "big") for i in range(0, 64, 4)))
     glyphs = {0x8140: g, 0x889F: font.digraph("h", "i")}
