@@ -4,6 +4,12 @@ Updated at the end of every session. Keep it to what the next session needs; his
 
 - **Phase:** 9. Release: **v1.0 built and verified, not published** (session bs). **Session bt (2026-12-01): the
   v1.0 zip is stale**: owner review notes done after it; rerun `tools/release.py` before publishing.
+- **Session ch (2026-12-16): battle Gear header name (D51).** STAT_SCR unit names over 6 bytes overflowed the battle
+  unit's 7-byte strncpy fields (EXE 0x80016480) -> "Hourai[block]" header. `fit` 3 / "Kaz.". Built ok. **Not seen:** no
+  scene has a party unit in battle (b000/b002 from the ep01 card load enemies only; owner's DuckStation state can't
+  load in Redux; its RAM, cut with the scratch zstd script, showed the overflow). Scenes added: `eq_kyogo_sel`,
+  `b000_equip`, `b002_equip` (both land on enemy units). D52: 42 battle.mscd readings without ")" (`ろうにん` ->
+  "ronin") now blanked too (`insert.BARE_READING`); seen: `b000_equip` Thug header, no bars. check ok.
 - **Session cg (2026-12-12): status-header full names (D50).** EXE 0x8005C2F8 unit path draws EQUIP2 +0xC (reading
   field, now the Western full name, `fit` 6 past 12 letters, `drawn_as` the record kanji) and skips given + ruby bar
   (`CODE_PATCHES`). Added readings for Honoka / Chris (@3AC, @7C0; blank JP). Bug fixed: `insert.yes_no` took an

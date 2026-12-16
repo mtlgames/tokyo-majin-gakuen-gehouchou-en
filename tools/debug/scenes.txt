@@ -878,3 +878,6 @@ y2924 adv 1 2924
 y2926 adv 1 2926
 y2927 adv 1 2927
 y2928 adv 1 2928
+# battle 装備 (command 4): gear select header (owner: white block in Kyogo name, 2026-12-16)
+b000_equip save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=0 route=w2700,circle*8,w400,down*2,w200,circle,w400
+b002_equip save 0 card=work/saves/ep01_end.mcd+ep5+0x135E=2 route=w2700,circle*8,w400,down*2,w200,circle,w400

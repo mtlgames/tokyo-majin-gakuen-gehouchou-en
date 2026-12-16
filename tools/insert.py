@@ -38,6 +38,8 @@ FURIGANA_GROUPS = {"item.30", "item.ruby", "skill.44"}  # tiny reading bars abov
 # battle "(reading)" lines under skill/enemy names: the attack popup draws them in the ruby font (white cells): blank
 READING_GROUPS = {"battle.mscd", "rei_enem.mscd", "stat_scr.mscd", "siki_scr.mscd", "houjin.mscd"}
 READING = re.compile(r"\(?[　ぁ-ヿ・ー]+\)")
+# D52: a reading line with no ")" (`ろうにん` -> "ronin"): kana JP, lowercase romaji EN; capitalised ones are names ("Peck")
+BARE_READING = re.compile(r"[　ぁ-ヿ・ー]+"), re.compile(r"[a-z' -]+")
 RAW = re.compile(r"\[([0-9A-Fa-f]{2})\]")
 # glyph packs stored as MFP entries: disc-swap messages (OV_DISC), talk mode (OV_TALK tabs), EX_BUKI weapon names
 EMBEDDED_FPK = {"DATS/SYSTEM/DISC.MFP": [0], "DATS/TALK/KEEP.MFP": [0], "DATY/FONT/EX_BUKI.MFP": list(range(17))}
@@ -644,7 +646,8 @@ def main(argv=None):
             tag = f"#{len(tags):05d}"
             tags.append(f"{tag}\t{e['id']}\n")
             en = yes_no(e["jp"], en_of(e))
-            reading = e["id"] in reading_rows and READING.fullmatch(e["jp"])
+            reading = e["id"] in reading_rows and (READING.fullmatch(e["jp"]) or BARE_READING[0].fullmatch(e["jp"])
+                                                   and BARE_READING[1].fullmatch(en or "X"))
             if not args.no_en and (e["id"] in furigana and not en or reading):  # D9/D21: blank
                 en = "　" * (e["max"] // 2)  # an odd byte stays as the encoder pads it
             if en or marked(e["id"]):
