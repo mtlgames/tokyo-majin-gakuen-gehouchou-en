@@ -15,7 +15,8 @@ Updated at the end of every session. Keep it to what the next session needs; his
   is / There was; SC_I 1716 "Has that never happened" keeps It has). `gh` cannot see the GitHub repo
   (`mtlgames/...` not found); main is ahead of origin.
   **Result:** `release.py --version 1.0 --force` green -> `release/1.0/TMGG_EN_v1.0.zip` (30,005,303 B; disc sha1
-  9bd052b0 / 0862b64b / 5b7085f1). Gate waived for that build (9 changed scenes re-toured + vqa). Not published.
+  9bd052b0 / 0862b64b / 5b7085f1). Gate waived for that build (9 changed scenes re-toured + vqa). **Published**
+  (D53): GitHub release v1.0 on the private repo, assets patch zip + guide zip; main pushed.
 - **Session ch (2026-12-16): battle Gear header name (D51).** STAT_SCR unit names over 6 bytes overflowed the battle
   unit's 7-byte strncpy fields (EXE 0x80016480) -> "Hourai[block]" header. `fit` 3 / "Kaz.". Built ok. **Not seen:** no
   scene has a party unit in battle (b000/b002 from the ep01 card load enemies only; owner's DuckStation state can't
